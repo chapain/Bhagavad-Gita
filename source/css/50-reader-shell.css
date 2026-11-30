@@ -390,10 +390,15 @@
     .res-remove:hover{ border-color:var(--line); color:var(--ink-soft); }
     .res-remove:active{ border-color:var(--danger); color:var(--danger); }
 
-    .lr-cta:hover{ background:var(--saffron); border-color:var(--saffron); }
-    .lr-cta:active{ background:var(--saffron-dark); border-color:var(--saffron-dark); }
+    /* Learn's buttons are the house outlined pill since 2026-11-30 (owner: the
+       filled orange "may go"); every learn/stage hover is cancelled HERE. */
+    .lr-cta:hover{ background:var(--paper); border-color:var(--teal); color:var(--teal); }
+    .lr-cta:active{ background:var(--teal-soft); border-color:var(--saffron); }
     .lr-ghost:hover:not(:disabled){ background:var(--paper); border-color:var(--line); }
-    .lr-ghost:active:not(:disabled){ background:var(--saffron-soft); border-color:var(--saffron); }
+    .lr-ghost:active:not(:disabled){ background:var(--teal-soft); border-color:var(--saffron); }
+    .lr-ghost.on:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--teal); }
+    .lr-chip:hover{ border-color:var(--line); background:var(--paper); }
+    .lr-chip:active{ border-color:var(--saffron); background:var(--teal-soft); }
     .lr-chip.ok:hover{ border-color:var(--teal); }
     .lr-opt:hover:not(:disabled){ background:var(--paper); border-color:var(--line); }
     .lr-opt:active:not(:disabled){ background:var(--saffron-soft); border-color:var(--saffron); }
@@ -403,7 +408,20 @@
     .lr-qh:hover{ background:none; }
     .pl-sel:hover{ border-color:var(--line); }
     .pl-sel:active{ border-color:var(--saffron); }
-    .pl-scope .lr-ghost.on:hover{ background:var(--saffron-soft); border-color:var(--saffron-soft); }
+    .pl-scope .lr-ghost.on:hover{ background:var(--teal-soft); border-color:var(--teal); }
+    /* the theme stage: the same touch contract as every card */
+    .stage-rail:hover .stage-tick::before{ background:var(--line); } .stage-rail:hover .stage-tick.on::before{ background:var(--saffron); }
+    .stage-rail:active .stage-tick::before{ background:var(--saffron-line); } .stage-rail:active .stage-tick.on::before{ background:var(--saffron); }
+    .stage-portrait:hover, .card.stage-portrait:hover{ background:var(--paper); border-color:var(--line); border-left-color:var(--saffron);
+                           box-shadow:0 1px 2px rgba(var(--shadow),.05); }
+    .stage-portrait:active{ background:var(--teal-soft); border-color:var(--saffron); }
+    .stage-portrait .stage-cta:hover{ background:none; border-color:transparent; color:var(--saffron-text); }
+    .stage-portrait .stage-cta:active{ color:var(--saffron-dark); }
+    .stage-btn:hover{ color:var(--teal); background:none; }
+    .stage-contents summary:hover{ color:var(--teal); } .stage-contents summary:active{ color:var(--saffron-text); }
+    .stage-toc-btn:hover{ background:transparent; border-color:transparent; }
+    .stage-toc-btn.on:hover{ background:var(--saffron-soft); border-color:var(--saffron-soft); }
+    .stage-parts summary:hover{ color:var(--teal); } .stage-part:hover{ background:transparent; color:var(--ink); }
   }
 
 

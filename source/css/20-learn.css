@@ -9,16 +9,23 @@
   /* Owner 2026-09-01: the drill must not look like a different app. These
      mirror .tool-btn / .tool-btn.primary exactly — same padding, weight, size
      and hover — so a button here behaves like a button anywhere else. */
-  .lr-cta{ background:var(--saffron); border:1px solid var(--saffron);
-           color:var(--on-saffron); font-weight:700; font-size:.85rem;
-           padding:8px 16px; border-radius:999px; cursor:pointer;
-           transition:.15s;}
-  .lr-cta:hover{ background:var(--saffron-dark); border-color:var(--saffron-dark);}
+  /* Owner 2026-11-30: the filled saffron pill "may go" — Learn by heart now
+     speaks the house button grammar (.back-top / .tool-btn): paper, hairline,
+     teal ink, the door warming to saffron on hover. Saffron stays on numbers
+     and the 2px leading hairline, where the house idiom puts it. */
+  .lr-cta{ background:var(--paper); border:1px solid var(--teal); color:var(--teal);
+           font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;
+           transition:.15s; box-shadow:0 1px 2px rgba(var(--shadow),.05);}
+  @media (hover:hover){
+    .lr-cta:hover{ background:var(--teal); border-color:var(--teal); color:var(--on-accent);}
+  }
+  .lr-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
   .lr-ghost{ background:var(--paper); border:1px solid var(--line); color:var(--teal);
              font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px;
-             cursor:pointer; transition:.15s;}
-  .lr-ghost:hover:not(:disabled){ border-color:var(--saffron); background:var(--saffron-soft);}
+             cursor:pointer; transition:.15s; box-shadow:0 1px 2px rgba(var(--shadow),.05);}
+  @media (hover:hover){ .lr-ghost:hover:not(:disabled){ border-color:var(--saffron); background:var(--teal-soft);} }
   .lr-ghost:disabled{ opacity:.35; cursor:default;}
+  .lr-ghost:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
   .lr-ghost.sm{ font-size:.76rem; padding:7px 13px;}
 
   .lr-prog{ height:5px; border-radius:3px; background:var(--line); overflow:hidden; margin-top:8px;}
@@ -37,11 +44,13 @@
      nothing. */
   .lr-step.now{ border-left:2px solid var(--saffron-line);}
   .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 45%, var(--paper));}
+  /* the badge is a number, so it wears the house number colour (saffron) in
+     an outlined circle — not a filled orange disc; a finished step's turns teal */
   .lr-badge{ flex:0 0 30px; height:30px; border-radius:50%; display:grid; place-items:center;
-             background:var(--saffron-soft); color:var(--saffron-text);
+             background:var(--paper); border:1px solid var(--saffron-line); color:var(--saffron-text);
              font-weight:700; font-size:.84rem; font-variant-numeric:tabular-nums;}
-  .lr-step.now .lr-badge{ background:var(--saffron); color:var(--on-saffron);}
-  .lr-step.done .lr-badge{ background:var(--teal); color:var(--on-accent);}
+  .lr-step.now .lr-badge{ background:var(--saffron-soft); border-color:var(--saffron-line); color:var(--saffron-text);}
+  .lr-step.done .lr-badge{ background:var(--paper); border-color:var(--teal); color:var(--teal);}
   .lr-body{ flex:1; min-width:0;}
   .lr-body h3{ margin:1px 0 5px; font-size:1.06rem; font-weight:700; color:var(--ink);}
   .lr-body p{ margin:0 0 11px; color:var(--ink-soft); font-size:.88rem; line-height:1.55;}
@@ -50,7 +59,8 @@
   .lr-chip{ display:flex; align-items:center; gap:9px; text-align:left; padding:10px 12px;
             border-radius:12px; background:var(--paper); border:1px solid var(--line);
                         cursor:pointer; font-family:inherit; transition:.15s;}
-  .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-soft);}
+  @media (hover:hover){ .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-soft);} }
+  .lr-chip:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
   .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal); background:var(--teal-soft);}
   .lr-chip .n{ flex:0 0 22px; height:22px; border-radius:50%; display:grid; place-items:center;
                background:var(--saffron-soft); font-size:.72rem;
@@ -276,11 +286,11 @@
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
            background:var(--cream); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }
-  .lr-lad:hover:not(.on){ border-color:var(--saffron-line); background:var(--teal-soft); }
+  @media (hover:hover){ .lr-lad:hover:not(.on){ border-color:var(--saffron-line); background:var(--teal-soft); } }
   .lr-lad b{ display:block; font-size:.82rem; color:var(--teal); }
   .lr-lad span{ display:block; font-size:.68rem; color:var(--ink-soft); margin-top:2px; }
-  .lr-lad.on{ border-color:var(--saffron); background:var(--saffron-soft); }
-  .lr-lad.on b{ color:var(--saffron-text); }
+  .lr-lad.on{ border-color:var(--teal); background:var(--teal-soft); }
+  .lr-lad.on b{ color:var(--teal); }
   .lr-gap{ flex:0 0 auto; min-width:2em; padding:2px 10px; margin:0 2px; border-radius:8px;
            background:var(--saffron-soft); color:var(--saffron-text);
            border:1px dashed var(--saffron); font-weight:700; cursor:pointer; font-family:inherit;
@@ -289,7 +299,7 @@
             margin:0 4px; vertical-align:middle; }
   .lr-tokw .d{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.12rem; color:var(--teal); }
   .lr-tokw .i{ font-size:.7rem; font-style:italic; color:var(--ink-soft); }
-  .lr-ghost.on{ border-color:var(--saffron); background:var(--saffron-soft); }
+  .lr-ghost.on{ border-color:var(--teal); background:var(--teal-soft); }
   @media (max-width:640px){
     .lr-lads{ grid-template-columns:1fr 1fr; }
     .lr-grid{ grid-template-columns:1fr;}
@@ -332,22 +342,10 @@
   .vcard{ cursor:default; }
   .vcard:hover{ border-color:var(--line); box-shadow:0 1px 2px rgba(var(--shadow),.05); }
   .vcard h3{ font-size:1rem; }   /* the theme title outranks its verses */
-  /* Chapter themes begin as a readable outline; opening a native disclosure
-     reveals the description and verse cards without leaving the chapter. */
+  /* The chapter view is the theme stage (45-theme-stage.css) since 2026-11-30;
+     .ch-flow remains its column. The collapsed theme outline that lived here
+     (one row per theme, verse cards inside) is gone with the outline. */
   .ch-flow{ display:flex; flex-direction:column; gap:12px; margin-top:8px; }
-  .ch-theme{ border:1px solid var(--line); border-radius:12px; background:var(--paper); }
-  .ch-theme-head{ cursor:pointer; padding:12px 14px;
-                  font-family:Georgia,"Noto Serif Devanagari",serif; color:var(--teal);
-                  font-size:1.05rem; font-weight:700; line-height:1.45; }
-  .ch-theme-head::marker{ color:var(--saffron-text); }
-  .ch-theme-head .rng{ color:var(--saffron-text); font-size:.82rem; font-weight:700;
-                       white-space:nowrap; margin-right:8px; }
-  .ch-theme-head .ch-theme-name{ flex:0 1 auto; }
-  .ch-theme[open] > .ch-theme-head{ border-bottom:1px solid var(--line); }
-  .ch-theme-body{ padding:0 14px 14px; }
-  .ch-theme-desc{ margin:12px 0; color:var(--ink-soft); font-size:.92rem; line-height:1.6; }
-  @media (hover:hover){ .ch-theme-head:hover{ background:var(--teal-soft); } }
-  .ch-theme-head:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
   .mini .vtitle{ font-family:Georgia,"Noto Serif Devanagari",serif;
                  color:var(--teal); font-size:.95rem; font-weight:600; margin:2px 0 4px;
                  overflow:hidden; text-overflow:ellipsis;

@@ -42,7 +42,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # (+24) — plus axe sweeps. The desktop light+dark passes add 10 scans across
 # welcome/chapter/search/reader/favorites: 346 + 10 scans + 1 desktop error-sink
 # assertion → 357 (file:// 337 + 11 → 348).
-EXPECTED_CHECKS = {"http": 357, "file": 348}
+EXPECTED_CHECKS = {"http": 362, "file": 353}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -267,8 +267,8 @@ def run(pw, url, offline_capable=False):
     pg.wait_for_timeout(400)
     ok(pg.evaluate("state.view === 'chapter' && state.chapter === 0"),
        "theme anchor lands inside the unified chapter view")
-    ok(pg.evaluate("document.querySelector('#theme-0').open"),
-       "a theme deep link opens its collapsed theme section")
+    ok(pg.evaluate("state.theme === 0 && !!document.querySelector('.stage-portrait')"),
+       "a theme deep link puts that theme on the chapter's stage")
 
     group("retired views stay retired")
     # Owner report 2026-10-17: two links still walked into the views the Phase
@@ -282,17 +282,25 @@ def run(pw, url, offline_capable=False):
         const ch = DATA[0], ti = ch.themes.length - 1;
         let si = 0; for (const p of ch.themes[ti].parts) si += p.sutras.length;
         openModal(0, ti, si - 1, 'theme');
-        return {ti: ti};
+        return {ti: ti, si: si};
     }""")
     pg.wait_for_timeout(500)
-    ok(pg.locator(".m-nav .m-back").count() == 1,
-       "the chapter's last verse still offers its way back to the theme")
-    pg.locator(".m-nav .m-back").click()
+    # The theme is a circle inside the sheet too (owner 2026-11-30): Next on
+    # the theme's last verse is its first verse, Previous on the first its last.
+    pg.evaluate("navSutra(1)")
+    pg.wait_for_timeout(500)
+    ok(pg.evaluate("state.theme") == last["ti"] and pg.evaluate("state.idx") == 0,
+       "Next on the theme's last verse wraps to the theme's first verse")
+    pg.evaluate("navSutra(-1)")
+    pg.wait_for_timeout(500)
+    ok(pg.evaluate("state.idx") == last["si"] - 1 and pg.evaluate("state.theme") == last["ti"],
+       "Previous on the theme's first verse wraps to its last")
+    pg.evaluate("closeModal()")
     pg.wait_for_timeout(900)
-    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".ch-theme[open]").count() == 1
-       and pg.evaluate("state.theme") == last["ti"],
-       f"back to theme opens the chapter view with that theme expanded "
-       f"(view={pg.evaluate('state.view')}, open={pg.locator('.ch-theme[open]').count()})")
+    ok(pg.evaluate("state.view") == "chapter" and pg.evaluate("state.theme") == last["ti"]
+       and pg.locator(".stage-portrait").count() == 1,
+       f"closing the sheet returns to the chapter stage at that theme "
+       f"(view={pg.evaluate('state.view')}, theme={pg.evaluate('state.theme')})")
     # A theme inside the chapter is the chapter's address, so the generated
     # chapter pages' "Study this theme in the app →" links survive a reload.
     pg.evaluate("showChapter(0, 2)")
@@ -302,7 +310,7 @@ def run(pw, url, offline_capable=False):
     pg.reload(wait_until="load")
     pg.wait_for_timeout(1600)
     ok(pg.evaluate("state.view") == "chapter" and pg.evaluate("state.theme") == 2
-       and pg.locator(".ch-theme[open]").count() == 1,
+       and pg.locator(".stage-portrait").count() == 1,
        "a #theme= deep link reopens that theme after a reload")
     # The Learn path's "back to chapter" (the story screen's foot link).
     pg.evaluate("showLearn(0)")
@@ -313,9 +321,9 @@ def run(pw, url, offline_capable=False):
        "the story screen carries its back link")
     pg.locator(".back-foot .back-top").first.click()
     pg.wait_for_timeout(800)
-    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".ch-theme-head").count() > 0
+    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".stage-portrait").count() == 1
        and pg.locator(".mode-seg .ms-btn.on").inner_text().strip() == "Thematic study",
-       "back to chapter lands on the unified chapter view, not the retired reading page")
+       "back to chapter lands on the chapter stage, not the retired reading page")
     ok(pg.evaluate("!document.querySelector('.rd-v') && !document.querySelector('.reading')"),
        "the retired reading/theme markup is rendered nowhere")
     ok(pg.evaluate("['welcome','sections','chapters','chapter','learn','play',"
@@ -821,30 +829,36 @@ def run(pw, url, offline_capable=False):
        f"the segments are Thematic study + Learn in the current language ({lbls})")
     cr = pg.eval_on_selector_all(".way-crumb > *", "e=>e.map(x=>x.textContent.trim())")
     ok(cr[-1].startswith("Chapter 2"), f"retired study/full/mula routes all land on the unified chapter view ({cr})")
-    # In the unified view, the theme map stays visible first; opening a
-    # summary reveals that theme's description and tappable verse cards.
-    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".ch-theme-head").count() > 0
+    # The chapter view is the theme stage (owner 2026-11-30): one portrait at a
+    # time, a rail tick per theme, the contents list as the escape hatch. Pin
+    # theme 1 explicitly — a chapter reopens where the reader left it.
+    pg.evaluate("showChapter(1, 0)")
+    pg.wait_for_timeout(400)
+    n_th = pg.evaluate("DATA[1].themes.length")
+    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".stage-portrait").count() == 1
+       and pg.locator(".stage-rail .stage-tick").count() == n_th
+       and pg.locator(".stage-toc-btn").count() == n_th
        and pg.eval_on_selector(".mode-seg .ms-btn.on", "e=>e.textContent").strip() == "Thematic study",
-       "chapter opens with the Study tab raised and the theme list")
-    ok(pg.locator(".ch-theme:not([open])").count() == pg.locator(".ch-theme").count()
-       and not pg.locator(".ch-theme .mini").first.is_visible(),
-       "chapter initially shows collapsed theme titles, not verse titles/descriptions")
-    order = pg.eval_on_selector(".ch-theme-head",
-        "e => e.textContent.indexOf(e.querySelector('.rng').textContent)"
-        " < e.textContent.indexOf(e.querySelector('.ch-theme-name').textContent)")
+       f"chapter opens with the Study tab raised, one theme portrait and {n_th} rail ticks")
+    ok(pg.locator("#view .mini").count() == 0 and pg.locator("#view .ch-theme").count() == 0,
+       "no verse cards and no theme outline are printed on the chapter page")
+    order = pg.eval_on_selector(".stage-portrait",
+        "e => e.textContent.indexOf(e.querySelector('.stage-range').textContent)"
+        " < e.textContent.indexOf(e.querySelector('.stage-title').textContent)")
     ok(order, "the verse range appears before its theme title")
-    pg.locator(".ch-theme").first.locator("summary").click()
-    pg.wait_for_timeout(250)
-    ok(pg.locator(".ch-theme[open]").count() == 1
-       and pg.locator(".ch-theme[open] .ch-theme-desc").is_visible()
-       and pg.locator(".ch-theme[open] .mini").first.is_visible(),
-       "opening one theme reveals its description and verse cards only")
-    vc = pg.locator(".ch-theme .mini")
-    ok(vc.count() > 0 and vc.first.get_attribute("onclick"),
-       f"every verse of the chapter is a tap target opening its sheet ({vc.count()})")
-    anat = pg.eval_on_selector(".ch-theme .mini",
-        "x=>[(x.querySelector('.vnum')||{}).textContent||'', !!(x.querySelector('.vtitle')), !!(x.querySelector('.vhint'))]")
-    ok(anat[0] and anat[1] and anat[2], f"verse row = number + title + paraphrase hint ({anat})")
+    ok(pg.eval_on_selector(".stage-title", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].titles.en")
+       and pg.eval_on_selector(".stage-desc", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].descs.en"),
+       "the portrait carries this theme's title and description")
+    cta = pg.locator(".stage-cta")
+    ok(cta.count() == 1 and "Read the verses" in cta.inner_text(),
+       "the portrait offers one action: read the verses")
+    pg.locator(".stage-cta").click()
+    pg.wait_for_timeout(600)
+    ok(pg.eval_on_selector("#modalBg", "e=>e.classList.contains('open')")
+       and pg.evaluate("document.querySelector('#modal .m-num-chit').textContent.trim().endsWith('2.1')"),
+       "tapping the portrait opens the sheet at the theme's first verse")
+    pg.evaluate("closeModal()")
+    pg.wait_for_timeout(500)
 
     # Phase 2.2: a verse description that is word-for-word the verse's own
     # literal must not be printed twice. The 2026-10-14 whole-book summaries
@@ -876,21 +890,18 @@ def run(pw, url, offline_capable=False):
         }}""")
         pg.evaluate(f"setLang('{lang}')")
         pg.wait_for_timeout(600)
-        # Phase 3.1: chapter view uses .ch-theme > .mini rows (vnum + vtitle + vhint).
-        # The p22 duplicate-suppression rule applies in the MODAL's .m-part line
-        # (tested below), not in the chapter list (which shows vtitle + a
-        # paraphrase hint, never the part description).
+        # The chapter stage prints the THEME's description, never a part (verse)
+        # description, so a duplicate part description has nowhere to appear
+        # twice here; the p22 rule itself is tested on the MODAL's .m-part line
+        # below.
         prof = pg.evaluate("""() => {
             const t = DATA[1].themes[0];
             return t.parts.map(p => p.descs[state.lang].trim()
                                    === p.sutras[0].lits[state.lang].trim());
         }""")
         ok(prof == expect, f"p22 {lang}: data duplicate profile {prof} != {expect}")
-        # verse rows in chapter view have number + title + paraphrase hint
-        ok(pg.eval_on_selector(".ch-theme",
-             "t => Array.from(t.querySelectorAll('.mini'))"
-             ".every(c => c.querySelector('.vnum') && c.querySelector('.vtitle') && c.querySelector('.vhint'))"),
-           f"p22 {lang}: every verse row has vnum + vtitle + paraphrase hint")
+        ok(pg.eval_on_selector(".stage-desc", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].descs[state.lang]"),
+           f"p22 {lang}: the portrait shows the theme description, never a verse's")
     # Re-render with the synthetic en profile (2.3 still a copy) for the
     # verse-view .pdesc checks below; originals are restored after.
     pg.evaluate("""() => {
@@ -903,13 +914,11 @@ def run(pw, url, offline_capable=False):
     }""")
     pg.evaluate("setLang('en')")
     pg.wait_for_timeout(400)
-    # Verse rows stay hidden until their theme is expanded; then they open the
-    # modal directly (no intermediate grid view).
-    pg.locator(".ch-theme").first.locator("summary").click()
-    pg.locator(".ch-theme .mini").first.click()
+    # The portrait opens the sheet directly (no intermediate verse grid).
+    pg.locator(".stage-cta").click()
     pg.wait_for_timeout(600)
     ok(pg.eval_on_selector("#modalBg", "e=>e.classList.contains('open')"),
-       "tapping a verse row opens the modal sheet directly")
+       "tapping the portrait opens the modal sheet directly")
     # The m-part line (theme / part subheading) suppresses descriptions that
     # duplicate the literal — same profile as the old verses view.
     heads = pg.evaluate("""() => {
@@ -964,7 +973,12 @@ def run(pw, url, offline_capable=False):
                f"{js}: foot button is a labelled back link ({foot[:1]})")
     pg.evaluate("showChapter(1,0)")
     pg.wait_for_timeout(500)
-    pg.locator(".back-foot .back-top").click()
+    # The stage's foot carries two buttons (back to the chapters, next chapter);
+    # the back link is the first, and it alone goes to the chapter list.
+    ok(pg.locator(".back-foot .back-top").count() == 2
+       and pg.locator(".back-foot .stage-next-ch").inner_text().strip() == "Next chapter →",
+       "the chapter foot offers both back to the chapters and the next chapter")
+    pg.locator(".back-foot .back-top").first.click()
     pg.wait_for_timeout(600)
     ok(pg.evaluate("state.view") == "chapters",
        "the foot back-button navigates back to the chapter list")
@@ -978,18 +992,27 @@ def run(pw, url, offline_capable=False):
     ok(fonts["ok"] and "Noto Serif Devanagari" in fonts["list"],
        f"the bundled Devanagari font loads ({fonts['list']})")
 
-    # Unified chapter view: verses are .mini tap targets grouped by theme.
-    pg.evaluate("showChapter(1)")
+    # The theme stage: chapter 2's 19 themes one at a time, reached by Next,
+    # the circle closing after the last. The portrait opens its first verse.
+    pg.evaluate("showChapter(1, 0)")
     pg.wait_for_timeout(600)
-    n_mini = pg.locator(".ch-theme .mini").count()
-    n_themes = pg.locator(".ch-theme-head").count()
-    ok(n_mini == 72, f"chapter view lists every verse of chapter 2 ({n_mini})")
-    ok(n_themes >= 5, f"chapter view groups verses into themes ({n_themes})")
-    pg.locator(".ch-theme").first.locator("summary").click()
-    pg.locator(".ch-theme .mini").first.click()
+    n_themes = pg.locator(".stage-rail .stage-tick").count()
+    ok(n_themes == 19, f"chapter 2 maps its 19 themes on the rail ({n_themes})")
+    visited = pg.evaluate("""async () => {
+        const seen = [];
+        for (let i = 0; i < 19; i++) {
+            seen.push(document.querySelector('.stage-title').textContent);
+            App.views.themeStep(1);
+            await new Promise(r => setTimeout(r, 60));
+        }
+        return seen;
+    }""")
+    ok(len(set(visited)) == 19 and pg.evaluate("state.theme") == 0,
+       f"nineteen Next steps visit all 19 themes and land back on the first ({pg.evaluate('state.theme')})")
+    pg.locator(".stage-cta").click()
     pg.wait_for_timeout(600)
     ok(pg.eval_on_selector("#modalBg", "e=>e.classList.contains('open')"),
-       "tapping a verse in the chapter view opens its quarters")
+       "tapping the portrait opens the theme's first verse")
 
     group("pāda-meaning discovery")
     # Exercise the exact screenshot case: Nepali verse 1.1, with the verse card
@@ -1415,8 +1438,8 @@ def run(pw, url, offline_capable=False):
     ok(len(opts) == 2 and pg.eval_on_selector(".mode-seg .ms-btn.on", "e=>e.textContent").strip() == opts[0],
        f"the chapter page offers Study + Learn, Study selected ({opts})")
     pg.wait_for_timeout(200)
-    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".ch-theme .mini").count() == 47,
-       "the unified chapter view lists all 47 verses of chapter 1")
+    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".stage-rail .stage-tick").count() == 10,
+       "the chapter view maps all 10 themes of chapter 1")
     pg.evaluate("setLang('ne')")
     pg.wait_for_timeout(600)
     ok(pg.evaluate("state.view") == "chapter",
@@ -1564,17 +1587,17 @@ def run(pw, url, offline_capable=False):
     q.wait_for_timeout(250)
     learn_card = geom(".lr-step")
     cta_face = geom(".lr-cta")
-    q.evaluate("showChapter(1)"); q.wait_for_selector(".ch-theme", timeout=15000)
+    q.evaluate("showChapter(1)"); q.wait_for_selector(".stage-portrait", timeout=15000)
     q.wait_for_timeout(250)
-    chapter_card = geom(".ch-theme")
+    chapter_card = geom(".stage-portrait")
     chapter_title = geom(".view-title")
     q.evaluate("showLearn(1)"); q.wait_for_selector(".view-title", timeout=15000)
     q.wait_for_timeout(250)
     # The learn screens share the chapter's chapter-title element (chTitle()
     # renders it outside .lrn), so measure that, not a descendant of .lrn.
     learn_title = geom(".view-title")
-    ok(learn_card and chapter_card and learn_card["r"] == chapter_card["r"] == "12px",
-       "learn cards share the chapter card radius (%s / %s)"
+    ok(learn_card and chapter_card and chapter_card["r"] == "16px" and learn_card["r"] == "12px",
+       "the chapter portrait is the house .card (16px); learn cards keep the compact 12px grammar (%s / %s)"
        % (learn_card and learn_card["r"], chapter_card and chapter_card["r"]))
     # 3. one heading voice: the learn title is not UA-bolded
     ok(learn_title and chapter_title and learn_title["w"] == chapter_title["w"],
@@ -2001,8 +2024,8 @@ def run(pw, url, offline_capable=False):
                                  " count:FAV_LIST.length})")
         empty_copy = fp.evaluate("document.querySelector('#view').innerText.includes(L('no_favorites'))")
         fp.evaluate("showChapter(0,0)")
-        fp.wait_for_selector(".mini")
-        fp.locator(".mini").first.click()
+        fp.wait_for_selector(".stage-portrait")
+        fp.locator(".stage-cta").click()
         fp.wait_for_function("document.querySelector('#modalBg').classList.contains('open')", timeout=5000)
         opens_verse = fp.evaluate("state.view === 'chapter' && FAV.includes('1.01')"
                                   " === false && !!document.querySelector('#modalBg.open')")
@@ -2218,9 +2241,7 @@ def run(pw, url, offline_capable=False):
         q.wait_for_timeout(1200)
         q.evaluate("showChapter(0)")
         q.wait_for_timeout(300)
-        q.locator(".ch-theme").first.locator("summary").click()
-        q.wait_for_timeout(200)
-        q.locator(".ch-theme .mini").first.click()
+        q.locator(".stage-cta").click()
         q.wait_for_timeout(500)
         expand_verse(q)
         ok(q.eval_on_selector(".pada-row", "e=>getComputedStyle(e).flexDirection") == expect,
@@ -2299,9 +2320,9 @@ def run(pw, url, offline_capable=False):
     q.goto(base_dl + "#chapter=2&tab=study", wait_until="load", timeout=90000)
     q.wait_for_timeout(1200)
     ok(q.inner_text(".way-crumb .wc-cur").strip().startswith("Chapter 2")
-       and q.locator(".ch-theme-head").count() > 0
+       and q.locator(".stage-portrait").count() == 1
        and q.locator(".mode-seg .ms-btn.on").inner_text().strip() == "Thematic study",
-       "#chapter=2&tab=study lands on the unified chapter view (SEO CTA kept compatible)")
+       "#chapter=2&tab=study lands on the chapter stage (SEO CTA kept compatible)")
     assert_clean(q, study_errors,
                  "#chapter=2&tab=study completes without JS/network errors")
     c.close()
@@ -2503,9 +2524,10 @@ def run(pw, url, offline_capable=False):
                      "the offline path fails only where it is designed to fail")
         c.close()
 
-    group("chapter colophons (Phase 2.3; Phase 3.1 unified chapter view)")
-    # Each chapter ends with its traditional colophon. Phase 3.1 merges reading
-    # + study guide: colophon lives at the end of .ch-flow, closing the chapter.
+    group("chapter colophons (Phase 2.3; the theme stage closes the chapter on its last theme)")
+    # Each chapter ends with its traditional colophon. The chapter shows one
+    # theme at a time, so the colophon is printed under the LAST theme only —
+    # where the chapter actually ends — as the last block of the stage.
     for cn, tail in ((1, "प्रथमोऽध्यायः ॥ १ ॥"), (6, "आत्मसंयमयोगो नाम षष्ठोऽध्यायः ॥ ६ ॥"),
                      (18, "अष्टादशोऽध्यायः ॥ १८ ॥")):
         c = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
@@ -2514,8 +2536,12 @@ def run(pw, url, offline_capable=False):
         watch(q, col_errors)
         q.goto(base_dl + f"#chapter={cn}", wait_until="load", timeout=90000)
         q.wait_for_timeout(1400)
+        ok(q.locator(".stage-portrait").count() == 1 and q.locator(".ch-flow .colophon").count() == 0,
+           f"chapter {cn} first theme prints no colophon")
+        q.evaluate("App.views.theme(state.chapter, DATA[state.chapter].themes.length - 1)")
+        q.wait_for_timeout(500)
         ok(q.locator(".ch-flow .colophon").count() == 1,
-           f"chapter {cn} chapter view prints exactly one colophon")
+           f"chapter {cn} last theme prints exactly one colophon")
         if q.locator(".ch-flow .colophon").count() == 1:
             txt = q.inner_text(".ch-flow .colophon")
             ok(tail in txt and txt.strip().startswith("ॐ"),
@@ -2526,20 +2552,20 @@ def run(pw, url, offline_capable=False):
             ok(q.evaluate("(() => {const cs=[...document.querySelectorAll('.ch-flow > *')];"
                           "return cs.length && cs[cs.length-1].classList.contains('colophon');})()"),
                f"chapter {cn} colophon is the last block of the chapter view")
-            ok(q.locator(".mini .colophon, .ch-theme-head .colophon").count() == 0,
-               f"chapter {cn} colophon is not inside a verse or theme heading")
+            ok(q.locator(".stage-portrait .colophon, .stage-toc .colophon").count() == 0,
+               f"chapter {cn} colophon is outside the portrait and the contents list")
         assert_clean(q, col_errors,
                      f"chapter {cn} view completes without JS/network errors")
         c.close()
-        # Legacy tab=study route also lands on the unified view and still carries the colophon.
+        # Legacy tab=study route also lands on the stage (first theme, colophon waiting).
         c = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
         q = c.new_page()
         col_study_errors = []
         watch(q, col_study_errors)
         q.goto(base_dl + f"#chapter={cn}&tab=study", wait_until="load", timeout=90000)
         q.wait_for_timeout(1400)
-        ok(q.locator(".ch-theme-head").count() > 0 and q.locator(".ch-flow .colophon").count() == 1,
-           f"chapter {cn} legacy tab=study route shows themes and the closing colophon")
+        ok(q.locator(".stage-portrait").count() == 1 and q.locator(".ch-flow .colophon").count() == 0,
+           f"chapter {cn} legacy tab=study route lands on the stage, colophon waiting for the last theme")
         assert_clean(q, col_study_errors,
                      f"chapter {cn} legacy study route completes without JS/network errors")
         c.close()
@@ -2681,7 +2707,7 @@ def run(pw, url, offline_capable=False):
     ok(not v, f"favorites: 0 axe violations ({v[:2]})")
 
     ap.evaluate("showChapter(1)")
-    ap.wait_for_selector(".ch-theme", timeout=15000)
+    ap.wait_for_selector(".stage-portrait", timeout=15000)
     ap.wait_for_timeout(500)
     v = axe_run(ap)
     ok(not v, f"chapter view: 0 axe violations ({v[:2]})")
@@ -2740,7 +2766,7 @@ def run(pw, url, offline_capable=False):
     desktop_axe("favorites", True)
 
     dp.evaluate("showChapter(1)")
-    dp.wait_for_selector(".ch-theme", timeout=15000)
+    dp.wait_for_selector(".stage-portrait", timeout=15000)
     desktop_axe("chapter view", False)
     desktop_axe("chapter view", True)
     assert_clean(dp, desktop_errors,

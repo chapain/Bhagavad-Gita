@@ -26,11 +26,11 @@ It runs, in order:
     2g. source/check_study_structure.py  approved story maps and verse titles
     2h. tests/  mutation/regression checks for canonical chapter schema, study
         structure and translations (including checker failure proofs)
-    3. run_gita_app.js        949 assertions on the compact built document (needs node)
+    3. run_gita_app.js        981 assertions on the compact built document (needs node)
     3a. tests/test_progress_maps.js  saved-learning map migration (needs node)
     3b. tests/test_search.js   search normalization / result-count regressions (needs node)
-    3c. tests/test_theme_card_navigation.js  all 700 chapter cards open their own verses (needs node)
-    4. browser_checks.py      357 live-browser checks over http (348 over file://): behaviour
+    3c. tests/test_theme_stage_navigation.js  the chapter's 169 themes render one at a time and loop (needs node)
+    4. browser_checks.py      362 live-browser checks over http (353 over file://): behaviour
                               plus per-context error capture and desktop/light-dark axe sweeps (needs playwright)
     5. source/check_artifact_drift.py  that the COMMIT reproduces itself: every
                                generated artifact matches its committed copy, so
@@ -137,8 +137,8 @@ def main():
                   "saved-learning map migration", tail=3)
         ok &= run([node, "tests/test_search.js"], ROOT,
                   "search normalization regressions", tail=3)
-        ok &= run([node, "tests/test_theme_card_navigation.js"], ROOT,
-                  "theme card navigation (700 verses)", tail=3)
+        ok &= run([node, "tests/test_theme_stage_navigation.js"], ROOT,
+                  "theme stage navigation (169 themes)", tail=3)
         ok &= run([node, "tests/test_offline_navigation.js"], ROOT,
                   "offline navigation routing", tail=3)
         ok &= run([node, "tests/test_data_backup.js"], ROOT,

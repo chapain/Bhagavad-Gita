@@ -316,18 +316,28 @@ def _read_templates(folder, names):
 HTML = _read_template("app.html")
 APP_CSS_FILES = (
     "00-foundation.css", "10-play.css", "20-learn.css",
-    "30-favorites.css", "32-data.css", "40-welcome.css", "50-reader-shell.css",
-    "60-responsive.css",
+    "30-favorites.css", "32-data.css", "40-welcome.css", "45-theme-stage.css",
+    "50-reader-shell.css", "60-responsive.css",
 )
 APP_JS_FILES = (
     "00-core.js", "10-library.js", "12-search.js",
     "20-learn.js", "25-learn-session.js", "27-learn-free.js", "30-play.js",
-    "35-drills.js", "40-views.js", "45-data.js", "48-reader-view.js",
+    "35-drills.js", "40-views.js", "42-theme-stage.js", "45-data.js", "48-reader-view.js",
     "50-reader.js",
     "60-runtime.js",
 )
 APP_CSS = _read_templates("css", APP_CSS_FILES)
 APP_JS = _read_templates("js", APP_JS_FILES)
+
+# The owner's comments in the CSS are the WHY of every rule and stay in
+# source/ — but they were also shipping to every phone: 24,670 characters
+# (6% of the shell) on 2026-11-30, while the size cap was being moved for
+# "real features". Strip them at build time only. Safe here: no /* appears
+# inside any string, url() or content: in these files (checked), and the
+# build's own rule-count audit below still runs on the stripped text.
+import re as _re
+APP_CSS = _re.sub(r"/\*.*?\*/", "", APP_CSS, flags=_re.S)
+APP_CSS = _re.sub(r"\n[ \t]*\n(\s*\n)*", "\n", APP_CSS)   # collapse the blank runs comments leave
 
 # ---------------- embedded Devanagari font ----------------
 # The app asked for "Noto Serif Devanagari" but shipped no font, so on any device
