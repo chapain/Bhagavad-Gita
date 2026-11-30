@@ -57,9 +57,9 @@ CORRECTED_TITLES = {
         "hi": "दोष निकालकर न मानने वाले नष्ट होते हैं",
     },
     "4.06–4.10": {
-        "en": "Knowing the Lord’s divine birth and deeds brings freedom from rebirth",
-        "ne": "प्रभुको दिव्य जन्म र कर्म जान्दा पुनर्जन्मबाट मुक्ति",
-        "hi": "प्रभु के दिव्य जन्म और कर्म का ज्ञान पुनर्जन्म से मुक्ति देता है",
+        "en": "The Lord’s birth and deeds: knowing them frees",
+        "ne": "प्रभुको जन्म र कर्म जान्दा मुक्ति",
+        "hi": "प्रभु के जन्म और कर्म जानने से मुक्ति",
     },
     "5.17": {
         "en": "Intellect, self and refuge all in that",
@@ -112,9 +112,9 @@ CORRECTED_TITLES = {
         "hi": "सुख-दुःख, मिट्टी-पत्थर-सोने में समान",
     },
     "18.18–18.22": {
-        "en": "Knowledge, action and agent under the three guṇas",
-        "ne": "तीन गुणअनुसार ज्ञान, कर्म र कर्ता",
-        "hi": "तीन गुणों के अनुसार ज्ञान, कर्म और कर्ता",
+        "en": "Knowledge under the three guṇas",
+        "ne": "तीन गुणअनुसार ज्ञान",
+        "hi": "तीन गुणों के अनुसार ज्ञान",
     },
     "18.72–18.73": {
         "en": "Arjuna has heard; doubt gone, he will act",

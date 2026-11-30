@@ -36,43 +36,43 @@ Five or six verses is a guideline, not a slicing algorithm. A heading marks an a
 
 ## Saved learning progress
 
-Completed themes migrate only when their exact verse range survives. Changed story maps reopen the story stage. Held verses, favourites and notes remain intact. Ambiguous old unversioned maps are never guessed; unchanged Chapter 17 retains its mastery.
+Completed themes migrate only when their exact verse range survives. Changed story maps reopen the story stage. Held verses, favourites and notes remain intact. Ambiguous old unversioned maps are never guessed; unchanged Chapter 17 retains its mastery. A saved learn-session position is replayed only under the map it was saved with, and an imported backup’s theme marks are read under the backup’s own map.
 
 ## Chapter 1 — 10 turns
 
 The previously reviewed pilot map and teaching copy are retained.
 
-1. **1.1–1.3 · The blind king asks** — Sañjaya answers with Duryodhana inspecting the Pāṇḍava ranks.
-2. **1.4–1.9 · Duryodhana sizes up both armies** — He first names the Pāṇḍava champions, then his own commanders and fighters.
+1. **1.1–1.3 · Dhṛtarāṣṭra asks; Duryodhana surveys the Pāṇḍava ranks** — Sañjaya answers with Duryodhana inspecting the Pāṇḍava ranks.
+2. **1.4–1.9 · Duryodhana names the warriors of both armies** — He first names the Pāṇḍava champions, then his own commanders and fighters.
 3. **1.10–1.11 · Both armies weighed; Bhīṣma must be guarded** — Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma.
 4. **1.12–1.13 · The Kaurava war cry** — Bhīṣma’s roar and conch hearten Duryodhana; the Kaurava instruments sound together.
 5. **1.14–1.19 · The Pāṇḍava blast shakes the Kauravas** — Kṛṣṇa and Arjuna lead the reply; Bhīma and the other Pāṇḍava heroes sound their conches.
 6. **1.20–1.25 · Arjuna asks to see the armies** — Kṛṣṇa answers by placing the chariot before the assembled Kurus and inviting Arjuna to look.
 7. **1.26–1.30 · Arjuna sees his kin—and falters** — Compassion turns physical: Arjuna’s limbs fail, his mouth dries, and his mind reels.
 8. **1.31–1.37 · No victory is worth killing his kin** — Ill omens lead him to reject victory and kingdom; he argues that killing kin brings sin, not joy—not even dominion over the three worlds is worth it.
-9. **1.38–1.44 · The ruin that follows a family's destruction** — He links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.
-10. **1.45–1.47 · He would rather die—and lays down his bow** — He calls the choice a great sin and would rather be killed unarmed; his final words give way to grief.
+9. **1.38–1.44 · The ruin that follows a family’s destruction** — He links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.
+10. **1.45–1.47 · A great sin, an unarmed death, and grief** — He calls the choice a great sin and would rather be killed unarmed; his final words give way to grief.
 
 ## Chapter 2 — 19 turns
 
 The previously reviewed pilot map and teaching copy are retained.
 
-1. **2.1–2.3 · Kṛṣṇa rebukes Arjuna's dejection** — Seeing Arjuna overwhelmed by grief, Kṛṣṇa rebukes his despair and urges him to cast off weakness and rise.
-2. **2.4–2.6 · Arjuna cannot strike his teachers** — Arjuna cannot bring himself to raise his bow against revered teachers; he would rather beg and cannot see whether victory or defeat is better.
+1. **2.1–2.3 · Kṛṣṇa rebukes Arjuna’s dejection** — Seeing Arjuna overwhelmed by grief, Kṛṣṇa rebukes his despair and urges him to cast off weakness and rise.
+2. **2.4–2.6 · Arjuna cannot bring himself to fight** — Arjuna cannot bring himself to raise his bow against revered teachers; he would rather beg and cannot see whether victory or defeat is better.
 3. **2.7–2.10 · Arjuna surrenders; Kṛṣṇa begins to teach** — Arjuna admits his confusion about duty and asks for guidance as Kṛṣṇa's disciple. No kingdom can ease his grief; when he falls silent, Kṛṣṇa begins to speak.
-4. **2.11–2.15 · The Self endures as the body changes** — The wise do not grieve for the living or dead. The embodied Self passes through life's stages, while sense-contacts bring fleeting pleasure and pain to be endured.
+4. **2.11–2.15 · The Self outlasts the body; endure the passing pairs** — The wise do not grieve for the living or dead. The embodied Self passes through life's stages, while sense-contacts bring fleeting pleasure and pain to be endured.
 5. **2.16–2.18 · The real does not perish; bodies do** — The unreal has no lasting being; the real does not cease. Bodies perish, but the imperishable Self that pervades them does not.
 6. **2.19–2.21 · The Self neither kills nor is killed** — The Self is unborn, eternal and inexhaustible. Knowing this, one cannot regard it as the killer or the slain.
-7. **2.22–2.25 · The Self sheds bodies as worn clothes** — As a person changes worn clothes for new ones, the embodied Self leaves old bodies and takes new ones. No weapon, fire, water or wind can alter it; it is unmanifest and unchanging.
+7. **2.22–2.25 · Bodies change; the Self remains untouched** — As a person changes worn clothes for new ones, the embodied Self leaves old bodies and takes new ones. No weapon, fire, water or wind can alter it; it is unmanifest and unchanging.
 8. **2.26–2.30 · Birth and death are certain; grieve for none** — Even if you think the Self is born and dies, birth and death are certain. Beings appear between unmanifest beginnings and ends; the embodied Self remains inviolable, so grieve for none.
 9. **2.31–2.34 · Duty, sin, and the cost of turning away** — For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one's dharma and glory, inviting sin and disgrace.
-10. **2.35–2.38 · Honor, victory, and equanimity** — Other warriors may call Arjuna a coward. Slain, he gains heaven; victorious, he enjoys the earth. The instruction is to hold pleasure and pain, gain and loss, victory and defeat alike.
-11. **2.39–2.41 · Yoga's wisdom is one-pointed** — The teaching turns from Sāṅkhya to yoga: no sincere effort is lost, and the resolute intellect holds to one aim rather than branching without end.
-12. **2.42–2.46 · Beyond the Veda's promised rewards** — Those drawn to ritual rewards mistake them for the whole of the Veda. Rise beyond the three guṇas; to one who knows, the Vedas are like a well when water is everywhere.
+10. **2.35–2.38 · Disgrace, victory, and equanimity** — Other warriors may call Arjuna a coward. Slain, he gains heaven; victorious, he enjoys the earth. The instruction is to hold pleasure and pain, gain and loss, victory and defeat alike.
+11. **2.39–2.41 · Yoga’s wisdom is one-pointed** — The teaching turns from Sāṅkhya to yoga: no sincere effort is lost, and the resolute intellect holds to one aim rather than branching without end.
+12. **2.42–2.46 · Beyond the Veda’s promised rewards** — Those drawn to ritual rewards mistake them for the whole of the Veda. Rise beyond the three guṇas; to one who knows, the Vedas are like a well when water is everywhere.
 13. **2.47–2.50 · Act without clinging to the fruits** — Act without making results your motive, and do not cling to inaction. Evenness in success and failure is yoga; yoga is skill in action.
 14. **2.51–2.53 · A steady intellect attains yoga** — The wise let go of action's fruits and the bonds of birth. When the intellect crosses delusion and rests unmoved in samādhi, yoga is attained.
-15. **2.54–2.58 · Arjuna asks how the steady sage lives** — Arjuna asks how the steady sage speaks, sits and moves. Kṛṣṇa begins the answer: content in the Self, untroubled by sorrow or joy, with the senses drawn in like a tortoise's limbs.
-16. **2.59–2.61 · The taste remains until the Supreme is seen** — Objects may fall away while their taste remains; only seeing the Supreme removes that lingering relish. Until then, even the striving sage must restrain the turbulent senses.
+15. **2.54–2.58 · Arjuna asks: how does the steady sage live?** — Arjuna asks how the steady sage speaks, sits and moves. Kṛṣṇa begins the answer: content in the Self, untroubled by sorrow or joy, with the senses drawn in like a tortoise's limbs.
+16. **2.59–2.61 · The taste remains; the senses must be reined in** — Objects may fall away while their taste remains; only seeing the Supreme removes that lingering relish. Until then, even the striving sage must restrain the turbulent senses.
 17. **2.62–2.63 · How desire leads to ruin** — Dwelling on sense objects breeds attachment, desire and anger; anger clouds memory and judgment, and the person is lost.
 18. **2.64–2.68 · Self-control brings serenity** — Moving among sense objects without attraction or aversion, the self-controlled attain serenity. Without peace there is no happiness, and the senses must be mastered.
 19. **2.69–2.72 · The sage reaches the Brāhmī state** — What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter the sage without disturbing him; this is the Brāhmī state.
@@ -97,7 +97,7 @@ Combine the opening doubt with the need for action; distinguish reciprocity from
 Keep the birth question and reply together, then divine manifestation; follow action/inaction into the sage, sacrifices, the teacher, purifying knowledge and the final call to cut doubt.
 
 1. **4.1–4.5 · Ancient yoga and the memory of past births** — The ancient yoga passed through Vivasvān and the royal sages, then was lost. Arjuna asks how Kṛṣṇa could have taught it at the beginning, since Vivasvān was born earlier; Kṛṣṇa recalls their many past births.
-2. **4.6–4.10 · Why the unborn Lord takes birth** — The unborn Lord appears through his own māyā to restore dharma. Knowing his divine birth and action, and taking refuge in him, leads beyond rebirth.
+2. **4.6–4.10 · The Lord’s birth and deeds: knowing them frees** — The unborn Lord appears through his own māyā to restore dharma. Knowing his divine birth and action, and taking refuge in him, leads beyond rebirth.
 3. **4.11–4.14 · The Lord gives the fruits, yet action does not bind him** — People approach Kṛṣṇa through differing aims and worship. He establishes the fourfold order, yet remains the imperishable non-doer, untainted by action.
 4. **4.15–4.18 · Discern action within inaction** — Act as the ancient seekers did, but understand action, forbidden action and inaction. The wise discern inaction in action, and action in inaction.
 5. **4.19–4.23 · Unattached action leaves no bondage** — Free of selfish intention and attachment to results, the wise remain content and even-minded. Their action, offered as sacrifice, dissolves without bondage.
@@ -116,7 +116,7 @@ Bring the two paths into one opening; group the lotus image with non-doership, p
 3. **5.11–5.13 · Purifying work and the nine-gated city** — The yogi acts for inner purification and gives up the fruit for peace. Mentally renouncing action, the embodied one rests in the nine-gated city.
 4. **5.14–5.18 · Knowledge removes ignorance and sees equally** — Nature acts; ignorance conceals knowledge. Self-knowledge shines like the sun, and the wise see equally across differences of birth and form.
 5. **5.19–5.23 · Evenness and freedom from fleeting pleasures** — Equal vision steadies joy and disappointment. Happiness within outlasts sense pleasures; master desire and anger while still alive.
-6. **5.24–5.29 · Inner joy culminates in liberation and peace** — The inwardly joyful sage, free of desire and anger, reaches Brahman-nirvāṇa. Sense and breath discipline, and knowing Kṛṣṇa as everyone’s friend, bring peace.
+6. **5.24–5.29 · Inner joy, restrained senses, and peace in the Lord** — The inwardly joyful sage, free of desire and anger, reaches Brahman-nirvāṇa. Sense and breath discipline, and knowing Kṛṣṇa as everyone’s friend, bring peace.
 
 ## Chapter 6 — 11 turns
 
@@ -128,7 +128,7 @@ Distinguish preparation from meditative experience, and peaceful practice from e
 4. **6.16–6.19 · Moderation steadies the windless lamp** — Neither excess nor deprivation supports yoga. Balanced food, effort and sleep let the mind rest in the Self, steady as a lamp without wind.
 5. **6.20–6.23 · Stillness reveals joy beyond sorrow** — The stilled mind beholds the Self and finds joy beyond the senses. No gain is greater; even deep sorrow cannot shake it. Practise without discouragement.
 6. **6.24–6.28 · Bring the wandering mind back to peace** — Let go of selfish desires and return the mind gently, again and again, to the Self. Persistent practice quiets passion and brings the joy of Brahman.
-7. **6.29–6.32 · See the Self in everyone’s joy and pain** — Seeing the Self in all and all in Kṛṣṇa, the yogi lives in unity. Regard another’s pleasure and pain as your own: this is the highest yoga.
+7. **6.29–6.32 · See one Self in all; share their joy and pain** — Seeing the Self in all and all in Kṛṣṇa, the yogi lives in unity. Regard another’s pleasure and pain as your own: this is the highest yoga.
 8. **6.33–6.36 · The restless mind yields to practice** — Arjuna says the mind is as hard to hold as the wind. Kṛṣṇa acknowledges its restlessness, but answers with practice, dispassion and proper effort.
 9. **6.37–6.39 · Arjuna fears the fate of a fallen yogi** — What happens to the faithful seeker who fails? Arjuna fears being lost like a torn cloud and asks Kṛṣṇa to remove this doubt completely.
 10. **6.40–6.44 · No good effort is lost across births** — Kṛṣṇa assures him that good effort never ends in ruin. A favourable rebirth restores earlier insight; former practice carries the seeker onward.
@@ -138,7 +138,7 @@ Distinguish preparation from meditative experience, and peaceful practice from e
 
 Retain the already coherent opening turns. Split the final seven-verse passage at the real contrast: delusion in 24–27, freedom and knowledge at death in 28–30.
 
-1. **7.1–7.3 · Hear how to know me fully: one in a thousand** — With mind and refuge in Kṛṣṇa, hear knowledge together with realization. Few strive for perfection; rarer still is knowing him in truth.
+1. **7.1–7.3 · Hear knowledge and realization; few know me truly** — With mind and refuge in Kṛṣṇa, hear knowledge together with realization. Few strive for perfection; rarer still is knowing him in truth.
 2. **7.4–7.7 · Two natures, one thread through everything** — The lower nature has eight aspects; the higher sustains life. Both give rise to beings, and everything rests on Kṛṣṇa like pearls on one thread.
 3. **7.8–7.11 · Recognise me in the world’s living essence** — Taste, light, fragrance, life, wisdom and strength reveal Kṛṣṇa’s presence. Even desire, when not opposed to dharma, belongs to this account.
 4. **7.12–7.15 · Cross the guṇas’ delusion through refuge** — The guṇas arise from Kṛṣṇa yet conceal him from the deluded. His māyā is hard to cross; refuge in him opens the way beyond it.
@@ -154,7 +154,7 @@ Join questions to definitions; keep ongoing remembrance with the final thought. 
 1. **8.1–8.4 · Arjuna’s questions and Kṛṣṇa’s definitions** — Arjuna asks about Brahman, adhyātma, action, the elements, deities and sacrifice. Kṛṣṇa defines them before explaining remembrance at death.
 2. **8.5–8.10 · Lifelong remembrance shapes the final thought** — The final remembered state directs departure. Therefore remember Kṛṣṇa while acting; steady practice, devotion and yogic concentration prepare the last moment.
 3. **8.11–8.15 · Om and devotion lead beyond rebirth** — For the imperishable goal, restrain the body’s gates and depart uttering Om. Constant, single-minded remembrance makes Kṛṣṇa easy to reach, without return.
-4. **8.16–8.19 · Brahmā's day and night: worlds appear and dissolve** — Even Brahmā’s world is subject to return. Through his vast days and nights, beings repeatedly emerge from the unmanifest and dissolve into it.
+4. **8.16–8.19 · Brahmā’s day and night: worlds appear and dissolve** — Even Brahmā’s world is subject to return. Through his vast days and nights, beings repeatedly emerge from the unmanifest and dissolve into it.
 5. **8.20–8.22 · The imperishable abode beyond the cycles** — Beyond the dissolving unmanifest is the eternal, imperishable goal. It is Kṛṣṇa’s supreme abode, reached through undivided devotion, with no return.
 6. **8.23–8.26 · The bright path and the returning path** — Kṛṣṇa contrasts the bright northern path to Brahman with the dark southern path that returns. The teaching names the two paths and their different outcomes.
 7. **8.27–8.28 · Remain in yoga beyond ritual rewards** — Knowing the two paths prevents delusion: remain in yoga at all times. Such knowledge carries the yogi beyond the promised fruits of rites to the primal abode.
@@ -212,19 +212,19 @@ Bring the manifest/unmanifest comparison together; join deliverance with the ins
 1. **12.1–12.5 · Devotion or the unmanifest: the choice of path** — Arjuna compares devotion with the unmanifest path. Both reach Kṛṣṇa, but faith-filled personal devotion is praised; the unmanifest is harder for the embodied.
 2. **12.6–12.8 · Surrender and fix the heart on me** — Kṛṣṇa swiftly delivers those who dedicate action and meditate on him. Fix mind and intellect in him: the promise is to dwell in him.
 3. **12.9–12.12 · A ladder of practice ending in peace** — A graded path: if concentration is difficult, practise; if that is difficult, work for Kṛṣṇa. If needed, relinquish action’s fruits: renunciation brings peace.
-4. **12.13–12.16 · Compassion and self-mastery make a dear devotee** — The dear devotee hates no being, is compassionate and steady, neither disturbs the world nor is disturbed by it, free of expectation, and renounces all undertakings.
-5. **12.17–12.20 · Evenness and faithful devotion complete the path** — Equal through praise and blame, friend and foe, the devotee remains content and steady. Those who follow this immortal dharma with faith are exceedingly dear.
+4. **12.13–12.16 · The devotee dear to me: harmless and steady** — The dear devotee hates no being, is compassionate and steady, neither disturbs the world nor is disturbed by it, free of expectation, and renounces all undertakings.
+5. **12.17–12.20 · Even-minded, faithful devotees are exceedingly dear** — Equal through praise and blame, friend and foe, the devotee remains content and steady. Those who follow this immortal dharma with faith are exceedingly dear.
 
 ## Chapter 13 — 6 turns
 
 Replace fourteen fragments with six teaching turns: field, preparation for knowledge, knowable Brahman, nature/experiencer, paths to equal vision, and the untouched Self. Keep the complete Brahman portrait together.
 
 1. **13.1–13.6 · The field, its knower and its contents** — The body is the field; Kṛṣṇa is its knower in every field. The teaching names its sources, elements, senses, desires and changing experiences.
-2. **13.7–13.11 · The dispositions that make knowledge possible** — Humility, non-violence, restraint, detachment, devotion and sustained Self-knowledge prepare understanding. These dispositions are themselves declared knowledge.
+2. **13.7–13.11 · The qualities that are themselves knowledge** — Humility, non-violence, restraint, detachment, devotion and sustained Self-knowledge prepare understanding. These dispositions are themselves declared knowledge.
 3. **13.12–13.18 · Brahman: the knowable light in every heart** — Beginningless Brahman pervades all, beyond senses and divisions, sustaining every being. It is the light of lights in every heart; knowing this leads to Kṛṣṇa’s being.
 4. **13.19–13.23 · Nature, the experiencer and release from birth** — Prakṛti acts and puruṣa experiences; attachment to the guṇas brings birth. Know the supreme witness in the body and the truth of nature to pass beyond rebirth.
 5. **13.24–13.28 · Different paths, one Lord in all beings** — Meditation, knowledge, action and faithful hearing lead to vision. All beings arise from the union of the field and its knower; seeing the imperishable Lord equally in every being, one does not harm the Self and reaches the goal.
-6. **13.29–13.34 · The Self does not act and remains unstained** — Nature acts; the Self remains untouched like space and illumines the field like the sun. Seeing the one within the many and distinguishing field from knower brings freedom.
+6. **13.29–13.34 · Nature acts; the Self illumines all, discernment frees** — Nature acts; the Self remains untouched like space and illumines the field like the sun. Seeing the one within the many and distinguishing field from knower brings freedom.
 
 ## Chapter 14 — 7 turns
 
@@ -234,8 +234,8 @@ Group the binding mechanisms, prevailing signs and consequences separately, rath
 2. **14.5–14.9 · Three guṇas, three ways of binding** — Sattva binds through happiness and knowledge, rajas through craving and action, tamas through ignorance and inertia. All three bind the embodied Self.
 3. **14.10–14.13 · Recognise which guṇa is prevailing** — The guṇas overcome one another in turn. Illumination marks sattva; greed and restless activity mark rajas; darkness and confusion mark tamas.
 4. **14.14–14.18 · The guṇas shape fruit, rebirth and destiny** — A prevailing guṇa shapes the next birth and the fruit of action. Knowledge, greed and delusion lead respectively upward, to the middle, or downward.
-5. **14.19–14.21 · Seeing beyond the guṇas: Arjuna asks its marks** — Seeing the guṇas as the agents and knowing what is beyond them brings freedom from ageing and death. Arjuna asks how such a person is recognised and lives.
-6. **14.22–14.25 · The steady witness amid every opposite** — Neither resisting nor craving the guṇas, the witness stays unmoved. Equal through pleasure, pain, praise, blame, friend and foe, the person stands beyond them.
+5. **14.19–14.20 · The guṇas act; the Self is beyond them** — The guṇas alone act; the Self is beyond them. The seer who knows this passes beyond birth, death, old age and sorrow to immortality.
+6. **14.21–14.25 · Arjuna asks; the marks of one beyond the guṇas** — Arjuna asks how such a person is known, lives and crosses the guṇas. Kṛṣṇa answers: no hatred or craving, a steady witness, equal in pleasure and pain, honour and disgrace, friend and foe.
 7. **14.26–14.27 · Devotion crosses the guṇas to Brahman** — Unwavering devotion to Kṛṣṇa crosses the guṇas and makes one fit for Brahman. He is the basis of immortality, eternal dharma and absolute bliss.
 
 ## Chapter 15 — 5 turns
@@ -281,10 +281,10 @@ Gather the opening definition and retained duties; complete the five-causes disc
 1. **18.1–18.6 · Sannyāsa and tyāga: not abandonment of purifying duties** — Arjuna asks about sannyāsa and tyāga. Kṛṣṇa distinguishes desired action from its fruits: sacrifice, giving and austerity must continue, without attachment.
 2. **18.7–18.12 · Three kinds of relinquishment and their fruits** — Deluded abandonment is tāmasic, fear-driven abandonment rājasic; duty without attachment is sāttvic. True relinquishment gives up the fruit, not all bodily action.
 3. **18.13–18.17 · Five causes, not the Self alone, produce action** — Body, agent, instruments, effort and destiny accomplish action. Mistaking the Self alone for the doer is ignorance; freedom from ego removes bondage.
-4. **18.18–18.22 · How the guṇas shape knowledge** — After naming the impulse and basis of action, Kṛṣṇa classifies knowledge: seeing the one, seeing separate beings, or clinging to a fragment as the whole.
+4. **18.18–18.22 · Knowledge under the three guṇas** — After naming the impulse and basis of action, Kṛṣṇa classifies knowledge: seeing the one, seeing separate beings, or clinging to a fragment as the whole.
 5. **18.23–18.28 · Action and doer under the three guṇas** — Compare action with its doer: duty and steadiness without ego, craving and agitation, or deluded action with heedlessness and a lazy doer.
 6. **18.29–18.32 · Three intellects distinguish—or distort—duty** — The intellect may clearly distinguish action, duty, fear and freedom; recognise them imperfectly; or invert right and wrong under darkness.
-7. **18.33–18.35 · Three kinds of resolve: what do you hold?** — Resolve holds mind and senses steadily, clings to aims for their fruit, or refuses to release sleep, fear and sorrow. The guṇas shape what persists.
+7. **18.33–18.35 · Three kinds of fortitude: steady, fruit-seeking, stubborn** — Fortitude holds mind and senses steadily, clings to aims for their fruit, or refuses to release sleep, fear and sorrow. The guṇas shape what persists.
 8. **18.36–18.39 · Happiness changes from poison to nectar—or back** — Sāttvic happiness matures from difficulty into clarity; rājasic pleasure reverses into pain. Tāmasic happiness deludes through sleep, sloth and heedlessness.
 9. **18.40–18.44 · Nature gives different duties to different lives** — No being is free of the guṇas. The four varṇas’ duties express qualities born of nature: wisdom, courage, livelihood and service.
 10. **18.45–18.48 · One’s own work becomes worship and perfection** — Worship the source of beings through your own duty. Natural work, even imperfect, need not be abandoned: every undertaking has faults like fire has smoke.
@@ -294,5 +294,5 @@ Gather the opening definition and retained duties; complete the five-causes disc
 14. **18.61–18.63 · Refuge in the heart; reflect and choose** — The Lord dwells in every heart: take refuge wholly for peace. Kṛṣṇa then asks Arjuna to reflect fully on the teaching and act as he chooses.
 15. **18.64–18.66 · The final promise: surrender and do not grieve** — Out of love, Kṛṣṇa gives the supreme secret: fix your mind on him, worship and bow. Take refuge in him alone; he promises freedom from all sin.
 16. **18.67–18.71 · Who may receive, teach and hear this dialogue** — Do not give this teaching to one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Devoted teaching, study and faithful hearing are honoured; even the listener is freed.
-17. **18.72–18.73 · Arjuna’s answer: my doubt is gone** — Kṛṣṇa asks whether the teaching was heard and delusion removed. Arjuna answers that memory is restored, doubt is gone, and he will act as instructed.
+17. **18.72–18.73 · Arjuna has heard; doubt gone, he will act** — Kṛṣṇa asks whether the teaching was heard and delusion removed. Arjuna answers that memory is restored, doubt is gone, and he will act as instructed.
 18. **18.74–18.78 · Sañjaya’s remembrance and final assurance** — Sañjaya rejoices in the dialogue and vision heard through Vyāsa’s grace. His closing assurance joins Kṛṣṇa and Arjuna with prosperity, victory and steadfast wisdom.

@@ -2795,24 +2795,24 @@
       ]
     },
     {
-      "range": "14.19–14.21",
+      "range": "14.19–14.20",
       "titles": {
-        "en": "Seeing beyond the guṇas: Arjuna asks its marks",
-        "ne": "गुणभन्दा परको दृष्टि र अर्जुनको प्रश्न",
-        "hi": "गुणों से परे दृष्टि और अर्जुन का प्रश्न"
+        "en": "The guṇas act; the Self is beyond them",
+        "ne": "गुण नै कर्ता; आत्मा तिनभन्दा पर",
+        "hi": "गुण ही कर्ता; आत्मा उनसे परे"
       },
       "descs": {
-        "en": "Seeing the guṇas as the agents and knowing what is beyond them brings freedom from ageing and death. Arjuna asks how such a person is recognised and lives.",
-        "ne": "गुणलाई कर्ता र तिनभन्दा परको तत्त्वलाई जानेर जरा-मृत्युबाट मुक्ति मिल्छ। त्यस्तो व्यक्तिको लक्षण, आचरण र उपाय अर्जुनले सोध्छन्।",
-        "hi": "गुणों को कर्ता और उनसे परे तत्त्व को जानकर जरा-मृत्यु से मुक्ति मिलती है। अर्जुन ऐसे व्यक्ति के लक्षण, आचरण और उपाय पूछता है।"
+        "en": "The guṇas alone act; the Self is beyond them. The seer who knows this passes beyond birth, death, old age and sorrow to immortality.",
+        "ne": "गुण नै कर्ता हुन्, आत्मा तिनभन्दा पर। यो जान्ने द्रष्टा जन्म, मृत्यु, जरा र शोक पार गरी अमृतत्व पाउँछ।",
+        "hi": "गुण ही कर्ता हैं, आत्मा उनसे परे है। यह जानने वाला द्रष्टा जन्म, मृत्यु, जरा और शोक से पार होकर अमृतत्व पाता है।"
       },
       "parts": [
         {
           "range": "14.19–14.19",
           "titles": {
-            "en": "Beyond the guṇas",
-            "ne": "गुणभन्दा पर",
-            "hi": "गुणों से परे"
+            "en": "The guṇas do the acting",
+            "ne": "गुण नै कर्ता हुन्",
+            "hi": "गुण ही कर्ता हैं"
           },
           "descs": {
             "en": "When the seer sees no agent other than the guṇas and knows what is beyond them, he attains Kṛṣṇa’s being.",
@@ -2974,9 +2974,9 @@
         {
           "range": "14.20–14.20",
           "titles": {
-            "en": "Freed from the guṇas",
-            "ne": "गुणबाट मुक्त",
-            "hi": "गुणों से मुक्त"
+            "en": "Beyond the guṇas, freed from birth and death",
+            "ne": "गुण पार, जन्म-मृत्युबाट मुक्त",
+            "hi": "गुणों से परे, जन्म-मृत्यु से मुक्त"
           },
           "descs": {
             "en": "Rising above the three guṇas that give rise to the body, he is freed from birth, death, age and sorrow, and tastes immortality.",
@@ -3106,13 +3106,28 @@
               "anvaya_iast": "dehī dehasamudbhavān etān trīn guṇān atītya janmamṛtyujarāduḥkhaiḥ vimuktaḥ amṛtam aśnute."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "14.21–14.25",
+      "titles": {
+        "en": "Arjuna asks; the marks of one beyond the guṇas",
+        "ne": "अर्जुनको प्रश्न; गुणातीतका लक्षण",
+        "hi": "अर्जुन का प्रश्न; गुणातीत के लक्षण"
+      },
+      "descs": {
+        "en": "Arjuna asks how one who has crossed the guṇas is known, how he lives and how he crosses them. Kṛṣṇa answers with the marks: free of hatred and longing, a steady witness, equal in pleasure and pain, honour and disgrace, friend and foe.",
+        "ne": "गुण पार गरेको व्यक्ति कसरी चिनिन्छ, कसरी बाँच्छ र कसरी पार गर्छ भनी अर्जुन सोध्छन्। कृष्ण लक्षण बताउनुहुन्छ: द्वेष र चाहबाट मुक्त, स्थिर साक्षी, सुख-दुःख, मान-अपमान र मित्र-शत्रुमा समान।",
+        "hi": "गुणों से परे हुए व्यक्ति को कैसे पहचाना जाता है, वह कैसे रहता है और गुणों को कैसे पार करता है — अर्जुन पूछता है। कृष्ण लक्षण बताते हैं: द्वेष और लालसा से मुक्त, स्थिर साक्षी, सुख-दुःख, मान-अपमान और मित्र-शत्रु में समान।"
+      },
+      "parts": [
         {
           "range": "14.21–14.21",
           "titles": {
-            "en": "The marks of the transcendent",
-            "ne": "पार गर्नेका चिह्नहरू",
-            "hi": "पार करने वाले के चिह्न"
+            "en": "Arjuna asks the marks of such a person",
+            "ne": "अर्जुन त्यस्तो व्यक्तिका लक्षण सोध्छन्",
+            "hi": "अर्जुन ऐसे व्यक्ति के लक्षण पूछता है"
           },
           "descs": {
             "en": "Arjuna asks: what marks one who has crossed the guṇas, how does he act, and how does he cross?",
@@ -3305,28 +3320,13 @@
               "anvaya_iast": "arjuna uvāca — prabho! etān trīn guṇān atītaḥ kaiḥ liṅgaiḥ bhavati? kim ācāraḥ? kathaṃ ca etān trīn guṇān ativartate?"
             }
           ]
-        }
-      ]
-    },
-    {
-      "range": "14.22–14.25",
-      "titles": {
-        "en": "The steady witness amid every opposite",
-        "ne": "हरेक द्वन्द्वमा स्थिर साक्षी",
-        "hi": "हर द्वंद्व में स्थिर साक्षी"
-      },
-      "descs": {
-        "en": "Neither resisting nor craving the guṇas, the witness stays unmoved. Equal through pleasure, pain, praise, blame, friend and foe, the person stands beyond them.",
-        "ne": "गुण आउँदा द्वेष र जाँदा चाह नगरी साक्षी स्थिर रहन्छ। सुख-दुःख, निन्दा-स्तुति, मित्र-शत्रुमा समान भएर गुणभन्दा पर रहन्छ।",
-        "hi": "गुण आने पर द्वेष और जाने पर चाह किए बिना साक्षी स्थिर रहता है। सुख-दुःख, निंदा-स्तुति और मित्र-शत्रु में समान होकर गुणों से परे रहता है।"
-      },
-      "parts": [
+        },
         {
           "range": "14.22–14.22",
           "titles": {
-            "en": "Neither hates them nor longs for them",
-            "ne": "न द्वेष न चाह",
-            "hi": "न द्वेष न चाह"
+            "en": "Light, activity, delusion: neither hate nor crave",
+            "ne": "प्रकाश, प्रवृत्ति, मोह: न द्वेष, न चाह",
+            "hi": "प्रकाश, प्रवृत्ति, मोह: न द्वेष, न चाह"
           },
           "descs": {
             "en": "He neither hates light, activity and delusion when they arise nor longs for them when they cease…",

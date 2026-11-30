@@ -154,6 +154,13 @@ function learnSessionSnapshot(){
     open:typeof lrOpen === 'object' && lrOpen ? lrOpen : {},
     level:typeof LV === 'object' && LV ? LV.level : 'full',
     shown:typeof LV === 'object' && LV ? LV.shown : {}};
+  /* The sub-view is a position in a theme map. Stamp the map so a reload
+     after a revised map (same theme count, different ranges) restarts the
+     chapter's path instead of resuming a verse that now belongs elsewhere —
+     or, worse, being read as "theme finished" by lrTheme()'s k >= vs check. */
+  const ci = Number.isInteger(state.chapter) ? state.chapter : null;
+  if(ci != null && DATA && DATA[ci] && Array.isArray(DATA[ci].themes))
+    snap.map = DATA[ci].themes.map(t=>t.range);
   const quiz = App.drills.capture();
   if(quiz) snap.quiz = quiz;
   if(state.lrAt && state.lrAt.kind === 'free' && FP && FP.v)
@@ -167,6 +174,15 @@ function restoreLearnSession(snap){
   const ci = Number.isInteger(snap.chapter) ? snap.chapter : null;
   if(ci == null) return;
   const at = snap.learn.at;
+  /* A saved theme position only means something under the map it was saved
+     with. No stamp (a pre-update tab) or a different stamp: start the path
+     cleanly rather than resuming by a stale index. Held verses and theme
+     completions live in localStorage and are untouched by this. */
+  const ch = DATA && DATA[ci];
+  const map = Array.isArray(snap.learn.map) ? snap.learn.map : null;
+  if(!ch || !Array.isArray(ch.themes) || !map
+     || map.length !== ch.themes.length
+     || !map.every((r,i)=>r === ch.themes[i].range)) return showLearn(ci);
   if(at.kind === 'story'){
     lrTest = snap.learn.test ? 1 : 0;
     lrOpen = snap.learn.open && typeof snap.learn.open === 'object' ? snap.learn.open : {};

@@ -16,7 +16,7 @@
     {
       "range": "2.01–2.03",
       "titles": {
-        "en": "Kṛṣṇa rebukes Arjuna's dejection",
+        "en": "Kṛṣṇa rebukes Arjuna’s dejection",
         "ne": "कृष्णले अर्जुनलाई कमजोरी त्यागेर उठ्न भन्नुहुन्छ",
         "hi": "कृष्ण अर्जुन को दुर्बलता छोड़ने के लिए ललकारते हैं"
       },
@@ -1918,9 +1918,9 @@
     {
       "range": "2.11–2.15",
       "titles": {
-        "en": "The Self endures as the body changes",
-        "ne": "शरीर बदलिँदा पनि आत्मा रहिरहन्छ",
-        "hi": "शरीर बदलता है, आत्मा बनी रहती है"
+        "en": "The Self outlasts the body; endure the passing pairs",
+        "ne": "शरीर बदलिए पनि आत्मा रहन्छ; क्षणिक सुख-दुःख सहन गर",
+        "hi": "शरीर बदलता है, आत्मा अटल; क्षणिक सुख-दुःख सहो"
       },
       "descs": {
         "en": "The wise do not grieve for the living or dead. The embodied Self passes through life's stages, while sense-contacts bring fleeting pleasure and pain to be endured.",
@@ -6154,7 +6154,7 @@
     {
       "range": "2.35–2.38",
       "titles": {
-        "en": "Honor, victory, and equanimity",
+        "en": "Disgrace, victory, and equanimity",
         "ne": "अपयश, विजय र समभाव",
         "hi": "अपयश, विजय और समभाव"
       },
@@ -6818,7 +6818,7 @@
     {
       "range": "2.39–2.41",
       "titles": {
-        "en": "Yoga's wisdom is one-pointed",
+        "en": "Yoga’s wisdom is one-pointed",
         "ne": "योगबुद्धि एकनिष्ठ हुन्छ",
         "hi": "योग की बुद्धि एकाग्र होती है"
       },
@@ -7318,7 +7318,7 @@
     {
       "range": "2.42–2.46",
       "titles": {
-        "en": "Beyond the Veda's promised rewards",
+        "en": "Beyond the Veda’s promised rewards",
         "ne": "वेदमा बताइएका फलको लोभभन्दा माथि उठ",
         "hi": "वेदों में बताए गए कर्मफलों के लोभ से ऊपर उठो"
       },
@@ -9149,7 +9149,7 @@
     {
       "range": "2.54–2.58",
       "titles": {
-        "en": "Arjuna asks how the steady sage lives",
+        "en": "Arjuna asks: how does the steady sage live?",
         "ne": "अर्जुन सोध्छन्: स्थितप्रज्ञ कसरी बोल्छन्, बस्छन् र हिँड्छन्?",
         "hi": "अर्जुन पूछते हैं: स्थितप्रज्ञ कैसे बोलते, बैठते और चलते हैं?"
       },
@@ -9991,14 +9991,14 @@
     {
       "range": "2.59–2.61",
       "titles": {
-        "en": "The taste remains until the Supreme is seen",
-        "ne": "परमको दर्शनपछि मात्र आसक्ति हट्छ",
-        "hi": "परम के दर्शन से ही आसक्ति मिटती है"
+        "en": "The taste remains; the senses must be reined in",
+        "ne": "रस बाँकी रहन्छ; इन्द्रियलाई वशमा राख",
+        "hi": "रस बाकी रहता है; इंद्रियों को वश में रखो"
       },
       "descs": {
         "en": "Objects may fall away while their taste remains; only seeing the Supreme removes that lingering relish. Until then, even the striving sage must restrain the turbulent senses.",
-        "ne": "विषयबाट टाढा रहँदा पनि तिनको आसक्ति बाँकी रहन सक्छ; परमको दर्शनपछि मात्र त्यो हट्छ। तबसम्म इन्द्रियलाई वशमा राख्नुपर्छ।",
-        "hi": "विषयों से दूर रहने पर भी उनकी आसक्ति रह सकती है; परम के दर्शन से ही वह मिटती है। तब तक चंचल इन्द्रियों को वश में रखना चाहिए।"
+        "ne": "विषयबाट टाढा रहँदा पनि तिनको रस बाँकी रहन सक्छ; परमको दर्शनपछि मात्र त्यो हट्छ। तबसम्म इन्द्रियलाई वशमा राख्नुपर्छ।",
+        "hi": "विषयों से दूर रहने पर भी उनका रस बाकी रह सकता है; परम के दर्शन से ही वह मिटता है। तब तक चंचल इन्द्रियों को वश में रखना चाहिए।"
       },
       "parts": [
         {
