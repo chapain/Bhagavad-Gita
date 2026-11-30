@@ -26,12 +26,14 @@
      one action. The card IS the action (the button's ::after stretches over
      it): one control, never a card inside a button. The house card: paper,
      1px hairline, the 2px saffron leading edge, no glow, no lift — the door
-     warms (teal-soft) on hover exactly as every .card does. Every hover here
+     warms (teal-soft) on hover exactly as every .card does — and it keeps the
+     .card's own 16px radius (the browser suite measures it; Learn's cards are
+     the compact 12px grammar). Every hover here
      is mouse-only (@media hover:hover); its touch cancel and :active answer
      live in the ONE house touch block in 50-reader-shell.css. */
   .stage-portrait{ position:relative; overflow:hidden; cursor:pointer; display:flex; flex-direction:column;
                    padding:clamp(18px,2.6vw,26px) clamp(18px,3vw,30px) clamp(16px,2.4vw,22px);
-                   border:1px solid var(--line); border-left:2px solid var(--saffron); border-radius:12px;
+                   border:1px solid var(--line); border-left:2px solid var(--saffron);
                    min-height:clamp(240px,38vh,340px); background:var(--paper);
                    box-shadow:0 1px 2px rgba(var(--shadow),.05);
                    transition:border-color .15s, background .15s, box-shadow .15s; }
