@@ -60,10 +60,9 @@ function stageRailJump(ev){
 }
 /* "Verses in this theme": the theme's parts as a quiet table of contents — number and
    title only (the paraphrase is what made the old verse cards heavy), one
-   line each, and a tap opens the sheet AT that verse, so the list is also a
-   jump. Open from 768px (there is room, and the list is content there),
-   closed under it, like "All themes". The open flag is decided here, not in CSS: a closed
-   <details> hides its content natively and no stylesheet can undo that. */
+   line each, and a click opens the sheet AT that verse, so the list is also a
+   jump. Always visible on both mobile and desktop, with the verse-opening hint
+   beneath it; only "All themes" remains a collapsed disclosure. */
 function stagePartsHtml(ch, ti){
   const t = ch.themes[ti], ci = DATA.indexOf(ch);
   let si = 0;
@@ -72,11 +71,9 @@ function stagePartsHtml(ch, ti){
     return `<li><button type="button" class="stage-part" onclick="App.reader.open(${ci},${ti},${at},'theme',null,this)">` +
       `<span class="part-n">${esc(numL(fmtNL(s.n)))}</span><span class="part-t">${esc(T(p.titles))}</span><span class="part-arrow" aria-hidden="true">→</span></button></li>`;
   }).join('');
-  const wide = typeof window !== 'undefined' && window.innerWidth >= 768;
-  return `<details class="stage-parts" id="stageParts"${wide ? ' open' : ''}>` +
-    `<summary><span>${esc(L('stage_in_theme'))}</span><span class="stage-chev" aria-hidden="true">▾</span></summary>` +
-    `<h4 class="stage-parts-heading">${esc(L('stage_in_theme'))}</h4>` +
-    `<ol class="part-list">${rows}</ol><p class="stage-parts-hint">${esc(L('stage_verse_hint'))}</p></details>`;
+  return `<section class="stage-parts" id="stageParts" aria-labelledby="stagePartsHeading">` +
+    `<h4 class="stage-parts-heading" id="stagePartsHeading">${esc(L('stage_in_theme'))}</h4>` +
+    `<ol class="part-list">${rows}</ol><p class="stage-parts-hint">${esc(L('stage_verse_hint'))}</p></section>`;
 }
 function stagePortraitHtml(ch, ti, dir){
   const t = ch.themes[ti], n = vCount(t);
@@ -150,11 +147,4 @@ function themeStep(d){
   const at = state.theme || 0, n = DATA[state.chapter].themes.length;
   if(d < 0 && at === 0) return;
   showThemeStage(state.chapter, d > 0 && at === n - 1 ? 0 : at + d);
-}
-/* Keep the native disclosure in step when the viewport crosses the breakpoint. */
-if(typeof window !== 'undefined' && window.matchMedia){
-  window.matchMedia('(min-width:768px)').addEventListener('change', ev => {
-    const parts = document.getElementById('stageParts');
-    if(parts) parts.open = ev.matches;
-  });
 }

@@ -419,7 +419,6 @@
     .stage-toc-btn:hover{ background:transparent; border-color:transparent; }
     .stage-toc-btn.on:hover{ background:var(--saffron-soft); border-color:var(--saffron-soft); }
     .w-due:hover{ background:var(--paper); border-color:var(--line); border-left-color:var(--teal); color:var(--ink-soft); } .w-due:active, .w-due.is-press{ background:var(--teal-soft); border-color:var(--saffron); }
-    .stage-parts summary:hover{ color:var(--teal); } .stage-parts summary:active, .stage-parts summary.is-press{ color:var(--saffron-text); }
     .stage-part:hover{ background:transparent; color:var(--ink); outline:none; }
     .stage-part:hover .part-arrow{ opacity:0; transform:translateX(-4px); }
     .stage-part:active, .stage-part.is-press{ background:var(--teal-soft); outline:1px solid var(--saffron); outline-offset:-1px; }
