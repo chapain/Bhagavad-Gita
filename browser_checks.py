@@ -197,8 +197,6 @@ def run(pw, url, offline_capable=False):
         page.wait_for_timeout(250)
 
     def open_first_stage_verse(page):
-        if not page.locator('#stageParts').evaluate('e => e.open'):
-            page.locator('#stageParts > summary').click()
         page.locator('.stage-part').first.click()
 
     group("rendering")
@@ -858,34 +856,29 @@ def run(pw, url, offline_capable=False):
     ok(pg.eval_on_selector(".stage-title", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].titles.en")
        and pg.eval_on_selector(".stage-desc", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].descs.en"),
        "the portrait carries this theme's title and description")
-    ok(pg.locator(".stage-cta").count() == 0 and "Verses in this theme" in pg.locator("#stageParts > summary").inner_text(),
-       "the portrait offers a verse-list disclosure, not a stretched action")
-    ok(not pg.locator('#stageParts').evaluate('e => e.open') and not pg.locator('.stage-parts-heading').is_visible()
-       and not pg.locator('.stage-parts-hint').is_visible()
-       and pg.locator('#stageParts summary').evaluate("e=>getComputedStyle(e).color") == colour('--teal')
-       and pg.locator('#stageParts summary .stage-chev').evaluate("e=>getComputedStyle(e).color") == colour('--teal')
+    ok(pg.locator(".stage-cta").count() == 0 and pg.locator("#stageParts summary").count() == 0
+       and pg.locator(".stage-parts-heading").is_visible()
+       and "Verses in this theme" in pg.locator(".stage-parts-heading").inner_text(),
+       "the portrait shows an always-open verse list heading, not a collapse toggle or stretched action")
+    ok(pg.locator('.stage-parts-hint').is_visible()
+       and pg.locator('.stage-parts-hint').inner_text() == 'Click a verse title for the Sanskrit verse'
+       and pg.locator('.stage-parts-heading').evaluate("e=>getComputedStyle(e).color") == colour('--teal')
        and pg.locator('.stage-contents summary').evaluate("e=>getComputedStyle(e).color") == colour('--saffron-text')
-       and pg.locator('.stage-contents summary .stage-chev').evaluate("e=>getComputedStyle(e).color") == colour('--saffron-text'),
-       "phone: verse list starts collapsed with teal label, saffron chapter contents and matching chevrons")
-    geometry = pg.evaluate("""() => {
-      const s = document.querySelector('#stageParts summary'), p = document.querySelector('#stageParts');
-      const label = s.querySelector('span'), chev = s.querySelector('.stage-chev'), a = getComputedStyle(chev);
-      return {height:s.getBoundingClientRect().height, width:s.getBoundingClientRect().width,
-              parent:p.getBoundingClientRect().width, gap:chev.getBoundingClientRect().left-label.getBoundingClientRect().right,
-              size:parseFloat(a.fontSize), weight:parseInt(a.fontWeight)};
-    }""")
-    ok(geometry['height'] >= 44 and abs(geometry['width'] - geometry['parent']) < 1 and 0 <= geometry['gap'] <= 12 and geometry['size'] >= 20 and geometry['weight'] >= 700,
-       f"phone: full-width 44px disclosure with a prominent chevron beside the label ({geometry})")
+       and pg.locator('.stage-contents summary .stage-chev').evaluate("e=>getComputedStyle(e).color") == colour('--saffron-text')
+       and not pg.locator('#stageToc').evaluate('e => e.open'),
+       "phone: verse list and hint are always visible with teal heading; All themes stays a collapsed saffron disclosure")
     pg.set_viewport_size({"width": 1280, "height": 900})
-    pg.wait_for_function("document.querySelector('#stageParts').open && matchMedia('(min-width:768px)').matches")
-    ok(pg.locator('#stageParts').evaluate('e => e.open') and pg.locator('.stage-parts-heading').is_visible()
-       and pg.locator('.stage-parts-hint').is_visible() and not pg.locator('#stageParts summary').is_visible(),
-       "resizing to desktop opens the list and replaces the toggle with heading and hint")
+    pg.wait_for_function("matchMedia('(min-width:768px)').matches")
+    ok(pg.locator('.stage-parts-heading').is_visible()
+       and pg.locator('.stage-parts-hint').is_visible()
+       and pg.locator('#stageParts summary').count() == 0,
+       "desktop: verse list heading and hint remain visible with no collapse toggle")
     pg.set_viewport_size({"width": 390, "height": 844})
-    pg.wait_for_function("!document.querySelector('#stageParts').open && !matchMedia('(min-width:768px)').matches")
-    ok(not pg.locator('#stageParts').evaluate('e => e.open') and pg.locator('#stageParts summary').is_visible(),
-       "resizing back to phone restores the collapsed toggle")
-    pg.locator('#stageParts summary').click()
+    pg.wait_for_function("!matchMedia('(min-width:768px)').matches")
+    ok(pg.locator('.stage-parts-heading').is_visible()
+       and pg.locator('.stage-parts-hint').is_visible()
+       and pg.locator('#stageParts summary').count() == 0,
+       "resizing back to phone keeps the verse list heading and hint visible")
     row = pg.locator('.stage-part').first
     row.scroll_into_view_if_needed()
     box = row.bounding_box()
@@ -2313,9 +2306,9 @@ def run(pw, url, offline_capable=False):
             q.wait_for_timeout(350)
             q.evaluate("showChapter(1)")
             q.wait_for_selector(".way-crumb .wc-link")
-            ok(q.locator('#stageParts').evaluate('e => e.open') and q.locator('.stage-parts-heading').inner_text() == 'Verses in this theme'
-               and q.locator('.stage-parts-hint').inner_text() == 'Tap a verse above to read it'
-               and not q.locator('#stageParts summary').is_visible(), "Desktop: non-interactive heading, open rows and hint")
+            ok(q.locator('#stageParts summary').count() == 0 and q.locator('.stage-parts-heading').inner_text() == 'Verses in this theme'
+               and q.locator('.stage-parts-hint').inner_text() == 'Click a verse title for the Sanskrit verse',
+               "Desktop: non-interactive heading, open rows and hint")
             q.locator('.stage-part').nth(1).hover()
             q.wait_for_timeout(250)
             hover = q.locator('.stage-part').nth(1).evaluate("""e => {

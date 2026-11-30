@@ -148,7 +148,9 @@ for (const [ci, ch] of DATA.entries()) {
       assert.equal(opened[0].verse, part.sutras[0].n);
       offset += part.sutras.length;
     }
-    assert(!h.includes('stage-cta') && h.includes('stage-parts-heading') && h.includes('stage-parts-hint'));
+    assert(!h.includes('stage-cta') && !h.includes('<details class="stage-parts"')
+      && h.includes('<section class="stage-parts" id="stageParts"')
+      && h.includes('stage-parts-heading') && h.includes('stage-parts-hint'));
     const count = t.parts.reduce((sum, part) => sum + part.sutras.length, 0);
     Object.assign(rc.state, {chapter:ci, theme:ti, mode:'theme', idx:0, pStart:0, pEnd:count - 1});
     fills = 0; rc.navSutra(-1);

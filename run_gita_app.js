@@ -1202,8 +1202,9 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'a step slides in from the side it came from, and the reduced-motion rule stills it');
   ok(/@media \(max-width:640px\)\{\s*\.stage\{ gap:12px; \}/.test(html)
      && html.includes('.stage-portrait{ padding:16px 16px 14px; min-height:0; }')
-     && /\.stage-parts summary\{[^}]*display:flex;[^}]*min-height:44px/.test(html),
-     'on phones the stage tightens and the disclosure spans the card with a 44px target');
+     && !html.includes('.stage-parts summary{')
+     && !html.includes('.stage-parts-heading, .stage-parts-hint{ display:none; }'),
+     'on phones the stage tightens and the verse list and hint stay always visible without a disclosure');
   ok(/\.stage-toc-btn\{[^}]*min-height:40px/.test(html) && /\.stage-btn\{[^}]*min-height:44px/.test(html),
      'stage controls meet the touch-target minimum');
   ok(html.includes("esc(L('stage_all_themes').replace('{n}', numL(ch.themes.length)))")
