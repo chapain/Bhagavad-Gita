@@ -42,7 +42,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # (+24) — plus axe sweeps. The desktop light+dark passes add 10 scans across
 # welcome/chapter/search/reader/favorites: 346 + 10 scans + 1 desktop error-sink
 # assertion → 357 (file:// 337 + 11 → 348).
-EXPECTED_CHECKS = {"http": 362, "file": 353}
+EXPECTED_CHECKS = {"http": 395, "file": 386}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -196,6 +196,11 @@ def run(pw, url, offline_capable=False):
         }""")
         page.wait_for_timeout(250)
 
+    def open_first_stage_verse(page):
+        if not page.locator('#stageParts').evaluate('e => e.open'):
+            page.locator('#stageParts > summary').click()
+        page.locator('.stage-part').first.click()
+
     group("rendering")
     ok(pg.title() == "Bhagavad Gita — English, Nepali, Hindi · 700 Verses", "title")
     ok("Welcome" in pg.inner_text("#view"), "welcome renders (JS runs)")
@@ -285,16 +290,20 @@ def run(pw, url, offline_capable=False):
         return {ti: ti, si: si};
     }""")
     pg.wait_for_timeout(500)
-    # The theme is a circle inside the sheet too (owner 2026-11-30): Next on
-    # the theme's last verse is its first verse, Previous on the first its last.
+    # Next wraps from the last verse, but Previous must stop at the first.
+    ok(pg.locator('.m-nav button').last.inner_text() == pg.evaluate("'Next: Verse ' + fmtNL(DATA[0].themes[state.theme].parts[0].sutras[0].n) + ' →'")
+       and pg.locator('.m-nav button').first.is_enabled(), "last verse names the forward wrap and permits Previous")
     pg.evaluate("navSutra(1)")
     pg.wait_for_timeout(500)
     ok(pg.evaluate("state.theme") == last["ti"] and pg.evaluate("state.idx") == 0,
        "Next on the theme's last verse wraps to the theme's first verse")
+    ok(pg.locator('.m-nav button').first.is_disabled(), "first verse disables Previous")
     pg.evaluate("navSutra(-1)")
     pg.wait_for_timeout(500)
-    ok(pg.evaluate("state.idx") == last["si"] - 1 and pg.evaluate("state.theme") == last["ti"],
-       "Previous on the theme's first verse wraps to its last")
+    ok(pg.evaluate("state.idx") == 0 and pg.evaluate("state.theme") == last["ti"],
+       "Previous on the theme's first verse stays there")
+    pg.keyboard.press('ArrowLeft')
+    ok(pg.evaluate('state.idx') == 0, "Left arrow cannot wrap backward from the first verse")
     pg.evaluate("closeModal()")
     pg.wait_for_timeout(900)
     ok(pg.evaluate("state.view") == "chapter" and pg.evaluate("state.theme") == last["ti"]
@@ -849,14 +858,56 @@ def run(pw, url, offline_capable=False):
     ok(pg.eval_on_selector(".stage-title", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].titles.en")
        and pg.eval_on_selector(".stage-desc", "e=>e.textContent") == pg.evaluate("DATA[1].themes[0].descs.en"),
        "the portrait carries this theme's title and description")
-    cta = pg.locator(".stage-cta")
-    ok(cta.count() == 1 and "Read the verses" in cta.inner_text(),
-       "the portrait offers one action: read the verses")
-    pg.locator(".stage-cta").click()
+    ok(pg.locator(".stage-cta").count() == 0 and "Verses in this theme" in pg.locator("#stageParts > summary").inner_text(),
+       "the portrait offers a verse-list disclosure, not a stretched action")
+    ok(not pg.locator('#stageParts').evaluate('e => e.open') and not pg.locator('.stage-parts-heading').is_visible()
+       and not pg.locator('.stage-parts-hint').is_visible()
+       and pg.locator('#stageParts summary').evaluate("e=>getComputedStyle(e).color") == colour('--teal')
+       and pg.locator('#stageParts summary .stage-chev').evaluate("e=>getComputedStyle(e).color") == colour('--teal')
+       and pg.locator('.stage-contents summary').evaluate("e=>getComputedStyle(e).color") == colour('--saffron-text')
+       and pg.locator('.stage-contents summary .stage-chev').evaluate("e=>getComputedStyle(e).color") == colour('--saffron-text'),
+       "phone: verse list starts collapsed with teal label, saffron chapter contents and matching chevrons")
+    geometry = pg.evaluate("""() => {
+      const s = document.querySelector('#stageParts summary'), p = document.querySelector('#stageParts');
+      const label = s.querySelector('span'), chev = s.querySelector('.stage-chev'), a = getComputedStyle(chev);
+      return {height:s.getBoundingClientRect().height, width:s.getBoundingClientRect().width,
+              parent:p.getBoundingClientRect().width, gap:chev.getBoundingClientRect().left-label.getBoundingClientRect().right,
+              size:parseFloat(a.fontSize), weight:parseInt(a.fontWeight)};
+    }""")
+    ok(geometry['height'] >= 44 and abs(geometry['width'] - geometry['parent']) < 1 and 0 <= geometry['gap'] <= 12 and geometry['size'] >= 20 and geometry['weight'] >= 700,
+       f"phone: full-width 44px disclosure with a prominent chevron beside the label ({geometry})")
+    pg.set_viewport_size({"width": 1280, "height": 900})
+    pg.wait_for_function("document.querySelector('#stageParts').open && matchMedia('(min-width:768px)').matches")
+    ok(pg.locator('#stageParts').evaluate('e => e.open') and pg.locator('.stage-parts-heading').is_visible()
+       and pg.locator('.stage-parts-hint').is_visible() and not pg.locator('#stageParts summary').is_visible(),
+       "resizing to desktop opens the list and replaces the toggle with heading and hint")
+    pg.set_viewport_size({"width": 390, "height": 844})
+    pg.wait_for_function("!document.querySelector('#stageParts').open && !matchMedia('(min-width:768px)').matches")
+    ok(not pg.locator('#stageParts').evaluate('e => e.open') and pg.locator('#stageParts summary').is_visible(),
+       "resizing back to phone restores the collapsed toggle")
+    pg.locator('#stageParts summary').click()
+    row = pg.locator('.stage-part').first
+    row.scroll_into_view_if_needed()
+    box = row.bounding_box()
+    touch = pg.context.new_cdp_session(pg)
+    touch.send('Input.dispatchTouchEvent', {'type':'touchStart', 'touchPoints':[{'x':box['x']+box['width']/2, 'y':box['y']+box['height']/2}]})
+    pg.wait_for_timeout(250)
+    pressed = row.evaluate("""e => { const s=getComputedStyle(e), p=e.closest('.stage-portrait'), ps=getComputedStyle(p);
+      return {row:e.classList.contains('is-press'), bg:s.backgroundColor, outline:s.outlineColor,
+              portrait:ps.backgroundColor, transform:ps.transform}; }""")
+    ok(pressed['row'] and pressed['bg'] == colour('--teal-soft') and pressed['outline'] == colour('--saffron')
+       and pressed['portrait'] == colour('--paper') and pressed['transform'] == 'none',
+       f"phone: pressing a verse highlights the row, not its portrait ({pressed})")
+    touch.send('Input.dispatchTouchEvent', {'type':'touchCancel', 'touchPoints':[]}); pg.wait_for_timeout(250)
+    ok(not row.evaluate("e => e.classList.contains('is-press')")
+       and row.evaluate("e => getComputedStyle(e.querySelector('.part-arrow')).opacity") == '0',
+       "phone: released verse has no sticky press or hover arrow")
+    touch.detach()
+    open_first_stage_verse(pg)
     pg.wait_for_timeout(600)
     ok(pg.eval_on_selector("#modalBg", "e=>e.classList.contains('open')")
        and pg.evaluate("document.querySelector('#modal .m-num-chit').textContent.trim().endsWith('2.1')"),
-       "tapping the portrait opens the sheet at the theme's first verse")
+       "tapping the first verse row opens the sheet at the theme's first verse")
     pg.evaluate("closeModal()")
     pg.wait_for_timeout(500)
 
@@ -914,11 +965,11 @@ def run(pw, url, offline_capable=False):
     }""")
     pg.evaluate("setLang('en')")
     pg.wait_for_timeout(400)
-    # The portrait opens the sheet directly (no intermediate verse grid).
-    pg.locator(".stage-cta").click()
+    # The first verse row opens the sheet directly (no intermediate verse grid).
+    open_first_stage_verse(pg)
     pg.wait_for_timeout(600)
     ok(pg.eval_on_selector("#modalBg", "e=>e.classList.contains('open')"),
-       "tapping the portrait opens the modal sheet directly")
+       "tapping the first verse row opens the modal sheet directly")
     # The m-part line (theme / part subheading) suppresses descriptions that
     # duplicate the literal — same profile as the old verses view.
     heads = pg.evaluate("""() => {
@@ -993,7 +1044,7 @@ def run(pw, url, offline_capable=False):
        f"the bundled Devanagari font loads ({fonts['list']})")
 
     # The theme stage: chapter 2's 19 themes one at a time, reached by Next,
-    # the circle closing after the last. The portrait opens its first verse.
+    # the circle closing after the last. The first verse row opens its verse.
     pg.evaluate("showChapter(1, 0)")
     pg.wait_for_timeout(600)
     n_themes = pg.locator(".stage-rail .stage-tick").count()
@@ -1009,10 +1060,19 @@ def run(pw, url, offline_capable=False):
     }""")
     ok(len(set(visited)) == 19 and pg.evaluate("state.theme") == 0,
        f"nineteen Next steps visit all 19 themes and land back on the first ({pg.evaluate('state.theme')})")
-    pg.locator(".stage-cta").click()
+    ok(pg.locator('#stagePrev').is_disabled(), "first theme disables Previous")
+    pg.keyboard.press('ArrowLeft')
+    ok(pg.evaluate('state.theme') == 0, "Left arrow cannot wrap backward from the first theme")
+    pg.evaluate('App.views.theme(1,18)')
+    ok(pg.locator('#stageNext').inner_text() == 'First theme →' and pg.locator('#stagePrev').is_enabled(),
+       "last theme names the forward wrap and permits Previous")
+    pg.locator('#stageNext').click(); pg.wait_for_timeout(300)
+    ok(pg.evaluate('state.theme') == 0 and pg.locator('#stagePrev').is_disabled(),
+       "First theme button wraps forward and disables Previous")
+    open_first_stage_verse(pg)
     pg.wait_for_timeout(600)
     ok(pg.eval_on_selector("#modalBg", "e=>e.classList.contains('open')"),
-       "tapping the portrait opens the theme's first verse")
+       "tapping the first verse row opens the theme's first verse")
 
     group("pāda-meaning discovery")
     # Exercise the exact screenshot case: Nepali verse 1.1, with the verse card
@@ -2025,7 +2085,7 @@ def run(pw, url, offline_capable=False):
         empty_copy = fp.evaluate("document.querySelector('#view').innerText.includes(L('no_favorites'))")
         fp.evaluate("showChapter(0,0)")
         fp.wait_for_selector(".stage-portrait")
-        fp.locator(".stage-cta").click()
+        open_first_stage_verse(fp)
         fp.wait_for_function("document.querySelector('#modalBg').classList.contains('open')", timeout=5000)
         opens_verse = fp.evaluate("state.view === 'chapter' && FAV.includes('1.01')"
                                   " === false && !!document.querySelector('#modalBg.open')")
@@ -2241,7 +2301,7 @@ def run(pw, url, offline_capable=False):
         q.wait_for_timeout(1200)
         q.evaluate("showChapter(0)")
         q.wait_for_timeout(300)
-        q.locator(".stage-cta").click()
+        open_first_stage_verse(q)
         q.wait_for_timeout(500)
         expand_verse(q)
         ok(q.eval_on_selector(".pada-row", "e=>getComputedStyle(e).flexDirection") == expect,
@@ -2253,6 +2313,24 @@ def run(pw, url, offline_capable=False):
             q.wait_for_timeout(350)
             q.evaluate("showChapter(1)")
             q.wait_for_selector(".way-crumb .wc-link")
+            ok(q.locator('#stageParts').evaluate('e => e.open') and q.locator('.stage-parts-heading').inner_text() == 'Verses in this theme'
+               and q.locator('.stage-parts-hint').inner_text() == 'Tap a verse above to read it'
+               and not q.locator('#stageParts summary').is_visible(), "Desktop: non-interactive heading, open rows and hint")
+            q.locator('.stage-part').nth(1).hover()
+            q.wait_for_timeout(250)
+            hover = q.locator('.stage-part').nth(1).evaluate("""e => {
+              const s = getComputedStyle(e), a = getComputedStyle(e.querySelector('.part-arrow'));
+              return {background:s.backgroundColor, outline:s.outlineColor, width:s.outlineWidth, radius:s.borderTopLeftRadius, arrow:a.opacity};
+            }""")
+            ok(hover['background'] == colour('--teal-soft', q) and hover['outline'] == colour('--saffron', q)
+               and hover['width'] == '1px' and hover['radius'] == '10px' and hover['arrow'] == '1', f"Desktop: hovered verse has fill, outline and arrow ({hover})")
+            q.locator('.stage-part').nth(1).click()
+            q.wait_for_timeout(500)
+            ok(q.evaluate("document.querySelector('#modal .m-num-chit').textContent.trim().endsWith('2.2')"),
+               "Desktop: second verse row opens the second verse")
+            q.evaluate('closeModal()'); q.wait_for_timeout(500)
+            ok(q.locator('.stage-part').nth(1).evaluate('e => document.activeElement === e'),
+               "Desktop: closing the sheet returns focus to its verse row")
             q.locator(".way-crumb .wc-link").first.hover()
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".way-crumb .wc-link", "e=>getComputedStyle(e).backgroundColor")
@@ -2261,6 +2339,40 @@ def run(pw, url, offline_capable=False):
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".mode-seg .ms-btn:not(.on)", "e=>getComputedStyle(e).color")
                == colour("--teal", q), "Desktop: a mouse hover teal-colours an inactive tab")
+            # Interactive surfaces share the same calm house affordance. The
+            # non-interactive portrait itself must not pretend to be a button.
+            for dark in (False, True):
+                q.evaluate(f"setTheme({str(dark).lower()}, false)")
+                for view_js, selector, kind in [
+                    ("showWelcome()", ".welcome .w-day", "card"),
+                    ("showSections()", ".card.sect", "card"),
+                    ("showChapters(1)", ".grid.chapters .card", "card"),
+                    ("showChapter(1,0)", ".stage-part", "row"),
+                    ("showPlay()", ".pl-mode", "card"),
+                    ("showLearn(1)", ".lr-chip", "card"),
+                    ("showLearn(1)", ".lr-cta", "button"),
+                ]:
+                    q.mouse.move(0, 0)
+                    q.evaluate(view_js); q.wait_for_selector(selector, timeout=15000)
+                    # The welcome card can still be in its entrance animation;
+                    # test the hover transform only after the resting pose settles.
+                    q.wait_for_function("selector => getComputedStyle(document.querySelector(selector)).transform === 'none'", arg=selector, timeout=15000)
+                    item = q.locator(selector).first
+                    if kind == 'row':
+                        q.mouse.move(0, 0); q.wait_for_timeout(250)
+                        idle = q.locator('.stage-portrait').evaluate("e => {const s=getComputedStyle(e); return {left:s.borderLeftColor, top:s.borderTopColor, width:s.borderLeftWidth, bg:s.backgroundColor};}")
+                    item.hover(); q.wait_for_timeout(250)
+                    style = item.evaluate("e => { const s = getComputedStyle(e); return {bg:s.backgroundColor, border:s.borderTopColor, outline:s.outlineColor, transform:s.transform}; }")
+                    if kind == "button":
+                        consistent = style['bg'] == colour('--teal', q) and style['border'] == colour('--teal', q)
+                    else:
+                        edge = style['outline'] if kind == 'row' else style['border']
+                        consistent = style['bg'] == colour('--teal-soft', q) and edge == colour('--saffron', q) and style['transform'] == 'none'
+                    ok(consistent, f"{'dark' if dark else 'light'} {selector}: house hover ({style})")
+                    if kind == 'row':
+                        portrait = q.locator('.stage-portrait').evaluate("e => {const s=getComputedStyle(e);return {bg:s.backgroundColor, cursor:s.cursor};}")
+                        ok(portrait['bg'] == colour('--teal-soft', q) and portrait['cursor'] == 'default' and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--paper', q),
+                           f"{'dark' if dark else 'light'} portrait has a neutral house border at rest and shares the hover while its verse row responds")
         assert_clean(q, responsive_errors,
                      f"{name}: layout flows complete without JS/network errors")
         c.close()

@@ -90,10 +90,10 @@ restore 700 share pages or promise `file://` operation.
 
 - The chapter view is the theme stage (`42-theme-stage.js` / `45-theme-stage.css`,
   owner 2026-11-30): ONE theme at a time as a portrait — numeral, range, title,
-  description, one action — under a `role="slider"` rail of ticks, with
-  Previous/Next, ←/→ and swipe. The chapter's themes form a circle (both
-  directions wrap); "Theme n of m" is always visible. The portrait opens the
-  verse sheet at the theme's first verse, and the sheet loops inside the theme.
+  description, verse contents — under a `role="slider"` rail of ticks, with
+  Previous/Next, ←/→ and swipe. Next wraps forward from the last theme to the
+  first; Previous stops at the first. "Theme n of m" is always visible. A verse
+  row opens the sheet at that verse, with the same forward-only wrap.
   "All themes" stays as a collapsed list; the colophon prints under the last
   theme only; the chapter remembers the last theme read. Do not restore the
   all-themes outline, the verse-card grid, cross-theme Next in the sheet, or the

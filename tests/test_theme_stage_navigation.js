@@ -62,8 +62,34 @@ const ctx = vm.createContext({
 });
 vm.runInContext(code, ctx);
 
+// Run the built reader's real navigation with the DOM side-effects stubbed.
+const navStart = html.indexOf('function navSutra(d){');
+const navEnd = html.indexOf('/* ---------- D2:', navStart);
+assert(navStart >= 0 && navEnd > navStart, 'built reader navigation exists');
+let fills = 0;
+const rc = vm.createContext({
+  state: {},
+  App: {library: {indexOf: () => 0}, session: {update: patch => Object.assign(rc.state, patch)}},
+  fillModal: () => { fills++; }, updateModalAddress() {}, saveSessionSnapshot() {}, $: () => null,
+});
+vm.runInContext(html.slice(navStart, navEnd), rc);
+// Test the shipped label helper with the shipped strings and numeral formatters.
+const uiMatch = html.match(/^const UI = (.*);$/m);
+assert(uiMatch, 'built UI strings exist');
+rc.UI = JSON.parse(uiMatch[1]);
+rc.L = key => rc.UI[rc.state.lang][key];
+rc.App.library.entryAt = ctx.sutraAt;
+for (const name of ['fmtN', 'devaDigits', 'numL', 'fmtNL', 'fmt', 'themeNextLabel']) {
+  const begin = html.indexOf(`function ${name}(`);
+  const finish = html.indexOf('\n', begin);
+  // themeNextLabel spans multiple lines; its next function marks the end.
+  const end = name === 'themeNextLabel' ? html.indexOf('function fillModal(){', begin) : finish;
+  assert(begin >= 0 && end > begin, `${name} is in the built document`);
+  vm.runInContext(html.slice(begin, end), rc);
+}
+
 const strip = s => String(s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-const ctaOf = h => /class="stage-cta" onclick="stageRead\((\d+),(\d+)\)"/.exec(h);
+const rowOf = h => /class="stage-part" onclick="App.reader.open\((\d+),(\d+),(\d+),'theme',null,this\)"/.exec(h);
 const ticks = h => (h.match(/class="stage-tick/g) || []).length;
 const tocButtons = h => (h.match(/class="stage-toc-btn/g) || []).length;
 const deva = n => String(n).replace(/\d/g, d => '०१२३४५६७८९'[d]);
@@ -81,8 +107,8 @@ for (const [ci, ch] of DATA.entries()) {
   assert.equal(ticks(h), n, `chapter ${ch.num}: one rail tick per theme`);
   assert.equal(tocButtons(h), n, `chapter ${ch.num}: the contents list names every theme`);
   assert(h.includes(`Theme 1 of ${n}`), `chapter ${ch.num}: the counter says where the reader is (1 of ${n})`);
-  let cta = ctaOf(h);
-  assert(cta && Number(cta[1]) === ci && Number(cta[2]) === 0,
+  let row = rowOf(h);
+  assert(row && Number(row[1]) === ci && Number(row[2]) === 0,
     `chapter ${ch.num}: a fresh chapter opens on its first theme`);
   assert(!h.includes('class="colophon'), `chapter ${ch.num}: the colophon waits for the last theme`);
 
@@ -90,8 +116,8 @@ for (const [ci, ch] of DATA.entries()) {
     ctx.showChapter(ci, ti);
     h = view.innerHTML;
     const t = ch.themes[ti];
-    cta = ctaOf(h);
-    assert(cta && Number(cta[2]) === ti, `chapter ${ch.num} theme ${ti + 1}: the portrait is this theme`);
+    row = rowOf(h);
+    assert(row && Number(row[2]) === ti, `chapter ${ch.num} theme ${ti + 1}: the portrait is this theme`);
     assert(h.includes(`<h3 class="stage-title" id="stageTitle">${ctx.esc(t.titles.en)}</h3>`),
       `chapter ${ch.num} theme ${ti + 1}: the portrait carries the theme's title`);
     assert(h.includes(`>${ctx.fmtRangeL(t.range)} · ${t.parts.reduce((a, p) => a + p.sutras.length, 0)} verses</span>`),
@@ -105,31 +131,65 @@ for (const [ci, ch] of DATA.entries()) {
       `chapter ${ch.num} theme ${ti + 1}: the colophon closes the chapter — last theme only`);
     if(ti === n - 1) assert(h.indexOf('class="colophon') > h.indexOf('</details>'),
       `chapter ${ch.num}: the colophon is the last block of the stage, after the contents list`);
-    assert(h.includes(`onclick="App.views.themeStep(-1)"`) && h.includes(`onclick="App.views.themeStep(1)"`),
-      `chapter ${ch.num} theme ${ti + 1}: Previous and Next are always offered (the circle has no ends)`);
+    assert(h.includes(`onclick="App.views.themeStep(-1)"${ti === 0 ? ' disabled' : ''}>`)
+      && h.includes(`onclick="App.views.themeStep(1)">${ti === n - 1 ? 'first_theme' : 'next_theme'}</button>`),
+      `chapter ${ch.num} theme ${ti + 1}: Previous stops at first, Next names the forward wrap`);
+    const calls = [...h.matchAll(/class="stage-part" onclick="(App.reader.open\((\d+),(\d+),(\d+),'theme',null,this\))"/g)];
+    assert.equal(calls.length, t.parts.length, `chapter ${ch.num} theme ${ti + 1}: one row per part`);
+    let offset = 0;
+    for (const [i, part] of t.parts.entries()) {
+      opened = [];
+      const invoker = {row: i}; ctx.invoker = invoker;
+      vm.runInContext(`(function(){${calls[i][1]}}).call(invoker)`, ctx);
+      assert.equal(opened.length, 1);
+      assert.equal(opened[0].ci, ci); assert.equal(opened[0].ti, ti);
+      assert.equal(opened[0].si, offset); assert.equal(opened[0].mode, 'theme');
+      assert.equal(opened[0].invoker, invoker);
+      assert.equal(opened[0].verse, part.sutras[0].n);
+      offset += part.sutras.length;
+    }
+    assert(!h.includes('stage-cta') && h.includes('stage-parts-heading') && h.includes('stage-parts-hint'));
+    const count = t.parts.reduce((sum, part) => sum + part.sutras.length, 0);
+    Object.assign(rc.state, {chapter:ci, theme:ti, mode:'theme', idx:0, pStart:0, pEnd:count - 1});
+    fills = 0; rc.navSutra(-1);
+    assert.equal(rc.state.idx, 0, 'Previous stops at the first verse');
+    assert.equal(fills, 0, 'blocked Previous does not rerender the sheet');
+    if(count > 1){
+      rc.navSutra(1); assert.equal(rc.state.idx, 1, 'Next advances inside the theme');
+      rc.navSutra(-1); assert.equal(rc.state.idx, 0, 'Previous returns within the theme');
+    }
+    rc.state.idx = count - 1;
+    for(const lang of ['en','ne','hi']){
+      rc.state.lang = lang;
+      const raw = t.parts[0].sutras[0].n.split('.').map(x => Number(x)).join('.');
+      const number = lang === 'en' ? raw : deva(raw);
+      const prefix = {en:'Next: Verse ', ne:'अर्को: श्लोक ', hi:'अगला: श्लोक '}[lang];
+      assert.equal(rc.themeNextLabel(t), `${prefix}${number} →`, `chapter ${ch.num} theme ${ti+1} ${lang}: label names its own first verse`);
+    }
+    rc.navSutra(1);
+    assert.equal(rc.state.idx, 0, 'Next at the end wraps forward to the first verse');
+    assert.equal(rc.state.theme, ti, 'verse navigation remains inside its theme');
     themesSeen++;
   }
 
-  /* Reading a portrait opens the sheet at the theme's FIRST verse, in theme
-     mode — run the actual inline onclick from the generated HTML. */
+  /* The first row opens the sheet at the theme's first verse. */
   ctx.showChapter(ci, 0);
-  const first = ctaOf(view.innerHTML);
+  const first = rowOf(view.innerHTML);
   opened = [];
-  vm.runInContext(`(function(){stageRead(${first[1]},${first[2]})})()`, ctx);
-  assert.equal(opened.length, 1, `chapter ${ch.num}: one sheet per portrait click`);
+  vm.runInContext(`(function(){App.reader.open(${first[1]},${first[2]},${first[3]},'theme',null,this)})()`, ctx);
+  assert.equal(opened.length, 1, `chapter ${ch.num}: one sheet per row click`);
   assert.equal(opened[0].mode, 'theme', `chapter ${ch.num}: opened from a theme`);
   assert.equal(opened[0].ti, 0);
   assert.equal(opened[0].si, 0, `chapter ${ch.num}: the theme's first verse`);
   assert.equal(opened[0].verse, ch.themes[0].parts[0].sutras[0].n);
   portraitsRead++;
 
-  /* The circle: Next on the last theme is the first; Previous on the first is
-     the last. */
+  /* Next on the last theme wraps forward; Previous at the first stops. */
   ctx.showChapter(ci, n - 1);
   ctx.themeStep(1);
   assert.equal(ctx.state.theme, 0, `chapter ${ch.num}: Next wraps to the first theme`);
   ctx.themeStep(-1);
-  assert.equal(ctx.state.theme, n - 1, `chapter ${ch.num}: Previous wraps to the last theme`);
+  assert.equal(ctx.state.theme, 0, `chapter ${ch.num}: Previous stays on the first theme`);
 
   /* Where the reader left a chapter is where they find it again; a stale
      #theme= index never wins over a theme that exists. */
@@ -137,10 +197,10 @@ for (const [ci, ch] of DATA.entries()) {
   assert.equal(ctx.stageRecall(ci), Math.min(2, n - 1), `chapter ${ch.num}: the last theme is remembered`);
   ctx.state.theme = null;
   ctx.showChapter(ci, 99);
-  assert(Number(ctaOf(view.innerHTML)[2]) === Math.min(2, n - 1),
+  assert(Number(rowOf(view.innerHTML)[2]) === Math.min(2, n - 1),
     `chapter ${ch.num}: a stale #theme= index lands on the remembered theme, not nowhere`);
   ctx.showChapter(ci);
-  assert(Number(ctaOf(view.innerHTML)[2]) === Math.min(2, n - 1),
+  assert(Number(rowOf(view.innerHTML)[2]) === Math.min(2, n - 1),
     `chapter ${ch.num}: returning to a chapter resumes where it was left`);
 
   /* The exits: back to the six, and on to the next chapter (18 has none). */
@@ -150,9 +210,9 @@ for (const [ci, ch] of DATA.entries()) {
   else assert(!foot.includes('stage-next-ch'), 'chapter 18: no next chapter');
 }
 assert.equal(themesSeen, 169, 'every theme of the book was put on the stage');
-assert.equal(portraitsRead, 18, 'every chapter\'s portrait opens its first verse');
+assert.equal(portraitsRead, 18, 'every chapter\'s first row opens its first verse');
 assert.equal(typeof ctx.App.views.theme, 'function', 'the stage is reachable through the frozen App.views');
 assert(ctx.App.views.theme === ctx.showThemeStage && ctx.App.views.themeStep === ctx.themeStep,
   'App.views.theme / themeStep are the stage module\'s own functions');
-console.log(`theme stage: ${themesSeen} themes across 18 chapters render one at a time, loop both ways, ` +
-  `${portraitsRead} portraits open their first verse, stale #theme= indices recover`);
+console.log(`theme stage: ${themesSeen} themes across 18 chapters render one at a time, wrap forward only, ` +
+  `${portraitsRead} first rows open their first verse, stale #theme= indices recover`);

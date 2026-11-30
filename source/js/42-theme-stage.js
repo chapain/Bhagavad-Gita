@@ -1,12 +1,11 @@
 /* The theme stage — the chapter view since 2026-11-30 (owner: "man doesn't
    like to see a lot of things at once"). The chapter used to print every theme
    as a collapsed outline and, opened, every verse card. Now it shows ONE theme
-   as a portrait — label, range, title, description, its verses as a quiet
-   contents list, one action — and the reader moves with the arrows, a swipe, the rail or Previous / Next. The
-   themes form a circle (last Next → first, first Previous → last): one rule,
-   and the counter says where you are. The portrait opens the verse sheet at
-   the theme's first verse; the sheet loops inside the theme, so the loops
-   nest: chapter = themes, theme = verses. "All themes" stays as a collapsed
+   as a portrait — label, range, title, description and its verses as a quiet
+   contents list — and the reader moves with the arrows, a swipe, the rail or Previous / Next. The
+   themes move forward from first to last, then back to first; Previous stops
+   at the beginning. A verse row opens the sheet at that verse, with the same
+   forward-only wrap inside its theme. "All themes" stays as a collapsed
    list — the escape hatch. The colophon closes the chapter: printed under the
    last theme only, where the chapter ends. Views owns the route; this file
    owns the stage. */
@@ -59,12 +58,11 @@ function stageRailJump(ev){
   const tick = ev && ev.target && ev.target.closest ? ev.target.closest('.stage-tick') : null;
   if(tick && state.chapter != null) App.views.theme(state.chapter, Number(tick.getAttribute('data-i')));
 }
-/* "In this theme": the theme's parts as a quiet table of contents — number and
+/* "Verses in this theme": the theme's parts as a quiet table of contents — number and
    title only (the paraphrase is what made the old verse cards heavy), one
    line each, and a tap opens the sheet AT that verse, so the list is also a
    jump. Open from 768px (there is room, and the list is content there),
-   closed under it so the action stays the one next step — the same grammar
-   as "All themes". The open flag is decided here, not in CSS: a closed
+   closed under it, like "All themes". The open flag is decided here, not in CSS: a closed
    <details> hides its content natively and no stylesheet can undo that. */
 function stagePartsHtml(ch, ti){
   const t = ch.themes[ti], ci = DATA.indexOf(ch);
@@ -72,15 +70,16 @@ function stagePartsHtml(ch, ti){
   const rows = t.parts.map(p => {
     const s = p.sutras[0], at = si; si += p.sutras.length;
     return `<li><button type="button" class="stage-part" onclick="App.reader.open(${ci},${ti},${at},'theme',null,this)">` +
-      `<span class="part-n">${esc(numL(fmtNL(s.n)))}</span><span class="part-t">${esc(T(p.titles))}</span></button></li>`;
+      `<span class="part-n">${esc(numL(fmtNL(s.n)))}</span><span class="part-t">${esc(T(p.titles))}</span><span class="part-arrow" aria-hidden="true">→</span></button></li>`;
   }).join('');
   const wide = typeof window !== 'undefined' && window.innerWidth >= 768;
   return `<details class="stage-parts" id="stageParts"${wide ? ' open' : ''}>` +
     `<summary><span>${esc(L('stage_in_theme'))}</span><span class="stage-chev" aria-hidden="true">▾</span></summary>` +
-    `<ol class="part-list">${rows}</ol></details>`;
+    `<h4 class="stage-parts-heading">${esc(L('stage_in_theme'))}</h4>` +
+    `<ol class="part-list">${rows}</ol><p class="stage-parts-hint">${esc(L('stage_verse_hint'))}</p></details>`;
 }
 function stagePortraitHtml(ch, ti, dir){
-  const t = ch.themes[ti], ci = DATA.indexOf(ch), n = vCount(t);
+  const t = ch.themes[ti], n = vCount(t);
   return `<article class="card stage-portrait${dir ? ' stage-' + dir : ''}" aria-labelledby="stageTitle">
       <div class="stage-top">
         <span class="stage-num" aria-hidden="true">${esc(themeLabel(ti))}</span>
@@ -89,7 +88,6 @@ function stagePortraitHtml(ch, ti, dir){
       <h3 class="stage-title" id="stageTitle">${esc(T(t.titles))}</h3>
       <p class="stage-desc">${esc(T(t.descs))}</p>
       ${stagePartsHtml(ch, ti)}
-      <button type="button" class="stage-cta" onclick="stageRead(${ci},${ti})">${esc(L('read_theme_verses'))}<span class="w-arrow" aria-hidden="true">→</span></button>
     </article>`;
 }
 function stageContentsHtml(ch, ti){
@@ -115,7 +113,7 @@ function stageFoot(ci){
 function showThemeStage(ci, ti, fromToc){
   const ch = DATA[ci];
   if(!ch || !ch.themes || !ch.themes.length) return;
-  const n = ch.themes.length, at = ((Math.trunc(Number(ti)) || 0) % n + n) % n;
+  const n = ch.themes.length, at = Math.max(0, Math.min(n - 1, Math.trunc(Number(ti)) || 0));
   const dir = (Math.trunc(Number(ti)) || 0) > (state.theme == null ? at : state.theme) ? 'next' : 'prev';
   App.session.update({theme:at});
   stageRemember(ci, at);
@@ -123,6 +121,9 @@ function showThemeStage(ci, ti, fromToc){
   if(rail) rail.outerHTML = stageRailHtml(ch, at);
   const count = document.getElementById('stageCount');
   if(count) count.textContent = themeCountText(at, n);
+  const prev = document.getElementById('stagePrev'), next = document.getElementById('stageNext');
+  if(prev) prev.disabled = at === 0;
+  if(next) next.textContent = L(at === n - 1 ? 'first_theme' : 'next_theme');
   const slot = document.getElementById('stageSlot');
   if(slot) slot.innerHTML = stagePortraitHtml(ch, at, dir);
   const toc = document.getElementById('stageToc');
@@ -146,8 +147,14 @@ function showThemeStage(ci, ti, fromToc){
 }
 function themeStep(d){
   if(state.view !== 'chapter' || state.chapter == null || !DATA[state.chapter]) return;
-  showThemeStage(state.chapter, (state.theme || 0) + d);
+  const at = state.theme || 0, n = DATA[state.chapter].themes.length;
+  if(d < 0 && at === 0) return;
+  showThemeStage(state.chapter, d > 0 && at === n - 1 ? 0 : at + d);
 }
-function stageRead(ci, ti){
-  App.reader.open(ci, ti, 0, 'theme', null, document.querySelector('.stage-cta'));
+/* Keep the native disclosure in step when the viewport crosses the breakpoint. */
+if(typeof window !== 'undefined' && window.matchMedia){
+  window.matchMedia('(min-width:768px)').addEventListener('change', ev => {
+    const parts = document.getElementById('stageParts');
+    if(parts) parts.open = ev.matches;
+  });
 }

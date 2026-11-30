@@ -192,11 +192,11 @@ function gitaBoot(){
 
 (function(){
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
-  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn';
+  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-parts summary';
   var cur = null;
   function hit(el){
     while (el && el.nodeType === 1){
-      if (el.matches(SEL) && !el.classList.contains('vcard')) return el;
+      if (el.matches(SEL) && !el.classList.contains('vcard') && !el.classList.contains('stage-portrait')) return el;
       el = el.parentElement;
     }
     return null;

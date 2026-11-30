@@ -272,9 +272,9 @@ function showChapter(ci, anchorTi){
       </div>
       <div class="stage-slot" id="stageSlot">${stagePortraitHtml(ch, at, '')}</div>
       <div class="stage-nav">
-        <button type="button" class="stage-btn" onclick="App.views.themeStep(-1)">${esc(L('prev_theme'))}</button>
+        <button type="button" class="stage-btn" id="stagePrev" onclick="App.views.themeStep(-1)"${at === 0 ? ' disabled' : ''}>${esc(L('prev_theme'))}</button>
         <span class="stage-keys" aria-hidden="true">← →</span>
-        <button type="button" class="stage-btn" onclick="App.views.themeStep(1)">${esc(L('next_theme'))}</button>
+        <button type="button" class="stage-btn" id="stageNext" onclick="App.views.themeStep(1)">${esc(L(at === n - 1 ? 'first_theme' : 'next_theme'))}</button>
       </div>
       ${stageContentsHtml(ch, at)}
       ${at === n - 1 ? colophonHtml(ch) : ''}

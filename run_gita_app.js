@@ -11,8 +11,8 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 981;      // keep in step with the printed total
-const TOTAL_BROWSER_CHECKS = 362;   // browser_checks.py, http run (353 over file://); error capture + responsive/theme axe
+const TOTAL_ASSERTIONS = 985;      // keep in step with the printed total
+const TOTAL_BROWSER_CHECKS = 395;   // browser_checks.py, http run (386 over file://); error capture + responsive/theme axe
 const path = require('path');
 
 const ROOT = __dirname;
@@ -158,9 +158,9 @@ const enKeys = Object.keys(UI.en);
 // strings went with it.
 // The mobile search tab uses its own short label (one key, two parity checks).
 // The anvaya heading adds one localized key and two parity checks.
-// 2026-11-30: the theme stage adds five (next_chapter, read_theme_verses,
-// stage_all_themes, stage_keys, stage_theme_jump, stage_in_theme) → 238, parity checks.
-ok(enKeys.length === 238, `UI has 238 keys (got ${enKeys.length})`);
+// 2026-11-30: the theme stage adds six (next_chapter, stage_verse_hint,
+// stage_all_themes, stage_keys, stage_theme_jump, stage_in_theme) → 238; forward wrap labels add two → 240.
+ok(enKeys.length === 240, `UI has 240 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -1152,7 +1152,7 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'search live-region announcement uses total hits (verses + passages)');
   // ---- the theme stage (42-theme-stage.js, owner 2026-11-30) ---------------
   // One theme at a time on the chapter page; the chapter and each theme are
-  // circles; the portrait opens the sheet; the sheet loops inside the theme.
+  // forward-only wraps; verse rows open the sheet at the selected verse.
   // The behaviour is exercised on all 169 themes by tests/test_theme_stage_
   // navigation.js and in a browser by browser_checks.py; these lock the wiring
   // so a later edit cannot quietly bring the outline or the crossing back.
@@ -1168,21 +1168,21 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'a chapter opens on the asked theme, else where the reader left it, else the first; its way comes from its number');
   ok(sc.includes("at === n - 1 ? colophonHtml(ch) : ''") && html.includes("if(at === n - 1){ if(!col) flow.insertAdjacentHTML('beforeend', colophonHtml(ch)); }"),
      'the colophon closes the chapter — printed under the last theme only');
-  ok(html.includes('const n = ch.themes.length, at = ((Math.trunc(Number(ti)) || 0) % n + n) % n;'),
-     'the stage wraps a theme index in both directions (last Next → first, first Previous → last)');
+  ok(html.includes('if(d < 0 && at === 0) return;') && html.includes('d > 0 && at === n - 1 ? 0 : at + d'),
+     'the stage stops backward at the first theme and wraps only forward');
   ok(/role="slider" tabindex="0" aria-orientation="horizontal"/.test(html) && html.includes('aria-valuenow="${ti + 1}"')
      && html.includes('onclick="stageRailJump(event)"') && !/<button[^>]*class="stage-tick/.test(html),
      'the rail is one slider control (one focus stop, one touch target), not a row of tiny buttons');
-  ok(html.includes('class="stage-cta" onclick="stageRead(') && !html.includes('primary stage-cta'),
-     'the portrait\'s action is the house .go link, not a filled primary pill');
-  ok(html.includes("App.reader.open(ci, ti, 0, 'theme', null, document.querySelector('.stage-cta'))"),
-     'the portrait opens the verse sheet at the theme\'s first verse, in theme mode');
+  ok(!html.includes('stage-cta') && !html.includes('function stageRead(') && !html.includes('read_theme_verses'),
+     'the stretched portrait action and its retired label are gone');
+  ok(html.includes("App.reader.open(${ci},${ti},${at},'theme',null,this)") && html.includes("si += p.sutras.length"),
+     'each part row opens its first verse in theme mode and preserves the invoker');
   const nav = html.slice(html.indexOf('function navSutra(d){'), html.indexOf('function navSutra(d){') + 700);
-  ok(nav.includes('const span = pEnd - pStart + 1;') && nav.includes('% span) + span) % span;') && !nav.includes('theme += 1'),
-     'in the sheet, Previous/Next loop inside the open theme instead of crossing into the next');
-  const mnav = html.slice(html.indexOf("state.mode==='theme'\n"), html.indexOf("state.mode==='theme'\n") + 330);
-  ok(mnav.includes('navSutra(-1)') && mnav.includes('navSutra(1)') && !mnav.includes('disabled') && !mnav.includes('m-back'),
-     'the theme-mode sheet offers Previous and Next with no ends and no separate back button');
+  ok(nav.includes('if(d < 0 && idx <= pStart) return;') && nav.includes('d > 0 && idx >= pEnd ? pStart') && !nav.includes('theme += 1'),
+     'in the sheet Previous stops at the first verse and Next wraps forward within the theme');
+  const mnav = html.slice(html.indexOf("state.mode==='theme'\n"), html.indexOf("state.mode==='theme'\n") + 400);
+  ok(mnav.includes("state.idx>state.pStart?'':'disabled'") && mnav.includes("themeNextLabel(t)") && html.includes("fmt(L('next_verse_ref'), {v:fmtNL(App.library.entryAt(t, state.pStart).s.n)})") && !mnav.includes('m-back'),
+     'the theme sheet disables Previous on its first verse and names the forward wrap');
   ok(!html.includes('function backToTheme(') && !html.includes("L('next_theme'):L('next')"),
      'the cross-theme labels and the back-to-theme button are retired with the crossing');
   ok(html.includes("if(state.view === 'chapter' && document.getElementById('themeStage')){")
@@ -1190,25 +1190,24 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      '←/→ move between the chapter\'s themes');
   ok(html.includes("else if(state.view === 'chapter') App.views.themeStep(dx < 0 ? 1 : -1);"),
      'a horizontal swipe moves between the chapter\'s themes on a phone');
-  ok(/\.stage-portrait\{[^}]*var\(--paper\)/.test(html) && html.includes(".stage-cta::after{ content:''; position:absolute; inset:0; z-index:0; }") && html.includes(".stage-parts{ position:relative; z-index:1; }"),
-     'the portrait is a house paper card, and the card is the button (one control, no nesting)');
+  ok(/\.stage-portrait\{[^}]*var\(--paper\)/.test(html) && !/\.stage-portrait\{[^}]*border-left:/.test(html) && /\.stage-part\{[^}]*border-radius:10px/.test(html) && html.includes('class="stage-parts-heading"') && html.includes('class="stage-parts-hint"'),
+     'the paper portrait uses the house border, rounded verse rows, a wide-screen heading and quiet verse hint');
   { const hn = (html.match(/@media \(hover:none\)\{([\s\S]*?)\n  \}/) || [,''])[1];
-    ok(/@media \(hover:hover\)\{\s*\.stage-portrait:hover, \.card\.stage-portrait:hover\{[^}]*var\(--teal-soft\)/.test(html)
-       && /\.stage-portrait:hover, \.card\.stage-portrait:hover\{[^}]*var\(--paper\)[^}]*border-left-color:var\(--saffron\)/.test(hn)
-       && /\.stage-portrait:active\{ background:var\(--teal-soft\)/.test(hn)
-       && !/\.stage-portrait:hover\{[^}]*transform:translateY/.test(html),
-       'the portrait answers the house hover (door warms) on a mouse only; the house touch block cancels it, keeps the saffron edge, and answers with :active — no lift'); }
+    ok(/@media \(hover:hover\)\{\s*\.stage-part:hover\{[^}]*var\(--teal-soft\)[^}]*outline:1px solid var\(--saffron\)/.test(html)
+       && html.includes('.stage-part:hover .part-arrow{ opacity:1; transform:translateX(0); }')
+       && /\.stage-part:hover\{[^}]*outline:none/.test(hn) && /\.stage-part:active, \.stage-part\.is-press\{[^}]*var\(--teal-soft\)[^}]*var\(--saffron\)/.test(hn),
+       'verse rows answer mouse hover with fill, outline and arrow; the house touch block cancels hover and answers active'); }
   ok(/@keyframes stageNext\{/.test(html) && /\.stage-next\{ animation:stageNext \.26s ease-out; \}/.test(html)
      && html.includes('@media (prefers-reduced-motion: reduce){'),
      'a step slides in from the side it came from, and the reduced-motion rule stills it');
   ok(/@media \(max-width:640px\)\{\s*\.stage\{ gap:12px; \}/.test(html)
      && html.includes('.stage-portrait{ padding:16px 16px 14px; min-height:0; }')
-     && html.includes('.stage-portrait .stage-cta{ align-self:stretch; justify-content:space-between; }'),
-     'on phones the stage tightens so the one action sits above the tab bar, and spans the card');
+     && /\.stage-parts summary\{[^}]*display:flex;[^}]*min-height:44px/.test(html),
+     'on phones the stage tightens and the disclosure spans the card with a 44px target');
   ok(/\.stage-toc-btn\{[^}]*min-height:40px/.test(html) && /\.stage-btn\{[^}]*min-height:44px/.test(html),
      'stage controls meet the touch-target minimum');
   ok(html.includes("esc(L('stage_all_themes').replace('{n}', numL(ch.themes.length)))")
-     && sc.includes("${esc(L('prev_theme'))}") && sc.includes("${esc(L('next_theme'))}")
+     && sc.includes("${esc(L('prev_theme'))}") && sc.includes("L(at === n - 1 ? 'first_theme' : 'next_theme')")
      && html.includes("${esc(L('back_chapters'))}") && html.includes("${esc(L('next_chapter'))}"),
      'Previous/Next and the contents summary are localized strings');
   ok(!sc.includes("${L('click_hint')}"), 'the retired "click any verse title" hint is gone from the chapter page');

@@ -393,9 +393,9 @@
     /* Learn's buttons are the house outlined pill since 2026-11-30 (owner: the
        filled orange "may go"); every learn/stage hover is cancelled HERE. */
     .lr-cta:hover{ background:var(--paper); border-color:var(--teal); color:var(--teal); }
-    .lr-cta:active{ background:var(--teal-soft); border-color:var(--saffron); }
+    .lr-cta:active, .lr-cta.is-press{ background:var(--teal-soft); border-color:var(--saffron); }
     .lr-ghost:hover:not(:disabled){ background:var(--paper); border-color:var(--line); }
-    .lr-ghost:active:not(:disabled){ background:var(--teal-soft); border-color:var(--saffron); }
+    .lr-ghost:active:not(:disabled), .lr-ghost.is-press:not(:disabled){ background:var(--teal-soft); border-color:var(--saffron); }
     .lr-ghost.on:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--teal); }
     .lr-chip:hover{ border-color:var(--line); background:var(--paper); }
     .lr-chip:active{ border-color:var(--saffron); background:var(--teal-soft); }
@@ -412,16 +412,17 @@
     /* the theme stage: the same touch contract as every card */
     .stage-rail:hover .stage-tick::before{ background:var(--line); } .stage-rail:hover .stage-tick.on::before{ background:var(--saffron); }
     .stage-rail:active .stage-tick::before{ background:var(--saffron-line); } .stage-rail:active .stage-tick.on::before{ background:var(--saffron); }
-    .stage-portrait:hover, .card.stage-portrait:hover{ background:var(--paper); border-color:var(--line); border-left-color:var(--saffron);
-                           box-shadow:0 1px 2px rgba(var(--shadow),.05); }
-    .stage-portrait:active{ background:var(--teal-soft); border-color:var(--saffron); }
-    .stage-portrait .stage-cta:hover{ background:none; border-color:transparent; color:var(--saffron-text); }
-    .stage-portrait .stage-cta:active{ color:var(--saffron-dark); }
-    .stage-btn:hover{ color:var(--teal); background:none; }
-    .stage-contents summary:hover{ color:var(--teal); } .stage-contents summary:active{ color:var(--saffron-text); }
+    .stage-portrait:hover, .card.stage-portrait:hover, .card.stage-portrait:active, .card.stage-portrait.is-press{ background:var(--paper); border-color:var(--line);
+                           box-shadow:0 1px 2px rgba(var(--shadow),.05); transform:none; }
+    .stage-btn:hover:not(:disabled){ color:var(--teal); background:none; }
+    .stage-contents summary:hover{ color:var(--saffron-text); } .stage-contents summary:active{ color:var(--teal); }
     .stage-toc-btn:hover{ background:transparent; border-color:transparent; }
     .stage-toc-btn.on:hover{ background:var(--saffron-soft); border-color:var(--saffron-soft); }
-    .stage-parts summary:hover{ color:var(--teal); } .stage-part:hover{ background:transparent; color:var(--ink); }
+    .w-due:hover{ background:var(--paper); border-color:var(--line); border-left-color:var(--teal); color:var(--ink-soft); } .w-due:active, .w-due.is-press{ background:var(--teal-soft); border-color:var(--saffron); }
+    .stage-parts summary:hover{ color:var(--teal); } .stage-parts summary:active, .stage-parts summary.is-press{ color:var(--saffron-text); }
+    .stage-part:hover{ background:transparent; color:var(--ink); outline:none; }
+    .stage-part:hover .part-arrow{ opacity:0; transform:translateX(-4px); }
+    .stage-part:active, .stage-part.is-press{ background:var(--teal-soft); outline:1px solid var(--saffron); outline-offset:-1px; }
   }
 
 
