@@ -38,6 +38,17 @@ __FONTS__
               font:600 .85rem/1 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
               text-decoration:none; transform:translateY(-140%); transition:transform .15s; }
   .skip-link:focus, .skip-link:focus-visible{ transform:translateY(0); }
+  /* Programmatic focus targets are not controls: the skip link lands on
+     #view, the sheet returns focus to it when it closes with no invoker,
+     and the dialog/title take focus on open/navigate. The global
+     :focus-visible ring (50-reader-shell.css) would draw a saffron box
+     around the whole page — it appeared only sometimes (after the skip
+     link or a sheet close, and it stayed while reading with the mouse,
+     since clicking plain text does not move focus) and it said nothing a
+     keyboard reader needs: the next Tab lands on a real control, which
+     keeps its own ring. Focus still moves to these targets for assistive
+     tech; only the giant outline goes. */
+  #view:focus, #modal:focus, #modalTitle:focus{ outline:none; }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{ font-family:Georgia, "Noto Serif Devanagari", "Times New Roman", serif; color:var(--ink);
         line-height:1.58; display:flex; flex-direction:column; min-height:100vh;}

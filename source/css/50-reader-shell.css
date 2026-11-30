@@ -344,7 +344,7 @@
     /* Phone has no hover: undo laptop fills so a tap does not leave a stuck
        highlight, then replay the same fill on :active. */
     .card:hover, .mini:hover, .res-card:hover,
-    .th-flow .theme:hover, .lr-chip:hover, .pl-mode:hover, .mode-box:hover{
+    .th-flow .theme:hover, .lr-chip:hover, .pl-mode:hover, .mode-box:hover, .lr-step:hover{
       background:var(--paper); border-color:var(--line);
       box-shadow:0 1px 2px rgba(var(--shadow),.05); transform:none;
     }
@@ -353,7 +353,7 @@
     .th-flow .theme:hover{ box-shadow:none; }
     .way-crumb:hover{ background:transparent; border-color:transparent; }
     .way-crumb:active{ background:var(--teal-soft); border-color:var(--line); }
-    .lr-chip.ok:hover{ border-color:var(--teal); background:var(--teal-soft); }
+    .lr-chip.ok:hover, .lr-step.done:hover{ border-color:var(--teal); background:var(--teal-soft); } .lr-step.now:hover{ border-left-color:var(--saffron-line); }
     .card:active, .mini:active, .res-card:active, .welcome .w-day:active,
     .th-flow .theme:active, .lr-chip:active, .pl-mode:active, .mode-box:active{
       background:var(--teal-soft); border-color:var(--saffron);
@@ -400,8 +400,8 @@
     .lr-chip:hover{ border-color:var(--line); background:var(--paper); }
     .lr-chip:active{ border-color:var(--saffron); background:var(--teal-soft); }
     .lr-chip.ok:hover{ border-color:var(--teal); }
-    .lr-opt:hover:not(:disabled){ background:var(--paper); border-color:var(--line); }
-    .lr-opt:active:not(:disabled){ background:var(--saffron-soft); border-color:var(--saffron); }
+    .lr-opt:hover:not(:disabled){ background:var(--paper); border-color:var(--line); } .lr-mbtn:hover:not(:disabled):not(.on):not(.right){ background:var(--paper); border-color:var(--line); }
+    .lr-opt:active:not(:disabled){ background:var(--saffron-soft); border-color:var(--saffron); } .lr-mbtn:active:not(:disabled):not(.on):not(.right){ background:var(--saffron-soft); border-color:var(--saffron); }
     .lr-chip2:hover:not(:disabled){ background:var(--paper); border-color:var(--line); }
     .lr-chip2:active:not(:disabled){ background:var(--saffron-soft); border-color:var(--saffron); }
     .lr-q:hover{ border-color:var(--line); }
