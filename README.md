@@ -23,11 +23,11 @@ app and works with no internet connection.
 
 - **Browse** chapters → themes → verses, or start from the three ways
   (कर्मयोग 1–6 · भक्तियोग 7–12 · ज्ञानयोग 13–18). A chapter shows **one theme
-  at a time** as a portrait — numeral, verse range, title, description and one
-  action — with a rail of ticks mapping the chapter and "Theme 3 of 19" saying
+  at a time** as a portrait — numeral, verse range, title, description and
+  verse contents — with a rail of ticks mapping the chapter and "Theme 3 of 19" saying
   where you are. ←/→, a swipe, or Previous/Next walk the themes, and the last
-  Next leads back to the first (the chapter is a circle). The portrait opens the
-  verses one at a time, which loop inside the theme the same way; a collapsed
+  Next leads back to the first; Previous stops at the beginning. Tap a verse in the
+  contents list to open the sheet, which follows the same forward-only wrap; a collapsed
   "All themes" list jumps straight to any theme, and the chapter remembers
   where you left it.
 - **Every verse in its four quarters (pādas)** — Devanagari, IAST transliteration,
@@ -94,8 +94,8 @@ source/                 ← edit here
 
 tests/                   mutation and regression checks
 rebuild.sh              delegates to build.py (the same full validations)
-run_gita_app.js         981 assertions on the built document
-browser_checks.py       362 live-browser checks over http (353 over file://): Learn/Play,
+run_gita_app.js         985 assertions on the built document
+browser_checks.py       395 live-browser checks over http (386 over file://): Learn/Play,
                         refresh, storage, i18n, touch, offline, per-context error capture,
                         and mobile + desktop/light-dark axe-core accessibility sweeps
 ```
@@ -188,7 +188,7 @@ both are generated.
 | what you want to fix | file |
 |---|---|
 | chapter names and summaries; themes/parts, titles and descriptions; verse text, translations, word glosses, pāda flow and colophon | `source/ch<N>.json` |
-| interface wording (buttons and labels; 238 UI strings in each of three languages) | `source/i18n_ui.py` |
+| interface wording (buttons and labels; 240 UI strings in each of three languages) | `source/i18n_ui.py` |
 | shell structure, styling and client behavior | `source/app.html`, `source/css/*.css`, `source/js/*.js` |
 | approved story maps and safe legacy-progress migration | `source/study_map_contract.json` |
 

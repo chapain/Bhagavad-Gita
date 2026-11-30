@@ -17,6 +17,8 @@
 
 ## 1. Where we are (concise)
 
+- **Theme-stage verse list polish (in review):** Previous stops at the first theme or verse; Next wraps forward at the end, labelled First theme or Next: Verse [number], respectively. “Verses in this theme” is a heading with an open list and quiet hint on wide screens, and a full-width disclosure on phones. Verse rows open their own verse; the old whole-portrait action is removed. Mouse hover highlights a rounded row, with touch feedback in the house touch block. The portrait uses the neutral house border at rest, and the chapter contents label and chevron use saffron while the verse-list label and chevron use teal. The paragraph below records the original merged design, not the current action.
+
 - **The chapter view is the theme stage — one theme at a time (2026-11-30, `arena/0e304018-bhagavad-gita`; owner reviewed it in the preview, asked for the earlier chapter-card look, the `Theme N` label in the reader's script and the `In this theme` list, then approved the merge).** The owner's brief: a reader who sees a lot at once is discouraged from studying; the chapter page printed all its themes (19 in chapter 2) and, opened, every verse card with its paraphrase. Decisions taken on his behalf after the discussion, all reversible from `source/`: **(1) symmetric loop** — the chapter's themes form a circle (last Next → first, first Previous → last; one rule, and "Theme 3 of 19" says where you are); **(2) the verse sheet loops inside the theme**, so the two loops nest (chapter = themes, theme = verses) and the portraits are never skipped; **(3) "All themes" stays** as one collapsed line — the escape hatch and the keyboard/screen-reader route to any theme; **(4) "Next chapter →"** sits in the footer beside "Back to chapters". The portrait (`.card`, 2px saffron leading edge, `Theme N` label in the reader's script, range · verse count, title, description, an `In this theme` contents list (number + title per part, collapsed on phones, open ≥768px, a tap opens the sheet at that verse), one `Read the verses` link whose `::after` makes the whole card the control) opens the existing sheet at the theme's first verse — the sheet *is* the one-verse-at-a-time view the owner described, so nothing was built twice. A rail of ticks (one per theme, as wide as the theme is long) is a single `role="slider"` scrubber — one focus stop and one touch target, not nineteen 6px buttons; ←/→ and the phone swipe were wired in `50-reader.js` / `60-runtime.js`. The colophon now closes the **last** theme only (where the chapter ends); the chapter remembers the last theme read (`localStorage gita.theme.v1`), a stale `#theme=` index falls back to it, and the way breadcrumb is derived from the chapter number (a hop 6 → 7 no longer says Karma). New module `42-theme-stage.js` + `45-theme-stage.css` (the reader shell was 19 lines under its 450 guard); the outline CSS left `20-learn.css`. Six UI strings (×3 → **238**). `guide_chapter` and `opt_chapter_d` now describe the stage. Static `chapter/N/` pages, `#v=` share links, Search, Favourites, Learn, the Three Ways are untouched. **Guards:** `tests/test_theme_stage_navigation.js` replaces the 700-card test and drives all **169 themes** on the built document (portrait per theme, both wraps, first-verse open, remembered/stale index, last-theme colophon, exits); `run_gita_app.js` +19 stage assertions (**949 → 981 document assertions**, incl. the ten parity checks for the new strings); `browser_checks.py` rewritten at every outline site (axe sweeps now scan the stage) — **362 browser checks** over http / 353 over `file://`, lock moved with them. **Not run here:** the browser suite (no Chromium in this sandbox — CI and the owner's phone own that proof); a jsdom smoke run covered the boot → chapter → Next → portrait → sheet → wrap → close path. **Shell size:** the stage took it 372,538 → 395,846 — over even the moved cap — until the build stopped shipping CSS comments to the phone (`build_gita.py` APP_CSS strips them; 24,670 chars). It is **370,687** now, smaller than before the stage, and the cap is back at **375,000** (NEXT.md). **Browser suite:** run locally on 2026-11-30 with a sandbox Chromium (`GITA_CHROMIUM_EXECUTABLE`, see `browser_checks.py`): 360/362 before the contents list, the one failure an offline service-worker cache check unrelated to this work (SW untouched) — CI owns the final proof.
 
 - **Paraphrase review completed (2026-11-22).** All three six-chapter batches,
@@ -95,7 +97,7 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 |---|---|
 | Verse text (Deva+IAST) | `source/ch<N>.json` |
 | Word split + glosses | `source/ch<N>.json` flow |
-| UI strings (238 keys ×3) | `source/i18n_ui.py` |
+| UI strings (240 keys ×3) | `source/i18n_ui.py` |
 | App HTML/CSS/JS | `source/app.html`, `source/css/*.css`, `source/js/*.js` (order in `build_gita.py`) |
 | Data backup | `source/js/45-data.js`, `source/css/32-data.css` |
 | Reviewed maps | `source/study_map_contract.json` |
@@ -104,10 +106,12 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 
 ## 4. Build and test
 
+The current browser suite has 395 browser checks over http and 386 over file://.
+
 ```bash
-python3 build.py          # build + all checks (144 Python, 981 doc, 560 health, 9658 study, 19 migration, 15 search, 169-theme stage, backup, offline, 362 browser)
+python3 build.py          # build + all checks (188 Python, 985 doc, 560 health, 9658 study, 19 migration, 15 search, 169-theme stage, backup, offline, 395 browser)
 python3 build.py --fast   # build only
-node run_gita_app.js      # 949 assertions
+node run_gita_app.js      # 985 assertions
 node tests/test_data_backup.js
 ```
 

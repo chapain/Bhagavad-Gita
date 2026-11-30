@@ -218,6 +218,12 @@ window.addEventListener('popstate', ()=>{
 });
 
 
+/* At the end, name the actual destination, not the chapter's first verse. */
+function themeNextLabel(t){
+  return state.idx === state.pEnd
+    ? fmt(L('next_verse_ref'), {v:fmtNL(App.library.entryAt(t, state.pStart).s.n)})
+    : L('next');
+}
 function fillModal(){
   closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
   const ch = DATA[state.chapter], t = ch.themes[state.theme];
@@ -347,9 +353,9 @@ function fillModal(){
       ${state.mode==='random'
         ? `<button class="m-random" onclick="App.library.randomVerse()">${ICONS.shuffle}<span>${esc(L('next_random'))}</span></button>`
         : state.mode==='theme'
-          ? `<button onclick="navSutra(-1)">${L('previous')}</button>
+          ? `<button onclick="navSutra(-1)" ${state.idx>state.pStart?'':'disabled'}>${L('previous')}</button>
              <span class="m-count">${Lof(state.idx-state.pStart+1, state.pEnd-state.pStart+1)}</span>
-             <button onclick="navSutra(1)">${L('next')}</button>`
+             <button onclick="navSutra(1)">${esc(themeNextLabel(t))}</button>`
           : state.mode==='book'
           ? `<button onclick="navSutra(-1)" ${state.gpos>0?'':'disabled'}>${L('previous')}</button>
              <span class="m-count">${Lof(state.gpos+1, App.library.count())}</span>
@@ -393,12 +399,9 @@ function navSutra(d){
   let chapter=state.chapter, theme=state.theme, idx=state.idx,
       gpos=state.gpos, navIdx=state.navIdx, pStart=state.pStart, pEnd=state.pEnd;
   if(state.mode === 'theme'){
-    /* The theme is a circle (owner 2026-11-30): the sheet was opened from the
-       theme's portrait, so Previous/Next walk THIS theme and wrap at both
-       ends — the count says where you are. Crossing into the next theme here
-       would skip the portraits and make the theme level pointless. */
-    const span = pEnd - pStart + 1;
-    idx = pStart + (((idx - pStart + d) % span) + span) % span;
+    /* Previous stops at the theme's first verse; only Next wraps forward. */
+    if(d < 0 && idx <= pStart) return;
+    idx = d > 0 && idx >= pEnd ? pStart : Math.max(pStart, Math.min(pEnd, idx + d));
   } else if(state.mode === 'book'){
     gpos = Math.max(0, Math.min(App.library.count()-1, (gpos || 0) + d));
     const loc = App.library.locationAt(gpos);
