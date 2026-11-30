@@ -42,7 +42,12 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # (+24) — plus axe sweeps. The desktop light+dark passes add 10 scans across
 # welcome/chapter/search/reader/favorites: 346 + 10 scans + 1 desktop error-sink
 # assertion → 357 (file:// 337 + 11 → 348).
-EXPECTED_CHECKS = {"http": 395, "file": 386}
+# 2026-11-30 (PR #106 follow-up): the phone-only "full-width 44px disclosure
+# with a prominent chevron" geometry check went with the <details> verse-list
+# toggle — the list is an always-visible <section> now, so there is no toggle
+# to measure. No check was removed for any other reason, and CI runs exactly
+# 394 (http) / 385 (file, minus the offline group). 395 → 394, 386 → 385.
+EXPECTED_CHECKS = {"http": 394, "file": 385}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.

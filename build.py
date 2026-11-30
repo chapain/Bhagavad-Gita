@@ -30,7 +30,7 @@ It runs, in order:
     3a. tests/test_progress_maps.js  saved-learning map migration (needs node)
     3b. tests/test_search.js   search normalization / result-count regressions (needs node)
     3c. tests/test_theme_stage_navigation.js  the chapter's 169 themes render one at a time and loop (needs node)
-    4. browser_checks.py      395 live-browser checks over http (386 over file://): behaviour
+    4. browser_checks.py      394 live-browser checks over http (385 over file://): behaviour
                               plus per-context error capture and desktop/light-dark axe sweeps (needs playwright)
     5. source/check_artifact_drift.py  that the COMMIT reproduces itself: every
                                generated artifact matches its committed copy, so

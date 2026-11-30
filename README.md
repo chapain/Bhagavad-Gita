@@ -95,7 +95,7 @@ source/                 ← edit here
 tests/                   mutation and regression checks
 rebuild.sh              delegates to build.py (the same full validations)
 run_gita_app.js         985 assertions on the built document
-browser_checks.py       395 live-browser checks over http (386 over file://): Learn/Play,
+browser_checks.py       394 live-browser checks over http (385 over file://): Learn/Play,
                         refresh, storage, i18n, touch, offline, per-context error capture,
                         and mobile + desktop/light-dark axe-core accessibility sweeps
 ```

@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | Last updated | 2026-11-30 |
-| Updated by | Arena session `arena/0e304018-bhagavad-gita` |
-| Base commit | `49de843` on `main` (merge of PR #103) |
+| Updated by | Arena session `arena/b19fb402-bhagavad-gita` |
+| Base commit | `b5da34a` on `main` (merge of PR #106) |
 | Owner | Dhruba Chapain, Pokhara |
 | Live site | https://chapain.github.io/Bhagavad-Gita/ |
 | Archived | `docs/archive/HANDOFF-2026-09-10-19.md` (329KB, 2427 lines), `docs/archive/PROJECT-2026-10.md` (113KB, 15 October batches), `docs/archive/NEXT-2026-10-19.md` (the superseded Phase A–E plan) |
@@ -16,6 +16,8 @@
 ---
 
 ## 1. Where we are (concise)
+
+- **Red CI after PR #106 — the browser-check total lock had drifted, now fixed (2026-11-30, `arena/b19fb402-bhagavad-gita`).** PR #106 removed the phone-only “full-width 44px disclosure with a prominent chevron” geometry check along with the `<details>` verse-list toggle it measured (the list is an always-visible `<section>` now), but left `EXPECTED_CHECKS = {"http": 395, "file": 386}` — and `TOTAL_BROWSER_CHECKS = 395` in `run_gita_app.js` — untouched, and was merged while red. Both the PR run (`46406847591`) and the post-merge `main` run (`46406863720`) failed the same single check: `check total drifted: ran 394, locked 395`. Everything else was green (42 generated artifacts reproduce byte for byte, axe over the seven surfaces, the watch() harness self-test, browser suite 394 passed / 0 failed). Fix: the lock now reads `http: 394, file: 385`, `run_gita_app.js` reads `TOTAL_BROWSER_CHECKS = 394`, and README/PROJECT/build.py/this file state the new counts (the document suite asserts those four documents name the locked number). No `source/`, data or generated file changed, so a rebuild is not required; CI is the browser-suite proof.
 
 - **Theme-stage verse list polish:** Previous stops at the first theme or verse; Next wraps forward at the end, labelled First theme or Next: Verse [number], respectively. “Verses in this theme” is an always-visible teal heading with an open verse list and quiet Sanskrit-verse hint on both mobile and desktop (no collapse/expand toggle; only “All themes” remains a collapsed saffron disclosure). Verse rows open their own verse; the old whole-portrait action is removed. Mouse hover highlights a rounded row, with touch feedback in the house touch block. The portrait uses the neutral house border at rest. The paragraph below records the original merged design, not the current action.
 
@@ -106,10 +108,10 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 
 ## 4. Build and test
 
-The current browser suite has 395 browser checks over http and 386 over file://.
+The current browser suite has 394 browser checks over http and 385 over file://.
 
 ```bash
-python3 build.py          # build + all checks (188 Python, 985 doc, 560 health, 9658 study, 19 migration, 15 search, 169-theme stage, backup, offline, 395 browser)
+python3 build.py          # build + all checks (188 Python, 985 doc, 560 health, 9658 study, 19 migration, 15 search, 169-theme stage, backup, offline, 394 browser)
 python3 build.py --fast   # build only
 node run_gita_app.js      # 985 assertions
 node tests/test_data_backup.js
