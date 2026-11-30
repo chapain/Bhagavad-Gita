@@ -149,14 +149,38 @@ function dataMergeImport(imported){
     out.story=Math.max(cur.story||0,im.story||0)?1:0;
     out.themes={};
     const curThemes=cur.themes||{},impThemes=im.themes||{};
+    /* Theme numbers are positions in a map, not stable names: importing a
+       backup made under a different map must not read its flag 4 as ours.
+       Current flags are kept as they are; imported ones are carried across
+       by verse range, and only where that range still exists. With no map on
+       either side, or one shared map, the historical union is still right. */
     for(const t in curThemes) if(curThemes[t]===1) out.themes[t]=1;
-    for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    const curMap=Array.isArray(cur.map)&&cur.map.length?cur.map:null;
+    const impMap=Array.isArray(im.map)&&im.map.length?im.map:null;
+    const sameMap=curMap&&impMap&&curMap.length===impMap.length
+      &&curMap.every(function(r,i){ return r===impMap[i]; });
+    if(!curMap&&!impMap){
+      for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    }else if(curMap&&!impMap){
+      /* Unversioned import: its indices cannot be trusted under our map. */
+    }else if(!curMap&&impMap){
+      /* Fresh record: keep the imported map; lrGet() migrates it later. */
+      for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    }else if(sameMap){
+      for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    }else{
+      for(const t in impThemes){
+        if(impThemes[t]!==1) continue;
+        const j=curMap.indexOf(impMap[+t]);
+        if(j>=0) out.themes[j]=1;
+      }
+    }
     out.held={};
     const curHeld=cur.held||{},impHeld=im.held||{};
     for(const v in curHeld) if(curHeld[v]===1) out.held[v]=1;
     for(const v in impHeld) if(impHeld[v]===1) out.held[v]=1;
-    if(Array.isArray(cur.map)) out.map=cur.map.slice();
-    else if(Array.isArray(im.map)) out.map=im.map.slice();
+    if(Array.isArray(cur.map)&&cur.map.length) out.map=cur.map.slice();
+    else if(Array.isArray(im.map)&&im.map.length) out.map=im.map.slice();
     const curSrs=(cur.srs&&typeof cur.srs==='object')?cur.srs:{};
     const impSrs=(im.srs&&typeof im.srs==='object')?im.srs:{};
     const mergedSrs={};

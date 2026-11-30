@@ -537,7 +537,7 @@
     {
       "range": "1.04–1.09",
       "titles": {
-        "en": "Duryodhana sizes up both armies",
+        "en": "Duryodhana names the warriors of both armies",
         "ne": "दुर्योधन दुवै पक्षका वीरहरूको नाम लिन्छन्",
         "hi": "दुर्योधन दोनों पक्षों के वीरों का नाम गिनाता है"
       },
@@ -4979,7 +4979,7 @@
       "range": "1.31–1.37",
       "titles": {
         "en": "No victory is worth killing his kin",
-        "ne": "आफन्त मारेर विजयको के अर्थ?",
+        "ne": "आफन्त मारेर विजयको अर्थ छैन",
         "hi": "अपनों को मारकर मिली जीत व्यर्थ"
       },
       "descs": {
@@ -4991,7 +4991,7 @@
         {
           "range": "1.31–1.31",
           "titles": {
-            "en": "No good comes from killing one's kin",
+            "en": "No good comes from killing one’s kin",
             "ne": "आफ्ना बन्धुलाई मारेर कल्याण हुँदैन",
             "hi": "अपने बंधुओं को मारने से कल्याण नहीं होता"
           },
@@ -6183,7 +6183,7 @@
     {
       "range": "1.38–1.44",
       "titles": {
-        "en": "The ruin that follows a family's destruction",
+        "en": "The ruin that follows a family’s destruction",
         "ne": "कुल नष्ट भएपछि आउने विनाश",
         "hi": "कुल के नष्ट होने पर आने वाला विनाश"
       },

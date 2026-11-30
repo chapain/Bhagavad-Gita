@@ -24,7 +24,9 @@ function versesMatching(match){
 }
 function verseAt(loc){ const t = DATA[loc.ci].themes[loc.ti]; return sutraAt(t, loc.si).s; }
 function normTxt(s){ return String(s||'').normalize('NFD').toLowerCase(); }
-function searchExactKey(s){ return normTxt(s).replace(/\s+/g, ''); }
+/* Typographic and keyboard apostrophes are one character to a reader, so a
+   query typed with ' reaches a title printed with ’ (and the reverse). */
+function searchExactKey(s){ return normTxt(s).replace(/[’‘]/g, "'").replace(/\s+/g, ''); }
 function hasSearchDiacritics(s){ return /[\u0300-\u036f]/.test(normTxt(s)); }
 /* Search-only ASCII fallback for the IAST verse field. These are deliberate
    keyboard spellings, not the validator's Sanskrit comparison rules. Marked

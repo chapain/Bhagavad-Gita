@@ -2026,7 +2026,9 @@ function versesMatching(match){
 }
 function verseAt(loc){ const t = DATA[loc.ci].themes[loc.ti]; return sutraAt(t, loc.si).s; }
 function normTxt(s){ return String(s||'').normalize('NFD').toLowerCase(); }
-function searchExactKey(s){ return normTxt(s).replace(/\s+/g, ''); }
+/* Typographic and keyboard apostrophes are one character to a reader, so a
+   query typed with ' reaches a title printed with ’ (and the reverse). */
+function searchExactKey(s){ return normTxt(s).replace(/[’‘]/g, "'").replace(/\s+/g, ''); }
 function hasSearchDiacritics(s){ return /[\u0300-\u036f]/.test(normTxt(s)); }
 /* Search-only ASCII fallback for the IAST verse field. These are deliberate
    keyboard spellings, not the validator's Sanskrit comparison rules. Marked
@@ -3461,6 +3463,13 @@ function learnSessionSnapshot(){
     open:typeof lrOpen === 'object' && lrOpen ? lrOpen : {},
     level:typeof LV === 'object' && LV ? LV.level : 'full',
     shown:typeof LV === 'object' && LV ? LV.shown : {}};
+  /* The sub-view is a position in a theme map. Stamp the map so a reload
+     after a revised map (same theme count, different ranges) restarts the
+     chapter's path instead of resuming a verse that now belongs elsewhere —
+     or, worse, being read as "theme finished" by lrTheme()'s k >= vs check. */
+  const ci = Number.isInteger(state.chapter) ? state.chapter : null;
+  if(ci != null && DATA && DATA[ci] && Array.isArray(DATA[ci].themes))
+    snap.map = DATA[ci].themes.map(t=>t.range);
   const quiz = App.drills.capture();
   if(quiz) snap.quiz = quiz;
   if(state.lrAt && state.lrAt.kind === 'free' && FP && FP.v)
@@ -3474,6 +3483,15 @@ function restoreLearnSession(snap){
   const ci = Number.isInteger(snap.chapter) ? snap.chapter : null;
   if(ci == null) return;
   const at = snap.learn.at;
+  /* A saved theme position only means something under the map it was saved
+     with. No stamp (a pre-update tab) or a different stamp: start the path
+     cleanly rather than resuming by a stale index. Held verses and theme
+     completions live in localStorage and are untouched by this. */
+  const ch = DATA && DATA[ci];
+  const map = Array.isArray(snap.learn.map) ? snap.learn.map : null;
+  if(!ch || !Array.isArray(ch.themes) || !map
+     || map.length !== ch.themes.length
+     || !map.every((r,i)=>r === ch.themes[i].range)) return showLearn(ci);
   if(at.kind === 'story'){
     lrTest = snap.learn.test ? 1 : 0;
     lrOpen = snap.learn.open && typeof snap.learn.open === 'object' ? snap.learn.open : {};
@@ -4731,14 +4749,38 @@ function dataMergeImport(imported){
     out.story=Math.max(cur.story||0,im.story||0)?1:0;
     out.themes={};
     const curThemes=cur.themes||{},impThemes=im.themes||{};
+    /* Theme numbers are positions in a map, not stable names: importing a
+       backup made under a different map must not read its flag 4 as ours.
+       Current flags are kept as they are; imported ones are carried across
+       by verse range, and only where that range still exists. With no map on
+       either side, or one shared map, the historical union is still right. */
     for(const t in curThemes) if(curThemes[t]===1) out.themes[t]=1;
-    for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    const curMap=Array.isArray(cur.map)&&cur.map.length?cur.map:null;
+    const impMap=Array.isArray(im.map)&&im.map.length?im.map:null;
+    const sameMap=curMap&&impMap&&curMap.length===impMap.length
+      &&curMap.every(function(r,i){ return r===impMap[i]; });
+    if(!curMap&&!impMap){
+      for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    }else if(curMap&&!impMap){
+      /* Unversioned import: its indices cannot be trusted under our map. */
+    }else if(!curMap&&impMap){
+      /* Fresh record: keep the imported map; lrGet() migrates it later. */
+      for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    }else if(sameMap){
+      for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
+    }else{
+      for(const t in impThemes){
+        if(impThemes[t]!==1) continue;
+        const j=curMap.indexOf(impMap[+t]);
+        if(j>=0) out.themes[j]=1;
+      }
+    }
     out.held={};
     const curHeld=cur.held||{},impHeld=im.held||{};
     for(const v in curHeld) if(curHeld[v]===1) out.held[v]=1;
     for(const v in impHeld) if(impHeld[v]===1) out.held[v]=1;
-    if(Array.isArray(cur.map)) out.map=cur.map.slice();
-    else if(Array.isArray(im.map)) out.map=im.map.slice();
+    if(Array.isArray(cur.map)&&cur.map.length) out.map=cur.map.slice();
+    else if(Array.isArray(im.map)&&im.map.length) out.map=im.map.slice();
     const curSrs=(cur.srs&&typeof cur.srs==='object')?cur.srs:{};
     const impSrs=(im.srs&&typeof im.srs==='object')?im.srs:{};
     const mergedSrs={};

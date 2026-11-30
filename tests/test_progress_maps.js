@@ -69,6 +69,16 @@ test('split old themes do not imply that either new theme has been learned',()=>
   const p=fixture({18:{story:1,themes:{[ix]:1},held:{'18.54':1},map:old}}).get(18);
   assert.equal(p.story,0);assert.deepEqual(p.themes,{});assert.deepEqual(p.held,{'18.54':1});
 });
+test('the Chapter 14 re-cut keeps unchanged themes and drops only the two re-cut ranges',()=>{
+  const old=['14.01–14.04','14.05–14.09','14.10–14.13','14.14–14.18',
+    '14.19–14.21','14.22–14.25','14.26–14.27'];
+  const p=fixture({14:{story:1,themes:{0:1,3:1,4:1,5:1,6:1},
+    held:{'14.19':1,'14.22':1},map:old}}).get(14);
+  assert.equal(p.story,0);
+  assert.deepEqual(p.themes,{'0':1,'3':1,'6':1});
+  assert.deepEqual(p.held,{'14.19':1,'14.22':1});
+  assert.deepEqual(p.map,contract.approved_maps['14']);
+});
 test('out-of-range numeric completion cannot inflate mastery',()=>{
   const p=fixture({3:{story:1,themes:{999:1,1:1},held:{},map:contract.approved_maps['3']}}).get(3);
   assert.deepEqual(p.themes,{'1':1});

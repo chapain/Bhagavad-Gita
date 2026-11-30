@@ -130,7 +130,7 @@ class StudyStructureTests(unittest.TestCase):
 
     def test_title_naming_the_opening_speaker_of_the_speech_is_not_advised(self):
         theme = self.english[1][1]          # 1.04–1.09, mid-Duryodhana speech
-        self.assertEqual(theme[0], 'Duryodhana sizes up both armies')
+        self.assertEqual(theme[0], 'Duryodhana names the warriors of both armies')
         self.assertNotIn('1.04–1.09', ' '.join(self.advisories()))
 
     def test_four_instructions_recur_not_the_entire_verse(self):

@@ -28,8 +28,10 @@ It runs, in order:
         structure and translations (including checker failure proofs)
     3. run_gita_app.js        985 assertions on the compact built document (needs node)
     3a. tests/test_progress_maps.js  saved-learning map migration (needs node)
-    3b. tests/test_search.js   search normalization / result-count regressions (needs node)
-    3c. tests/test_theme_stage_navigation.js  the chapter's 169 themes render one at a time and loop (needs node)
+    3b. tests/test_learn_restore_map.js  a saved learn position is only replayed
+        under the theme map it was saved with (needs node)
+    3c. tests/test_search.js   search normalization / result-count regressions (needs node)
+    3d. tests/test_theme_stage_navigation.js  the chapter's 169 themes render one at a time and loop (needs node)
     4. browser_checks.py      394 live-browser checks over http (385 over file://): behaviour
                               plus per-context error capture and desktop/light-dark axe sweeps (needs playwright)
     5. source/check_artifact_drift.py  that the COMMIT reproduces itself: every
@@ -38,7 +40,7 @@ It runs, in order:
     6. source/prove_data_only.py  (only with --prove, and always in CI) that the
                                published site is the source as written
 
-Node-dependent checks (steps 3–3c) and the browser check (step 4) are
+Node-dependent checks (steps 3–3d) and the browser check (step 4) are
 skipped with warnings if Node / Playwright are missing — the build itself still
 completes.
 """
@@ -135,6 +137,8 @@ def main():
         ok &= run([node, "run_gita_app.js"], ROOT, "document tests", tail=6)
         ok &= run([node, "tests/test_progress_maps.js"], ROOT,
                   "saved-learning map migration", tail=3)
+        ok &= run([node, "tests/test_learn_restore_map.js"], ROOT,
+                  "learn position vs theme map", tail=3)
         ok &= run([node, "tests/test_search.js"], ROOT,
                   "search normalization regressions", tail=3)
         ok &= run([node, "tests/test_theme_stage_navigation.js"], ROOT,

@@ -2786,9 +2786,9 @@
     {
       "range": "18.18–18.22",
       "titles": {
-        "en": "Knowledge, action and agent under the three guṇas",
-        "ne": "तीन गुणअनुसार ज्ञान, कर्म र कर्ता",
-        "hi": "तीन गुणों के अनुसार ज्ञान, कर्म और कर्ता"
+        "en": "Knowledge under the three guṇas",
+        "ne": "तीन गुणअनुसार ज्ञान",
+        "hi": "तीन गुणों के अनुसार ज्ञान"
       },
       "descs": {
         "en": "After naming the impulse and basis of action, Kṛṣṇa classifies knowledge: seeing the one, seeing separate beings, or clinging to a fragment as the whole.",
@@ -5095,12 +5095,12 @@
     {
       "range": "18.33–18.35",
       "titles": {
-        "en": "Three kinds of resolve: what do you hold?",
-        "ne": "धृतिका तीन प्रकार: के समात्छौ?",
-        "hi": "धृति के तीन प्रकार: क्या पकड़े हो?"
+        "en": "Three kinds of fortitude: steady, fruit-seeking, stubborn",
+        "ne": "धृतिका तीन प्रकार: स्थिर, फलाकांक्षी, हठी",
+        "hi": "धृति के तीन प्रकार: स्थिर, फल-लोभी, हठी"
       },
       "descs": {
-        "en": "Resolve holds mind and senses steadily, clings to aims for their fruit, or refuses to release sleep, fear and sorrow. The guṇas shape what persists.",
+        "en": "Fortitude holds mind and senses steadily, clings to aims for their fruit, or refuses to release sleep, fear and sorrow. The guṇas shape what persists.",
         "ne": "धृतिले मन र इन्द्रिय स्थिर राख्छ, फलका लागि पुरुषार्थ समात्छ वा निद्रा, भय र शोक छोड्दैन। गुणअनुसार टिकिरहने कुरा फरक हुन्छ।",
         "hi": "धृति मन और इंद्रियाँ स्थिर रखती है, फल के लिए पुरुषार्थ पकड़ती है या निद्रा, भय और शोक नहीं छोड़ती। गुणों से टिके रहने का रूप बदलता है।"
       },
@@ -6509,7 +6509,7 @@
         {
           "range": "18.42–18.42",
           "titles": {
-            "en": "The brāhmaṇa's duty, born of his nature",
+            "en": "The brāhmaṇa’s duty, born of his nature",
             "ne": "ब्राह्मणको स्वभावजन्य कर्म",
             "hi": "ब्राह्मण का स्वभावजन्य कर्म"
           },
@@ -6666,7 +6666,7 @@
         {
           "range": "18.43–18.43",
           "titles": {
-            "en": "The kṣatriya's duty, born of his nature",
+            "en": "The kṣatriya’s duty, born of his nature",
             "ne": "क्षत्रियको स्वभावजन्य कर्म",
             "hi": "क्षत्रिय का स्वभावजन्य कर्म"
           },
@@ -6830,7 +6830,7 @@
         {
           "range": "18.44–18.44",
           "titles": {
-            "en": "The vaiśya's and the śūdra's duty",
+            "en": "The vaiśya’s and the śūdra’s duty",
             "ne": "वैश्य र शूद्रको कर्म",
             "hi": "वैश्य और शूद्र का कर्म"
           },
@@ -7124,7 +7124,7 @@
         {
           "range": "18.46–18.46",
           "titles": {
-            "en": "Worship the source through one's own work",
+            "en": "Worship the source through one’s own work",
             "ne": "आफ्नो कर्मद्वारा स्रोतको पूजा",
             "hi": "अपने कर्म द्वारा स्रोत की पूजा"
           },
@@ -7281,7 +7281,7 @@
         {
           "range": "18.47–18.47",
           "titles": {
-            "en": "One's own duty is better",
+            "en": "One’s own duty is better",
             "ne": "आफ्नो धर्म अरूको भन्दा श्रेष्ठ",
             "hi": "अपना धर्म पराए धर्म से श्रेष्ठ"
           },
@@ -10563,7 +10563,7 @@
         {
           "range": "18.68–18.68",
           "titles": {
-            "en": "The teacher's reward",
+            "en": "The teacher’s reward",
             "ne": "सिकाउनेको फल",
             "hi": "सिखाने वाले का फल"
           },
@@ -11248,7 +11248,7 @@
         {
           "range": "18.72–18.72",
           "titles": {
-            "en": "The Lord's question",
+            "en": "The Lord’s question",
             "ne": "भगवान्को प्रश्न",
             "hi": "भगवान् का प्रश्न"
           },

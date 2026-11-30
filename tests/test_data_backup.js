@@ -4,9 +4,11 @@
 
 const fs = require('fs');
 const path = require('path');
+const assert = require('assert/strict');
 
 const ROOT = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const CONTRACT = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 
 // Extract the data module source from the built shell (it is inlined)
 function mustContain(re, label){
@@ -152,6 +154,42 @@ if(mergedStreak.length !== 2 || !mergedStreak.includes("2026-10-18") || !mergedS
   process.exit(1);
 }
 console.log('PASS: SRS merge (max box + earliest due tie-break) and streak union');
+
+// Theme numbers are map positions: a backup made under a different map must not
+// mark one of today's themes by reading its index across the boundary.
+{
+  const old14 = ['14.01–14.04','14.05–14.09','14.10–14.13','14.14–14.18',
+    '14.19–14.21','14.22–14.25','14.26–14.27'];
+  const cur14 = CONTRACT.approved_maps['14'];
+  function mergeLearn(cur, imp){
+    const store = { gitaLearn: JSON.stringify(cur), gitaFavs: '[]', gitaFavNotes: '{}' };
+    const c = vm.createContext({
+      localStorage: { getItem: k => store[k] || null, setItem: (k, v) => { store[k] = v; } },
+      FAV: [], FAVNOTE: {}, esc: s => String(s), numL: s => String(s), L: k => k
+    });
+    vm.runInContext(html.slice(dataStart, dataEnd), c);
+    const res = c.dataMergeImport({ version: 1, data: { favs: [], learn: imp } });
+    assert.equal(res.ok, true);
+    return JSON.parse(store.gitaLearn);
+  }
+  let m = mergeLearn({ 14: { story: 1, themes: { 0: 1 }, held: {}, map: cur14 } },
+                     { 14: { story: 0, themes: { 3: 1 }, held: {}, map: cur14 } });
+  assert.deepEqual(m['14'].themes, { 0: 1, 3: 1 }, 'same map: union');
+  m = mergeLearn({ 14: { story: 1, themes: { 0: 1 }, held: {}, map: cur14 } },
+                 { 14: { story: 0, themes: { 5: 1 }, held: {}, map: old14 } });
+  assert.deepEqual(m['14'].themes, { 0: 1 }, 'different map: old 14.22–14.25 is not a current theme');
+  m = mergeLearn({ 14: { story: 0, themes: {}, held: {}, map: cur14 } },
+                 { 14: { story: 0, themes: { 2: 1 }, held: {}, map: old14 } });
+  assert.deepEqual(m['14'].themes, { 2: 1 }, 'surviving range 14.10–14.13 keeps its theme');
+  m = mergeLearn({}, { 14: { story: 1, themes: { 4: 1 }, held: { '14.19': 1 }, map: old14 } });
+  assert.deepEqual(m['14'].map, old14, 'fresh device keeps the imported map for lrGet()');
+  assert.deepEqual(m['14'].themes, { 4: 1 });
+  m = mergeLearn({ 14: { story: 0, themes: {}, held: {}, map: [] } },
+                 { 14: { story: 0, themes: { 4: 1 }, held: {}, map: old14 } });
+  assert.deepEqual(m['14'].map, old14, 'an empty stored map does not shadow a real imported one');
+  assert.deepEqual(m['14'].themes, { 4: 1 });
+  console.log('PASS: backup merge reads imported theme mastery by its own verse-range map');
+}
 
 
 
