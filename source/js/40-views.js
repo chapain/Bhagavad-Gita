@@ -238,66 +238,53 @@ function chTitle(ch){
     : name;
   return `<div class="view-title fade-in" role="heading" aria-level="2">${head}</div>`;
 }
-/* One chapter view: keep the theme map visible first, with each theme's range
-   ahead of its title. Opening a theme reveals its description and verse cards;
-   a verse card opens the Phase-3.2 sheet. showVerses stays as the alias for
-   back-links and saved routes; a theme anchor opens that theme. */
+/* One chapter view — the theme stage (42-theme-stage.js). One theme at a time:
+   a portrait with the chapter's map above it, Previous/Next below, the
+   "All themes" list as the escape hatch. The portrait opens the verse sheet
+   at the theme's first verse. showVerses stays as the alias for back-links,
+   saved routes and the generated pages' #theme= links; a theme anchor puts
+   that theme on the stage. */
 function showChapter(ci, anchorTi){
   if(!GITA_CH[ci+1]||!GITA_CH[ci+1].themes){ loadChapter(ci+1).then(()=>showChapter(ci,anchorTi)).catch(gitaLoadFail); return; }
   if(!DATA[ci]||!DATA[ci].themes){ showWelcome(); return; }
-  const ch = DATA[ci];
+  const ch = DATA[ci], n = ch.themes.length;
   /* A stale #theme= link (the study maps were renumbered in 15 chapters) can
-     name a theme this chapter no longer has. Open the chapter without an
-     anchor rather than one nothing matches; the guards downstream (the live
-     label, the crumb, the scroll) then all see a theme that exists. */
-  const at = (anchorTi != null && ch.themes[anchorTi] != null) ? anchorTi : null;
-  App.session.update({view:'chapter', chapter:ci,
-    section:state.section || Math.ceil(ch.num/6), theme:at});
+     name a theme this chapter no longer has. Open the chapter where the reader
+     last left it — or at its first theme — rather than on one nothing
+     matches; the stage then shows a theme that exists. The way is derived from
+     the chapter number, never from where the reader came from, so a hop from
+     chapter 6 to 7 carries the right breadcrumb. */
+  const asked = (anchorTi != null && anchorTi >= 0 && anchorTi < n) ? anchorTi : null;
+  const recall = stageRecall(ci);
+  const at = asked != null ? asked : (recall != null ? Math.min(recall, n - 1) : 0);
+  App.session.update({view:'chapter', chapter:ci, section:Math.ceil(ch.num/6), theme:at});
   persistView(); renderCrumbs();
-  const themeSec = (at != null) ? numL(at+1) : '';
-  const body = ch.themes.map((t,ti)=>{
-    // openModal/sutraAt index within this theme, not across the chapter.
-    let themeSi = 0;
-    const verseCards = t.parts.map(p=>{
-      const s = p.sutras[0];
-      const si = themeSi++;
-      /* The paraphrase is printed whole, not cut at 90 characters (the cut
-         lived here until 2026-10-18): a reader working through the theme map
-         stays in the chapter and wants the complete thought under each
-         title — the longest paraphrase in the corpus is ~190 characters,
-         four or five card lines. Clicking a card still opens the sheet for
-         the Sanskrit and the word-by-word reading. */
-      return `<div class="mini" role="button" tabindex="0" onclick="App.reader.open(${ci},${ti},${si},'theme',null,this)">
-        <div class="vnum">${L('verse')} ${fmtNL(s.n)}</div>
-        <div class="vtitle">${esc(T(p.titles))}</div>
-        <div class="vhint">${esc(T(s.paras))}</div>
-      </div>`;
-    }).join('');
-    return `<details class="ch-theme" id="theme-${ti}"${at===ti?' open':''}>
-      <summary class="ch-theme-head">
-        <span class="rng">${fmtRangeL(t.range)}</span>
-        <span class="ch-theme-name" role="heading" aria-level="3">${esc(T(t.titles))}</span>
-      </summary>
-      <div class="ch-theme-body">
-        <p class="ch-theme-desc">${esc(T(t.descs))}</p>
-        <div class="grid verses">${verseCards}</div>
-      </div>
-    </details>`;
-  }).join('');
+  stageRemember(ci, at);
   view.innerHTML = `
-    ${wayCrumbs([[L('sections_title'), 'showSections()'], [wayName(Math.ceil(ch.num/6)), `showChapters(${Math.ceil(ch.num/6)})`], [`${L('chapter')} ${numL(ch.num)}${themeSec?' · '+L('theme_sg')+' '+themeSec:''}`, null]])}
+    ${wayCrumbs([[L('sections_title'), 'showSections()'], [wayName(Math.ceil(ch.num/6)), `showChapters(${Math.ceil(ch.num/6)})`], [`${L('chapter')} ${numL(ch.num)}`, null]])}
     ${chTitle(ch)}
     ${modeSwitch(ci)}
-    <div class="view-sub fade-in">${esc(T(ch.subs))} — ${L('click_hint')}.</div>
-    <div class="ch-flow fade-in">${body}${colophonHtml(ch)}</div>` + backFoot(`showChapters(${state.section||0})`, L('back_chapters'));
-  /* If an anchor theme was requested (deep link / back), scroll to it. */
-  if(at != null){
+    <div class="view-sub fade-in">${esc(T(ch.subs))}</div>
+    <div class="ch-flow stage fade-in" id="themeStage">
+      <div class="stage-head">
+        <span class="stage-count" id="stageCount">${esc(themeCountText(at, n))}</span>
+        ${stageRailHtml(ch, at)}
+      </div>
+      <div class="stage-slot" id="stageSlot">${stagePortraitHtml(ch, at, '')}</div>
+      <div class="stage-nav">
+        <button type="button" class="stage-btn" onclick="App.views.themeStep(-1)">${esc(L('prev_theme'))}</button>
+        <span class="stage-keys" aria-hidden="true">← →</span>
+        <button type="button" class="stage-btn" onclick="App.views.themeStep(1)">${esc(L('next_theme'))}</button>
+      </div>
+      ${stageContentsHtml(ch, at)}
+      ${at === n - 1 ? colophonHtml(ch) : ''}
+    </div>` + stageFoot(ci);
+  /* A theme asked for by name (deep link / back / search result) is scrolled
+     to; the first visit to a chapter just shows the stage where it sits. */
+  if(asked != null){
     requestAnimationFrame(()=>{
-      const el = document.getElementById('theme-'+at);
-      if(el){
-        el.open = true;
-        if(!GITA_RESTORING) el.scrollIntoView({behavior:'smooth', block:'start'});
-      }
+      const el = document.getElementById('themeStage');
+      if(el && !GITA_RESTORING) el.scrollIntoView({behavior:'smooth', block:'start'});
     });
   }
 }
@@ -319,6 +306,11 @@ App.views = Object.freeze({
   chapters: showChapters,
   chapter: showChapter,
   verses: showVerses,
+  /* the theme stage (42-theme-stage.js): put a theme on the stage of the open
+     chapter, or step by ±1 (wrapping); reached from the stage's own controls,
+     ←/→ (50-reader.js) and the phone swipe (60-runtime.js). */
+  theme: showThemeStage,
+  themeStep,
   breadcrumbs: wayCrumbs,
   wayName,
   chapterTitle: chTitle,

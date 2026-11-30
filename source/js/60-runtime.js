@@ -18,7 +18,9 @@ document.addEventListener('visibilitychange', ()=>{
   if(document.visibilityState === 'hidden') saveSessionSnapshot();
 });
 
-/* Learn-by-heart: swipe between verses of the open theme (same as Previous/Next). */
+/* Learn-by-heart: swipe between verses of the open theme (same as Previous/Next).
+   The theme stage (42-theme-stage.js) answers the same gesture with the chapter's
+   themes — swipe left → next theme, swipe right → previous. */
 (function(){
   const el = document.getElementById('view'); if(!el) return;
   let x0=null, y0=null, t0=0, lock=null;
@@ -42,6 +44,7 @@ document.addEventListener('visibilitychange', ()=>{
     x0 = null;
     if(dt > 800 || Math.abs(dx) < 60) return;
     if(state.view === 'learn') App.learn.navigate(dx < 0 ? 1 : -1);
+    else if(state.view === 'chapter') App.views.themeStep(dx < 0 ? 1 : -1);
   }, {passive:true});
 })();
 

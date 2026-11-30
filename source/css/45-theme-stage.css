@@ -1,0 +1,144 @@
+  /* ---------- the theme stage: one theme at a time (42-theme-stage.js) ----------
+     Owner 2026-11-30: "man doesn't like to see a lot of things at once." The
+     chapter is a circle of themes; the portrait is the one thing on screen.
+     Owner, same day, on the first draft: it had borrowed Learn by heart's
+     look (filled saffron pill, glow, hover lift) — "use the earlier UI". So
+     the portrait is the chapter card the app always had (20-learn.css
+     .ch-theme / foundation .card): hairline paper, saffron only on the
+     numbers, teal serif name, the action as the house .go link. The house
+     idiom (foundation.css, owner 2026-09-02): "saffron = something you act
+     on, teal = something already yours", 2px hairline, "not gaudy". */
+  .stage{ gap:18px; max-width:840px; }
+  /* the chapter's map: where you are, and the shape of the chapter — one tick
+     per theme, as wide as the theme is long. Quiet until the current one. */
+  .stage-head{ display:flex; align-items:center; gap:16px; min-height:32px; }
+  .stage-count{ color:var(--saffron-text); font:700 .8rem/1 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
+                letter-spacing:.03em; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .stage-rail{ flex:1; display:flex; align-items:center; gap:3px; height:32px; min-width:0; cursor:pointer; border-radius:6px; }
+  .stage-rail:focus-visible{ outline:2px solid var(--focus); outline-offset:4px; }
+  .stage-tick{ position:relative; flex:var(--w,1) 1 0; min-width:0; height:100%; }
+  .stage-tick::before{ content:''; position:absolute; left:0; right:0; top:50%; height:4px; margin-top:-2px;
+                       border-radius:2px; background:var(--line); transition:background .15s, height .15s, margin-top .15s; }
+  .stage-tick.on::before{ height:10px; margin-top:-5px; background:var(--saffron); }
+  @media (hover:hover){ .stage-rail:hover .stage-tick::before{ background:var(--saffron-line); }
+                        .stage-rail:hover .stage-tick.on::before{ background:var(--saffron); } }
+  /* the portrait: label and range on the folio line, the name, the thought,
+     one action. The card IS the action (the button's ::after stretches over
+     it): one control, never a card inside a button. The house card: paper,
+     1px hairline, the 2px saffron leading edge, no glow, no lift — the door
+     warms (teal-soft) on hover exactly as every .card does. Every hover here
+     is mouse-only (@media hover:hover); its touch cancel and :active answer
+     live in the ONE house touch block in 50-reader-shell.css. */
+  .stage-portrait{ position:relative; overflow:hidden; cursor:pointer; display:flex; flex-direction:column;
+                   padding:clamp(18px,2.6vw,26px) clamp(18px,3vw,30px) clamp(16px,2.4vw,22px);
+                   border:1px solid var(--line); border-left:2px solid var(--saffron); border-radius:12px;
+                   min-height:clamp(240px,38vh,340px); background:var(--paper);
+                   box-shadow:0 1px 2px rgba(var(--shadow),.05);
+                   transition:border-color .15s, background .15s, box-shadow .15s; }
+  @media (hover:hover){
+    .stage-portrait:hover, .card.stage-portrait:hover{ border-color:var(--saffron); border-left-color:var(--saffron);
+                           background:var(--teal-soft); box-shadow:0 3px 12px rgba(var(--shadow),.08); }
+    .stage-portrait:hover .w-arrow{ transform:translateX(3px); }
+  }
+  .stage-top{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:8px; }
+  /* the folio: "Theme 1" as a small saffron eyebrow — numbered in the reader's
+     script (Latin in English, Devanagari in ne/hi), not a bare digit */
+  .stage-num{ color:var(--saffron-text); font:700 .8rem/1 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
+              letter-spacing:.03em; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .stage-range{ color:var(--saffron-text); font-weight:700; font-size:.8rem; letter-spacing:.03em; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .stage-portrait .stage-title{ font-family:Georgia,"Noto Serif Devanagari",serif; font-weight:700; color:var(--teal);
+                                font-size:clamp(1.3rem,2vw,1.6rem); line-height:1.3; margin:0 0 10px; }
+  html[lang="ne"] .stage-portrait .stage-title, html[lang="hi"] .stage-portrait .stage-title{ line-height:1.42; }
+  .stage-portrait .stage-desc{ flex:1 1 auto; margin:0 0 18px; color:var(--ink-soft); font-size:.98rem; line-height:1.65; max-width:60ch; }
+  /* the action is the house .go link (foundation: saffron, bold, with the
+     arrow) — a chapter card never had a filled button and does not now */
+  .stage-portrait .stage-cta{ align-self:flex-start; display:inline-flex; align-items:center; gap:8px; min-height:44px; margin:0;
+                              padding:8px 2px; background:none; border:0; border-radius:6px;
+                              color:var(--saffron-text); font-weight:700; font-size:.92rem; box-shadow:none; }
+  /* the whole card is the action — except the contents list, which is its own
+     set of controls: they sit above the stretched ::after */
+  .stage-cta::after{ content:''; position:absolute; inset:0; z-index:0; }
+  .stage-parts{ position:relative; z-index:1; }
+  .stage-cta .w-arrow{ display:inline-block; transition:transform .15s; }
+  .stage-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+  /* "In this theme": the parts as a contents list — number, title, one line
+     each; a tap opens the sheet at that verse. A table of contents, not
+     cards: no fills, no shadows, a hairline above. The markup opens it from
+     768px (42-theme-stage.js — a closed <details> hides its content natively,
+     so CSS cannot do it); under that it is a normal disclosure and the action
+     stays the one next step — the same grammar as "All themes". */
+  .stage-parts{ margin:0 0 14px; border-top:1px solid var(--line); padding-top:6px; }
+  .stage-parts summary{ list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; padding:8px 2px;
+                        color:var(--teal); font:600 .84rem/1.25 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
+  .stage-parts summary::-webkit-details-marker{ display:none; }
+  .stage-parts summary:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; border-radius:6px; }
+  @media (hover:hover){ .stage-parts summary:hover{ color:var(--saffron-text); } }
+  .stage-parts .stage-chev{ font-size:.72rem; }
+  .stage-parts[open] .stage-chev{ transform:rotate(180deg); }
+  @media (min-width:768px){ .stage-parts > summary{ display:none; } }
+  .part-list{ list-style:none; margin:2px 0 4px; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:0 18px; }
+  .part-list li{ min-width:0; }
+  .stage-part{ width:100%; display:flex; align-items:baseline; gap:10px; text-align:left; padding:8px 8px 8px 2px; min-height:40px;
+               background:transparent; border:0; border-bottom:1px solid color-mix(in srgb, var(--line) 60%, transparent); border-radius:0;
+               cursor:pointer; color:var(--ink); font-family:Georgia,"Noto Serif Devanagari",serif; font-size:.9rem; line-height:1.4;
+               transition:background .15s, color .15s; }
+  .part-n{ flex:0 0 auto; color:var(--saffron-text); font:700 .74rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;
+           font-variant-numeric:tabular-nums; white-space:nowrap; min-width:3.2ch; }
+  .part-t{ min-width:0; }
+  @media (hover:hover){ .stage-part:hover{ background:var(--teal-soft); color:var(--teal); } }
+  .stage-part:active{ background:var(--teal-soft); }
+  .stage-part:focus-visible{ outline:2px solid var(--focus); outline-offset:-2px; border-radius:4px; }
+  /* Previous / Next: one row under the portrait, the same place every time,
+     so a thumb that has found it once keeps finding it. */
+  .stage-nav{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .stage-btn{ background:none; border:0; padding:10px 8px; min-height:44px; border-radius:10px; cursor:pointer;
+              color:var(--teal); font-weight:700; font-size:.92rem; transition:color .15s; }
+  @media (hover:hover){ .stage-btn:hover{ color:var(--saffron-text); background:var(--teal-soft); } }
+  .stage-btn:active{ color:var(--saffron-dark); background:var(--teal-soft); }
+  .stage-btn:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+  .stage-keys{ display:none; color:var(--muted); font:600 .78rem/1 system-ui,-apple-system,"Segoe UI",sans-serif; letter-spacing:.14em; }
+  @media (hover:hover) and (pointer:fine){ .stage-keys{ display:inline; } }
+  /* the escape hatch: every theme by name — one quiet line until asked */
+  .stage-contents{ border-top:1px solid var(--line); padding-top:10px; }
+  .stage-contents summary{ list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; padding:8px 4px;
+                           color:var(--teal); font:600 .86rem/1.25 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
+  .stage-contents summary::-webkit-details-marker{ display:none; }
+  .stage-contents summary:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; border-radius:6px; }
+  @media (hover:hover){ .stage-contents summary:hover{ color:var(--saffron-text); } }
+  .stage-chev{ color:var(--ink-soft); transition:transform .16s; }
+  .stage-contents[open] .stage-chev{ transform:rotate(180deg); }
+  .stage-toc{ list-style:none; margin:8px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:4px 10px; }
+  .stage-toc-btn{ width:100%; min-height:40px; display:flex; align-items:baseline; gap:10px; text-align:left; padding:9px 10px;
+                  background:transparent; border:1px solid transparent; border-radius:10px; cursor:pointer; color:var(--ink);
+                  font-family:Georgia,"Noto Serif Devanagari",serif; font-size:.92rem; line-height:1.35; transition:background .15s, border-color .15s; }
+  @media (hover:hover){ .stage-toc-btn:hover{ background:var(--teal-soft); border-color:var(--line); } }
+  .stage-toc-btn:active{ background:var(--teal-soft); }
+  .stage-toc-btn:focus-visible{ outline:2px solid var(--focus); outline-offset:-2px; }
+  .stage-toc-btn.on{ background:var(--saffron-soft); border-color:var(--saffron-soft); }
+  .toc-rng{ flex:0 0 auto; color:var(--saffron-text); font:700 .74rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;
+            font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .toc-name{ min-width:0; }
+  .stage .colophon{ margin:6px 0 0; }
+  /* the chapter's exits: back to its six, and on to the next chapter */
+  .stage-foot{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+  .back-top.stage-next-ch{ border-color:var(--teal); color:var(--teal); }
+  .back-top.stage-next-ch:active{ filter:brightness(.93); }
+  /* a step travels in from the side it came from; the first paint is still */
+  @keyframes stageNext{ from{ opacity:0; transform:translateX(28px); } to{ opacity:1; transform:none; } }
+  @keyframes stagePrev{ from{ opacity:0; transform:translateX(-28px); } to{ opacity:1; transform:none; } }
+  .stage-next{ animation:stageNext .26s ease-out; }
+  .stage-prev{ animation:stagePrev .26s ease-out; }
+  @media (max-width:640px){
+    .stage{ gap:12px; }
+    .stage-portrait{ padding:16px 16px 14px; min-height:0; }
+    .stage-portrait .stage-title{ font-size:1.3rem; margin-bottom:8px; }
+    .stage-portrait .stage-desc{ font-size:.96rem; margin-bottom:14px; }
+    .stage-portrait .stage-cta{ align-self:stretch; justify-content:space-between; }
+    .stage-toc{ grid-template-columns:1fr; }
+  }
+  @media print{
+    .stage-rail, .stage-nav, .stage-keys, .stage-cta, .stage-contents{ display:none !important; }
+    .stage-parts > summary{ display:none; } .stage-parts .part-list{ display:grid !important; }
+    .stage-part{ min-height:0; padding:4px 0; }
+    .stage-portrait{ box-shadow:none; border:0; padding:0; min-height:0; }
+  }

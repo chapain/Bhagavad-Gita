@@ -225,5 +225,5 @@
     .modal-bg.open{ position:static !important; background:transparent !important; padding:0 !important; }
     .modal{ max-width:100% !important; max-height:none !important; overflow:visible !important;
             box-shadow:none !important; border:0 !important; padding:0 !important; }
-    .ch-verse, .mini, .m-whole-verse, .pada-box{ break-inside:avoid; }
+    .ch-verse, .mini, .m-whole-verse, .pada-box, .stage-portrait{ break-inside:avoid; }
   }

@@ -347,11 +347,9 @@ function fillModal(){
       ${state.mode==='random'
         ? `<button class="m-random" onclick="App.library.randomVerse()">${ICONS.shuffle}<span>${esc(L('next_random'))}</span></button>`
         : state.mode==='theme'
-          ? `<button onclick="navSutra(-1)" ${(state.idx>state.pStart||state.theme>0)?'':'disabled'}>${(state.idx===state.pStart && state.theme>0)?L('prev_theme'):L('previous')}</button>
+          ? `<button onclick="navSutra(-1)">${L('previous')}</button>
              <span class="m-count">${Lof(state.idx-state.pStart+1, state.pEnd-state.pStart+1)}</span>
-             ${state.idx===state.pEnd && state.theme===DATA[state.chapter].themes.length-1
-               ? `<button class="m-back" onclick="backToTheme()">${esc(L('back_to_theme'))}</button>`
-               : `<button onclick="navSutra(1)">${state.idx===state.pEnd?L('next_theme'):L('next')}</button>`}`
+             <button onclick="navSutra(1)">${L('next')}</button>`
           : state.mode==='book'
           ? `<button onclick="navSutra(-1)" ${state.gpos>0?'':'disabled'}>${L('previous')}</button>
              <span class="m-count">${Lof(state.gpos+1, App.library.count())}</span>
@@ -395,17 +393,12 @@ function navSutra(d){
   let chapter=state.chapter, theme=state.theme, idx=state.idx,
       gpos=state.gpos, navIdx=state.navIdx, pStart=state.pStart, pEnd=state.pEnd;
   if(state.mode === 'theme'){
-    const n = idx + d;
-    if(n >= pStart && n <= pEnd) idx = n;
-    else if(d > 0 && theme + 1 < DATA[chapter].themes.length){
-      theme += 1;
-      const b = themeBounds(DATA[chapter].themes[theme]);
-      pStart = b.start; pEnd = b.end; idx = b.start;
-    } else if(d < 0 && theme > 0){
-      theme -= 1;
-      const b = themeBounds(DATA[chapter].themes[theme]);
-      pStart = b.start; pEnd = b.end; idx = b.end;
-    } else return;
+    /* The theme is a circle (owner 2026-11-30): the sheet was opened from the
+       theme's portrait, so Previous/Next walk THIS theme and wrap at both
+       ends — the count says where you are. Crossing into the next theme here
+       would skip the portraits and make the theme level pointless. */
+    const span = pEnd - pStart + 1;
+    idx = pStart + (((idx - pStart + d) % span) + span) % span;
   } else if(state.mode === 'book'){
     gpos = Math.max(0, Math.min(App.library.count()-1, (gpos || 0) + d));
     const loc = App.library.locationAt(gpos);
@@ -425,7 +418,6 @@ function navSutra(d){
   const title = $('#modalTitle'); if(title) title.focus({preventScroll:true});
   const m = $('#modal'); if(m) m.scrollTo({top:0, behavior:'smooth'});
 }
-function backToTheme(){ closeModal(); App.views.verses(state.chapter, state.theme); }
 /* ---------- D2: one word, all three glosses ----------
    It sits on the word rows, never the verse line: the printed verse is
    sandhi-joined (2.47 prints कर्मण्येवाधिकारस्ते as one token while its words
@@ -542,6 +534,13 @@ document.addEventListener('keydown', e=>{
   if(state.view === 'learn' && App.learn.canNavigate()){
     if(e.key==='ArrowLeft'){ e.preventDefault(); App.learn.navigate(-1); }
     if(e.key==='ArrowRight'){ e.preventDefault(); App.learn.navigate(1); }
+    return;
+  }
+  /* The theme stage (42-theme-stage.js): ←/→ move between the chapter's
+     themes, the same keys the sheet uses for its verses. */
+  if(state.view === 'chapter' && document.getElementById('themeStage')){
+    if(e.key==='ArrowLeft'){ e.preventDefault(); App.views.themeStep(-1); }
+    if(e.key==='ArrowRight'){ e.preventDefault(); App.views.themeStep(1); }
   }
 });
 

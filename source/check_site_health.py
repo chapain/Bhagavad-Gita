@@ -423,6 +423,17 @@ ok('<a href="#view" class="skip-link" id="skipLink">' in idx and ".skip-link{" i
 # 375,000, so the room is 9,121 characters instead of 1,269. Module headroom:
 # 225 (library) / 111 (learn) / 154 (reader); 20-learn.js at 589 lines is still
 # the next tightest.
+# 2026-11-30: the chapter view became the theme stage — one theme portrait at
+# time, a slider rail, Previous/Next, a contents list, its own stylesheet. A
+# real feature replacing the all-themes outline, so the cap moves for it, as it
+# did twice on 2026-11-04: 42-theme-stage.js + 45-theme-stage.css are new, the
+# outline's CSS left 20-learn.css, five strings joined the three dictionaries.
+# Shell 372,538 → 395,846 with the stage and its contents list — over even the
+# moved cap — until the build stopped shipping CSS comments (2026-11-30, see
+# build_gita.py APP_CSS): 24,670 characters of the owner's "why" were riding
+# along to every phone. Stripped at build time, the shell is 370,687 — SMALLER
+# than before the stage — so the cap returns to the original 375,000 with
+# ~4,300 of room. Measure before moving a number; this one did not need to move.
 ok(len(idx) < 375000, f"the shell should stay lean; it is {len(idx)} characters")
 
 

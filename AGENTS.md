@@ -39,6 +39,8 @@ rather than silently rewriting it to fit new glosses.
 ## Edit here
 
 - All chapter/verse content: `source/ch<N>.json`
+- The chapter page's theme stage: `source/js/42-theme-stage.js`,
+  `source/css/45-theme-stage.css` (the route stays in `40-views.js`)
 - Shell document: `source/app.html`
 - Ordered feature styles and behavior: `source/css/*.css`, `source/js/*.js`
   (the exact concatenation order is declared in `source/build_gita.py`)
@@ -52,6 +54,7 @@ rather than silently rewriting it to fit new glosses.
 - Reviewed maps/progress migration: `source/study_map_contract.json`
 - Build, schema and checks: `source/build_gita.py`, `source/schema.py`,
   `source/check_*.py`
+- The theme stage on all 169 themes: `tests/test_theme_stage_navigation.js`.
 - Architecture contracts: `tests/test_source_modules.py`. Update this test with
   an intentional boundary change; do not weaken it merely to admit a shortcut.
   No JS module may exceed **700 lines**: when one nears it, split along a real
@@ -85,8 +88,16 @@ restore 700 share pages or promise `file://` operation.
 
 ## Current design contracts
 
-- One unified chapter view: collapsed theme outlines expand to verse cards. Do
-  not restore retired per-theme or continuous-reading views.
+- The chapter view is the theme stage (`42-theme-stage.js` / `45-theme-stage.css`,
+  owner 2026-11-30): ONE theme at a time as a portrait — numeral, range, title,
+  description, one action — under a `role="slider"` rail of ticks, with
+  Previous/Next, ←/→ and swipe. The chapter's themes form a circle (both
+  directions wrap); "Theme n of m" is always visible. The portrait opens the
+  verse sheet at the theme's first verse, and the sheet loops inside the theme.
+  "All themes" stays as a collapsed list; the colophon prints under the last
+  theme only; the chapter remembers the last theme read. Do not restore the
+  all-themes outline, the verse-card grid, cross-theme Next in the sheet, or the
+  retired per-theme / continuous-reading views.
 - A verse opens as a sheet. Canonical `d`/`t` produces two non-speaker display
   lines; `flow` supplies four pādas, speakers and five-field word rows.
 - Word meanings are disclosed directly below the whole verse, before the
