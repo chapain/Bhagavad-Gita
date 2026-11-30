@@ -44,6 +44,18 @@
      nothing. */
   .lr-step.now{ border-left:2px solid var(--saffron-line);}
   .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 45%, var(--paper));}
+  /* The steps are cards like every other card in the app (.card, .mini,
+     .th-flow .theme, .stage-portrait), so they warm like one on hover:
+     saffron edge, teal-soft wash, the same lift. The leading edge keeps
+     its state colour — saffron-line while current, teal once finished —
+     the way .lr-chip.ok keeps teal on hover; hover warms the other three
+     sides and the wash, it does not overwrite what the edge means. */
+  @media (hover:hover){
+    .lr-step:hover{ border-color:var(--saffron); background:var(--teal-soft);
+                   box-shadow:0 3px 12px rgba(var(--shadow),.08); }
+    .lr-step.now:hover{ border-left-color:var(--saffron-line); }
+    .lr-step.done:hover{ border-color:var(--teal); }
+  }
   /* the badge is a number, so it wears the house number colour (saffron) in
      an outlined circle — not a filled orange disc; a finished step's turns teal */
   .lr-badge{ flex:0 0 30px; height:30px; border-radius:50%; display:grid; place-items:center;
@@ -231,6 +243,10 @@
   .lr-mbtn.on{ border-color:var(--saffron); background:var(--saffron-soft); }
   .lr-mbtn.on .ol{ color:var(--teal); -webkit-text-fill-color:var(--teal); }
   .lr-mbtn.right{ border-color:var(--teal); background:var(--teal-soft); }
+  /* The match buttons are drill options like .lr-opt/.lr-chip2, so they
+     answer hover the same way; a picked or finished button keeps its
+     state instead of warming again. */
+  .lr-mbtn:hover:not(:disabled):not(.on):not(.right){ border-color:var(--saffron-line); background:var(--cream);}
   .lr-mbtn:disabled{ cursor:default; }
   @media (max-width:640px){ .lr-match{ grid-template-columns:minmax(72px,26%) 1fr; } }
   .lr-chips{ display:flex; flex-wrap:wrap; gap:8px;}
