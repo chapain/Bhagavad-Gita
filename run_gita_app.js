@@ -12,7 +12,7 @@
 
 const fs = require('fs');
 const TOTAL_ASSERTIONS = 985;      // keep in step with the printed total
-const TOTAL_BROWSER_CHECKS = 395;   // browser_checks.py, http run (386 over file://); error capture + responsive/theme axe
+const TOTAL_BROWSER_CHECKS = 394;   // browser_checks.py, http run (385 over file://); error capture + responsive/theme axe; PR #106 dropped the 44px <details> toggle geometry check, lock moved with it
 const path = require('path');
 
 const ROOT = __dirname;
