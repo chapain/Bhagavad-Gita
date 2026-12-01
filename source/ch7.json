@@ -214,7 +214,7 @@
         {
           "range": "7.02–7.02",
           "titles": {
-            "en": "Realization, not mere knowledge",
+            "en": "Knowledge together with realization",
             "ne": "ज्ञानसहित अनुभव",
             "hi": "ज्ञान सहित अनुभव"
           },
@@ -385,9 +385,9 @@
         {
           "range": "7.03–7.03",
           "titles": {
-            "en": "One in thousands strives",
-            "ne": "हजारौँमा कोही एक",
-            "hi": "हज़ारों में कोई एक"
+            "en": "Among thousands, few know me in truth",
+            "ne": "हजारौँमध्ये विरलै मलाई यथार्थ जान्छ",
+            "hi": "हज़ारों में कोई विरला मुझे यथार्थ जानता है"
           },
           "descs": {
             "en": "Among thousands one strives for perfection, and among those who strive, hardly one knows him in truth.",
@@ -899,9 +899,9 @@
         {
           "range": "7.06–7.06",
           "titles": {
-            "en": "The womb of all beings",
-            "ne": "सबै प्राणीको योनि",
-            "hi": "सब प्राणियों की योनि"
+            "en": "Beings arise from both; I am source and dissolution",
+            "ne": "दुवै प्रकृतिबाट प्राणी; म जगत्को उत्पत्ति र लय",
+            "hi": "दोनों प्रकृतियों से प्राणी; मैं जगत का उद्गम और लय"
           },
           "descs": {
             "en": "These two natures are the womb of all beings; he is the origin and dissolution of the whole world.",
@@ -1049,9 +1049,9 @@
         {
           "range": "7.07–7.07",
           "titles": {
-            "en": "Strung on me like pearls on a thread",
-            "ne": "धागोमा मणिझैँ उनिएका",
-            "hi": "सूत्र में मणियों की तरह पिरोया"
+            "en": "Nothing is higher than me; all are strung on me",
+            "ne": "मभन्दा पर केही छैन; सबै ममा धागोका मणिझैँ",
+            "hi": "मुझसे परे कुछ नहीं; सब मुझमें धागे के मणियों जैसे"
           },
           "descs": {
             "en": "Nothing is higher than him; everything is strung on him like pearls on a thread.",
@@ -1842,9 +1842,9 @@
         "hi": "शरण से गुणजन्य मोह पार करो"
       },
       "descs": {
-        "en": "The guṇas arise from Kṛṣṇa yet conceal him from the deluded. His māyā is hard to cross; refuge in him opens the way beyond it.",
-        "ne": "गुण कृष्णबाट उत्पन्न हुन्छन्, तर तिनको मोहले उहाँलाई ढाक्छ। उहाँको माया पार गर्न कठिन छ; उहाँको शरणले त्यसबाट पार लगाउँछ।",
-        "hi": "गुण कृष्ण से उत्पन्न हैं, पर उनका मोह उन्हें ओझल करता है। उनकी माया पार करना कठिन है; उनकी शरण उससे पार ले जाती है।"
+        "en": "The guṇas arise from Kṛṣṇa; their states delude the world, which does not recognise him beyond them. His māyā is hard to cross; those who take refuge in him cross it.",
+        "ne": "गुण कृष्णबाट उत्पन्न हुन्छन्; तिनका भावले मोहित जगत्ले गुणभन्दा पर उहाँलाई चिन्दैन। उहाँको माया पार गर्न कठिन छ; उहाँको शरण लिनेले त्यसलाई पार गर्छन्।",
+        "hi": "गुण कृष्ण से उत्पन्न होते हैं; उनके भावों से मोहित जगत उन्हें गुणों से परे नहीं पहचानता। उनकी माया पार करना कठिन है; उनकी शरण लेने वाले इसे पार करते हैं।"
       },
       "parts": [
         {
@@ -2541,9 +2541,9 @@
         "hi": "चार भक्त; ज्ञानी के लिए वासुदेव ही सब"
       },
       "descs": {
-        "en": "Distress, inquiry, need and wisdom bring people to devotion. All are noble; the wise, after many births, know Vāsudeva as everything.",
-        "ne": "दुःख, जिज्ञासा, अर्थको चाह र ज्ञानले मानिसलाई भक्ति गराउँछन्। सबै उदार छन्; अनेक जन्मपछि ज्ञानीले वासुदेव नै सबै हुन् भनेर जान्छन्।",
-        "hi": "दुःख, जिज्ञासा, अर्थ की चाह और ज्ञान मनुष्यों को भक्ति में लाते हैं। सब उदार हैं; अनेक जन्मों के बाद ज्ञानी वासुदेव को ही सब जानते हैं।"
+        "en": "Four kinds of virtuous people worship: the distressed, the seeker of knowledge, the seeker of gain and the wise. All are noble; after many births the wise know Vāsudeva as all.",
+        "ne": "दुःखी, जिज्ञासु, अर्थार्थी र ज्ञानी गरी चार प्रकारका सत्कर्मी भजन गर्छन्। सबै उदार छन्; अनेक जन्मपछि ज्ञानीले वासुदेव नै सबै हुन् भनेर जान्छन्।",
+        "hi": "दुःखी, जिज्ञासु, अर्थार्थी और ज्ञानी—चार प्रकार के सत्कर्मी भजन करते हैं। सब उदार हैं; अनेक जन्मों के बाद ज्ञानी वासुदेव को ही सब जानता है।"
       },
       "parts": [
         {
@@ -3055,9 +3055,9 @@
         {
           "range": "7.19–7.19",
           "titles": {
-            "en": "At the end of many births",
-            "ne": "धेरै जन्मको अन्तमा",
-            "hi": "अनेक जन्मों के अन्त में"
+            "en": "After many births: Vāsudeva is all",
+            "ne": "धेरै जन्मपछि: वासुदेव नै सबै हुन्",
+            "hi": "अनेक जन्मों के बाद: वासुदेव ही सब हैं"
           },
           "descs": {
             "en": "At the end of many births the wise one turns to him, seeing “Vāsudeva is all”; such a soul is very rare.",
@@ -3220,9 +3220,9 @@
         {
           "range": "7.20–7.20",
           "titles": {
-            "en": "Deprived of discernment",
-            "ne": "विवेक हरिएकाहरू",
-            "hi": "जिनका विवेक हर लिया गया"
+            "en": "Desire steals discernment; people seek other gods",
+            "ne": "कामनाले ज्ञान हराएकाहरू अन्य देवताको शरण जान्छन्",
+            "hi": "कामना से ज्ञान खोए लोग अन्य देवताओं की शरण जाते हैं"
           },
           "descs": {
             "en": "Those whose knowledge is stolen by desires turn to other deities, bound by their own nature.",
@@ -3562,9 +3562,9 @@
         {
           "range": "7.22–7.22",
           "titles": {
-            "en": "The desires are granted",
-            "ne": "इच्छाहरू पूरा",
-            "hi": "इच्छाएँ पूरी"
+            "en": "Through that worship, desires granted by me",
+            "ne": "त्यो उपासनाबाट मबाटै विहित इच्छित फल पाउँछ",
+            "hi": "उस उपासना से मेरे द्वारा दिए इच्छित फल पाता है"
           },
           "descs": {
             "en": "With that faith the devotee worships that deity and gains the desired results, which he himself ordains.",
@@ -3740,9 +3740,9 @@
         {
           "range": "7.23–7.23",
           "titles": {
-            "en": "Finite fruit for the finite-minded",
-            "ne": "अल्पबुद्धिलाई सीमित फल",
-            "hi": "अल्पबुद्धियों को सीमित फल"
+            "en": "Their fruit ends; worshippers reach their chosen deity",
+            "ne": "तिनको फल नश्वर; देवपूजक देवमा, मद्भक्त ममा",
+            "hi": "उनका फल नश्वर; देवपूजक देव में, मेरे भक्त मुझमें"
           },
           "descs": {
             "en": "The results are limited; worshippers of gods go to the gods, but his devotees come to him.",
@@ -3906,22 +3906,22 @@
     {
       "range": "7.24–7.27",
       "titles": {
-        "en": "Delusion hides the unborn Lord",
-        "ne": "मोहले अजन्मा प्रभुलाई ढाक्छ",
-        "hi": "मोह अजन्मा प्रभु को ढकता है"
+        "en": "Why the world does not know the unborn Lord",
+        "ne": "संसारले अजन्मा प्रभुलाई किन चिन्दैन",
+        "hi": "संसार अजन्मा प्रभु को क्यों नहीं पहचानता"
       },
       "descs": {
-        "en": "The unwise mistake the Unmanifest for a limited manifestation. Yoga-māyā and the opposites of desire and aversion veil the unborn, imperishable Lord.",
-        "ne": "अविवेकीले अव्यक्तलाई सीमित व्यक्त रूप ठान्छन्। योगमाया र राग-द्वेषका द्वन्द्वले अजन्मा, अविनाशी प्रभुलाई ढाक्छन्।",
-        "hi": "अविवेकी अव्यक्त को सीमित व्यक्त रूप मानते हैं। योगमाया और राग-द्वेष के द्वंद्व अजन्मा, अविनाशी प्रभु को ढकते हैं।"
+        "en": "The unwise think the unmanifest has become manifest. He is not revealed to all through yoga-māyā; desire and aversion delude beings at birth.",
+        "ne": "अज्ञानी अव्यक्तलाई व्यक्त भएको ठान्छन्। योगमायाका कारण कृष्ण सबैलाई प्रकट हुनुहुन्न; इच्छा र द्वेषको द्वन्द्वले प्राणी जन्ममै मोहित हुन्छन्।",
+        "hi": "अज्ञानी अव्यक्त को व्यक्त हुआ मानते हैं। योगमाया के कारण कृष्ण सबको प्रकट नहीं होते; इच्छा और द्वेष का द्वंद्व प्राणियों को जन्म में ही मोहित करता है।"
       },
       "parts": [
         {
           "range": "7.24–7.24",
           "titles": {
-            "en": "The unwise think me manifest",
-            "ne": "अबुद्धिहरूले व्यक्त ठान्छन्",
-            "hi": "अबुद्धि व्यक्त मानते हैं"
+            "en": "The unwise think the unmanifest became manifest",
+            "ne": "अज्ञानी अव्यक्त मलाई व्यक्त भएको ठान्छन्",
+            "hi": "अज्ञानी अव्यक्त मुझे व्यक्त हुआ मानते हैं"
           },
           "descs": {
             "en": "The unwise, not knowing his higher nature, think the unmanifest Kṛṣṇa has taken on a manifest form.",
@@ -4069,9 +4069,9 @@
         {
           "range": "7.25–7.25",
           "titles": {
-            "en": "Veiled by my Yoga-Māyā",
-            "ne": "योगमायाले ढाकिएको",
-            "hi": "योगमाया से ढका"
+            "en": "Veiled by yoga-māyā, I am not known to all",
+            "ne": "योगमायाले आवृत म सबैलाई प्रकट हुँदिनँ",
+            "hi": "योगमाया से आवृत मैं सबको प्रकट नहीं होता"
           },
           "descs": {
             "en": "Veiled by his yoga-māyā, he is not manifest to all; the world does not know him, unborn and imperishable.",
@@ -4397,9 +4397,9 @@
         {
           "range": "7.27–7.27",
           "titles": {
-            "en": "Deluded by the pairs of opposites",
-            "ne": "राग-द्वेषका द्वन्द्वबाट मोहित",
-            "hi": "राग-द्वेष के द्वन्द्वों से मोहित"
+            "en": "Desire and aversion delude beings at birth",
+            "ne": "इच्छा-द्वेषको द्वन्द्वले प्राणी जन्ममै मोहित",
+            "hi": "इच्छा-द्वेष के द्वंद्व से प्राणी जन्म में ही मोहित"
           },
           "descs": {
             "en": "By the delusion of opposites born of desire and aversion, all beings are deluded from birth.",
@@ -4691,9 +4691,9 @@
         {
           "range": "7.29–7.29",
           "titles": {
-            "en": "Striving for freedom, they know Brahman",
-            "ne": "मुक्तिका लागि मेरो शरण लिनेहरू ब्रह्मलाई जान्दछन्",
-            "hi": "मुक्ति के लिए मेरी शरण लेने वाले ब्रह्म को जानते हैं"
+            "en": "Seeking freedom from age and death, they know Brahman",
+            "ne": "जरा-मृत्यु मुक्तिका लागि शरण लिनेले ब्रह्म जान्छन्",
+            "hi": "जरा-मृत्यु से मुक्ति हेतु शरण लेने वाले ब्रह्म जानते हैं"
           },
           "descs": {
             "en": "Those who take refuge in him to be free of old age and death know Brahman, the Self and all action.",
@@ -4869,9 +4869,9 @@
         {
           "range": "7.30–7.30",
           "titles": {
-            "en": "They know me even at the hour of death",
-            "ne": "अन्तकालमा पनि मलाई चिन्छन्",
-            "hi": "अन्तकाल में भी मुझे जानते हैं"
+            "en": "Knowing me with adhibhūta and more, even at death",
+            "ne": "अधिभूत, अधिदैव, अधियज्ञसहित मलाई अन्त्यमा पनि जान्छन्",
+            "hi": "अधिभूत, अधिदैव, अधियज्ञ सहित मुझे अंत में भी जानते हैं"
           },
           "descs": {
             "en": "Those who know him with the elements, the deities and the sacrifice know him even at death, with minds steady.",

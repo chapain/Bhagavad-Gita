@@ -29,9 +29,9 @@
         {
           "range": "2.01–2.01",
           "titles": {
-            "en": "Seeing Arjuna in tears",
-            "ne": "आँसुमा अर्जुन",
-            "hi": "आँसू भरे अर्जुन"
+            "en": "Kṛṣṇa addresses the grieving Arjuna",
+            "ne": "अर्जुन करुणा र शोकमा; कृष्ण बोल्नुहुन्छ",
+            "hi": "अर्जुन करुणा और शोक में; कृष्ण बोलते हैं"
           },
           "descs": {
             "en": "Sañjaya narrates: seeing Arjuna overcome with pity and tears, Madhusūdana speaks to him.",
@@ -1931,9 +1931,9 @@
         {
           "range": "2.11–2.11",
           "titles": {
-            "en": "You grieve where no grief is due",
-            "ne": "जसको शोक गर्नु हुँदैन, उसैको शोक",
-            "hi": "जो शोक के योग्य नहीं, उनका शोक"
+            "en": "The wise grieve neither for living nor dead",
+            "ne": "ज्ञानी जीवित वा मृतक कसैको शोक गर्दैनन्",
+            "hi": "ज्ञानी जीवित या मृत किसी का शोक नहीं करते"
           },
           "descs": {
             "en": "His first teaching: Arjuna grieves for those not to be grieved for; the wise mourn neither the living nor the dead.",
@@ -2315,9 +2315,9 @@
         {
           "range": "2.13–2.13",
           "titles": {
-            "en": "Childhood, youth, old age",
-            "ne": "बाल्य, यौवन, वृद्धावस्था",
-            "hi": "बाल्य, यौवन, वृद्धावस्था"
+            "en": "From childhood to old age, then another body",
+            "ne": "बाल्यदेखि वृद्धावस्था, अनि अर्को शरीर",
+            "hi": "बाल्य से वृद्धावस्था, फिर दूसरा शरीर"
           },
           "descs": {
             "en": "As the embodied one passes through childhood, youth and old age, so it passes to another body; the wise are not deluded.",
@@ -2479,9 +2479,9 @@
         {
           "range": "2.14–2.14",
           "titles": {
-            "en": "Cold and heat come and go",
-            "ne": "शीत र उष्ण आउँछन्-जान्छन्",
-            "hi": "शीत और उष्ण आते-जाते हैं"
+            "en": "Endure passing heat and cold, pleasure and pain",
+            "ne": "आउने-जाने शीतोष्ण र सुख-दुःख सहन गर",
+            "hi": "आने-जाने वाले शीतोष्ण और सुख-दुःख सहो"
           },
           "descs": {
             "en": "Heat and cold, pleasure and pain come from sense-contact; they come and go, so they are to be endured.",
@@ -2829,9 +2829,9 @@
         {
           "range": "2.16–2.16",
           "titles": {
-            "en": "The unreal has no being",
-            "ne": "असत्को अस्तित्व छैन",
-            "hi": "असत् का अस्तित्व नहीं"
+            "en": "The unreal has no being; the real never ceases",
+            "ne": "असत्को अस्तित्व छैन; सत्को अभाव छैन",
+            "hi": "असत् का अस्तित्व नहीं; सत् का अभाव नहीं"
           },
           "descs": {
             "en": "The unreal has no being and the real never ceases to be; the seers have seen the truth of both.",
@@ -3734,9 +3734,9 @@
         {
           "range": "2.21–2.21",
           "titles": {
-            "en": "Who then can kill, or cause killing?",
-            "ne": "अनि कसले मार्न वा मराउन सक्छ?",
-            "hi": "फिर कौन मार या मरवा सकता है?"
+            "en": "How can one who knows the eternal Self kill?",
+            "ne": "अविनाशी आत्मा जान्नेले कसरी मार्न सक्छ?",
+            "hi": "अविनाशी आत्मा को जानने वाला कैसे मारे?"
           },
           "descs": {
             "en": "Knowing it imperishable and unborn, how could anyone cause killing or kill?",
@@ -3920,9 +3920,9 @@
         {
           "range": "2.22–2.22",
           "titles": {
-            "en": "As one casts off worn-out clothes",
-            "ne": "जीर्ण वस्त्र त्यागेझैँ",
-            "hi": "जैसे जीर्ण वस्त्र त्यागे जाते हैं"
+            "en": "The embodied leaves old bodies like worn clothes",
+            "ne": "देहीले जीर्ण वस्त्रझैँ पुरानो शरीर त्याग्छ",
+            "hi": "देही जीर्ण वस्त्रों की तरह पुराना शरीर त्यागता है"
           },
           "descs": {
             "en": "As one changes worn clothes for new, the Self leaves worn bodies and takes new ones.",
@@ -4098,9 +4098,9 @@
         {
           "range": "2.23–2.23",
           "titles": {
-            "en": "No weapon cuts the Self",
-            "ne": "कुनै हतियारले आत्मा काट्दैन",
-            "hi": "कोई शस्त्र आत्मा को काटता नहीं"
+            "en": "Weapons, fire, water and wind cannot harm the Self",
+            "ne": "शस्त्र, अग्नि, जल र वायुबाट आत्मा अप्रभावित",
+            "hi": "शस्त्र, अग्नि, जल और वायु से आत्मा अप्रभावित"
           },
           "descs": {
             "en": "No weapon cuts it, no fire burns it, no water wets it, no wind dries it.",
@@ -4612,8 +4612,8 @@
       },
       "descs": {
         "en": "Even if you think the Self is born and dies, birth and death are certain. Beings appear between unmanifest beginnings and ends; the embodied Self remains inviolable, so grieve for none.",
-        "ne": "आत्मा जन्मन्छ र मर्छ भन्ने माने पनि, जन्म र मृत्यु निश्चित छन्। प्राणीहरू अव्यक्त अवस्थाबाट देखिन्छन् र फेरि अव्यक्त हुन्छन्; त्यसैले कसैका लागि शोक नगर।",
-        "hi": "यदि आत्मा को भी जन्मने-मरने वाली मान लें, तब भी जन्म और मृत्यु निश्चित हैं। प्राणी अव्यक्त से प्रकट होकर फिर अव्यक्त होते हैं; इसलिए किसी के लिए शोक न करो।"
+        "ne": "आत्मा जन्मन्छ र मर्छ भन्ने माने पनि जन्म र मृत्यु निश्चित छन्। प्राणीहरू अव्यक्तबाट प्रकट भएर फेरि अव्यक्त हुन्छन्; सबै देहमा रहेको आत्मा अवध्य छ, त्यसैले शोक नगर।",
+        "hi": "आत्मा को जन्मने-मरने वाली मानें तब भी जन्म और मृत्यु निश्चित हैं। प्राणी अव्यक्त से प्रकट होकर फिर अव्यक्त होते हैं; सब देहों में आत्मा अवध्य है, इसलिए शोक न करो।"
       },
       "parts": [
         {
@@ -5517,9 +5517,9 @@
         {
           "range": "2.31–2.31",
           "titles": {
-            "en": "Nothing better than a righteous war",
-            "ne": "धर्मयुद्धभन्दा श्रेष्ठ केही छैन",
-            "hi": "धर्मयुद्ध से श्रेष्ठ कुछ नहीं"
+            "en": "For a kṣatriya, nothing is better than a righteous war",
+            "ne": "क्षत्रियका लागि धर्मयुद्धभन्दा श्रेष्ठ केही छैन",
+            "hi": "क्षत्रिय के लिए धर्मयुद्ध से श्रेष्ठ कुछ नहीं"
           },
           "descs": {
             "en": "Kṛṣṇa turns to duty: for a kṣatriya nothing is better than a righteous war.",
@@ -6002,9 +6002,9 @@
         {
           "range": "2.34–2.34",
           "titles": {
-            "en": "Your lasting shame",
-            "ne": "चिरकालीन अपयश",
-            "hi": "चिरकालीन अपयश"
+            "en": "For the honoured, disgrace is worse than death",
+            "ne": "सम्मानितका लागि अपकीर्ति मृत्युभन्दा कठोर",
+            "hi": "सम्मानित के लिए अपकीर्ति मृत्यु से भी कठोर"
           },
           "descs": {
             "en": "People will speak of his lasting disgrace, which for a man of honour is worse than death.",
@@ -6488,9 +6488,9 @@
         {
           "range": "2.37–2.37",
           "titles": {
-            "en": "Slain, you win heaven",
-            "ne": "मरे स्वर्ग पाउँछौ",
-            "hi": "मरने पर स्वर्ग"
+            "en": "Slain, heaven; victorious, the earth",
+            "ne": "मरे स्वर्ग, जिते पृथ्वी",
+            "hi": "मारे गए तो स्वर्ग, जीते तो पृथ्वी"
           },
           "descs": {
             "en": "If slain he wins heaven, if victorious he enjoys the earth; so he should rise resolved to fight.",
@@ -6645,9 +6645,9 @@
         {
           "range": "2.38–2.38",
           "titles": {
-            "en": "Make pleasure and pain the same",
-            "ne": "सुख-दुःख समान गर",
-            "hi": "सुख-दुःख समान कर"
+            "en": "Fight alike in joy, pain, gain, loss, victory, defeat",
+            "ne": "सुख-दुःख, लाभ-हानि, जय-पराजय समान गरी लड",
+            "hi": "सुख-दुःख, लाभ-हानि, जय-पराजय सम कर लड़"
           },
           "descs": {
             "en": "Treating pleasure and pain, gain and loss, victory and defeat alike, he fights without incurring sin.",
@@ -7002,9 +7002,9 @@
         {
           "range": "2.40–2.40",
           "titles": {
-            "en": "No effort is ever lost",
-            "ne": "प्रयत्न कहिल्यै खेर जाँदैन",
-            "hi": "प्रयत्न कभी व्यर्थ नहीं"
+            "en": "On this path no effort is lost",
+            "ne": "यस मार्गमा प्रयत्न खेर जाँदैन",
+            "hi": "इस मार्ग में प्रयत्न व्यर्थ नहीं जाता"
           },
           "descs": {
             "en": "On this path no effort is lost and nothing backfires; even a little of it protects from great fear.",
@@ -8711,9 +8711,9 @@
         {
           "range": "2.51–2.51",
           "titles": {
-            "en": "Freed from the bonds of birth",
-            "ne": "जन्मबन्धनबाट मुक्त",
-            "hi": "जन्मबन्धन से मुक्त"
+            "en": "Giving up the fruits of action, the wise are freed",
+            "ne": "कर्मफल त्यागेर ज्ञानी जन्मबन्धनबाट मुक्त हुन्छन्",
+            "hi": "कर्मफल त्यागकर ज्ञानी जन्मबंधन से मुक्त होते हैं"
           },
           "descs": {
             "en": "The wise, renouncing the fruits of action, are freed from the bond of rebirth and reach the state beyond all ill.",
@@ -9333,9 +9333,9 @@
         {
           "range": "2.55–2.55",
           "titles": {
-            "en": "Content in the Self alone",
-            "ne": "आत्मामै सन्तुष्ट",
-            "hi": "आत्मा में ही सन्तुष्ट"
+            "en": "Abandon desire and be content in the Self",
+            "ne": "कामना त्यागेर आत्मामै सन्तुष्ट",
+            "hi": "कामनाएँ त्यागकर आत्मा में ही संतुष्ट"
           },
           "descs": {
             "en": "Steady wisdom: giving up all desires of the mind and being content in the Self by the Self.",
@@ -9832,9 +9832,9 @@
         {
           "range": "2.58–2.58",
           "titles": {
-            "en": "Like a tortoise drawing in its limbs",
-            "ne": "कछुवाले अङ्ग समेटेझैँ",
-            "hi": "कछुए के अंग समेटने जैसा"
+            "en": "Withdraw the senses as a tortoise its limbs",
+            "ne": "कछुवाले अङ्गझैँ इन्द्रियहरू विषयबाट समेट्नु",
+            "hi": "कछुए के अंगों की तरह इंद्रियों को विषयों से समेटना"
           },
           "descs": {
             "en": "He withdraws the senses from their objects as a tortoise draws in its limbs.",
@@ -10147,9 +10147,9 @@
         {
           "range": "2.60–2.60",
           "titles": {
-            "en": "The mind following the senses loses its wisdom",
-            "ne": "इन्द्रियको पछि लाग्ने मनले बुद्धि हराउँछ",
-            "hi": "इन्द्रियों के पीछे चलने वाला मन बुद्धि हर लेता है"
+            "en": "Turbulent senses carry away even the striving mind",
+            "ne": "चञ्चल इन्द्रियले प्रयत्नशीलको मन पनि तान्छन्",
+            "hi": "चंचल इंद्रियाँ प्रयत्नशील का मन भी हर लेती हैं"
           },
           "descs": {
             "en": "Even a striving, wise person’s mind can be carried off by the turbulent senses.",
@@ -10462,9 +10462,9 @@
         {
           "range": "2.62–2.62",
           "titles": {
-            "en": "Brooding breeds desire, desire breeds anger",
-            "ne": "चिन्तनले कामना, कामनाले क्रोध",
-            "hi": "चिन्तन से कामना, कामना से क्रोध"
+            "en": "Contemplation breeds attachment, desire and anger",
+            "ne": "विषयचिन्तनबाट आसक्ति, कामना र क्रोध",
+            "hi": "विषयचिंतन से आसक्ति, कामना और क्रोध"
           },
           "descs": {
             "en": "Brooding on objects breeds attachment, then desire, then anger.",
@@ -11213,9 +11213,9 @@
         {
           "range": "2.67–2.67",
           "titles": {
-            "en": "As wind carries a boat",
-            "ne": "वायुले डुङ्गा बगाएझैँ",
-            "hi": "जैसे वायु नाव को बहा ले जाती है"
+            "en": "The mind carries off wisdom like wind a boat",
+            "ne": "इन्द्रियपछिको मनले बुद्धि डुङ्गाझैँ बगाउँछ",
+            "hi": "इंद्रियों के पीछे मन बुद्धि को नाव की तरह बहाता है"
           },
           "descs": {
             "en": "A mind that follows the roving senses carries understanding away like wind carrying a boat.",
@@ -11528,9 +11528,9 @@
         {
           "range": "2.69–2.69",
           "titles": {
-            "en": "Night for all beings",
-            "ne": "सबैका लागि रात",
-            "hi": "सबके लिए रात"
+            "en": "The disciplined wake where others see night",
+            "ne": "प्राणीको रातमा संयमी जाग्छ; तिनको दिन उसको रात",
+            "hi": "प्राणियों की रात में संयमी जागता; उनका दिन उसकी रात"
           },
           "descs": {
             "en": "What is night for all beings is waking for the sage, and the other way round.",
@@ -11685,9 +11685,9 @@
         {
           "range": "2.70–2.70",
           "titles": {
-            "en": "As waters enter the ocean",
-            "ne": "जल समुद्रमा पसेझैँ",
-            "hi": "जल समुद्र में समाते हैं"
+            "en": "Desires enter the steadfast like waters the ocean",
+            "ne": "कामना पसे पनि समुद्रझैँ अचल",
+            "hi": "कामनाएँ आएँ तो भी समुद्र की तरह अचल"
           },
           "descs": {
             "en": "As rivers enter the ocean without disturbing it, desires come to the sage without shaking him. He finds peace; one who chases desires does not.",
@@ -12020,9 +12020,9 @@
         {
           "range": "2.72–2.72",
           "titles": {
-            "en": "The Brāhmī state ends delusion",
-            "ne": "ब्राह्मी स्थितिले मोह अन्त्य गर्छ",
-            "hi": "ब्राह्मी स्थिति मोह को मिटाती है"
+            "en": "In the Brāhmī state: no delusion, Brahman-nirvāṇa",
+            "ne": "ब्राह्मी स्थितिमा मोह हट्छ; अन्त्यमा ब्रह्मनिर्वाण",
+            "hi": "ब्राह्मी स्थिति में मोह मिटता; अंत में ब्रह्मनिर्वाण"
           },
           "descs": {
             "en": "This is the Brāhmī state: reaching it, one is no longer deluded, and even at the end one attains Brahman-nirvāṇa.",

@@ -21,9 +21,9 @@
         "hi": "संन्यास और त्याग: शुद्धिकारक कर्तव्य छोड़ना नहीं है"
       },
       "descs": {
-        "en": "Arjuna asks about sannyāsa and tyāga. Kṛṣṇa distinguishes desired action from its fruits: sacrifice, giving and austerity must continue, without attachment.",
-        "ne": "अर्जुनले संन्यास र त्यागको भेद सोध्छन्। कृष्णले काम्य कर्म र कर्मफल छुट्याउनुहुन्छ; यज्ञ, दान र तप आसक्तिविना जारी राख्नुपर्छ।",
-        "hi": "अर्जुन संन्यास और त्याग का भेद पूछता है। कृष्ण काम्य कर्म और कर्मफल अलग करते हैं; यज्ञ, दान और तप आसक्तिरहित होकर करते रहना चाहिए।"
+        "en": "Arjuna asks about sannyāsa and tyāga. Sannyāsa is described as giving up desire-driven actions, tyāga as giving up fruits. Sacrifice, giving and austerity should be done without attachment or desire for fruit.",
+        "ne": "अर्जुन संन्यास र त्यागबारे सोध्छन्। काम्य कर्मको त्याग संन्यास र कर्मफलको त्याग त्याग भनिन्छ। यज्ञ, दान र तप आसक्ति र फल छोडेर गर्नुपर्छ।",
+        "hi": "अर्जुन संन्यास और त्याग के बारे में पूछते हैं। काम्य कर्मों का त्याग संन्यास और कर्मफल का त्याग त्याग कहलाता है। यज्ञ, दान और तप आसक्ति और फल छोड़कर करने चाहिए।"
       },
       "parts": [
         {
@@ -343,9 +343,9 @@
         {
           "range": "18.03–18.03",
           "titles": {
-            "en": "The schools of thought",
-            "ne": "विचारधाराहरू",
-            "hi": "विचारधाराएँ"
+            "en": "Some reject action; others retain sacrifice and gifts",
+            "ne": "कोही कर्म त्याज्य भन्छन्, कोही यज्ञादि त्याज्य होइन",
+            "hi": "कुछ कर्म त्याज्य कहते हैं, कुछ यज्ञ आदि नहीं"
           },
           "descs": {
             "en": "He sets out the debate: one school would drop all action as a fault, another insists that sacrifice, giving and austerity must stay.",
@@ -1628,9 +1628,9 @@
         {
           "range": "18.11–18.11",
           "titles": {
-            "en": "No one can give up all action",
-            "ne": "देहधारीले सबै कर्म त्याग्न सक्दैन",
-            "hi": "कोई सब कर्मों का पूर्ण त्याग नहीं कर सकता"
+            "en": "The embodied cannot abandon action; renounce its fruit",
+            "ne": "देहधारीले कर्म छोड्न सक्दैन; फलत्यागी नै त्यागी",
+            "hi": "देहधारी कर्म नहीं छोड़ सकता; फलत्यागी ही त्यागी"
           },
           "descs": {
             "en": "Total inaction is impossible for an embodied being; the true renouncer is the one who gives up the fruit.",
@@ -1792,9 +1792,9 @@
         {
           "range": "18.12–18.12",
           "titles": {
-            "en": "Three kinds of fruit",
-            "ne": "तीन किसिमका फल",
-            "hi": "तीन तरह के फल"
+            "en": "Three fruits follow non-renouncers, not renouncers",
+            "ne": "प्रिय, अप्रिय, मिश्र फल अत्यागीलाई, त्यागीलाई होइन",
+            "hi": "प्रिय, अप्रिय, मिश्र फल अत्यागी को, त्यागी को नहीं"
           },
           "descs": {
             "en": "The three kinds of fruit — pleasant, painful and mixed — follow those who do not renounce, never the one who does.",
@@ -1963,9 +1963,9 @@
         "hi": "कर्म के पाँच कारण, आत्मा अकेला नहीं"
       },
       "descs": {
-        "en": "Body, agent, instruments, effort and destiny accomplish action. Mistaking the Self alone for the doer is ignorance; freedom from ego removes bondage.",
-        "ne": "अधिष्ठान, कर्ता, करण, चेष्टा र दैवले कर्म सम्पन्न हुन्छ। आत्मा एक्लै कर्ता हो भन्ने दृष्टि अपूर्ण हो; अहङ्कारबाट मुक्त हुँदा बन्धन रहँदैन।",
-        "hi": "अधिष्ठान, कर्ता, करण, चेष्टा और दैव कर्म संपन्न करते हैं। आत्मा को अकेला कर्ता मानना अपूर्ण दृष्टि है; अहंकार से मुक्ति में बंधन नहीं रहता।"
+        "en": "The basis, agent, instruments, efforts and divine factor are the five causes of action. Taking the Self alone as doer is mistaken; the one free from ego and untainted in understanding is not bound.",
+        "ne": "अधिष्ठान, कर्ता, करण, चेष्टा र दैव कर्मका पाँच कारण हुन्। आत्मालाई मात्र कर्ता मान्नु गलत हो; अहङ्काररहित र अलिप्त बुद्धि भएको व्यक्ति बाँधिँदैन।",
+        "hi": "अधिष्ठान, कर्ता, करण, चेष्टा और दैव कर्म के पाँच कारण हैं। आत्मा को अकेला कर्ता मानना गलत है; अहंकाररहित और अलिप्त बुद्धि वाला बंधता नहीं।"
       },
       "parts": [
         {
@@ -2114,9 +2114,9 @@
         {
           "range": "18.14–18.14",
           "titles": {
-            "en": "Destiny, the fifth cause",
-            "ne": "दैव पाँचौँ कारण",
-            "hi": "दैव पाँचवाँ कारण"
+            "en": "Ground, agent, instruments, efforts and providence",
+            "ne": "आधार, कर्ता, करण, चेष्टा र पाँचौँ दैव",
+            "hi": "आधार, कर्ता, करण, चेष्टा और पाँचवाँ दैव"
           },
           "descs": {
             "en": "The list: the body as the seat, the doer, the instruments, the many kinds of effort, and destiny as the fifth.",
@@ -2278,9 +2278,9 @@
         {
           "range": "18.15–18.15",
           "titles": {
-            "en": "Whatever action a person undertakes",
-            "ne": "मानिसले जे कर्म गर्छ",
-            "hi": "मनुष्य जो कर्म आरम्भ करता है"
+            "en": "Five causes underlie action of body, speech and mind",
+            "ne": "शरीर, वाणी र मनका कर्मका पाँच कारण",
+            "hi": "शरीर, वाणी और मन के कर्मों के पाँच कारण"
           },
           "descs": {
             "en": "Every deed of body, speech or mind, right or wrong, has these same five causes.",
@@ -3106,9 +3106,9 @@
         {
           "range": "18.20–18.20",
           "titles": {
-            "en": "The sāttvic knowledge",
-            "ne": "सात्त्विक ज्ञान",
-            "hi": "सात्त्विक ज्ञान"
+            "en": "Sāttvic knowledge sees the undivided in all beings",
+            "ne": "सात्त्विक ज्ञानले सबैमा अविभाजित एक तत्त्व देख्छ",
+            "hi": "सात्त्विक ज्ञान सबमें अविभाजित एक तत्त्व देखता है"
           },
           "descs": {
             "en": "Sāttvic knowledge sees one undivided reality in all beings.",
@@ -3871,9 +3871,9 @@
         {
           "range": "18.25–18.25",
           "titles": {
-            "en": "Done in delusion",
-            "ne": "मोहमा गरिएको",
-            "hi": "मोह में किया"
+            "en": "Tāmasic action ignores consequences, loss and harm",
+            "ne": "परिणाम, हानि र हिंसा नहेरी मोहले कर्म तामस",
+            "hi": "परिणाम, हानि और हिंसा न देख मोह से कर्म तामस"
           },
           "descs": {
             "en": "Tāmasic action: begun in delusion, ignoring consequences, harm and one’s own ability.",
@@ -4028,9 +4028,9 @@
         {
           "range": "18.26–18.26",
           "titles": {
-            "en": "The sāttvic agent",
-            "ne": "सात्त्विक कर्ता",
-            "hi": "सात्त्विक कर्ता"
+            "en": "Sāttvic agent: detached, steady in success or failure",
+            "ne": "अनासक्त, सिद्धि-असिद्धिमा अचल कर्ता सात्त्विक",
+            "hi": "अनासक्त, सिद्धि-असिद्धि में अचल कर्ता सात्त्विक"
           },
           "descs": {
             "en": "The sāttvic doer is free of attachment and ego, steady, eager, and unshaken by success or failure.",
@@ -4594,9 +4594,9 @@
         {
           "range": "18.30–18.30",
           "titles": {
-            "en": "The sāttvic intellect",
-            "ne": "सात्त्विक बुद्धि",
-            "hi": "सात्त्विक बुद्धि"
+            "en": "Sāttvic intellect knows duty, fear, bondage, freedom",
+            "ne": "कर्तव्य, भय, बन्धन र मुक्ति जान्ने बुद्धि सात्त्विक",
+            "hi": "कर्तव्य, भय, बंधन और मुक्ति जानने वाली बुद्धि सात्त्विक"
           },
           "descs": {
             "en": "The sāttvic intellect discerns what to do and avoid, what to fear, what binds and what frees.",
@@ -4765,9 +4765,9 @@
         {
           "range": "18.31–18.31",
           "titles": {
-            "en": "The rājasic intellect",
-            "ne": "राजस बुद्धि",
-            "hi": "राजस बुद्धि"
+            "en": "Rājasic intellect misjudges duty and its opposite",
+            "ne": "धर्म-अधर्म र कर्तव्य ठीक नजान्ने बुद्धि राजस",
+            "hi": "धर्म-अधर्म और कर्तव्य ठीक न जानने वाली बुद्धि राजस"
           },
           "descs": {
             "en": "The rājasic intellect mixes up right and wrong.",
@@ -5108,9 +5108,9 @@
         {
           "range": "18.33–18.33",
           "titles": {
-            "en": "The sāttvic fortitude",
-            "ne": "सात्त्विकी धृति",
-            "hi": "सात्त्विकी धृति"
+            "en": "Sāttvic resolve steadies mind, breath and senses",
+            "ne": "मन, प्राण र इन्द्रिय सम्हाल्ने अविचल धृति सात्त्विक",
+            "hi": "मन, प्राण और इंद्रिय संभालने वाली अचल धृति सात्त्विक"
           },
           "descs": {
             "en": "Sāttvic resolve is the unbroken firmness that holds mind, breath and senses steady through yoga.",
@@ -5244,9 +5244,9 @@
         {
           "range": "18.34–18.34",
           "titles": {
-            "en": "The rājasic fortitude",
-            "ne": "राजस धृति",
-            "hi": "राजस धृति"
+            "en": "Rājasic resolve clings to duty, desire and wealth",
+            "ne": "फलाकाङ्क्षाले धर्म, काम, अर्थ समात्ने धृति राजस",
+            "hi": "फलाकांक्षा से धर्म, काम, अर्थ पकड़ने वाली धृति राजस"
           },
           "descs": {
             "en": "Rājasic resolve holds on to duty, pleasure and wealth, always for the sake of the fruit.",
@@ -6202,9 +6202,9 @@
         {
           "range": "18.40–18.40",
           "titles": {
-            "en": "No one free of the guṇas",
-            "ne": "कोही गुणबाट मुक्त छैन",
-            "hi": "कोई गुणों से मुक्त नहीं"
+            "en": "No being on earth or among gods is free of guṇas",
+            "ne": "पृथ्वी वा देवताहरूमा कुनै प्राणी गुणबाट मुक्त छैन",
+            "hi": "पृथ्वी या देवताओं में कोई प्राणी गुणों से मुक्त नहीं"
           },
           "descs": {
             "en": "Nothing on earth or in heaven is free of the three guṇas, so they shape human duties too.",
@@ -7424,9 +7424,9 @@
         {
           "range": "18.48–18.48",
           "titles": {
-            "en": "All undertakings have defects",
-            "ne": "सबै कार्यमा दोष",
-            "hi": "सब काम में दोष"
+            "en": "Do not abandon natural duty: all acts have defects",
+            "ne": "स्वाभाविक कर्म दोषले नछोड; सबै कर्म दोषले ढाकिएका छन्",
+            "hi": "स्वाभाविक कर्म दोष से न छोड़; सब कर्म दोष से ढके हैं"
           },
           "descs": {
             "en": "One should not give up the work one’s nature gives just because it has faults; every undertaking has faults, as fire has smoke.",
@@ -8326,9 +8326,9 @@
         {
           "range": "18.54–18.54",
           "titles": {
-            "en": "The Brahman-realised one neither grieves nor desires",
-            "ne": "ब्रह्मभूत भई न शोक न कामना",
-            "hi": "ब्रह्मभूत होकर न शोक न कामना"
+            "en": "Serene in Brahman, equal to all, one gains devotion",
+            "ne": "ब्रह्मभूत समदर्शीलाई परम भक्ति प्राप्त हुन्छ",
+            "hi": "ब्रह्मभूत समदर्शी को परम भक्ति प्राप्त होती है"
           },
           "descs": {
             "en": "One who has become Brahman is serene, neither grieves nor craves, sees all beings alike, and gains supreme devotion to Kṛṣṇa.",
@@ -8476,9 +8476,9 @@
         {
           "range": "18.55–18.55",
           "titles": {
-            "en": "Devotion reveals me in truth",
-            "ne": "भक्तिद्वारा मेरो यथार्थ ज्ञान",
-            "hi": "भक्ति से मेरा यथार्थ ज्ञान"
+            "en": "Through devotion know me; knowing me, enter me",
+            "ne": "भक्तिले मलाई जान्छ; जानेपछि ममा प्रवेश गर्छ",
+            "hi": "भक्ति से मुझे जानता; जानकर मुझमें प्रवेश करता है"
           },
           "descs": {
             "en": "Through devotion he knows Kṛṣṇa as he truly is, and having known him, enters him at once.",
@@ -8934,9 +8934,9 @@
         {
           "range": "18.58–18.58",
           "titles": {
-            "en": "If from ego you will not listen, you perish",
-            "ne": "अहङ्कारले नसुने नष्ट हुनेछौ",
-            "hi": "अहंकार से न सुने तो नष्ट होगा"
+            "en": "Mind on me crosses hardship; ego’s refusal perishes",
+            "ne": "ममा मनले सङ्कट तरिन्छ; अहङ्कारले नसुने विनाश",
+            "hi": "मुझमें मन से संकट पार; अहंकार से न सुनने पर विनाश"
           },
           "descs": {
             "en": "With his mind on Kṛṣṇa, Arjuna will cross every difficulty by grace; if ego makes him refuse to listen, he will be lost.",
@@ -9412,17 +9412,17 @@
         "hi": "हृदयस्थ प्रभु की शरण, फिर विचार और चुनाव"
       },
       "descs": {
-        "en": "The Lord dwells in every heart: take refuge wholly for peace. Kṛṣṇa then asks Arjuna to reflect fully on the teaching and act as he chooses.",
-        "ne": "प्रभु सबैको हृदयमा हुनुहुन्छ; पूर्ण शरणले शान्ति मिल्छ। त्यसपछि कृष्णले अर्जुनलाई शिक्षामा पूरा विचार गरेर आफ्नो इच्छाअनुसार कर्म गर्न भन्नुहुन्छ।",
-        "hi": "प्रभु सबके हृदय में हैं; पूर्ण शरण से शांति मिलती है। फिर कृष्ण अर्जुन को शिक्षा पर पूरा विचार करके अपनी इच्छा से कर्म करने को कहते हैं।"
+        "en": "The Lord dwells in every heart and moves beings by māyā. Take refuge wholly in him for peace; then Kṛṣṇa asks Arjuna to reflect fully and act as he chooses.",
+        "ne": "प्रभु सबैको हृदयमा बसी मायाले प्राणीहरूलाई घुमाउनुहुन्छ। शान्तिका लागि पूर्ण भावले उहाँको शरण जाऊ; त्यसपछि कृष्णले अर्जुनलाई विचार गरी इच्छाअनुसार कर्म गर्न भन्नुहुन्छ।",
+        "hi": "प्रभु सबके हृदय में रहकर माया से प्राणियों को घुमाते हैं। शांति के लिए पूरी तरह उनकी शरण जाओ; फिर कृष्ण अर्जुन से विचार कर इच्छा के अनुसार कर्म करने को कहते हैं।"
       },
       "parts": [
         {
           "range": "18.61–18.61",
           "titles": {
-            "en": "The Lord in every heart",
-            "ne": "हरेक हृदयमा भगवान्",
-            "hi": "हर हृदय में भगवान्"
+            "en": "The Lord in every heart turns beings by māyā",
+            "ne": "हृदयस्थित ईश्वर मायाले प्राणीहरूलाई घुमाउनुहुन्छ",
+            "hi": "हृदयस्थित ईश्वर माया से प्राणियों को घुमाते हैं"
           },
           "descs": {
             "en": "The Lord dwells in every heart and turns all beings round by his māyā, as if mounted on a machine.",
@@ -10220,9 +10220,9 @@
         {
           "range": "18.66–18.66",
           "titles": {
-            "en": "Abandon all dharmas",
-            "ne": "सबै धर्म त्याग",
-            "hi": "सब धर्मों का त्याग"
+            "en": "Take refuge in me alone; I free you from all sins",
+            "ne": "सबै धर्म त्यागी मेरो शरण आऊ; म पापबाट मुक्त गर्छु",
+            "hi": "सब धर्म छोड़ मेरी शरण आ; मैं पापों से मुक्त करूँगा"
           },
           "descs": {
             "en": "The climax: give up all dharma and adharma — even the sense of being the doer — take refuge in Kṛṣṇa alone, and be freed from sin.",
@@ -10378,7 +10378,7 @@
       },
       "descs": {
         "en": "Do not give this teaching to one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Devoted teaching, study and faithful hearing are honoured; even the listener is freed.",
-        "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा दोषदृष्टियुक्तलाई यो शिक्षा नदेऊ। भक्तिपूर्ण शिक्षण, अध्ययन र श्रद्धासहित श्रवण सम्मानित छन्; श्रोता पनि मुक्त हुन्छ।",
+        "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा कृष्णमा दोष देख्नेलाई यो शिक्षा नदेऊ। भक्तिपूर्ण शिक्षण, अध्ययन र श्रद्धासहित श्रवण सम्मानित छन्; श्रोता पनि मुक्त हुन्छ।",
         "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या कृष्ण में दोष देखने वाले को यह शिक्षा न दो। भक्तिपूर्ण शिक्षण, अध्ययन और श्रद्धापूर्ण श्रवण सम्मानित हैं; श्रोता भी मुक्त होता है।"
       },
       "parts": [
@@ -10898,9 +10898,9 @@
         {
           "range": "18.70–18.70",
           "titles": {
-            "en": "The reward of studying",
-            "ne": "अध्ययनको फल",
-            "hi": "अध्ययन का फल"
+            "en": "One who studies this dialogue worships me by knowledge",
+            "ne": "यो संवाद अध्ययन गर्नेले ज्ञानयज्ञले मेरो पूजा गर्छ",
+            "hi": "यह संवाद पढ़ने वाला ज्ञानयज्ञ से मेरी पूजा करता है"
           },
           "descs": {
             "en": "Even studying this dialogue is worship of Kṛṣṇa by the sacrifice of knowledge.",
@@ -11248,9 +11248,9 @@
         {
           "range": "18.72–18.72",
           "titles": {
-            "en": "The Lord’s question",
-            "ne": "भगवान्को प्रश्न",
-            "hi": "भगवान् का प्रश्न"
+            "en": "Did you listen? Has your delusion gone?",
+            "ne": "ध्यान दिएर सुन्यौ? तिम्रो मोह हट्यो?",
+            "hi": "एकाग्र होकर सुना? तुम्हारा मोह मिटा?"
           },
           "descs": {
             "en": "Kṛṣṇa turns to Arjuna: was this heard with a focused mind, and has the delusion of ignorance gone?",
@@ -11398,9 +11398,9 @@
         {
           "range": "18.73–18.73",
           "titles": {
-            "en": "My delusion is gone; I will do your word",
-            "ne": "मेरो मोह गयो; आज्ञा पालन गर्नेछु",
-            "hi": "मेरा मोह गया; आज्ञा का पालन करूँगा"
+            "en": "My delusion is gone; memory restored; I shall act",
+            "ne": "मेरो मोह गयो, स्मृति फर्कियो; तपाईंको वचन मान्छु",
+            "hi": "मेरा मोह मिटा, स्मृति लौटी; आपका वचन मानूँगा"
           },
           "descs": {
             "en": "Arjuna replies: delusion gone, memory regained, doubt dispelled — he will act on Kṛṣṇa’s word.",
@@ -11583,9 +11583,9 @@
         "hi": "संजय का स्मरण और अंतिम निश्चय"
       },
       "descs": {
-        "en": "Sañjaya rejoices in the dialogue and vision heard through Vyāsa’s grace. His closing assurance joins Kṛṣṇa and Arjuna with prosperity, victory and steadfast wisdom.",
-        "ne": "व्यासकृपाले सुनेको संवाद र दर्शन सम्झेर सञ्जय हर्षित हुन्छन्। अन्तिम निश्चयमा कृष्ण र अर्जुनसँग श्री, विजय र स्थिर नीतिको सम्बन्ध बताउँछन्।",
-        "hi": "व्यासकृपा से सुने संवाद और दर्शन को याद कर संजय हर्षित होता है। अंतिम निश्चय में कृष्ण और अर्जुन के साथ श्री, विजय और स्थिर नीति का संबंध बताता है।"
+        "en": "By Vyāsa’s grace Sañjaya heard the dialogue. Remembering it and Hari’s wondrous form, he rejoices; he concludes that prosperity, victory, glory and firm policy are where Kṛṣṇa and Arjuna stand.",
+        "ne": "व्यासकृपाले सञ्जयले संवाद सुने। संवाद र हरिको अद्भुत रूप सम्झेर उनी हर्षित हुन्छन्; कृष्ण र अर्जुन जहाँ छन् त्यहाँ श्री, विजय, विभूति र ध्रुव नीति छन् भन्ने उनको निश्चय हो।",
+        "hi": "व्यासकृपा से संजय ने संवाद सुना। संवाद और हरि का अद्भुत रूप याद कर वे हर्षित होते हैं; जहाँ कृष्ण और अर्जुन हैं वहाँ श्री, विजय, विभूति और ध्रुव नीति हैं—यह उनका निश्चय है।"
       },
       "parts": [
         {
@@ -12226,9 +12226,9 @@
         {
           "range": "18.78–18.78",
           "titles": {
-            "en": "Where Kṛṣṇa and Arjuna are",
-            "ne": "जहाँ कृष्ण र अर्जुन छन्",
-            "hi": "जहाँ कृष्ण और अर्जुन हैं"
+            "en": "Where Kṛṣṇa and Arjuna are: prosperity and victory",
+            "ne": "जहाँ कृष्ण र अर्जुन, त्यहाँ श्री, विजय र ध्रुव नीति",
+            "hi": "जहाँ कृष्ण और अर्जुन, वहाँ श्री, विजय और ध्रुव नीति"
           },
           "descs": {
             "en": "The conclusion: where Kṛṣṇa and Arjuna are, there are fortune, victory, prosperity and steady righteousness.",

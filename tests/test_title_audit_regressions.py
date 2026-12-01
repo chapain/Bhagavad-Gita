@@ -41,10 +41,12 @@ CORRECTED_TITLES = {
         "ne": "शरीर फेरिए पनि आत्मा अविकारी रहन्छ",
         "hi": "शरीर बदलते हैं, आत्मा अविकारी रहती है",
     },
+    # 2.60 is the senses carrying off the mind; the mind carrying away
+    # understanding belongs to 2.67, not this verse.
     "2.60": {
-        "en": "The mind following the senses loses its wisdom",
-        "ne": "इन्द्रियको पछि लाग्ने मनले बुद्धि हराउँछ",
-        "hi": "इन्द्रियों के पीछे चलने वाला मन बुद्धि हर लेता है",
+        "en": "Turbulent senses carry away even the striving mind",
+        "ne": "चञ्चल इन्द्रियले प्रयत्नशीलको मन पनि तान्छन्",
+        "hi": "चंचल इंद्रियाँ प्रयत्नशील का मन भी हर लेती हैं",
     },
     "3.16": {
         "en": "Who does not follow the wheel lives in vain",
