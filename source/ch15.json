@@ -29,9 +29,9 @@
         {
           "range": "15.01–15.01",
           "titles": {
-            "en": "The aśvattha tree",
-            "ne": "अश्वत्थ वृक्ष",
-            "hi": "अश्वत्थ वृक्ष"
+            "en": "The aśvattha: roots above, branches below",
+            "ne": "अश्वत्थ: जरा माथि, हाँगा तल",
+            "hi": "अश्वत्थ: जड़ ऊपर, शाखाएँ नीचे"
           },
           "descs": {
             "en": "The chapter opens with the image of the imperishable aśvattha tree, root above and branches below, its leaves the Vedas.",
@@ -605,9 +605,9 @@
         {
           "range": "15.04–15.04",
           "titles": {
-            "en": "Seek the supreme goal",
-            "ne": "परम लक्ष्य खोज",
-            "hi": "परम लक्ष्य की खोज"
+            "en": "Seek the goal of no return; take refuge in the source",
+            "ne": "अपुनरावृत्तिको पद खोज; आदि पुरुषको शरण लेऊ",
+            "hi": "अपुनरावृत्ति का पद खोजो; आदि पुरुष की शरण लो"
           },
           "descs": {
             "en": "Then that state is to be sought from which none returns, taking refuge in the primal Person.",
@@ -811,9 +811,9 @@
         "hi": "अविनाशी धाम तक कौन पहुँचता है"
       },
       "descs": {
-        "en": "Free of pride, delusion, attachment and opposing pleasures, the undeluded reach the supreme abode. Neither sun, moon nor fire lights it; there is no return.",
-        "ne": "मान, मोह, आसक्ति र सुख-दुःखका द्वन्द्वबाट मुक्त व्यक्ति परमधाममा पुग्छ। त्यहाँ सूर्य, चन्द्र वा अग्निले प्रकाश दिँदैनन्; पुनरागमन हुँदैन।",
-        "hi": "मान, मोह, आसक्ति और सुख-दुःख के द्वंद्वों से मुक्त व्यक्ति परमधाम पहुँचता है। उसे सूर्य, चंद्र या अग्नि नहीं प्रकाशित करते; पुनरागमन नहीं होता।"
+        "en": "Free of pride, delusion and attachment, established in the Self and beyond pleasure and pain, the undeluded reach the supreme abode. Sun, moon and fire do not light it; there is no return.",
+        "ne": "मान, मोह र आसक्तिबाट मुक्त, आत्मामा नित्य स्थित र सुख-दुःखका द्वन्द्वबाट मुक्त व्यक्ति परमधाम पुग्छ। त्यहाँ सूर्य, चन्द्र वा अग्निले प्रकाश दिँदैनन्; पुनरागमन हुँदैन।",
+        "hi": "मान, मोह और आसक्ति से मुक्त, आत्मा में नित्य स्थित और सुख-दुःख के द्वंद्व से मुक्त व्यक्ति परमधाम पहुँचता है। उसे सूर्य, चंद्र या अग्नि प्रकाशित नहीं करते; पुनरागमन नहीं होता।"
       },
       "parts": [
         {
@@ -969,9 +969,9 @@
         {
           "range": "15.06–15.06",
           "titles": {
-            "en": "The supreme abode",
-            "ne": "परम धाम",
-            "hi": "परम धाम"
+            "en": "My supreme abode needs no light; none return from it",
+            "ne": "सूर्य-चन्द्र-अग्निले नचम्कने मेरो धामबाट फर्किँदैनन्",
+            "hi": "सूर्य-चंद्र-अग्नि से अप्रकाशित मेरे धाम से लौटना नहीं"
           },
           "descs": {
             "en": "The sun, moon and fire do not illumine that supreme abode; having gone there, none returns.",
@@ -1154,22 +1154,22 @@
         "hi": "जीव की यात्रा और उसे देखने वाली दृष्टि"
       },
       "descs": {
-        "en": "The living soul — as if an eternal portion of Kṛṣṇa — carries mind and senses from body to body, as wind carries fragrance. The disciplined see this; the deluded fail to recognise it.",
-        "ne": "जीव — मानौं कृष्णको सनातन अंश — हावाले सुगन्ध बोकेझैँ मन र इन्द्रियलाई एक देहबाट अर्को देहमा लैजान्छ। संयमीले यसलाई देख्छ; मूढले चिन्दैन।",
-        "hi": "जीव — मानो कृष्ण का सनातन अंश — वायु के गंध ढोने जैसा मन और इंद्रियाँ देह से देह तक ले जाता है। संयमी इसे देखता है; मूढ़ पहचान नहीं पाता।"
+        "en": "The living soul — an eternal portion of Kṛṣṇa — carries mind and senses from body to body, as wind carries fragrance. The disciplined see this; the deluded fail to recognise it.",
+        "ne": "जीव — कृष्णकै सनातन अंश — हावाले सुगन्ध बोकेझैँ मन र इन्द्रियलाई एक देहबाट अर्को देहमा लैजान्छ। संयमीले यसलाई देख्छ; मूढले चिन्दैन।",
+        "hi": "जीव — कृष्ण का ही सनातन अंश — वायु के गंध ढोने जैसा मन और इंद्रियाँ देह से देह तक ले जाता है। संयमी इसे देखता है; मूढ़ पहचान नहीं पाता।"
       },
       "parts": [
         {
           "range": "15.07–15.07",
           "titles": {
-            "en": "As if an eternal portion",
-            "ne": "मानौं नित्य अंश",
-            "hi": "मानो नित्य अंश"
+            "en": "My own eternal part, the soul, draws mind and senses",
+            "ne": "जीव मेरो नै सनातन अंश; मन र इन्द्रियलाई तान्छ",
+            "hi": "जीव मेरा ही सनातन अंश; मन और इंद्रियों को खींचता है"
           },
           "descs": {
-            "en": "The living soul, as if an eternal portion of Kṛṣṇa, draws to itself the senses and mind that rest in nature.",
-            "ne": "जीवात्मा मानौं कृष्णकै नित्य अंश हो, जसले प्रकृतिमा रहेका इन्द्रिय र मन आफूतिर तान्छ।",
-            "hi": "जीवात्मा मानो कृष्ण का ही नित्य अंश है, जो प्रकृति में स्थित इंद्रियों और मन को अपनी ओर खींचता है।"
+            "en": "The living soul, an eternal portion of Kṛṣṇa, draws to itself the senses and mind that rest in nature.",
+            "ne": "जीवात्मा कृष्णकै नित्य अंश हो, जसले प्रकृतिमा रहेका इन्द्रिय र मन आफूतिर तान्छ।",
+            "hi": "जीवात्मा कृष्ण का ही नित्य अंश है, जो प्रकृति में स्थित इंद्रियों और मन को अपनी ओर खींचता है।"
           },
           "sutras": [
             {
@@ -1286,9 +1286,9 @@
                 "hi": "मेरा ही अनन्त अंश, जीव-लोक में जीवात्मा बनकर, प्रकृति में रहने वाली इन्द्रियों को — जिनमें मन छठा है — अपनी ओर खींचता है।"
               },
               "paras": {
-                "en": "“As if an eternal portion of myself, the living soul in this world draws to itself the five senses and the mind, which rest in nature.”",
-                "ne": "“यस संसारको जीवात्मा मानौं मेरै नित्य अंश हो; यसले प्रकृतिमा रहने पाँच इन्द्रिय र मनलाई आफूतिर तान्छ।”",
-                "hi": "“इस संसार का जीवात्मा मानो मेरा ही नित्य अंश है; यह प्रकृति में रहने वाली पाँच इन्द्रियों और मन को अपनी ओर खींचता है।”"
+                "en": "“The living soul in this world is my own eternal portion; it draws to itself the five senses and the mind, which rest in nature.”",
+                "ne": "“यस संसारको जीवात्मा मेरै नित्य अंश हो; यसले प्रकृतिमा रहने पाँच इन्द्रिय र मनलाई आफूतिर तान्छ।”",
+                "hi": "“इस संसार का जीवात्मा मेरा ही नित्य अंश है; यह प्रकृति में रहने वाली पाँच इन्द्रियों और मन को अपनी ओर खींचता है।”"
               },
               "anvaya": "जीवलोके मम एव सनातनः अंशः जीवभूतः प्रकृतिस्थानि मनःषष्ठानि इन्द्रियाणि कर्षति।",
               "anvaya_iast": "jīvaloke mama eva sanātanaḥ aṃśaḥ jīvabhūtaḥ prakṛtisthāni manaḥṣaṣṭhāni indriyāṇi karṣati."
@@ -1298,9 +1298,9 @@
         {
           "range": "15.08–15.08",
           "titles": {
-            "en": "The wandering soul",
-            "ne": "घुम्ने आत्मा",
-            "hi": "घूमती आत्मा"
+            "en": "The soul carries senses as wind carries fragrance",
+            "ne": "देहीले इन्द्रिय बोक्छ, हावाले सुगन्ध बोकेझैँ",
+            "hi": "देही इंद्रियाँ ले जाता है, जैसे वायु सुगंध"
           },
           "descs": {
             "en": "When the lord of the body takes or leaves a body, he carries these with him like wind carrying scents.",
@@ -1783,9 +1783,9 @@
         {
           "range": "15.11–15.11",
           "titles": {
-            "en": "The striving yogis",
-            "ne": "प्रयत्नशील योगीहरू",
-            "hi": "प्रयत्नशील योगी"
+            "en": "Striving yogis see the Self; the unrefined do not",
+            "ne": "प्रयत्नशील योगी देख्छन्, असंयमीले देख्दैनन्",
+            "hi": "प्रयत्नशील योगी देखते हैं, असंयमी नहीं देखते"
           },
           "descs": {
             "en": "Striving yogis see him established in the Self; the undisciplined, however they strive, do not.",
@@ -2297,9 +2297,9 @@
         {
           "range": "15.14–15.14",
           "titles": {
-            "en": "The fire of digestion",
-            "ne": "पाचक अग्नि",
-            "hi": "पाचक अग्नि"
+            "en": "As digestive fire I digest the four kinds of food",
+            "ne": "म वैश्वानर अग्नि भएर चार प्रकारको अन्न पचाउँछु",
+            "hi": "मैं वैश्वानर अग्नि होकर चार प्रकार का अन्न पचाता हूँ"
           },
           "descs": {
             "en": "As the fire of digestion in living bodies, joined with breath, he digests the four kinds of food.",
@@ -2433,9 +2433,9 @@
         {
           "range": "15.15–15.15",
           "titles": {
-            "en": "In the heart of all",
-            "ne": "सबैको हृदयमा",
-            "hi": "सबके हृदय में"
+            "en": "I dwell in hearts; memory and knowledge come from me",
+            "ne": "म हृदयमा; मबाट स्मृति, ज्ञान र तिनको हरण",
+            "hi": "मैं हृदय में; मुझसे स्मृति, ज्ञान और उनका अपोहन"
           },
           "descs": {
             "en": "He is seated in every heart; from him come memory, knowledge and their loss; he alone is known through all the Vedas.",

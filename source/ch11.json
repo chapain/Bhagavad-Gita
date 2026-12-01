@@ -29,9 +29,9 @@
         {
           "range": "11.01–11.01",
           "titles": {
-            "en": "My delusion is gone",
-            "ne": "मेरो मोह हट्यो",
-            "hi": "मेरा मोह हट गया"
+            "en": "Your teaching dispelled my delusion",
+            "ne": "तपाईंको अध्यात्म उपदेशले मेरो मोह हट्यो",
+            "hi": "आपके अध्यात्म उपदेश से मेरा मोह मिटा"
           },
           "descs": {
             "en": "Arjuna opens the chapter saying Kṛṣṇa’s words about the supreme secret have removed his delusion.",
@@ -1206,9 +1206,9 @@
         {
           "range": "11.08–11.08",
           "titles": {
-            "en": "I give you a divine eye",
-            "ne": "म तिमीलाई दिव्य दृष्टि दिन्छु",
-            "hi": "मैं तुझे दिव्य दृष्टि देता हूँ"
+            "en": "Your eyes cannot see me; I give you divine sight",
+            "ne": "आफ्नै आँखाले देख्दैनौ; म दिव्य दृष्टि दिन्छु",
+            "hi": "अपने नेत्रों से नहीं देख सकते; मैं दिव्य दृष्टि देता हूँ"
           },
           "descs": {
             "en": "Arjuna’s own eye cannot see it, so Kṛṣṇa gives him a divine eye.",
@@ -1765,14 +1765,14 @@
         {
           "range": "11.12–11.12",
           "titles": {
-            "en": "Brighter than a thousand suns at once",
-            "ne": "एकैचोटि हजार सूर्यभन्दा उज्यालो",
-            "hi": "एक साथ हज़ार सूर्यों से भी तेज"
+            "en": "Like the splendour of a thousand suns",
+            "ne": "हजार सूर्यको तेजजस्तै",
+            "hi": "हज़ार सूर्यों के तेज के समान"
           },
           "descs": {
-            "en": "The splendour of a thousand suns rising at once would hardly match its radiance.",
-            "ne": "आकाशमा हजार सूर्य एकसाथ उदाए पनि त्यसको तेजको बराबरी हुन गाह्रो छ।",
-            "hi": "आकाश में हज़ार सूर्य एक साथ उगें तो भी उसके तेज की बराबरी कठिन है।"
+            "en": "The splendour of a thousand suns rising together in the sky might resemble that of the great being.",
+            "ne": "आकाशमा हजार सूर्य एकसाथ उदाउँदाको तेज त्यस महात्माको तेजजस्तै हुन सक्छ।",
+            "hi": "आकाश में हज़ार सूर्यों के एक साथ उदय का तेज उस महात्मा के तेज के समान हो सकता है।"
           },
           "sutras": [
             {
@@ -3676,9 +3676,9 @@
         {
           "range": "11.23–11.23",
           "titles": {
-            "en": "Seeing your fearsome form, I tremble",
-            "ne": "तपाईंको उग्र रूप देखेर म काँप्छु",
-            "hi": "आपका उग्र रूप देखकर मैं काँपता हूँ"
+            "en": "Seeing your fearsome form, the worlds and I tremble",
+            "ne": "तपाईंको उग्र रूप देखेर लोक र म काँप्छौँ",
+            "hi": "आपका उग्र रूप देखकर लोक और मैं काँपते हैं"
           },
           "descs": {
             "en": "Seeing his immense form with many mouths, eyes and fearsome fangs, the worlds tremble — and so does Arjuna.",
@@ -4196,22 +4196,22 @@
         "hi": "योद्धा विनाशकारी मुखों की ओर दौड़ते हैं"
       },
       "descs": {
-        "en": "Warriors from both sides enter the terrible mouths, crushed between teeth. Rivers and moths portray their rush as the form devours the worlds.",
-        "ne": "दुवै पक्षका योद्धा भयानक मुखमा पस्छन् र दाँतबीच चूर्ण हुन्छन्। नदी र पतङ्गका उपमाले यो वेग बताउँछन्; विश्वरूपले लोकहरू निल्छ।",
-        "hi": "दोनों पक्षों के योद्धा भयानक मुखों में प्रवेश कर दाँतों में चूर्ण होते हैं। नदी और पतंग की उपमाएँ उनका वेग दिखाती हैं; विश्वरूप लोकों को निगलता है।"
+        "en": "Warriors from both sides enter the terrible mouths; some are caught between the teeth. Rivers and moths portray their rush as the form devours the worlds.",
+        "ne": "दुवै पक्षका योद्धा भयानक मुखमा पस्छन्; केही दाँतबीच अड्किन्छन्। नदी र पतङ्गका उपमाले यो वेग बताउँछन्; विश्वरूपले लोकहरू निल्छ।",
+        "hi": "दोनों पक्षों के योद्धा भयानक मुखों में प्रवेश करते हैं; कुछ दाँतों में फँसते हैं। नदी और पतंग की उपमाएँ उनका वेग दिखाती हैं; विश्वरूप लोकों को निगलता है।"
       },
       "parts": [
         {
           "range": "11.26–11.26",
           "titles": {
-            "en": "The sons of Dhṛtarāṣṭra enter your mouths",
-            "ne": "धृतराष्ट्रका छोराहरू मुखमा पस्छन्",
-            "hi": "धृतराष्ट्र के पुत्र मुखों में प्रवेश करते हैं"
+            "en": "Dhṛtarāṣṭra’s sons and the leading warriors",
+            "ne": "धृतराष्ट्रका छोराहरू र प्रमुख योद्धाहरू",
+            "hi": "धृतराष्ट्र के पुत्र और प्रमुख योद्धा"
           },
           "descs": {
-            "en": "The sons of Dhṛtarāṣṭra and all the kings enter his mouths, with Bhīṣma, Droṇa and Karṇa and even the Pāṇḍava side’s chief warriors.",
-            "ne": "धृतराष्ट्रका छोरा र सबै राजा उनका मुखमा पस्छन्, भीष्म, द्रोण, कर्ण र पाण्डवपक्षका प्रमुख योद्धासहित।",
-            "hi": "धृतराष्ट्र के पुत्र और सब राजा उनके मुखों में प्रवेश करते हैं, भीष्म, द्रोण, कर्ण और पांडवपक्ष के प्रमुख योद्धाओं सहित।"
+            "en": "Arjuna names Dhṛtarāṣṭra’s sons, the kings, Bhīṣma, Droṇa, Karṇa and leading warriors from his own side; the sentence continues in the next verse.",
+            "ne": "अर्जुन धृतराष्ट्रका छोरा, राजाहरू, भीष्म, द्रोण, कर्ण र आफ्ना पक्षका प्रमुख योद्धाहरूको उल्लेख गर्छन्; वाक्य अर्को श्लोकमा अघि बढ्छ।",
+            "hi": "अर्जुन धृतराष्ट्र के पुत्रों, राजाओं, भीष्म, द्रोण, कर्ण और अपने पक्ष के प्रमुख योद्धाओं का उल्लेख करते हैं; वाक्य अगले श्लोक में आगे बढ़ता है।"
           },
           "sutras": [
             {
@@ -4396,9 +4396,9 @@
         {
           "range": "11.27–11.27",
           "titles": {
-            "en": "Heads crushed between your teeth",
-            "ne": "दाँतबीच शिर पिसिएका",
-            "hi": "दाँतों के बीच सिर चूर्ण"
+            "en": "They enter the mouths; some are crushed in the teeth",
+            "ne": "मुखमा पस्छन्; कतिका शिर दाँतबीच पिसिन्छन्",
+            "hi": "मुखों में प्रवेश; कुछ के सिर दाँतों में पिसते हैं"
           },
           "descs": {
             "en": "They rush into his fearful fanged mouths; some are seen caught between the teeth, their heads crushed.",
@@ -4546,9 +4546,9 @@
         {
           "range": "11.28–11.28",
           "titles": {
-            "en": "As rivers rush into the ocean",
-            "ne": "नदीहरू समुद्रतिर दौडेझैँ",
-            "hi": "जैसे नदियाँ समुद्र की ओर दौड़ती हैं"
+            "en": "Warriors enter your mouths like rivers the ocean",
+            "ne": "नदी समुद्रमा बगेझैँ वीरहरू तपाईंका मुखमा पस्छन्",
+            "hi": "नदियाँ सागर में बहें जैसे वीर आपके मुखों में जाते हैं"
           },
           "descs": {
             "en": "As many river currents rush toward the ocean, so these mortal heroes pour into his blazing mouths.",
@@ -4717,9 +4717,9 @@
         {
           "range": "11.29–11.29",
           "titles": {
-            "en": "As moths fly into a blazing fire",
-            "ne": "पतङ्ग बल्दो आगोमा पसेझैँ",
-            "hi": "जैसे पतंगे जलती आग में गिरते हैं"
+            "en": "Like moths into fire, beings enter to perish",
+            "ne": "पतङ्ग आगोमा पसेझैँ लोक विनाशका लागि मुखमा पस्छन्",
+            "hi": "पतंगे अग्नि में जैसे लोक विनाश हेतु मुखों में जाते हैं"
           },
           "descs": {
             "en": "As moths fly at full speed into a blazing fire to perish, so these people rush into his mouths to perish.",
@@ -5500,9 +5500,9 @@
         {
           "range": "11.33–11.33",
           "titles": {
-            "en": "Be my instrument",
-            "ne": "तिमी निमित्तमात्र होऊ",
-            "hi": "तू निमित्तमात्र हो"
+            "en": "Rise: they are slain already; be my instrument",
+            "ne": "उठ, यी पहिल्यै मारिएका छन्; निमित्तमात्र बन",
+            "hi": "उठ, ये पहले ही मारे गए हैं; निमित्तमात्र बन"
           },
           "descs": {
             "en": "So Arjuna should rise, win glory, conquer his enemies — they are already slain, and he need only be the instrument.",
@@ -7996,9 +7996,9 @@
         {
           "range": "11.45–11.45",
           "titles": {
-            "en": "Delighted, yet my mind trembles",
-            "ne": "हर्षित, तर मन काँप्छ",
-            "hi": "हर्षित, पर मन काँपता है"
+            "en": "Glad yet afraid, I ask to see your former form",
+            "ne": "हर्षित तर भयभीत छु; फेरि त्यो रूप देखाउनुहोस्",
+            "hi": "हर्षित पर भयभीत हूँ; फिर वह रूप दिखाइए"
           },
           "descs": {
             "en": "Delighted by the unseen sight yet shaking with fear, he asks Kṛṣṇa to show his gracious, familiar form.",
@@ -8188,9 +8188,9 @@
         {
           "range": "11.46–11.46",
           "titles": {
-            "en": "I long to see you crowned, with mace and discus",
-            "ne": "मुकुट, गदा र चक्रसहित हेर्न चाहन्छु",
-            "hi": "मुकुट, गदा और चक्र सहित देखना चाहता हूँ"
+            "en": "Show your four-armed form with crown, mace and discus",
+            "ne": "मुकुट, गदा, चक्रसहित चतुर्भुज रूप देखाउनुहोस्",
+            "hi": "मुकुट, गदा, चक्र सहित चतुर्भुज रूप दिखाइए"
           },
           "descs": {
             "en": "He longs to see Kṛṣṇa again crowned and with mace and discus, in his four-armed form.",
@@ -9775,9 +9775,9 @@
         {
           "range": "11.54–11.54",
           "titles": {
-            "en": "By undivided devotion alone",
-            "ne": "अनन्य भक्तिले मात्र",
-            "hi": "अनन्य भक्ति से ही"
+            "en": "By undivided devotion know, see and enter me",
+            "ne": "अनन्य भक्तिले मलाई जान्न, देख्न र प्रवेश गर्न सकिन्छ",
+            "hi": "अनन्य भक्ति से मुझे जानना, देखना और प्रवेश संभव है"
           },
           "descs": {
             "en": "Only by single-pointed devotion can he be known, seen and entered in truth, in this very form.",
@@ -9939,9 +9939,9 @@
         {
           "range": "11.55–11.55",
           "titles": {
-            "en": "He who works for me comes to me",
-            "ne": "मेरो कर्म गर्ने मकहाँ आउँछ",
-            "hi": "मेरा कर्म करने वाला मुझे प्राप्त होता है"
+            "en": "My devotee, free from attachment and hate, reaches me",
+            "ne": "अनासक्त, निर्वैर मेरो भक्त मकहाँ आउँछ",
+            "hi": "अनासक्त, निर्वैर मेरा भक्त मुझे प्राप्त होता है"
           },
           "descs": {
             "en": "The chapter closes on its summary: one who does his work, holds him supreme, is devoted, free of attachment and without enmity, comes to him.",

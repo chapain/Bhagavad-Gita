@@ -592,9 +592,9 @@
         {
           "range": "17.04–17.04",
           "titles": {
-            "en": "Whom each worships",
-            "ne": "प्रत्येकले कसलाई पुज्छ?",
-            "hi": "प्रत्येक किसकी पूजा करता है?"
+            "en": "Sāttvic: gods; rājasic: yakṣas; tāmasic: spirits",
+            "ne": "सात्त्विक देवता, राजस यक्ष–राक्षस, तामस भूतप्रेत पुज्छन्",
+            "hi": "सात्त्विक देव, राजस यक्ष–राक्षस, तामस भूतप्रेत पूजते हैं"
           },
           "descs": {
             "en": "The sāttvic worship gods, the rājasic yakṣas and rākṣasas, and the tāmasic spirits and ghosts.",
@@ -751,15 +751,15 @@
       "descs": {
         "en": "Driven by hypocrisy, ego and desire, some perform unscriptural austerities that torment the body and the Lord dwelling within it; their resolve is demoniac.",
         "ne": "दम्भ, अहंकार र कामनाबाट प्रेरित भएर शास्त्रले नबताएका कठोर तपस्याले शरीर र शरीरभित्र वास गर्ने परमात्मालाई पीडा दिनेहरूको निश्चय आसुरी हुन्छ।",
-        "hi": "जो दम्भ, अहंकार और कामना से प्रेरित होकर शास्त्र-विरुद्ध कठोर तप करते हैं और शरीर तथा उसमें स्थित परमात्मा को कष्ट देते हैं, उनका संकल्प आसुरी होता है।"
+        "hi": "जो दम्भ, अहंकार और कामना से प्रेरित होकर शास्त्र में न बताई गई कठोर तपस्या करते हैं और शरीर तथा उसमें स्थित परमात्मा को कष्ट देते हैं, उनका संकल्प आसुरी होता है।"
       },
       "parts": [
         {
           "range": "17.05–17.05",
           "titles": {
             "en": "Austerity not prescribed by scripture",
-            "ne": "शास्त्रविरुद्ध तपस्या",
-            "hi": "शास्त्रविरुद्ध तपस्या"
+            "ne": "शास्त्रमा नबताइएको तपस्या",
+            "hi": "शास्त्र में न बताई गई तपस्या"
           },
           "descs": {
             "en": "Those who practise fierce austerities not ordained by scripture, out of hypocrisy and ego, driven by desire and force…",
@@ -1215,17 +1215,17 @@
         "hi": "हर स्वभाव का प्रिय आहार"
       },
       "descs": {
-        "en": "Food dear to each is threefold — sāttvic, rājasic and tāmasic; hear what each is.",
-        "ne": "आहार पनि त्रिविध हुन्छ — सात्त्विक, राजस र तामस; तिनको स्वरूप सुन।",
-        "hi": "आहार भी त्रिविध होता है — सात्त्विक, राजस और तामस; उनका स्वरूप सुनो।"
+        "en": "Sāttvic food supports life, strength and health; rājasic food is excessively sharp or heating and brings pain; tāmasic food is stale, impure or spoiled.",
+        "ne": "सात्त्विक आहारले आयु, बल र स्वास्थ्य बढाउँछ; राजस आहार अति तीखो वा तातो भई दुःख दिन्छ; तामस आहार बासी, अशुद्ध वा सडेको हुन्छ।",
+        "hi": "सात्त्विक आहार आयु, बल और स्वास्थ्य बढ़ाता है; राजस आहार अत्यधिक तीखा या गर्म होकर दुःख देता है; तामस आहार बासी, अशुद्ध या सड़ा होता है।"
       },
       "parts": [
         {
           "range": "17.08–17.08",
           "titles": {
-            "en": "The sāttvic food",
-            "ne": "सात्त्विक आहार",
-            "hi": "सात्त्विक आहार"
+            "en": "Sāttvic people favour food that nourishes health",
+            "ne": "सात्त्विकलाई आरोग्य र बल बढाउने आहार प्रिय",
+            "hi": "सात्त्विकों को आरोग्य और बल बढ़ाने वाला आहार प्रिय"
           },
           "descs": {
             "en": "Sāttvic food increases life, purity, strength, health and cheer: savoury, smooth, firm and agreeable.",
@@ -1380,9 +1380,9 @@
         {
           "range": "17.09–17.09",
           "titles": {
-            "en": "The rājasic food",
-            "ne": "राजस आहार",
-            "hi": "राजस आहार"
+            "en": "Rājasic people favour pungent, painful foods",
+            "ne": "राजसलाई तीखो र पीडा दिने आहार प्रिय",
+            "hi": "राजसों को तीखा और पीड़ा देने वाला आहार प्रिय"
           },
           "descs": {
             "en": "Rājasic food is bitter, sour, salty, very hot, pungent and dry, causing pain, grief and disease.",
@@ -1544,9 +1544,9 @@
         {
           "range": "17.10–17.10",
           "titles": {
-            "en": "The tāmasic food",
-            "ne": "तामस आहार",
-            "hi": "तामस आहार"
+            "en": "Tāmasic people favour stale, impure food",
+            "ne": "तामसलाई बासी र अशुद्ध भोजन प्रिय",
+            "hi": "तामसों को बासी और अशुद्ध भोजन प्रिय"
           },
           "descs": {
             "en": "Tāmasic food is stale, tasteless, putrid or left over, and impure.",
@@ -1709,9 +1709,9 @@
         {
           "range": "17.11–17.11",
           "titles": {
-            "en": "The sāttvic sacrifice",
-            "ne": "सात्त्विक यज्ञ",
-            "hi": "सात्त्विक यज्ञ"
+            "en": "Sāttvic sacrifice: duty without fruit, as prescribed",
+            "ne": "फल नचाही कर्तव्य भनी विधिपूर्वक यज्ञ सात्त्विक",
+            "hi": "फल न चाह कर्तव्य मान विधिपूर्वक यज्ञ सात्त्विक"
           },
           "descs": {
             "en": "Sāttvic sacrifice follows scripture, offered without desire for fruit, with the mind set that it must be done.",
@@ -1859,9 +1859,9 @@
         {
           "range": "17.12–17.12",
           "titles": {
-            "en": "The rājasic sacrifice",
-            "ne": "राजस यज्ञ",
-            "hi": "राजस यज्ञ"
+            "en": "Rājasic sacrifice seeks fruit and display",
+            "ne": "फल र देखावटीका लागि यज्ञ राजस",
+            "hi": "फल और दिखावे के लिए यज्ञ राजस"
           },
           "descs": {
             "en": "Rājasic sacrifice is offered seeking fruit and for show.",
@@ -2023,9 +2023,9 @@
         {
           "range": "17.13–17.13",
           "titles": {
-            "en": "The tāmasic sacrifice",
-            "ne": "तामस यज्ञ",
-            "hi": "तामस यज्ञ"
+            "en": "Tāmasic sacrifice lacks rule, gifts, mantra and faith",
+            "ne": "विधि, अन्न, मन्त्र, दक्षिणा र श्रद्धारहित यज्ञ तामस",
+            "hi": "विधि, अन्न, मंत्र, दक्षिणा और श्रद्धारहित यज्ञ तामस"
           },
           "descs": {
             "en": "Tāmasic sacrifice lacks rule, food-gifts, mantra, fees and faith.",
@@ -2152,9 +2152,9 @@
         "hi": "शरीर, वाणी और मन का तप"
       },
       "descs": {
-        "en": "Austerity is threefold: of the body, of speech, and of the mind.",
-        "ne": "तपस्या त्रिविध छ: शरीरको, वाणीको र मनको।",
-        "hi": "तपस्या त्रिविध है: शरीर की, वाणी की और मन की।"
+        "en": "Bodily austerity includes reverence, purity and nonviolence; speech is truthful, pleasant and beneficial; mental austerity includes serenity, self-control and purity of intent.",
+        "ne": "शरीरको तपमा आदर, शुद्धता र अहिंसा पर्छन्; वाणी सत्य, प्रिय र हितकारी हुन्छ; मनको तपमा प्रसन्नता, आत्मसंयम र भावशुद्धि पर्छन्।",
+        "hi": "शरीर के तप में आदर, शुद्धता और अहिंसा हैं; वाणी सत्य, प्रिय और हितकारी है; मन के तप में प्रसन्नता, आत्मसंयम और भावशुद्धि हैं।"
       },
       "parts": [
         {
@@ -2618,9 +2618,9 @@
         {
           "range": "17.17–17.17",
           "titles": {
-            "en": "The sāttvic austerity",
-            "ne": "सात्त्विक तपस्या",
-            "hi": "सात्त्विक तपस्या"
+            "en": "Faithful threefold austerity without fruit is sāttvic",
+            "ne": "परम श्रद्धाले फल नचाही त्रिविध तप सात्त्विक",
+            "hi": "परम श्रद्धा से फल न चाह त्रिविध तप सात्त्विक"
           },
           "descs": {
             "en": "This threefold austerity, done with supreme faith and no desire for fruit, is sāttvic.",
@@ -2761,9 +2761,9 @@
         {
           "range": "17.18–17.18",
           "titles": {
-            "en": "The rājasic austerity",
-            "ne": "राजस तपस्या",
-            "hi": "राजस तपस्या"
+            "en": "Austerity for honour and display is rājasic",
+            "ne": "मान र देखावटीका लागि तप राजस",
+            "hi": "मान और दिखावे के लिए तप राजस"
           },
           "descs": {
             "en": "Austerity done for honour, reverence and display is rājasic, unstable and fleeting.",
@@ -2932,9 +2932,9 @@
         {
           "range": "17.19–17.19",
           "titles": {
-            "en": "The tāmasic austerity",
-            "ne": "तामस तपस्या",
-            "hi": "तामस तपस्या"
+            "en": "Austerity that harms self or others is tāmasic",
+            "ne": "आफूलाई पीडा वा अर्काको विनाशका लागि तप तामस",
+            "hi": "स्वयं को पीड़ा या अन्य के विनाश हेतु तप तामस"
           },
           "descs": {
             "en": "Austerity done with foolish obstinacy, self-torture or to ruin another is tāmasic.",
@@ -3097,9 +3097,9 @@
         {
           "range": "17.20–17.20",
           "titles": {
-            "en": "The sāttvic gift",
-            "ne": "सात्त्विक दान",
-            "hi": "सात्त्विक दान"
+            "en": "A gift without return to a worthy person is sāttvic",
+            "ne": "प्रतिफल नचाही उचित पात्र र कालमा दान सात्त्विक",
+            "hi": "प्रतिफल न चाह उचित पात्र और काल में दान सात्त्विक"
           },
           "descs": {
             "en": "The sāttvic gift is given because it should be given, to one who cannot repay, at the right time and place.",
@@ -3268,9 +3268,9 @@
         {
           "range": "17.21–17.21",
           "titles": {
-            "en": "The rājasic gift",
-            "ne": "राजस दान",
-            "hi": "राजस दान"
+            "en": "A gift seeking return or given grudgingly is rājasic",
+            "ne": "प्रतिफल चाही वा कष्टले दिइएको दान राजस",
+            "hi": "प्रतिफल चाह या क्लेश से दिया दान राजस"
           },
           "descs": {
             "en": "The rājasic gift is given expecting a return, seeking fruit, or reluctantly.",
@@ -3432,9 +3432,9 @@
         {
           "range": "17.22–17.22",
           "titles": {
-            "en": "The tāmasic gift",
-            "ne": "तामस दान",
-            "hi": "तामस दान"
+            "en": "A disrespectful gift at wrong time or place is tāmasic",
+            "ne": "अनुचित पात्र, काल वा अनादरयुक्त दान तामस",
+            "hi": "अनुचित पात्र, काल या अनादरयुक्त दान तामस"
           },
           "descs": {
             "en": "The tāmasic gift is given at the wrong time and place, to the unworthy, without respect and with contempt.",
@@ -3577,9 +3577,9 @@
     {
       "range": "17.23–17.27",
       "titles": {
-        "en": "Om, Tat, Sat: the words that make an act sacred",
-        "ne": "ओम्, तत्, सत्: कर्मलाई पवित्र बनाउने शब्दहरू",
-        "hi": "ओम्, तत्, सत्: कर्म को पवित्र बनाने वाले शब्द"
+        "en": "Om, Tat, Sat: Brahman’s threefold designation",
+        "ne": "ॐ, तत्, सत्: ब्रह्मको त्रिविध निर्देश",
+        "hi": "ॐ, तत्, सत्: ब्रह्म का त्रिविध निर्देश"
       },
       "descs": {
         "en": "Om, Tat and Sat are the threefold designation of Brahman. Om marks the start of prescribed sacrifice, giving and austerity; acts done with Tat are performed without desire for fruit; Sat denotes reality, goodness and steadfastness.",

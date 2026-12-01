@@ -214,9 +214,9 @@
         {
           "range": "14.02–14.02",
           "titles": {
-            "en": "Like me: unborn at creation, untroubled at dissolution",
-            "ne": "मजस्तै: सृष्टिमा अजन्मा, प्रलयमा अविचल",
-            "hi": "मेरे समान: सृष्टि में अजन्मे, प्रलय में अविचल"
+            "en": "Not born at creation, undisturbed at dissolution",
+            "ne": "सृष्टिमा जन्मँदैनन्, प्रलयमा विचलित हुँदैनन्",
+            "hi": "सृष्टि में जन्म नहीं लेते, प्रलय में विचलित नहीं होते"
           },
           "descs": {
             "en": "Taking refuge in it, they attain oneness with his being and are neither born at creation nor disturbed at dissolution.",
@@ -700,9 +700,9 @@
         {
           "range": "14.05–14.05",
           "titles": {
-            "en": "The three qualities",
-            "ne": "तीन गुणहरू",
-            "hi": "तीन गुण"
+            "en": "Sattva, rajas and tamas bind the embodied Self",
+            "ne": "सत्त्व, रज र तमले देहधारीलाई बाँध्छन्",
+            "hi": "सत्त्व, रज और तम देहधारी को बाँधते हैं"
           },
           "descs": {
             "en": "Sattva, rajas and tamas, born of nature, bind the imperishable embodied one to the body.",
@@ -1244,9 +1244,9 @@
         {
           "range": "14.09–14.09",
           "titles": {
-            "en": "Each binds to its object",
-            "ne": "प्रत्येक आ-आफ्नै विषयमा",
-            "hi": "प्रत्येक अपने विषय से"
+            "en": "Sattva: joy; rajas: action; tamas: heedlessness",
+            "ne": "सत्त्वले सुखमा, रजले कर्ममा, तमले प्रमादमा बाँध्छ",
+            "hi": "सत्त्व सुख में, रज कर्म में, तम प्रमाद में बाँधता है"
           },
           "descs": {
             "en": "Sattva attaches to happiness, rajas to action, and tamas, covering knowledge, to heedlessness.",
@@ -1594,9 +1594,9 @@
         {
           "range": "14.11–14.11",
           "titles": {
-            "en": "When sattva grows",
-            "ne": "जब सत्त्व बढ्छ",
-            "hi": "जब सत्त्व बढ़ता है"
+            "en": "The light of knowledge signals rising sattva",
+            "ne": "ज्ञानको प्रकाशले सत्त्व बढेको जनाउँछ",
+            "hi": "ज्ञान का प्रकाश सत्त्व की वृद्धि बताता है"
           },
           "descs": {
             "en": "When light shines through all the body’s gates, sattva has grown.",
@@ -1751,9 +1751,9 @@
         {
           "range": "14.12–14.12",
           "titles": {
-            "en": "When rajas grows",
-            "ne": "जब रज बढ्छ",
-            "hi": "जब रज बढ़ता है"
+            "en": "Greed, activity and craving arise with rajas",
+            "ne": "रज बढ्दा लोभ, कर्मप्रवृत्ति र तृष्णा बढ्छ",
+            "hi": "रज बढ़ने पर लोभ, कर्मप्रवृत्ति और तृष्णा बढ़ती है"
           },
           "descs": {
             "en": "Greed, activity, starting ventures, restlessness and longing arise when rajas has grown.",
@@ -1894,9 +1894,9 @@
         {
           "range": "14.13–14.13",
           "titles": {
-            "en": "When tamas grows",
-            "ne": "जब तम बढ्छ",
-            "hi": "जब तम बढ़ता है"
+            "en": "Darkness, heedlessness and delusion grow with tamas",
+            "ne": "तम बढ्दा अप्रकाश, प्रमाद र मोह बढ्छ",
+            "hi": "तम बढ़ने पर अप्रकाश, प्रमाद और मोह बढ़ते हैं"
           },
           "descs": {
             "en": "Darkness, inertia, heedlessness and delusion arise when tamas has grown.",
@@ -2059,9 +2059,9 @@
         {
           "range": "14.14–14.14",
           "titles": {
-            "en": "Death in sattva",
-            "ne": "सत्त्वमा मृत्यु",
-            "hi": "सत्त्व में मृत्यु"
+            "en": "Dying in sattva, one reaches the pure worlds",
+            "ne": "सत्त्व प्रबल हुँदा मृत्यु पाए शुद्ध लोक पुग्छ",
+            "hi": "सत्त्व प्रबल होने पर मृत्यु से शुद्ध लोक मिलता है"
           },
           "descs": {
             "en": "Dying when sattva prevails, one reaches the pure worlds of those who know the highest.",
@@ -2209,9 +2209,9 @@
         {
           "range": "14.15–14.15",
           "titles": {
-            "en": "Death in rajas and tamas",
-            "ne": "रज र तममा मृत्यु",
-            "hi": "रज और तम में मृत्यु"
+            "en": "Dying in rajas or tamas brings corresponding births",
+            "ne": "रजमा मरे कर्मासक्तमा, तममा मरे मूढयोनिमा जन्म",
+            "hi": "रज में मर कर्मासक्तों में, तम में मूढ़ योनि में जन्म"
           },
           "descs": {
             "en": "Dying in rajas, one is born among those attached to action; dying in tamas, in the wombs of the deluded.",
@@ -2659,9 +2659,9 @@
         {
           "range": "14.18–14.18",
           "titles": {
-            "en": "The three destinies",
-            "ne": "तीन गतिहरू",
-            "hi": "तीन गतियाँ"
+            "en": "Sattva rises, rajas stays midway, tamas descends",
+            "ne": "सात्त्विक माथि, राजस बीचमा, तामस तल जान्छ",
+            "hi": "सात्त्विक ऊपर, राजस बीच में, तामस नीचे जाता है"
           },
           "descs": {
             "en": "The sāttvic go up, the rājasic stay in the middle, and the tāmasic sink downward.",
@@ -2797,22 +2797,22 @@
     {
       "range": "14.19–14.20",
       "titles": {
-        "en": "The guṇas act; the Self is beyond them",
-        "ne": "गुण नै कर्ता; आत्मा तिनभन्दा पर",
-        "hi": "गुण ही कर्ता; आत्मा उनसे परे"
+        "en": "The guṇas act; knowing the one beyond them frees",
+        "ne": "गुण कर्ता; गुणातीतलाई जान्दा मुक्ति",
+        "hi": "गुण कर्ता; गुणातीत को जानने से मुक्ति"
       },
       "descs": {
-        "en": "The guṇas alone act; the Self is beyond them. The seer who knows this passes beyond birth, death, old age and sorrow to immortality.",
-        "ne": "गुण नै कर्ता हुन्, आत्मा तिनभन्दा पर। यो जान्ने द्रष्टा जन्म, मृत्यु, जरा र शोक पार गरी अमृतत्व पाउँछ।",
-        "hi": "गुण ही कर्ता हैं, आत्मा उनसे परे है। यह जानने वाला द्रष्टा जन्म, मृत्यु, जरा और शोक से पार होकर अमृतत्व पाता है।"
+        "en": "Seeing the guṇas as the only agents and knowing the one beyond them, the seer attains Kṛṣṇa’s being. Transcending the guṇas, the embodied one reaches immortality beyond birth, death, old age and sorrow.",
+        "ne": "गुणलाई मात्र कर्ता देखी गुणातीतलाई जान्ने द्रष्टा कृष्णको भाव पाउँछ। गुण पार गरी देहधारी जन्म, मृत्यु, जरा र दुःखबाट मुक्त भई अमृतत्व पाउँछ।",
+        "hi": "गुणों को ही कर्ता देख और गुणातीत को जान द्रष्टा कृष्ण का भाव पाता है। गुणों से पार होकर देहधारी जन्म, मृत्यु, जरा और दुःख से मुक्त हो अमृतत्व पाता है।"
       },
       "parts": [
         {
           "range": "14.19–14.19",
           "titles": {
-            "en": "The guṇas do the acting",
-            "ne": "गुण नै कर्ता हुन्",
-            "hi": "गुण ही कर्ता हैं"
+            "en": "Seeing guṇas act, knowing beyond, one reaches me",
+            "ne": "गुणलाई कर्ता र गुणातीतलाई जानेर मेरो भाव पाउँछ",
+            "hi": "गुणों को कर्ता और गुणातीत को जान मेरा भाव पाता है"
           },
           "descs": {
             "en": "When the seer sees no agent other than the guṇas and knows what is beyond them, he attains Kṛṣṇa’s being.",
@@ -3125,9 +3125,9 @@
         {
           "range": "14.21–14.21",
           "titles": {
-            "en": "Arjuna asks the marks of such a person",
-            "ne": "अर्जुन त्यस्तो व्यक्तिका लक्षण सोध्छन्",
-            "hi": "अर्जुन ऐसे व्यक्ति के लक्षण पूछता है"
+            "en": "Arjuna asks the signs, conduct and way beyond guṇas",
+            "ne": "गुणातीतका लक्षण, आचरण र पार गर्ने उपाय के?",
+            "hi": "गुणातीत के लक्षण, आचरण और पार होने का उपाय क्या?"
           },
           "descs": {
             "en": "Arjuna asks: what marks one who has crossed the guṇas, how does he act, and how does he cross?",
@@ -3918,9 +3918,9 @@
         {
           "range": "14.26–14.26",
           "titles": {
-            "en": "Unwavering devotion carries one beyond",
-            "ne": "अटल भक्तिले गुणभन्दा पर लैजान्छ",
-            "hi": "अटल भक्ति गुणों से परे ले जाती है"
+            "en": "Undivided devotion transcends guṇas toward Brahman",
+            "ne": "अनन्य भक्तिले गुण पार गरी ब्रह्म हुन योग्य हुन्छ",
+            "hi": "अनन्य भक्ति से गुण पार कर ब्रह्म के योग्य होता है"
           },
           "descs": {
             "en": "One who serves Kṛṣṇa with unwavering devotion rises above the guṇas and is fit for Brahman.",
@@ -4068,9 +4068,9 @@
         {
           "range": "14.27–14.27",
           "titles": {
-            "en": "I am the support",
-            "ne": "म नै आधार",
-            "hi": "मैं ही आधार"
+            "en": "I am the foundation of Brahman and eternal bliss",
+            "ne": "म ब्रह्म, अमृत र परम सुखको आधार हुँ",
+            "hi": "मैं ब्रह्म, अमृत और परम सुख का आधार हूँ"
           },
           "descs": {
             "en": "For Kṛṣṇa is the support of Brahman, of immortality and the imperishable, of eternal dharma and of absolute bliss.",

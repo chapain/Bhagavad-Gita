@@ -721,9 +721,9 @@
         {
           "range": "6.05–6.05",
           "titles": {
-            "en": "The Self is the friend and the enemy of the Self",
-            "ne": "आत्मा नै मित्र, आत्मा नै शत्रु",
-            "hi": "आत्मा ही मित्र, आत्मा ही शत्रु"
+            "en": "Raise yourself: the self is friend and enemy",
+            "ne": "आफैँलाई उठाऊ; आत्मा नै मित्र र शत्रु",
+            "hi": "स्वयं को उठाओ; आत्मा ही मित्र और शत्रु"
           },
           "descs": {
             "en": "Let one lift the self by the Self and not degrade it; the Self is both friend and enemy of the self.",
@@ -1671,9 +1671,9 @@
         {
           "range": "6.11–6.11",
           "titles": {
-            "en": "A clean place, neither too high nor too low",
-            "ne": "शुद्ध ठाउँ, न अग्लो न होचो",
-            "hi": "शुद्ध स्थान, न ऊँचा न नीचा"
+            "en": "A clean place and a seat neither high nor low",
+            "ne": "शुद्ध ठाउँमा न अग्लो न होचो आसन",
+            "hi": "शुद्ध स्थान पर न ऊँचा न नीचा आसन"
           },
           "descs": {
             "en": "He sets up a steady seat in a clean place, neither too high nor too low, with grass, deerskin and cloth.",
@@ -2956,9 +2956,9 @@
         {
           "range": "6.19–6.19",
           "titles": {
-            "en": "As a lamp in a windless place",
-            "ne": "वायुरहित ठाउँको दियोझैँ",
-            "hi": "वायुरहित स्थान के दीपक सा"
+            "en": "A steady mind is like a lamp sheltered from wind",
+            "ne": "संयत मन वायुरहित ठाउँको अचल दियोझैँ",
+            "hi": "संयत मन वायुरहित स्थान के अचल दीपक जैसा"
           },
           "descs": {
             "en": "As a lamp in a windless place does not flicker, so is the yogi of controlled mind.",
@@ -3648,9 +3648,9 @@
         {
           "range": "6.23–6.23",
           "titles": {
-            "en": "Practise with resolve and an undiscouraged mind",
-            "ne": "निराश नभई दृढतापूर्वक अभ्यास गर",
-            "hi": "दृढ़ निश्चय और निराशा-रहित मन से अभ्यास करो"
+            "en": "Yoga: separation from suffering; practise with resolve",
+            "ne": "दुःखसंयोगबाट वियोग नै योग; दृढतापूर्वक अभ्यास गर",
+            "hi": "दुःख के संयोग से वियोग योग है; दृढ़ता से अभ्यास करो"
           },
           "descs": {
             "en": "That yoga, the severing of contact with sorrow, is to be practised with resolve and an undiscouraged mind.",
@@ -4563,17 +4563,17 @@
         "hi": "सबमें एक आत्मा देखो, सुख-दुःख अपना जानो"
       },
       "descs": {
-        "en": "Seeing the Self in all and all in Kṛṣṇa, the yogi lives in unity. Regard another’s pleasure and pain as your own: this is the highest yoga.",
-        "ne": "सबैमा आत्मा र सबैलाई कृष्णमा देख्ने योगी एकतामा रहन्छ। अरूको सुख-दुःख आफ्नै समान देख्नु सर्वोच्च योग हो।",
-        "hi": "सबमें आत्मा और सबको कृष्ण में देखने वाला योगी एकता में रहता है। दूसरे के सुख-दुःख को अपने समान देखना सर्वोच्च योग है।"
+        "en": "The yogi sees the Self in all beings and all beings in the Self, and sees Kṛṣṇa everywhere. Seeing others’ pleasure and pain as one’s own is the highest yoga.",
+        "ne": "योगी सबै प्राणीमा आत्मा र आत्मामा सबै प्राणी देख्छ, अनि सर्वत्र कृष्णलाई देख्छ। अरूको सुख-दुःख आफ्नै समान देख्नु सर्वोच्च योग हो।",
+        "hi": "योगी सब प्राणियों में आत्मा और आत्मा में सब प्राणियों को देखता है, और सर्वत्र कृष्ण को देखता है। दूसरों के सुख-दुःख को अपने समान देखना सर्वोच्च योग है।"
       },
       "parts": [
         {
           "range": "6.29–6.29",
           "titles": {
-            "en": "The Self in all beings",
-            "ne": "सबै प्राणीमा आत्मा",
-            "hi": "सब प्राणियों में आत्मा"
+            "en": "See the Self in all beings and all beings in the Self",
+            "ne": "सबै प्राणीमा आत्मा, आत्मामा सबै प्राणी देख्नु",
+            "hi": "सब प्राणियों में आत्मा, आत्मा में सब प्राणी देखना"
           },
           "descs": {
             "en": "One who sees the Self in all beings and all beings in the Self, seeing the same everywhere, reaches the Supreme.",
@@ -4700,9 +4700,9 @@
         {
           "range": "6.30–6.30",
           "titles": {
-            "en": "I am never lost to him",
-            "ne": "उसका लागि म कहिल्यै हराउँदिनँ",
-            "hi": "मैं उससे कभी ओझल नहीं होता"
+            "en": "Seeing me everywhere, we are never lost to each other",
+            "ne": "मलाई सर्वत्र देख्ने र म एक-अर्काबाट हराउँदैनौँ",
+            "hi": "मुझे सर्वत्र देखने वाला और मैं एक-दूसरे से ओझल नहीं होते"
           },
           "descs": {
             "en": "For one who sees Kṛṣṇa everywhere and everything in him, he is never lost, nor is that person lost to him.",
@@ -4885,9 +4885,9 @@
         {
           "range": "6.31–6.31",
           "titles": {
-            "en": "He lives in me, whatever his way",
-            "ne": "जस्तोसुकै बाटो, ऊ ममा बस्छ",
-            "hi": "जो भी मार्ग हो, वह मुझमें रहता है"
+            "en": "He lives in me, whatever his circumstances",
+            "ne": "जुनसुकै अवस्थामा पनि ऊ ममा रहन्छ",
+            "hi": "किसी भी अवस्था में वह मुझमें रहता है"
           },
           "descs": {
             "en": "The yogi who worships Kṛṣṇa as present in all beings lives in him, whatever his way of life.",
@@ -5413,9 +5413,9 @@
         {
           "range": "6.34–6.34",
           "titles": {
-            "en": "The mind is restless as the wind",
-            "ne": "मन वायुझैँ चञ्चल छ",
-            "hi": "मन वायु सा चंचल है"
+            "en": "The mind is as hard to restrain as the wind",
+            "ne": "मनलाई वायुलाई झैँ वशमा राख्न कठिन छ",
+            "hi": "मन को वायु की तरह वश में करना कठिन है"
           },
           "descs": {
             "en": "The mind is restless, turbulent, strong and stubborn, as hard to hold as the wind.",
@@ -5577,9 +5577,9 @@
         {
           "range": "6.35–6.35",
           "titles": {
-            "en": "By practice and detachment",
-            "ne": "अभ्यास र वैराग्यले",
-            "hi": "अभ्यास और वैराग्य से"
+            "en": "The mind is restrained by practice and detachment",
+            "ne": "चञ्चल मन अभ्यास र वैराग्यले वशमा आउँछ",
+            "hi": "चंचल मन अभ्यास और वैराग्य से वश में आता है"
           },
           "descs": {
             "en": "Kṛṣṇa agrees the mind is hard to restrain, but it is held by practice and dispassion.",
@@ -6612,9 +6612,9 @@
         {
           "range": "6.41–6.41",
           "titles": {
-            "en": "Born again in a pure house",
-            "ne": "शुद्ध घरमा जन्मन्छ",
-            "hi": "शुद्ध घर में जन्म"
+            "en": "Born in a family of the pure and prosperous",
+            "ne": "शुद्ध र सम्पन्नहरूको घरमा जन्म",
+            "hi": "शुद्ध और समृद्ध जनों के घर में जन्म"
           },
           "descs": {
             "en": "The one who fell from yoga reaches the worlds of the righteous, then is born in a pure and prosperous family.",
@@ -7377,9 +7377,9 @@
         {
           "range": "6.46–6.46",
           "titles": {
-            "en": "The yogi is greater than the ascetic",
-            "ne": "योगी तपस्वीभन्दा श्रेष्ठ",
-            "hi": "योगी तपस्वी से श्रेष्ठ"
+            "en": "The yogi excels ascetics, knowers and ritualists",
+            "ne": "योगी तपस्वी, ज्ञानी र कर्मीभन्दा श्रेष्ठ; योगी बन",
+            "hi": "योगी तपस्वी, ज्ञानी और कर्मी से श्रेष्ठ; योगी बन"
           },
           "descs": {
             "en": "The yogi is greater than the ascetic, the scholar and the ritualist; so Arjuna is told to be a yogi.",
@@ -7548,9 +7548,9 @@
         {
           "range": "6.47–6.47",
           "titles": {
-            "en": "Most yoked: he who worships me with faith",
-            "ne": "सबैभन्दा युक्त: श्रद्धाले मलाई भज्ने",
-            "hi": "सर्वाधिक युक्त: श्रद्धा से मुझे भजने वाला"
+            "en": "The yogi who worships me with faith is most united",
+            "ne": "श्रद्धाले मलाई भज्ने योगी मलाई सबैभन्दा युक्त लाग्छ",
+            "hi": "श्रद्धा से मुझे भजने वाला योगी मुझे सबसे युक्त लगता है"
           },
           "descs": {
             "en": "Among all yogis, the one who worships Kṛṣṇa with faith and his inmost self absorbed in him is the most yoked.",

@@ -29,9 +29,9 @@
         {
           "range": "3.01–3.01",
           "titles": {
-            "en": "Why engage me in this dreadful action?",
-            "ne": "किन यो घोर कर्ममा लगाउनुहुन्छ?",
-            "hi": "क्यों इस घोर कर्म में लगाते हैं?"
+            "en": "If knowledge is better, why urge me to act?",
+            "ne": "ज्ञान श्रेष्ठ भए मलाई घोर कर्ममा किन लगाउनुहुन्छ?",
+            "hi": "ज्ञान श्रेष्ठ है तो मुझे घोर कर्म में क्यों लगाते हैं?"
           },
           "descs": {
             "en": "Arjuna objects: if wisdom is better than action, why does Kṛṣṇa urge him into this dreadful act?",
@@ -556,9 +556,9 @@
         {
           "range": "3.04–3.04",
           "titles": {
-            "en": "Not by abstaining",
-            "ne": "नगरेर मुक्ति हुँदैन",
-            "hi": "न करने से मुक्ति नहीं"
+            "en": "Inaction is not actionlessness; mere renouncing fails",
+            "ne": "कर्म नथाली नैष्कर्म्य हुँदैन, संन्यास मात्रले सिद्धि हुँदैन",
+            "hi": "कर्म न करने से नैष्कर्म्य, संन्यास मात्र से सिद्धि नहीं"
           },
           "descs": {
             "en": "Neither abstaining from action nor mere renunciation brings freedom from action.",
@@ -706,9 +706,9 @@
         {
           "range": "3.05–3.05",
           "titles": {
-            "en": "No one can sit idle",
-            "ne": "कोही एक क्षण पनि निष्क्रिय बस्न सक्दैन",
-            "hi": "कोई एक क्षण भी निष्क्रिय नहीं रह सकता"
+            "en": "No one rests idle: nature’s guṇas compel action",
+            "ne": "कोही निष्क्रिय रहँदैन; प्रकृतिका गुणले कर्म गराउँछन्",
+            "hi": "कोई निष्क्रिय नहीं रहता; प्रकृति के गुण कर्म कराते हैं"
           },
           "descs": {
             "en": "No one can stay actionless even for a moment; the guṇas of nature drive everyone to act.",
@@ -2283,9 +2283,9 @@
         {
           "range": "3.14–3.14",
           "titles": {
-            "en": "From food, from rain, from sacrifice",
-            "ne": "अन्न, वर्षा, यज्ञबाट",
-            "hi": "अन्न, वर्षा, यज्ञ से"
+            "en": "From action to sacrifice, rain, food and beings",
+            "ne": "कर्म–यज्ञ–वर्षा–अन्न–प्राणीको चक्र",
+            "hi": "कर्म–यज्ञ–वर्षा–अन्न–प्राणी का चक्र"
           },
           "descs": {
             "en": "Beings arise from food, food from rain, rain from sacrifice, and sacrifice from action.",
@@ -2783,9 +2783,9 @@
         {
           "range": "3.17–3.17",
           "titles": {
-            "en": "For him there is nothing left to do",
-            "ne": "उनलाई गर्नुपर्ने केही रहँदैन",
-            "hi": "उसे कुछ करना शेष नहीं रहता"
+            "en": "Content in the Self, he has no duty left",
+            "ne": "आत्मामै रम्ने र तृप्तलाई कर्तव्य बाँकी छैन",
+            "hi": "आत्मा में रमने और तृप्त को कर्तव्य शेष नहीं"
           },
           "descs": {
             "en": "But one who delights and is content in the Self alone has no duty left to do.",
@@ -3317,9 +3317,9 @@
         {
           "range": "3.20–3.20",
           "titles": {
-            "en": "Janaka attained perfection by action",
-            "ne": "जनकले कर्मबाटै सिद्धि पाए",
-            "hi": "जनक ने कर्म से ही सिद्धि पाई"
+            "en": "Janaka attained perfection; act for world welfare",
+            "ne": "जनकले कर्मबाट सिद्धि पाए; लोकसंग्रहका लागि कर्म गर",
+            "hi": "जनक ने कर्म से सिद्धि पाई; लोकसंग्रह के लिए कर्म कर"
           },
           "descs": {
             "en": "Janaka and others reached perfection through action, and the world’s welfare too calls for action.",
@@ -4495,16 +4495,16 @@
       },
       "descs": {
         "en": "Ego claims to be the doer; the knower sees the guṇas at work. Do not unsettle partial knowers; surrender action to Kṛṣṇa and fight without fever.",
-        "ne": "अहङ्कारले आफूलाई कर्ता ठान्छ; ज्ञानीले गुणको क्रिया देख्छ। अपूर्ण ज्ञानीलाई विचलित नगर; कर्म कृष्णमा अर्पण गरेर सन्तापविना युद्ध गर।",
-        "hi": "अहंकार स्वयं को कर्ता मानता है; ज्ञानी गुणों की क्रिया देखता है। अपूर्ण ज्ञानी को विचलित न करो; कर्म कृष्ण को अर्पित कर संतापरहित युद्ध करो।"
+        "ne": "अहङ्कारले आफूलाई कर्ता ठान्छ; ज्ञानीले गुणको क्रिया देख्छ। गुणमा मोहित अज्ञानीलाई विचलित नगर; कर्म कृष्णमा अर्पण गरेर सन्तापविना युद्ध गर।",
+        "hi": "अहंकार स्वयं को कर्ता मानता है; ज्ञानी गुणों की क्रिया देखता है। गुणों से मोहित अज्ञानियों को विचलित न करो; कर्म कृष्ण को अर्पित कर संतापरहित युद्ध करो।"
       },
       "parts": [
         {
           "range": "3.27–3.27",
           "titles": {
-            "en": "The guṇas are the doers",
-            "ne": "गुणहरू नै कर्ता",
-            "hi": "गुण ही कर्ता हैं"
+            "en": "The guṇas act; deluded ego says “I am the doer”",
+            "ne": "गुणले कर्म गर्छन्; अहङ्कारले भन्छ: म कर्ता हुँ",
+            "hi": "गुण कर्म करते हैं; अहंकार कहता है: मैं कर्ता हूँ"
           },
           "descs": {
             "en": "All action is done by the guṇas of nature; the one deluded by ego thinks “I am the doer.”",
@@ -5616,9 +5616,9 @@
         {
           "range": "3.34–3.34",
           "titles": {
-            "en": "Attraction and aversion lie in wait",
-            "ne": "राग-द्वेष बाटो छेकेर बस्छन्",
-            "hi": "राग-द्वेष घात लगाए हैं"
+            "en": "Attraction and aversion obstruct: do not yield",
+            "ne": "राग-द्वेष बाधक हुन्; तिनको वशमा नपर",
+            "hi": "राग-द्वेष बाधक हैं; उनके वश में न हो"
           },
           "descs": {
             "en": "Attraction and aversion lie in wait at every sense-object; one must not come under their power.",
@@ -6336,9 +6336,9 @@
         {
           "range": "3.38–3.38",
           "titles": {
-            "en": "Smoke, dust, and the embryo’s covering",
-            "ne": "धुवाँ, धुलो र भ्रूणको झिल्ली",
-            "hi": "धुआँ, धूल और गर्भ की झिल्ली"
+            "en": "Smoke veils fire, dust a mirror, membrane an embryo",
+            "ne": "धुवाँले आगो, धुलोले ऐना, झिल्लीले भ्रूण ढाकेझैँ",
+            "hi": "धुएँ से अग्नि, धूल से दर्पण, झिल्ली से गर्भ ढके जैसे"
           },
           "descs": {
             "en": "Desire covers wisdom as smoke covers fire, dust a mirror, and a membrane the embryo.",
@@ -6986,9 +6986,9 @@
         {
           "range": "3.42–3.42",
           "titles": {
-            "en": "Higher than the intellect is he",
-            "ne": "बुद्धिभन्दा माथि उहाँ",
-            "hi": "बुद्धि से परे वह"
+            "en": "Senses, mind, intellect—and beyond intellect, the Self",
+            "ne": "इन्द्रियभन्दा मन, मनभन्दा बुद्धि, बुद्धिभन्दा पर आत्मा",
+            "hi": "इंद्रियों से मन, मन से बुद्धि, बुद्धि से पर आत्मा"
           },
           "descs": {
             "en": "The senses are subtle, the mind subtler, the intellect subtler still — and beyond the intellect is the Self.",
@@ -7157,9 +7157,9 @@
         {
           "range": "3.43–3.43",
           "titles": {
-            "en": "Slay the enemy",
-            "ne": "शत्रुलाई मार",
-            "hi": "शत्रु को मार"
+            "en": "Slay the hard-to-conquer enemy, desire",
+            "ne": "जित्न कठिन कामनारूपी शत्रुलाई मार",
+            "hi": "दुर्जेय कामरूपी शत्रु को मार"
           },
           "descs": {
             "en": "Knowing what lies beyond the intellect, steady the self by the Self and slay the hard-to-grasp enemy, desire.",

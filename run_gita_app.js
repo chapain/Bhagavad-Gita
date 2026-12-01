@@ -312,16 +312,16 @@ ok(ch4BirthPart.titles.en === 'I know all our past births'
 const ch5Verse = reviewedPart(5,'5.19'), ch5Paths = reviewedPart(5,'5.04');
 ok(ch5Verse.titles.en === 'Equanimity conquers the world of birth and death'
    && ch5Verse.titles.ne.includes('जन्म-मृत्यु') && ch5Verse.titles.hi.includes('जन्म-मृत्यु')
-   && ch5Paths.titles.en === 'Only children call sāṅkhya and yoga different'
-   && ch5Paths.titles.ne === 'बालकले मात्र साङ्ख्य र योगलाई फरक ठान्छन्'
-   && ch5Paths.titles.hi === 'बालक ही सांख्य और योग को भिन्न कहते हैं'
+   && ch5Paths.titles.en === 'The unwise distinguish sāṅkhya and yoga'
+   && ch5Paths.titles.ne === 'अज्ञानीले साङ्ख्य र योगलाई भिन्न भन्छन्'
+   && ch5Paths.titles.hi === 'अज्ञानी सांख्य और योग को भिन्न कहते हैं'
    && reviewedPage(5).includes(ch5Paths.titles.en) && reviewedPage(5).includes(ch5Verse.titles.en),
    'chapter 5 approved path/equanimity pearls stay trilingual and reachable');
 const ch6Meditation = reviewedTheme(6,'6.10'), ch6Resolve = reviewedPart(6,'6.23');
 const ch6FormerLife = reviewedPart(6,'6.43'), ch6Renunciation = reviewedPart(6,'6.01');
 ok(ch6Meditation.titles.en === 'Meditation: solitude, posture and focus'
    && ch6Renunciation.titles.en === 'He who acts without fruit-seeking: renouncer and yogi'
-   && ch6Resolve.titles.en === 'Practise with resolve and an undiscouraged mind'
+   && ch6Resolve.titles.en === 'Yoga: separation from suffering; practise with resolve'
    && ch6Resolve.descs.ne.includes('निराश नभई') && ch6Resolve.descs.hi.includes('निराश हुए बिना')
    && ch6FormerLife.titles.en === 'He regains spiritual insight from a past life'
    && ch6FormerLife.titles.en.length <= 54 && reviewedPage(6).includes(ch6Meditation.titles.en),
@@ -530,11 +530,11 @@ ok(byRef['18.78'].d.startsWith('यत्र योगेश्वरः कृ�
 // two-verse theme has deliberately been regrouped, not silently lost.
 const ch15Path = reviewedPart(15,'15.04'), ch15Travellers = reviewedPart(15,'15.05');
 ok(!!ch15Path && !!ch15Travellers, 'ch.15 path and traveller pearls both exist');
-ok(ch15Path.titles.en === 'Seek the supreme goal'
+ok(ch15Path.titles.en === 'Seek the goal of no return; take refuge in the source'
    && ch15Travellers.descs.en.includes('Free of pride and delusion'), 'ch.15 EN path/traveller distinction survives regrouping');
-ok(ch15Path.titles.ne === 'परम लक्ष्य खोज'
+ok(ch15Path.titles.ne === 'अपुनरावृत्तिको पद खोज; आदि पुरुषको शरण लेऊ'
    && ch15Travellers.descs.ne.includes('मान-मोहरहित'), 'ch.15 NE keeps the sought goal distinct from the traveller');
-ok(ch15Path.titles.hi === 'परम लक्ष्य की खोज'
+ok(ch15Path.titles.hi === 'अपुनरावृत्ति का पद खोजो; आदि पुरुष की शरण लो'
    && ch15Travellers.descs.hi.includes('मान-मोह से रहित'), 'ch.15 HI keeps the sought goal distinct from the traveller');
 ok(!allThemes.some(t=>t.titles.en==='The Path Beyond' || t.titles.hi==='पार का मार्ग'),
    'stale ch.15 path titles cannot reappear');
