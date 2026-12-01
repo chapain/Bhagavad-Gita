@@ -1,0 +1,40 @@
+  /* ---- the three readings of one verse: anvaya, literal, paraphrase ---
+     Split from 50-reader-shell.css (2026-12-01) along the verse-reading seam,
+     before the shell crossed its 450-line guard. Same two-space indent; the
+     rules and their comments moved byte-for-byte, plus the reading spotlight.
+     60-responsive.css still overrides .m-line .lt after this file. */
+  /* Meaning blocks follow straight after the hero verse, no extra paper
+     card around them — the content should breathe. */
+  /* Anvaya, literal and paraphrase are three readings of one verse, so they
+     carry ONE label grammar: a soft pill each, anvaya included. The owner
+     reversed the plain-label verdict of 2026-11-22 — "the pills looks better.
+     without pills, it looks like a lot of letters/words which the user is
+     disinclined to read, while with pills, it's clear what's what." A
+     scanning problem, not a decoration problem. The pills are soft, not
+     solid: the accent stays legible as text — 7.24:1 teal-on-teal-soft and
+     5.04:1 saffron-on-saffron-soft in light mode, dark theme checked too.
+     .72rem raised to .8rem (the project has recorded .72rem as too small for
+     Devanagari), and no uppercase and no letter-spacing: two of the three
+     labels are Devanagari (अन्वयः, शाब्दिक अनुवाद, सरल अर्थमा), and tracking
+     strains the mātrā flow (the same rule the breadcrumb chips carry). One
+     definition only; the earlier duplicate block that silently shadowed half
+     of these rules is gone. */
+  .m-anvaya{ margin:18px -10px 0; padding:3px 10px; border-radius:12px; transition:background-color .15s; color:var(--ink); font-size:calc(1.02rem * var(--reader-scale,1)); line-height:1.8; }
+  .m-anvaya-label, .m-line .lb{ display:inline-block; color:var(--saffron-text);
+               background:var(--saffron-soft); font-size:.8rem; font-weight:700;
+               line-height:1.4; padding:3px 10px; border-radius:999px;
+               margin-bottom:5px; }
+  .m-line.lit .lb{ color:var(--teal); background:var(--teal-soft); }
+  .m-anvaya-iast{ color:var(--ink-soft); font-style:italic; font-size:calc(.9rem * var(--reader-scale,1)); overflow-wrap:anywhere; }
+  .m-line{ margin:18px -10px 0; padding:3px 10px; border-radius:12px; transition:background-color .15s; }
+  .m-line .lt{ color:var(--ink); font-size:calc(1.02rem * var(--reader-scale,1)); line-height:1.6;}
+  .m-line.lit .lt{ font-size:calc(1rem * var(--reader-scale,1)); }
+  /* Reading spotlight (2026-12-01, owner-delegated call): a mouse over one
+     of the three reading blocks warms it faint teal-soft so the eye can hold
+     its place while reading. NOT a control — no pointer cursor, no border,
+     nothing at rest — and the rule lives under @media (hover:hover) with an
+     explicit cancel in the house hover:none block. The whole-verse card's
+     hover remains the one "clickable" hover in the sheet. */
+  @media (hover:hover){
+    .m-anvaya:hover, .m-line:hover{ background:var(--teal-soft); }
+  }
