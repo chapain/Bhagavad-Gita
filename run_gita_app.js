@@ -11,8 +11,8 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 985;      // keep in step with the printed total
-const TOTAL_BROWSER_CHECKS = 394;   // browser_checks.py, http run (385 over file://); error capture + responsive/theme axe; PR #106 dropped the 44px <details> toggle geometry check, lock moved with it
+const TOTAL_ASSERTIONS = 990;      // keep in step with the printed total (2026-12-01: the loop sentence adds five)
+const TOTAL_BROWSER_CHECKS = 409;   // browser_checks.py, http run (400 over file://); error capture + responsive/theme axe; 2026-12-01: the loop sentence adds 15 (4 per language + an error sink)
 const path = require('path');
 
 const ROOT = __dirname;
@@ -160,7 +160,11 @@ const enKeys = Object.keys(UI.en);
 // The anvaya heading adds one localized key and two parity checks.
 // 2026-11-30: the theme stage adds six (next_chapter, stage_verse_hint,
 // stage_all_themes, stage_keys, stage_theme_jump, stage_in_theme) → 238; forward wrap labels add two → 240.
-ok(enKeys.length === 240, `UI has 240 keys (got ${enKeys.length})`);
+// 2026-12-01: stage_loop (1) → 241 — the one quiet sentence naming the two loops
+// the stage already has: Next through the themes, the sheet through a theme's
+// verses. Nepali says विषय-विषय गरी / श्लोक-श्लोक गरी, the house idiom already
+// used by learn_s2_d; the owner's draft's दर-दर was the Hindi construction.
+ok(enKeys.length === 241, `UI has 241 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -1207,6 +1211,19 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'on phones the stage tightens and the verse list and hint stay always visible without a disclosure');
   ok(/\.stage-toc-btn\{[^}]*min-height:40px/.test(html) && /\.stage-btn\{[^}]*min-height:44px/.test(html),
      'stage controls meet the touch-target minimum');
+  // The loop sentence: one static caption under the arrows, inside the stage
+  // only, naming what Next already does — never a control, never a new route.
+  const navStart = sc.indexOf('<div class="stage-nav">');
+  const loopAt = sc.indexOf('<p class="stage-loop">${esc(L(\'stage_loop\'))}</p>');
+  ok(loopAt > navStart && loopAt < navStart + 900 && loopAt < sc.indexOf('stageContentsHtml(ch, at)')
+     && !/stage-loop"?\s*type=|<button[^>]*stage-loop/.test(html),
+     'a single static caption under Previous/Next names the loop (not a button)');
+  ok(html.includes('.stage-loop{') && html.includes('font-size:.79rem')
+     && /\.stage-loop\{[^}]*var\(--ink-soft\)/.test(html)
+     && !/\.stage-loop\{[^}]*text-transform/.test(html) && !/\.stage-loop\{[^}]*letter-spacing/.test(html),
+     'the loop caption is quiet prose in Devanagari-safe type (no uppercase, no tracking)');
+  ok(/@media print\{[\s\S]{0,400}?\.stage-loop\{ display:none !important; \}/.test(html),
+     'the loop caption is not printed — on paper there is no Next to press');
   ok(html.includes("esc(L('stage_all_themes').replace('{n}', numL(ch.themes.length)))")
      && sc.includes("${esc(L('prev_theme'))}") && sc.includes("L(at === n - 1 ? 'first_theme' : 'next_theme')")
      && html.includes("${esc(L('back_chapters'))}") && html.includes("${esc(L('next_chapter'))}"),

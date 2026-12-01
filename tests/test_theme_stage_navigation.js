@@ -61,6 +61,17 @@ const ctx = vm.createContext({
   openModal: openVerse,
 });
 vm.runInContext(code, ctx);
+/* The stage reads its caption from L(); use the BUILT dictionary here rather
+   than the English stub, so the trilingual assertions below test the shipped
+   strings — and a language switch is visible to the stage, as it is in the app
+   (setLang re-renders the chapter through App.views.chapter). */
+const stageUi = html.match(/^const UI = (.*);$/m);
+assert(stageUi, 'built UI strings exist');
+ctx.UI = JSON.parse(stageUi[1]);
+ctx.L = key => {
+  const dict = ctx.UI[ctx.state.lang] || ctx.UI.en;
+  return dict[key] !== undefined ? dict[key] : key;
+};
 
 // Run the built reader's real navigation with the DOM side-effects stubbed.
 const navStart = html.indexOf('function navSutra(d){');
@@ -106,7 +117,8 @@ for (const [ci, ch] of DATA.entries()) {
     `chapter ${ch.num}: no theme outline and no verse-card grid remain`);
   assert.equal(ticks(h), n, `chapter ${ch.num}: one rail tick per theme`);
   assert.equal(tocButtons(h), n, `chapter ${ch.num}: the contents list names every theme`);
-  assert(h.includes(`Theme 1 of ${n}`), `chapter ${ch.num}: the counter says where the reader is (1 of ${n})`);
+  assert(h.includes(`${ctx.UI.en.theme_sg} 1 ${ctx.UI.en.of} ${n}`),
+    `chapter ${ch.num}: the counter says where the reader is (1 of ${n})`);
   let row = rowOf(h);
   assert(row && Number(row[1]) === ci && Number(row[2]) === 0,
     `chapter ${ch.num}: a fresh chapter opens on its first theme`);
@@ -122,17 +134,17 @@ for (const [ci, ch] of DATA.entries()) {
       `chapter ${ch.num} theme ${ti + 1}: the portrait carries the theme's title`);
     assert(h.includes(`>${ctx.fmtRangeL(t.range)} · ${t.parts.reduce((a, p) => a + p.sutras.length, 0)} verses</span>`),
       `chapter ${ch.num} theme ${ti + 1}: range and verse count sit on the folio line`);
-    assert(h.includes(`<span class="stage-num" aria-hidden="true">Theme ${ti + 1}</span>`),
+    assert(h.includes(`<span class="stage-num" aria-hidden="true">${ctx.UI.en.theme_sg} ${ti + 1}</span>`),
       `chapter ${ch.num} theme ${ti + 1}: the folio reads "Theme N" in the reader's script (Latin in English)`);
-    assert(h.includes(`aria-valuenow="${ti + 1}" aria-valuetext="Theme ${ti + 1} of ${n} · ${ctx.esc(t.titles.en)}"`),
+    assert(h.includes(`aria-valuenow="${ti + 1}" aria-valuetext="${ctx.UI.en.theme_sg} ${ti + 1} ${ctx.UI.en.of} ${n} · ${ctx.esc(t.titles.en)}"`),
       `chapter ${ch.num} theme ${ti + 1}: the rail slider says which theme is on`);
     const hasColophon = (h.match(/class="colophon/g) || []).length;
     assert.equal(hasColophon, ti === n - 1 ? 1 : 0,
       `chapter ${ch.num} theme ${ti + 1}: the colophon closes the chapter — last theme only`);
     if(ti === n - 1) assert(h.indexOf('class="colophon') > h.indexOf('</details>'),
       `chapter ${ch.num}: the colophon is the last block of the stage, after the contents list`);
-    assert(h.includes(`onclick="App.views.themeStep(-1)"${ti === 0 ? ' disabled' : ''}>`)
-      && h.includes(`onclick="App.views.themeStep(1)">${ti === n - 1 ? 'first_theme' : 'next_theme'}</button>`),
+    assert(h.includes(`onclick="App.views.themeStep(-1)"${ti === 0 ? ' disabled' : ''}>${ctx.UI.en.prev_theme}</button>`)
+      && h.includes(`onclick="App.views.themeStep(1)">${ctx.UI.en[ti === n - 1 ? 'first_theme' : 'next_theme']}</button>`),
       `chapter ${ch.num} theme ${ti + 1}: Previous stops at first, Next names the forward wrap`);
     const calls = [...h.matchAll(/class="stage-part" onclick="(App.reader.open\((\d+),(\d+),(\d+),'theme',null,this\))"/g)];
     assert.equal(calls.length, t.parts.length, `chapter ${ch.num} theme ${ti + 1}: one row per part`);
@@ -185,6 +197,29 @@ for (const [ci, ch] of DATA.entries()) {
   assert.equal(opened[0].si, 0, `chapter ${ch.num}: the theme's first verse`);
   assert.equal(opened[0].verse, ch.themes[0].parts[0].sutras[0].n);
   portraitsRead++;
+
+  /* The loop sentence: said once, under the arrows, in the reader's language —
+     and still said once after a step moves the stage in place. */
+  ctx.showChapter(ci, 0);
+  const loopsAt = h => (h.match(/class="stage-loop"/g) || []).length;
+  assert.equal(loopsAt(view.innerHTML), 1, `chapter ${ch.num}: the loop is said once, not once per theme`);
+  assert(view.innerHTML.includes('Keep pressing Next — theme by theme to understand the chapter'),
+    `chapter ${ch.num}: the loop caption is under the controls it describes`);
+  ctx.showThemeStage(ci, Math.min(1, n - 1));
+  const at = Math.min(1, n - 1);
+  view.innerHTML = view.innerHTML.replace(/<div class="stage-slot"[\s\S]*?<\/div><div class="stage-nav">/,
+    `<div class="stage-slot">${ctx.stagePortraitHtml(ch, at, 'next')}</div><div class="stage-nav">`);
+  assert.equal(loopsAt(view.innerHTML), 1, `chapter ${ch.num}: a step does not duplicate the loop sentence`);
+  ctx.state.lang = 'ne';
+  ctx.showChapter(ci, at);
+  assert(view.innerHTML.includes('अर्को थिच्दै जानुहोस् — अध्याय बुझ्न विषय-विषय गरी'),
+    `chapter ${ch.num}: the loop speaks Nepali in नेपाली, in the house idiom (विषय-विषय गरी)`);
+  ctx.state.lang = 'hi';
+  ctx.showChapter(ci, at);
+  assert(view.innerHTML.includes('अगला दबाते जाइए — अध्याय को समझने के लिए विषय दर विषय'),
+    `chapter ${ch.num}: the loop speaks Hindi in हिन्दी`);
+  ctx.state.lang = 'en';
+  ctx.showChapter(ci, 0);
 
   /* Next on the last theme wraps forward; Previous at the first stops. */
   ctx.showChapter(ci, n - 1);

@@ -276,6 +276,7 @@ function showChapter(ci, anchorTi){
         <span class="stage-keys" aria-hidden="true">← →</span>
         <button type="button" class="stage-btn" id="stageNext" onclick="App.views.themeStep(1)">${esc(L(at === n - 1 ? 'first_theme' : 'next_theme'))}</button>
       </div>
+      <p class="stage-loop">${esc(L('stage_loop'))}</p>
       ${stageContentsHtml(ch, at)}
       ${at === n - 1 ? colophonHtml(ch) : ''}
     </div>` + stageFoot(ci);

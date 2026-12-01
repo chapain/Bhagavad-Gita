@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Last updated | 2026-11-30 |
-| Updated by | Arena session `arena/b19fb402-bhagavad-gita` |
-| Base commit | `b5da34a` on `main` (merge of PR #106) |
+| Last updated | 2026-12-01 |
+| Updated by | Arena session `arena/f0e0be0d-bhagavad-gita` |
+| Base commit | `ce5cb8f` on `main` (merge of PR #111) |
 | Owner | Dhruba Chapain, Pokhara |
 | Live site | https://chapain.github.io/Bhagavad-Gita/ |
 | Archived | `docs/archive/HANDOFF-2026-09-10-19.md` (329KB, 2427 lines), `docs/archive/PROJECT-2026-10.md` (113KB, 15 October batches), `docs/archive/NEXT-2026-10-19.md` (the superseded Phase A–E plan) |
@@ -16,6 +16,8 @@
 ---
 
 ## 1. Where we are (concise)
+
+- **The loop is named, once, on the stage (2026-12-01, `arena/f0e0be0d-bhagavad-gita`).** The owner's brief: teach the reader to "loop through the themes and loop through the verses within the themes … next and next". The app already behaves that way (Next wraps the themes; the sheet wraps a theme's verses), so this is copy only — one static `<p class="stage-loop">` under Previous/Next, `.79rem` in `--ink-soft`, no control and no hover, hidden in print, outside the portrait so a step does not re-animate it. Owner delegated the wording; shipped his draft for Hindi and English and **corrected the Nepali**: `विषय-दर-विषय` was Hindi's `दर` chain — the house Nepali (`learn_s2_d`) says `विषय-विषय गरी`, and `विषय` also means *topic* (the verse card's श्लोक विषय), so both halves now use the house idiom (`विषय-विषय गरी … श्लोक-श्लोक गरी`). Welcome guide deliberately untouched (see PROJECT.md, reversible for ~25 chars). One UI key (240 → **241** ×3). **Proven in a real browser here** — a Chromium fetched into the sandbox (`GITA_CHROMIUM_EXECUTABLE`): 409 browser checks (4 per language + an error sink, 394 → **409** over http / 385 → **400** over `file://`), 0 failed; document assertions 985 → **990**; 169-theme test now checks the shipped stage strings in en/ne/hi rather than an English stub. Caption measured at 390 px (2 lines ne/hi, 3 en) and 1440 px (1 line), light and dark, uncramped. Shell 374,032 → **374,590** chars, 410 of the 375,000 cap left — the cap did not move.
 
 - **Red CI after PR #106 — the browser-check total lock had drifted, now fixed (2026-11-30, `arena/b19fb402-bhagavad-gita`).** PR #106 removed the phone-only “full-width 44px disclosure with a prominent chevron” geometry check along with the `<details>` verse-list toggle it measured (the list is an always-visible `<section>` now), but left `EXPECTED_CHECKS = {"http": 395, "file": 386}` — and `TOTAL_BROWSER_CHECKS = 395` in `run_gita_app.js` — untouched, and was merged while red. Both the PR run (`46406847591`) and the post-merge `main` run (`46406863720`) failed the same single check: `check total drifted: ran 394, locked 395`. Everything else was green (42 generated artifacts reproduce byte for byte, axe over the seven surfaces, the watch() harness self-test, browser suite 394 passed / 0 failed). Fix: the lock now reads `http: 394, file: 385`, `run_gita_app.js` reads `TOTAL_BROWSER_CHECKS = 394`, and README/PROJECT/build.py/this file state the new counts (the document suite asserts those four documents name the locked number). No `source/`, data or generated file changed, so a rebuild is not required; CI is the browser-suite proof.
 
@@ -99,7 +101,7 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 |---|---|
 | Verse text (Deva+IAST) | `source/ch<N>.json` |
 | Word split + glosses | `source/ch<N>.json` flow |
-| UI strings (240 keys ×3) | `source/i18n_ui.py` |
+| UI strings (241 keys ×3) | `source/i18n_ui.py` |
 | App HTML/CSS/JS | `source/app.html`, `source/css/*.css`, `source/js/*.js` (order in `build_gita.py`) |
 | Data backup | `source/js/45-data.js`, `source/css/32-data.css` |
 | Reviewed maps | `source/study_map_contract.json` |
@@ -108,12 +110,12 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 
 ## 4. Build and test
 
-The current browser suite has 394 browser checks over http and 385 over file://.
+The current browser suite has 409 browser checks over http and 400 over file://.
 
 ```bash
-python3 build.py          # build + all checks (188 Python, 985 doc, 560 health, 9658 study, 19 migration, 15 search, 169-theme stage, backup, offline, 394 browser)
+python3 build.py          # build + all checks (188 Python, 990 doc, 560 health, 9658 study, 20 migration, 15 search, 169-theme stage, backup, offline, 409 browser)
 python3 build.py --fast   # build only
-node run_gita_app.js      # 985 assertions
+node run_gita_app.js      # 990 assertions
 node tests/test_data_backup.js
 ```
 
@@ -132,6 +134,7 @@ Browser checks need Playwright and Chromium. This run used the sandbox's vendore
 - [~] **E3 backlink ritual (2026-11-04):** kit in `docs/outreach.md` (post/Quora/Nepali drafts, monthly cadence, measurement without analytics, E4 recommendation = skip). Still owner-only: posting, and the two GitHub topic fixes (`triligual` → `trilingual`, add `hindi`) — the API token returns 403 for topics.
 - [x] **Provenance page (2026-11-04):** static `method/`, trilingual, precached, numbers data-checked (46 site-health checks)
 - [x] **Shell headroom (2026-11-04):** split `12-search.js` (search screen) + `27-learn-free.js` (free practice); 10-library 677→477, 20-learn 686→589 lines; cap unchanged at 375,000
+- [x] **The loop sentence (2026-12-01):** one quiet caption under the stage's arrows names both loops; Nepali corrected to the house idiom; 241 UI keys, 990 assertions, 409 browser checks, shell 374,590 of 375,000
 - [x] **Reader split (2026-11-04):** `48-reader-view.js` (184) holds pāda/fit/verse-card/text-size/⋯-menu/word switches; `50-reader.js` 604→426 keeps the sheet, note field, history, sharing; cap unchanged
 - [x] **Public polish (2026-10-19):** CI full + Playwright, Pillow share-art, welcome backup discoverability
 - [x] **Docs truth pass (2026-11-04, branch `arena/79ff6faa-bhagavad-gita`):** header corrected to the real merged state (PR #69 `014e67c`, PR #70 `2b33495`); `NEXT.md` rewritten as the genuine remainder and the stale 2026-10-19 Phase A–E plan archived whole to `docs/archive/NEXT-2026-10-19.md`; REVIEW §20's skip-link item annotated shipped. Verified shipped in source: A1, A2, A5, B (SRS), C1–C5, D3, D4, FAQPage. Still open at that pass: E2 (chapter titles), E1 remainder (`Book` JSON-LD), D1 rich-text copy, D2 long-press gloss, A2/A3 browser proof — E2 closed the same day, see the first bullet in §1.
@@ -145,7 +148,7 @@ Browser checks need Playwright and Chromium. This run used the sandbox's vendore
 - [x] **A2/A3 axe coverage (extended 2026-11-13):** axe-core 4.14.0 is still vendored at `tests/axe.min.js`; zero WCAG 2.0/2.1/2.2 A+AA violations are required on 390x844 light welcome/reader/search/learn/favorites/chapter; 1440x900 welcome/reader/search/favorites/chapter in both light and `setTheme(true, false)` dark; and the method page at 1440x900 `prefers-color-scheme: dark`. The initial sweep found three real defects, fixed in `source/` (two `aria-label`s hiding their own visible text, one 4.49:1 link).
 - [ ] **A2/A3 Lighthouse 100** — still unmeasured; the numeric score is not a requirement, only an extra. 2026-11-20: not runnable in the sandbox (no Chromium), static preflight found nothing fixable — see NEXT.md §A2/A3 for what remains browser-only (LCP/TBT, cache policy, redirects).
 
-**The ordered remainder lives in [`NEXT.md`](NEXT.md)** — A2/A3 (browser-only) plus the owner-only list. Note the shell now has 1,269 chars of room: the next feature needs a real trim or a deliberate, measured cap raise, not another quiet 5 KB. Do not rebuild a phase plan here; that duplication is exactly what went stale.
+**The ordered remainder lives in [`NEXT.md`](NEXT.md)** — A2/A3 (browser-only) plus the owner-only list. Note the shell now has 410 chars of room: the next feature needs a real trim or a deliberate, measured cap raise, not another quiet 5 KB. Do not rebuild a phase plan here; that duplication is exactly what went stale.
 
 Next suggested: keep HANDOFF lean (<100KB); with both tight modules split, a 5KB feature now fits in either.
 

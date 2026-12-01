@@ -73,6 +73,13 @@
   .stage-btn:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
   .stage-keys{ display:none; color:var(--muted); font:600 .78rem/1 system-ui,-apple-system,"Segoe UI",sans-serif; letter-spacing:.14em; }
   @media (hover:hover) and (pointer:fine){ .stage-keys{ display:inline; } }
+  /* The loop, said once: the quiet sentence under the arrows. It names what
+     Next already does — round the themes to understand the chapter, round the
+     verses inside a theme to remember them — so the reader is not left to
+     discover the wrap by accident. Static prose, not a control: no uppercase,
+     no letter-spacing (it has to sit well in Devanagari too), and it lives
+     outside the portrait so a step does not re-animate it. */
+  .stage-loop{ margin:0; padding-inline:8px; color:var(--ink-soft); font-size:.79rem; line-height:1.55; }
   /* the escape hatch: every theme by name — one quiet line until asked */
   .stage-contents{ border-top:1px solid var(--line); padding-top:10px; }
   .stage-contents summary{ list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; padding:8px 4px;
@@ -111,7 +118,7 @@
     .stage-toc{ grid-template-columns:1fr; }
   }
   @media print{
-    .stage-rail, .stage-nav, .stage-keys, .stage-contents{ display:none !important; }
+    .stage-rail, .stage-nav, .stage-keys, .stage-contents, .stage-loop{ display:none !important; }
     .stage-parts-hint{ display:none; } .stage-parts .part-list{ display:grid !important; }
     .stage-part{ min-height:0; padding:4px 0; }
     .stage-portrait{ box-shadow:none; border:0; padding:0; min-height:0; }
