@@ -2724,12 +2724,13 @@ def run(pw, url, offline_capable=False):
     gen_ctx.close()
 
     group("the loop sentence (the stage names what Next already does)")
-    # One quiet caption under the arrows: themes round to understand the
-    # chapter, verses round inside a theme to remember them. It is prose, not a
+    # One quiet caption under the arrows: go through the themes to understand
+    # the chapter, go through the verses to remember what they say, repeat
+    # until you remember. It is prose, not a
     # control, and it must keep saying it once while the reader steps.
-    for lng, phrase in (("en", "Keep pressing Next — theme by theme to understand the chapter"),
-                        ("ne", "अर्को थिच्दै जानुहोस् — अध्याय बुझ्न विषय-विषय गरी"),
-                        ("hi", "अगला दबाते जाइए — अध्याय को समझने के लिए विषय दर विषय")):
+    for lng, phrase in (("en", "Hit Next and go through the themes to understand what the chapter is about"),
+                        ("ne", "अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्"),
+                        ("hi", "अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें")):
         c = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
         q = c.new_page()
         loop_errors = []
