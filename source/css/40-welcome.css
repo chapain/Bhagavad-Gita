@@ -41,6 +41,9 @@
   .welcome-guide ol{ margin:6px 0 0; padding-left:24px; color:var(--ink-soft);
     font-size:.86rem; line-height:1.55; }
   .welcome-guide li+li{ margin-top:5px; }
+  .welcome-guide .guide-method{ margin:10px 0 0; padding-top:8px;
+    border-top:1px solid var(--line); color:var(--ink-soft);
+    font-size:.86rem; line-height:1.55; }
   .welcome .w-foot{ display:flex; align-items:center; gap:10px; width:fit-content; max-width:100%;
     margin:27px 0 0; padding-top:15px; border-top:1px solid var(--line);
     color:var(--ink-soft); font:600 .82rem/1.5 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
