@@ -215,7 +215,7 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 242 UI strings per language, 992 assertions, 414 browser checks over
+Current UI/test counts: 241 UI strings per language, 992 assertions, 414 browser checks over
 http (400 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
