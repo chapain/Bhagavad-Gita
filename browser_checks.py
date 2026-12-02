@@ -52,7 +52,10 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # inside it; a step neither duplicates nor rewords it; it speaks --ink-soft)
 # and one error-sink check per language → +15. 394 → 409 (http),
 # 385 → 400 (file).
-EXPECTED_CHECKS = {"http": 409, "file": 400}
+# 2026-12-02: the welcome guide gains its first coverage — the method line
+# opens, is labelled as the method, does not overflow at 390px, and renders
+# in Devanagari in ne and hi → +5. 409 → 414 (http), 400 → 405 (file).
+EXPECTED_CHECKS = {"http": 414, "file": 405}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -266,6 +269,26 @@ def run(pw, url, offline_capable=False):
     pg.set_viewport_size({"width": 390, "height": 844})
     ok(mobile_tracks == 1 and desktop_tracks == 2,
        "welcome hero stacks on phones and pairs intro with verse on desktop")
+    # the "How to explore" guide: the method line is a labelled sentence
+    # inside the disclosure, under the <ol> — not a fourth destination.
+    pg.locator(".welcome-guide summary").click()
+    pg.wait_for_timeout(120)
+    ok(pg.locator(".guide-method").is_visible(),
+       "the method line is visible once the guide opens")
+    ok(pg.locator(".guide-method").inner_text().strip().startswith("Hit Next"),
+       "the method line carries the loop sentence, not a destination")
+    ok(not pg.evaluate(
+        "() => { const e = document.querySelector('.welcome-guide');"
+        " return e.scrollWidth > e.clientWidth; }"),
+       "the guide does not overflow at 390px")
+    for lang in ("ne", "hi"):
+        pg.evaluate(f"setLang('{lang}')")
+        pg.wait_for_timeout(120)
+        txt = pg.locator(".guide-method").text_content() or ""
+        ok(any('ऀ' <= ch <= 'ॿ' for ch in txt),
+           f"the method line renders in Devanagari ({lang})")
+    pg.evaluate("setLang('en')")
+    pg.wait_for_timeout(120)
     pg.reload(wait_until="load")
     pg.wait_for_timeout(400)
 

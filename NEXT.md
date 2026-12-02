@@ -87,7 +87,7 @@ and third-party-free but unverified network timings on GitHub Pages.
 - Shell cap **375,000 chars** (currently **374,590 — 410 of room**; measured 2026-12-01 after the `stage_loop` caption, which added 558 chars on top of the `51-reading-blocks.css` split's 309). It went to 395,000 on 2026-11-30 for the theme stage, then came back the same day: the build was shipping 24,670 characters of CSS comments to every phone; stripping them at build time (`build_gita.py` APP_CSS) made the shell smaller than before the stage. (The "currently 370,687" figure here was already stale at `1c74f8a`, which measured 373,723.) Enforced in `source/check_site_health.py`. The 450-line CSS module guard binds first — `50-reader-shell.css` was split along the verse-reading seam on 2026-12-01.
 - Nepali and Hindi UI strings contain no Latin characters.
 - Counts stay synchronized across code, README, PROJECT.md, HANDOFF.md, build.py and docs. Never print a success line unless the command actually succeeded.
-- Browser checks are **409** over http (400 over file://), including desktop and dark-theme axe sweeps; run in CI whenever Playwright/Chromium is absent from the sandbox.
+- Browser checks are **414** over http (405 over file://), including desktop and dark-theme axe sweeps; run in CI whenever Playwright/Chromium is absent from the sandbox.
 
 ---
 

@@ -110,12 +110,12 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 
 ## 4. Build and test
 
-The current browser suite has 409 browser checks over http and 400 over file://.
+The current browser suite has 414 browser checks over http and 405 over file://.
 
 ```bash
-python3 build.py          # build + all checks (188 Python, 990 doc, 560 health, 9658 study, 20 migration, 15 search, 169-theme stage, backup, offline, 409 browser)
+python3 build.py          # build + all checks (188 Python, 992 doc, 560 health, 9658 study, 20 migration, 15 search, 169-theme stage, backup, offline, 414 browser)
 python3 build.py --fast   # build only
-node run_gita_app.js      # 990 assertions
+node run_gita_app.js      # 992 assertions
 node tests/test_data_backup.js
 ```
 

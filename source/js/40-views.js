@@ -125,6 +125,7 @@ function showWelcome(){
                 <li>${esc(L('guide_chapter'))}</li>
                 <li>${esc(L('guide_verse'))}</li>
               </ol>
+              <p class="guide-method">${esc(L('stage_loop'))}</p>
             </details>
           </div>
           <div class="w-foot">${esc(L('welcome_foot'))}</div>
