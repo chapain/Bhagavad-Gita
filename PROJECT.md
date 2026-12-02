@@ -11,6 +11,32 @@ the start of every session.
 
 ---
 
+### 2026-12-01 (late) — one purpose: a study edition, not a reading app (owner: "they can read gita wherever they want to … my purpose is deliberate, to make it a study app for any sincere student. i don't want casual visitors.")
+
+* **A proposed second front door was decided against by the owner, on purpose,
+  and is recorded so it is not re-proposed as an obvious improvement.** The
+  proposal: on the welcome page, two paths — *Read the Gita* (Sanskrit + the
+  literal, continuously) and *Study the Gita* (what the app is). The
+  recommendation offered was a middle road: one door that opens on text, a
+  "continue where you left off" line, and a reading *preset* over the sheet's
+  existing switches, with a true reading route as a later phase.
+* **The owner declined the whole direction, not a detail of it.** The argument
+  for it — less friction for a newcomer, and the fact that the study path had
+  itself been moving toward continuous reading (Next chapter, the forward wrap,
+  the loop caption) — does not apply to the audience he has chosen. A reader who
+  wants the text uninterrupted has thousands of editions; this app's reason to
+  exist is the sincere student who wants the verse *studied* — pādas, words,
+  literal, paraphrase, maps, memory. A second door would advertise the opposite
+  and attract the visitor the edition is not built for.
+* **Consequences for later sessions.** No "Read / Study" split, no verse-only
+  route, no plain-reading mode, no softening of the study path toward a reader.
+  This is an *audience* decision, so it also settles the smaller items that
+  would have served the same casual reader (e.g. a continue-reading shortcut on
+  the welcome). Reopen only with the owner's explicit word, not by inference
+  from a feature request. Recorded in `AGENTS.md` under Product so a new
+  contributor meets it before the path description.
+* No code, string, generated file or count changed; this is a decision record.
+
 ### 2026-12-01 — the loop, said once (owner: "loop through the themes and loop through the verses within the themes to understand and remember … i want him to loop through, meaning next and next")
 
 * **Nothing was built; a sentence was.** The stage already wraps the themes

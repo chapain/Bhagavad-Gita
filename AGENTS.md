@@ -18,6 +18,14 @@ allowing word-level study. Do not add commentary or revive a single-file
 edition unless Dhruba explicitly changes those decisions. The deliverable is
 the GitHub Pages link and installable PWA.
 
+One purpose, by the owner's ruling (2026-12-01): **a study edition for the
+sincere student, not a reading app.** Casual reading is served by many books
+and apps; "they can read the Gita wherever they want to." So do not add a
+second front door or a plain-reading mode — no "Read the Gita" / "Study the
+Gita" split, no verse-only route, no conversion of the study views into a
+reader, unless Dhruba reopens it himself. This is about who the app is for,
+not about a missing feature: the study path *is* the offering.
+
 Dhruba reviews language and design closely. Verify reports against the source,
 show evidence, and respectfully push back when good craft requires it. Never
 silently broaden a content edit. Call him Dhruba or brother, never “bhai”.
