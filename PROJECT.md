@@ -11,6 +11,67 @@ the start of every session.
 
 ---
 
+### 2026-12-01 (late) — one purpose: a study edition, not a reading app (owner: "they can read gita wherever they want to … my purpose is deliberate, to make it a study app for any sincere student. i don't want casual visitors.")
+
+* **A proposed second front door was decided against by the owner, on purpose,
+  and is recorded so it is not re-proposed as an obvious improvement.** The
+  proposal: on the welcome page, two paths — *Read the Gita* (Sanskrit + the
+  literal, continuously) and *Study the Gita* (what the app is). The
+  recommendation offered was a middle road: one door that opens on text, a
+  "continue where you left off" line, and a reading *preset* over the sheet's
+  existing switches, with a true reading route as a later phase.
+* **The owner declined the whole direction, not a detail of it.** The argument
+  for it — less friction for a newcomer, and the fact that the study path had
+  itself been moving toward continuous reading (Next chapter, the forward wrap,
+  the loop caption) — does not apply to the audience he has chosen. A reader who
+  wants the text uninterrupted has thousands of editions; this app's reason to
+  exist is the sincere student who wants the verse *studied* — pādas, words,
+  literal, paraphrase, maps, memory. A second door would advertise the opposite
+  and attract the visitor the edition is not built for.
+* **Consequences for later sessions.** No "Read / Study" split, no verse-only
+  route, no plain-reading mode, no softening of the study path toward a reader.
+  This is an *audience* decision, so it also settles the smaller items that
+  would have served the same casual reader (e.g. a continue-reading shortcut on
+  the welcome). Reopen only with the owner's explicit word, not by inference
+  from a feature request. Recorded in `AGENTS.md` under Product so a new
+  contributor meets it before the path description.
+* No code, string, generated file or count changed; this is a decision record.
+
+### 2026-12-01 — the loop, said once (owner: "loop through the themes and loop through the verses within the themes to understand and remember … i want him to loop through, meaning next and next")
+
+* **Nothing was built; a sentence was.** The stage already wraps the themes
+  forward and the sheet already wraps a theme's verses, so the caption may only
+  name that behaviour. It sits under the arrows (`stage_loop`, one static `<p>`
+  in `source/js/40-views.js`), inside the stage and outside the portrait — a
+  step re-renders the portrait, and a sentence about stepping should not
+  re-animate on every step. It is prose: no button, no role, no hover, hidden in
+  `@media print` (where there is no Next to press).
+* **The owner's Nepali draft carried a Hindi construction, and the house
+  already had the right one.** `विषय-दर-विषय` is Hindi's `दर` chain; the app's
+  own Nepali for "theme by theme" (`learn_s2_d`) is `विषय-विषय गरी`. Worse for
+  Nepali ears, `विषय` means both *theme* and *topic* — and this app prints a
+  verse's विषय (topic) on the verse card — so the shipped Nepali keeps the
+  house idiom for both halves (`विषय-विषय गरी … श्लोक-श्लोक गरी`), and Hindi
+  keeps `दर दर`. Latin-free in both; the two are deliberately not copies.
+* **The English pronoun was made unambiguous.** "remember **its** verses" can
+  lean on *chapter* or *theme*; "its verses" was kept in the end only because
+  the whole clause reads *verse by verse inside a theme* — the nearest noun is
+  the theme. Flagged here because it was weighed, not missed.
+* **Two placements were measured, not argued.** Above "Verses in this theme"
+  it reads as part of the theme's description and slides in on every step;
+  under the arrows it stands still beside the control it explains. Shipped the
+  second, aligned to the buttons' 8 px text inset.
+* **The welcome guide was left alone deliberately.** A fourth line would spend
+  ~530 characters naming a loop three taps from the front door; the chapter
+  where the loop happens now says it, and the shell has 410 characters of room
+  against 375,000. Reversible: the same string can be added there for ~25.
+* Thin scrollbar, counts and proof: `241 UI strings` ×3, `990` document
+  assertions, `409` browser checks over http (`400` over `file://`), shell
+  374,032 → **374,590 chars**. The browser suite ran here in full (a Chromium
+  fetched into the sandbox, `GITA_CHROMIUM_EXECUTABLE`) — `409 passed,
+  0 failed` — so the caption is measured at 390 px and 1440 px, light and dark,
+  in all three languages, not merely reasoned about.
+
 ### 2026-11-23 — the three ways run in order, not into each other (owner: "i think this is not correct. कर्म, भक्ति हुँदै ज्ञान..... what do you say?")
 
 * **The owner read the sentence and heard the wrong grammar.** `sections_sub`
@@ -154,8 +215,8 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 240 UI strings per language, 985 assertions, 394 browser checks over
-http (385 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
+Current UI/test counts: 241 UI strings per language, 990 assertions, 409 browser checks over
+http (400 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
 

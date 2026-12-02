@@ -47,7 +47,12 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # toggle — the list is an always-visible <section> now, so there is no toggle
 # to measure. No check was removed for any other reason, and CI runs exactly
 # 394 (http) / 385 (file, minus the offline group). 395 → 394, 386 → 385.
-EXPECTED_CHECKS = {"http": 394, "file": 385}
+# 2026-12-01: the loop sentence adds four browser checks per language (said
+# once in the reader's language; sits under the controls with no control
+# inside it; a step neither duplicates nor rewords it; it speaks --ink-soft)
+# and one error-sink check per language → +15. 394 → 409 (http),
+# 385 → 400 (file).
+EXPECTED_CHECKS = {"http": 409, "file": 400}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -2694,6 +2699,60 @@ def run(pw, url, offline_capable=False):
     assert_clean(q, gen_errors,
                  "the generated chapter page completes without JS/network errors")
     gen_ctx.close()
+
+    group("the loop sentence (the stage names what Next already does)")
+    # One quiet caption under the arrows: themes round to understand the
+    # chapter, verses round inside a theme to remember them. It is prose, not a
+    # control, and it must keep saying it once while the reader steps.
+    for lng, phrase in (("en", "Keep pressing Next — theme by theme to understand the chapter"),
+                        ("ne", "अर्को थिच्दै जानुहोस् — अध्याय बुझ्न विषय-विषय गरी"),
+                        ("hi", "अगला दबाते जाइए — अध्याय को समझने के लिए विषय दर विषय")):
+        c = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        q = c.new_page()
+        loop_errors = []
+        watch(q, loop_errors)
+        q.goto(base_dl + "#chapter=2", wait_until="load", timeout=90000)
+        q.wait_for_selector(".stage-loop", timeout=15000)
+        q.evaluate("l => setLang(l)", lng)
+        q.wait_for_function("l => (document.documentElement.lang === l) && document.querySelector('.stage-loop')",
+                            arg=lng, timeout=15000)
+        q.wait_for_timeout(400)
+        ok(q.locator(".stage-loop").count() == 1 and phrase in q.inner_text(".stage-loop"),
+           f"{lng}: the stage says the loop once, in the reader's language")
+        ok(q.evaluate("""() => {
+              const p = document.querySelector('.stage-loop'), nav = document.querySelector('.stage-nav');
+              if (!p || !nav) return 'missing';
+              const pr = p.getBoundingClientRect(), nr = nav.getBoundingClientRect();
+              const cs = getComputedStyle(p);
+              // Below the arrows, spanning the same measure as the row it
+              // explains (its text is inset by the buttons' own 8px padding).
+              const bad = [];
+              if (!(pr.top >= nr.bottom - 1)) bad.push('not-below');
+              if (!(pr.left >= nr.left - 1 && pr.right <= nr.right + 1)) bad.push('measure');
+              if (!(pr.width > nr.width * 0.9)) bad.push('width');
+              if (!(parseFloat(cs.fontSize) <= 13)) bad.push('font');
+              if (p.querySelector('button, a, [role=button]')) bad.push('control-inside');
+              if (getComputedStyle(p).textTransform !== 'none') bad.push('uppercase');
+              return bad.join(',') || true;
+            }""") is True,
+           f"{lng}: the loop sits under the controls, same measure, quiet type, no control inside it")
+        before = q.inner_text(".stage-loop")
+        q.click("#stageNext")
+        q.wait_for_timeout(450)
+        ok(q.locator(".stage-loop").count() == 1 and q.inner_text(".stage-loop") == before,
+           f"{lng}: stepping to the next theme neither duplicates nor rewords the loop")
+        ok(q.evaluate("""() => {
+              const c = getComputedStyle(document.querySelector('.stage-loop')).color;
+              const probe = document.createElement('span');
+              probe.style.color = 'var(--ink-soft)';
+              document.body.appendChild(probe);
+              const want = getComputedStyle(probe).color;
+              probe.remove();
+              return c === want;
+            }"""),
+           f"{lng}: the loop speaks in --ink-soft, the quiet aside the house uses for asides")
+        assert_clean(q, loop_errors, f"{lng}: the chapter's loop view completes without JS/network errors")
+        c.close()
 
     # ---- the harness, tested on itself -------------------------------------
     # A listener that silently never fires is worse than no listener: it reads
