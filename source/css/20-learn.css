@@ -126,7 +126,9 @@
     display:block; font-family:Georgia,"Noto Serif Devanagari",serif; font-size:.8rem; font-style:italic;
     font-weight:400; color:var(--ink-soft); margin-top:4px; line-height:1.4; }
   .lr-chip2{ display:flex; flex-direction:column; align-items:flex-start; gap:2px; }
-  .lr-qh .chev{ color:var(--ink-soft); transition:transform .22s;}
+  .lr-q-toggle{ flex:0 0 auto; min-width:32px; min-height:36px; padding:4px; border:0;
+                background:transparent; cursor:pointer; font:inherit; }
+  .lr-qh .chev{ display:inline-block; color:var(--ink-soft); transition:transform .22s;}
   .lr-q.open .chev{ transform:rotate(180deg); color:var(--saffron-text);}
   /* [hidden] is only display:none at the UA default, so ANY explicit display
      silently defeats it — the word grid was open on arrival despite carrying
@@ -140,6 +142,11 @@
                font-size:1rem; color:var(--teal-mid); -webkit-text-fill-color:var(--teal-mid);}
   .lr-word .i{ display:block; font-size:.71rem; font-style:italic; color:var(--ink-soft); margin:1px 0 3px;}
   .lr-word .m{ display:block; font-size:.84rem; line-height:1.4;}
+  .lr-original{ margin-top:14px; border:1px solid var(--line); border-radius:12px; background:var(--paper); }
+  .lr-original summary{ padding:12px 16px; cursor:pointer; color:var(--teal); font-weight:700; }
+  .lr-original summary::marker{ color:var(--saffron-text); }
+  .lr-original p{ margin:0 16px; color:var(--ink-soft); font-size:.84rem; line-height:1.5; }
+  .lr-original .lr-qsub{ margin:10px 16px 14px; }
   .lr-mean{ margin-top:14px; padding:14px 16px; border-radius:12px;
             background:var(--saffron-soft); border:1px solid var(--line);}
   /* Same three-reading-block label grammar as the verse sheet's .m-line .lb —
@@ -156,6 +163,7 @@
                 margin-bottom:5px;}
 
   .lr-nav{ display:flex; align-items:center; gap:11px; flex-wrap:wrap; margin-top:20px;}
+  .lr-recite-note{ margin:12px 0 0; color:var(--ink-soft); font-size:.82rem; line-height:1.5; }
   .lr-hint{ flex:1; text-align:center; font-size:.78rem; color:var(--ink-soft);}
 
   /* The question card sits on --cream so the --paper options READ as raised

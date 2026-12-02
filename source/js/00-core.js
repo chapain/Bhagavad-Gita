@@ -11,7 +11,7 @@ function savedReaderSize(){
   try{ size = Number(localStorage.getItem('gitaReaderSize')); }catch(e){}
   return READER_SIZES.includes(size) ? size : 100;
 }
-/* The site-wide language preference lives in localStorage. Keep a per-tab copy
+/* @build-omit The site-wide language preference lives in localStorage. Keep a per-tab copy
    in sessionStorage as well: an update reload should restore this tab exactly,
    even if another tab has since chosen a different language. The history-entry
    snapshot is a further fallback. Owner 2026-10-14 reported नेपाली switching to
@@ -243,7 +243,7 @@ function watchSessionRestore(snap){
   GITA_RESTORE_OBSERVER.observe(root, {childList:true});
 }
 function T(o){ return o ? (o[state.lang] || o.en || o) : ''; }
-/* Phase 2.3: the chapter's traditional colophon — the closing line that names
+/* @build-omit Phase 2.3: the chapter's traditional colophon — the closing line that names
    the chapter ("... iti <name>o nāma <ordinal>o 'dhyāyaḥ"). It is scripture,
    not our prose, so it carries the Devanagari with its transliteration and
    nothing else: no label, no gloss, no pill. It is deliberately set apart from
@@ -332,7 +332,7 @@ function tabGoSearch(){
   }
 }
 
-/* The parts of a language change that are pure chrome: <html lang>, the three
+/* @build-omit The parts of a language change that are pure chrome: <html lang>, the three
    segmented buttons, and the static interface strings. Kept apart from setLang()
    because boot needs exactly this — and none of the view re-rendering below — to
    reflect a language restored from storage before the deep link paints. */
@@ -362,7 +362,7 @@ function setLang(l){
   else if(state.view === 'sections'){ App.views.sections(); }
   else if(state.view === 'search'){ App.library.search(); }
   else if(state.view === 'favorites'){ App.library.showFavorites(); }
-  /* The learn path renders its own views and holds drill state in module
+  /* @build-omit The learn path renders its own views and holds drill state in module
      vars, so it must NOT fall through to the generic chapter/theme restore
      below: with state.theme set that lands on the chapter view and the
      reader's drill simply disappears mid-question. Re-enter at the path's home — the

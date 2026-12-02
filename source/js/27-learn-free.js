@@ -101,3 +101,38 @@ function lrFreeTap(i){
       `<b class="dv" lang="sa">${esc(FP.order[want].d)}</b></div>`;
   }
 }
+
+/* Unaided recitation is self-assessed; it never writes quiz or held state. */
+function lrRecite(ci, ti, k, revealed, review){
+  const ch = DATA[ci], t = ch && ch.themes[ti];
+  const vs = t ? thVerses(t) : [], v = vs[k];
+  review = Number.isInteger(review) ? review : null;
+  if(!v) return showLearn(ci);
+  App.session.update({view:'learn', chapter:ci, theme:ti,
+    lrAt:{kind:'recite', ti:ti, k:k, revealed:!!revealed, review:review}});
+  App.views.persist();
+  view.innerHTML = `
+    ${App.views.breadcrumbs([[L('sections_title'),'App.views.sections()'],
+      [`${L('chapter')} ${numL(ch.num)} · ${L('opt_learn_g')}`, `showLearn(${ci})`],
+      [T(t.titles), null]])}
+    <div class="lrn fade-in">
+      <h2 class="view-title" id="reciteHeading" tabindex="-1">${esc(L('learn_recite'))}</h2>
+      <div class="lr-vnum">${esc(fmtNL(v.n))}</div>
+      <div class="lr-qbox">
+        <div class="lr-ask">${esc(L('learn_recite_prompt'))}</div>
+        <div class="lr-qsub">${esc(T(v.paras))}</div>
+        ${revealed ? `<div class="lr-qsub dv" lang="sa">${esc(slokaDeva(v))}
+          ${lrIast() ? `<div class="giast" lang="sa-Latn">${esc(slokaIast(v))}</div>` : ''}</div>` : ''}
+        <div class="lr-nav">${revealed
+          ? `<button class="lr-ghost" onclick="reciteChoose(${ci},${ti},${k},false,${review})">${esc(L('learn_recite_again'))}</button>
+             <button class="lr-cta" onclick="reciteChoose(${ci},${ti},${k},true,${review})">${esc(L('learn_recite_remembered'))}</button>`
+          : `<button class="lr-cta" onclick="lrRecite(${ci},${ti},${k},true,${review})">${esc(L('learn_recite_reveal'))}</button>`}</div>
+        <p class="lr-recite-note">${esc(L('learn_recite_note'))}</p>
+        <p id="reciteError" role="alert"></p>
+      </div>
+      <div class="lr-nav"><button class="lr-ghost" onclick="lrTheme(${ci},${ti},${k})">${esc(L('learn_meet'))}</button></div>
+    </div>`;
+  scrollViewTop();
+  const heading = document.getElementById('reciteHeading');
+  if(heading) heading.focus({preventScroll:true});
+}

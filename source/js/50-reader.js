@@ -1,4 +1,4 @@
-/* The verse range a reader walks in thematic study: the WHOLE theme.
+/* @build-omit The verse range a reader walks in thematic study: the WHOLE theme.
    Until 2026-09-01 this returned the enclosing part's bounds, which was right
    when a part grouped several verses. Parts are now one verse each (700 parts
    for 700 verses), so it returned {start:n, end:n} — a range of one — and
@@ -8,7 +8,7 @@ function themeBounds(t){
   return {start:0, end:Math.max(0, n-1)};
 }
 function setAppInert(inert){
-  /* Everything focusable behind the sheet: the skip link, the header, the phone
+  /* @build-omit Everything focusable behind the sheet: the skip link, the header, the phone
      toolbar, the phone tab bar, the page and the footer. The CSS only dims
      .tabbar (pointer-events:none, opacity .4), which stops a finger but not the
      Tab key or a screen reader — focus could land on furniture the reader cannot
@@ -81,7 +81,7 @@ function shareUrl(){
      tag carries it), so shares from ANY copy land on the public verse. */
   const og = document.querySelector('meta[property="og:url"]');
   const root = (og ? og.content : 'https://chapain.github.io/Bhagavad-Gita/').replace(/\/$/, '');
-  /* Owner 2026-09-01: shares point at the verse's anchor on its CHAPTER page
+  /* @build-omit Owner 2026-09-01: shares point at the verse's anchor on its CHAPTER page
      (/chapter/N/#vN.NN). The 700 one-per-verse v/ pages are gone — GitHub's
      web uploader caps at 100 files, so republishing them was seven manual
      drags every time. The chapter page already carries the full verse in all
@@ -144,7 +144,7 @@ function verseShareHtml(){
 }
 function copyVerseText(){
   const plain = verseShareText();
-  /* ClipboardItem is written synchronously inside the click: iOS Safari drops
+  /* @build-omit ClipboardItem is written synchronously inside the click: iOS Safari drops
      the permission if anything is awaited first. Where the API or the MIME
      support is missing (older Firefox, any odd webview) we fall back to the
      plain-text path that has always worked — never leave the reader with a
@@ -274,7 +274,7 @@ function fillModal(){
 
   /* Option 1: the whole verse and the four-quarter grid are both prepared up
      front, then swapped into the same box by toggleVerseExpansion(). */
-  /* Both shapes carry their own short instruction, drawn from the two
+  /* @build-omit Both shapes carry their own short instruction, drawn from the two
      existing UI keys: the whole verse says how to open the four pādas, the
      expanded card says how to open a pāda's word meanings. Both hints sit
      inside #verseContent — never in a sibling bar or a second card — and the

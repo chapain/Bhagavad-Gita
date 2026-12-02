@@ -38,6 +38,11 @@ function lrAll(){
         }
         if(Object.keys(sr).length) out[k].srs = sr;
       }
+      if(c.recite && typeof c.recite === 'object' && !Array.isArray(c.recite)){
+        const entries = {};
+        for(const v in c.recite) if(reciteValid(k, v, c.recite[v])) entries[v] = {...c.recite[v]};
+        if(Object.keys(entries).length) out[k].recite = entries;
+      }
     }
     return out;
   }catch(e){ return {}; }
@@ -130,7 +135,7 @@ function showLearn(ci){
   const pct = Math.round((p.story + done + nh) / (1 + total + nv) * 100);
   /* A5: the backup state, said once on the path where progress is earned. */
   const backupLine = (App.data && App.data.backupLine) ? App.data.backupLine() : '';
-  /* Which stage the reader is on. Every step used to render as `.now`, so all
+  /* @build-omit Which stage the reader is on. Every step used to render as `.now`, so all
      three wore the saffron edge at once and the accent meant nothing; the CSS
      has always defined `.done` and a quiet resting state. Exactly one card is
      current: the first stage that is not finished. A finished stage is
@@ -154,6 +159,7 @@ function showLearn(ci){
       <div class="lr-progl">${esc(fmt(L('learn_walked'),{p:numL(pct)}))}
         · ${esc(fmt(L('learn_held_n'),{a:numL(nh),b:numL(nv)}))}</div>
       ${srsBarHtml(ci)}
+      ${reciteBarHtml(ci)}
 
       <div class="${stepCls(1, s1done)}">
         <div class="lr-badge">${s1done?'✓':numL(1)}</div>
@@ -191,7 +197,7 @@ function showLearn(ci){
       <div class="lr-foot">
         <span>${esc(L('learn_local'))}</span>
         ${backupLine ? `<button class="foot-link lr-backup" onclick="App.data.show()">${esc(backupLine)}</button>` : ''}
-        ${(p.story||done||nh)?`<button class="lr-ghost sm" onclick="lrReset(${ch.num})">${esc(L('learn_restart'))}</button>`:''}
+        ${(p.story||done||nh||Object.keys(p.recite||{}).length)?`<button class="lr-ghost sm" onclick="lrReset(${ch.num})">${esc(L('learn_restart'))}</button>`:''}
       </div>
     </div>` + backFoot(`App.views.chapters(${state.section||0})`, L('back_chapters'));
   scrollViewTop();
@@ -202,7 +208,8 @@ function showLearn(ci){
    so restart that rather than the whole chapter. */
 function lrRelang(ci){
   const at = state.lrAt;
-  if(at && at.kind === 'theme' && DATA[ci] && DATA[ci].themes[at.ti]) return lrTheme(ci, at.ti, 0);
+  if(at && at.kind === 'recite') return lrRecite(ci, at.ti, at.k, !!at.revealed, at.review);
+  if(at && at.kind === 'theme' && DATA[ci] && DATA[ci].themes[at.ti]) return lrTheme(ci, at.ti, Number.isInteger(at.k) ? at.k : 0);
   if(at && at.kind === 'story') return lrStory(ci, 0);
   showLearn(ci);
 }
@@ -305,7 +312,16 @@ function lrTheme(ci, ti, k){
 }
 var LV = {level:'full', shown:{}};
 function lrSetLevel(lv){ LV.level = lv; LV.shown = {}; lrMeet(LV.ci, LV.ti, LV.k, LV.vs); }
-function lrPeek(id){ LV.shown[id] = 1; lrMeet(LV.ci, LV.ti, LV.k, LV.vs); }
+function lrPeek(id, el){
+  const gaps = Array.from(view.querySelectorAll('.lr-gap'));
+  const index = gaps.indexOf(el), focused = document.activeElement === el;
+  LV.shown[id] = 1; lrMeet(LV.ci, LV.ti, LV.k, LV.vs);
+  if(focused){
+    const left = view.querySelectorAll('.lr-gap');
+    const next = left[Math.min(index, left.length-1)] || view.querySelector('#lrq'+id.split('_')[0]+' .lr-q-toggle');
+    if(next) next.focus();
+  }
+}
 function lrThemeMove(ci, ti, k){ LV.shown = {}; lrTheme(ci, ti, k); }
 function lrToggleCurrentHeld(ch, verse, held){
   lrHold(ch, verse, held); lrMeet(LV.ci, LV.ti, LV.k, LV.vs);
@@ -336,14 +352,17 @@ function lrThemeLand(ci, ti, vs){
 }
 function lrMeet(ci, ti, k, vs){
   const ch = DATA[ci], t = ch.themes[ti], s = vs[k], last = k === vs.length-1;
+  // Keep the optional original open across ladder changes, but never across verses.
+  const original = document.getElementById('learnOriginal');
+  const originalOpen = LV.ci === ci && LV.ti === ti && LV.k === k && original && original.open;
   App.session.update({lrAt:{kind:'theme', ti:ti, k:k, stage:'meet'}});
   LV.ci=ci; LV.ti=ti; LV.k=k; LV.vs=vs;
   const held = lrHeldOn(ch.num, s.n);
   const qs = (s.flow||[]).filter(f=>f.k==='p');
   const levels = [
     ['full','learn_lad_full','learn_lad_full_s'],
-    ['first','learn_lad_first','learn_lad_first_s'],
     ['half','learn_lad_half','learn_lad_half_s'],
+    ['first','learn_lad_first','learn_lad_first_s'],
     ['blind','learn_lad_blind','learn_lad_blind_s']
   ];
   view.innerHTML = `
@@ -372,18 +391,18 @@ function lrMeet(ci, ti, k, vs){
           line = words.map((w,wi)=>{
             const id = qi+'_'+wi;
             const hide = lrHideAt(LV.level, wi) && !LV.shown[id];
-            if(hide) return `<span class="lr-gap" role="button" tabindex="0" onclick="event.stopPropagation();lrPeek('${id}')">?</span>`;
+            if(hide) return `<button type="button" class="lr-gap" aria-label="${esc(L('learn_tap_blank'))} · ${numL(qi+1)}.${numL(wi+1)}" onclick="event.stopPropagation();lrPeek('${id}',this)">?</button>`;
             return `<span class="lr-tokw"><span class="d" lang="sa">${w[0]}</span>`
               + (lrIast()?`<span class="i" lang="sa-Latn">${esc(w[1])}</span>`:'')
               + `</span>`;
           }).join('');
         }
         return `<div class="lr-q" id="lrq${qi}">
-          <button class="lr-qh" onclick="lrTog(${qi})" aria-expanded="false" aria-controls="lrw${qi}">
-            <span class="pip">${numL(qi+1)}</span>
+          <div class="lr-qh" onclick="lrTog(${qi})">
+            <span class="pip" aria-hidden="true">${numL(qi+1)}</span>
             <span class="tx">${line}</span>
-            <span class="chev">▾</span>
-          </button>
+            <button type="button" class="lr-q-toggle" aria-label="${esc(L('show_meanings'))} · ${numL(qi+1)}" aria-expanded="false" aria-controls="lrw${qi}" onclick="event.stopPropagation();lrTog(${qi})"><span class="chev" aria-hidden="true">▾</span></button>
+          </div>
           <div class="lr-words" id="lrw${qi}" hidden>${words.map(w=>`
             <div class="lr-word">
               <span class="d" lang="sa">${w[0]}</span>
@@ -392,8 +411,16 @@ function lrMeet(ci, ti, k, vs){
             </div>`).join('')}</div>
         </div>`;
       }).join('')}</div>
+      <details class="lr-original" id="learnOriginal"${originalOpen ? ' open' : ''}>
+        <summary>${esc(L('learn_original'))}</summary>
+        <p>${esc(L('learn_original_hint'))}</p>
+        <div class="lr-qsub dv" lang="sa">${esc(slokaDeva(s))}
+          ${lrIast() ? `<div class="giast" lang="sa-Latn">${esc(slokaIast(s))}</div>` : ''}</div>
+      </details>
       <div class="lr-mean"><span class="lb">${esc(L('in_other_words'))}</span>
         <div>${esc(T(s.paras))}</div></div>
+      <div class="lr-nav"><button class="lr-ghost" onclick="lrRecite(${ci},${ti},${k},false)">${esc(L('learn_recite'))}</button></div>
+      ${pReciteNext(ch.num, s.n)}
       <div class="lr-nav">
         <button class="lr-ghost" onclick="App.learn.themeMove(${ci},${ti},${k-1})" ${k?'':'disabled'}>${esc(L('previous'))}</button>
         <button class="lr-ghost" onclick="App.learn.toggleHeld(${ch.num},'${s.n}',${held?0:1})">${esc(held?L('learn_unhold'):L('learn_mark_held'))}</button>
@@ -405,7 +432,7 @@ function lrMeet(ci, ti, k, vs){
 }
 
 function lrMeetGo(d){
-  if(state.view !== 'learn' || !LV || !LV.vs) return;
+  if(state.view !== 'learn' || !state.lrAt || state.lrAt.kind !== 'theme' || state.lrAt.stage !== 'meet' || !LV || !LV.vs) return;
   if($('#modalBg') && $('#modalBg').classList.contains('open')) return;
   const k = LV.k + d;
   if(k < 0 || k >= LV.vs.length) return;
@@ -417,7 +444,7 @@ function lrTog(i){
   if(!box||!w) return;
   const open = box.classList.toggle('open');
   w.hidden = !open;
-  const b = box.querySelector('.lr-qh'); if(b) b.setAttribute('aria-expanded', open);
+  const b = box.querySelector('.lr-q-toggle'); if(b) b.setAttribute('aria-expanded', open);
 }
 
 /* Is a word worth blanking? Judge the gloss by its CONTENT word: an early
@@ -463,7 +490,7 @@ function lrDrill(ci, ti, vs, seed){
         ({oid:'verse:'+o.n, label: _full(o), iast:slokaIast(o), sub: fmtNL(o.n), deva:1, ok:o===s})),
       note: `${esc(fmtNL(s.n))} — ${esc(T(s.lits))}`});
 
-    /* Cloze on the AUTHORED WORD-SPLIT, never by blanking the recited line.
+    /* @build-omit Cloze on the AUTHORED WORD-SPLIT, never by blanking the recited line.
        Sanskrit sandhi means the dictionary form usually does NOT appear
        literally in the pada: पश्य + एताम् fuses to पश्यैतां, महतीम् is written
        महतीं, and उभयोः surfaces inside सेनयोरुभयोर्. A .replace() on the line
@@ -477,7 +504,7 @@ function lrDrill(ci, ti, vs, seed){
     qs.forEach(function(q,qi){
       const ws = q.words||[];
       if(ws.length < 2) return;                    // nothing to hide it among
-      /* A word written TWICE in one pāda cannot be a cloze answer: धर्मक्षेत्रे
+      /* @build-omit A word written TWICE in one pāda cannot be a cloze answer: धर्मक्षेत्रे
          कुरुक्षेत्रे (1.01) splits into धर्म + क्षेत्रे + कुरु + क्षेत्रे, so
          blanking the second क्षेत्रे leaves the first क्षेत्रे on screen — the
          question shows its own answer, and the "not already visible" distractor
@@ -495,7 +522,7 @@ function lrDrill(ci, ti, vs, seed){
       const split = c.ws.map(function(w,i){ return i===c.wi
         ? '<span class="lr-blank">?</span>'
         : '<span class="lr-tok">'+w[0]+'</span>'; }).join('<span class="lr-plus">+</span>');
-      /* Distractors must be wrong AND non-obvious. Three separate traps:
+      /* @build-omit Distractors must be wrong AND non-obvious. Three separate traps:
          - same surface form as the answer, or same meaning -> not a distractor
          - a form ALREADY VISIBLE in the split is eliminable at a glance, so it
            silently makes the question easier (2.4% of questions before this)
@@ -515,7 +542,7 @@ function lrDrill(ci, ti, vs, seed){
       });
       items.push({kind:'pick', vn:s.n, qid:'drill:cloze:'+s.n+':'+c.qi+':'+c.wi,
         ask: esc(fmt(L('learn_missing'),{q:numL(c.qi+1), v:fmtNL(s.n)}))
-             /* NO recited-line cue. It was added to help where sandhi
+             /* @build-omit NO recited-line cue. It was added to help where sandhi
                 transforms a word, but measured against the real data it gives
                 the answer away in 6,069 of 6,394 questions — either literally
                 (मामकाः inside मामकाः पाण्डवाश्चैव) or all but a letter
@@ -530,7 +557,7 @@ function lrDrill(ci, ti, vs, seed){
         note: `<b lang="sa">${esc(c.w[0])}</b>${state.lang==='en' ? ` (${esc(c.w[1])})` : ''} — ${esc(lrGloss(c.w))}`});
     }
   });
-  /* Reorder the verses of the theme. The chip must NOT carry the verse number:
+  /* @build-omit Reorder the verses of the theme. The chip must NOT carry the verse number:
      printing "1.1 / 1.2 / 1.3" turns recall into sorting integers, which tests
      nothing (owner spotted this at ch1.t1, 2026-09-01). The paraphrase alone is
      the cue — verified unique across all 700 verses at this length. */
@@ -539,7 +566,7 @@ function lrDrill(ci, ti, vs, seed){
     chips: vs.map((s,i)=>({id:i, label: T(s.paras).slice(0, 64) + '…'})),
     answer: vs.map((_,i)=>i)});
 
-  /* Reorder the four quarters — for EVERY verse of the theme, not a sample.
+  /* @build-omit Reorder the four quarters — for EVERY verse of the theme, not a sample.
      Every verse in the Gītā has exactly four, all textually distinct, so the
      drill is always fair, and putting a śloka back together pāda by pāda is
      how it is actually committed to memory. Doing one verse per theme left
@@ -586,13 +613,16 @@ App.learn = Object.freeze({
   review: lrReview,
   openDue: lrOpenDue,
   srsRecord: srsRecord,
+  reciteValid: reciteValid,
+  reciteOpenDue: reciteOpenDue,
+  reciteWelcome: reciteWelcomeHtml,
   dueChapter: srsDueChapter,
   dueAll: srsDueAll,
   streak: srsStreakCount,
   freePaint: lrFreePaint,
   snapshot: learnSessionSnapshot,
   restore: restoreLearnSession,
-  canNavigate(){ return !!(LV && LV.vs); },
+  canNavigate(){ return !!(state.lrAt && state.lrAt.kind === 'theme' && state.lrAt.stage === 'meet' && LV && LV.vs); },
   navigate: lrMeetGo,
   themeVerses: thVerses,
   shuffle: lrShuffle,

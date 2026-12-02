@@ -34,6 +34,8 @@ app and works with no internet connection.
   a literal translation and a flowing paraphrase.
 - **Study word by word** — open the four-quarter control directly below a verse,
   then tap any quarter to reveal its words and meanings in the language you're reading.
+- **Learn by heart** — use a gradual memory ladder with an optional joined original, or recite a verse from memory,
+  then reveal the original Sanskrit and schedule a separate self-assessed recitation review without changing quiz progress.
 - **Switch language live** (English / नेपाली / हिन्दी) — titles, translations, word
   meanings and interface all follow, with Devanagari numerals in ne/hi.
 - **Search** the whole book: a verse by number (`2.47` or `२.४७`), Sanskrit, IAST
@@ -94,8 +96,8 @@ source/                 ← edit here
 
 tests/                   mutation and regression checks
 rebuild.sh              delegates to build.py (the same full validations)
-run_gita_app.js         992 assertions on the built document
-browser_checks.py       414 live-browser checks over http (405 over file://): Learn/Play,
+run_gita_app.js         1020 assertions on the built document
+browser_checks.py       424 live-browser checks over http (415 over file://): Learn/Play,
                         refresh, storage, i18n, touch, offline, per-context error capture,
                         and mobile + desktop/light-dark axe-core accessibility sweeps
 ```
@@ -188,7 +190,7 @@ both are generated.
 | what you want to fix | file |
 |---|---|
 | chapter names and summaries; themes/parts, titles and descriptions; verse text, translations, word glosses, pāda flow and colophon | `source/ch<N>.json` |
-| interface wording (buttons and labels; 241 UI strings in each of three languages) | `source/i18n_ui.py` |
+| interface wording (buttons and labels; 255 UI strings in each of three languages) | `source/i18n_ui.py` |
 | shell structure, styling and client behavior | `source/app.html`, `source/css/*.css`, `source/js/*.js` |
 | approved story maps and safe legacy-progress migration | `source/study_map_contract.json` |
 

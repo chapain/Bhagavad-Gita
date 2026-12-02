@@ -13,6 +13,7 @@ Usage:
 Needs:  pip install playwright && python3 -m playwright install chromium --with-deps
 """
 import os
+import json
 import pathlib
 import shlex
 import subprocess
@@ -55,7 +56,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # 2026-12-02: the welcome guide gains its first coverage — the method line
 # opens, is labelled as the method, does not overflow at 390px, and renders
 # in Devanagari in ne and hi → +5. 409 → 414 (http), 400 → 405 (file).
-EXPECTED_CHECKS = {"http": 414, "file": 405}
+# Recitation, review, Play and ladder add ten checks to both modes.
+EXPECTED_CHECKS = {"http": 424, "file": 415}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -269,14 +271,16 @@ def run(pw, url, offline_capable=False):
     pg.set_viewport_size({"width": 390, "height": 844})
     ok(mobile_tracks == 1 and desktop_tracks == 2,
        "welcome hero stacks on phones and pairs intro with verse on desktop")
-    # the "How to explore" guide: the method line is a labelled sentence
-    # inside the disclosure, under the <ol> — not a fourth destination.
+    # The loop is part of step 2; step 4 introduces Learn by heart.
     pg.locator(".welcome-guide summary").click()
     pg.wait_for_timeout(120)
     ok(pg.locator(".guide-method").is_visible(),
        "the method line is visible once the guide opens")
-    ok(pg.locator(".guide-method").inner_text().strip().startswith("Hit Next"),
-       "the method line carries the loop sentence, not a destination")
+    ok(pg.locator(".guide-method").inner_text().strip().startswith("In Thematic study")
+       and pg.locator(".welcome-guide ol > li").count() == 4
+       and pg.locator(".welcome-guide ol > li").nth(1).locator(".guide-method").count() == 1
+       and "Learn by heart" in pg.locator(".welcome-guide ol > li").nth(3).inner_text(),
+       "the guide places the thematic loop in step 2 and Learn by heart in step 4")
     ok(not pg.evaluate(
         "() => { const e = document.querySelector('.welcome-guide');"
         " return e.scrollWidth > e.clientWidth; }"),
@@ -1747,22 +1751,90 @@ def run(pw, url, offline_capable=False):
     ok(lp.evaluate("LV.level === 'full' && LV.vs[LV.k].n === '1.01'"
                    " && document.querySelectorAll('.lr-qh').length === 4"),
        "a Learn verse opens with four quarter disclosures and the full-word level")
+    ladder_order = lp.locator(".lr-lad").evaluate_all(
+        "els => els.map(e => e.getAttribute('onclick'))")
+    ok(ladder_order == ["lrSetLevel('full')", "lrSetLevel('half')",
+                        "lrSetLevel('first')", "lrSetLevel('blind')"],
+       "the memory ladder removes support gradually")
+    before_recite = lp.evaluate("localStorage.getItem('gitaLearn')")
+    lp.get_by_role("button", name="Recite from memory").click()
+    ok(lp.locator("#reciteHeading").evaluate("e => document.activeElement === e") and lp.locator(".lr-qbox .lr-qsub.dv").count() == 0
+       and lp.locator(".lr-qbox .lr-qsub").first.inner_text().strip(),
+       "recitation starts with a meaning cue and no visible answer")
+    lp.get_by_role("button", name="Reveal verse").click()
+    ok(lp.evaluate("slokaDeva(DATA[0].themes[0].parts[0].sutras[0])") in
+       lp.locator(".lr-qbox .lr-qsub.dv").inner_text()
+       and lp.get_by_role("button", name="Practise again").is_visible(),
+       "reveal shows the canonical Sanskrit and offers self-assessment")
+    lp.wait_for_timeout(350)
+    lp.reload(wait_until="load")
+    lp.wait_for_selector("#reciteHeading")
+    restored = lp.locator(".lr-qbox .lr-qsub.dv").count() == 1
+    lp.get_by_role("button", name="Practise again").click()
+    retry_hidden = lp.locator(".lr-qbox .lr-qsub.dv").count() == 0
+    lp.get_by_role("button", name="Reveal verse").click()
+    lp.get_by_role("button", name="I remembered").click()
+    recite_saved = lp.evaluate("JSON.parse(localStorage.getItem('gitaLearn') || '{}')")
+    old_learn = json.loads(before_recite) if before_recite else {}
+    recite_entry = recite_saved.get("1", {}).get("recite", {}).get("1.01", {})
+    ok(restored and retry_hidden and lp.locator(".lr-lad").count() == 4
+       and recite_entry.get("box") == 1
+       and recite_entry.get("due") == lp.evaluate("srsAddDays(srsToday(), 1)")
+       and recite_saved.get("1", {}).get("srs", {}) == old_learn.get("1", {}).get("srs", {})
+       and recite_saved.get("1", {}).get("held", {}) == old_learn.get("1", {}).get("held", {}),
+       "recitation schedules a retry separately from quiz and held progress")
+    # Make the verse due yesterday, then review through the welcome entry point.
+    lp.evaluate("""() => { const p=JSON.parse(localStorage.getItem('gitaLearn'));
+      p['1'].recite['1.01']={box:1,due:srsAddDays(srsToday(),-1),last:srsAddDays(srsToday(),-1)};
+      localStorage.setItem('gitaLearn',JSON.stringify(p)); goHome(); }""")
+    ok(lp.locator("#reciteDueBtn").is_visible(), "welcome offers due recitation separately")
+    lp.locator("#reciteDueBtn").click()
+    lp.wait_for_selector("#reciteHeading")
+    lp.get_by_role("button", name="Reveal verse").click()
+    lp.get_by_role("button", name="I remembered").click()
+    reviewed = lp.evaluate("JSON.parse(localStorage.getItem('gitaLearn'))['1'].recite['1.01']")
+    ok(reviewed["box"] == 2 and reviewed["due"] == lp.evaluate("srsAddDays(srsToday(), 3)")
+       and lp.locator(".lr-step").count() == 3,
+       "a due recitation advances its own schedule and returns to Learn")
+    # This is a test-only schedule; leave subsequent Learn assertions as before.
+    lp.evaluate("v => { if(v === null) localStorage.removeItem('gitaLearn'); else localStorage.setItem('gitaLearn',v); lrTheme(0,0,0); }", before_recite)
+
+    original = lp.locator("#learnOriginal")
+    ok(original.count() == 1 and original.get_attribute("open") is None
+       and original.locator(".lr-qsub.dv").is_hidden(),
+       "the joined original is available but concealed by default in the ladder")
+    original.locator("summary").click()
+    lp.locator(".lr-lad").nth(1).click()
+    retained = (lp.locator("#learnOriginal").get_attribute("open") is not None
+                and lp.evaluate("slokaDeva(DATA[0].themes[0].parts[0].sutras[0])") in
+                lp.locator("#learnOriginal .lr-qsub.dv").inner_text())
+    lp.evaluate("lrThemeMove(0,0,1)")
+    closed_next = lp.locator("#learnOriginal").get_attribute("open") is None
+    lp.evaluate("setLang('ne')")
+    same_verse = lp.evaluate("state.lrAt.k === 1")
+    lp.evaluate("setLang('en');lrThemeMove(0,0,0)")
+    ok(retained and closed_next and same_verse,
+       "the original stays open across ladder changes, closes for a new verse, and language keeps the verse")
+
     lp.locator(".lr-lad").nth(3).click()
     gap_count = lp.locator(".lr-gap").count()
     ok(lp.evaluate("LV.level === 'blind'") and gap_count > 0,
        "the blind ladder level hides authored words behind tappable gaps")
-    lp.locator(".lr-gap").first.click()
-    ok(lp.locator(".lr-gap").count() < gap_count and lp.locator(".lr-tokw").count() > 0,
-       "tapping a blank reveals its word without unblinding the other words")
+    lp.locator(".lr-gap").first.focus()
+    lp.keyboard.press("Enter")
+    ok(lp.locator(".lr-gap").count() < gap_count and lp.locator(".lr-tokw").count() > 0
+       and lp.locator(".lr-gap").first.evaluate("e => document.activeElement === e")
+       and lp.locator("button .lr-gap").count() == 0,
+       "keyboard reveals one blank, keeps focus in the ladder, and avoids nested buttons")
     lp.locator(".lr-qh .chev").first.click()
     opened_words = lp.locator(".lr-words").first
     opened_ok = (opened_words.get_attribute("hidden") is None
-                 and lp.locator(".lr-qh").first.get_attribute("aria-expanded") == "true"
+                 and lp.locator(".lr-q-toggle").first.get_attribute("aria-expanded") == "true"
                  and opened_words.evaluate("e => getComputedStyle(e).display") != "none")
     lp.locator(".lr-qh .chev").first.click()
     closed_words = lp.locator(".lr-words").first
     closed_ok = (closed_words.get_attribute("hidden") is not None
-                 and lp.locator(".lr-qh").first.get_attribute("aria-expanded") == "false"
+                 and lp.locator(".lr-q-toggle").first.get_attribute("aria-expanded") == "false"
                  and closed_words.evaluate("e => getComputedStyle(e).display") == "none")
     ok(opened_ok and closed_ok,
        "word meanings open and close accessibly, and the hidden panel is actually invisible")
@@ -2046,6 +2118,14 @@ def run(pw, url, offline_capable=False):
     ok(mode_two_ok,
        "Play mode 2 presents four complete Sanskrit verses and marks the immediate successor")
 
+    back_labels = []
+    for lng in ("en", "ne", "hi"):
+        lp.evaluate("l => setLang(l)", lng)
+        back_labels.append(lp.locator(".back-foot .back-top").inner_text().strip())
+    lp.evaluate("setLang('en')")
+    ok(back_labels == ["← Back to Play", "← खेलमा फर्कनुहोस्", "← खेल पर लौटें"],
+       "the Play question exit names its destination in all three languages")
+
     lp.locator(".back-foot .back-top").click()
     lp.wait_for_selector(".pl-mode")
     lp.locator(".pl-mode").nth(2).click()
@@ -2067,6 +2147,14 @@ def run(pw, url, offline_capable=False):
     lp.wait_for_selector(".pl-mode")
     ok(lp.evaluate("state.view === 'play' && document.querySelectorAll('.pl-mode').length === 3"),
        "the Play navigation tab returns from a running question to its menu")
+
+    # Leaving immediately after a correct answer must cancel its delayed repaint.
+    lp.locator(".pl-mode").first.click()
+    lp.wait_for_selector(".lr-opt")
+    lp.evaluate("lrPick(LQ[LQi].opts.findIndex(o=>o.ok)); App.play.show()")
+    lp.wait_for_timeout(850)
+    ok(lp.locator(".pl-mode").count() == 3 and lp.evaluate("!PL.active"),
+       "a pending correct-answer timer cannot reopen Play after returning to its menu")
 
     lp.evaluate("showWelcome(); showChapter(0)")
     live_state = lp.evaluate("""() => {
@@ -2728,9 +2816,9 @@ def run(pw, url, offline_capable=False):
     # the chapter, go through the verses to remember what they say, repeat
     # until you remember. It is prose, not a
     # control, and it must keep saying it once while the reader steps.
-    for lng, phrase in (("en", "Hit Next and go through the themes to understand what the chapter is about"),
-                        ("ne", "अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्"),
-                        ("hi", "अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें")):
+    for lng, phrase in (("en", "In Thematic study, hit Next and go through the themes to understand what the chapter is about"),
+                        ("ne", "विषयगत अध्ययनमा, अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्"),
+                        ("hi", "विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें")):
         c = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
         q = c.new_page()
         loop_errors = []

@@ -1,14 +1,8 @@
-/* The theme stage — the chapter view since 2026-11-30 (owner: "man doesn't
-   like to see a lot of things at once"). The chapter used to print every theme
-   as a collapsed outline and, opened, every verse card. Now it shows ONE theme
-   as a portrait — label, range, title, description and its verses as a quiet
-   contents list — and the reader moves with the arrows, a swipe, the rail or Previous / Next. The
-   themes move forward from first to last, then back to first; Previous stops
-   at the beginning. A verse row opens the sheet at that verse, with the same
-   forward-only wrap inside its theme. "All themes" stays as a collapsed
-   list — the escape hatch. The colophon closes the chapter: printed under the
-   last theme only, where the chapter ends. Views owns the route; this file
-   owns the stage. */
+/* @build-omit The chapter stage shows one theme and its verse list at a time. The reader
+   moves by arrows, swipe, rail or Previous / Next. Next wraps; Previous stops
+   at the start. Verse rows open the sheet, which also wraps forward within the
+   theme. "All themes" stays as a collapsed list; the colophon closes the last
+   theme. Views owns the route; this file owns the stage. */
 const STAGE_MEMORY = 'gita.theme.v1';
 /* Where the reader left each chapter, so returning lands on that theme rather
    than always on the first. Per chapter, in localStorage, tiny. */
@@ -39,7 +33,7 @@ function themeCountText(cur, total){
    a bare digit: "Theme 1", "विषय १". Screen readers already have the title
    and the counter, so it is decorative here (aria-hidden). */
 function themeLabel(ti){ return `${L('theme_sg')} ${numL(ti + 1)}`; }
-/* The rail is the chapter's map and its scrubber: one tick per theme, as wide
+/* @build-omit The rail is the chapter's map and its scrubber: one tick per theme, as wide
    as the theme is long, the current one raised in saffron. ONE control — a
    slider, not nineteen buttons: a single focus stop that ←/→ already move,
    one touch target the full width of the row ( nineteen 6px buttons would be
@@ -58,7 +52,7 @@ function stageRailJump(ev){
   const tick = ev && ev.target && ev.target.closest ? ev.target.closest('.stage-tick') : null;
   if(tick && state.chapter != null) App.views.theme(state.chapter, Number(tick.getAttribute('data-i')));
 }
-/* "Verses in this theme": the theme's parts as a quiet table of contents — number and
+/* @build-omit "Verses in this theme": the theme's parts as a quiet table of contents — number and
    title only (the paraphrase is what made the old verse cards heavy), one
    line each, and a click opens the sheet AT that verse, so the list is also a
    jump. Always visible on both mobile and desktop, with the verse-opening hint

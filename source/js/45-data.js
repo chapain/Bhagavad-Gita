@@ -112,6 +112,10 @@ function dataValidateImport(obj){
       if(c.themes&&typeof c.themes!=='object') return "bad themes "+ch;
       if(c.held&&typeof c.held!=='object') return "bad held "+ch;
       if(c.srs&&(typeof c.srs!=='object'||Array.isArray(c.srs))) return "bad srs "+ch;
+      if(c.recite){
+        if(typeof c.recite!=='object'||Array.isArray(c.recite)) return "bad recitation "+ch;
+        for(const v in c.recite) if(!App.learn.reciteValid(ch, v, c.recite[v])) return "bad recitation entry "+v;
+      }
     }
   }
   if(d.streak&&!Array.isArray(d.streak)) return "streak not array";
@@ -194,6 +198,18 @@ function dataMergeImport(imported){
       }
     }
     if(Object.keys(mergedSrs).length) out.srs=mergedSrs;
+    // Recitation is separate: newest assessment wins; ties keep the safer schedule.
+    const recite = {};
+    for(const entries of [cur.recite || {}, im.recite || {}]){
+      if(typeof entries !== 'object' || Array.isArray(entries)) continue;
+      for(const v in entries){
+        const e = entries[v], old = recite[v];
+        if(!App.learn.reciteValid(ch,v,e)) continue;
+        if(!old || e.last > old.last || (e.last === old.last &&
+          (e.box < old.box || (e.box === old.box && e.due < old.due)))) recite[v] = {...e};
+      }
+    }
+    if(Object.keys(recite).length) out.recite = recite;
     mergedLearn[ch]=out;
   }
   try{

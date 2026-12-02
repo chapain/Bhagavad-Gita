@@ -11,8 +11,8 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 992;      // keep in step with the printed total (2026-12-01: the loop sentence adds five; 2026-12-02: the welcome method line adds two)
-const TOTAL_BROWSER_CHECKS = 414;   // browser_checks.py, http run (405 over file://); error capture + responsive/theme axe; 2026-12-01: the loop sentence adds 15 (4 per language + an error sink); 2026-12-02: the welcome guide adds 5 (opens, labelled, no overflow at 390px, Devanagari in ne and hi)
+const TOTAL_ASSERTIONS = 1020;      // localized recitation review adds ten language-parity assertions
+const TOTAL_BROWSER_CHECKS = 424;   // browser_checks.py: 424 http / 415 file; includes recitation and review checks
 const path = require('path');
 
 const ROOT = __dirname;
@@ -169,8 +169,12 @@ const enKeys = Object.keys(UI.en);
 // and on the stage. stage_loop was reworded to the owner's "go through …
 // repeat until you remember" (was "Keep pressing Next …"). Nepali keeps
 // विषय-विषय गरी / श्लोक-श्लोक गरी and याद न भए सम्म; Hindi keeps दर दर and
-// याद आने तक. A method, not a fourth destination.
-ok(enKeys.length === 241, `UI has 241 keys (got ${enKeys.length})`);
+// याद आने तक. The guide now puts this method in step 2 and Learn by heart
+// in step 4; guide_learn adds one localized key.
+// Recitation adds six localized labels.
+// Recitation review adds five localized messages.
+// The ladder adds two localized strings for the joined original.
+ok(enKeys.length === 255, `UI has 255 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -1230,14 +1234,18 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'the loop caption is quiet prose in Devanagari-safe type (no uppercase, no tracking)');
   ok(/@media print\{[\s\S]{0,400}?\.stage-loop\{ display:none !important; \}/.test(html),
      'the loop caption is not printed — on paper there is no Next to press');
-  // The method line: one static sentence inside the welcome "How to explore"
-  // disclosure, under the <ol> — a method, not a fourth destination, and not
-  // the chapter stage's caption.
+  // The guide's four steps put the shared loop inside thematic study, then
+  // introduce Learn by heart after the word-meanings instruction.
   const guideStart = html.indexOf('<details class="welcome-guide">');
-  const methodAt = html.indexOf('<p class="guide-method">${esc(L(\'stage_loop\'))}</p>');
-  ok(guideStart > -1 && methodAt > guideStart && methodAt < html.indexOf('</details>', guideStart)
-     && !/<button[^>]*guide-method|guide-method"?\s*type=/.test(html),
-     'the method line renders inside the welcome disclosure, not the stage (not a control)');
+  const guideEnd = html.indexOf('</details>', guideStart);
+  const guide = html.slice(guideStart, guideEnd);
+  ok(guideStart > -1 && guideEnd > guideStart
+     && guide.includes('<li>${esc(L(\'guide_chapter\'))}<p class="guide-method">${esc(L(\'stage_loop\'))}</p></li>')
+     && guide.indexOf("L('guide_way')") < guide.indexOf("L('guide_chapter')")
+     && guide.indexOf("L('guide_chapter')") < guide.indexOf("L('guide_verse')")
+     && guide.indexOf("L('guide_verse')") < guide.indexOf("L('guide_learn')")
+     && (guide.match(/<li>/g) || []).length === 4,
+     'the welcome guide puts the loop in step 2 and Learn by heart in step 4');
   ok(html.includes('.guide-method{')
      && !/\.guide-method\{[^}]*text-transform/.test(html) && !/\.guide-method\{[^}]*letter-spacing/.test(html),
      'the method line is quiet prose in Devanagari-safe type (no uppercase, no tracking)');

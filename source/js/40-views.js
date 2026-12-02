@@ -118,14 +118,15 @@ function showWelcome(){
               <span>${esc(L('welcome_enter'))}</span><span class="w-arrow" aria-hidden="true">→</span>
             </button>
             ${typeof srsWelcomeHtml === 'function' ? srsWelcomeHtml() : ''}
+            ${App.learn.reciteWelcome()}
             <details class="welcome-guide">
               <summary>${esc(L('guide_explore'))}</summary>
               <ol>
                 <li>${esc(L('guide_way'))}</li>
-                <li>${esc(L('guide_chapter'))}</li>
+                <li>${esc(L('guide_chapter'))}<p class="guide-method">${esc(L('stage_loop'))}</p></li>
                 <li>${esc(L('guide_verse'))}</li>
+                <li>${esc(L('guide_learn'))}</li>
               </ol>
-              <p class="guide-method">${esc(L('stage_loop'))}</p>
             </details>
           </div>
           <div class="w-foot">${esc(L('welcome_foot'))}</div>
@@ -184,13 +185,13 @@ function showSections(){
     `;
 }
 
-/* The way-pills became a breadcrumb (owner, 2026-08-27): by the time the
+/* @build-omit The way-pills became a breadcrumb (owner, 2026-08-27): by the time the
    reader reaches a chapter there is already the mūla/meaning/study tab row,
    and a second strip of pills was one chooser too many. A trail of names —
    The Three Ways › Way of Karma › Chapter 2 — says where you are without
    offering a parallel universe of buttons. Last item is the current page. */
 function wayCrumbs(items){
-  /* The trail always ends at where the reader actually is: ancestors are
+  /* @build-omit The trail always ends at where the reader actually is: ancestors are
      quiet links, the last item is the current page (aria-current). A view
      reached through a door therefore shows the door's Sanskrit name as its
      final crumb — and the chapter crumb before it stays a LIVE link back to
@@ -211,7 +212,7 @@ function wayName(k){ /* the trail carries the Sanskrit mārga name, as the
 /* The chapter's three views live in one quiet "View mode" chooser under the
    breadcrumb (owner, 2026-08-28) — a book folio control, not a strip of pills.
    Mula is the default because that is what a chapter *is*; the rest are views. */
-/* The three ways of receiving a chapter live on the chapter page itself as
+/* @build-omit The three ways of receiving a chapter live on the chapter page itself as
    an iOS-style segmented control — the same grammar as the language pills
    (owner 2026-08-30: the intermediary choice page "was just making things
    weirder"). One quiet line above says Choose; the raised segment says
@@ -239,7 +240,7 @@ function chTitle(ch){
     : name;
   return `<div class="view-title fade-in" role="heading" aria-level="2">${head}</div>`;
 }
-/* One chapter view — the theme stage (42-theme-stage.js). One theme at a time:
+/* @build-omit One chapter view — the theme stage (42-theme-stage.js). One theme at a time:
    a portrait with the chapter's map above it, Previous/Next below, the
    "All themes" list as the escape hatch. The portrait opens the verse sheet
    at the theme's first verse. showVerses stays as the alias for back-links,
@@ -249,7 +250,7 @@ function showChapter(ci, anchorTi){
   if(!GITA_CH[ci+1]||!GITA_CH[ci+1].themes){ loadChapter(ci+1).then(()=>showChapter(ci,anchorTi)).catch(gitaLoadFail); return; }
   if(!DATA[ci]||!DATA[ci].themes){ showWelcome(); return; }
   const ch = DATA[ci], n = ch.themes.length;
-  /* A stale #theme= link (the study maps were renumbered in 15 chapters) can
+  /* @build-omit A stale #theme= link (the study maps were renumbered in 15 chapters) can
      name a theme this chapter no longer has. Open the chapter where the reader
      last left it — or at its first theme — rather than on one nothing
      matches; the stage then shows a theme that exists. The way is derived from

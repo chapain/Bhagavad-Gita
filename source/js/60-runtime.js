@@ -89,7 +89,7 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 }
 function gitaBoot(){
   App.library.assemble();
-  /* Sync the language chrome first. state.lang already came from savedLang() and
+  /* @build-omit Sync the language chrome first. state.lang already came from savedLang() and
      <html lang> from the pre-paint script, but the three buttons ship with
      English hard-coded on / aria-pressed="true" — a reader restored into नेपाली
      would otherwise see the wrong segment highlighted. syncLang() also calls
