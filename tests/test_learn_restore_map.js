@@ -26,7 +26,7 @@ const current = DATA[13].themes.map(t => t.range);
 const old = ['14.01–14.04','14.05–14.09','14.10–14.13','14.14–14.18',
   '14.19–14.21','14.22–14.25','14.26–14.27'];
 
-let shown = [], themed = [], storyed = [];
+let shown = [], themed = [], storyed = [], recited = [];
 const ctx = vm.createContext({
   DATA,
   state: {chapter: 13, lrAt: {kind: 'theme', ti: 4, k: 2}},
@@ -35,6 +35,7 @@ const ctx = vm.createContext({
   lrTheme: (ci, ti, k) => themed.push([ci, ti, k]),
   lrStory: (ci, step) => storyed.push([ci, step]),
   lrStoryDone() {}, lrReview() {}, lrDrill() {}, lrFreePaint() {},
+  lrRecite: (ci, ti, k, revealed, review) => recited.push([ci, ti, k, revealed, review]),
   thVerses: () => [],
   App: {
     library: {location: () => null, verse: () => null},
@@ -44,7 +45,7 @@ const ctx = vm.createContext({
 });
 vm.runInContext(code, ctx);
 
-const fresh = () => { shown = []; themed = []; storyed = []; };
+const fresh = () => { shown = []; themed = []; storyed = []; recited = []; };
 const snap = (at, map) => {
   const learn = {at};
   if(map !== undefined) learn.map = map;
@@ -72,6 +73,15 @@ fresh();
 ctx.restoreLearnSession(snap({kind: 'theme', ti: 4, k: 2}));
 assert.deepEqual(themed, [], 'unstamped position is not replayed');
 assert.deepEqual(shown, [13], 'unstamped snapshot returns to the path');
+
+/* Recitation resumes its own verse and reveal state only under the same map. */
+fresh();
+ctx.restoreLearnSession(snap({kind: 'recite', ti: 4, k: 1, revealed: true, review: 0}, current));
+assert.deepEqual(recited, [[13, 4, 1, true, 0]], 'same map restores revealed recitation');
+fresh();
+ctx.restoreLearnSession(snap({kind: 'recite', ti: 4, k: 1, revealed: true}, old));
+assert.deepEqual(recited, [], 'stale recitation position is not replayed');
+assert.deepEqual(shown, [13], 'stale recitation map returns to the path');
 
 /* Story position is protected by the same stamp (storyDone writes mastery). */
 fresh();

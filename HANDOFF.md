@@ -17,6 +17,8 @@
 
 ## 1. Where we are (concise)
 
+- **Welcome guide:** four steps, with the thematic-study loop in step 2 and optional Learn by heart in step 4. Shared loop also appears on the theme stage. Learn by heart offers a gradual ladder and self-assessed recitation, with a separate recitation-review schedule. The ladder also offers the joined original in a closed-by-default disclosure. Current checks: 255 UI strings per language, 1020 assertions, 424 browser checks (415 file://). The full HTTP suite passed all 424 checks. Focused Play, ladder keyboard and axe checks passed at 390/1440 px in all languages, light/dark. File-mode suite not run.
+
 - **The loop is named at the front door too (2026-12-02, `arena/3ced0661-bhagavad-gita`, PR #113).** The welcome "How to explore" disclosure taught *where* to go but not *how to study*. One static, labelled method line under the `<ol>` — reusing `stage_loop` so the loop is said once, at the door and on the stage. `stage_loop` reworded from "Keep pressing Next …" to the owner's "Hit Next and go through the themes to understand what the chapter is about, and go through the verses to remember what they say — repeat until you remember." Nepali keeps विषय-विषय गरी / श्लोक-श्लोक गरी and याद न भए सम्म; Hindi keeps दर दर and याद आने तक. No new UI key (241 stay); no "storyline"/कथासूत्र. First browser coverage of the welcome guide (opens, visible at 390px, Devanagari in ne/hi, no overflow). Counts: 241 UI keys, 992 assertions, 414 browser checks (405 file://). Shell 374,590 → **374,908** chars, 92 of the 375,000 cap left — the next feature needs a real trim. Browser suite skipped here (no Chromium in sandbox); CI owns that proof.
 
 - **The loop is named, once, on the stage (2026-12-01, `arena/f0e0be0d-bhagavad-gita`).** The owner's brief: teach the reader to "loop through the themes and loop through the verses within the themes … next and next". The app already behaves that way (Next wraps the themes; the sheet wraps a theme's verses), so this is copy only — one static `<p class="stage-loop">` under Previous/Next, `.79rem` in `--ink-soft`, no control and no hover, hidden in print, outside the portrait so a step does not re-animate it. Owner delegated the wording; shipped his draft for Hindi and English and **corrected the Nepali**: `विषय-दर-विषय` was Hindi's `दर` chain — the house Nepali (`learn_s2_d`) says `विषय-विषय गरी`, and `विषय` also means *topic* (the verse card's श्लोक विषय), so both halves now use the house idiom (`विषय-विषय गरी … श्लोक-श्लोक गरी`). Welcome guide deliberately untouched (see PROJECT.md, reversible for ~25 chars). One UI key (240 → **241** ×3). **Proven in a real browser here** — a Chromium fetched into the sandbox (`GITA_CHROMIUM_EXECUTABLE`): 409 browser checks (4 per language + an error sink, 394 → **409** over http / 385 → **400** over `file://`), 0 failed; document assertions 985 → **990**; 169-theme test now checks the shipped stage strings in en/ne/hi rather than an English stub. Caption measured at 390 px (2 lines ne/hi, 3 en) and 1440 px (1 line), light and dark, uncramped. Shell 374,032 → **374,590** chars, 410 of the 375,000 cap left — the cap did not move.
@@ -112,12 +114,12 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 
 ## 4. Build and test
 
-The current browser suite has 414 browser checks over http and 405 over file://.
+The current browser suite has 424 browser checks over http and 415 over file://.
 
 ```bash
-python3 build.py          # build + all checks (188 Python, 992 doc, 560 health, 9658 study, 20 migration, 15 search, 169-theme stage, backup, offline, 414 browser)
+python3 build.py          # build + all checks (188 Python, 1020 doc, 560 health, 9658 study, 20 migration, 15 search, 169-theme stage, recitation, backup, offline, 424 browser)
 python3 build.py --fast   # build only
-node run_gita_app.js      # 992 assertions
+node run_gita_app.js      # 1020 assertions
 node tests/test_data_backup.js
 ```
 

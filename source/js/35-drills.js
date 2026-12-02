@@ -24,13 +24,23 @@ function srsMaybePass(it){
   App.learn.srsRecord(LQci+1, vn, true);
 }
 function lrRetry(){ LQi++; lrPaint(); }
+// A delayed answer must not pull the reader back after they leave the quiz.
+function lrPaintLater(ms){
+  const queue = LQ, viewName = state.view, at = state.lrAt;
+  setTimeout(()=>{
+    if(LQ !== queue || state.view !== viewName) return;
+    if(viewName === 'play' && !App.play.isActive()) return;
+    if(viewName === 'learn' && state.lrAt !== at) return;
+    lrPaint();
+  }, ms);
+}
 function lrPaint(resumeUi){
   if(LQi >= LQ.length) return typeof LQdone === 'function' ? LQdone() : App.learn.show(LQci);
   const it = LQ[LQi];
   if(!resumeUi) LQpick = [];
   /* A one-item queue (Play) has no progress to show: the bar would sit at 0%
-     forever and the counter would read "1 / 1". Show the run's streak instead,
-     which is the only number that means anything in an endless game
+     forever and the counter would read "1 / 1". Show completed questions instead,
+     the useful count in an endless game
      (owner 2026-09-01). */
   const single = LQ.length === 1 && LQback;
   const pct = Math.round(LQi/LQ.length*100);
@@ -80,7 +90,7 @@ function lrPaint(resumeUi){
   view.innerHTML = `<div class="lrn fade-in">${head}
     <div class="lr-qbox">${body}<div class="lr-fb" id="lrFb"></div></div>
     </div>` + (LQback
-      ? backFoot(LQback.fn, L(LQback.label))
+      ? backFoot(LQback.fn, L('back_to_x').replace('{x}', L(LQback.label)))
       : backFoot(`App.views.chapter(${LQci})`, L('back_chapter_one')));
   if(resumeUi) restoreQuizUi(it, resumeUi);
   scrollViewTop();
@@ -190,11 +200,11 @@ function lrPick(i){
   if(o.ok){
     srsMaybePass(it);
     fb.innerHTML = `<div class="good">${esc(L('learn_yes'))}</div>`;
-    LQi++; setTimeout(lrPaint, 620);
+    LQi++; lrPaintLater(620);
   }else{
     if(it.vn && !LQback && !it._missed){ it._missed = 1; srsMarkMissed(it.vn); }
     LQmiss++; LQ.push(it);
-    /* The tick and cross on the options already say right and wrong, so the
+    /* @build-omit The tick and cross on the options already say right and wrong, so the
        feedback line drops the verdict and keeps only what the reader cannot
        see: the correct verse and its meaning. The button says what pressing it
        DOES — in Play the same question returns, so "select again" is literally
@@ -226,7 +236,7 @@ function lrMpick(side, i){
     LQpick.left = LQpick.right = null;
     if(Object.keys(LQpick.done).length >= it.left.length){
       if(fb) fb.innerHTML = `<div class="good">${esc(L('learn_yes'))}</div>`;
-      LQi++; setTimeout(lrPaint, 700);
+      LQi++; lrPaintLater(700);
     }
   }else{
     if(lb) lb.classList.add('shake');
@@ -259,7 +269,7 @@ function lrChip(el, id){
     if(LQpick.length === it.answer.length){
       srsMaybePass(it);
       fb.innerHTML = `<div class="good">${esc(L('learn_thread_ok'))}</div>`;
-      LQi++; setTimeout(lrPaint, 700);
+      LQi++; lrPaintLater(700);
     }
   }else{
     if(it.vn && !LQback && !it._missed){ it._missed = 1; srsMarkMissed(it.vn); }

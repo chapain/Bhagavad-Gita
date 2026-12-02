@@ -59,7 +59,7 @@ function searchTextMatches(exactText, foldedText, query){
   return (!!query.exact && exactText.includes(query.exact)) ||
          (!!query.folded && foldedText.includes(query.folded));
 }
-/* The second chance a diacritic query gets when the exact pass finds nothing.
+/* @build-omit The second chance a diacritic query gets when the exact pass finds nothing.
    A query that carries any mark is matched exactly so that a/ā, t/ṭ and ś/ṣ
    stay distinguishable for a reader who types them — but one wrong vowel then
    returns an empty screen. arjunā, sankhyā and karmanyā are all spellings a
@@ -122,7 +122,7 @@ function meterText(s){
     : L('meter_padas').replace('{n}', numL(m.n)));
   return bits.join(' · ');
 }
-/* What a verse answers to: its number, both scripts, all three translations and
+/* @build-omit What a verse answers to: its number, both scripts, all three translations and
    paraphrases, the title it is filed under, and every word gloss. The glosses
    and the part title are why "not hating" or "My limbs fail" can find a verse:
    a reader remembers a phrase from the word-by-word row as often as from the
@@ -210,7 +210,7 @@ try{
   else if(mq.addListener) mq.addListener(onSys);
 }catch(e){}
 
-/* JSON.parse succeeding does NOT mean we got the shape we want: a stored
+/* @build-omit JSON.parse succeeding does NOT mean we got the shape we want: a stored
    'null', '5' or '{}' parses fine and then explodes on the first .indexOf /
    .includes — and FAV.includes() runs on every verse modal, so one bad write
    (a sync bug, a shared-device mishap, a hand-edited devtools value) would
@@ -244,7 +244,7 @@ function toggleFav(id){
   if(b){ const on = FAV.includes(id); b.innerHTML = (on ? ICONS.starF : ICONS.star) + esc(L(on ? 'saved_verse' : 'save_verse')); b.classList.toggle('saved', on); b.setAttribute('aria-pressed', String(on)); }
   if(state.view === 'favorites') showFavorites();
 }
-/* Search and Favorites are "detours": they replace the main view but the reader
+/* @build-omit Search and Favorites are "detours": they replace the main view but the reader
    should still be able to get back to whatever they were reading. Before either
    takes over, remember the browsing position so App.views.renderCrumbs() can offer it as a
    real trail. Only recorded when leaving an actual browsing view, so repeatedly
@@ -420,7 +420,7 @@ function announceView(){
   if(msg) el.textContent = msg;
   syncTabs();
 }
-/* Search and Favorites are "detours" off the browsing hierarchy. Rather than a
+/* @build-omit Search and Favorites are "detours" off the browsing hierarchy. Rather than a
    breadcrumb trail, they show a single back button naming the page the reader came
    from — the same control and wording as the app's "← Back to themes" / "← Back to
    chapters" buttons, so Favorites is not a special case. Nothing becomes

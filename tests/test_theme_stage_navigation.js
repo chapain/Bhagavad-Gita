@@ -203,7 +203,7 @@ for (const [ci, ch] of DATA.entries()) {
   ctx.showChapter(ci, 0);
   const loopsAt = h => (h.match(/class="stage-loop"/g) || []).length;
   assert.equal(loopsAt(view.innerHTML), 1, `chapter ${ch.num}: the loop is said once, not once per theme`);
-  assert(view.innerHTML.includes('Hit Next and go through the themes to understand what the chapter is about'),
+  assert(view.innerHTML.includes('In Thematic study, hit Next and go through the themes to understand what the chapter is about'),
     `chapter ${ch.num}: the loop caption is under the controls it describes`);
   ctx.showThemeStage(ci, Math.min(1, n - 1));
   const at = Math.min(1, n - 1);
@@ -212,11 +212,11 @@ for (const [ci, ch] of DATA.entries()) {
   assert.equal(loopsAt(view.innerHTML), 1, `chapter ${ch.num}: a step does not duplicate the loop sentence`);
   ctx.state.lang = 'ne';
   ctx.showChapter(ci, at);
-  assert(view.innerHTML.includes('अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्'),
+  assert(view.innerHTML.includes('विषयगत अध्ययनमा, अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्'),
     `chapter ${ch.num}: the loop speaks Nepali in नेपाली, in the house idiom (विषय-विषय गरी)`);
   ctx.state.lang = 'hi';
   ctx.showChapter(ci, at);
-  assert(view.innerHTML.includes('अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें'),
+  assert(view.innerHTML.includes('विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें'),
     `chapter ${ch.num}: the loop speaks Hindi in हिन्दी`);
   ctx.state.lang = 'en';
   ctx.showChapter(ci, 0);

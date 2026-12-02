@@ -58,7 +58,7 @@ function hlSearchText(text, q){
   }
   return esc(s);
 }
-/* Zero results is the only place a chip earns its space: four real starting
+/* @build-omit Zero results is the only place a chip earns its space: four real starting
    points the book actually contains. Recent queries are deliberately NOT a
    chip source any more — a live search screen that offers the reader's own past
    queries back while they type a new one is noise stacked on noise, and every

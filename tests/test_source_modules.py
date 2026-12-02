@@ -49,6 +49,12 @@ class SourceModuleContractTests(unittest.TestCase):
         self.assertEqual(js.count("__DATALOADER__"), 1)
         self.assertNotIn("\nimport ", js)
         self.assertNotIn("\nexport ", js)
+        # Explicitly marked historical notes may be omitted from the built shell;
+        # no other occurrence of the marker is allowed in executable code.
+        import re
+        self.assertGreater(js.count("/* @build-omit"), 0)
+        self.assertEqual(js.count("@build-omit"), len(re.findall(r"/\* @build-omit\b.*?\*/", js, re.S)))
+        self.assertNotIn("@build-omit", (ROOT / "index.html").read_text(encoding="utf-8"))
 
     def test_css_manifest_covers_feature_sources(self):
         css = self.check_family("css", "APP_CSS_FILES", ".css", 450)

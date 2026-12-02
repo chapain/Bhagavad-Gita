@@ -190,6 +190,8 @@ function restoreLearnSession(snap){
       Number.isInteger(at.seed) ? at.seed : null);
   }else if(at.kind === 'storyDone'){
     lrStoryDone(ci);
+  }else if(at.kind === 'recite' && Number.isInteger(at.ti) && Number.isInteger(at.k)){
+    lrRecite(ci, at.ti, at.k, !!at.revealed, at.review);
   }else if(at.kind === 'theme' && Number.isInteger(at.ti)){
     if(typeof LV === 'object' && LV){
       LV.level = ['full','first','half','blind'].includes(snap.learn.level) ? snap.learn.level : 'full';

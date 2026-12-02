@@ -48,7 +48,7 @@ function plPool(){
   });
   return out;
 }
-/* An option is a WHOLE VERSE, never its opening line: a first pāda is not a
+/* @build-omit An option is a WHOLE VERSE, never its opening line: a first pāda is not a
    verse, and choosing between four fragments is a different (easier, shallower)
    task than choosing between four ślokas — owner 2026-09-01.
    A welcome consequence: full verses are unique book-wide (verified across all
@@ -178,6 +178,7 @@ function relanguagePlay(){
 }
 App.play = Object.freeze({
   show: showPlay,
+  isActive: () => PL.active,
   chooseChapter: plChooseChapter,
   next: plNext,
   snapshot: playSessionSnapshot,
