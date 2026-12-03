@@ -33,8 +33,11 @@ self.addEventListener('install', e => {
 });
 
 self.addEventListener('activate', e => {
+  /* Cache Storage is shared by every app on this origin, so delete only this
+     app's own stale caches: the 'gita-' prefix still reclaims older gita-*
+     caches while the Srimad-Bhagavatam and Gurdjieff apps keep theirs. */
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith('gita-') && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -48,7 +51,8 @@ self.addEventListener('fetch', e => {
   // the browser can never discover a new worker and the cache pins itself
   // forever across deploys (typical "stuck SW" bug).
   if (url.pathname.endsWith('/sw.js') || url.pathname.endsWith('\\sw.js')) {
-    e.respondWith(fetch(req).catch(() => caches.match(req)));
+    // A global cache lookup searches every cache on the origin; read only our own.
+    e.respondWith(fetch(req).catch(() => caches.open(CACHE).then(c => c.match(req))));
     return;
   }
 
@@ -78,8 +82,10 @@ self.addEventListener('fetch', e => {
       { status: 504, headers: { 'Content-Type': 'text/html; charset=utf-8' } }))));
     return;
   }
+  // Cache Storage is origin-wide, so never read the global cache here:
+  // another app's cache could answer first. Read only this app's cache.
   e.respondWith(
-    caches.match(req).then(hit => hit || fetch(req).then(res => {
+    caches.open(CACHE).then(c => c.match(req)).then(hit => hit || fetch(req).then(res => {
       if (res && res.status === 200 && res.type === 'basic') {
         const copy = res.clone();
         caches.open(CACHE).then(c => c.put(req, copy));

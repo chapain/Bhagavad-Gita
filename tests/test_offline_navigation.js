@@ -14,12 +14,24 @@ const cache = {
   add: async key => { const u = new URL(typeof key === 'string' ? key : key.url, base).href;
     entries.set(u, response(u)); },
 };
-const caches = {open: async () => cache, match: key => cache.match(key)};
+const swSource = fs.readFileSync('sw.js', 'utf8');
+const CACHE = /const CACHE = '([^']+)'/.exec(swSource)[1];
+const opened = [];
+const deleted = [];
+/* Cache Storage is origin-wide. Model sibling PWAs' caches and omit the global
+   match() so a regression to caches.match() fails here instead of reading
+   another app's responses. */
+const caches = {
+  open: async name => { opened.push(name); return cache; },
+  keys: async () => [CACHE, 'gita-000000000000', 'bhagavata-study-1a2b3c', 'gurdjieff-all-4d5e6f'],
+  delete: async name => { deleted.push(name); return true; },
+};
 function response(body, code = 200) {
   return {body, status: code, ok: code >= 200 && code < 300, type: 'basic', clone() { return response(body, code); }};
 }
-vm.runInNewContext(fs.readFileSync('sw.js', 'utf8'), {
-  self: {addEventListener: (name, fn) => handlers[name] = fn, skipWaiting: () => {}},
+vm.runInNewContext(swSource, {
+  self: {addEventListener: (name, fn) => handlers[name] = fn, skipWaiting: () => {},
+         clients: {claim: () => {}}},
   caches, URL, location: {href: base + 'sw.js', origin: 'https://example.test'},
   Response: class { constructor(body, opts) { this.body = body; this.status = opts.status; } },
   fetch: async req => { if (!online) throw Error('offline'); return response(req.url, status); },
@@ -67,6 +79,17 @@ async function navigate(path) {
   assert.strictEqual((await navigate('never-visited/')).status, 504);
   assert.strictEqual((await navigate('chapter/7/')).status, 504,
                      'an unvisited chapter must not become a visited one offline');
+
+  /* activate must delete only this app's stale caches. Cache Storage is shared
+     by every app on the origin, so the Srimad-Bhagavatam and Gurdjieff caches
+     must survive. */
+  let activating;
+  handlers.activate({waitUntil: promise => { activating = promise; }});
+  await activating;
+  assert.deepStrictEqual(deleted, ['gita-000000000000'],
+                         'activate deletes only stale gita-* caches, never sibling apps');
+  assert.ok(opened.length > 0 && opened.every(n => n === CACHE),
+            'the worker reads and writes only its own cache');
 
   console.log('offline navigation: visited chapter, root and precached method page cached separately; '
             + 'unvisited, error and unknown pages do not masquerade as the app');

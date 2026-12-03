@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1029;      // Practice rename adds nine label/copy/compatibility assertions
+const TOTAL_ASSERTIONS = 1032;      // Shared-origin PWA cache scoping adds three assertions
 const TOTAL_BROWSER_CHECKS = 425;   // browser_checks.py: 425 http / 416 file; Practice leaves Learn progress unchanged
 const path = require('path');
 
@@ -958,6 +958,7 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   const mf = JSON.parse(fs.readFileSync(path.join(S, 'manifest.webmanifest'), 'utf8'));
   ok(mf.display === 'standalone', 'manifest: standalone display');
   ok(mf.start_url === './' && mf.scope === './', 'manifest: relative start_url/scope');
+  ok(!('id' in mf), 'manifest: no id key (identity is start_url; shared-origin safe)');
   ok(mf.icons.some(i => i.purpose === 'maskable'), 'manifest: has a maskable icon');
   ok(mf.icons.some(i => i.sizes === '512x512'), 'manifest: has a 512px icon');
   ok(mf.icons.every(i => i.src.startsWith('icons/')), 'manifest icons live in icons/ (canonical)');
@@ -971,6 +972,9 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   ok(/req\.mode === 'navigate'/.test(sw), 'sw.js network-first for navigations');
   ok(/url\.origin !== location\.origin/.test(sw), 'sw.js ignores cross-origin requests');
   ok(sw.includes("root + 'index.html'"), "sw.js shell-caches only the app root (a chapter page cannot poison it)");
+  ok(!sw.includes('caches.match('), 'sw.js never reads the global cache (shared origin)');
+  ok(/k\.startsWith\('gita-'\) && k !== CACHE/.test(sw),
+     'sw.js activate deletes only its own stale caches');
   const sm = fs.readFileSync(path.join(S, 'sitemap.xml'), 'utf8');
   ok(/<loc>https?:\/\/[^<]+\/<\/loc>/.test(sm), 'sitemap.xml lists the absolute site URL');
   ok((sm.match(/<loc>/g) || []).length === DATA.length + 2,
