@@ -220,7 +220,7 @@ __APP_CSS__
 </header>
 
 <!-- Phase 3.3 (2026-10-16): on phones the four tool buttons (Home/Random/
-     Play/Fav) move to a bottom tab bar; the desktop toolbar keeps its
+     Practice/Fav) move to a bottom tab bar; the desktop toolbar keeps its
      existing shape. The search field stays in the sticky top bar on all
      widths so it is always reachable. -->
 <div class="toolbar" role="toolbar" aria-label="Tools">
@@ -241,7 +241,7 @@ __APP_CSS__
     </div>
   </div>
   <button class="tool-btn" onclick="App.library.randomVerse()" id="randomBtn">__ICON_SHUFFLE__<span id="randLbl">Random</span></button>
-  <button class="tool-btn" onclick="App.play.show()" id="playBtnTool">__ICON_PLAY__<span id="playLbl">Play</span></button>
+  <button class="tool-btn" onclick="App.play.show()" id="playBtnTool">__ICON_PLAY__<span id="playLbl">Practice</span></button>
   <button class="tool-btn" onclick="App.library.showFavorites()" id="favBtnTool">__ICON_STAR__<span id="favLbl">Favorites</span></button>
 </div>
 
@@ -265,7 +265,7 @@ __APP_CSS__
   </button>
   <button class="tab-btn" data-tab="play" onclick="App.play.show()">
     __ICON_PLAY__
-    <span class="tab-lbl" id="tabPlayLbl">Play</span>
+    <span class="tab-lbl" id="tabPlayLbl">Practice</span>
   </button>
   <button class="tab-btn" data-tab="fav" onclick="App.library.showFavorites()">
     __ICON_STAR__

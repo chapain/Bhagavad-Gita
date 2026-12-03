@@ -92,7 +92,7 @@ function lrFreeTap(i){
     lrFreePaint();
   }else{
     /* wrong pāda: shake the chip, say which one comes next, and let them try
-       again. No score, no penalty — this is the mode for playing. */
+       again. No score, no penalty — this is free practice inside Learn. */
     const btns = document.querySelectorAll('#fpChips .lr-chip2');
     btns.forEach(b=>{ if(b.getAttribute('onclick') === 'lrFreeTap(' + i + ')'){
       b.classList.add('shake'); setTimeout(()=>b.classList.remove('shake'), 380); }});

@@ -300,7 +300,7 @@
     *, *::before, *::after{ animation:none !important; transition:none !important; }
   }
   /* iOS Safari paints a naked <button> in system blue (#007AFF),
-     ignoring the page ink. Inherit so Play chips, Learn quarters and
+     ignoring the page ink. Inherit so Practice chips, Learn quarters and
      every other unstyled control follow the theme. */
   input, button, select, textarea{ font-family:inherit; color:inherit; -webkit-appearance:none; appearance:none; }
   /* iOS zooms any input whose font-size is < 16px on focus */
@@ -310,7 +310,7 @@
      last thing you touched keeps looking selected. Every hover in the app must
      be cancelled here and answered with an :active state instead, or a phone
      shows a phantom selection (owner 2026-09-01).
-     This block covered only the original components; the learn path and Play
+     This block covered only the original components; the learn path and Practice
      were added later and were never listed, which is exactly why their chips
      and cards stayed lit after a tap. */
   @media (hover:none){

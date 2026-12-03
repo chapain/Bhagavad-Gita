@@ -111,8 +111,13 @@ restore 700 share pages or promise `file://` operation.
 - Word meanings are disclosed directly below the whole verse, before the
   literal and paraphrase. Keep the control obvious and keyboard accessible.
 - English shows IAST; Nepali and Hindi intentionally hide it.
-- Language, route, reader state and Learn/Play state survive refresh where
+- Language, route, reader state and Learn/Practice state survive refresh where
   applicable. Do not break session restoration when changing a view.
+- The Practice section is labelled **Practice / अभ्यास / अभ्यास**, not Play.
+  Its internal route, hash, module and API stay `play` / `#play` / `30-play.js`
+  / `App.play` for compatibility; do not rename those identifiers or migrate
+  saved sessions merely to match the reader-facing label. Practice remains
+  quick, unscheduled and unscored, and must not write Learn by heart progress.
 - On phones, Search stays in the sticky top bar; the five destinations use the
   bottom tab bar; the verse sheet is full-screen.
 - Dark mode stays warm: no pure `#000` or `#fff`. Keep bundled Devanagari fonts.

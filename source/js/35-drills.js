@@ -3,9 +3,9 @@
    again, and the run ends only when the queue is genuinely empty. */
 var LQ=[], LQi=0, LQmiss=0, LQdone=null, LQlab='', LQpick=[], LQci=0, LQsrs={};
 /* Where the queue's footer should lead. The learn path is inside a chapter;
-   Play is not — it passed ci=0 and so offered "back to chapter", which sent the
-   reader to chapter 1 from a game that spans the whole Gītā (owner
-   2026-09-01). */
+   Practice is not — it passed ci=0 and so offered "back to chapter", which sent
+   the reader to chapter 1 from an exercise that spans the whole Gītā (owner
+   2026-09-01). A Practice footer returns to Practice, never to Learn. */
 var LQback = null;
 function lrRun(ci, items, label, done, back){
   LQci=ci; LQback=back||null; LQ=items.slice(); LQi=0; LQmiss=0; LQlab=label; LQdone=done; LQsrs={}; lrPaint();
@@ -38,10 +38,9 @@ function lrPaint(resumeUi){
   if(LQi >= LQ.length) return typeof LQdone === 'function' ? LQdone() : App.learn.show(LQci);
   const it = LQ[LQi];
   if(!resumeUi) LQpick = [];
-  /* A one-item queue (Play) has no progress to show: the bar would sit at 0%
-     forever and the counter would read "1 / 1". Show completed questions instead,
-     the useful count in an endless game
-     (owner 2026-09-01). */
+  /* A one-item queue (Practice) has no Learn progress to show: the bar would sit
+     at 0% forever and the counter would read "1 / 1". Show completed questions
+     instead, the useful count in an endless exercise (owner 2026-09-01). */
   const single = LQ.length === 1 && LQback;
   const pct = Math.round(LQi/LQ.length*100);
   const head = single
@@ -207,7 +206,7 @@ function lrPick(i){
     /* @build-omit The tick and cross on the options already say right and wrong, so the
        feedback line drops the verdict and keeps only what the reader cannot
        see: the correct verse and its meaning. The button says what pressing it
-       DOES — in Play the same question returns, so "select again" is literally
+       DOES — in Practice the same question returns, so "select again" is literally
        true; in a multi-question drill the missed item is requeued and comes
        back later, which is the same promise. (owner 2026-09-02) */
     fb.innerHTML = (it.note?`<div class="nt">${it.note}</div>`:'')

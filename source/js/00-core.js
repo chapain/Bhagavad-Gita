@@ -370,10 +370,10 @@ function setLang(l){
      half-answered question's options were built from the old strings.
      Progress is already saved. */
   else if(state.view === 'learn'){ App.learn.relanguage(state.chapter); }
-  /* Play rebuilds the question it is showing, in the new language, rather than
-     quitting the game: the Play feature holds the verse and option order, and only the
-     prompt, the note and the numerals were language-bound. If no question is
-     open, fall back to the menu. */
+  /* Practice rebuilds the question it is showing, in the new language, rather
+     than quitting the exercise: the Practice feature holds the verse and option
+     order, and only the prompt, the note and the numerals were language-bound.
+     If no question is open, fall back to the menu. */
   else if(state.view === 'play'){ App.play.relanguage(); }
   else {
     const ch = state.chapter, th = state.theme;

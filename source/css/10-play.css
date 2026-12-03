@@ -1,4 +1,4 @@
-  /* ---------- Play ---------- */
+  /* ---------- Practice (internal class prefix pl-) ---------- */
   /* The scope row is the same segmented-pill grammar as the chapter chooser:
      soft pill = an option, gold pill = where you are (PROJECT.md, mode-box). */
   .pl-scope{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:4px 0 22px;}

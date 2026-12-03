@@ -56,8 +56,10 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # 2026-12-02: the welcome guide gains its first coverage — the method line
 # opens, is labelled as the method, does not overflow at 390px, and renders
 # in Devanagari in ne and hi → +5. 409 → 414 (http), 400 → 405 (file).
-# Recitation, review, Play and ladder add ten checks to both modes.
-EXPECTED_CHECKS = {"http": 424, "file": 415}
+# Recitation, review, Practice and ladder add ten checks to both modes.
+# 2026-12-03: Play is renamed Practice; one check proves Practice leaves
+# Learn by heart progress unchanged → +1. 424 → 425 (http), 415 → 416 (file).
+EXPECTED_CHECKS = {"http": 425, "file": 416}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -1713,7 +1715,7 @@ def run(pw, url, offline_capable=False):
                  "learn-path design flows complete without JS/network errors")
     c.close()
 
-    group("Learn and Play behavior")
+    group("Learn and Practice behavior")
     lctx = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True,
                          has_touch=True, service_workers="block")
     lp = lctx.new_page()
@@ -1939,12 +1941,12 @@ def run(pw, url, offline_capable=False):
     lp.locator('.tab-btn[data-tab="play"]').click()
     lp.wait_for_selector(".pl-mode")
     ok(lp.evaluate("state.view === 'play' && document.querySelectorAll('.pl-mode').length === 3"),
-       "the mobile Play tab opens the three-mode menu")
+       "the mobile Practice tab opens the three-mode menu")
     lp.locator(".pl-scope .lr-ghost").nth(1).click()
     scope_ready = lp.locator(".pl-sel option").count() == 18
     lp.locator(".pl-sel").select_option("1")
     ok(scope_ready and lp.evaluate("PL.scope === 'ch' && PL.ch === 1"),
-       "Play can scope all modes to a selected chapter")
+       "Practice can scope all modes to a selected chapter")
 
     lp.locator(".pl-mode").nth(0).click()
     lp.wait_for_selector(".lr-opt")
@@ -1973,7 +1975,7 @@ def run(pw, url, offline_capable=False):
       {"ref": mode_one["ref"], "order": mode_one["order"]})
     lp.evaluate("setLang('en')")
     ok(mode_one_ok and relang_one_ok,
-       "Play mode 1 asks for a localized meaning and language changes keep the same verse/options")
+       "Practice mode 1 asks for a localized meaning and language changes keep the same verse/options")
 
     wrong_option = lp.evaluate("LQ[LQi].opts.findIndex(o=>!o.ok)")
     lp.locator(".lr-opt").nth(wrong_option).click()
@@ -1991,7 +1993,7 @@ def run(pw, url, offline_capable=False):
       options:[...document.querySelectorAll('.lr-opt')].map(x=>
         ({id:x.dataset.lrOpt,wrong:x.classList.contains('wrong'),right:x.classList.contains('right')}))})""")
     ok(play_after == play_before,
-       "refresh restores the active Play question, choices and wrong-answer feedback")
+       "refresh restores the active Practice question, choices and wrong-answer feedback")
     # Retry is `LQi++; lrPaint()` — it moves on, and the missed item returns later
     # in the queue. The old assertion compared the answer's index before and after
     # with Math.random pinned to 0 and expected it to differ; that is a property of
@@ -2082,7 +2084,7 @@ def run(pw, url, offline_capable=False):
                 and retry_before["qid"] in retry_after["queued"]
                 and stale_feedback == 0)
     ok(retry_ok and learn_drill_ok,
-       "Play retry advances to a fresh fair question, keeps the missed one queued and clears the feedback; Learn recall emits fair blanks, full verses, theme order and every quarter"
+       "Practice retry advances to a fresh fair question, keeps the missed one queued and clears the feedback; Learn recall emits fair blanks, full verses, theme order and every quarter"
        + ("" if retry_ok and learn_drill_ok else
           f" [retry_ok={retry_ok} wrong_mark={wrong_mark} retry_label={retry_label}"
           f" opts={len(after_retry)} unique={len({o['label'] for o in after_retry})}"
@@ -2116,15 +2118,15 @@ def run(pw, url, offline_capable=False):
                    and mode_two["correct"][0]["label"] == mode_two["expected"]
                    and lp.locator(".lr-ask .lr-qsub.dv").count() == 1)
     ok(mode_two_ok,
-       "Play mode 2 presents four complete Sanskrit verses and marks the immediate successor")
+       "Practice mode 2 presents four complete Sanskrit verses and marks the immediate successor")
 
     back_labels = []
     for lng in ("en", "ne", "hi"):
         lp.evaluate("l => setLang(l)", lng)
         back_labels.append(lp.locator(".back-foot .back-top").inner_text().strip())
     lp.evaluate("setLang('en')")
-    ok(back_labels == ["← Back to Play", "← खेलमा फर्कनुहोस्", "← खेल पर लौटें"],
-       "the Play question exit names its destination in all three languages")
+    ok(back_labels == ["← Back to Practice", "← अभ्यासमा फर्कनुहोस्", "← अभ्यास पर लौटें"],
+       "the Practice question exit names its destination in all three languages")
 
     lp.locator(".back-foot .back-top").click()
     lp.wait_for_selector(".pl-mode")
@@ -2142,11 +2144,11 @@ def run(pw, url, offline_capable=False):
     ok(mode_three["chips"] == 4 and mode_three["ids"] == [0,1,2,3]
        and quarter_script_ok and lp.locator(".lr-opt, .lr-chip2").count() > 0
        and lp.locator(".lr-prog").count() == 0 and lp.locator(".pl-head").count() == 1,
-       "Play mode 3 deals four Sanskrit quarters without a false 1/1 progress bar")
+       "Practice mode 3 deals four Sanskrit quarters without a false 1/1 progress bar")
     lp.locator('.tab-btn[data-tab="play"]').click()
     lp.wait_for_selector(".pl-mode")
     ok(lp.evaluate("state.view === 'play' && document.querySelectorAll('.pl-mode').length === 3"),
-       "the Play navigation tab returns from a running question to its menu")
+       "the Practice navigation tab returns from a running question to its menu")
 
     # Leaving immediately after a correct answer must cancel its delayed repaint.
     lp.locator(".pl-mode").first.click()
@@ -2154,8 +2156,7 @@ def run(pw, url, offline_capable=False):
     lp.evaluate("lrPick(LQ[LQi].opts.findIndex(o=>o.ok)); App.play.show()")
     lp.wait_for_timeout(850)
     ok(lp.locator(".pl-mode").count() == 3 and lp.evaluate("!PL.active"),
-       "a pending correct-answer timer cannot reopen Play after returning to its menu")
-
+       "a pending correct-answer timer cannot reopen Practice after returning to its menu")
     lp.evaluate("showWelcome(); showChapter(0)")
     live_state = lp.evaluate("""() => {
       const e=document.getElementById('srStatus'), s=getComputedStyle(e);
@@ -2166,8 +2167,48 @@ def run(pw, url, offline_capable=False):
        and live_state["hidden"] and "Chapter 1" in live_state["text"],
        "view changes announce the chapter through a polite, visually-hidden status region")
     assert_clean(lp, lp_errors,
-                 "Learn/Play flows complete without JS/network errors")
+                 "Learn/Practice flows complete without JS/network errors")
     lctx.close()
+
+    # Isolated proof: a full Practice pass leaves Learn by heart progress
+    # byte-identical. A fresh context avoids pending Learn timers from the
+    # shared flow above being mistaken for a Practice write.
+    pctx = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True,
+                         has_touch=True, service_workers="block")
+    pp = pctx.new_page()
+    perr = []
+    watch(pp, perr)
+    pp.goto(url, wait_until="load", timeout=90000)
+    pp.wait_for_function("DATA && VERSES.length === 700", timeout=30000)
+    pp.evaluate("""() => { localStorage.setItem('gitaLearn', JSON.stringify({
+        2:{story:1,themes:{0:1},held:{'2.11':1},
+           srs:{'2.11':{box:2,due:'2026-12-10',reps:2,lapses:0}},
+           recite:{'2.11':{box:1,due:'2026-12-04',last:'2026-12-03'}}}}));
+      showWelcome(); }""")
+    pp.wait_for_timeout(200)
+    practice_learn_before = pp.evaluate("localStorage.getItem('gitaLearn')")
+    pp.locator('.tab-btn[data-tab="play"]').click()
+    pp.wait_for_selector(".pl-mode")
+    pp.locator(".pl-scope .lr-ghost").nth(1).click()
+    pp.locator(".pl-sel").select_option("1")
+    for mode in (1, 2, 3):
+        pp.locator(".pl-mode").nth(mode - 1).click()
+        pp.wait_for_selector(".lr-qbox")
+        if mode < 3:
+            pp.evaluate("lrPick(LQ[LQi].opts.findIndex(o=>o.ok)); App.play.show()")
+        else:
+            pp.evaluate("""() => { for (const id of LQ[LQi].answer.slice()) {
+              const el=document.querySelector('.lr-chip2[onclick="lrChip(this,'+id+')"]');
+              lrChip(el,id); } App.play.show(); }""")
+        pp.wait_for_selector(".pl-mode")
+        pp.wait_for_timeout(750)
+    for lng in ("ne", "hi", "en"):
+        pp.evaluate("l => setLang(l)", lng)
+        pp.wait_for_timeout(100)
+    practice_learn_after = pp.evaluate("localStorage.getItem('gitaLearn')")
+    ok(practice_learn_after == practice_learn_before and not perr,
+       "Practice leaves Learn by heart progress unchanged")
+    pctx.close()
 
     group("malformed favorites storage")
     fctx = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True,

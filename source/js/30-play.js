@@ -1,9 +1,12 @@
-/* ---------------- Play ----------------
+/* ---------------- Practice ----------------
    A front door onto the drill engine that needs no path, no progress and no
    commitment: open it from the tool row at any time, pick a scope and a mode,
    and answer as long as you like. Deliberately UNSCORED and unsaved — Learn by
-   heart is the path with gating and progress; Play is the shuffle you drop
-   into. If Play started tracking progress the two would blur (owner 2026-09-01).
+   heart is the path with gating and progress; Practice is the quick exercise
+   you drop into. If Practice started tracking progress the two would blur
+   (owner 2026-09-01; renamed from Play 2026-12-03).
+   The internal route/API stay `play` / `App.play` so saved sessions and
+   bookmarks keep working; only reader-facing wording changes.
    Everything here reuses lrRun/lrPaint/lrPick/lrChip. */
 var PL = {scope:'all', ch:0, mode:0, run:0, q:null, active:false};
 
@@ -39,7 +42,7 @@ function showPlay(){
 function plScope(s){ PL.scope = s; showPlay(); }
 function plChooseChapter(ci){ PL.ch = ci; showPlay(); }
 
-/* The pool Play draws from: the whole book, or one chapter. */
+/* The pool Practice draws from: the whole book, or one chapter. */
 function plPool(){
   const out = [];
   DATA.forEach((c,ci)=>{
@@ -84,12 +87,12 @@ function plStart(mode){
   PL.mode = mode; PL.run = 0; PL.q = null; PL.active = true;
   plNext();
 }
-/* One question at a time, drawn fresh — an endless game, not a finite queue. */
+/* One question at a time, drawn fresh — an endless exercise, not a finite queue. */
 function plNext(keep){
   const pool = plPool();
   if(pool.length < 4){ showPlay(); return; }
   /* `keep` rebuilds the question that is already on screen — used when the
-     reader switches language mid-game. */
+     reader switches language mid-exercise. */
   let s = keep ? (pool.find(v=>v.n === keep.n) || pool[Math.floor(Math.random()*pool.length)])
                : pool[Math.floor(Math.random()*pool.length)];
   let item;
@@ -144,7 +147,7 @@ function plNext(keep){
       answer: qq.map((_,i)=>i)};
   }
   item.qid = 'play:'+PL.mode+':'+s.n;
-  /* A one-item run: when it finishes, deal another. That is the endless game. */
+  /* A one-item run: when it finishes, deal another. That is the endless exercise. */
   App.drills.run(0, [item], L('play_title') + (PL.run ? ' · ' + fmt(L('play_round'),{n:numL(PL.run)}) : ''),
         ()=>{ PL.run++; plNext(); },
         {fn:'App.play.show()', label:'play_title'});
