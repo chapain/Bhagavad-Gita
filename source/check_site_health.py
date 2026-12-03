@@ -3,7 +3,7 @@
 
 This is the static publication audit: generated chapter pages, CSS, metadata,
 offline assets, and other output contracts. App interactions (including
-Learn/Play, favorites storage, routing and accessibility announcements) belong
+Learn/Practice, favorites storage, routing and accessibility announcements) belong
 to browser_checks.py; chapter-data shape and types are enforced by source/schema.py.
 
 Run:  python3 source/check_site_health.py      (from anywhere)
@@ -195,7 +195,7 @@ ok(_os is not None and "var(--saffron-text)" in _os.group(0),
 # ------------------------------------------- hover must not stick on touch
 # A :hover state persists after a tap on a phone, so the last thing touched
 # keeps looking selected. The app already answers this with @media (hover:none)
-# — but that block listed only the ORIGINAL components. The learn path and Play
+# — but that block listed only the ORIGINAL components. The learn path and Practice
 # were added later and never included, which is why their chips and cards
 # stayed lit (owner 2026-09-01). Every learn/play hover must be cancelled there.
 _hn = re.search(r"@media \(hover:none\)\{(.*?)\n  \}", idx_nofont, re.S)
@@ -221,7 +221,7 @@ if _hn:
     _active = set(re.findall(r"(\.(?:lr|pl)-[a-z0-9-]+)(?::active)", _blk))
     ok(len(_active) >= 6, f"touch needs :active feedback, found {len(_active)}")
 
-# Play's chrome must match the app's, like the learn path's does.
+# Practice's chrome must match the app's, like the learn path's does.
 _plm = re.search(r"\.pl-mode\{[^}]*\}", idx_nofont, re.S)
 ok(_plm is not None, ".pl-mode must exist")
 if _plm:
@@ -233,7 +233,7 @@ ok(_pls is not None and "color:var(--teal)" in _pls.group(0)
    ".pl-sel must match .tool-btn geometry and colour")
 
 
-# Learn drills, free practice and all three Play modes are tested through user-visible
+# Learn drills, free practice and all three Practice modes are tested through user-visible
 # browser interactions in browser_checks.py.
 
 

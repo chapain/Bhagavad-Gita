@@ -36,6 +36,8 @@ app and works with no internet connection.
   then tap any quarter to reveal its words and meanings in the language you're reading.
 - **Learn by heart** — use a gradual memory ladder with an optional joined original, or recite a verse from memory,
   then reveal the original Sanskrit and schedule a separate self-assessed recitation review without changing quiz progress.
+- **Practice** — quick, unscheduled exercises in meaning, sequence and rebuilding a śloka, from the whole Gītā or one chapter.
+  Practice is separate from Learn by heart and does not change its saved progress or recitation reviews.
 - **Switch language live** (English / नेपाली / हिन्दी) — titles, translations, word
   meanings and interface all follow, with Devanagari numerals in ne/hi.
 - **Search** the whole book: a verse by number (`2.47` or `२.४७`), Sanskrit, IAST
@@ -96,8 +98,8 @@ source/                 ← edit here
 
 tests/                   mutation and regression checks
 rebuild.sh              delegates to build.py (the same full validations)
-run_gita_app.js         1020 assertions on the built document
-browser_checks.py       424 live-browser checks over http (415 over file://): Learn/Play,
+run_gita_app.js         1029 assertions on the built document
+browser_checks.py       425 live-browser checks over http (416 over file://): Learn/Practice,
                         refresh, storage, i18n, touch, offline, per-context error capture,
                         and mobile + desktop/light-dark axe-core accessibility sweeps
 ```
@@ -107,7 +109,7 @@ in `source/app.html`; ordered feature sources in `source/css/` and `source/js/`
 are concatenated by `source/build_gita.py`, which fills their build-time
 placeholders and inlines the result. The browser therefore makes no extra
 shell-asset requests. Cross-feature calls use frozen interfaces on one `App`
-namespace; mutable Library, Learn, Play and Drills state stays with its owning
+namespace; mutable Library, Learn, Practice and Drills state stays with its owning
 feature. Shared route, reader and session transitions go through the validated
 `App.session.update({...})` gateway, and architecture tests reject direct
 writes outside Core. The shell is about 103 KB gzipped and loads the verses from 18
@@ -123,7 +125,7 @@ The JavaScript source order is also the dependency map:
 | `10-library.js` | chapter loading, verse/theme/chapter index, searchable-text index, favourites and notes |
 | `12-search.js` | the search screen: query parsing, live results and highlighting |
 | `20-learn.js` + `25-learn-session.js` + `27-learn-free.js` | Learn path, practice state, Learn restoration and free practice |
-| `30-play.js` | Play setup and active-game state |
+| `30-play.js` | Practice setup and active-exercise state (legacy `App.play` API) |
 | `35-drills.js` | quiz queue, answers and drill restoration |
 | `40-views.js` | route-level rendering and persistence |
 | `48-reader-view.js` | scripture presentation: pāda block, the card fit, the verse card's two shapes, text size, the ⋯ menu, meaning switches |

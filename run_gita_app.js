@@ -11,8 +11,8 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1020;      // localized recitation review adds ten language-parity assertions
-const TOTAL_BROWSER_CHECKS = 424;   // browser_checks.py: 424 http / 415 file; includes recitation and review checks
+const TOTAL_ASSERTIONS = 1029;      // Practice rename adds nine label/copy/compatibility assertions
+const TOTAL_BROWSER_CHECKS = 425;   // browser_checks.py: 425 http / 416 file; Practice leaves Learn progress unchanged
 const path = require('path');
 
 const ROOT = __dirname;
@@ -186,6 +186,25 @@ ok(uiLatinBad.length === 0, `UI ne/hi values free of Latin residue (${uiLatinBad
 const CHOOSE_KEYS = ['choose_title','opt_full_d','opt_study_d'];
 const copiedNeHi = CHOOSE_KEYS.filter(k => UI.ne[k] === UI.hi[k]);
 ok(copiedNeHi.length === 0, `hi choice strings are genuine Hindi, not copied from \u0928\u0947\u092a\u093e\u0932\u0940 (${copiedNeHi.join(', ') || 'clean'})`);
+
+// ---------- Practice wording and compatibility ----------
+// The section is Practice / अभ्यास, not Play / खेल. Internal identifiers stay
+// `play` so saved routes, sessions and the frozen App.play API keep working.
+const PRACTICE_LABELS = {en: 'Practice', ne: 'अभ्यास', hi: 'अभ्यास'};
+const PRACTICE_UNCHANGED = {en: 'unchanged', ne: 'बदलिँदैन', hi: 'नहीं बदलती'};
+for (const l of LANGS) {
+  ok(UI[l].play === PRACTICE_LABELS[l] && UI[l].play_title === PRACTICE_LABELS[l],
+     `${l} navigation and section title say ${PRACTICE_LABELS[l]}`);
+  ok(UI[l].play_sub.includes(UI[l].opt_learn_s) && UI[l].play_sub.includes(PRACTICE_UNCHANGED[l]),
+     `${l} Practice subtitle names Learn by heart and says its progress stays unchanged`);
+}
+ok(html.includes('id="playLbl">Practice</span>') && html.includes('id="tabPlayLbl">Practice</span>'),
+   'static desktop and mobile navigation labels are Practice before JavaScript runs');
+ok(/L\('back_to_x'\)\.replace\('\{x\}', L\(LQback\.label\)\)/.test(html)
+   && /label:'play_title'/.test(html),
+   'the return button composes Back to {Practice} from the same localized title');
+ok(/view:'play'/.test(html) && /App\.play = Object\.freeze/.test(html) && /#play/.test(html),
+   'Practice keeps the legacy play route, hash and App.play interface for saved sessions');
 
 // ---------- structure ----------
 group('structure');

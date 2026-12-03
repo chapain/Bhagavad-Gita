@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Focused Play checks against a served build, including leaving during feedback.
+"""Focused Practice checks against a served build, including leaving during feedback.
 
 GITA_CHROMIUM_EXECUTABLE=/path/to/chromium python tests/check_play_browser.py http://localhost:8000/
 """
@@ -9,7 +9,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 url = sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8000/'
-back_labels = {'en': '← Back to Play', 'ne': '← खेलमा फर्कनुहोस्', 'hi': '← खेल पर लौटें'}
+back_labels = {'en': '← Back to Practice', 'ne': '← अभ्यासमा फर्कनुहोस्', 'hi': '← अभ्यास पर लौटें'}
 with sync_playwright() as p:
     options = {}
     if os.environ.get('GITA_CHROMIUM_EXECUTABLE'):
@@ -49,5 +49,5 @@ with sync_playwright() as p:
                     assert page.locator('.pl-mode').count() == 3 and page.evaluate('!PL.active'), (width,lang,dark,mode)
                 assert not errors, errors
                 context.close()
-                print(f'PASS Play {width}px {lang} {"dark" if dark else "light"}')
+                print(f'PASS Practice {width}px {lang} {"dark" if dark else "light"}')
     browser.close()

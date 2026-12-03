@@ -27,7 +27,7 @@
 
     /* ---- desktop toolbar hidden on phones; bottom tab bar shown.
            The search field stays in the sticky top bar (it's where
-           readers expect it) but the Home/Random/Play/Fav buttons
+           readers expect it) but the Home/Random/Practice/Fav buttons
            move to the bottom tab bar where thumbs can reach. */
     .toolbar{ display:flex !important; position:sticky; top:0; z-index:29;
               gap:0; padding:6px 12px;
@@ -58,7 +58,7 @@
     .tab-btn .ic{ width:22px; height:22px; stroke:currentColor; fill:currentColor;
                   stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
     /* The search loupe and shuffle icon are drawn with strokes only —
-       their circle/dot/paths must not fill. Keep the Play die outlined so
+       their circle/dot/paths must not fill. Keep the Practice die outlined so
        its four pips remain visible at tab-bar size. */
     .tab-btn[data-tab="search"] .ic circle,
     .tab-btn[data-tab="search"] .ic path,
