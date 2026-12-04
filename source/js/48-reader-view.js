@@ -143,8 +143,8 @@ function applyReaderSize(){
     el.setAttribute('aria-label', L('reader_size'));
     for(const [k,key,txt,dis] of rows){
       const b = el.querySelector('[data-sz="'+k+'"]'); if(!b) continue;
-      const t = L(key); b.disabled = dis; b.setAttribute('aria-label', t); b.title = t;
-      b.firstElementChild.textContent = txt;
+      const t = L(key); b.disabled = dis; b.setAttribute('aria-label', txt + ' — ' + t); b.title = t;
+      b.textContent = txt;
     }
   });
   fitWholeVerse();

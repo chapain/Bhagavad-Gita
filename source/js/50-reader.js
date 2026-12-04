@@ -299,7 +299,7 @@ function fillModal(){
         <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
         <span class="m-vtitle">${esc(T(part.titles))}</span>
       </h2>
-      <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"><span aria-hidden="true"></span></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"><span aria-hidden="true"></span></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"><span aria-hidden="true"></span></button></div>
+      <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
       <button type="button" class="m-more" id="mMoreBtn" aria-label="More" aria-haspopup="true" aria-expanded="false" onclick="toggleVerseMenu()">⋯</button>
     </div>
     <div class="m-menu" id="mVerseMenu" role="menu" hidden>
