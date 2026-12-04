@@ -23,28 +23,20 @@
 <link rel="preload" href="noto-deva-bold.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#1A5648" id="themeColor">
 <script>
-/* Apply the saved theme and language before first paint; storage may throw. */
+/* Apply saved theme, language and text size before first paint. */
 (function(){
-  var saved = null;
-  try{ saved = localStorage.getItem('gitaTheme'); }catch(e){}
-  var sysDark = false;
-  try{ sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; }catch(e){}
-  var dark = (saved === 'dark') || (saved === null && sysDark);
-  if(dark) document.documentElement.setAttribute('data-theme','dark');
-  /* Per-tab choice wins; localStorage is the new-tab default. */
-  var lang = null, snap = null;
-  try{ lang = sessionStorage.getItem('gitaLang'); }catch(e){}
-  if(lang !== 'en' && lang !== 'ne' && lang !== 'hi'){
-    try{
-      snap = history.state && history.state.gitaSession;
-      if(snap && snap.path === location.pathname + location.search
-         && snap.hash === (location.hash || '')) lang = snap.lang;
-    }catch(e){}
-  }
-  if(lang !== 'en' && lang !== 'ne' && lang !== 'hi'){
-    try{ lang = localStorage.getItem('gitaLang'); }catch(e){}
-  }
+  var de=document.documentElement, saved=null, sysDark=false, lang=null, snap=null;
+  try{ saved=localStorage.getItem('gitaTheme'); }catch(e){}
+  try{ sysDark=matchMedia('(prefers-color-scheme:dark)').matches; }catch(e){}
+  if(saved==='dark'||(saved===null&&sysDark)) de.setAttribute('data-theme','dark');
+  var ok=function(v){return v==='en'||v==='ne'||v==='hi';};
+  try{ lang=sessionStorage.getItem('gitaLang'); }catch(e){}
+  if(!ok(lang)){ try{ snap=history.state&&history.state.gitaSession;
+    if(snap&&snap.path===location.pathname+location.search&&snap.hash===(location.hash||'')) lang=snap.lang; }catch(e){} }
+  if(!ok(lang)){ try{ lang=localStorage.getItem('gitaLang'); }catch(e){} }
   if(lang === 'en' || lang === 'ne' || lang === 'hi') document.documentElement.lang = lang;
+  try{ var sz=+localStorage.getItem('gitaReaderSize');
+    if(sz>=80&&sz<=140&&!(sz%10)&&sz!==100) de.style.fontSize=sz+'%'; }catch(e){}
 })();
 </script>
 <meta name="mobile-web-app-capable" content="yes">
@@ -208,6 +200,7 @@ __APP_CSS__
       <div id="appSub" style="font-size:.82rem; color:var(--hdr-sub);">श्रीमद्भगवद्गीता · chapters → themes → verses · each verse in its 4 pādas</div>
       <div class="tag"><span id="tagVerses">18 chapters · 700 verses · study edition</span></div>
     </div>
+    <div class="size-ctl hdr-size" role="group" aria-label="Text size"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)" aria-label="Make text smaller"><span aria-hidden="true">A−</span></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()" aria-label="Reset text size" disabled><span aria-hidden="true">100%</span></button><button type="button" data-sz="1" onclick="stepReaderSize(1)" aria-label="Make text larger"><span aria-hidden="true">A+</span></button></div>
     <button class="lang-btn theme-btn" id="themeBtn" onclick="toggleTheme()" aria-label="Toggle dark mode"><span id="themeIcon">__ICON_MOON__</span></button>
     <div class="langbar" id="langbar">
       <div class="seg" role="group" aria-label="Interface language">

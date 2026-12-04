@@ -12,16 +12,20 @@
             padding-top:calc(6px + env(safe-area-inset-top,0px));
             position:sticky; top:0; z-index:30;
             box-shadow:0 1px 0 var(--line); }
-    .header-inner{ align-items:center; gap:8px; flex-wrap:wrap; }
-    .header-inner .om{ font-size:1.25rem; line-height:1; flex:0 0 auto; }
+    .header-inner{ align-items:center; gap:6px; flex-wrap:wrap; }
+    .header-inner .om{ font-size:20px; line-height:1; flex:0 0 auto; }
     .hdr-copy{ flex:1 1 0; min-width:0; overflow:hidden; }
-    .header-inner h1{ font-size:.98rem; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
+    .header-inner h1{ font-size:15.5px; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
     #appSub{ display:none !important; }
     .header-inner .tag{ display:none !important; }
     .theme-btn{ flex:0 0 auto !important; min-width:34px !important; padding:6px 8px !important; min-height:34px; margin:0 !important; }
+    .size-ctl .sz-val:disabled{ display:none; }
+    .size-ctl .sz-val{ min-width:36px; padding:0 5px; font-size:11.5px; }
+    .hdr-size{ padding:2px; }
+    .hdr-size button{ min-width:30px; min-height:28px; padding:0 6px; font-size:12.5px; }
     .langbar{ flex:1 0 100%; margin-left:0; margin-top:4px; }
     .langbar .seg{ display:flex; width:100%; gap:2px; }
-    .seg .lang-btn{ flex:1 1 0; padding:6px 4px; font-size:.78rem; min-height:30px; }
+    .seg .lang-btn{ flex:1 1 0; padding:6px 4px; font-size:12.5px; min-height:30px; }
     .mode-box{ margin-bottom:14px; }
     .mode-seg .ms-btn{ padding:7px 12px 8px; font-size:.85rem; min-height:36px; }
 
@@ -66,7 +70,7 @@
     .tab-btn[data-tab="play"] .ic rect{ fill:none; }
     .tab-btn[aria-current="page"]{ color:var(--saffron-text); }
     .tab-btn:active{ background:var(--saffron-soft); }
-    .tab-btn .tab-lbl{ font-size:.66rem; letter-spacing:.01em; }
+    .tab-btn .tab-lbl{ font-size:11px; letter-spacing:.01em; }
 
     /* ---- content: bottom room for the tab bar ---- */
     .wrap{ padding:16px 14px calc(72px + env(safe-area-inset-bottom,0px)); padding-left:calc(14px + env(safe-area-inset-left,0px)); padding-right:calc(14px + env(safe-area-inset-right,0px)); }
@@ -131,13 +135,14 @@
        the flex row, not as free-floating FABs. */
     /* Keep the theme/range as secondary context, visibly below the sticky
        verse title row instead of visually touching its divider. */
-    .m-head{ position:sticky; top:0; z-index:5;
+    .m-head{ position:sticky; top:0; z-index:5; gap:6px;
              margin:-14px -14px 14px; padding:calc(8px + env(safe-area-inset-top,0px)) 10px 10px;
              background:var(--cream); border-bottom:1px solid var(--line); }
     .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto;
-                     width:40px; height:40px; font-size:1.1rem;
+                     width:40px; height:40px; font-size:18px;
                      box-shadow:none; border-radius:50%; }
-    .m-more{ width:40px; height:40px; font-size:1.4rem; border-radius:50%; }
+    .m-more{ width:40px; height:40px; font-size:22px; border-radius:50%; }
+    .m-head .size-ctl button{ min-width:32px; min-height:34px; padding:0 7px; font-size:13px; }
     .m-head .m-num-chit{ font-size:.9rem; }
     .m-head .m-vtitle{ display:block; font-size:.82rem; line-height:1.2;
                        overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:100%; }
@@ -147,7 +152,6 @@
     .m-part{ margin:0 0 12px; padding:8px 2px 0; color:var(--ink-soft);
              font-size:.78rem; line-height:1.5; }
     .fav-btn{ margin-left:0; margin-top:8px; display:inline-block; padding:7px 14px; min-height:36px; }
-    .reader-size button{ min-width:40px; min-height:40px; }
     .m-verse{ padding:12px 12px; }
     .words-bar .wb-btn{ min-height:34px; padding:6px 14px; }
     /* pādas stack one per row — two side by side is unreadable on a phone */
@@ -219,7 +223,7 @@
   .m-rec-lbl{ color:var(--ink-soft); font-size:.8rem; font-weight:600; }
   @media print{
     .atm, header, .toolbar, .tabbar, .crumbs, .mode-box, .back-foot,
-    .m-close, .m-more, .m-menu, .share-panel, .m-nav, .m-recent, .wpeek,
+    .m-close, .m-more, .m-menu, .size-ctl, .share-panel, .m-nav, .m-recent, .wpeek,
     .footer-links{ display:none !important; }
     body, .modal{ background:#FFFFFF !important; color:#000000 !important; }
     .modal-bg.open{ position:static !important; background:transparent !important; padding:0 !important; }

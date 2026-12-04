@@ -109,14 +109,30 @@ __FONTS__
   .seg{ display:flex; gap:2px; background:var(--chip); border:1px solid var(--chip-line); border-radius:999px; padding:3px; }
   /* Native-script language labels must not depend on a system UI font. */
   .lang-btn[lang="ne"], .lang-btn[lang="hi"]{ font-family:"Noto Serif Devanagari",Georgia,serif; }
-  .seg .lang-btn{ background:transparent; border:none; color:var(--hdr-sub); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:.85rem; font-weight:600; transition:background-color .15s, color .15s; }
+  .seg .lang-btn{ background:transparent; border:none; color:var(--hdr-sub); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background-color .15s, color .15s; }
   .seg .lang-btn:hover{ background:var(--chip-hover); color:#FFF8EC; }
   .seg .lang-btn.on{ background:var(--paper); color:var(--ink); font-weight:700; box-shadow:0 1px 3px rgba(0,0,0,.28); }
-  .lang-btn{ background:var(--chip); color:var(--hdr-sub); border:1px solid var(--chip-line); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:.85rem; font-weight:600; transition:background-color .15s, color .15s;}
+  .lang-btn{ background:var(--chip); color:var(--hdr-sub); border:1px solid var(--chip-line); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background-color .15s, color .15s;}
   .lang-btn:hover{ background:var(--chip-hover); color:#FFF8EC;}
   /* the theme toggle lives in the language bar; it must not stretch like the
      language buttons do on mobile, so it opts out of flex:1 and stays square */
-  .theme-btn{ flex:0 0 auto !important; min-width:40px; padding:6px 12px; font-size:1.05rem; line-height:1; color:var(--hdr-saffron-text); border-color:var(--chip-line);}
+  .theme-btn{ flex:0 0 auto !important; min-width:40px; padding:6px 12px; font-size:17px; line-height:1; color:var(--hdr-saffron-text); border-color:var(--chip-line);}
+  /* Compact text-size pill (A−/A+ in English, क−/क+ in Nepali & Hindi), shared
+     by the main header and the verse sheet header. Fixed px font keeps the
+     buttons steady under the pointer/thumb while html font-size scales. */
+  .size-ctl,.size-ctl button{display:inline-flex;align-items:center;border-radius:999px}
+  .size-ctl{flex:0 0 auto;gap:1px;padding:2px;border:1px solid var(--line);background:var(--paper)}
+  .size-ctl button{justify-content:center;border:0;background:none;color:var(--teal);cursor:pointer;font-size:13px;font-weight:700;line-height:1;min-width:34px;min-height:32px;padding:0 8px;transition:.15s;white-space:nowrap}
+  .size-ctl button:hover:not(:disabled){background:var(--saffron-soft);color:var(--saffron-text)}
+  .size-ctl button:disabled{opacity:.42;cursor:default}
+  .size-ctl .sz-val{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--saffron-text);background:var(--saffron-soft);min-width:42px;padding:0 7px}
+  .size-ctl .sz-val:disabled{background:none;color:var(--ink-soft);opacity:.82}
+  :is(html[lang="ne"],html[lang="hi"]) .size-ctl button{font-family:"Noto Serif Devanagari",Georgia,serif;font-size:14px}
+  :is(html[lang="ne"],html[lang="hi"]) .size-ctl .sz-val{font-size:12.5px}
+  .hdr-size{background:var(--chip);border-color:var(--chip-line);padding:3px}
+  .hdr-size button{color:var(--hdr-sub);min-height:30px}
+  .hdr-size button:hover:not(:disabled),.hdr-size .sz-val{background:var(--chip-hover);color:#FFF8EC}
+  .hdr-size .sz-val:disabled{background:none;color:var(--hdr-sub);opacity:.78}
   /* Owner 2026-09-01: the theme toggle must hover exactly like the language
      buttons. It used to get a faint --chip-hover wash and keep its saffron
      text colour, so the icon sat saffron-on-saffron and the button felt dead

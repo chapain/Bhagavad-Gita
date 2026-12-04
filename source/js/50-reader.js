@@ -299,6 +299,7 @@ function fillModal(){
         <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
         <span class="m-vtitle">${esc(T(part.titles))}</span>
       </h2>
+      <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"><span aria-hidden="true"></span></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"><span aria-hidden="true"></span></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"><span aria-hidden="true"></span></button></div>
       <button type="button" class="m-more" id="mMoreBtn" aria-label="More" aria-haspopup="true" aria-expanded="false" onclick="toggleVerseMenu()">⋯</button>
     </div>
     <div class="m-menu" id="mVerseMenu" role="menu" hidden>
@@ -306,13 +307,6 @@ function fillModal(){
       <button type="button" role="menuitem" class="${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
       <div class="m-menu-sep" role="separator"></div>
       <div class="m-meter">${esc(meterText(s))}</div>
-      <div class="reader-size" role="group" aria-label="${esc(L('reader_size'))}">
-        <span class="reader-size-label">${esc(L('reader_size'))}</span>
-        <button type="button" id="readerSizeDown" onclick="stepReaderSize(-1)" aria-label="${esc(L('reader_size_decrease'))}" title="${esc(L('reader_size_decrease'))}">A−</button>
-        <span class="reader-size-value" id="readerSizeValue" aria-live="polite" aria-atomic="true">${numL(state.readerSize)}%</span>
-        <button type="button" id="readerSizeUp" onclick="stepReaderSize(1)" aria-label="${esc(L('reader_size_increase'))}" title="${esc(L('reader_size_increase'))}">A+</button>
-        <button type="button" onclick="resetReaderSize()" aria-label="${esc(L('reader_size_reset'))}" title="${esc(L('reader_size_reset'))}">↺</button>
-      </div>
       <button type="button" role="menuitem" class="wb-btn" id="wbMasterBtn" onclick="toggleAllMeanings(this)" disabled aria-pressed="false">${ICONS.eyeOff}<span>${L('hide_meanings')}</span></button>
     </div>
     <div class="share-panel" id="sharePanel">
@@ -560,5 +554,6 @@ App.reader = Object.freeze({
   navigate: navSutra,
   shareText: verseShareText,
   padaBlock: padaBlockDeva,
+  syncSize: applyReaderSize,
   toggleVerseExpansion: toggleVerseExpansion
 });
