@@ -121,25 +121,36 @@ function setReaderSize(size){
   App.session.update({readerSize:size});
   try{ localStorage.setItem('gitaReaderSize', String(size)); }catch(e){}
   applyReaderSize();
+  const sr = $('#srStatus');
+  if(sr) sr.textContent = L('reader_size') + ': ' + numL(size) + '%';
 }
-function stepReaderSize(delta){
+function stepReaderSize(d){
   const i = READER_SIZES.indexOf(state.readerSize);
-  setReaderSize(READER_SIZES[Math.max(0, Math.min(READER_SIZES.length-1, i+delta))]);
+  setReaderSize(READER_SIZES[Math.max(0, Math.min(READER_SIZES.length-1, i+d))]);
 }
-function resetReaderSize(){ setReaderSize(100); }
+function resetReaderSize(){
+  const ae = document.activeElement, g = ae && ae.closest && ae.closest('.size-ctl');
+  setReaderSize(100);
+  if(g && ae.disabled){ const u = g.querySelector('[data-sz="1"]'); if(u) u.focus({preventScroll:true}); }
+}
 function applyReaderSize(){
-  const reader = document.querySelector('#modal .reader-copy');
-  if(reader) reader.style.setProperty('--reader-scale', String(state.readerSize / 100));
-  const value = document.getElementById('readerSizeValue');
-  if(value) value.textContent = numL(state.readerSize) + '%';
-  const down = document.getElementById('readerSizeDown');
-  const up = document.getElementById('readerSizeUp');
-  if(down) down.disabled = state.readerSize <= READER_SIZES[0];
-  if(up) up.disabled = state.readerSize >= READER_SIZES[READER_SIZES.length-1];
+  const sz = state.readerSize, g = {en:'A',ne:'क',hi:'क'}[state.lang] || 'A';
+  document.documentElement.style.fontSize = sz === 100 ? '' : sz + '%';
+  const rows = [[-1,'reader_size_decrease',g+'−',sz<=READER_SIZES[0]],
+    [0,'reader_size_reset',numL(sz)+'%',sz===100],
+    [1,'reader_size_increase',g+'+',sz>=READER_SIZES[READER_SIZES.length-1]]];
+  document.querySelectorAll('.size-ctl').forEach(el=>{
+    el.setAttribute('aria-label', L('reader_size'));
+    for(const [k,key,txt,dis] of rows){
+      const b = el.querySelector('[data-sz="'+k+'"]'); if(!b) continue;
+      const t = L(key); b.disabled = dis; b.setAttribute('aria-label', t); b.title = t;
+      b.firstElementChild.textContent = txt;
+    }
+  });
   fitWholeVerse();
 }
-/* Phase 3.2 — verse-sheet overflow menu (⋯). Share / Save / Text size /
-   Hide-meanings live here so they don't crowd the top of the sheet. */
+/* @build-omit Phase 3.2 — verse-sheet overflow menu (⋯). Share / Save / meter /
+   Hide-meanings live here; text size sits inline in .m-head and the main header. */
 function toggleVerseMenu(){
   const menu = $('#mVerseMenu'), btn = $('#mMoreBtn');
   if(!menu || !btn) return;

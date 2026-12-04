@@ -296,7 +296,8 @@ function applyStatic(){ $('#appTitle').textContent = L('app_title'); $('#appSub'
   const tr = $('#tabRandLbl'); if(tr) tr.textContent = L('random');
   const tp = $('#tabPlayLbl'); if(tp) tp.textContent = L('play');
   const tf = $('#tabFavLbl'); if(tf) tf.textContent = L('favorites');
-  App.library.syncSearchControl(); }
+  App.library.syncSearchControl();
+  if(App.reader && App.reader.syncSize) App.reader.syncSize(); }
 /* Phase 3.3 — keep the bottom tab bar in sync with state.view. Reading
    (read/themes/verses/learn) all map to Home because the tab bar is for
    top-level destinations, not in-chapter sub-views. */
