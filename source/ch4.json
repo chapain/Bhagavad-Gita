@@ -369,8 +369,8 @@
           "sutras": [
             {
               "n": "4.03",
-              "anvaya": "सः एव अयं पुरातनः योगः अद्य मया ते प्रोक्तः, मे भक्तः सखा च असि इति; एतत् हि उत्तमं रहस्यम्।",
-              "anvaya_iast": "saḥ eva ayaṃ purātanaḥ yogaḥ adya mayā te proktaḥ, me bhaktaḥ sakhā ca asi iti; etat hi uttamaṃ rahasyam.",
+              "anvaya": "सः एव अयं पुरातनः योगः अद्य मया ते प्रोक्तः, भक्तः मे सखा च असि इति; एतत् हि उत्तमं रहस्यम्।",
+              "anvaya_iast": "saḥ eva ayaṃ purātanaḥ yogaḥ adya mayā te proktaḥ, bhaktaḥ me sakhā ca asi iti; etat hi uttamaṃ rahasyam.",
               "d": "स एवायं मया तेऽद्य योगः प्रोक्तः पुरातनः । भक्तोऽसि मे सखा चेति रहस्यं ह्येतदुत्तमम्",
               "t": "sa evāyaṃ mayā te’dya yogaḥ proktaḥ purātanaḥ । bhakto’si me sakhā ceti rahasyaṃ hyetaduttamam",
               "flow": [
@@ -761,8 +761,8 @@
           "sutras": [
             {
               "n": "4.05",
-              "anvaya": "श्रीभगवानुवाच — अर्जुन! मे तव च बहूनि जन्मानि व्यतीतानि; परन्तप! अहं तानि सर्वाणि वेद, त्वं न वेत्थ।",
-              "anvaya_iast": "śrībhagavānuvāca — arjuna! me tava ca bahūni janmāni vyatītāni; parantapa! ahaṃ tāni sarvāṇi veda, tvaṃ na vettha.",
+              "anvaya": "श्रीभगवानुवाच — अर्जुन! बहूनि मे तव च जन्मानि व्यतीतानि; परन्तप! अहं तानि सर्वाणि वेद, त्वं न वेत्थ।",
+              "anvaya_iast": "śrībhagavānuvāca — arjuna! bahūni me tava ca janmāni vyatītāni; parantapa! ahaṃ tāni sarvāṇi veda, tvaṃ na vettha.",
               "d": "श्रीभगवानुवाच । बहूनि मे व्यतीतानि जन्मानि तव चार्जुन । तान्यहं वेद सर्वाणि न त्वं वेत्थ परन्तप",
               "t": "śrībhagavānuvāca । bahūni me vyatītāni janmāni tava cārjuna । tānyahaṃ veda sarvāṇi na tvaṃ vettha parantapa",
               "flow": [
@@ -1974,8 +1974,8 @@
           "sutras": [
             {
               "n": "4.12",
-              "anvaya": "कर्मणां सिद्धिं काङ्क्षन्तः इह देवताः यजन्ते; हि मानुषे लोके कर्मजा सिद्धिः क्षिप्रं भवति।",
-              "anvaya_iast": "karmaṇāṃ siddhiṃ kāṅkṣantaḥ iha devatāḥ yajante; hi mānuṣe loke karmajā siddhiḥ kṣipraṃ bhavati.",
+              "anvaya": "कर्मणां सिद्धिं काङ्क्षन्तः इह देवताः यजन्ते; मानुषे लोके हि कर्मजा सिद्धिः क्षिप्रं भवति।",
+              "anvaya_iast": "karmaṇāṃ siddhiṃ kāṅkṣantaḥ iha devatāḥ yajante; mānuṣe loke hi karmajā siddhiḥ kṣipraṃ bhavati.",
               "d": "काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः । क्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा",
               "t": "kāṅkṣantaḥ karmaṇāṃ siddhiṃ yajanta iha devatāḥ । kṣipraṃ hi mānuṣe loke siddhirbhavati karmajā",
               "flow": [
@@ -2303,8 +2303,8 @@
           "sutras": [
             {
               "n": "4.14",
-              "anvaya": "कर्माणि मां न लिम्पन्ति, मे कर्मफले स्पृहा न; यः माम् इति अभिजानाति सः कर्मभिः न बध्यते।",
-              "anvaya_iast": "karmāṇi māṃ na limpanti, me karmaphale spṛhā na; yaḥ mām iti abhijānāti saḥ karmabhiḥ na badhyate.",
+              "anvaya": "कर्माणि मां न लिम्पन्ति, कर्मफले मे स्पृहा न; यः माम् इति अभिजानाति सः कर्मभिः न बध्यते।",
+              "anvaya_iast": "karmāṇi māṃ na limpanti, karmaphale me spṛhā na; yaḥ mām iti abhijānāti saḥ karmabhiḥ na badhyate.",
               "d": "न मां कर्माणि लिम्पन्ति न मे कर्मफले स्पृहा । इति मां योऽभिजानाति कर्मभिर्न स बध्यते",
               "t": "na māṃ karmāṇi limpanti na me karmaphale spṛhā । iti māṃ yo’bhijānāti karmabhirna sa badhyate",
               "flow": [
@@ -2852,8 +2852,8 @@
           "sutras": [
             {
               "n": "4.17",
-              "anvaya": "हि कर्मणः अपि बोद्धव्यं, विकर्मणः च बोद्धव्यं, अकर्मणः च बोद्धव्यम्; कर्मणः गतिः गहना।",
-              "anvaya_iast": "hi karmaṇaḥ api boddhavyaṃ, vikarmaṇaḥ ca boddhavyaṃ, akarmaṇaḥ ca boddhavyam; karmaṇaḥ gatiḥ gahanā.",
+              "anvaya": "कर्मणः हि अपि बोद्धव्यं, विकर्मणः च बोद्धव्यम्, अकर्मणः च बोद्धव्यम्; कर्मणः गतिः गहना।",
+              "anvaya_iast": "karmaṇaḥ hi api boddhavyaṃ, vikarmaṇaḥ ca boddhavyam, akarmaṇaḥ ca boddhavyam; karmaṇaḥ gatiḥ gahanā.",
               "d": "कर्मणो ह्यपि बोद्धव्यं बोद्धव्यं च विकर्मणः । अकर्मणश्च बोद्धव्यं गहना कर्मणो गतिः",
               "t": "karmaṇo hyapi boddhavyaṃ boddhavyaṃ ca vikarmaṇaḥ । akarmaṇaśca boddhavyaṃ gahanā karmaṇo gatiḥ",
               "flow": [
@@ -6252,8 +6252,8 @@
           "sutras": [
             {
               "n": "4.38",
-              "anvaya": "हि इह ज्ञानेन सदृशं पवित्रं न विद्यते; तत् स्वयं योगसंसिद्धः कालेन आत्मनि विन्दति।",
-              "anvaya_iast": "hi iha jñānena sadṛśaṃ pavitraṃ na vidyate; tat svayaṃ yogasaṃsiddhaḥ kālena ātmani vindati.",
+              "anvaya": "इह हि ज्ञानेन सदृशं पवित्रं न विद्यते; तत् स्वयं योगसंसिद्धः कालेन आत्मनि विन्दति।",
+              "anvaya_iast": "iha hi jñānena sadṛśaṃ pavitraṃ na vidyate; tat svayaṃ yogasaṃsiddhaḥ kālena ātmani vindati.",
               "d": "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते । तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति",
               "t": "na hi jñānena sadṛśaṃ pavitramiha vidyate । tatsvayaṃ yogasaṃsiddhaḥ kālenātmani vindati",
               "flow": [

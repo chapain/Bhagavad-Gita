@@ -41,8 +41,8 @@
           "sutras": [
             {
               "n": "3.01",
-              "anvaya": "अर्जुन उवाच — जनार्दन! चेत् ते कर्मणः बुद्धिः ज्यायसी मता, तत् केशव! मां घोरे कर्मणि किं नियोजयसि?",
-              "anvaya_iast": "arjuna uvāca — janārdana! cet te karmaṇaḥ buddhiḥ jyāyasī matā, tat keśava! māṃ ghore karmaṇi kiṃ niyojayasi?",
+              "anvaya": "अर्जुन उवाच — जनार्दन! कर्मणः बुद्धिः ते ज्यायसी मता चेत्, तत् केशव! मां घोरे कर्मणि किं नियोजयसि?",
+              "anvaya_iast": "arjuna uvāca — janārdana! karmaṇaḥ buddhiḥ te jyāyasī matā cet, tat keśava! māṃ ghore karmaṇi kiṃ niyojayasi?",
               "d": "अर्जुन उवाच । ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन । तत्किं कर्मणि घोरे मां नियोजयसि केशव",
               "t": "arjuna uvāca । jyāyasī cetkarmaṇaste matā buddhirjanārdana । tatkiṃ karmaṇi ghore māṃ niyojayasi keśava",
               "flow": [
@@ -733,8 +733,8 @@
           "sutras": [
             {
               "n": "3.05",
-              "anvaya": "हि कश्चित् क्षणम् अपि अकर्मकृत् जातु न तिष्ठति; हि सर्वः अवशः प्रकृतिजैः गुणैः कर्म कार्यते।",
-              "anvaya_iast": "hi kaścit kṣaṇam api akarmakṛt jātu na tiṣṭhati; hi sarvaḥ avaśaḥ prakṛtijaiḥ guṇaiḥ karma kāryate.",
+              "anvaya": "कश्चित् हि क्षणम् अपि अकर्मकृत् जातु न तिष्ठति; सर्वः हि अवशः प्रकृतिजैः गुणैः कर्म कार्यते।",
+              "anvaya_iast": "kaścit hi kṣaṇam api akarmakṛt jātu na tiṣṭhati; sarvaḥ hi avaśaḥ prakṛtijaiḥ guṇaiḥ karma kāryate.",
               "d": "न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् । कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः",
               "t": "na hi kaścitkṣaṇamapi jātu tiṣṭhatyakarmakṛt । kāryate hyavaśaḥ karma sarvaḥ prakṛtijairguṇaiḥ",
               "flow": [
@@ -1932,8 +1932,8 @@
           "sutras": [
             {
               "n": "3.12",
-              "anvaya": "हि यज्ञभाविताः देवाः वः इष्टान् भोगान् दास्यन्ते; तैः दत्तान् एभ्यः अप्रदाय यः भुङ्क्ते सः स्तेनः एव।",
-              "anvaya_iast": "hi yajñabhāvitāḥ devāḥ vaḥ iṣṭān bhogān dāsyante; taiḥ dattān ebhyaḥ apradāya yaḥ bhuṅkte saḥ stenaḥ eva.",
+              "anvaya": "यज्ञभाविताः हि देवाः वः इष्टान् भोगान् दास्यन्ते; तैः दत्तान् एभ्यः अप्रदाय यः भुङ्क्ते सः स्तेनः एव।",
+              "anvaya_iast": "yajñabhāvitāḥ hi devāḥ vaḥ iṣṭān bhogān dāsyante; taiḥ dattān ebhyaḥ apradāya yaḥ bhuṅkte saḥ stenaḥ eva.",
               "d": "इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः । तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः",
               "t": "iṣṭānbhogānhi vo devā dāsyante yajñabhāvitāḥ । tairdattānapradāyaibhyo yo bhuṅkte stena eva saḥ",
               "flow": [
@@ -3187,8 +3187,8 @@
           "sutras": [
             {
               "n": "3.19",
-              "anvaya": "तस्मात् सततम् असक्तः कार्यं कर्म समाचर; हि असक्तः कर्म आचरन् पुरुषः परम् आप्नोति।",
-              "anvaya_iast": "tasmāt satatam asaktaḥ kāryaṃ karma samācara; hi asaktaḥ karma ācaran puruṣaḥ param āpnoti.",
+              "anvaya": "तस्मात् सततम् असक्तः कार्यं कर्म समाचर; असक्तः हि कर्म आचरन् पूरुषः परम् आप्नोति।",
+              "anvaya_iast": "tasmāt satatam asaktaḥ kāryaṃ karma samācara; asaktaḥ hi karma ācaran pūruṣaḥ param āpnoti.",
               "d": "तस्मादसक्तः सततं कार्यं कर्म समाचर । असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः",
               "t": "tasmādasaktaḥ satataṃ kāryaṃ karma samācara । asakto hyācarankarma paramāpnoti pūruṣaḥ",
               "flow": [
@@ -3694,8 +3694,8 @@
           "sutras": [
             {
               "n": "3.22",
-              "anvaya": "पार्थ! मे त्रिषु लोकेषु किञ्चन कर्तव्यं न अस्ति, अनवाप्तम् अवाप्तव्यं च न; एव च कर्मणि वर्ते।",
-              "anvaya_iast": "pārtha! me triṣu lokeṣu kiñcana kartavyaṃ na asti, anavāptam avāptavyaṃ ca na; eva ca karmaṇi varte.",
+              "anvaya": "पार्थ! त्रिषु लोकेषु मे किञ्चन कर्तव्यं न अस्ति, अनवाप्तम् अवाप्तव्यं न; कर्मणि वर्ते एव च।",
+              "anvaya_iast": "pārtha! triṣu lokeṣu me kiñcana kartavyaṃ na asti, anavāptam avāptavyaṃ na; karmaṇi varte eva ca.",
               "d": "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन । नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि",
               "t": "na me pārthāsti kartavyaṃ triṣu lokeṣu kiñcana । nānavāptamavāptavyaṃ varta eva ca karmaṇi",
               "flow": [
@@ -5658,8 +5658,8 @@
           "sutras": [
             {
               "n": "3.34",
-              "anvaya": "इन्द्रियस्य इन्द्रियस्य अर्थे रागद्वेषौ व्यवस्थितौ; तयोः वशं न आगच्छेत्, हि तौ अस्य परिपन्थिनौ।",
-              "anvaya_iast": "indriyasya indriyasya arthe rāgadveṣau vyavasthitau; tayoḥ vaśaṃ na āgacchet, hi tau asya paripanthinau.",
+              "anvaya": "इन्द्रियस्य इन्द्रियस्य अर्थे रागद्वेषौ व्यवस्थितौ; तयोः वशं न आगच्छेत्, तौ हि अस्य परिपन्थिनौ।",
+              "anvaya_iast": "indriyasya indriyasya arthe rāgadveṣau vyavasthitau; tayoḥ vaśaṃ na āgacchet, tau hi asya paripanthinau.",
               "d": "इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ । तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ",
               "t": "indriyasyendriyasyārthe rāgadveṣau vyavasthitau । tayorna vaśamāgacchettau hyasya paripanthinau",
               "flow": [
@@ -6186,8 +6186,8 @@
           "sutras": [
             {
               "n": "3.37",
-              "anvaya": "श्रीभगवानुवाच — एषः रजोगुणसमुद्भवः महाशनः महापाप्मा कामः एषः क्रोधः; एनम् इह वैरिणं विद्धि।",
-              "anvaya_iast": "śrībhagavānuvāca — eṣaḥ rajoguṇasamudbhavaḥ mahāśanaḥ mahāpāpmā kāmaḥ eṣaḥ krodhaḥ; enam iha vairiṇaṃ viddhi.",
+              "anvaya": "श्रीभगवानुवाच — एषः रजोगुणसमुद्भवः महाशनः महापाप्मा कामः एषः क्रोधः; इह एनं वैरिणं विद्धि।",
+              "anvaya_iast": "śrībhagavānuvāca — eṣaḥ rajoguṇasamudbhavaḥ mahāśanaḥ mahāpāpmā kāmaḥ eṣaḥ krodhaḥ; iha enaṃ vairiṇaṃ viddhi.",
               "d": "श्रीभगवानुवाच । काम एष क्रोध एष रजोगुणसमुद्भवः । महाशनो महापाप्मा विद्ध्येनमिह वैरिणम्",
               "t": "śrībhagavānuvāca । kāma eṣa krodha eṣa rajoguṇasamudbhavaḥ । mahāśano mahāpāpmā viddhyenamiha vairiṇam",
               "flow": [
@@ -6871,8 +6871,8 @@
           "sutras": [
             {
               "n": "3.41",
-              "anvaya": "तस्मात् भरतर्षभ! त्वम् आदौ इन्द्रियाणि नियम्य ज्ञानविज्ञाननाशनं पाप्मानं हि एनं प्रजहि।",
-              "anvaya_iast": "tasmāt bharatarṣabha! tvam ādau indriyāṇi niyamya jñānavijñānanāśanaṃ pāpmānaṃ hi enaṃ prajahi.",
+              "anvaya": "तस्मात् भरतर्षभ! त्वम् आदौ इन्द्रियाणि नियम्य एनं ज्ञानविज्ञाननाशनं पाप्मानं प्रजहि हि।",
+              "anvaya_iast": "tasmāt bharatarṣabha! tvam ādau indriyāṇi niyamya enaṃ jñānavijñānanāśanaṃ pāpmānaṃ prajahi hi.",
               "d": "तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ । पाप्मानं प्रजहिह्येनं ज्ञानविज्ञाननाशनम्",
               "t": "tasmāttvamindriyāṇyādau niyamya bharatarṣabha । pāpmānaṃ prajahihyenaṃ jñānavijñānanāśanam",
               "flow": [
