@@ -353,7 +353,7 @@ ok(ch5Verse.titles.en === 'Equanimity conquers the world of birth and death'
    'chapter 5 approved path/equanimity pearls stay trilingual and reachable');
 const ch6Meditation = reviewedTheme(6,'6.10'), ch6Resolve = reviewedPart(6,'6.23');
 const ch6FormerLife = reviewedPart(6,'6.43'), ch6Renunciation = reviewedPart(6,'6.01');
-ok(ch6Meditation.titles.en === 'Meditation: solitude, posture and focus'
+ok(ch6Meditation.titles.en === 'Meditation: solitude, posture, focus and peace'
    && ch6Renunciation.titles.en === 'He who acts without fruit-seeking: renouncer and yogi'
    && ch6Resolve.titles.en === 'Yoga: separation from suffering; practise with resolve'
    && ch6Resolve.descs.ne.includes('निराश नभई') && ch6Resolve.descs.hi.includes('निराश हुए बिना')
