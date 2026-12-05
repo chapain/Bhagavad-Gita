@@ -14,16 +14,16 @@
   },
   "themes": [
     {
-      "range": "3.01–3.05",
+      "range": "3.01–3.02",
       "titles": {
-        "en": "Why action cannot be avoided",
-        "ne": "कर्मबाट किन पन्छिन सकिँदैन",
-        "hi": "कर्म से बचना क्यों संभव नहीं"
+        "en": "Arjuna asks: if wisdom is higher, why act?",
+        "ne": "अर्जुन सोध्छन्: ज्ञान श्रेष्ठ भए कर्म किन गर्ने?",
+        "hi": "अर्जुन पूछते हैं: ज्ञान श्रेष्ठ है तो कर्म क्यों करूँ?"
       },
       "descs": {
-        "en": "Arjuna asks why he must act if knowledge is higher. Kṛṣṇa explains the two disciplines and why no one can remain actionless.",
-        "ne": "ज्ञान श्रेष्ठ भए कर्म किन गर्ने भन्ने अर्जुनको प्रश्नमा कृष्णले दुई निष्ठा बताउनुहुन्छ; प्रकृतिका गुणले कसैलाई निष्क्रिय रहन दिँदैनन्।",
-        "hi": "ज्ञान श्रेष्ठ हो तो कर्म क्यों करें? कृष्ण दो निष्ठाएँ बताते हैं; प्रकृति के गुण किसी को निष्क्रिय नहीं रहने देते।"
+        "en": "Puzzled by what seems mixed advice, Arjuna asks why Kṛṣṇa urges him into dreadful war if wisdom excels action, and asks for one decisive path to the good.",
+        "ne": "ज्ञान कर्मभन्दा श्रेष्ठ भए यस्तो घोर युद्धमा किन लगाउनुहुन्छ भनी अर्जुन प्रश्न गर्छन्, र कल्याणको एउटै निश्चित मार्ग बताउन आग्रह गर्छन्।",
+        "hi": "यदि ज्ञान कर्म से श्रेष्ठ है तो मुझे इस घोर कर्म में क्यों लगाते हैं—अर्जुन संशय जताकर कल्याण का एक निश्चित मार्ग बताने का आग्रह करते हैं।"
       },
       "parts": [
         {
@@ -381,7 +381,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "3.03–3.05",
+      "titles": {
+        "en": "Two paths, yet nature lets no one stay idle",
+        "ne": "दुई मार्ग छन्, तर प्रकृतिले निष्क्रिय रहन दिँदैन",
+        "hi": "दो मार्ग हैं, पर प्रकृति निष्क्रिय नहीं रहने देती"
+      },
+      "descs": {
+        "en": "Kṛṣṇa declares the twofold path—knowledge for the contemplative and action for yogis. Mere abstention brings no freedom; nature’s guṇas compel every being to act.",
+        "ne": "कृष्णले ज्ञानयोग र कर्मयोग गरी दुई निष्ठा बताउनुहुन्छ। केवल कर्म त्यागेर सिद्धि मिल्दैन; प्रकृतिका गुणले कसैलाई एक क्षण पनि निष्क्रिय रहन दिँदैनन्।",
+        "hi": "कृष्ण ज्ञानयोग और कर्मयोग—दो निष्ठाएँ बताते हैं। केवल कर्म छोड़ने से सिद्धि नहीं मिलती; प्रकृति के गुण किसी को एक क्षण भी निष्क्रिय नहीं रहने देते।"
+      },
+      "parts": [
         {
           "range": "3.03–3.03",
           "titles": {
@@ -886,14 +901,14 @@
     {
       "range": "3.06–3.09",
       "titles": {
-        "en": "Act without hypocrisy or attachment",
-        "ne": "दम्भ र आसक्तिविना कर्म गर",
-        "hi": "दंभ और आसक्ति के बिना कर्म करो"
+        "en": "Act without hypocrisy, as sacrifice",
+        "ne": "दम्भविना, यज्ञका लागि कर्म गर",
+        "hi": "दंभ छोड़कर यज्ञ के लिए कर्म करो"
       },
       "descs": {
-        "en": "Outward restraint with inward craving is hypocrisy. Master the senses, perform your duty, and act for sacrifice rather than attachment.",
-        "ne": "बाहिर संयम देखाएर मनमा विषय चाहनु दम्भ हो। इन्द्रिय सम्हालेर आफ्नो कर्तव्य गर; आसक्तिले होइन, यज्ञका लागि कर्म गर।",
-        "hi": "बाहर संयम और भीतर विषयों की चाह दंभ है। इंद्रियों को सँभालकर कर्तव्य करो; आसक्ति नहीं, यज्ञ के लिए कर्म करो।"
+        "en": "Outward restraint with inward craving is hypocrisy. Control the senses with the mind, perform your allotted duty, and act free of attachment as sacrifice—all other action binds.",
+        "ne": "बाहिर संयम देखाएर मनमा विषय चाहनु दम्भ हो। मनले इन्द्रिय सम्हालेर कर्तव्य गर; यज्ञबाहेकका कर्मले बाँध्छन्, त्यसैले अनासक्त भई यज्ञका लागि कर्म गर।",
+        "hi": "बाहर संयम और भीतर विषयों की चाह दंभ है। मन से इंद्रियों को सँभालकर कर्तव्य करो; यज्ञ से भिन्न कर्म बंधन हैं, इसलिए अनासक्त होकर यज्ञ के लिए कर्म करो।"
       },
       "parts": [
         {
@@ -1571,14 +1586,14 @@
     {
       "range": "3.10–3.13",
       "titles": {
-        "en": "Sacrifice nourishes both gods and people",
-        "ne": "यज्ञले देवता र मानिसलाई पोषण गर्छ",
-        "hi": "यज्ञ देवताओं और मनुष्यों का पोषण करता है"
+        "en": "Sacrifice nourishes gods and people alike",
+        "ne": "यज्ञले देवता र मानिसको परस्पर पोषण गर्छ",
+        "hi": "यज्ञ देवताओं और मनुष्यों का परस्पर पोषण करता है"
       },
       "descs": {
-        "en": "Prajāpati establishes reciprocal nourishment through sacrifice. Enjoying the gods’ gifts without giving back is theft; the good eat what remains of sacrifice.",
-        "ne": "प्रजापतिले यज्ञद्वारा देवता र मानिसको पारस्परिक पोषणको विधान दिन्छन्। देवताले दिएको कुरा फिर्ता नदिई भोग्नु चोरी हो; यज्ञको बाँकी खानेहरू सज्जन हुन्।",
-        "hi": "प्रजापति यज्ञ से परस्पर पोषण का विधान देते हैं। देवताओं के दिए उपहार बिना लौटाए भोगना चोरी है; यज्ञ के शेष को खाने वाले सज्जन हैं।"
+        "en": "Prajāpati created beings with sacrifice so gods and mortals nourish one another. Enjoying gifts without giving back is theft; sacrificial remnants free from sin, while cooking for oneself alone eats sin.",
+        "ne": "प्रजापतिले यज्ञसहित सृष्टि रचेर देवता र मानिसको परस्पर पोषणको विधान दिनुभयो। फिर्ता नदिई भोग्नु चोरी हो; यज्ञशेष खानेहरू पापमुक्त हुन्छन्, तर आफ्ना लागि मात्र पकाउनेहरूले पाप खान्छन्।",
+        "hi": "प्रजापति ने यज्ञ के साथ सृष्टि रचकर देवताओं और मनुष्यों के परस्पर पोषण का विधान दिया। बिना लौटाए भोगना चोरी है; यज्ञशेष खाने वाले पापमुक्त होते हैं, पर केवल अपने लिए पकाने वाले पाप खाते हैं।"
       },
       "parts": [
         {
@@ -2270,14 +2285,14 @@
     {
       "range": "3.14–3.16",
       "titles": {
-        "en": "The wheel that sustains life",
-        "ne": "जीवन धान्ने यज्ञचक्र",
-        "hi": "जीवन को धारण करने वाला यज्ञचक्र"
+        "en": "The wheel of sacrifice sustains all life",
+        "ne": "यज्ञचक्रले जीवन धान्छ—नमान्ने व्यर्थ बाँच्छ",
+        "hi": "यज्ञचक्र जीवन चलाता है—न मानने वाला व्यर्थ जीता है"
       },
       "descs": {
-        "en": "Beings depend on food, rain, sacrifice and action, grounded in Brahman. To ignore this sustaining wheel and live for the senses is to live in vain.",
-        "ne": "प्राणी, अन्न, वर्षा, यज्ञ र कर्म ब्रह्ममा आधारित चक्रमा जोडिएका छन्। यो चक्र छोडेर विषयमा रमाउनु व्यर्थ जीवन हो।",
-        "hi": "प्राणी, अन्न, वर्षा, यज्ञ और कर्म ब्रह्म में आधारित चक्र से जुड़े हैं। इसे छोड़कर केवल विषयों में जीना व्यर्थ है।"
+        "en": "Beings arise from food, food from rain, rain from sacrifice, and sacrifice from action grounded in Brahman. Whoever ignores this turning wheel to indulge the senses lives in vain.",
+        "ne": "प्राणी अन्नबाट, अन्न वर्षाबाट, वर्षा यज्ञबाट र यज्ञ ब्रह्ममा आधारित कर्मबाट चल्छ। यो चक्र छोडेर इन्द्रियभोगमा रमाउनेको जीवन व्यर्थ हुन्छ।",
+        "hi": "प्राणी अन्न से, अन्न वर्षा से, वर्षा यज्ञ से और यज्ञ ब्रह्म में स्थित कर्म से चलता है। इस चक्र को छोड़कर इंद्रिय-भोग में जीने वाले का जीवन व्यर्थ है।"
       },
       "parts": [
         {
@@ -2770,14 +2785,14 @@
     {
       "range": "3.17–3.21",
       "titles": {
-        "en": "The free person still acts for the world",
+        "en": "The free still act to guide the world",
         "ne": "मुक्त व्यक्ति पनि लोकहितका लागि कर्म गर्छ",
         "hi": "मुक्त व्यक्ति भी लोकहित के लिए कर्म करता है"
       },
       "descs": {
-        "en": "The Self-contented have nothing to gain, yet unattached action serves the world. Janaka and other leaders show how an example guides everyone.",
-        "ne": "आत्मामा तृप्त व्यक्तिलाई केही पाउनु छैन; तैपनि अनासक्त कर्मले लोकहित हुन्छ। जनकको उदाहरण र श्रेष्ठको आचरणले अरूलाई दिशा दिन्छ।",
-        "hi": "आत्मा में तृप्त व्यक्ति को कुछ पाना नहीं, फिर भी अनासक्त कर्म लोकहित करता है। जनक और श्रेष्ठ जनों का आचरण सबको दिशा देता है।"
+        "en": "One content in the Self has nothing left to gain, yet unattached action reaches the Supreme. Like Janaka, act for the world’s welfare—others follow the standard set by the best.",
+        "ne": "आत्मामै तृप्त व्यक्तिलाई केही पाउनु वा गुमाउनु छैन; तैपनि अनासक्त कर्मले परम पद मिल्छ। जनकझैँ लोकहितका लागि कर्म गर—श्रेष्ठले जे गर्छन्, अरूले त्यही अनुसरण गर्छन्।",
+        "hi": "आत्मा में तृप्त व्यक्ति को कुछ पाना या खोना नहीं, फिर भी अनासक्त कर्म परम पद देता है। जनक की तरह लोकहित के लिए कर्म करो—श्रेष्ठ जो करते हैं, जगत उसी का अनुसरण करता है।"
       },
       "parts": [
         {
@@ -3162,7 +3177,7 @@
           "titles": {
             "en": "Therefore act, unattached",
             "ne": "त्यसैले अनासक्त कर्म गर",
-            "hi": "इसलिए अनासक्त कर्म कर"
+            "hi": "इसलिए अनासक्त कर्म करो"
           },
           "descs": {
             "en": "So Arjuna should keep doing his duty unattached, for that is how one reaches the Supreme.",
@@ -3319,7 +3334,7 @@
           "titles": {
             "en": "Janaka attained perfection; act for world welfare",
             "ne": "जनकले कर्मबाट सिद्धि पाए; लोकसंग्रहका लागि कर्म गर",
-            "hi": "जनक ने कर्म से सिद्धि पाई; लोकसंग्रह के लिए कर्म कर"
+            "hi": "जनक ने कर्म से सिद्धि पाई; लोकसंग्रह के लिए कर्म करो"
           },
           "descs": {
             "en": "Janaka and others reached perfection through action, and the world’s welfare too calls for action.",
@@ -3654,14 +3669,14 @@
     {
       "range": "3.22–3.26",
       "titles": {
-        "en": "Lead by acting, not by unsettling others",
-        "ne": "कर्मको उदाहरण देऊ, अरूलाई विचलित नपार",
-        "hi": "कर्म का उदाहरण दो, दूसरों को विचलित मत करो"
+        "en": "Even I act; do not unsettle others",
+        "ne": "म पनि कर्म गर्छु; अरूलाई विचलित नपार",
+        "hi": "मैं भी कर्म करता हूँ; दूसरों को विचलित मत करो"
       },
       "descs": {
-        "en": "Kṛṣṇa acts although he needs nothing, lest the world fall apart. The wise likewise support others through example without disturbing their understanding.",
-        "ne": "कृष्णलाई केही पाउनु छैन, तर लोक नष्ट नहोस् भनेर कर्म गर्नुहुन्छ। ज्ञानीले पनि उदाहरणद्वारा लोकलाई धान्नुपर्छ, अरूको बुद्धि विचलित पार्नु हुँदैन।",
-        "hi": "कृष्ण को कुछ पाना नहीं, फिर भी लोक की रक्षा के लिए कर्म करते हैं। ज्ञानी भी उदाहरण दें, कर्मरत लोगों की बुद्धि विचलित न करें।"
+        "en": "Kṛṣṇa has nothing unattained in the three worlds, yet keeps acting lest the worlds fall into chaos. Likewise, the wise act unattached for the world’s good without unsettling attached minds.",
+        "ne": "कृष्णलाई तीनै लोकमा केही पाउनु बाँकी छैन, तर लोक नष्ट नहोस् भनेर कर्म गरिरहनुहुन्छ। ज्ञानीले पनि आसक्तिरहित कर्म गरेर लोक धान्नुपर्छ, अरूको बुद्धि विचलित पार्नु हुँदैन।",
+        "hi": "कृष्ण को तीनों लोकों में कुछ पाना शेष नहीं, फिर भी लोक नष्ट न हों इसलिए कर्म करते हैं। ज्ञानी भी अनासक्त कर्म से लोक को धारण करें और कर्मरत लोगों की बुद्धि विचलित न करें।"
       },
       "parts": [
         {
@@ -4489,14 +4504,14 @@
     {
       "range": "3.27–3.30",
       "titles": {
-        "en": "The guṇas act; surrender the work to me",
-        "ne": "गुणले कर्म गर्छन्; कर्म ममा अर्पण गर",
-        "hi": "गुण कर्म करते हैं; कर्म मुझे अर्पित करो"
+        "en": "The guṇas act, not ego; offer all work to me",
+        "ne": "गुणले कर्म गर्छन्, अहङ्कारले होइन; कर्म ममा अर्प",
+        "hi": "गुण कर्म करते हैं, अहंकार नहीं; सब कर्म मुझे सौंपो"
       },
       "descs": {
-        "en": "Ego claims to be the doer; the knower sees the guṇas at work. Do not unsettle partial knowers; surrender action to Kṛṣṇa and fight without fever.",
-        "ne": "अहङ्कारले आफूलाई कर्ता ठान्छ; ज्ञानीले गुणको क्रिया देख्छ। गुणमा मोहित अज्ञानीलाई विचलित नगर; कर्म कृष्णमा अर्पण गरेर सन्तापविना युद्ध गर।",
-        "hi": "अहंकार स्वयं को कर्ता मानता है; ज्ञानी गुणों की क्रिया देखता है। गुणों से मोहित अज्ञानियों को विचलित न करो; कर्म कृष्ण को अर्पित कर संतापरहित युद्ध करो।"
+        "en": "Deluded ego claims “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every act to Kṛṣṇa and fight without fever.",
+        "ne": "मोहित अहङ्कारले “म कर्ता हुँ” ठान्छ, तर ज्ञानीले गुणहरू नै गुणमा चलिरहेको देख्छ। अल्पज्ञलाई विचलित नपार; सबै कर्म कृष्णमा अर्पण गरी सन्तापविना युद्ध गर।",
+        "hi": "मोहित अहंकार स्वयं को कर्ता मानता है, जबकि ज्ञानी गुणों की गुणों में क्रिया देखकर अनासक्त रहता है। अल्पज्ञों को विचलित मत करो; सब कर्म कृष्ण को अर्पित कर संतापरहित युद्ध करो।"
       },
       "parts": [
         {
@@ -4975,7 +4990,7 @@
           "titles": {
             "en": "Renouncing all actions in me, fight",
             "ne": "सबै कर्म ममा अर्पेर लड",
-            "hi": "सब कर्म मुझमें अर्पित कर लड़"
+            "hi": "सब कर्म मुझमें अर्पित कर लड़ो"
           },
           "descs": {
             "en": "Kṛṣṇa’s instruction: offer all actions to him with the mind on the Self, free of desire and ‘mine’, and fight without fever.",
@@ -5123,16 +5138,16 @@
       ]
     },
     {
-      "range": "3.31–3.35",
+      "range": "3.31–3.32",
       "titles": {
-        "en": "Follow the teaching and your own dharma",
-        "ne": "शिक्षा र आफ्नो धर्ममा अडिग रह",
-        "hi": "शिक्षा और अपने धर्म पर अडिग रहो"
+        "en": "Faith in this teaching frees; fault-finding ruins",
+        "ne": "श्रद्धाले मुक्ति; दोष देख्दा विनाश",
+        "hi": "श्रद्धा से मुक्ति; दोष देखने से विनाश"
       },
       "descs": {
-        "en": "Faithful practice frees; fault-finding loses the way. Nature shapes action, but attraction and aversion must not rule you: follow your own dharma.",
-        "ne": "श्रद्धासहित शिक्षा पालना गर्दा बन्धन छुट्छ; दोषदृष्टिले बाटो हराउँछ। प्रकृतिअनुसार कर्म हुन्छ, तर राग-द्वेषको वशमा नपरी आफ्नो धर्म गर।",
-        "hi": "श्रद्धा से शिक्षा का पालन बंधन काटता है; दोषदृष्टि भटका देती है। प्रकृति कर्म को आकार देती है, पर राग-द्वेष के वश में न आकर अपना धर्म करो।"
+        "en": "Those who steadily follow this teaching with faith, without finding fault, are released even from karma’s bond. Fault-finders who reject it are deluded in all knowledge and lost.",
+        "ne": "दोष नखोजी श्रद्धासहित यो शिक्षा निरन्तर पालना गर्नेहरू कर्मबन्धनबाट मुक्त हुन्छन्। दोष देखेर यसको पालना नगर्नेहरू अज्ञानमा मोहित भई नष्ट हुन्छन्।",
+        "hi": "दोष निकाले बिना श्रद्धा से इस शिक्षा का सदा पालन करने वाले कर्मबंधन से मुक्त होते हैं। दोष देखकर इसे न मानने वाले सब ज्ञान में मोहित होकर नष्ट हो जाते हैं।"
       },
       "parts": [
         {
@@ -5462,7 +5477,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "3.33–3.35",
+      "titles": {
+        "en": "Follow your own nature and dharma",
+        "ne": "आफ्नै प्रकृति र स्वधर्ममा चल",
+        "hi": "अपनी प्रकृति और स्वधर्म पर चलो"
+      },
+      "descs": {
+        "en": "Every being acts according to its own nature; forcible suppression fails. Do not yield to attraction and aversion lurking at the senses—better one’s own flawed dharma than another’s well performed.",
+        "ne": "ज्ञानीसमेत आ-आफ्नो प्रकृतिअनुसार कर्म गर्छन्; बलजफ्ती दमनले केही हुँदैन। इन्द्रियमा रहेका राग-द्वेषको वशमा नपर—अरूको राम्रो धर्मभन्दा आफ्नै अपूर्ण स्वधर्म श्रेष्ठ छ।",
+        "hi": "ज्ञानी भी अपनी प्रकृति के अनुसार कर्म करते हैं; बलपूर्वक दमन व्यर्थ है। इंद्रियों में बसे राग-द्वेष के वश में मत आओ—दूसरे के उत्तम धर्म से अपना गुणरहित स्वधर्म श्रेष्ठ है।"
+      },
+      "parts": [
         {
           "range": "3.33–3.33",
           "titles": {
@@ -5618,7 +5648,7 @@
           "titles": {
             "en": "Attraction and aversion obstruct: do not yield",
             "ne": "राग-द्वेष बाधक हुन्; तिनको वशमा नपर",
-            "hi": "राग-द्वेष बाधक हैं; उनके वश में न हो"
+            "hi": "राग-द्वेष बाधक हैं; उनके वश में मत होओ"
           },
           "descs": {
             "en": "Attraction and aversion lie in wait at every sense-object; one must not come under their power.",
@@ -5953,22 +5983,22 @@
     {
       "range": "3.36–3.39",
       "titles": {
-        "en": "Desire and anger conceal wisdom",
-        "ne": "काम र क्रोधले ज्ञान ढाक्छन्",
-        "hi": "काम और क्रोध ज्ञान को ढकते हैं"
+        "en": "What drives sin? Desire and anger veil wisdom",
+        "ne": "पाप केले गराउँछ? काम र क्रोधले ज्ञान ढाक्छन्",
+        "hi": "पाप कौन कराता है? काम और क्रोध ज्ञान ढकते हैं"
       },
       "descs": {
-        "en": "Arjuna asks what drives wrongdoing. Kṛṣṇa names desire and anger, born of rajas: the all-devouring enemy that veils wisdom like smoke, dust or a membrane.",
-        "ne": "पापतिर के कुराले धकेल्छ भन्ने अर्जुनको प्रश्नमा कृष्णले रजोगुणजन्य काम र क्रोधलाई सर्वभक्षी शत्रु भन्नुहुन्छ। अतृप्त कामले धुवाँ, धुलो वा आवरणझैँ ज्ञान ढाक्छ।",
-        "hi": "पाप की ओर क्या धकेलता है? कृष्ण रजोगुण से उत्पन्न काम और क्रोध को सर्वभक्षी शत्रु बताते हैं। अतृप्त काम धुएँ, धूल या आवरण की तरह ज्ञान ढकता है।"
+        "en": "Arjuna asks what forces a person into evil even against their will. Kṛṣṇa names desire and anger, born of rajas: the all-devouring enemy that covers wisdom like smoke over fire, dust on a mirror, or a membrane around an embryo.",
+        "ne": "नचाहेर पनि मानिसलाई पापतिर कसले धकेल्छ भनी अर्जुन सोध्छन्। कृष्ण रजोगुणजन्य काम र क्रोधलाई सर्वभक्षी शत्रु बताउनुहुन्छ—अतृप्त कामले धुवाँ, धुलो र गर्भावरणझैँ ज्ञान ढाक्छ।",
+        "hi": "न चाहते हुए भी मनुष्य को पाप की ओर कौन धकेलता है—अर्जुन पूछते हैं। कृष्ण रजोगुण से उत्पन्न काम और क्रोध को सर्वभक्षी शत्रु बताते हैं—अतृप्त काम धुएँ, धूल और गर्भावरण की तरह ज्ञान ढक देता है।"
       },
       "parts": [
         {
           "range": "3.36–3.36",
           "titles": {
-            "en": "Arjuna asks what drives a man to sin",
+            "en": "Arjuna asks: what drives a person to sin?",
             "ne": "अर्जुन सोध्छन्: पाप केले गराउँछ?",
-            "hi": "अर्जुन पूछता है: पाप कौन कराता है?"
+            "hi": "अर्जुन पूछते हैं: पाप कौन कराता है?"
           },
           "descs": {
             "en": "Arjuna asks what drives a person to sin, as if by force and against his will.",
@@ -6666,14 +6696,14 @@
     {
       "range": "3.40–3.43",
       "titles": {
-        "en": "Master the senses and overcome desire",
-        "ne": "इन्द्रिय सम्हालेर काममाथि विजय पाऊ",
-        "hi": "इंद्रियों को सँभालकर काम पर विजय पाओ"
+        "en": "Master the senses, know the Self, slay desire",
+        "ne": "इन्द्रिय सम्हाल, आत्मा जान र कामशत्रु मार",
+        "hi": "इंद्रियाँ सँभालो, आत्मा जानो और कामशत्रु मारो"
       },
       "descs": {
-        "en": "Desire occupies senses, mind and intellect. Restrain the senses first; knowing the Self beyond intellect, steady yourself and overcome this enemy.",
-        "ne": "काम इन्द्रिय, मन र बुद्धिमा बसेर ज्ञान ढाक्छ। पहिले इन्द्रिय सम्हाल; बुद्धिभन्दा परको आत्मालाई जानेर आफूलाई स्थिर राख र यो शत्रु जित।",
-        "hi": "काम इंद्रियों, मन और बुद्धि में बैठकर ज्ञान ढकता है। पहले इंद्रियाँ सँभालो; बुद्धि से परे आत्मा को जानकर स्थिर हो और इस शत्रु को जीतो।"
+        "en": "Desire sits in the senses, mind, and intellect to delude the soul. Master the senses first; then, knowing the Self beyond intellect, steady yourself and slay this hard-to-conquer enemy.",
+        "ne": "काम इन्द्रिय, मन र बुद्धिमा बसेर जीवलाई मोहित पार्छ। पहिले इन्द्रिय वशमा राख; बुद्धिभन्दा परको आत्मालाई चिनेर आफूलाई स्थिर गर र यो दुर्जय कामशत्रुलाई मार।",
+        "hi": "काम इंद्रियों, मन और बुद्धि में बैठकर जीव को मोहित करता है। पहले इंद्रियों को वश में करो; बुद्धि से परे आत्मा को जानकर स्वयं को स्थिर करो और इस दुर्जय कामशत्रु को मारो।"
       },
       "parts": [
         {
@@ -6831,7 +6861,7 @@
           "titles": {
             "en": "Rein in the senses first",
             "ne": "पहिले इन्द्रिय वशमा गर",
-            "hi": "पहले इन्द्रियों को वश कर"
+            "hi": "पहले इन्द्रियों को वश करो"
           },
           "descs": {
             "en": "So Arjuna is told first to control the senses and cast off this destroyer of knowledge.",
@@ -7159,7 +7189,7 @@
           "titles": {
             "en": "Slay the hard-to-conquer enemy, desire",
             "ne": "जित्न कठिन कामनारूपी शत्रुलाई मार",
-            "hi": "दुर्जेय कामरूपी शत्रु को मार"
+            "hi": "दुर्जेय कामरूपी शत्रु को मारो"
           },
           "descs": {
             "en": "Knowing what lies beyond the intellect, steady the self by the Self and slay the hard-to-grasp enemy, desire.",

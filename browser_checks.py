@@ -1075,27 +1075,27 @@ def run(pw, url, offline_capable=False):
     ok(fonts["ok"] and "Noto Serif Devanagari" in fonts["list"],
        f"the bundled Devanagari font loads ({fonts['list']})")
 
-    # The theme stage: chapter 2's 19 themes one at a time, reached by Next,
+    # The theme stage: chapter 2's 23 themes one at a time, reached by Next,
     # the circle closing after the last. The first verse row opens its verse.
     pg.evaluate("showChapter(1, 0)")
     pg.wait_for_timeout(600)
     n_themes = pg.locator(".stage-rail .stage-tick").count()
-    ok(n_themes == 19, f"chapter 2 maps its 19 themes on the rail ({n_themes})")
+    ok(n_themes == 23, f"chapter 2 maps its 23 themes on the rail ({n_themes})")
     visited = pg.evaluate("""async () => {
         const seen = [];
-        for (let i = 0; i < 19; i++) {
+        for (let i = 0; i < 23; i++) {
             seen.push(document.querySelector('.stage-title').textContent);
             App.views.themeStep(1);
             await new Promise(r => setTimeout(r, 60));
         }
         return seen;
     }""")
-    ok(len(set(visited)) == 19 and pg.evaluate("state.theme") == 0,
-       f"nineteen Next steps visit all 19 themes and land back on the first ({pg.evaluate('state.theme')})")
+    ok(len(set(visited)) == 23 and pg.evaluate("state.theme") == 0,
+       f"twenty-three Next steps visit all 23 themes and land back on the first ({pg.evaluate('state.theme')})")
     ok(pg.locator('#stagePrev').is_disabled(), "first theme disables Previous")
     pg.keyboard.press('ArrowLeft')
     ok(pg.evaluate('state.theme') == 0, "Left arrow cannot wrap backward from the first theme")
-    pg.evaluate('App.views.theme(1,18)')
+    pg.evaluate('App.views.theme(1,22)')
     ok(pg.locator('#stageNext').inner_text() == 'First theme →' and pg.locator('#stagePrev').is_enabled(),
        "last theme names the forward wrap and permits Previous")
     pg.locator('#stageNext').click(); pg.wait_for_timeout(300)
@@ -1618,18 +1618,18 @@ def run(pw, url, offline_capable=False):
     mp.evaluate("""() => {
         window.__previousLearn = localStorage.getItem('gitaLearn');
         localStorage.setItem('gitaLearn', JSON.stringify({
-            3: {story: 1, themes: {0: 1, 2: 1}, held: {'3.06': 1}}
+            5: {story: 1, themes: {0: 1, 6: 1}, held: {'5.27': 1}}
         }));
-        showLearn(2);
+        showLearn(4);
     }""")
     mp.wait_for_selector(".lr-chip.ok")
-    progress = mp.evaluate("JSON.parse(JSON.stringify(lrGet(3)))")
-    ok(progress['story'] == 0 and progress['themes'] == {'1': 1}
-       and progress['held'] == {'3.06': 1},
+    progress = mp.evaluate("JSON.parse(JSON.stringify(lrGet(5)))")
+    ok(progress['story'] == 0 and progress['themes'] == {'7': 1}
+       and progress['held'] == {'5.27': 1},
        "regrouping remaps only retained theme ranges and preserves held verses")
     ok(mp.locator(".lr-chip.ok").count() == 1
-       and mp.locator(".lr-chip.ok .t").inner_text() == "Act without hypocrisy or attachment",
-       "the visible learned theme is the retained 3.6–3.9 group, not the old numeric index")
+       and mp.locator(".lr-chip.ok .t").inner_text() == "Still the senses, know me as friend, find peace",
+       "the visible learned theme is the retained 5.27–5.29 group, not the old numeric index")
     mp.evaluate("""() => {
         if(window.__previousLearn === null) localStorage.removeItem('gitaLearn');
         else localStorage.setItem('gitaLearn', window.__previousLearn);
@@ -2551,7 +2551,7 @@ def run(pw, url, offline_capable=False):
         else (ROOT / "chapter" / "18" / "index.html").as_uri()
     q.goto(ch18_url, wait_until="load", timeout=30000)
     q.wait_for_timeout(300)
-    ok(q.locator("details.theme").count() == 18
+    ok(q.locator("details.theme").count() == 20
        and q.locator("details.theme[open]").count() == 0
        and not q.locator(".theme-body .vrow").first.is_visible(),
        "chapter landing first shows collapsed theme titles, not verse titles/descriptions")

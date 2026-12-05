@@ -33,9 +33,9 @@ test('a fresh chapter gains a current map without invented completion',()=>{
   assert.deepEqual(p.map,contract.approved_maps['3']);assert.deepEqual(p.held,{});
 });
 test('legacy numeric flags move by the retained verse range, not by index',()=>{
-  const f=fixture({3:{story:1,themes:{0:1,2:1},held:{'3.06':1,'3.10':1}}});
-  const p=f.get(3);assert.equal(p.story,0);assert.deepEqual(p.themes,{'1':1});
-  assert.deepEqual(p.held,{'3.06':1,'3.10':1});assert.deepEqual(p.map,contract.approved_maps['3']);
+  const f=fixture({5:{story:1,themes:{0:1,6:1},held:{'5.01':1,'5.27':1}}});
+  const p=f.get(5);assert.equal(p.story,0);assert.deepEqual(p.themes,{'7':1});
+  assert.deepEqual(p.held,{'5.01':1,'5.27':1});assert.deepEqual(p.map,contract.approved_maps['5']);
 });
 test('migration is persisted and a repeated read is idempotent',()=>{
   const f=fixture({3:{story:1,themes:{2:1},held:{'3.06':1}}});

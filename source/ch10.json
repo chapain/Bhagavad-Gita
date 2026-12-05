@@ -21,9 +21,9 @@
         "hi": "देवताओं और ऋषियों के अजन्मा कारण को जानो"
       },
       "descs": {
-        "en": "Kṛṣṇa speaks again for Arjuna’s good. Gods and sages do not know his origin; knowing him as unborn and beginningless frees one from sin.",
-        "ne": "अर्जुनको हितका लागि कृष्ण फेरि बोल्नुहुन्छ। देवता र ऋषिले उहाँको उद्गम जान्दैनन्; उहाँलाई अजन्मा र अनादि जानेर पापबाट मुक्ति मिल्छ।",
-        "hi": "अर्जुन के हित में कृष्ण फिर बोलते हैं। देवता और ऋषि उनका उद्गम नहीं जानते; उन्हें अजन्मा और अनादि जानने से पाप से मुक्ति मिलती है।"
+        "en": "Speaking again for Arjuna’s good, the Lord declares that neither gods nor great seers know his origin. Knowing him as unborn, beginningless Lord of all worlds frees a mortal from delusion and sin.",
+        "ne": "अर्जुनको हितका लागि प्रभु फेरि भन्नुहुन्छ—देवता र महर्षिले उहाँको उद्गम जान्दैनन्। उहाँलाई अजन्मा र अनादि लोकेश्वर जान्ने मानिस मोह र पापबाट मुक्त हुन्छ।",
+        "hi": "अर्जुन के हित में प्रभु फिर कहते हैं—देवता और महर्षि उनका उद्गम नहीं जानते। उन्हें अजन्मा और अनादि लोकेश्वर जानने वाला मनुष्य मोह और पाप से मुक्त हो जाता है।"
       },
       "parts": [
         {
@@ -31,7 +31,7 @@
           "titles": {
             "en": "Hear again my supreme word",
             "ne": "फेरि मेरो परम वचन सुन",
-            "hi": "फिर मेरा परम वचन सुन"
+            "hi": "फिर मेरा परम वचन सुनो"
           },
           "descs": {
             "en": "Kṛṣṇa speaks once more, out of care for Arjuna, to deepen what he has said.",
@@ -523,14 +523,14 @@
     {
       "range": "10.04–10.07",
       "titles": {
-        "en": "All qualities and ancient lineages arise from me",
-        "ne": "सबै गुण र प्राचीन वंश मबाट उत्पन्न हुन्छन्",
-        "hi": "सब गुण और प्राचीन वंश मुझसे उत्पन्न हैं"
+        "en": "All qualities and ancient lineages flow from me",
+        "ne": "सबै भाव र प्राचीन वंश मबाटै उत्पन्न हुन्छन्",
+        "hi": "सब भाव और प्राचीन वंश मुझसे ही उत्पन्न हैं"
       },
       "descs": {
-        "en": "The varied qualities of beings, great seers and ancient Manus arise from Kṛṣṇa. Knowing this glory brings unwavering yoga.",
-        "ne": "प्राणीका विविध भाव, महर्षि र प्राचीन मनु कृष्णबाट उत्पन्न हुन्छन्। यो विभूति यथार्थ जानेर अविचल योग प्राप्त हुन्छ।",
-        "hi": "प्राणियों के विविध भाव, महर्षि और प्राचीन मनु कृष्ण से उत्पन्न होते हैं। इस विभूति को यथार्थ जानकर अविचल योग मिलता है।"
+        "en": "Every human state—wisdom, truth, calm, joy, sorrow, fear, and forgiveness—as well as the seven great seers and ancient Manus spring from Kṛṣṇa. Knowing this glory firmly brings unwavering yoga.",
+        "ne": "बुद्धि, सत्य, शम, सुख-दुःख, भय र क्षमाजस्ता विविध भाव अनि सप्तर्षि तथा प्राचीन मनु कृष्णबाटै जन्मिन्छन्। यो विभूति यथार्थ जान्दा अविचल योग प्राप्त हुन्छ।",
+        "hi": "बुद्धि, सत्य, शम, सुख-दुःख, भय और क्षमा जैसे विविध भाव तथा सप्तर्षि व प्राचीन मनु कृष्ण से ही उत्पन्न होते हैं। इस विभूति को यथार्थ जानकर अविचल योग मिलता है।"
       },
       "parts": [
         {
@@ -1201,14 +1201,14 @@
     {
       "range": "10.08–10.11",
       "titles": {
-        "en": "Devotion is answered with understanding",
-        "ne": "भक्तिको उत्तरमा विवेकको प्रकाश",
-        "hi": "भक्ति के उत्तर में विवेक का प्रकाश"
+        "en": "Loving devotion lights the lamp of wisdom",
+        "ne": "प्रेममय भक्तिले ज्ञानदीप बाल्छ",
+        "hi": "प्रेममय भक्ति ज्ञानदीप जलाती है"
       },
       "descs": {
-        "en": "Knowing Kṛṣṇa as the source, devotees rejoice together in him. He gives discerning yoga and lights the lamp that dispels ignorance.",
-        "ne": "कृष्णलाई सबैको कारण जानेर भक्तहरू उहाँको चर्चा गर्दै सँगै रमाउँछन्। उहाँले बुद्धियोग दिनुहुन्छ र अज्ञान हटाउने ज्ञानदीप बाल्नुहुन्छ।",
-        "hi": "कृष्ण को सबका कारण जानकर भक्त उनकी चर्चा करते हुए साथ आनंदित होते हैं। वे बुद्धियोग देते हैं और अज्ञान हटाने वाला ज्ञानदीप जलाते हैं।"
+        "en": "Knowing Kṛṣṇa as the origin of all, the wise worship in love, delighting as they share his story. Out of compassion he gives discerning yoga and dispels inner darkness with the shining lamp of knowledge.",
+        "ne": "कृष्णलाई सबैको मूल जानेर ज्ञानीहरू प्रेमले भजन गर्छन् र उहाँको चर्चामा रमाउँछन्। करुणाले उहाँले बुद्धियोग दिनुहुन्छ र अज्ञानको अन्धकार ज्ञानदीपले मेटाउनुहुन्छ।",
+        "hi": "कृष्ण को सबका मूल जानकर ज्ञानी प्रेम से भजन करते हैं और उनकी चर्चा में आनंदित होते हैं। करुणा से वे बुद्धियोग देते हैं और अज्ञान का अंधकार ज्ञानदीप से मिटाते हैं।"
       },
       "parts": [
         {
@@ -1795,14 +1795,14 @@
     {
       "range": "10.12–10.15",
       "titles": {
-        "en": "Arjuna recognises the supreme Lord",
-        "ne": "अर्जुनले परम प्रभुलाई स्वीकार्छन्",
-        "hi": "अर्जुन परम प्रभु को स्वीकारता है"
+        "en": "Arjuna hails the supreme Lord who alone knows himself",
+        "ne": "अर्जुन परम प्रभुको महिमा स्वीकार्छन्",
+        "hi": "अर्जुन परम प्रभु की महिमा स्वीकारते हैं"
       },
       "descs": {
-        "en": "Arjuna affirms what the sages and Kṛṣṇa declare: the supreme Brahman and eternal Person. None knows this manifestation fully; the Lord alone knows himself.",
-        "ne": "ऋषि र कृष्णको वचनलाई अर्जुनले स्वीकार्छन्—उहाँ परमब्रह्म र सनातन पुरुष हुनुहुन्छ। विभूति पूर्ण जान्ने प्रभु स्वयं मात्र हुनुहुन्छ।",
-        "hi": "अर्जुन ऋषियों और कृष्ण के वचन स्वीकारता है—वे परमब्रह्म और सनातन पुरुष हैं। उनकी विभूति को पूर्ण जानने वाले स्वयं प्रभु ही हैं।"
+        "en": "Arjuna affirms what the great sages declare: you are supreme Brahman, eternal Person, unborn and pervading all. Neither gods nor demons fathom your manifestation; you alone know yourself by yourself.",
+        "ne": "ऋषिहरूको वचन स्वीकार्दै अर्जुन भन्छन्—तपाईं परमब्रह्म, सनातन पुरुष र अजन्मा हुनुहुन्छ। देवता र दानवले पनि तपाईंको रूप पूर्ण जान्दैनन्; तपाईं आफूले नै आफूलाई जान्नुहुन्छ।",
+        "hi": "ऋषियों के वचन स्वीकारते हुए अर्जुन कहते हैं—आप परमब्रह्म, सनातन पुरुष और अजन्मा हैं। देवता और दानव भी आपका रूप पूरा नहीं जानते; आप स्वयं ही स्वयं को जानते हैं।"
       },
       "parts": [
         {
@@ -2492,9 +2492,9 @@
         "hi": "आपको कैसे पहचानें और स्मरण करें, बताइए"
       },
       "descs": {
-        "en": "Arjuna asks for the glories that pervade the world and the forms in which to contemplate Kṛṣṇa. He is never satisfied with hearing this nectar.",
-        "ne": "जगत् व्याप्त गर्ने विभूति र कुन रूपमा कृष्णको चिन्तन गर्ने भन्ने अर्जुनले सोध्छन्। यस अमृतवाणीले उनी कहिल्यै अघाउँदैनन्।",
-        "hi": "अर्जुन जगत में व्याप्त विभूतियाँ और कृष्ण के चिंतन के रूप पूछता है। इस अमृतवाणी को सुनकर वह कभी तृप्त नहीं होता।"
+        "en": "Arjuna asks to hear the divine glories that pervade every world and the forms in which to meditate on him—never growing tired of drinking these nectar-like words.",
+        "ne": "सबै लोक व्याप्त गर्ने दिव्य विभूति र ध्यान गर्ने रूपहरू विस्तारले सुनाउन अर्जुन आग्रह गर्छन्—यो अमृतवाणी सुनेर उनी कहिल्यै अघाउँदैनन्।",
+        "hi": "सब लोकों में व्याप्त दिव्य विभूतियाँ और ध्यान के रूप विस्तार से बताने का अर्जुन आग्रह करते हैं—यह अमृतवाणी सुनकर वे कभी तृप्त नहीं होते।"
       },
       "parts": [
         {
@@ -3001,14 +3001,14 @@
     {
       "range": "10.19–10.23",
       "titles": {
-        "en": "Glories in the Self, gods and cosmic lights",
+        "en": "Glories in the Self, gods, and cosmic lights",
         "ne": "आत्मा, देवता र प्रकाशका विभूति",
         "hi": "आत्मा, देवताओं और प्रकाश की विभूतियाँ"
       },
       "descs": {
-        "en": "The endless list begins in outline: the Self in every heart, the sun and moon, Vedas, mind, consciousness, deities, fire and mountain.",
-        "ne": "अनन्त विभूतिको संक्षिप्त वर्णन सुरु हुन्छ—हृदयको आत्मा, सूर्य-चन्द्र, वेद, मन, चेतना, देवता, अग्नि र पर्वतमा उहाँको महिमा देखिन्छ।",
-        "hi": "अनंत विभूतियों का संक्षिप्त वर्णन शुरू होता है—हृदय की आत्मा, सूर्य-चंद्र, वेद, मन, चेतना, देवताओं, अग्नि और पर्वत में उनकी महिमा है।"
+        "en": "Because his glories have no end, only the chief ones are named—starting with the Self seated in every heart, Viṣṇu, sun and moon, the Vedas, mind, consciousness, Śaṅkara, fire, and Meru.",
+        "ne": "विभूति अनन्त भएकाले प्रमुख मात्र भनिन्छ—हरेक हृदयको आत्मा, विष्णु, सूर्य-चन्द्र, वेद, मन, चेतना, शङ्कर, अग्नि र मेरु पर्वतबाट सुरु हुँदै।",
+        "hi": "विभूतियाँ अनंत हैं, इसलिए प्रमुख ही कही जाती हैं—हर हृदय की आत्मा, विष्णु, सूर्य-चंद्र, वेद, मन, चेतना, शंकर, अग्नि और मेरु पर्वत से आरंभ करते हुए।"
       },
       "parts": [
         {
@@ -3815,14 +3815,14 @@
     {
       "range": "10.24–10.26",
       "titles": {
-        "en": "Glories in sacred leaders, Om and nature",
+        "en": "Glories in sacred guides, Om, and nature",
         "ne": "आचार्य, ओम् र प्रकृतिमा विभूति",
         "hi": "आचार्यों, ओम् और प्रकृति में विभूतियाँ"
       },
       "descs": {
-        "en": "Priest, commander, ocean, seer, Om, japa, Himālaya and tree become signs of Kṛṣṇa’s presence, alongside celestial sages and the perfected.",
-        "ne": "पुरोहित, सेनापति, समुद्र, ऋषि, ओम्, जप, हिमालय र वृक्षमा कृष्णको महिमा चिनिन्छ; देवर्षि र सिद्धमा पनि उहाँकै विभूति छ।",
-        "hi": "पुरोहित, सेनापति, समुद्र, ऋषि, ओम्, जप, हिमालय और वृक्ष में कृष्ण की महिमा पहचानी जाती है; देवर्षि और सिद्ध भी उनकी विभूतियाँ हैं।"
+        "en": "Priest Bṛhaspati, commander Skanda, ocean, great seers, the single syllable Om, silent japa, the Himālaya, sacred aśvattha tree, Nārada, and Kapila point to Kṛṣṇa’s presence.",
+        "ne": "पुरोहित बृहस्पति, सेनापति स्कन्द, समुद्र, महर्षि, एकाक्षर ओम्, जपयज्ञ, हिमालय, पीपल, नारद र कपिलमा कृष्णको उपस्थिति चिनिन्छ।",
+        "hi": "पुरोहित बृहस्पति, सेनापति स्कंद, समुद्र, महर्षि, एकाक्षर ओम्, जपयज्ञ, हिमालय, अश्वत्थ, नारद और कपिल में कृष्ण की उपस्थिति पहचानी जाती है।"
       },
       "parts": [
         {
@@ -4278,9 +4278,9 @@
         "hi": "प्राणियों और महान शक्तियों में विभूतियाँ"
       },
       "descs": {
-        "en": "Horse, elephant, king, weapon, serpent, lion, bird, wind, warrior and river illustrate the Lord’s excellence throughout the living world.",
-        "ne": "घोडा, हात्ती, राजा, शस्त्र, सर्प, सिंह, पक्षी, पवन, योद्धा र नदीद्वारा प्रभुको श्रेष्ठता जीवित जगत् र शक्तिमा चिनिन्छ।",
-        "hi": "अश्व, हाथी, राजा, शस्त्र, सर्प, सिंह, पक्षी, पवन, योद्धा और नदी से जीवजगत व शक्तियों में प्रभु की श्रेष्ठता पहचानी जाती है।"
+        "en": "Among horses, elephants, monarchs, thunderbolt, wish-cow, serpents, ocean-lord, time, lion, Garuḍa, purifying wind, Rāma, and the Ganges, every peak of life and power reflects him.",
+        "ne": "घोडा, हात्ती, राजा, वज्र, कामधेनु, सर्प, वरुण, काल, सिंह, गरुड, पवन, राम र गङ्गा—जीवजगत् र शक्तिको हरेक शिखरमा उहाँकै तेज छ।",
+        "hi": "अश्व, हाथी, राजा, वज्र, कामधेनु, सर्प, वरुण, काल, सिंह, गरुड़, पवन, राम और गंगा—जीवजगत और शक्ति के हर शिखर में उन्हीं का तेज है।"
       },
       "parts": [
         {
@@ -5066,14 +5066,14 @@
     {
       "range": "10.32–10.34",
       "titles": {
-        "en": "Glories in time, language, life and death",
+        "en": "Glories in time, language, life, and death",
         "ne": "समय, भाषा, जन्म र मृत्युमा विभूति",
         "hi": "समय, भाषा, जन्म और मृत्यु में विभूतियाँ"
       },
       "descs": {
-        "en": "The list turns to beginnings and ends, Self-knowledge, debate, letters, timeless ordering, death and birth, and the powers of speech, memory and wisdom.",
-        "ne": "वर्णन सृष्टिको आदि-अन्त, आत्मविद्या, वाद, अक्षर, अक्षय काल, मृत्यु र जन्मतिर मोडिन्छ; वाणी, स्मृति र बुद्धि पनि विभूति हुन्।",
-        "hi": "वर्णन सृष्टि के आदि-अंत, आत्मविद्या, वाद, अक्षर, अक्षय काल, मृत्यु और जन्म की ओर मुड़ता है; वाणी, स्मृति और बुद्धि भी विभूतियाँ हैं।"
+        "en": "The vision widens to beginning, middle, and end; Self-knowledge, reasoned debate, the letter A, endless Time, all-devouring death, coming life, speech, memory, and wisdom.",
+        "ne": "दृष्टि सृष्टिको आदि-मध्य-अन्त, आत्मविद्या, वाद, अक्षर ‘अ’, अक्षय काल, मृत्यु र भावी उत्पत्ति अनि वाणी, स्मृति र बुद्धिसम्म फैलिन्छ।",
+        "hi": "दृष्टि सृष्टि के आदि-मध्य-अंत, आत्मविद्या, वाद, अक्षर ‘अ’, अक्षय काल, मृत्यु और भावी उत्पत्ति तथा वाणी, स्मृति और बुद्धि तक फैलती है।"
       },
       "parts": [
         {
@@ -5580,14 +5580,14 @@
     {
       "range": "10.35–10.38",
       "titles": {
-        "en": "Glories in song, seasons and human excellence",
+        "en": "Glories in song, seasons, and human excellence",
         "ne": "गीत, ऋतु र मानवीय श्रेष्ठतामा विभूति",
         "hi": "गीत, ऋतु और मानवीय श्रेष्ठता में विभूतियाँ"
       },
       "descs": {
-        "en": "Hymn, metre, month and spring lead to brilliance, resolve, exemplary people, wise policy and silence—the glories woven through human life.",
-        "ne": "सामगान, छन्द, महिना र वसन्तबाट तेज, निश्चय, आदर्श व्यक्ति, नीति र मौनसम्म वर्णन फैलिन्छ—मानव जीवनमा गाँसिएका विभूति।",
-        "hi": "सामगान, छंद, मास और वसंत से तेज, निश्चय, आदर्श व्यक्ति, नीति और मौन तक वर्णन फैलता है—मानव जीवन में पिरोई विभूतियाँ।"
+        "en": "Sacred song, Gāyatrī metre, spring, brilliance, resolve, Arjuna among Pāṇḍavas, Vyāsa among sages, wise policy, and the silence of secrets show his splendour woven through human life.",
+        "ne": "सामगान, गायत्री छन्द, वसन्त, तेज, निश्चय, पाण्डवमा अर्जुन, मुनिमा व्यास, नीति र गोप्य मौन—मानव जीवनभर उहाँकै विभूति बुनिएको छ।",
+        "hi": "सामगान, गायत्री छंद, वसंत, तेज, निश्चय, पांडवों में अर्जुन, मुनियों में व्यास, नीति और रहस्यों का मौन—मानव जीवन में उन्हीं की विभूति बुनी है।"
       },
       "parts": [
         {
@@ -6209,14 +6209,14 @@
     {
       "range": "10.39–10.42",
       "titles": {
-        "en": "One source, endless glories, one sustaining part",
-        "ne": "एउटै कारण, अनन्त विभूति र जगत्को आधार",
-        "hi": "एक कारण, अनंत विभूतियाँ और जगत का आधार"
+        "en": "One seed, endless glories; one spark holds the world",
+        "ne": "एउटै बीज, अनन्त विभूति; एक अंशले जगत् धान्छ",
+        "hi": "एक बीज, अनंत विभूतियाँ; एक अंश जगत थामता है"
       },
       "descs": {
-        "en": "Every being has Kṛṣṇa as its seed; his glories have no end. All splendour is a spark of him, and one part of him sustains the whole world.",
-        "ne": "हरेक प्राणीको बीज कृष्ण हुनुहुन्छ; उहाँका विभूति अनन्त छन्। हरेक तेज उहाँको अंश हो र उहाँको एउटै अंशले सम्पूर्ण जगत् धान्छ।",
-        "hi": "हर प्राणी का बीज कृष्ण हैं; उनकी विभूतियाँ अनंत हैं। हर तेज उनका अंश है और उनका एक अंश समस्त जगत को धारण करता है।"
+        "en": "Kṛṣṇa is the seed of every being—nothing exists without him. His glories are endless: whatever shines with power or beauty is a spark of his splendour, and a single fragment sustains the entire universe.",
+        "ne": "हरेक प्राणीको बीज कृष्ण हुनुहुन्छ—उहाँविना केही रहँदैन। विभूति अनन्त छन्: जति ऐश्वर्य र शोभा छ, त्यो उहाँकै तेजको झिल्को हो, र एउटै अंशले सम्पूर्ण जगत् धान्छ।",
+        "hi": "हर प्राणी का बीज कृष्ण हैं—उनके बिना कुछ नहीं रहता। विभूतियाँ अनंत हैं: जहाँ भी ऐश्वर्य और शोभा है, वह उन्हीं के तेज का अंश है, और उनका एक अंश समस्त जगत को धारण करता है।"
       },
       "parts": [
         {

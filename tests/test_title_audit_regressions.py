@@ -27,9 +27,9 @@ CORRECTED_TITLES = {
         "hi": "अपने कुटुंबियों को नहीं मारना चाहिए",
     },
     "1.45–1.47": {
-        "en": "A great sin, an unarmed death, and grief",
-        "ne": "महापाप, निःशस्त्र मृत्यु र शोक",
-        "hi": "महापाप, निहत्थी मृत्यु और शोक",
+        "en": "A great sin—better killed unarmed; Arjuna drops his bow in grief",
+        "ne": "महापाप—निःशस्त्र मारिनु बेस; अर्जुन शोकमा धनुष बिसाउँछन्",
+        "hi": "महापाप—निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं",
     },
     "2.04–2.06": {
         "en": "Arjuna cannot bring himself to fight",
@@ -188,7 +188,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
                 for part in theme["parts"]:
                     expected["verse"][part["sutras"][0]["n"]] = part["titles"]
 
-        self.assertEqual(len(expected["theme"]), 169)
+        self.assertEqual(len(expected["theme"]), 189)
         self.assertEqual(len(expected["verse"]), 700)
         self.assertEqual(set(found["theme"]), set(expected["theme"]))
         self.assertEqual(set(found["verse"]), set(expected["verse"]))

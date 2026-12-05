@@ -16,9 +16,9 @@
     {
       "range": "2.01–2.03",
       "titles": {
-        "en": "Kṛṣṇa rebukes Arjuna’s dejection",
-        "ne": "कृष्णले अर्जुनलाई कमजोरी त्यागेर उठ्न भन्नुहुन्छ",
-        "hi": "कृष्ण अर्जुन को दुर्बलता छोड़ने के लिए ललकारते हैं"
+        "en": "Kṛṣṇa rebukes Arjuna’s dejection and calls him to rise",
+        "ne": "कृष्णले अर्जुनको निराशा हप्काउँदै उठ्न भन्नुहुन्छ",
+        "hi": "कृष्ण अर्जुन की निराशा को ललकारते हैं और उठने को कहते हैं"
       },
       "descs": {
         "en": "Seeing Arjuna overwhelmed by grief, Kṛṣṇa rebukes his despair and urges him to cast off weakness and rise.",
@@ -366,7 +366,7 @@
           "titles": {
             "en": "Cast off this faintness and arise",
             "ne": "यो कायरता त्यागेर उठ",
-            "hi": "यह कायरता त्यागकर उठ"
+            "hi": "यह कायरता त्यागकर उठो"
           },
           "descs": {
             "en": "He tells Arjuna to cast off this faintness of heart and rise.",
@@ -1161,7 +1161,7 @@
         "hi": "अर्जुन शरण लेते हैं; कृष्ण उपदेश आरम्भ करते हैं"
       },
       "descs": {
-        "en": "Arjuna admits his confusion about duty and asks for guidance as Kṛṣṇa's disciple. No kingdom can ease his grief; when he falls silent, Kṛṣṇa begins to speak.",
+        "en": "Arjuna admits his confusion about duty and asks for guidance as Kṛṣṇa’s disciple. No kingdom can ease his grief; when he falls silent, Kṛṣṇa begins to speak.",
         "ne": "अर्जुन कर्तव्यबारे आफ्नो अन्योल स्वीकारेर शिष्यका रूपमा मार्गदर्शन माग्छन्। कुनै राज्यले पनि उनको शोक हटाउँदैन; उनी मौन भएपछि कृष्ण बोल्न थाल्नुहुन्छ।",
         "hi": "अर्जुन कर्तव्य को लेकर अपना भ्रम स्वीकारते हुए शिष्य की तरह मार्गदर्शन माँगते हैं। कोई राज्य उनका शोक नहीं मिटा सकता; उनके मौन होने पर कृष्ण बोलना शुरू करते हैं।"
       },
@@ -1916,16 +1916,16 @@
       ]
     },
     {
-      "range": "2.11–2.15",
+      "range": "2.11–2.13",
       "titles": {
-        "en": "The Self outlasts the body; endure the passing pairs",
-        "ne": "शरीर बदलिए पनि आत्मा रहन्छ; क्षणिक सुख-दुःख सहन गर",
-        "hi": "शरीर बदलता है, आत्मा अटल; क्षणिक सुख-दुःख सहो"
+        "en": "The wise do not grieve; the Self outlasts the body",
+        "ne": "ज्ञानी शोक गर्दैनन्; शरीर बदलिए पनि आत्मा रहन्छ",
+        "hi": "ज्ञानी शोक नहीं करते; शरीर बदलता है, आत्मा रहती है"
       },
       "descs": {
-        "en": "The wise do not grieve for the living or dead. The embodied Self passes through life's stages, while sense-contacts bring fleeting pleasure and pain to be endured.",
-        "ne": "ज्ञानीहरू जीवित वा मृतका लागि शोक गर्दैनन्। देहधारी आत्मा शरीरका अवस्थाहरू हुँदै जान्छ, जबकि सुख-दुःख दिने इन्द्रियसम्पर्क क्षणिक हुन्छन्—ती सहन गर्नुपर्छ।",
-        "hi": "ज्ञानी जीवितों या मृतकों के लिए शोक नहीं करते। देहधारी आत्मा शरीर की अवस्थाओं से गुजरती है, जबकि सुख-दुःख देने वाले इन्द्रिय-संपर्क क्षणिक हैं—उन्हें सहना चाहिए।"
+        "en": "The wise grieve neither for the living nor the dead. None of us ever ceased to exist; just as the embodied Self passes through childhood, youth, and old age, it passes into another body.",
+        "ne": "ज्ञानीहरू जीवित वा मृतका लागि शोक गर्दैनन्। हामी सबैको अस्तित्व कहिल्यै समाप्त हुँदैन; बाल्यकाल, युवावस्था र वृद्धावस्थाजस्तै देहधारी आत्माले अर्को शरीर प्राप्त गर्छ।",
+        "hi": "ज्ञानी जीवितों या मृतकों के लिए शोक नहीं करते। हम सबका अस्तित्व कभी मिटता नहीं; बचपन, जवानी और बुढ़ापे की तरह देहधारी आत्मा दूसरा शरीर धारण करती है।"
       },
       "parts": [
         {
@@ -2475,7 +2475,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.14–2.15",
+      "titles": {
+        "en": "Endure the passing pairs; the steady are fit for immortality",
+        "ne": "क्षणिक सुख-दुःख सहन गर; सम रहने धीर अमरत्वका योग्य",
+        "hi": "क्षणिक सुख-दुःख सहो; सम रहने वाला धीर अमरत्व के योग्य"
+      },
+      "descs": {
+        "en": "Contacts of the senses with their objects bring fleeting heat and cold, pleasure and pain—endure them. The steady person unshaken by these is fit for immortality.",
+        "ne": "इन्द्रिय र विषयको सम्पर्कले दिने जाडो-गर्मी र सुख-दुःख आउँछन् र जान्छन्—ती सहन गर्नुपर्छ। यिनमा अविचल र समान रहने धीर व्यक्ति अमरत्वका योग्य हुन्छ।",
+        "hi": "इंद्रियों और विषयों के संपर्क से मिलने वाले सर्दी-गर्मी और सुख-दुःख आते-जाते रहते हैं—उन्हें सहना चाहिए। इनमें अविचल और सम रहने वाला धीर व्यक्ति अमरत्व के योग्य होता है।"
+      },
+      "parts": [
         {
           "range": "2.14–2.14",
           "titles": {
@@ -2821,9 +2836,9 @@
         "hi": "सत् का नाश नहीं; शरीर नश्वर हैं"
       },
       "descs": {
-        "en": "The unreal has no lasting being; the real does not cease. Bodies perish, but the imperishable Self that pervades them does not.",
-        "ne": "असत्को अस्तित्व टिक्दैन, सत्को नाश हुँदैन। शरीरको अन्त हुन्छ, तर तिनलाई व्याप्त गर्ने अविनाशी आत्माको अन्त्य हुँदैन।",
-        "hi": "असत् का स्थायी अस्तित्व नहीं, सत् का कभी नाश नहीं होता। शरीर नष्ट होते हैं, पर उन्हें व्याप्त करने वाली अविनाशी आत्मा का नाश नहीं होता।"
+        "en": "The unreal has no lasting being; the real never ceases. Bodies come to an end, but the imperishable Self that pervades all does not—therefore fight.",
+        "ne": "असत्को अस्तित्व टिक्दैन, सत्को नाश हुँदैन। शरीरको अन्त हुन्छ, तर तिनलाई व्याप्त गर्ने अविनाशी आत्माको अन्त्य हुँदैन—त्यसैले युद्ध गर।",
+        "hi": "असत् का स्थायी अस्तित्व नहीं, सत् का कभी नाश नहीं होता। शरीर नष्ट होते हैं, पर उन्हें व्याप्त करने वाली अविनाशी आत्मा का नाश नहीं होता—इसलिए युद्ध करो।"
       },
       "parts": [
         {
@@ -4604,16 +4619,16 @@
       ]
     },
     {
-      "range": "2.26–2.30",
+      "range": "2.26–2.28",
       "titles": {
-        "en": "Birth and death are certain; grieve for none",
-        "ne": "जन्म-मृत्यु निश्चित; कसैका लागि शोक नगर",
-        "hi": "जन्म-मृत्यु निश्चित; किसी के लिए शोक न करो"
+        "en": "Even if born and dying, do not grieve",
+        "ne": "जन्म-मृत्यु नित्य माने पनि शोक नगर",
+        "hi": "जन्म-मृत्यु नित्य मानें तब भी शोक न करो"
       },
       "descs": {
-        "en": "Even if you think the Self is born and dies, birth and death are certain. Beings appear between unmanifest beginnings and ends; the embodied Self remains inviolable, so grieve for none.",
-        "ne": "आत्मा जन्मन्छ र मर्छ भन्ने माने पनि जन्म र मृत्यु निश्चित छन्। प्राणीहरू अव्यक्तबाट प्रकट भएर फेरि अव्यक्त हुन्छन्; सबै देहमा रहेको आत्मा अवध्य छ, त्यसैले शोक नगर।",
-        "hi": "आत्मा को जन्मने-मरने वाली मानें तब भी जन्म और मृत्यु निश्चित हैं। प्राणी अव्यक्त से प्रकट होकर फिर अव्यक्त होते हैं; सब देहों में आत्मा अवध्य है, इसलिए शोक न करो।"
+        "en": "Even if you think the Self is endlessly born and dies, death is certain for the born and birth for the dead. Beings appear between an unmanifest beginning and an unmanifest end—why lament?",
+        "ne": "आत्मा निरन्तर जन्मन्छ र मर्छ भन्ने माने पनि जन्मेकाको मृत्यु र मरेकाको जन्म निश्चित छ। प्राणीहरू अव्यक्तबाट प्रकट भएर फेरि अव्यक्तमै विलीन हुन्छन्—यसमा केको शोक?",
+        "hi": "आत्मा को बार-बार जन्मने-मरने वाली मानें तब भी जन्मे की मृत्यु और मृत का जन्म निश्चित है। प्राणी अव्यक्त से प्रकट होकर फिर अव्यक्त में लीन हो जाते हैं—इसमें क्या शोक?"
       },
       "parts": [
         {
@@ -5107,7 +5122,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.29–2.30",
+      "titles": {
+        "en": "The wondrous, inviolable Self—grieve for none",
+        "ne": "आश्चर्यमय र अवध्य आत्मा; कसैका लागि शोक नगर",
+        "hi": "आश्चर्यमय और अवध्य आत्मा; किसी के लिए शोक न करो"
+      },
+      "descs": {
+        "en": "Some see the Self as a wonder, some speak or hear of it as a wonder, yet none truly knows it. In every body this Self is eternally inviolable—therefore grieve for no being.",
+        "ne": "कोही आत्मालाई आश्चर्यझैँ देख्छन्, कोही आश्चर्यझैँ भन्छन् वा सुन्छन्, तैपनि कसैले यथार्थ जान्दैन। सबै देहमा यो आत्मा सदा अवध्य छ—त्यसैले कसैका लागि शोक नगर।",
+        "hi": "कोई आत्मा को आश्चर्य की तरह देखता है, कोई वैसे ही कहता या सुनता है, फिर भी कोई उसे ठीक से नहीं जानता। सब देहों में यह आत्मा सदा अवध्य है—इसलिए किसी के लिए शोक न करो।"
+      },
+      "parts": [
         {
           "range": "2.29–2.29",
           "titles": {
@@ -5340,7 +5370,7 @@
           "titles": {
             "en": "Grieve for no being",
             "ne": "कुनै प्राणीका लागि शोक नगर",
-            "hi": "किसी प्राणी के लिए शोक मत कर"
+            "hi": "किसी प्राणी के लिए शोक मत करो"
           },
           "descs": {
             "en": "The Self in every body is beyond harm, so Arjuna should grieve for no being.",
@@ -5502,16 +5532,16 @@
       ]
     },
     {
-      "range": "2.31–2.34",
+      "range": "2.31–2.33",
       "titles": {
-        "en": "Duty, sin, and the cost of turning away",
-        "ne": "कर्तव्यबाट फर्कँदा पाप र अपयश",
-        "hi": "कर्तव्य से मुड़ने पर पाप और अपयश"
+        "en": "A kṣatriya’s duty and the sin of turning away",
+        "ne": "क्षत्रियको कर्तव्य र धर्म छाड्दाको पाप",
+        "hi": "क्षत्रिय का कर्तव्य और धर्म छोड़ने का पाप"
       },
       "descs": {
-        "en": "For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one's dharma and glory, inviting sin and disgrace.",
-        "ne": "क्षत्रियका लागि धर्मयुद्ध कर्तव्य र स्वर्गको खुला ढोका हो। त्यसबाट पछि हट्दा स्वधर्म र कीर्ति त्यागेर पापको भागी र अपयशको पात्र बन्नुपर्छ।",
-        "hi": "क्षत्रिय के लिए धर्मयुद्ध कर्तव्य और स्वर्ग का खुला द्वार है। उससे हटने पर स्वधर्म और कीर्ति छोड़कर पाप और अपयश मोल लेना पड़ता है।"
+        "en": "For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one’s dharma and glory, incurring sin.",
+        "ne": "क्षत्रियका लागि धर्मयुद्ध कर्तव्य र स्वर्गको खुला ढोका हो। त्यसबाट पछि हट्दा स्वधर्म र कीर्ति त्यागेर पापको भागी बन्नुपर्छ।",
+        "hi": "क्षत्रिय के लिए धर्मयुद्ध कर्तव्य और स्वर्ग का खुला द्वार है। उससे हटने पर स्वधर्म और कीर्ति छोड़कर पाप का भागी बनना पड़ता है।"
       },
       "parts": [
         {
@@ -5998,7 +6028,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.34–2.36",
+      "titles": {
+        "en": "The disgrace of retreating from battle",
+        "ne": "युद्धबाट पछि हट्दाको अपकीर्ति",
+        "hi": "युद्ध से पीछे हटने की अपकीर्ति"
+      },
+      "descs": {
+        "en": "People will speak of everlasting shame, worse than death for one held in honour. Great warriors will think he fled from fear, and enemies will mock his strength.",
+        "ne": "सम्मानित व्यक्तिका लागि अपकीर्ति मृत्युभन्दा कठोर हुन्छ। महारथीहरूले डरले भागेको ठान्नेछन्, र शत्रुहरूले पराक्रमको निन्दा गर्नेछन्।",
+        "hi": "सम्मानित व्यक्ति के लिए अपकीर्ति मृत्यु से भी कठोर होती है। महारथी इसे भय से भागना समझेंगे, और शत्रु पराक्रम की निंदा करेंगे।"
+      },
+      "parts": [
         {
           "range": "2.34–2.34",
           "titles": {
@@ -6148,22 +6193,7 @@
               }
             }
           ]
-        }
-      ]
-    },
-    {
-      "range": "2.35–2.38",
-      "titles": {
-        "en": "Disgrace, victory, and equanimity",
-        "ne": "अपयश, विजय र समभाव",
-        "hi": "अपयश, विजय और समभाव"
-      },
-      "descs": {
-        "en": "Other warriors may call Arjuna a coward. Slain, he gains heaven; victorious, he enjoys the earth. The instruction is to hold pleasure and pain, gain and loss, victory and defeat alike.",
-        "ne": "अरू वीरहरूले अर्जुनलाई कायर भनेर अपमान गर्नेछन्। मारिए स्वर्ग, विजयी भए पृथ्वीको सुख पाउँछन्—कृष्ण यही सम्झाउनुहुन्छ। सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान मानेर लडे पाप लाग्दैन।",
-        "hi": "अन्य योद्धा अर्जुन को कायर कहेंगे। मारे जाने पर स्वर्ग मिलता है और विजयी होने पर पृथ्वी का सुख मिलता है। सुख-दुःख, लाभ-हानि और जय-पराजय को समान मानकर लड़ने से पाप नहीं लगता।"
-      },
-      "parts": [
+        },
         {
           "range": "2.35–2.35",
           "titles": {
@@ -6484,7 +6514,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.37–2.38",
+      "titles": {
+        "en": "Slain, heaven; victorious, the earth — fight in equanimity",
+        "ne": "मरे स्वर्ग, जिते पृथ्वीको राज; समभावले लड",
+        "hi": "मरे तो स्वर्ग, जीते तो पृथ्वी का राज; समभाव से लड़ो"
+      },
+      "descs": {
+        "en": "Slain, Arjuna wins heaven; victorious, he enjoys the earth. Holding pleasure and pain, gain and loss, victory and defeat alike, he incurs no sin.",
+        "ne": "मारिए स्वर्ग र विजयी भए पृथ्वीको सुख मिल्छ। सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान मानेर लड्दा पाप लाग्दैन।",
+        "hi": "मारे जाने पर स्वर्ग और विजयी होने पर पृथ्वी का सुख मिलता है। सुख-दुःख, लाभ-हानि और जय-पराजय को समान मानकर लड़ने से पाप नहीं लगता।"
+      },
+      "parts": [
         {
           "range": "2.37–2.37",
           "titles": {
@@ -6647,7 +6692,7 @@
           "titles": {
             "en": "Fight alike in joy, pain, gain, loss, victory, defeat",
             "ne": "सुख-दुःख, लाभ-हानि, जय-पराजय समान गरी लड",
-            "hi": "सुख-दुःख, लाभ-हानि, जय-पराजय सम कर लड़"
+            "hi": "सुख-दुःख, लाभ-हानि, जय-पराजय सम कर लड़ो"
           },
           "descs": {
             "en": "Treating pleasure and pain, gain and loss, victory and defeat alike, he fights without incurring sin.",
@@ -6818,9 +6863,9 @@
     {
       "range": "2.39–2.41",
       "titles": {
-        "en": "Yoga’s wisdom is one-pointed",
-        "ne": "योगबुद्धि एकनिष्ठ हुन्छ",
-        "hi": "योग की बुद्धि एकाग्र होती है"
+        "en": "The turn to yoga: one-pointed wisdom",
+        "ne": "योगतर्फको मोड: एकनिष्ठ बुद्धि",
+        "hi": "योग की ओर: एकाग्र बुद्धि"
       },
       "descs": {
         "en": "The teaching turns from Sāṅkhya to yoga: no sincere effort is lost, and the resolute intellect holds to one aim rather than branching without end.",
@@ -6833,7 +6878,7 @@
           "titles": {
             "en": "Now hear the wisdom of yoga",
             "ne": "अब योगको बुद्धि सुन",
-            "hi": "अब योग की बुद्धि सुन"
+            "hi": "अब योग की बुद्धि सुनो"
           },
           "descs": {
             "en": "Kṛṣṇa moves from the Sāṅkhya wisdom just given to the wisdom of yoga, which loosens the bondage of karma.",
@@ -7790,7 +7835,7 @@
           "titles": {
             "en": "Rise above the three guṇas",
             "ne": "तीन गुण नाघ",
-            "hi": "तीनों गुणों से ऊपर उठ"
+            "hi": "तीनों गुणों से ऊपर उठो"
           },
           "descs": {
             "en": "The Veda deals with the three guṇas; Arjuna is told to rise above them, free of opposites, steady and self-possessed.",
@@ -8062,14 +8107,14 @@
     {
       "range": "2.47–2.50",
       "titles": {
-        "en": "Act without clinging to the fruits",
-        "ne": "फलमा आसक्त नभई कर्म गर",
-        "hi": "फल की आसक्ति छोड़कर कर्म करो"
+        "en": "Act without clinging to fruits; evenness is yoga",
+        "ne": "फलमा आसक्त नभई कर्म गर; समभाव नै योग हो",
+        "hi": "फल की आसक्ति छोड़ कर्म करो; समभाव ही योग है"
       },
       "descs": {
-        "en": "Act without making results your motive, and do not cling to inaction. Evenness in success and failure is yoga; yoga is skill in action.",
-        "ne": "तिम्रो अधिकार कर्ममा मात्र छ, फलमा कहिल्यै होइन; अकर्ममा पनि आसक्त नहोऊ। समभावमा रहेर बुद्धियोगले कर्म गर—योग कर्ममा कौशल हो।",
-        "hi": "तुम्हारा अधिकार केवल कर्म करने में है, उसके फल पर कभी नहीं; अकर्म में भी आसक्त मत हो। सफलता-असफलता में सम रहकर बुद्धियोग से कर्म करो—योग कर्म में कौशल है।"
+        "en": "Act without making results your motive, and do not cling to inaction. Evenness in success and failure is yoga; joined with discernment, yoga is skill in action.",
+        "ne": "तिम्रो अधिकार कर्ममा मात्र छ, फलमा कहिल्यै होइन; अकर्ममा पनि आसक्त नहोऊ। सफलता-असफलतामा समभाव नै योग हो; बुद्धियोगले कर्म गर—योग कर्ममा कौशल हो।",
+        "hi": "तुम्हारा अधिकार केवल कर्म करने में है, उसके फल पर कभी नहीं; अकर्म में भी आसक्त मत हो। सफलता-असफलता में समभाव ही योग है; बुद्धियोग से कर्म करो—योग कर्म में कौशल है।"
       },
       "parts": [
         {
@@ -8077,7 +8122,7 @@
           "titles": {
             "en": "Your right: action, not fruit; don’t cling to inaction",
             "ne": "कर्ममा अधिकार, फलमा होइन; अकर्ममा आसक्ति नराख",
-            "hi": "कर्म में अधिकार, फल में नहीं; अकर्म में आसक्त मत हो"
+            "hi": "कर्म में अधिकार, फल में नहीं; अकर्म में आसक्त मत होओ"
           },
           "descs": {
             "en": "The best-known line of the Gītā: his right is to action alone, never to its fruits — neither fruit as motive nor inaction.",
@@ -8703,7 +8748,7 @@
         "hi": "बुद्धि स्थिर होने पर योग प्राप्त होता है"
       },
       "descs": {
-        "en": "The wise let go of action's fruits and the bonds of birth. When the intellect crosses delusion and rests unmoved in samādhi, yoga is attained.",
+        "en": "The wise let go of action’s fruits and the bonds of birth. When the intellect crosses delusion and rests unmoved in samādhi, yoga is attained.",
         "ne": "कर्मफल त्यागेका ज्ञानी जन्मबन्धनबाट मुक्त हुन्छन्। बुद्धि मोह पार गरेर समाधिमा स्थिर हुँदा योग प्राप्त हुन्छ।",
         "hi": "कर्मफलों का त्याग करने वाले ज्ञानी जन्म-बन्धन से मुक्त होते हैं। बुद्धि मोह से पार होकर समाधि में स्थिर हो जाए, तब योग प्राप्त होता है।"
       },
@@ -9149,14 +9194,14 @@
     {
       "range": "2.54–2.58",
       "titles": {
-        "en": "Arjuna asks: how does the steady sage live?",
-        "ne": "अर्जुन सोध्छन्: स्थितप्रज्ञ कसरी बोल्छन्, बस्छन् र हिँड्छन्?",
-        "hi": "अर्जुन पूछते हैं: स्थितप्रज्ञ कैसे बोलते, बैठते और चलते हैं?"
+        "en": "Arjuna asks; the steady sage is desireless and unshaken",
+        "ne": "अर्जुन सोध्छन्; स्थितप्रज्ञ निष्काम र अविचल हुन्छन्",
+        "hi": "अर्जुन पूछते हैं; स्थितप्रज्ञ निष्काम और अविचल होते हैं"
       },
       "descs": {
-        "en": "Arjuna asks how the steady sage speaks, sits and moves. Kṛṣṇa begins the answer: content in the Self, untroubled by sorrow or joy, with the senses drawn in like a tortoise's limbs.",
-        "ne": "अर्जुनले स्थिर बुद्धि भएको मानिस कसरी बोल्छ, बस्छ र हिँड्छ भनी सोध्छन्। कृष्णको उत्तरमा यस्तो व्यक्ति आत्मामै सन्तुष्ट, दुःख-सुखमा अविचल र कछुवाझैँ इन्द्रिय समेट्ने हुन्छ।",
-        "hi": "अर्जुन पूछते हैं कि स्थिर बुद्धि वाला व्यक्ति कैसे बोलता, बैठता और चलता है। कृष्ण बताते हैं: वह आत्मा में संतुष्ट, सुख-दुःख में अविचल और कछुए की तरह इन्द्रियों को समेटने वाला होता है।"
+        "en": "Arjuna asks how the steady sage speaks, sits, and moves. Kṛṣṇa answers: content in the Self, free of desire, untroubled by sorrow or joy, drawing in the senses like a tortoise’s limbs.",
+        "ne": "अर्जुनले स्थिर बुद्धि भएको मानिस कसरी बोल्छ, बस्छ र हिँड्छ भनी सोध्छन्। कृष्णको उत्तरमा यस्तो व्यक्ति आत्मामै सन्तुष्ट, निष्काम, दुःख-सुखमा अविचल र कछुवाझैँ इन्द्रिय समेट्ने हुन्छ।",
+        "hi": "अर्जुन पूछते हैं कि स्थिर बुद्धि वाला व्यक्ति कैसे बोलता, बैठता और चलता है। कृष्ण बताते हैं: वह आत्मा में संतुष्ट, निष्काम, सुख-दुःख में अविचल और कछुए की तरह इंद्रियों को समेटने वाला होता है।"
       },
       "parts": [
         {
@@ -9164,7 +9209,7 @@
           "titles": {
             "en": "Arjuna asks the marks of steady wisdom",
             "ne": "अर्जुन स्थितप्रज्ञका लक्षण सोध्छन्",
-            "hi": "अर्जुन स्थितप्रज्ञ के लक्षण पूछता है"
+            "hi": "अर्जुन स्थितप्रज्ञ के लक्षण पूछते हैं"
           },
           "descs": {
             "en": "Arjuna asks how one of steady wisdom speaks, sits and moves.",
@@ -10449,12 +10494,12 @@
     {
       "range": "2.62–2.63",
       "titles": {
-        "en": "How desire leads to ruin",
-        "ne": "कामनाबाट विनाशसम्म",
-        "hi": "कामना से विनाश तक"
+        "en": "How brooding and desire lead to ruin",
+        "ne": "विषय-चिन्तन र कामनाबाट विनाशसम्म",
+        "hi": "विषय-चिंतन और कामना से विनाश तक"
       },
       "descs": {
-        "en": "Dwelling on sense objects breeds attachment, desire and anger; anger clouds memory and judgment, and the person is lost.",
+        "en": "Dwelling on sense objects breeds attachment, desire, and anger; anger clouds memory and destroys judgment, until the person is lost.",
         "ne": "विषयको चिन्तनले आसक्ति जन्माउँछ; आसक्तिले कामना र कामनाले क्रोध जन्माउँछ। क्रोधबाट मोह, मोहबाट स्मृतिभ्रम र त्यसबाट बुद्धिको नाश हुन्छ; बुद्धि नष्ट हुँदा मानिस पतन हुन्छ।",
         "hi": "विषयों का चिंतन आसक्ति को जन्म देता है; आसक्ति से कामना और कामना से क्रोध उत्पन्न होता है। क्रोध से मोह, मोह से स्मृति-भ्रम और उससे बुद्धि का नाश होता है; बुद्धि नष्ट होने पर मनुष्य पतित होता है।"
       },
@@ -10741,16 +10786,16 @@
       ]
     },
     {
-      "range": "2.64–2.68",
+      "range": "2.64–2.65",
       "titles": {
-        "en": "Self-control brings serenity",
-        "ne": "संयमले चित्तलाई शान्त बनाउँछ",
-        "hi": "संयम से मन निर्मल और शांत होता है"
+        "en": "Self-control brings serenity and ends sorrow",
+        "ne": "संयमले प्रसन्नता दिन्छ र दुःख मेट्छ",
+        "hi": "संयम से प्रसन्नता मिलती है और दुःख मिटते हैं"
       },
       "descs": {
-        "en": "Moving among sense objects without attraction or aversion, the self-controlled attain serenity. Without peace there is no happiness, and the senses must be mastered.",
-        "ne": "राग-द्वेषरहित र संयमित इन्द्रिय भएको मानिसले विषयहरूबीच विचरण गर्दा चित्तको प्रसन्नता पाउँछ। शान्तिविना सुख छैन; त्यसैले इन्द्रियलाई संयममा राख्नुपर्छ।",
-        "hi": "राग-द्वेष से मुक्त होकर संयमित इन्द्रियों से विषयों में विचरने वाला व्यक्ति मन की निर्मल शांति पाता है। शांति के बिना सुख नहीं; इसलिए इन्द्रियों को संयम में रखना चाहिए।"
+        "en": "Moving among sense objects with mastered senses, free of attraction and aversion, one attains serenity. In that serenity all sorrows cease, and the intellect quickly grows steady.",
+        "ne": "राग-द्वेषरहित र संयमित इन्द्रिय लिएर विषयहरूबीच विचरण गर्दा चित्तको प्रसन्नता मिल्छ। त्यो प्रसन्नतामा सबै दुःख मेटिन्छन् र बुद्धि छिटै स्थिर हुन्छ।",
+        "hi": "राग-द्वेष से मुक्त होकर संयमित इंद्रियों से विषयों में विचरने वाला व्यक्ति मन की प्रसन्नता पाता है। उस प्रसन्नता में सब दुःख समाप्त हो जाते हैं और बुद्धि शीघ्र स्थिर हो जाती है।"
       },
       "parts": [
         {
@@ -11038,7 +11083,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.66–2.68",
+      "titles": {
+        "en": "Without restraint, no peace; withdraw the senses",
+        "ne": "संयमविना शान्ति छैन; इन्द्रियलाई समेट",
+        "hi": "संयम बिना शांति नहीं; इंद्रियों को समेटो"
+      },
+      "descs": {
+        "en": "The undisciplined have no steady wisdom, no meditation, no peace, and no happiness. As wind sweeps a boat on water, wandering senses carry off understanding—therefore draw them back completely.",
+        "ne": "असंयमीमा न बुद्धि हुन्छ, न ध्यान, न शान्ति, न सुख। हावाले पानीमा डुङ्गा बगाएझैँ भट्किरहने इन्द्रियले बुद्धि हरण गर्छन्—त्यसैले इन्द्रियलाई पूर्णतः वशमा राख।",
+        "hi": "असंयमी में न बुद्धि होती है, न ध्यान, न शांति और न सुख। जैसे हवा जल में नाव को बहा ले जाती है, वैसे ही भटकती इंद्रियाँ बुद्धि हर लेती हैं—इसलिए उन्हें पूरी तरह समेट लो।"
+      },
+      "parts": [
         {
           "range": "2.66–2.66",
           "titles": {
@@ -11515,13 +11575,13 @@
     {
       "range": "2.69–2.72",
       "titles": {
-        "en": "The sage reaches the Brāhmī state",
-        "ne": "ज्ञानी ब्राह्मी स्थितिमा पुग्छन्",
-        "hi": "ज्ञानी ब्राह्मी स्थिति को प्राप्त करते हैं"
+        "en": "Unmoved like the ocean: the Brāhmī state",
+        "ne": "समुद्रझैँ अचल: ब्राह्मी स्थिति",
+        "hi": "सागर-सा अचल: ब्राह्मी स्थिति"
       },
       "descs": {
-        "en": "What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter the sage without disturbing him; this is the Brāhmī state.",
-        "ne": "सबैका लागि रात हुने कुरा संयमीका लागि जागरण हुन्छ; पानी समुद्रमा समाएझैँ कामनाहरू समाहित भए पनि ज्ञानी अचल रहन्छ। स्पृहा र अहङ्कार त्यागेको यही ब्राह्मी स्थिति हो।",
+        "en": "What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter without disturbing one free of longing and ego—this is the Brāhmī state.",
+        "ne": "सबै प्राणीका लागि रात हुने कुरा संयमीका लागि जागरण हुन्छ, र संसारका लागि दिन हुने कुरा ज्ञानीका लागि रात हुन्छ। पानी समुद्रमा समाएझैँ कामनाहरू समाहित भए पनि ज्ञानी अचल रहन्छ। स्पृहा र अहङ्कार त्यागेको यही ब्राह्मी स्थिति हो।",
         "hi": "जो सबके लिए रात है, वह संयमी के लिए जागरण है; जो सबके लिए दिन है, वह ज्ञानी के लिए रात है। जल की तरह कामनाएँ उसमें समाती हैं, फिर भी वह सागर-सा अचल रहता है। स्पृहा और अहंकार से मुक्त यही ब्राह्मी स्थिति है।"
       },
       "parts": [

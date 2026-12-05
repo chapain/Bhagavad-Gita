@@ -209,7 +209,7 @@
           "titles": {
             "en": "Seeing the Pāṇḍava formation, Duryodhana nears Droṇa",
             "ne": "पाण्डव व्यूह देखेर दुर्योधन द्रोणाचार्यकहाँ पुग्छन्",
-            "hi": "पांडव व्यूह देख दुर्योधन द्रोणाचार्य के पास जाता है"
+            "hi": "पांडव व्यूह देख दुर्योधन द्रोणाचार्य के पास जाते हैं"
           },
           "descs": {
             "en": "Duryodhana sees the Pāṇḍava army drawn up for battle and goes to his teacher Droṇa.",
@@ -539,12 +539,12 @@
       "titles": {
         "en": "Duryodhana names the warriors of both armies",
         "ne": "दुर्योधन दुवै पक्षका वीरहरूको नाम लिन्छन्",
-        "hi": "दुर्योधन दोनों पक्षों के वीरों का नाम गिनाता है"
+        "hi": "दुर्योधन दोनों पक्षों के वीरों के नाम गिनाते हैं"
       },
       "descs": {
         "en": "He first names the Pāṇḍava champions, then his own commanders and fighters.",
         "ne": "पहिले पाण्डव पक्षका वीरहरू, त्यसपछि आफ्ना सेनापति र योद्धाहरूको नाम सुनाउँछन्।",
-        "hi": "पहले पांडव पक्ष के वीरों, फिर अपनी सेना के सेनापतियों और योद्धाओं का नाम बताता है।"
+        "hi": "पहले पांडव पक्ष के वीरों, फिर अपनी सेना के सेनापतियों और योद्धाओं के नाम बताते हैं।"
       },
       "parts": [
         {
@@ -721,9 +721,9 @@
         {
           "range": "1.05–1.05",
           "titles": {
-            "en": "More Pāṇḍava champions",
-            "ne": "थप पाण्डव महारथीहरू",
-            "hi": "अन्य पाण्डव महारथी"
+            "en": "More Pāṇḍava kings and champions named",
+            "ne": "थप पाण्डव राजा र वीरहरूको नाम",
+            "hi": "और पांडव राजाओं व वीरों के नाम"
           },
           "descs": {
             "en": "The list continues with more allied kings and champions.",
@@ -1529,7 +1529,7 @@
       "descs": {
         "en": "Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma.",
         "ne": "दुवै सेनाको बल तुलना गरेपछि दुर्योधनले सबैलाई आ-आफ्नो मोर्चामा रहन र भीष्मको रक्षा गर्न भन्छन्।",
-        "hi": "दोनों सेनाओं का बल तौलने के बाद वह सबको अपने-अपने मोर्चे पर डटे रहने और भीष्म की रक्षा करने को कहता है।"
+        "hi": "दोनों सेनाओं का बल तौलने के बाद वे सबको अपने-अपने मोर्चे पर डटे रहने और भीष्म की रक्षा करने को कहते हैं।"
       },
       "parts": [
         {
@@ -1865,7 +1865,7 @@
           "range": "1.12–1.12",
           "titles": {
             "en": "To cheer Duryodhana, Bhīṣma roars and blows his conch",
-            "ne": "दुर्योधनलाई हर्षित गर्न भीष्मले सिंहनाद र शङ्खनाद गर्छन्",
+            "ne": "दुर्योधनलाई हर्षित गर्न भीष्म सिंहनाद र शङ्खनाद गर्छन्",
             "hi": "दुर्योधन को हर्षित करने भीष्म सिंहनाद और शंखनाद करते हैं"
           },
           "descs": {
@@ -2199,16 +2199,16 @@
         "hi": "पांडवों का शंखनाद कौरवों को हिला देता है"
       },
       "descs": {
-        "en": "Kṛṣṇa and Arjuna lead the reply; Bhīma and the other Pāṇḍava heroes sound their conches.",
-        "ne": "जवाफमा कृष्ण र अर्जुनले शङ्ख बजाउँछन्; भीमसहित अरू पाण्डव वीरहरू आफ्ना शङ्ख बजाउँछन्।",
-        "hi": "कृष्ण और अर्जुन उत्तर की शुरुआत करते हैं; भीम सहित अन्य पांडव वीर अपने-अपने शंख बजाते हैं।"
+        "en": "Kṛṣṇa and Arjuna lead the reply; Bhīma and the other Pāṇḍava heroes sound their conches, and the uproar shatters Kaurava hearts.",
+        "ne": "जवाफमा कृष्ण र अर्जुनले शङ्ख बजाउँछन्; भीमसहित अरू पाण्डव वीरहरूको शङ्खनादले कौरवहरूको हृदय थर्काउँछ।",
+        "hi": "कृष्ण और अर्जुन उत्तर की शुरुआत करते हैं; भीम सहित अन्य पांडव वीरों का शंखनाद कौरवों के हृदय विदीर्ण कर देता है।"
       },
       "parts": [
         {
           "range": "1.14–1.14",
           "titles": {
             "en": "Kṛṣṇa and Arjuna sound their conches",
-            "ne": "कृष्ण र अर्जुनले दिव्य शङ्ख बजाउँछन्",
+            "ne": "कृष्ण र अर्जुन दिव्य शङ्ख बजाउँछन्",
             "hi": "कृष्ण और अर्जुन अपने दिव्य शंख बजाते हैं"
           },
           "descs": {
@@ -3123,14 +3123,14 @@
     {
       "range": "1.20–1.25",
       "titles": {
-        "en": "Arjuna asks to see the armies",
-        "ne": "अर्जुन दुवै सेना हेर्न चाहन्छन्",
-        "hi": "अर्जुन दोनों सेनाओं को देखना चाहते हैं"
+        "en": "Arjuna asks to see the armies; Kṛṣṇa halts between them",
+        "ne": "अर्जुन सेना हेर्न माग्छन्; कृष्ण रथ बीचमा रोक्नुहुन्छ",
+        "hi": "अर्जुन सेना देखने को कहते हैं; कृष्ण रथ बीच में रोकते हैं"
       },
       "descs": {
-        "en": "Kṛṣṇa answers by placing the chariot before the assembled Kurus and inviting Arjuna to look.",
-        "ne": "कृष्णले रथलाई भेला भएका कुरुहरूका सामु राखेर अर्जुनलाई तिनलाई हेर्न भन्नुहुन्छ।",
-        "hi": "कृष्ण रथ को एकत्र कुरुओं के सामने रखकर अर्जुन से उन्हें देखने को कहते हैं।"
+        "en": "Raising his bow as battle nears, Arjuna asks to see whom he must fight; Kṛṣṇa places the chariot before Bhīṣma and Droṇa and bids him behold the Kurus.",
+        "ne": "युद्ध सुरु हुनै लाग्दा अर्जुनले लड्नुपर्ने योद्धाहरू हेर्न माग्छन्; कृष्णले रथलाई भीष्म र द्रोणका सामु राखेर कुरुहरूलाई हेर्न भन्नुहुन्छ।",
+        "hi": "युद्ध आरंभ होने से पहले अर्जुन देखने की इच्छा करते हैं कि किनसे लड़ना है; कृष्ण रथ को भीष्म और द्रोण के सामने रोककर कुरुओं को देखने को कहते हैं।"
       },
       "parts": [
         {
@@ -3138,7 +3138,7 @@
           "titles": {
             "en": "Arjuna raises his bow as battle nears",
             "ne": "युद्ध सुरु हुन लाग्दा अर्जुन धनुष उठाउँछन्",
-            "hi": "युद्ध शुरू होने से पहले अर्जुन धनुष उठाता है"
+            "hi": "युद्ध शुरू होने से पहले अर्जुन धनुष उठाते हैं"
           },
           "descs": {
             "en": "As the fighting is about to begin, Arjuna sees the Kauravas in array and raises his bow.",
@@ -4113,17 +4113,17 @@
         "hi": "स्वजनों को देखकर अर्जुन विचलित होते हैं"
       },
       "descs": {
-        "en": "Compassion turns physical: Arjuna’s limbs fail, his mouth dries, and his mind reels.",
-        "ne": "करुणा बढ्दै जाँदा शरीर र मन डगमगाउँछन्—अङ्ग शिथिल हुन्छन्, मुख सुक्छ र चित्त अस्थिर हुन्छ।",
-        "hi": "करुणा बढ़ते ही शरीर और मन डगमगाने लगते हैं—अंग शिथिल होते हैं, मुँह सूखता है और चित्त अस्थिर हो जाता है।"
+        "en": "Seeing teachers, kinsmen, and friends on both sides, compassion turns physical: his limbs fail, his mouth dries, his bow slips, and his mind reels.",
+        "ne": "दुवैतर्फ गुरु, आफन्त र मित्र देख्दा करुणा बढ्छ र शरीर-मन डगमगाउँछन्—अङ्ग शिथिल हुन्छन्, मुख सुक्छ, गाण्डीव खस्छ र चित्त अस्थिर हुन्छ।",
+        "hi": "दोनों ओर गुरु, स्वजन और मित्र देखकर करुणा उमड़ती है और शरीर-मन डगमगा जाते हैं—अंग शिथिल होते हैं, मुँह सूखता है, गांडीव छूटता है और चित्त अस्थिर हो जाता है।"
       },
       "parts": [
         {
           "range": "1.26–1.26",
           "titles": {
             "en": "Arjuna sees teachers and relatives",
-            "ne": "अर्जुनले गुरु र आफन्तहरू देख्छन्",
-            "hi": "अर्जुन गुरु और संबंधियों को देखता है"
+            "ne": "अर्जुन गुरु र आफन्तहरू देख्छन्",
+            "hi": "अर्जुन गुरु और संबंधियों को देखते हैं"
           },
           "descs": {
             "en": "Arjuna sees fathers, grandfathers, teachers, uncles, brothers, sons and friends standing in the ranks.",
@@ -6189,8 +6189,8 @@
       },
       "descs": {
         "en": "He links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.",
-        "ne": "उनको तर्कमा कुलविनाशले अधर्म र वर्णसङ्कर ल्याउँछ, कुलधर्म र पितृकर्म नष्ट गर्छ, र पितृहरूलाई पिण्ड-पानीका अर्पणबाट वञ्चित गर्छ।",
-        "hi": "उनके अनुसार कुल-विनाश से अधर्म और वर्णसंकर फैलेंगे, कुलधर्म और पितृकर्म लुप्त होंगे, और पितरों को पिंड और जल के अर्पण नहीं मिलेंगे।"
+        "ne": "उनको तर्कमा कुलविनाशले अधर्म र वर्णसङ्कर ल्याउँछ, कुलधर्म र जातिधर्म नष्ट गर्छ, र पितृहरूलाई पिण्ड-पानीका अर्पणबाट वञ्चित गर्छ।",
+        "hi": "उनके अनुसार कुल-विनाश से अधर्म और वर्णसंकर फैलेंगे, कुलधर्म और जातिधर्म लुप्त होंगे, और पितरों को पिंड और जल के अर्पण नहीं मिलेंगे।"
       },
       "parts": [
         {
@@ -7290,14 +7290,14 @@
     {
       "range": "1.45–1.47",
       "titles": {
-        "en": "A great sin, an unarmed death, and grief",
-        "ne": "महापाप, निःशस्त्र मृत्यु र शोक",
-        "hi": "महापाप, निहत्थी मृत्यु और शोक"
+        "en": "A great sin—better killed unarmed; Arjuna drops his bow in grief",
+        "ne": "महापाप—निःशस्त्र मारिनु बेस; अर्जुन शोकमा धनुष बिसाउँछन्",
+        "hi": "महापाप—निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं"
       },
       "descs": {
-        "en": "He calls the choice a great sin and would rather be killed unarmed; his final words give way to grief.",
-        "ne": "अर्जुन यसलाई ठूलो पाप ठान्छन् र निःशस्त्र मारिनु बेस भन्छन्; अन्तिम वचनपछि उनी शोकमा डुब्छन्।",
-        "hi": "वे इसे बड़ा पाप मानते हैं और निहत्थे मारे जाना बेहतर समझते हैं; अंतिम वचनों के बाद शोक छा जाता है।"
+        "en": "He calls the choice a great sin and would rather be killed unarmed; laying down his bow and arrows, he sinks down in grief.",
+        "ne": "अर्जुन यसलाई ठूलो पाप ठान्छन् र निःशस्त्र मारिनु बेस भन्छन्; धनुषबाण बिसाएर उनी शोकमा डुब्छन्।",
+        "hi": "वे इसे बड़ा पाप मानते हैं और निहत्थे मारे जाना बेहतर समझते हैं; धनुष-बाण रखकर वे शोक में बैठ जाते हैं।"
       },
       "parts": [
         {
@@ -7647,7 +7647,7 @@
           "titles": {
             "en": "Grief-stricken, Arjuna lays down his bow and sits",
             "ne": "शोकले व्यथित अर्जुन धनुष-बाण त्यागेर रथमा बस्छन्",
-            "hi": "शोक से व्यथित अर्जुन धनुष-बाण छोड़ रथ में बैठता है"
+            "hi": "शोक से व्यथित अर्जुन धनुष-बाण छोड़ रथ में बैठते हैं"
           },
           "descs": {
             "en": "Having spoken, he sits down in the chariot, drops his bow and arrows, overwhelmed with grief — the stage is set for the teaching.",

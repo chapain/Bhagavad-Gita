@@ -234,7 +234,7 @@ for (const c of DATA) {
 ok(redundantFields.length === 0, `compact schema has no duplicate labels or derived verse fields (${redundantFields.slice(0,3).join(',') || 'clean'})`);
 
 const allThemes = DATA.flatMap(c => c.themes);
-ok(allThemes.length === 169, `169 themes (got ${allThemes.length})`);
+ok(allThemes.length === 189, `189 themes (got ${allThemes.length})`);
 const mapContract = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 for (const chapter of DATA) {
   ok(chapter.themes.map(t=>t.range).join('|') === mapContract.approved_maps[chapter.num].join('|'),
@@ -242,13 +242,14 @@ for (const chapter of DATA) {
 }
 const ch2Themes = DATA[1].themes;
 const CH2_THEME_RANGES = [
-  '2.01–2.03', '2.04–2.06', '2.07–2.10', '2.11–2.15', '2.16–2.18',
-  '2.19–2.21', '2.22–2.25', '2.26–2.30', '2.31–2.34', '2.35–2.38',
-  '2.39–2.41', '2.42–2.46', '2.47–2.50', '2.51–2.53', '2.54–2.58',
-  '2.59–2.61', '2.62–2.63', '2.64–2.68', '2.69–2.72'
+  '2.01–2.03', '2.04–2.06', '2.07–2.10', '2.11–2.13', '2.14–2.15',
+  '2.16–2.18', '2.19–2.21', '2.22–2.25', '2.26–2.28', '2.29–2.30',
+  '2.31–2.33', '2.34–2.36', '2.37–2.38', '2.39–2.41', '2.42–2.46',
+  '2.47–2.50', '2.51–2.53', '2.54–2.58', '2.59–2.61', '2.62–2.63',
+  '2.64–2.65', '2.66–2.68', '2.69–2.72'
 ];
-ok(ch2Themes.length === 19 && ch2Themes.map(t => t.range).join('|') === CH2_THEME_RANGES.join('|'),
-   'chapter 2 follows the approved 19-theme verse map');
+ok(ch2Themes.length === 23 && ch2Themes.map(t => t.range).join('|') === CH2_THEME_RANGES.join('|'),
+   'chapter 2 follows the approved 23-theme verse map');
 ok(ch2Themes.every(t => t.parts.reduce((n, p) => n + p.sutras.length, 0) <= 5),
    'chapter 2 themes contain no more than five verses');
 const ch17Themes = DATA[16].themes;
@@ -266,10 +267,10 @@ ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity'
    && ch17Austerity.titles.ne === 'तपका तीन प्रकार'
    && ch17Austerity.titles.hi === 'तपस्या के तीन प्रकार'
    && ch17Asat && ch17Asat.titles.en === 'Without faith, an act counts for nothing'
-   && ch17Asat.titles.ne === 'श्रद्धा बिनाको कर्मको कुनै मूल्य छैन'
-   && ch17Asat.titles.hi === 'श्रद्धा बिना किया कर्म का कोई मूल्य नहीं'
-   && ch17Austerity.descs.en.includes('without desire for fruit')
-   && ch17Austerity.descs.ne.includes('फलको इच्छा नराखी')
+   && ch17Asat.titles.ne === 'श्रद्धाविनाको कर्मको कुनै मूल्य छैन'
+   && ch17Asat.titles.hi === 'श्रद्धा बिना किए कर्म का कोई मूल्य नहीं'
+   && ch17Austerity.descs.en.includes('no desire for fruit')
+   && ch17Austerity.descs.ne.includes('फलको इच्छाविना')
    && ch17Austerity.descs.hi.includes('फल की इच्छा के बिना')
    && ch17Asat.descs.en.includes('called Asat')
    && ch17Asat.descs.ne.includes('असत्')
@@ -332,7 +333,7 @@ ok(ch18SattvicRenouncer.titles.en === 'Unpleasant acts not hated, pleasant ones 
    && reviewedPage(18).includes(ch18SattvicRenouncer.titles.en),
    '18.10 preserves the unpleasant/pleasant action contrast ×3');
 const ch3Enemy = reviewedTheme(3,'3.36');
-ok(ch3Enemy.titles.en === 'Desire and anger conceal wisdom'
+ok(ch3Enemy.titles.en === 'What drives sin? Desire and anger veil wisdom'
    && ch3Enemy.descs.ne.includes('सर्वभक्षी शत्रु') && ch3Enemy.descs.hi.includes('सर्वभक्षी शत्रु')
    && reviewedPage(3).includes(ch3Enemy.titles.en),
    'chapter 3 retains the all-devouring enemy and its correct thematic location ×3');
@@ -374,13 +375,13 @@ ok(ch8Always.titles.en === 'Easily reached by one who remembers me always'
    && ch8Path.descs.ne.includes('उत्तरायण') && ch8Path.descs.hi.includes('दक्षिणायन')
    && reviewedPage(8).includes('The bright path and the returning path'),
    'chapter 8 separates no-return practice from cosmic return without losing the path facts');
-const ch9Soma = reviewedPart(9,'9.20'), ch9Care = reviewedTheme(9,'9.22');
-ok(ch9Care.range === '9.20–9.25' && ch9Soma.titles.en === 'Soma drinkers seek heaven'
+const ch9Soma = reviewedPart(9,'9.20'), ch9Heaven = reviewedTheme(9,'9.20'), ch9Care = reviewedTheme(9,'9.22');
+ok(ch9Heaven.range === '9.20–9.21' && ch9Care.range === '9.22–9.25' && ch9Soma.titles.en === 'Soma drinkers seek heaven'
    && ch9Soma.titles.ne.includes('स्वर्ग खोज्छन्') && ch9Soma.titles.hi.includes('स्वर्ग चाहते हैं')
    && ch9Care.descs.en.includes('supplies what devotees lack and protects what they have')
-   && ch9Care.descs.en.includes('Heaven’s pleasures end')
+   && ch9Heaven.descs.en.includes('Heaven’s pleasures end')
    && reviewedPage(9).includes(ch9Care.titles.en),
-   'chapter 9 pairs finite reward with sustained devotion, preserving the approved pearl');
+   'chapter 9 distinguishes finite heavenly reward from sustained devotion, preserving the approved pearl');
 const ch10Part = reviewedPart(10,'10.16');
 ok(ch10Part.descs.ne.includes('नछोडी बताइदिन')
    && ch10Part.descs.hi.includes('बिना कुछ छोड़े')
@@ -658,7 +659,7 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
 // liability rather than a help, so the build checks the facts it states.
 {
   const pm = fs.readFileSync(path.join(__dirname, 'PROJECT.md'), 'utf8');
-  ok(/18 chapters · 169 themes · 700 parts · 700 verses/.test(pm),
+  ok(/18 chapters · 189 themes · 700 parts · 700 verses/.test(pm),
      'PROJECT.md states the current totals');
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(pm),
      `PROJECT.md states the current UI key count (${Object.keys(UI.en).length})`);

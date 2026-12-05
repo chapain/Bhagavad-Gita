@@ -16,14 +16,14 @@
     {
       "range": "15.01–15.04",
       "titles": {
-        "en": "Cut the world-tree and seek its source",
-        "ne": "संसारवृक्ष काटेर मूल स्रोत खोज",
-        "hi": "संसारवृक्ष काटकर मूल स्रोत खोजो"
+        "en": "Cut the inverted world-tree and seek its source",
+        "ne": "उल्टो संसारवृक्ष काटेर मूल स्रोत खोज",
+        "hi": "उल्टा संसारवृक्ष काटकर मूल स्रोत खोजो"
       },
       "descs": {
-        "en": "The upside-down tree grows through guṇas and attachment to action. Cut its roots with detachment, then seek the primal Person and the state without return.",
-        "ne": "उल्टो संसारवृक्ष गुण र कर्मासक्तिबाट फैलिन्छ। वैराग्यको शस्त्रले यसको जरा काटेर आदिपुरुष र पुनरागमन नहुने पद खोज।",
-        "hi": "उल्टा संसारवृक्ष गुण और कर्मासक्ति से फैलता है। वैराग्य के शस्त्र से इसकी जड़ काटकर आदिपुरुष और पुनरागमन रहित पद खोजो।"
+        "en": "The imperishable aśvattha tree grows roots above and branches below, nourished by the guṇas and karma’s bonds. Cut its deep roots with firm detachment, then seek the primal Person and the goal of no return.",
+        "ne": "अविनाशी अश्वत्थ वृक्षको जरा माथि र हाँगा तल छन्, गुण र कर्मासक्तिले पोषित। दृढ वैराग्यको शस्त्रले यसको जरा काटेर आदिपुरुष र नफर्किने पद खोज।",
+        "hi": "अविनाशी अश्वत्थ वृक्ष की जड़ें ऊपर और शाखाएँ नीचे हैं, गुणों और कर्मासक्ति से पोषित। दृढ़ वैराग्य के शस्त्र से इसकी जड़ काटकर आदिपुरुष और पुनरागमन-रहित पद खोजो।"
       },
       "parts": [
         {
@@ -806,14 +806,14 @@
     {
       "range": "15.05–15.06",
       "titles": {
-        "en": "Who reaches the imperishable abode",
-        "ne": "अविनाशी धाममा को पुग्छ",
-        "hi": "अविनाशी धाम तक कौन पहुँचता है"
+        "en": "The self-luminous abode of no return",
+        "ne": "स्वयंप्रकाश अविनाशी परमधाम",
+        "hi": "स्वयंप्रकाश अविनाशी परमधाम"
       },
       "descs": {
-        "en": "Free of pride, delusion and attachment, established in the Self and beyond pleasure and pain, the undeluded reach the supreme abode. Sun, moon and fire do not light it; there is no return.",
-        "ne": "मान, मोह र आसक्तिबाट मुक्त, आत्मामा नित्य स्थित र सुख-दुःखका द्वन्द्वबाट मुक्त व्यक्ति परमधाम पुग्छ। त्यहाँ सूर्य, चन्द्र वा अग्निले प्रकाश दिँदैनन्; पुनरागमन हुँदैन।",
-        "hi": "मान, मोह और आसक्ति से मुक्त, आत्मा में नित्य स्थित और सुख-दुःख के द्वंद्व से मुक्त व्यक्ति परमधाम पहुँचता है। उसे सूर्य, चंद्र या अग्नि प्रकाशित नहीं करते; पुनरागमन नहीं होता।"
+        "en": "Free of pride, delusion, and attachment, ever steady in the Self beyond pleasure and pain, the wise reach that supreme abode—neither sun, moon, nor fire lights it, and none who go there return.",
+        "ne": "मान, मोह र आसक्तिबाट मुक्त, द्वन्द्वरहित र आत्मामा नित्य स्थित ज्ञानीहरू परमधाम पुग्छन्—न सूर्य, न चन्द्र, न अग्निले त्यसलाई उज्यालो पार्छन्, र त्यहाँबाट कोही फर्किँदैन।",
+        "hi": "मान, मोह और आसक्ति से मुक्त, द्वंद्वरहित और आत्मा में नित्य स्थित ज्ञानी परमधाम पहुँचते हैं—उसे सूर्य, चंद्र या अग्नि प्रकाशित नहीं करते, और वहाँ से कोई नहीं लौटता।"
       },
       "parts": [
         {
@@ -1149,14 +1149,14 @@
     {
       "range": "15.07–15.11",
       "titles": {
-        "en": "The soul’s journey and the eyes that see it",
-        "ne": "जीवको यात्रा र त्यसलाई देख्ने दृष्टि",
-        "hi": "जीव की यात्रा और उसे देखने वाली दृष्टि"
+        "en": "The soul’s journey—and who has eyes to see it",
+        "ne": "जीवको यात्रा—र त्यसलाई देख्ने दृष्टि",
+        "hi": "जीव की यात्रा—और उसे देखने वाली दृष्टि"
       },
       "descs": {
-        "en": "The living soul — an eternal portion of Kṛṣṇa — carries mind and senses from body to body, as wind carries fragrance. The disciplined see this; the deluded fail to recognise it.",
-        "ne": "जीव — कृष्णकै सनातन अंश — हावाले सुगन्ध बोकेझैँ मन र इन्द्रियलाई एक देहबाट अर्को देहमा लैजान्छ। संयमीले यसलाई देख्छ; मूढले चिन्दैन।",
-        "hi": "जीव — कृष्ण का ही सनातन अंश — वायु के गंध ढोने जैसा मन और इंद्रियाँ देह से देह तक ले जाता है। संयमी इसे देखता है; मूढ़ पहचान नहीं पाता।"
+        "en": "An eternal portion of the Lord becomes the living soul, drawing mind and senses across bodies as wind carries scent. Striving yogis see it clearly; the deluded and unrefined miss it completely.",
+        "ne": "प्रभुकै सनातन अंश बनेको जीव हावाले सुगन्ध बोकेझैँ मन र इन्द्रियलाई देहबाट देहमा लैजान्छ। प्रयत्नशील योगीले यसलाई देख्छन्; मूढ र अशुद्ध चित्तवालाले चिन्दैनन्।",
+        "hi": "प्रभु का ही सनातन अंश जीव बनकर वायु के गंध ले जाने की तरह मन और इंद्रियों को देह से देह में ले जाता है। प्रयत्नशील योगी इसे देखते हैं; मूढ़ और अशुद्ध चित्त वाले नहीं पहचानते।"
       },
       "parts": [
         {
@@ -1949,14 +1949,14 @@
     {
       "range": "15.12–15.15",
       "titles": {
-        "en": "The Lord sustains world, body and understanding",
-        "ne": "प्रभुले जगत्, देह र बोध धान्नुहुन्छ",
-        "hi": "प्रभु जगत, देह और बोध धारण करते हैं"
+        "en": "I sustain world, body, and the heart’s memory",
+        "ne": "जगत्, देह र हृदयको स्मृति म नै धान्छु",
+        "hi": "जगत, देह और हृदय की स्मृति मैं ही थामता हूँ"
       },
       "descs": {
-        "en": "Light, nourishment, digestion, memory, knowledge and forgetfulness arise from Kṛṣṇa. Seated in every heart, he is the one to be known through the Vedas.",
-        "ne": "प्रकाश, पोषण, पाचन, स्मृति, ज्ञान र विस्मृति कृष्णबाट आउँछन्। हरेक हृदयमा बसेर उहाँ वेदद्वारा जानिनुपर्ने तत्त्व हुनुहुन्छ।",
-        "hi": "प्रकाश, पोषण, पाचन, स्मृति, ज्ञान और विस्मृति कृष्ण से आते हैं। हर हृदय में स्थित वे वेदों द्वारा जानने योग्य तत्त्व हैं।"
+        "en": "The radiance of sun, moon, and fire, earth’s nourishment, digestive fire, and memory, knowledge, and forgetfulness all flow from Kṛṣṇa—seated in every heart as the one to be known through the Vedas.",
+        "ne": "सूर्य-चन्द्र-अग्निको तेज, पृथ्वीको पोषण, जठराग्नि अनि स्मृति, ज्ञान र विस्मृति सबै कृष्णबाटै आउँछन्—हरेक हृदयमा बसेर उहाँ वेदद्वारा जानिनुपर्ने तत्त्व हुनुहुन्छ।",
+        "hi": "सूर्य-चंद्र-अग्नि का तेज, पृथ्वी का पोषण, जठराग्नि तथा स्मृति, ज्ञान और विस्मृति सब कृष्ण से ही आते हैं—हर हृदय में स्थित वे वेदों द्वारा जानने योग्य तत्त्व हैं।"
       },
       "parts": [
         {
@@ -2133,9 +2133,9 @@
         {
           "range": "15.13–15.13",
           "titles": {
-            "en": "I sustain all",
-            "ne": "म सबै धान्छु",
-            "hi": "मैं सब धारण करता हूँ"
+            "en": "I sustain earth’s beings and nourish plants",
+            "ne": "पृथ्वीमा प्राणी धान्छु र चन्द्र भई वनस्पति पोष्छु",
+            "hi": "पृथ्वी में प्राणी थामता हूँ, चंद्र बन वनस्पति पोषता हूँ"
           },
           "descs": {
             "en": "Entering the earth he supports all beings, and as the sap-giving moon he nourishes all plants.",
@@ -2648,14 +2648,14 @@
     {
       "range": "15.16–15.20",
       "titles": {
-        "en": "The Supreme Person beyond both kinds of being",
+        "en": "The Supreme Person beyond perishable and imperishable",
         "ne": "क्षर र अक्षरभन्दा परका पुरुषोत्तम",
         "hi": "क्षर और अक्षर से परे पुरुषोत्तम"
       },
       "descs": {
-        "en": "Beyond the perishable and imperishable stands the sustaining Supreme Person. Knowing Kṛṣṇa as Puruṣottama brings wholehearted worship and completes this secret teaching.",
-        "ne": "क्षर र अक्षरभन्दा पर सबैलाई धान्ने उत्तम पुरुष हुनुहुन्छ। कृष्णलाई पुरुषोत्तम जानेर पूर्ण भावले भजन गर्दा यो गुह्य शिक्षाको ज्ञान सिद्ध हुन्छ।",
-        "hi": "क्षर और अक्षर से परे सबको धारण करने वाले उत्तम पुरुष हैं। कृष्ण को पुरुषोत्तम जानकर पूर्ण भाव से भजन करना इस गुह्य शिक्षा का फल है।"
+        "en": "Beyond both the perishable and imperishable stands the sustaining Supreme Person, Puruṣottama. Knowing Kṛṣṇa thus brings wholehearted worship, full wisdom, and completion of this most secret teaching.",
+        "ne": "क्षर र अक्षर दुवैभन्दा पर सबैलाई धान्ने उत्तम पुरुष—पुरुषोत्तम—हुनुहुन्छ। कृष्णलाई यसरी जानेर पूर्ण भावले भज्नेले यो परम गुह्य शिक्षाको सिद्धि पाउँछ।",
+        "hi": "क्षर और अक्षर दोनों से परे सबको धारण करने वाले उत्तम पुरुष—पुरुषोत्तम—हैं। कृष्ण को ऐसे जानकर पूर्ण भाव से भजन करना इस परम गुह्य शिक्षा की सिद्धि है।"
       },
       "parts": [
         {
@@ -2832,9 +2832,9 @@
         {
           "range": "15.17–15.17",
           "titles": {
-            "en": "The supreme person",
-            "ne": "परम पुरुष",
-            "hi": "परम पुरुष"
+            "en": "Beyond both stands the eternal Supreme Person",
+            "ne": "दुवैभन्दा पर तीनै लोक धान्ने उत्तम पुरुष",
+            "hi": "दोनों से परे तीनों लोक धारण करने वाले उत्तम पुरुष"
           },
           "descs": {
             "en": "But there is another, the supreme Person, called the supreme Self, who enters the three worlds and sustains them.",
@@ -3310,9 +3310,9 @@
         {
           "range": "15.20–15.20",
           "titles": {
-            "en": "The secret teaching",
-            "ne": "गोप्य शिक्षा",
-            "hi": "गुह्य शिक्षा"
+            "en": "Knowing this secret teaching brings fulfilment",
+            "ne": "यो गुह्य शास्त्र जानेर व्यक्ति कृतकृत्य हुन्छ",
+            "hi": "यह गुह्य शास्त्र जानकर व्यक्ति कृतकृत्य होता है"
           },
           "descs": {
             "en": "The chapter closes: this is the most secret teaching; one who understands it is wise and has done what was to be done.",

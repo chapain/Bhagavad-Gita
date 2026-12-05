@@ -16,14 +16,14 @@
     {
       "range": "8.01–8.04",
       "titles": {
-        "en": "Arjuna’s questions and Kṛṣṇa’s definitions",
-        "ne": "अर्जुनका प्रश्न र कृष्णको परिभाषा",
-        "hi": "अर्जुन के प्रश्न और कृष्ण की परिभाषाएँ"
+        "en": "Arjuna asks seven questions; Kṛṣṇa defines each",
+        "ne": "अर्जुनका सात प्रश्न र कृष्णका परिभाषा",
+        "hi": "अर्जुन के सात प्रश्न और कृष्ण की परिभाषाएँ"
       },
       "descs": {
-        "en": "Arjuna asks about Brahman, adhyātma, action, the elements, deities and sacrifice. Kṛṣṇa defines them before explaining remembrance at death.",
-        "ne": "अर्जुनले ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव र अधियज्ञबारे सोध्छन्। मृत्युकालको स्मरण बताउनुअघि कृष्णले यी शब्दको अर्थ खोल्नुहुन्छ।",
-        "hi": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञ पर प्रश्न करता है। मृत्यु के स्मरण की शिक्षा से पहले कृष्ण इनके अर्थ खोलते हैं।"
+        "en": "Arjuna asks about Brahman, adhyātma, action, the elements, deities, sacrifice, and knowing Kṛṣṇa at death. Kṛṣṇa concisely defines each term before turning to the final moment.",
+        "ne": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ र मृत्युकालको स्मरणबारे सोध्छन्। अन्तिम क्षणको उपदेशअघि कृष्ण हरेक शब्दको संक्षिप्त परिभाषा दिनुहुन्छ।",
+        "hi": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ और मृत्युकाल के स्मरण पर प्रश्न करते हैं। अंतिम क्षण की शिक्षा से पहले कृष्ण हर पद की संक्षिप्त परिभाषा देते हैं।"
       },
       "parts": [
         {
@@ -378,9 +378,9 @@
         {
           "range": "8.03–8.03",
           "titles": {
-            "en": "Brahman, adhyātma, karma",
-            "ne": "ब्रह्म, अध्यात्म, कर्म",
-            "hi": "ब्रह्म, अध्यात्म, कर्म"
+            "en": "Brahman, inner nature, and creative action",
+            "ne": "अक्षर ब्रह्म, स्वभाव अध्यात्म र सृष्टिकर्म",
+            "hi": "अक्षर ब्रह्म, स्वभाव अध्यात्म और सृष्टिकर्म"
           },
           "descs": {
             "en": "Kṛṣṇa defines them: the Imperishable is Brahman, one’s own nature is adhyātma, and the creative impulse is karma.",
@@ -528,9 +528,9 @@
         {
           "range": "8.04–8.04",
           "titles": {
-            "en": "Adhibhūta, adhidaiva, adhiyajña",
-            "ne": "अधिभूत, अधिदैव, अधियज्ञ",
-            "hi": "अधिभूत, अधिदैव, अधियज्ञ"
+            "en": "Elements, cosmic Person, and Lord of sacrifice",
+            "ne": "अधिभूत प्रकृति, अधिदैव पुरुष र अधियज्ञ म",
+            "hi": "अधिभूत प्रकृति, अधिदैव पुरुष और अधियज्ञ मैं"
           },
           "descs": {
             "en": "Adhibhūta is perishable nature, the Puruṣa is adhidaivata, and Kṛṣṇa himself is the adhiyajña in the body.",
@@ -685,16 +685,16 @@
       ]
     },
     {
-      "range": "8.05–8.10",
+      "range": "8.05–8.07",
       "titles": {
-        "en": "Lifelong remembrance shapes the final thought",
-        "ne": "जीवनभरको स्मरणले अन्तिम चिन्तन बनाउँछ",
-        "hi": "जीवनभर का स्मरण अंतिम चिंतन बनाता है"
+        "en": "The final thought guides rebirth: remember me",
+        "ne": "अन्तिम चिन्तनले गति तय गर्छ: मलाई सधैँ सम्झ",
+        "hi": "अंतिम चिंतन गति तय करता है: मुझे सदा स्मरण करो"
       },
       "descs": {
-        "en": "The final remembered state directs departure. Therefore remember Kṛṣṇa while acting; steady practice, devotion and yogic concentration prepare the last moment.",
-        "ne": "अन्त्यमा सम्झेको भावअनुसार गति हुन्छ। त्यसैले कर्म गर्दै कृष्णलाई सम्झ; निरन्तर अभ्यास, भक्ति र योगबलले अन्तिम क्षणको तयारी गर्छन्।",
-        "hi": "अंत में स्मरण किए भाव के अनुसार गति होती है। इसलिए कर्म करते हुए कृष्ण को स्मरण करो; अभ्यास, भक्ति और योगबल अंतिम क्षण की तैयारी हैं।"
+        "en": "Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him.",
+        "ne": "शरीर छोड्दा जुन भावको स्मरण हुन्छ, प्राणीले त्यही गति पाउँछ। त्यसैले मन र बुद्धि कृष्णमा लगाएर सधैँ उहाँलाई सम्झँदै युद्ध गर।",
+        "hi": "शरीर त्यागते समय जिस भाव का स्मरण रहता है, प्राणी उसी को प्राप्त होता है। इसलिए मन और बुद्धि कृष्ण में लगाकर सदा उनका स्मरण करते हुए युद्ध करो।"
       },
       "parts": [
         {
@@ -1058,7 +1058,7 @@
           "titles": {
             "en": "Therefore remember me and fight",
             "ne": "त्यसैले सधैँ मलाई सम्झ र युद्ध गर",
-            "hi": "इसलिए सदा मुझे स्मरण कर और युद्ध कर"
+            "hi": "इसलिए सदा मुझे स्मरण करो और युद्ध करो"
           },
           "descs": {
             "en": "So Arjuna should remember Kṛṣṇa at all times and fight, with mind and intellect given to him.",
@@ -1216,7 +1216,22 @@
               "anvaya_iast": "tasmāt sarveṣu kāleṣu mām anusmara yudhya ca; mayi arpitamanobuddhiḥ asaṃśayaṃ mām eva eṣyasi."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "8.08–8.10",
+      "titles": {
+        "en": "At death, devotion reaches the supreme Person",
+        "ne": "मृत्युकालमा भक्तियोगले परम पुरुषको प्राप्ति",
+        "hi": "मृत्युकाल में भक्तियोग से परम पुरुष की प्राप्ति"
+      },
+      "descs": {
+        "en": "With a mind steadied by constant practice, meditating on the ancient, all-knowing Seer subtler than an atom, and holding the vital breath between the brows, one reaches the supreme divine Person.",
+        "ne": "निरन्तर अभ्यासले स्थिर मन, अणुभन्दा सूक्ष्म प्राचीन द्रष्टाको ध्यान र भृकुटीबिच प्राण राखेर भक्तिपूर्वक प्रस्थान गर्नेले परम दिव्य पुरुष पाउँछ।",
+        "hi": "निरंतर अभ्यास से स्थिर मन, अणु से सूक्ष्म प्राचीन द्रष्टा के ध्यान और भृकुटी के मध्य प्राण धारण कर भक्तिपूर्वक प्रस्थान करने वाला परम दिव्य पुरुष को पाता है।"
+      },
+      "parts": [
         {
           "range": "8.08–8.08",
           "titles": {
@@ -1712,16 +1727,16 @@
       ]
     },
     {
-      "range": "8.11–8.15",
+      "range": "8.11–8.13",
       "titles": {
-        "en": "Om and devotion lead beyond rebirth",
-        "ne": "ओम् र भक्तिले पुनर्जन्मबाट पार लगाउँछन्",
-        "hi": "ओम् और भक्ति पुनर्जन्म से पार ले जाते हैं"
+        "en": "Close the senses and depart uttering Om",
+        "ne": "इन्द्रियद्वार सम्हाली ओम् उच्चारण गर्दै प्रस्थान",
+        "hi": "इंद्रिय-द्वार सँभालकर ओम् उच्चारण से प्रस्थान"
       },
       "descs": {
-        "en": "For the imperishable goal, restrain the body’s gates and depart uttering Om. Constant, single-minded remembrance makes Kṛṣṇa easy to reach, without return.",
-        "ne": "अक्षर लक्ष्यका लागि शरीरका द्वार संयम गरेर ओम् उच्चारणसहित प्रस्थान गर। निरन्तर अनन्य स्मरणले कृष्णलाई सहजै पाउँछ; फेरि जन्मनुपर्दैन।",
-        "hi": "अक्षर लक्ष्य के लिए शरीर के द्वार संयमित कर ओम् उच्चारण से प्रस्थान करो। निरंतर अनन्य स्मरण से कृष्ण सुलभ हैं; फिर जन्म नहीं होता।"
+        "en": "To reach the imperishable goal praised by Vedic knowers, restrain every gate of the body, steady mind and breath, and depart uttering the single syllable Om in remembrance.",
+        "ne": "वेदज्ञहरूले गाएको अक्षर पद पाउन शरीरका सबै द्वार रोकेर, मन र प्राण स्थिर पारी एकाक्षर ओम् उच्चारण र स्मरणसहित प्रस्थान गर।",
+        "hi": "वेदज्ञों द्वारा कहे गए अक्षर पद के लिए शरीर के सब द्वार रोककर, मन और प्राण स्थिर कर एकाक्षर ओम् का उच्चारण और स्मरण करते हुए प्रस्थान करो।"
       },
       "parts": [
         {
@@ -1914,7 +1929,7 @@
           "titles": {
             "en": "Restrain the gates, fix mind and breath in yoga",
             "ne": "द्वार रोकी मन हृदयमा, प्राण शिरमा स्थिर गर",
-            "hi": "द्वार रोक मन हृदय में, प्राण सिर में स्थिर कर"
+            "hi": "द्वार रोक मन हृदय में, प्राण सिर में स्थिर करो"
           },
           "descs": {
             "en": "Closing the body’s gates, holding the mind in the heart and the breath in the head, one stays in yogic concentration…",
@@ -2229,7 +2244,22 @@
               "anvaya_iast": "om iti ekākṣaraṃ brahma vyāharan mām anusmaran yaḥ dehaṃ tyajan prayāti, saḥ paramāṃ gatiṃ yāti."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "8.14–8.15",
+      "titles": {
+        "en": "Constant remembrance frees from rebirth",
+        "ne": "निरन्तर स्मरणले पुनर्जन्मबाट मुक्ति",
+        "hi": "निरंतर स्मरण पुनर्जन्म से मुक्त करता है"
+      },
+      "descs": {
+        "en": "Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth.",
+        "ne": "अनन्य मनले नित्य स्मरण गर्ने योगीलाई कृष्ण सहजै प्राप्य हुनुहुन्छ। उहाँलाई पाएपछि महात्माहरूले परम सिद्धि पाउँछन् र दुःखमय पुनर्जन्ममा फर्किँदैनन्।",
+        "hi": "अनन्य चित्त से नित्य स्मरण करने वाले योगी को कृष्ण सहज ही प्राप्त होते हैं। उन्हें पाकर महात्मा परम सिद्धि पाते हैं और दुःखमय पुनर्जन्म में नहीं लौटते।"
+      },
+      "parts": [
         {
           "range": "8.14–8.14",
           "titles": {
@@ -2535,14 +2565,14 @@
     {
       "range": "8.16–8.19",
       "titles": {
-        "en": "Brahmā’s day and night: worlds appear and dissolve",
+        "en": "Brahmā’s day and night: worlds rise and dissolve",
         "ne": "ब्रह्माको दिन र रात: संसार उदय र लय हुन्छ",
         "hi": "ब्रह्मा का दिन और रात: सृष्टि उदय और लय होती है"
       },
       "descs": {
-        "en": "Even Brahmā’s world is subject to return. Through his vast days and nights, beings repeatedly emerge from the unmanifest and dissolve into it.",
-        "ne": "ब्रह्माको लोकसमेत पुनरागमनको अधीन छ। उहाँका विशाल दिन र रातमा प्राणी अव्यक्तबाट बारम्बार प्रकट हुन्छन् र त्यसमै विलीन हुन्छन्।",
-        "hi": "ब्रह्मा का लोक भी पुनरागमन के अधीन है। उनके विशाल दिन और रात में प्राणी अव्यक्त से बार-बार प्रकट होते हैं और उसी में विलीन होते हैं।"
+        "en": "Even Brahmā’s world is subject to return. Across his vast thousand-age days and nights, all beings repeatedly emerge from the unmanifest at dawn and dissolve into it at nightfall.",
+        "ne": "ब्रह्माको लोकसम्म सबै फर्किनुपर्ने नियममा छन्। उनका हजार युगका दिन र रातमा सबै प्राणी बिहान अव्यक्तबाट प्रकट हुन्छन् र रातमा विलीन हुन्छन्।",
+        "hi": "ब्रह्मा के लोक तक सब पुनरागमन के अधीन हैं। उनके सहस्र युगों के दिन और रात में सब प्राणी प्रातः अव्यक्त से प्रकट होते हैं और रात्रि में विलीन हो जाते हैं।"
       },
       "parts": [
         {
@@ -3134,9 +3164,9 @@
         "hi": "सृष्टिचक्र से परे अविनाशी धाम"
       },
       "descs": {
-        "en": "Beyond the dissolving unmanifest is the eternal, imperishable goal. It is Kṛṣṇa’s supreme abode, reached through undivided devotion, with no return.",
-        "ne": "विलीन हुने अव्यक्तभन्दा पर सनातन अक्षर लक्ष्य छ। त्यो कृष्णको परमधाम हो; अनन्य भक्तिले त्यहाँ पुगेपछि पुनरागमन हुँदैन।",
-        "hi": "विलीन होने वाले अव्यक्त से परे सनातन अक्षर लक्ष्य है। वह कृष्ण का परमधाम है; अनन्य भक्ति से वहाँ पहुँचकर पुनरागमन नहीं होता।"
+        "en": "Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return.",
+        "ne": "विलीन हुने अव्यक्तभन्दा पर सनातन अव्यक्त तत्त्व छ, जो कहिल्यै नष्ट हुँदैन। यही कृष्णको परमधाम हो—अनन्य भक्तिले त्यहाँ पुगेपछि फर्किनु पर्दैन।",
+        "hi": "विलीन होने वाले अव्यक्त से परे सनातन अव्यक्त तत्त्व है, जो कभी नष्ट नहीं होता। यही कृष्ण का परमधाम है—अनन्य भक्ति से वहाँ पहुँचकर फिर लौटना नहीं पड़ता।"
       },
       "parts": [
         {
@@ -3669,9 +3699,9 @@
         "hi": "उज्ज्वल मार्ग और लौटने वाला मार्ग"
       },
       "descs": {
-        "en": "Kṛṣṇa contrasts the bright northern path to Brahman with the dark southern path that returns. The teaching names the two paths and their different outcomes.",
-        "ne": "कृष्णले ब्रह्मतिर जाने उज्यालो उत्तरायण मार्ग र फर्काउने अँध्यारो दक्षिणायन मार्ग छुट्याउनुहुन्छ। यी दुई मार्गको गति फरक छ।",
-        "hi": "कृष्ण ब्रह्म की ओर जाने वाला उज्ज्वल उत्तरायण मार्ग और लौटाने वाला अंधकारमय दक्षिणायन मार्ग अलग करते हैं। दोनों की गति भिन्न है।"
+        "en": "Two eternal departure paths unfold: the bright northern path of fire and light leading knowers of Brahman beyond return, and the dark southern path of smoke and night that brings rebirth.",
+        "ne": "प्रस्थानका दुई सनातन मार्ग छन्: अग्नि र प्रकाशको उज्यालो उत्तरायण मार्ग जसले ब्रह्मज्ञानीलाई नफर्किने गति दिन्छ, र धुवाँ र रातको दक्षिणायन मार्ग जसले फेरि फर्काउँछ।",
+        "hi": "प्रस्थान के दो सनातन मार्ग हैं: अग्नि और प्रकाश का उज्ज्वल उत्तरायण मार्ग जो ब्रह्मज्ञानी को न लौटने वाली गति देता है, तथा धूम और रात्रि का दक्षिणायन मार्ग जो पुनः लौटाता है।"
       },
       "parts": [
         {
@@ -4305,9 +4335,9 @@
         "hi": "कर्मकांड के फल से परे योग में रहो"
       },
       "descs": {
-        "en": "Knowing the two paths prevents delusion: remain in yoga at all times. Such knowledge carries the yogi beyond the promised fruits of rites to the primal abode.",
-        "ne": "दुई मार्ग जान्दा मोह हुँदैन; सधैँ योगमा रह। यो ज्ञानले योगीलाई वेद, यज्ञ, तप र दानका फलभन्दा पर आद्य धाममा पुर्‍याउँछ।",
-        "hi": "दो मार्गों को जानने से मोह नहीं होता; सदा योग में रहो। यह ज्ञान योगी को वेद, यज्ञ, तप और दान के फल से परे आद्य धाम तक ले जाता है।"
+        "en": "Knowing these two paths, no yogi is deluded—therefore remain steadfast in yoga at all times. Such wisdom surpasses the promised rewards of Vedas, sacrifices, austerities, and charity to reach the primal abode.",
+        "ne": "यी दुई मार्ग जानेपछि योगी मोहित हुँदैन—त्यसैले सधैँ योगमा स्थिर रह। यो ज्ञानले वेद, यज्ञ, तप र दानको फल पार गरेर आद्य परमधाममा पुर्‍याउँछ।",
+        "hi": "इन दोनों मार्गों को जानकर योगी मोहित नहीं होता—इसलिए सदा योग में स्थिर रहो। यह ज्ञान वेद, यज्ञ, तप और दान के फल से परे आद्य परमधाम तक ले जाता है।"
       },
       "parts": [
         {

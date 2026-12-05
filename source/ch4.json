@@ -14,16 +14,16 @@
   },
   "themes": [
     {
-      "range": "4.01–4.05",
+      "range": "4.01–4.03",
       "titles": {
-        "en": "Ancient yoga and the memory of past births",
-        "ne": "प्राचीन योग र पूर्वजन्मको ज्ञान",
-        "hi": "प्राचीन योग और पूर्वजन्मों का ज्ञान"
+        "en": "The ancient yoga, lost in time, taught anew",
+        "ne": "समयमा हराएको प्राचीन योग पुनः उपदेश",
+        "hi": "समय में लुप्त प्राचीन योग फिर से उपदेश"
       },
       "descs": {
-        "en": "The ancient yoga passed through Vivasvān and the royal sages, then was lost. Arjuna asks how Kṛṣṇa could have taught it at the beginning, since Vivasvān was born earlier; Kṛṣṇa recalls their many past births.",
-        "ne": "विवस्वान् र राजर्षिहरूमा आएको प्राचीन योग पछि लुप्त भयो। विवस्वान्भन्दा पछि जन्मिएका कृष्णले सुरुमै कसरी सिकाउनुभयो भनी अर्जुनले प्रश्न गर्छन्; कृष्णले दुवैका अनेक पूर्वजन्म सम्झाउनुहुन्छ।",
-        "hi": "विवस्वान और राजर्षियों से आया प्राचीन योग लुप्त हो गया। अर्जुन पूछता है कि विवस्वान् पहले जन्मे थे, तो कृष्ण ने आरम्भ में इसे कैसे सिखाया; कृष्ण दोनों के अनेक पूर्वजन्म बताते हैं।"
+        "en": "This imperishable yoga passed from Vivasvān to Manu and the royal sages, was lost over long ages, and is now declared anew to a friend and devotee as the supreme secret.",
+        "ne": "यो अविनाशी योग विवस्वान्‌बाट मनु र राजर्षिहरूसम्म पुग्यो, समयक्रममा लुप्त भयो, र अहिले भक्त तथा मित्रलाई परम रहस्यका रूपमा फेरि भनिएको छ।",
+        "hi": "यह अविनाशी योग विवस्वान् से मनु और राजर्षियों तक गया, समय के साथ लुप्त हो गया, और अब भक्त तथा मित्र को परम रहस्य के रूप में फिर से कहा जा रहा है।"
       },
       "parts": [
         {
@@ -359,7 +359,7 @@
           "titles": {
             "en": "I declare that ancient yoga to you",
             "ne": "त्यही पुरातन योग तिमीलाई भन्छु",
-            "hi": "वही प्राचीन योग तुझे कहता हूँ"
+            "hi": "वही प्राचीन योग तुम्हें कहता हूँ"
           },
           "descs": {
             "en": "He now teaches the same ancient yoga to Arjuna, his devotee and friend, as a supreme secret.",
@@ -552,13 +552,28 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "4.04–4.05",
+      "titles": {
+        "en": "Arjuna asks how; I know all our past births",
+        "ne": "अर्जुन सोध्छन् कसरी; म सबै पूर्वजन्म जान्दछु",
+        "hi": "अर्जुन पूछते हैं कैसे; मैं सब पूर्वजन्म जानता हूँ"
+      },
+      "descs": {
+        "en": "Since Vivasvān was born far earlier, Arjuna asks how the Lord could have taught him at the beginning. He answers that both have passed through many births—he knows them all, while Arjuna does not.",
+        "ne": "विवस्वान् धेरै अघि जन्मिएका हुनाले सुरुमै यो योग कसरी सिकाउनुभयो भनी अर्जुन सोध्छन्। दुवैका अनेक जन्म बितिसके—म सबै जान्दछु, तिमी जान्दैनौ भन्ने उत्तर मिल्छ।",
+        "hi": "विवस्वान् बहुत पहले जन्मे थे, तो आरंभ में यह योग कैसे सिखाया—अर्जुन पूछते हैं। उत्तर मिलता है कि दोनों के अनेक जन्म बीत चुके हैं; वे सब जानते हैं, अर्जुन नहीं।"
+      },
+      "parts": [
         {
           "range": "4.04–4.04",
           "titles": {
-            "en": "Arjuna asks how that can be",
+            "en": "Arjuna asks: how could you teach it then?",
             "ne": "अर्जुन सोध्छन्: यो कसरी सम्भव छ?",
-            "hi": "अर्जुन पूछता है: यह कैसे सम्भव है?"
+            "hi": "अर्जुन पूछते हैं: यह कैसे सम्भव है?"
           },
           "descs": {
             "en": "Arjuna asks how Kṛṣṇa, born so much later, could have taught Vivasvān at the beginning.",
@@ -933,9 +948,9 @@
         "hi": "प्रभु के जन्म और कर्म जानने से मुक्ति"
       },
       "descs": {
-        "en": "The unborn Lord appears through his own māyā to restore dharma. Knowing his divine birth and action, and taking refuge in him, leads beyond rebirth.",
-        "ne": "अजन्मा प्रभु आफ्नो मायाद्वारा धर्मस्थापनाका लागि प्रकट हुनुहुन्छ। उहाँको दिव्य जन्म र कर्म जानेर शरण लिनेहरू पुनर्जन्मबाट पार हुन्छन्।",
-        "hi": "अजन्मा प्रभु अपनी माया से धर्म की स्थापना के लिए प्रकट होते हैं। उनके दिव्य जन्म और कर्म को जानकर शरण लेने वाले पुनर्जन्म से पार होते हैं।"
+        "en": "Though unborn, the Lord appears through his own māyā whenever dharma fades, to protect the good and restore right. Knowing his divine birth and action, and taking refuge in him, frees from rebirth.",
+        "ne": "अजन्मा प्रभु धर्मको ह्रास हुँदा साधुरक्षा र धर्मस्थापनाका लागि आफ्नै मायाद्वारा प्रकट हुनुहुन्छ। उहाँको दिव्य जन्म र कर्म जानेर शरण लिनेहरू पुनर्जन्मबाट मुक्त हुन्छन्।",
+        "hi": "अजन्मा प्रभु धर्म की हानि होने पर साधुओं की रक्षा और धर्मस्थापना के लिए अपनी माया से प्रकट होते हैं। उनके दिव्य जन्म और कर्म को जानकर शरण लेने वाले पुनर्जन्म से मुक्त होते हैं।"
       },
       "parts": [
         {
@@ -1761,16 +1776,16 @@
       ]
     },
     {
-      "range": "4.11–4.14",
+      "range": "4.11–4.12",
       "titles": {
-        "en": "As people approach, he responds; action does not bind him",
-        "ne": "जसरी आउँछन्, त्यसरी फल दिनुहुन्छ; कर्मले बाँध्दैन",
-        "hi": "जैसे लोग आते हैं, वैसे फल देते हैं; कर्म नहीं बाँधता"
+        "en": "As people approach me, so I respond",
+        "ne": "जसरी आउँछन्, त्यसरी नै म अनुग्रह गर्छु",
+        "hi": "जैसे लोग आते हैं, वैसे ही मैं अनुग्रह करता हूँ"
       },
       "descs": {
-        "en": "People approach Kṛṣṇa through differing aims and worship. He establishes the fourfold order, yet remains the imperishable non-doer, untainted by action.",
-        "ne": "मानिस फरक कामना र उपासनाबाट कृष्णतिर आउँछन्। उहाँले गुण र कर्मअनुसार चार वर्णको व्यवस्था गर्नुभएको छ, तर अकर्ता र कर्मले नछुने हुनुहुन्छ।",
-        "hi": "लोग भिन्न कामनाओं और उपासनाओं से कृष्ण की ओर आते हैं। वे गुण और कर्म से चार वर्णों की व्यवस्था करते हैं, फिर भी अकर्ता और कर्म से अछूते हैं।"
+        "en": "In whatever way people seek refuge, Kṛṣṇa responds in kind; all walk his path. Those seeking quick success in worldly work worship the gods, where fruit comes swiftly.",
+        "ne": "मानिस जसरी शरण आउँछन्, कृष्ण त्यसरी नै अनुग्रह गर्नुहुन्छ; सबै उहाँकै मार्गमा चल्छन्। कर्मको छिटो सिद्धि चाहनेहरू यहाँ देवताहरूको उपासना गर्छन्।",
+        "hi": "लोग जिस भाव से शरण आते हैं, कृष्ण उसी रूप में अनुग्रह करते हैं; सब उन्हीं के मार्ग पर चलते हैं। कर्म की शीघ्र सिद्धि चाहने वाले यहाँ देवताओं की उपासना करते हैं।"
       },
       "parts": [
         {
@@ -2100,7 +2115,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "4.13–4.14",
+      "titles": {
+        "en": "I made the fourfold order, yet remain unbound",
+        "ne": "चार वर्ण रचेँ, तर म अकर्ता र अलिप्त छु",
+        "hi": "चार वर्ण रचे, पर मैं अकर्ता और अलिप्त हूँ"
+      },
+      "descs": {
+        "en": "The fourfold order is created according to guṇa and action, yet its maker remains the imperishable non-doer. Action does not stain him or bind anyone who knows him thus.",
+        "ne": "गुण र कर्मको भेदअनुसार चार वर्णको रचना भएको छ, तर रचयिता अविनाशी अकर्ता नै हुनुहुन्छ। कर्मले उहाँलाई लिप्त गर्दैन र यो जान्ने पनि बाँधिँदैन।",
+        "hi": "गुण और कर्म के भेद से चार वर्ण रचे गए हैं, फिर भी रचयिता अविनाशी अकर्ता ही हैं। कर्म उन्हें लिप्त नहीं करता और यह जानने वाला भी कर्म से नहीं बँधता।"
+      },
+      "parts": [
         {
           "range": "4.13–4.13",
           "titles": {
@@ -2441,14 +2471,14 @@
     {
       "range": "4.15–4.18",
       "titles": {
-        "en": "Discern action within inaction",
-        "ne": "कर्म र अकर्मको भेद बुझ",
-        "hi": "कर्म और अकर्म का भेद समझो"
+        "en": "Act like the ancients: see inaction in action",
+        "ne": "पूर्वजझैँ कर्म गर: कर्ममा अकर्म देख",
+        "hi": "पूर्वजों की तरह कर्म करो: कर्म में अकर्म देखो"
       },
       "descs": {
-        "en": "Act as the ancient seekers did, but understand action, forbidden action and inaction. The wise discern inaction in action, and action in inaction.",
-        "ne": "प्राचीन मुक्तिकामीझैँ कर्म गर, तर कर्म, विकर्म र अकर्मको भेद बुझ। ज्ञानीले कर्ममा अकर्म र अकर्ममा कर्म देख्छ।",
-        "hi": "प्राचीन मुक्तिकामियों की तरह कर्म करो, पर कर्म, विकर्म और अकर्म का भेद समझो। ज्ञानी कर्म में अकर्म और अकर्म में कर्म देखता है।"
+        "en": "Act as ancient seekers of freedom did, discerning action, wrong action, and inaction. Even the wise are puzzled here; the truly discerning see inaction in action and action in inaction.",
+        "ne": "प्राचीन मुक्तिकामीझैँ कर्म गर, र कर्म, विकर्म तथा अकर्मको भेद बुझ। यहाँ ज्ञानीसमेत मोहित हुन्छन्; सच्चा बुद्धिमान्‌ले कर्ममा अकर्म र अकर्ममा कर्म देख्छ।",
+        "hi": "प्राचीन मुक्तिकामियों की तरह कर्म करो, और कर्म, विकर्म तथा अकर्म का भेद समझो। यहाँ ज्ञानी भी मोहित होते हैं; सच्चा बुद्धिमान कर्म में अकर्म और अकर्म में कर्म देखता है।"
       },
       "parts": [
         {
@@ -3133,14 +3163,14 @@
     {
       "range": "4.19–4.23",
       "titles": {
-        "en": "Unattached action leaves no bondage",
-        "ne": "अनासक्त कर्मले बन्धन दिँदैन",
-        "hi": "अनासक्त कर्म बंधन नहीं देता"
+        "en": "Desireless action dissolves without bondage",
+        "ne": "कामनारहित कर्म बन्धनविना विलीन हुन्छ",
+        "hi": "कामनारहित कर्म बिना बंधन विलीन हो जाता है"
       },
       "descs": {
-        "en": "Free of desire, resolve and attachment to results, the wise remain content and even-minded. Their action, offered as sacrifice, dissolves without bondage.",
-        "ne": "कामना, सङ्कल्प र फलासक्ति छोडेका ज्ञानी सन्तुष्ट र समभावमा रहन्छन्। यज्ञका लागि गरिएको उनीहरूको कर्म बन्धनविना विलीन हुन्छ।",
-        "hi": "कामना, संकल्प और फलासक्ति छोड़कर ज्ञानी संतुष्ट और समभाव में रहते हैं। यज्ञ के लिए किया उनका कर्म बंधन दिए बिना विलीन होता है।"
+        "en": "Free of craving, resolve, and attachment to results, the wise stay content and even in success or failure. Even while acting they do nothing; offered as sacrifice, their actions dissolve cleanly.",
+        "ne": "कामना, सङ्कल्प र फलासक्ति छोडेका ज्ञानी सफलता-असफलतामा सन्तुष्ट र सम रहन्छन्। कर्म गर्दा पनि उनीहरू अकर्ता हुन्छन्; यज्ञका लागि गरिएको कर्म बन्धनविना विलीन हुन्छ।",
+        "hi": "कामना, संकल्प और फलासक्ति छोड़कर ज्ञानी सफलता-असफलता में संतुष्ट और सम रहते हैं। कर्म करते हुए भी वे अकर्ता हैं; यज्ञ के लिए किया गया कर्म बिना बंधन विलीन हो जाता है।"
       },
       "parts": [
         {
@@ -3933,14 +3963,14 @@
     {
       "range": "4.24–4.28",
       "titles": {
-        "en": "Sacrifice takes many forms",
-        "ne": "यज्ञका अनेक रूप",
-        "hi": "यज्ञ के अनेक रूप"
+        "en": "All is Brahman: sacrifice takes many forms",
+        "ne": "सबै ब्रह्म हो: यज्ञका अनेक रूप",
+        "hi": "सब ब्रह्म है: यज्ञ के अनेक रूप"
       },
       "descs": {
-        "en": "From the vision of Brahman in every offering, sacrifice widens to restraint, sense activity, wealth, austerity, yoga and study.",
-        "ne": "अर्पण, अर्पक र अग्निमा ब्रह्म देख्ने दृष्टिबाट यज्ञको अर्थ संयम, इन्द्रियक्रिया, धन, तप, योग र स्वाध्यायसम्म फैलिन्छ।",
-        "hi": "अर्पण, अर्पक और अग्नि में ब्रह्म की दृष्टि से यज्ञ संयम, इंद्रियक्रिया, धन, तप, योग और स्वाध्याय तक फैलता है।"
+        "en": "Seeing Brahman as ladle, offering, fire, and offerer leads to Brahman. Beyond ritual, sacrifice expands into restraint of senses, control of vital activity, wealth, austerity, yoga, and study.",
+        "ne": "अर्पण, हवि, अग्नि र अर्पक सबैमा ब्रह्म देख्ने दृष्टिले ब्रह्ममै पुर्‍याउँछ। यही यज्ञ इन्द्रियसंयम, योग, द्रव्य, तप र स्वाध्यायका अनेक रूपमा फैलिन्छ।",
+        "hi": "अर्पण, हवि, अग्नि और अर्पक सबमें ब्रह्म की दृष्टि ब्रह्म तक पहुँचाती है। यही यज्ञ इंद्रिय-संयम, योग, द्रव्य, तप और स्वाध्याय के अनेक रूपों में फैलता है।"
       },
       "parts": [
         {
@@ -4761,14 +4791,14 @@
     {
       "range": "4.29–4.32",
       "titles": {
-        "en": "Sacrifice purifies and leads to freedom",
-        "ne": "यज्ञले शुद्धि र मुक्तितिर लैजान्छ",
-        "hi": "यज्ञ शुद्धि और मुक्ति की ओर ले जाता है"
+        "en": "Breath and restraint too purify as sacrifice",
+        "ne": "प्राण र आहारसंयम पनि शुद्धिकारक यज्ञ हुन्",
+        "hi": "प्राण और आहार-संयम भी शुद्धिकारक यज्ञ हैं"
       },
       "descs": {
-        "en": "Breath and regulated food too become sacrifice. Its remnants lead to Brahman; understand all these sacrifices as born of action and become free.",
-        "ne": "प्राणायाम र नियत आहार पनि यज्ञ बन्छन्। यज्ञशेषले ब्रह्मतिर लैजान्छ; सबै यज्ञ कर्मबाट उत्पन्न हुन् भन्ने जानेर मुक्त बन।",
-        "hi": "प्राणायाम और नियत आहार भी यज्ञ हैं। यज्ञशेष ब्रह्म तक ले जाता है; सभी यज्ञ कर्म से उत्पन्न हैं, यह जानकर मुक्त हो।"
+        "en": "Regulating breath and diet also becomes sacrifice that consumes impurities. Tasting the nectar left from sacrifice leads to Brahman; knowing all sacrifices spring from action brings freedom.",
+        "ne": "प्राणायाम र नियत आहार पनि पाप पखाल्ने यज्ञ बन्छन्। यज्ञशेषको अमृतले सनातन ब्रह्ममा पुर्‍याउँछ; सबै यज्ञ कर्मबाट जन्मेका हुन् भनी जान्दा मुक्ति मिल्छ।",
+        "hi": "प्राणायाम और नियमित आहार भी पाप धोने वाले यज्ञ बनते हैं। यज्ञशेष का अमृत सनातन ब्रह्म तक ले जाता है; सब यज्ञ कर्म से उत्पन्न हैं, यह जानकर मुक्त हो जाओ।"
       },
       "parts": [
         {
@@ -5418,14 +5448,14 @@
     {
       "range": "4.33–4.36",
       "titles": {
-        "en": "A teacher’s knowledge carries one across sin",
-        "ne": "गुरुबाट पाएको ज्ञानले पापबाट पार लगाउँछ",
-        "hi": "गुरु से मिला ज्ञान पाप से पार लगाता है"
+        "en": "Knowledge excels rites; learn from the wise",
+        "ne": "ज्ञानयज्ञ श्रेष्ठ छ; तत्त्वदर्शी गुरुबाट सिक",
+        "hi": "ज्ञानयज्ञ श्रेष्ठ है; तत्त्वदर्शी गुरु से सीखो"
       },
       "descs": {
-        "en": "Knowledge-sacrifice is higher than material offering. Approach a teacher with inquiry and service; knowledge dispels delusion and carries even the sinner across.",
-        "ne": "द्रव्ययज्ञभन्दा ज्ञानयज्ञ श्रेष्ठ छ। प्रश्न र सेवासहित गुरुको नजिक जाऊ; ज्ञानले मोह हटाएर पापीलाई पनि पार लगाउँछ।",
-        "hi": "द्रव्ययज्ञ से ज्ञानयज्ञ श्रेष्ठ है। प्रश्न और सेवा से गुरु के पास जाओ; ज्ञान मोह हटाकर पापी को भी पार ले जाता है।"
+        "en": "Knowledge-sacrifice excels material offering—all action culminates in wisdom. Approach seers of truth with humility, inquiry, and service; the boat of knowledge carries even the worst sinner across.",
+        "ne": "द्रव्ययज्ञभन्दा ज्ञानयज्ञ श्रेष्ठ छ—सबै कर्म ज्ञानमै समाप्त हुन्छन्। विनय, प्रश्न र सेवासहित तत्त्वदर्शी गुरुकहाँ जाऊ; ज्ञानको डुङ्गाले घोर पापीलाई पनि पार लगाउँछ।",
+        "hi": "द्रव्ययज्ञ से ज्ञानयज्ञ श्रेष्ठ है—सब कर्म ज्ञान में पूर्ण होते हैं। विनय, प्रश्न और सेवा के साथ तत्त्वदर्शी गुरु के पास जाओ; ज्ञान की नाव घोर पापी को भी पार लगा देती है।"
       },
       "parts": [
         {
@@ -6040,14 +6070,14 @@
     {
       "range": "4.37–4.39",
       "titles": {
-        "en": "Knowledge burns action; faith finds peace",
-        "ne": "ज्ञानले कर्म जलाउँछ; श्रद्धाले शान्ति पाउँछ",
-        "hi": "ज्ञान कर्म जलाता है; श्रद्धा शांति पाती है"
+        "en": "Knowledge burns karma; faith brings peace",
+        "ne": "ज्ञानले कर्म जलाउँछ; श्रद्धाले शान्ति मिल्छ",
+        "hi": "ज्ञान कर्म जलाता है; श्रद्धा से शांति मिलती है"
       },
       "descs": {
-        "en": "Knowledge burns action like fire burns fuel and is the supreme purifier. Faith, dedication and mastered senses bring knowledge and then supreme peace.",
-        "ne": "अग्निले दाउरा जलाएझैँ ज्ञानले कर्म जलाउँछ; यो सर्वोच्च शुद्धिकारक हो। श्रद्धा, तत्परता र इन्द्रियसंयमले ज्ञान हुँदै परम शान्ति मिल्छ।",
-        "hi": "अग्नि जैसे ईंधन जलाती है, ज्ञान कर्म जलाता है; वह सर्वोच्च शुद्धिकारक है। श्रद्धा, तत्परता और इंद्रियसंयम से ज्ञान और परम शांति मिलती है।"
+        "en": "As kindled fire turns fuel to ashes, knowledge burns all karma and purifies like nothing else. Faith, dedication, and mastered senses attain this knowledge and swift supreme peace.",
+        "ne": "दन्केको आगोले दाउरा खरानी पारेझैँ ज्ञानले सबै कर्म जलाउँछ; यससमान पवित्र अरू केही छैन। श्रद्धा, तत्परता र इन्द्रियसंयमले ज्ञान र शीघ्र परम शान्ति मिल्छ।",
+        "hi": "प्रज्वलित अग्नि जैसे ईंधन को भस्म करती है, ज्ञान सब कर्म जला देता है; इसके समान पवित्र कुछ नहीं। श्रद्धा, तत्परता और इंद्रिय-संयम से ज्ञान और शीघ्र परम शांति मिलती है।"
       },
       "parts": [
         {
@@ -6512,14 +6542,14 @@
     {
       "range": "4.40–4.42",
       "titles": {
-        "en": "Cut doubt and stand firm in yoga",
-        "ne": "संशय काटेर योगमा अडिग होऊ",
-        "hi": "संशय काटकर योग में अडिग हो"
+        "en": "The doubter falls; cut doubt and rise in yoga",
+        "ne": "संशयीको पतन हुन्छ; संशय काटेर योगमा उठ",
+        "hi": "संशयी का पतन होता है; संशय काटकर योग में उठो"
       },
       "descs": {
-        "en": "The doubter perishes: neither this world, nor the next, nor happiness. Actions do not bind one who renounces them through yoga; the sword of knowledge cuts doubt: Kṛṣṇa calls Arjuna to rise.",
-        "ne": "संशयी नष्ट हुन्छ: न यो लोक, न परलोक, न सुख। योगद्वारा कर्म त्यागेको व्यक्तिलाई कर्मले बाँध्दैन, र ज्ञानको तरबारले संशय काटिन्छ; कृष्णले अर्जुनलाई उठ्न आह्वान गर्नुहुन्छ।",
-        "hi": "संशयी नष्ट होता है: न यह लोक, न परलोक, न सुख। योग से कर्म त्यागने वाले को कर्म नहीं बाँधते; ज्ञान की तलवार संशय काटती है; कृष्ण अर्जुन को उठने का आह्वान करते हैं।"
+        "en": "The faithless doubter loses this world, the next, and all happiness. Actions cannot bind one whose doubt is cut by wisdom; Kṛṣṇa urges Arjuna to slash heart-born doubt with the sword of knowledge and stand up.",
+        "ne": "अश्रद्धालु संशयीले यो लोक, परलोक र सुख सबै गुमाउँछ। ज्ञानले संशय काट्नेलाई कर्मले बाँध्दैन; कृष्णले हृदयको संशय ज्ञानको तरबारले काटेर योगमा उठ्न आह्वान गर्नुहुन्छ।",
+        "hi": "अश्रद्धालु संशयी यह लोक, परलोक और सुख सब खो देता है। ज्ञान से संशय काटने वाले को कर्म नहीं बाँधते; कृष्ण हृदय के संशय को ज्ञान की तलवार से काटकर योग में उठने का आह्वान करते हैं।"
       },
       "parts": [
         {
@@ -6841,7 +6871,7 @@
           "titles": {
             "en": "Cut the doubt and take your stand",
             "ne": "संशय काटेर योगमा स्थित होऊ",
-            "hi": "संशय काटकर योग में स्थित हो"
+            "hi": "संशय काटकर योग में स्थित होओ"
           },
           "descs": {
             "en": "So Arjuna is told to cut this doubt in his heart with the sword of knowledge, stand firm in yoga and rise.",

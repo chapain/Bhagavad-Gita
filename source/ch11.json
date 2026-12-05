@@ -17,13 +17,13 @@
       "range": "11.01–11.04",
       "titles": {
         "en": "Arjuna asks to see the cosmic form",
-        "ne": "अर्जुनले विश्वरूप देख्न चाहन्छन्",
-        "hi": "अर्जुन विश्वरूप देखना चाहता है"
+        "ne": "अर्जुन विश्वरूप देख्न चाहन्छन्",
+        "hi": "अर्जुन विश्वरूप देखना चाहते हैं"
       },
       "descs": {
-        "en": "Having heard the teaching, Arjuna asks to see the imperishable divine form—if Kṛṣṇa judges that he can see it.",
-        "ne": "शिक्षा सुनेपछि अर्जुनले अविनाशी ईश्वरीय रूप देख्न चाहन्छन्—कृष्णले आफूलाई योग्य ठानेमा त्यो रूप देखाइदिन आग्रह गर्छन्।",
-        "hi": "शिक्षा सुनकर अर्जुन अविनाशी ईश्वरीय रूप देखना चाहता है—कृष्ण उसे योग्य समझें तो वह रूप दिखाने की प्रार्थना करता है।"
+        "en": "With his delusion dispelled by what he has heard, Arjuna longs to behold the imperishable cosmic form—and asks Kṛṣṇa to reveal it if he judges Arjuna able to see it.",
+        "ne": "उपदेश सुनेर मोह हटेपछि अर्जुन अविनाशी विश्वरूप देख्न चाहन्छन्—आफू हेर्न योग्य भए त्यो रूप देखाइदिन कृष्णसँग आग्रह गर्छन्।",
+        "hi": "उपदेश सुनकर मोह दूर होने पर अर्जुन अविनाशी विश्वरूप देखना चाहते हैं—यदि वे देखने योग्य हों तो वह रूप दिखाने की कृष्ण से प्रार्थना करते हैं।"
       },
       "parts": [
         {
@@ -713,9 +713,9 @@
         "hi": "दिव्य दृष्टि का वरदान"
       },
       "descs": {
-        "en": "Kṛṣṇa invites Arjuna to behold countless forms and the whole world in one body. Ordinary sight is insufficient: he grants the divine eye.",
-        "ne": "कृष्णले असङ्ख्य रूप र एउटै शरीरमा सम्पूर्ण जगत् हेर्न बोलाउनुहुन्छ। साधारण आँखाले सकिँदैन; उहाँ दिव्य दृष्टि दिनुहुन्छ।",
-        "hi": "कृष्ण असंख्य रूप और एक शरीर में समस्त जगत देखने को कहते हैं। साधारण आँखें पर्याप्त नहीं; वे दिव्य दृष्टि देते हैं।"
+        "en": "Kṛṣṇa invites Arjuna to behold hundreds and thousands of wonders and the whole universe within one body. Because ordinary eyes cannot bear it, he grants Arjuna divine sight.",
+        "ne": "कृष्णले अर्जुनलाई सयौँ-हजारौँ अद्भुत रूप र एउटै शरीरमा सम्पूर्ण जगत् हेर्न भन्नुहुन्छ। साधारण आँखाले नसक्ने भएकाले उहाँ दिव्य दृष्टि दिनुहुन्छ।",
+        "hi": "कृष्ण अर्जुन को सैकड़ों-हजारों अद्भुत रूप और एक ही शरीर में समस्त जगत देखने को कहते हैं। साधारण आँखें यह नहीं देख सकतीं, इसलिए वे दिव्य दृष्टि देते हैं।"
       },
       "parts": [
         {
@@ -723,7 +723,7 @@
           "titles": {
             "en": "Behold my hundreds and thousands of forms",
             "ne": "मेरा सयौँ-हजारौँ रूप हेर",
-            "hi": "मेरे सैकड़ों-हज़ारों रूप देख"
+            "hi": "मेरे सैकड़ों-हज़ारों रूप देखो"
           },
           "descs": {
             "en": "Kṛṣṇa agrees: behold his forms by the hundred and thousand, of every kind and colour.",
@@ -1037,7 +1037,7 @@
           "titles": {
             "en": "See the whole world in my body",
             "ne": "मेरो शरीरमा सारा जगत् हेर",
-            "hi": "मेरे शरीर में सारा जगत् देख"
+            "hi": "मेरे शरीर में सारा जगत् देखो"
           },
           "descs": {
             "en": "The whole universe, moving and unmoving, can be seen gathered in his one body.",
@@ -1386,14 +1386,14 @@
     {
       "range": "11.09–11.14",
       "titles": {
-        "en": "Sañjaya narrates the overwhelming vision",
-        "ne": "सञ्जयले अद्भुत दर्शन वर्णन गर्छन्",
-        "hi": "संजय अद्भुत दर्शन का वर्णन करता है"
+        "en": "Sañjaya describes the dazzling universal form",
+        "ne": "सञ्जय अद्भुत विश्वरूप वर्णन गर्छन्",
+        "hi": "संजय अद्भुत विश्वरूप का वर्णन करते हैं"
       },
       "descs": {
-        "en": "Sañjaya describes faces, weapons and radiance like a thousand suns. Arjuna sees the universe gathered into one and bows in wonder.",
-        "ne": "सञ्जयले असङ्ख्य मुख, शस्त्र र हजार सूर्यजस्तो तेज वर्णन गर्छन्। अर्जुनले एउटैमा सम्पूर्ण जगत् देखेर विस्मयमा नमन गर्छन्।",
-        "hi": "संजय असंख्य मुख, शस्त्र और सहस्र सूर्य जैसा तेज वर्णित करता है। अर्जुन एक में समस्त जगत देखकर विस्मय से प्रणाम करता है।"
+        "en": "Sañjaya narrates the marvel of countless faces, ornaments, and weapons blazing like a thousand suns rising at once. Seeing the whole universe gathered in one place, Arjuna bows with folded hands.",
+        "ne": "सञ्जय असङ्ख्य मुख, अलङ्कार, शस्त्र र एकसाथ उदाएका हजार सूर्यजस्तो तेज वर्णन गर्छन्। एउटैमा सम्पूर्ण जगत् देखेर अर्जुन रोमाञ्चित भई हात जोडेर नमन गर्छन्।",
+        "hi": "संजय असंख्य मुख, अलंकार, शस्त्र और एक साथ उगे सहस्र सूर्यों जैसे तेज का वर्णन करते हैं। एक स्थान पर समस्त जगत देखकर अर्जुन रोमांचित हो हाथ जोड़कर प्रणाम करते हैं।"
       },
       "parts": [
         {
@@ -2204,13 +2204,13 @@
       "range": "11.15–11.20",
       "titles": {
         "en": "Arjuna beholds an endless, blazing universe",
-        "ne": "अर्जुनले अनन्त, तेजोमय जगत् देख्छन्",
-        "hi": "अर्जुन अनंत, तेजोमय जगत देखता है"
+        "ne": "अर्जुन अनन्त, तेजोमय जगत् देख्छन्",
+        "hi": "अर्जुन अनंत, तेजोमय जगत देखते हैं"
       },
       "descs": {
-        "en": "Arjuna sees gods and beings within the immeasurable form, without beginning or end. Sun-and-moon eyes and fiery mouths fill the worlds with awe.",
-        "ne": "अर्जुनले आदि-अन्तविनाको अपरिमेय रूपभित्र देवता र प्राणी देख्छन्। सूर्य-चन्द्र आँखा र अग्निमय मुखले लोकहरू विस्मित र भयभीत हुन्छन्।",
-        "hi": "अर्जुन आदि-अंत रहित अपरिमेय रूप में देवताओं और प्राणियों को देखता है। सूर्य-चंद्र नेत्र और अग्निमय मुख लोकों को विस्मित और भयभीत करते हैं।"
+        "en": "Arjuna sees all gods and beings within that boundless form without beginning, middle, or end—blazing with sun-and-moon eyes and fiery radiance while the three worlds tremble.",
+        "ne": "आदि, मध्य र अन्त नभएको त्यो अपरिमेय रूपभित्र अर्जुन सबै देवता र प्राणी देख्छन्—सूर्य-चन्द्र नेत्र र प्रदीप्त तेजसामु तीनै लोक काँपिरहेका छन्।",
+        "hi": "आदि, मध्य और अंत से रहित उस अपरिमेय रूप में अर्जुन सब देवताओं और प्राणियों को देखते हैं—सूर्य-चंद्र नेत्र और प्रदीप्त तेज के सामने तीनों लोक काँप रहे हैं।"
       },
       "parts": [
         {
@@ -3286,14 +3286,14 @@
     {
       "range": "11.21–11.25",
       "titles": {
-        "en": "Wonder becomes terror; no bearing, no peace",
-        "ne": "विस्मय भयमा बदलिन्छ; न दिशा, न शान्ति",
-        "hi": "विस्मय भय बनता है; न दिशा, न शांति"
+        "en": "Wonder turns to terror: no bearing, no peace",
+        "ne": "विस्मय भयमा बदलिन्छ: न दिशा, न शान्ति",
+        "hi": "विस्मय भय बनता है: न दिशा, न शांति"
       },
       "descs": {
-        "en": "Heavenly hosts gaze, enter and praise; the worlds and Arjuna tremble. The blazing mouths leave him without direction or peace, pleading for grace.",
-        "ne": "देवसमूहले हेर्छन्, प्रवेश गर्छन् र स्तुति गर्छन्; लोक र अर्जुन थरथराउँछन्। दनदनी बलेका मुख देखेर दिशा र शान्ति हराउँदा अर्जुनले कृपा माग्छन्।",
-        "hi": "देवसमूह देखते, प्रवेश करते और स्तुति करते हैं; लोक और अर्जुन काँपते हैं। दहकते मुख देखकर दिशा और शांति खोकर अर्जुन कृपा माँगता है।"
+        "en": "Hosts of gods enter the form, gazing and praising in awe, while the worlds and Arjuna shake. Faced with sky-touching, blazing mouths like the fire at time’s end, he loses direction and pleads for grace.",
+        "ne": "देवगण विस्मयले स्तुति गर्दै त्यस रूपमा पस्छन्, तर लोकहरू र अर्जुन काँप्छन्। प्रलयाग्निझैँ दन्केका मुख देखेर दिशा र शान्ति हराउँदा अर्जुन कृपा माग्छन्।",
+        "hi": "देवगण विस्मय से स्तुति करते हुए उस रूप में प्रवेश करते हैं, पर लोक और अर्जुन काँपते हैं। प्रलयाग्नि जैसे दहकते मुख देखकर दिशा और शांति खो बैठने पर अर्जुन कृपा माँगते हैं।"
       },
       "parts": [
         {
@@ -4196,9 +4196,9 @@
         "hi": "योद्धा विनाशकारी मुखों की ओर दौड़ते हैं"
       },
       "descs": {
-        "en": "Warriors from both sides enter the terrible mouths; some are caught between the teeth. Rivers and moths portray their rush as the form devours the worlds.",
-        "ne": "दुवै पक्षका योद्धा भयानक मुखमा पस्छन्; केही दाँतबीच अड्किन्छन्। नदी र पतङ्गका उपमाले यो वेग बताउँछन्; विश्वरूपले लोकहरू निल्छ।",
-        "hi": "दोनों पक्षों के योद्धा भयानक मुखों में प्रवेश करते हैं; कुछ दाँतों में फँसते हैं। नदी और पतंग की उपमाएँ उनका वेग दिखाती हैं; विश्वरूप लोकों को निगलता है।"
+        "en": "Warriors from both sides surge into the fearsome mouths; some are crushed between the teeth. Like rivers racing to the sea and moths plunging into flame, the form devours all worlds.",
+        "ne": "दुवै पक्षका योद्धा भयानक मुखभित्र पस्छन्; कोही दाँतबिच पिसिन्छन्। समुद्रतिर बग्ने नदी र आगोमा हाम फाल्ने पुतलीझैँ त्यो रूपले सबै लोक निल्छ।",
+        "hi": "दोनों पक्षों के योद्धा भयानक मुखों में समाते हैं; कुछ दाँतों के बीच पिसते हैं। समुद्र की ओर दौड़ती नदियों और अग्नि में गिरते पतंगों की तरह वह रूप सब लोकों को निगलता है।"
       },
       "parts": [
         {
@@ -5080,9 +5080,9 @@
         "hi": "काल की घोषणा और अर्जुन का कर्तव्य"
       },
       "descs": {
-        "en": "Arjuna asks who this terrible form is. Kṛṣṇa answers: Time, destroyer of worlds. The warriors are already slain; Arjuna must rise as his instrument.",
-        "ne": "यो भयानक रूप को हो भन्ने अर्जुनको प्रश्नमा कृष्णले आफूलाई लोकसंहारक काल भन्नुहुन्छ। योद्धाहरू पहिले नै मारिएका छन्; अर्जुन निमित्त बनेर उठ्नुपर्छ।",
-        "hi": "भयानक रूप कौन है? कृष्ण स्वयं को लोकसंहारक काल बताते हैं। योद्धा पहले ही मारे जा चुके हैं; अर्जुन को निमित्त बनकर उठना है।"
+        "en": "Arjuna asks who this terrible being is. Kṛṣṇa answers: world-destroying Time. These warriors are already slain by him; Arjuna must rise, win glory, and act as his instrument.",
+        "ne": "यो भयानक रूप को हो भनी अर्जुन सोध्छन्। कृष्ण उत्तर दिनुहुन्छ—लोकसंहारक काल। यी योद्धा पहिले नै मारिइसके; अर्जुन निमित्त मात्र बनेर उठ्नुपर्छ।",
+        "hi": "यह भयानक रूप कौन है—अर्जुन पूछते हैं। कृष्ण उत्तर देते हैं—लोकसंहारक काल। ये योद्धा पहले ही मारे जा चुके हैं; अर्जुन को केवल निमित्त बनकर उठना है।"
       },
       "parts": [
         {
@@ -5502,7 +5502,7 @@
           "titles": {
             "en": "Rise: they are slain already; be my instrument",
             "ne": "उठ, यी पहिल्यै मारिएका छन्; निमित्तमात्र बन",
-            "hi": "उठ, ये पहले ही मारे गए हैं; निमित्तमात्र बन"
+            "hi": "उठो, ये पहले ही मारे गए हैं; निमित्तमात्र बनो"
           },
           "descs": {
             "en": "So Arjuna should rise, win glory, conquer his enemies — they are already slain, and he need only be the instrument.",
@@ -5919,9 +5919,9 @@
         "hi": "कंपन से स्तुति की ओर"
       },
       "descs": {
-        "en": "Arjuna bows with a faltering voice, then praises the primal Lord, greater than Brahmā, knower and known, embracing every direction.",
-        "ne": "अर्जुनले काँपेको स्वरमा नमन गरेर आदिदेवको स्तुति गर्छन्—ब्रह्माभन्दा महान्, ज्ञाता र ज्ञेय, सबै दिशामा व्याप्त प्रभु।",
-        "hi": "अर्जुन काँपते स्वर में प्रणाम कर आदिदेव की स्तुति करता है—ब्रह्मा से महान, ज्ञाता और ज्ञेय, सब दिशाओं में व्याप्त प्रभु।"
+        "en": "Trembling with faltering voice, Arjuna bows again and pours out a hymn to the primal God—greater than Brahmā, knower and known, wind and fire, salutations before, behind, and on every side.",
+        "ne": "काँप्दो स्वरमा पुनः नमन गर्दै अर्जुन आदिदेवको स्तुति गर्छन्—ब्रह्माभन्दा महान्, ज्ञाता र ज्ञेय, वायु र अग्नि; अघि, पछि र चारैतिर बारम्बार प्रणाम।",
+        "hi": "काँपते स्वर में फिर प्रणाम करते हुए अर्जुन आदिदेव की स्तुति करते हैं—ब्रह्मा से महान, ज्ञाता और ज्ञेय, वायु और अग्नि; आगे, पीछे और सब ओर से नमस्कार।"
       },
       "parts": [
         {
@@ -7144,14 +7144,14 @@
     {
       "range": "11.41–11.44",
       "titles": {
-        "en": "Forgive the familiarity of friendship",
+        "en": "Forgive the carelessness of friendship",
         "ne": "मित्रताको असावधानी क्षमा गरिदिनुहोस्",
         "hi": "मित्रता की असावधानी क्षमा कीजिए"
       },
       "descs": {
-        "en": "Remembering careless words and casual treatment, Arjuna asks forgiveness. Before the father and teacher of the world, he prostrates and asks to be forgiven as a father forgives a son, or a friend a friend.",
-        "ne": "लापरवाह वचन र व्यवहार सम्झेर अर्जुनले क्षमा माग्छन्। जगत्का पिता र गुरुका अघि दण्डवत् गरेर पुत्र वा मित्रलाई झैँ क्षमा दिन आग्रह गर्छन्।",
-        "hi": "लापरवाह वचन और व्यवहार याद कर अर्जुन क्षमा माँगता है। जगत के पिता और गुरु के आगे दंडवत करके क्षमा माँगता है — जैसे पिता पुत्र को और मित्र मित्र को क्षमा करता है।"
+        "en": "Remembering casual words and playful disrespect calling him simply “friend,” Arjuna prostrates before the father and peerless teacher of the world, asking pardon as a father forgives a son or friend a friend.",
+        "ne": "साधारण “सखा” भनेर बोलिएका असावधान वचन सम्झँदै अर्जुन जगतका पिता र अतुलनीय गुरुसामु दण्डवत् गर्छन्—पिताले पुत्रलाई वा मित्रले मित्रलाई झैँ क्षमा माग्दै।",
+        "hi": "साधारण “सखा” कहकर बोले गए असावधान वचन याद करते हुए अर्जुन जगत के पिता और अतुलनीय गुरु के आगे दंडवत करते हैं—जैसे पिता पुत्र को या मित्र मित्र को क्षमा करता है।"
       },
       "parts": [
         {
@@ -7983,14 +7983,14 @@
     {
       "range": "11.45–11.46",
       "titles": {
-        "en": "Show me the familiar, gracious form",
-        "ne": "परिचित सौम्य रूप देखाउनुहोस्",
-        "hi": "परिचित सौम्य रूप दिखाइए"
+        "en": "Show me again your gentle, four-armed form",
+        "ne": "परिचित सौम्य, चतुर्भुज रूप देखाउनुहोस्",
+        "hi": "परिचित सौम्य, चतुर्भुज रूप दिखाइए"
       },
       "descs": {
-        "en": "Joy and fear remain together. Arjuna asks for the familiar crowned, four-armed form with mace and discus, rather than the overwhelming universal form.",
-        "ne": "हर्ष र भयसँगै अर्जुनले विश्वरूपको सट्टा परिचित, मुकुटधारी, गदा-चक्रयुक्त चारभुजाको सौम्य रूप देखाइदिन आग्रह गर्छन्।",
-        "hi": "हर्ष और भय साथ हैं; अर्जुन विश्वरूप के स्थान पर परिचित, मुकुटधारी, गदा-चक्रयुक्त चारभुज रूप दिखाने की प्रार्थना करता है।"
+        "en": "Overjoyed to witness what was never seen before yet shaken with fear, Arjuna begs to behold the familiar crowned, four-armed form bearing mace and discus.",
+        "ne": "पहिले कहिल्यै नदेखेको दर्शनले हर्षित तर भयले व्याकुल अर्जुन फेरि मुकुट, गदा र चक्रसहितको परिचित चतुर्भुज सौम्य रूप देख्न प्रार्थना गर्छन्।",
+        "hi": "अपूर्व दर्शन से हर्षित किंतु भय से व्याकुल अर्जुन पुनः मुकुट, गदा और चक्र धारण किए परिचित चतुर्भुज सौम्य रूप देखने की प्रार्थना करते हैं।"
       },
       "parts": [
         {
@@ -8368,14 +8368,14 @@
     {
       "range": "11.47–11.50",
       "titles": {
-        "en": "Grace restores the gentle form",
-        "ne": "कृपाले सौम्य रूप फर्किन्छ",
-        "hi": "कृपा से सौम्य रूप लौटता है"
+        "en": "By grace, the familiar gentle form returns",
+        "ne": "कृपाले परिचित सौम्य रूप फर्किन्छ",
+        "hi": "कृपा से परिचित सौम्य रूप लौटता है"
       },
       "descs": {
-        "en": "Kṛṣṇa explains the rare vision granted by grace, calms Arjuna’s fear and shows his own gracious form again.",
-        "ne": "कृष्णले कृपाबाट प्राप्त दुर्लभ दर्शनको अर्थ बताउनुहुन्छ, अर्जुनको भय शान्त पार्नुहुन्छ र आफ्नै सौम्य रूप फेरि देखाउनुहुन्छ।",
-        "hi": "कृष्ण कृपा से मिले दुर्लभ दर्शन का अर्थ बताते हैं, अर्जुन का भय शांत करते हैं और अपना सौम्य रूप फिर दिखाते हैं।"
+        "en": "Kṛṣṇa explains that neither Vedas nor austerities grant this vision—only grace. Soothing Arjuna’s fear, Vāsudeva lays aside the terrible form and reveals his gentle human presence once more.",
+        "ne": "वेद वा तपले होइन, केवल कृपाले यो दुर्लभ दर्शन मिलेको कृष्ण बताउनुहुन्छ। अर्जुनको भय शान्त पार्दै वासुदेव पुनः आफ्नो सौम्य रूप देखाउनुहुन्छ।",
+        "hi": "वेद या तप से नहीं, केवल कृपा से यह दुर्लभ दर्शन मिला है—कृष्ण बताते हैं। अर्जुन का भय शांत करते हुए वासुदेव फिर अपना सौम्य रूप दिखाते हैं।"
       },
       "parts": [
         {
@@ -8795,7 +8795,7 @@
           "titles": {
             "en": "Be not afraid or bewildered",
             "ne": "नडराऊ, विमूढ नहोऊ",
-            "hi": "मत डर, विमूढ़ मत हो"
+            "hi": "मत डरो, विमूढ़ मत होओ"
           },
           "descs": {
             "en": "He should not be afraid or bewildered; free of fear and glad of heart, he can see the former form again.",
@@ -9221,14 +9221,14 @@
     {
       "range": "11.51–11.55",
       "titles": {
-        "en": "Restored to calm, learn undivided devotion",
-        "ne": "शान्ति फर्केपछि अनन्य भक्तिको शिक्षा",
-        "hi": "शांति लौटने पर अनन्य भक्ति की शिक्षा"
+        "en": "Calmed, Arjuna learns undivided devotion",
+        "ne": "शान्त भएपछि अनन्य भक्तिको शिक्षा",
+        "hi": "शांत होने पर अनन्य भक्ति की शिक्षा"
       },
       "descs": {
-        "en": "Composed again, Arjuna hears that undivided devotion alone knows, sees and enters this form. Work for Kṛṣṇa, unattached and without enmity, leads to him.",
-        "ne": "अर्जुन शान्त भएपछि अनन्य भक्तिले मात्र यो रूप जान्न, देख्न र प्रवेश गर्न सकिन्छ भन्ने सुन्छन्। अनासक्त र निर्वैर भएर कृष्णका लागि कर्म गर।",
-        "hi": "अर्जुन शांत होकर सुनता है कि अनन्य भक्ति से ही यह रूप जाना, देखा और प्राप्त किया जाता है। अनासक्त और निर्वैर होकर कृष्ण के लिए कर्म करो।"
+        "en": "Restored to calm, Arjuna hears that even the gods long for this vision, yet undivided devotion alone knows, sees, and enters the Lord—working for him, unattached and without hatred for any being.",
+        "ne": "शान्त भएका अर्जुन सुन्छन्—देवताहरू पनि यो दर्शन चाहन्छन्, तर अनन्य भक्तिले मात्र प्रभुलाई जान्न, देख्न र प्राप्त गर्न सकिन्छ; अनासक्त र निर्वैर कर्मले।",
+        "hi": "शांत हुए अर्जुन सुनते हैं—देवता भी इस दर्शन की कामना करते हैं, पर अनन्य भक्ति से ही प्रभु को जाना, देखा और पाया जाता है; अनासक्त और निर्वैर कर्म द्वारा।"
       },
       "parts": [
         {

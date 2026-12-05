@@ -16,22 +16,22 @@
     {
       "range": "14.01–14.04",
       "titles": {
-        "en": "Liberating knowledge and the birth of beings",
-        "ne": "मुक्तिको ज्ञान र प्राणीको उत्पत्ति",
-        "hi": "मुक्ति का ज्ञान और प्राणियों की उत्पत्ति"
+        "en": "Supreme knowledge and the birth of all beings",
+        "ne": "सर्वोच्च ज्ञान र सबै प्राणीको उत्पत्ति",
+        "hi": "सर्वोच्च ज्ञान और सब प्राणियों की उत्पत्ति"
       },
       "descs": {
-        "en": "The highest knowledge leads beyond creation and dissolution. Kṛṣṇa describes the great womb and himself as the seed-giving father of all forms.",
-        "ne": "सर्वोच्च ज्ञानले सृष्टि र प्रलयबाट पार लगाउँछ। कृष्णले महद्ब्रह्मलाई गर्भ र आफूलाई सबै रूपको बीजदाता पिता बताउनुहुन्छ।",
-        "hi": "सर्वोच्च ज्ञान सृष्टि और प्रलय से पार ले जाता है। कृष्ण महद्ब्रह्म को गर्भ और स्वयं को सब रूपों का बीजदाता पिता बताते हैं।"
+        "en": "This supreme knowledge frees sages from birth at creation and turmoil at dissolution. Great prakṛti is the womb into which the Lord places the seed—he is the seed-giving father of all forms.",
+        "ne": "यो सर्वोच्च ज्ञानले मुनिहरूलाई सृष्टिमा जन्म र प्रलयमा व्यथाबाट पार गर्छ। महद्ब्रह्म गर्भ हो जसमा प्रभु बीज राख्नुहुन्छ—उहाँ सबै रूपका बीजदाता पिता हुनुहुन्छ।",
+        "hi": "यह सर्वोच्च ज्ञान मुनियों को सृष्टि में जन्म और प्रलय में व्यथा से पार ले जाता है। महद्ब्रह्म गर्भ है जिसमें प्रभु बीज रखते हैं—वे सब रूपों के बीजदाता पिता हैं।"
       },
       "parts": [
         {
           "range": "14.01–14.01",
           "titles": {
-            "en": "The highest knowledge",
-            "ne": "सर्वोच्च ज्ञान",
-            "hi": "सर्वोच्च ज्ञान"
+            "en": "Hear again the supreme knowledge that frees",
+            "ne": "मुनिहरूलाई मुक्त गर्ने परम ज्ञान फेरि सुन",
+            "hi": "मुनियों को मुक्त करने वाला परम ज्ञान फिर सुनो"
           },
           "descs": {
             "en": "Kṛṣṇa announces the supreme knowledge again, the best of all, by which the sages reached perfection.",
@@ -687,14 +687,14 @@
     {
       "range": "14.05–14.09",
       "titles": {
-        "en": "Three guṇas, three ways of binding",
-        "ne": "तीन गुण, बाँध्ने तीन प्रकार",
-        "hi": "तीन गुण, बाँधने के तीन प्रकार"
+        "en": "Three guṇas, three ways of binding the soul",
+        "ne": "तीन गुण, जीवलाई बाँध्ने तीन प्रकार",
+        "hi": "तीन गुण, जीव को बाँधने के तीन प्रकार"
       },
       "descs": {
-        "en": "Sattva binds through happiness and knowledge, rajas through craving and action, tamas through ignorance and inertia. All three bind the embodied Self.",
-        "ne": "सत्त्वले सुख र ज्ञानमा, रजस्ले तृष्णा र कर्ममा, तमस्ले अज्ञान र प्रमादमा बाँध्छ। तीनै गुणले देही आत्मालाई बन्धन दिन्छन्।",
-        "hi": "सत्त्व सुख और ज्ञान से, रजस् तृष्णा और कर्म से, तमस् अज्ञान और प्रमाद से बाँधता है। तीनों गुण देही आत्मा को बंधन देते हैं।"
+        "en": "Sattva, rajas, and tamas bind the imperishable embodied Self: sattva through attachment to joy and knowledge, rajas through craving and action, and tamas through ignorance, sloth, and heedlessness.",
+        "ne": "सत्त्व, रजस् र तमस्‌ले अविनाशी देहीलाई बाँध्छन्: सत्त्वले सुख र ज्ञानको आसक्तिले, रजस्‌ले तृष्णा र कर्मले, अनि तमस्‌ले अज्ञान, आलस्य र प्रमादले।",
+        "hi": "सत्त्व, रजस् और तमस् अविनाशी देही को बाँधते हैं: सत्त्व सुख और ज्ञान की आसक्ति से, रजस् तृष्णा और कर्म से, तथा तमस् अज्ञान, आलस्य और प्रमाद से।"
       },
       "parts": [
         {
@@ -1408,9 +1408,9 @@
         "hi": "कौन-सा गुण प्रबल है, पहचानो"
       },
       "descs": {
-        "en": "The guṇas overcome one another in turn. Illumination marks sattva; greed and restless activity mark rajas; darkness and confusion mark tamas.",
-        "ne": "गुणले पालैपालो एक-अर्कालाई दबाउँछन्। प्रकाशले सत्त्व, लोभ र चञ्चल कर्मले रजस्, अन्धकार र मोहले तमस् प्रबल भएको चिनाउँछन्।",
-        "hi": "गुण बारी-बारी एक-दूसरे को दबाते हैं। प्रकाश सत्त्व, लोभ और चंचल कर्म रजस्, अंधकार और मोह तमस् की वृद्धि बताते हैं।"
+        "en": "The three guṇas continually overpower one another. Clear illumination signals rising sattva; greed, restless drive, and craving mark rajas; darkness, inertia, and delusion show tamas prevailing.",
+        "ne": "तीन गुणले पालैपालो एक-अर्कालाई दबाउँछन्। ज्ञानको प्रकाशले सत्त्व, लोभ र चञ्चल प्रयत्नले रजस्, अनि अन्धकार, निष्क्रियता र मोहले तमस् बढेको जनाउँछन्।",
+        "hi": "तीनों गुण बारी-बारी से एक-दूसरे को दबाते हैं। ज्ञान का प्रकाश सत्त्व, लोभ और चंचल प्रयत्न रजस्, तथा अंधकार, जड़ता और मोह तमस् की वृद्धि बताते हैं।"
       },
       "parts": [
         {
@@ -2046,14 +2046,14 @@
     {
       "range": "14.14–14.18",
       "titles": {
-        "en": "The guṇas shape fruit, rebirth and destiny",
-        "ne": "गुणले फल, पुनर्जन्म र गति बनाउँछन्",
-        "hi": "गुण फल, पुनर्जन्म और गति बनाते हैं"
+        "en": "The guṇas shape fruit, rebirth, and destiny",
+        "ne": "गुणले फल, पुनर्जन्म र गति तय गर्छन्",
+        "hi": "गुण फल, पुनर्जन्म और गति तय करते हैं"
       },
       "descs": {
-        "en": "A prevailing guṇa shapes the next birth and the fruit of action. Knowledge, greed and delusion lead respectively upward, to the middle, or downward.",
-        "ne": "प्रबल गुणले पुनर्जन्म र कर्मफलको गति बनाउँछ। सत्त्वबाट ज्ञान, रजस्बाट लोभ, तमस्बाट मोह हुन्छ; गति क्रमशः माथि, बीच वा तल हुन्छ।",
-        "hi": "प्रबल गुण पुनर्जन्म और कर्मफल की गति बनाता है। सत्त्व से ज्ञान, रजस् से लोभ, तमस् से मोह होता है; गति ऊपर, मध्य या नीचे होती है।"
+        "en": "The prevailing guṇa shapes both action’s fruit and the next birth. Sattva yields purity and rises upward; rajas brings sorrow and stays midway; tamas breeds ignorance and sinks downward.",
+        "ne": "प्रबल गुणले कर्मफल र पुनर्जन्म दुवै तय गर्छ। सत्त्वले शुद्धि दिई माथि लैजान्छ; रजस्‌ले दुःख दिई बिचमा राख्छ; तमस्‌ले अज्ञान बढाएर तल खसाल्छ।",
+        "hi": "प्रबल गुण कर्मफल और पुनर्जन्म दोनों तय करता है। सत्त्व शुद्धि देकर ऊपर ले जाता है; रजस् दुःख देकर मध्य में रखता है; तमस् अज्ञान बढ़ाकर नीचे गिराता है।"
       },
       "parts": [
         {
@@ -2797,14 +2797,14 @@
     {
       "range": "14.19–14.20",
       "titles": {
-        "en": "The guṇas act; knowing the one beyond them frees",
-        "ne": "गुण कर्ता; गुणातीतलाई जान्दा मुक्ति",
-        "hi": "गुण कर्ता; गुणातीत को जानने से मुक्ति"
+        "en": "See the guṇas act; cross them to immortality",
+        "ne": "गुण कर्ता हुन्; तिनलाई पार गरी अमरत्व पाऊ",
+        "hi": "गुण कर्ता हैं; उन्हें पार कर अमृतत्व पाओ"
       },
       "descs": {
-        "en": "Seeing the guṇas as the only agents and knowing the one beyond them, the seer attains Kṛṣṇa’s being. Transcending the guṇas, the embodied one reaches immortality beyond birth, death, old age and sorrow.",
-        "ne": "गुणलाई मात्र कर्ता देखी गुणातीतलाई जान्ने द्रष्टा कृष्णको भाव पाउँछ। गुण पार गरी देहधारी जन्म, मृत्यु, जरा र दुःखबाट मुक्त भई अमृतत्व पाउँछ।",
-        "hi": "गुणों को ही कर्ता देख और गुणातीत को जान द्रष्टा कृष्ण का भाव पाता है। गुणों से पार होकर देहधारी जन्म, मृत्यु, जरा और दुःख से मुक्त हो अमृतत्व पाता है।"
+        "en": "Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality.",
+        "ne": "गुणबाहेक अरू कर्ता नदेख्ने र गुणातीतलाई जान्ने द्रष्टाले कृष्णको भाव पाउँछ। देहजन्य यी तीन गुण पार गरेर प्राणी जन्म, मृत्यु, जरा र दुःखबाट मुक्त भई अमर हुन्छ।",
+        "hi": "गुणों से भिन्न कोई कर्ता न देखकर और गुणातीत को जानकर द्रष्टा कृष्ण का भाव पाता है। देहजन्य इन तीन गुणों को पार कर प्राणी जन्म, मृत्यु, जरा और दुःख से मुक्त हो अमर हो जाता है।"
       },
       "parts": [
         {
@@ -3113,19 +3113,19 @@
       "range": "14.21–14.25",
       "titles": {
         "en": "Arjuna asks; the marks of one beyond the guṇas",
-        "ne": "अर्जुनको प्रश्न; गुणातीतका लक्षण",
-        "hi": "अर्जुन का प्रश्न; गुणातीत के लक्षण"
+        "ne": "अर्जुन सोध्छन्; गुणातीतका लक्षण र आचरण",
+        "hi": "अर्जुन पूछते हैं; गुणातीत के लक्षण और आचरण"
       },
       "descs": {
-        "en": "Arjuna asks how one who has crossed the guṇas is known, how he lives and how he crosses them. Kṛṣṇa answers with the marks: free of hatred and longing, a steady witness, equal in pleasure and pain, honour and disgrace, friend and foe.",
-        "ne": "गुण पार गरेको व्यक्ति कसरी चिनिन्छ, कसरी बाँच्छ र कसरी पार गर्छ भनी अर्जुन सोध्छन्। कृष्ण लक्षण बताउनुहुन्छ: द्वेष र चाहबाट मुक्त, स्थिर साक्षी, सुख-दुःख, मान-अपमान र मित्र-शत्रुमा समान।",
-        "hi": "गुणों से परे हुए व्यक्ति को कैसे पहचाना जाता है, वह कैसे रहता है और गुणों को कैसे पार करता है — अर्जुन पूछता है। कृष्ण लक्षण बताते हैं: द्वेष और लालसा से मुक्त, स्थिर साक्षी, सुख-दुःख, मान-अपमान और मित्र-शत्रु में समान।"
+        "en": "Arjuna asks the signs, conduct, and path of one who transcends the guṇas. The answer: neither hating nor craving light, activity, or delusion, seated as an unshaken witness—equal in joy and pain, gold and stone, praise and blame.",
+        "ne": "गुणातीत कसरी चिनिन्छ, कसरी आचरण गर्छ र गुण कसरी पार गर्छ भनी अर्जुन सोध्छन्। उत्तर: प्रकाश, प्रवृत्ति र मोहप्रति द्वेष-आकाङ्क्षारहित स्थिर साक्षी—सुख-दुःख, सुन-माटो र निन्दा-स्तुतिमा समान।",
+        "hi": "गुणातीत कैसे पहचाना जाता है, उसका आचरण क्या है और गुण कैसे पार होते हैं—अर्जुन पूछते हैं। उत्तर: प्रकाश, प्रवृत्ति और मोह के प्रति द्वेष-आकांक्षा से रहित स्थिर साक्षी—सुख-दुःख, सोना-मिट्टी और निंदा-स्तुति में समान।"
       },
       "parts": [
         {
           "range": "14.21–14.21",
           "titles": {
-            "en": "Arjuna asks the signs, conduct and way beyond guṇas",
+            "en": "What are the signs and way beyond the guṇas?",
             "ne": "गुणातीतका लक्षण, आचरण र पार गर्ने उपाय के?",
             "hi": "गुणातीत के लक्षण, आचरण और पार होने का उपाय क्या?"
           },
@@ -3905,14 +3905,14 @@
     {
       "range": "14.26–14.27",
       "titles": {
-        "en": "Devotion crosses the guṇas to Brahman",
-        "ne": "भक्तिले गुण पार गरेर ब्रह्मयोग्यता दिन्छ",
-        "hi": "भक्ति गुण पार कर ब्रह्म की योग्यता देती है"
+        "en": "Undivided devotion crosses the guṇas to Brahman",
+        "ne": "अनन्य भक्तिले गुण पार गरी ब्रह्मयोग्य बनाउँछ",
+        "hi": "अनन्य भक्ति गुण पार कर ब्रह्मयोग्य बनाती है"
       },
       "descs": {
-        "en": "Unwavering devotion to Kṛṣṇa crosses the guṇas and makes one fit for Brahman. He is the basis of immortality, eternal dharma and absolute bliss.",
-        "ne": "कृष्णप्रति अविचल भक्तिले गुण पार गरेर ब्रह्मभावका लागि योग्य बनाउँछ। उहाँ अमृतत्व, सनातन धर्म र अखण्ड सुखको आधार हुनुहुन्छ।",
-        "hi": "कृष्ण की अविचल भक्ति गुण पार कर ब्रह्मभाव के योग्य बनाती है। वे अमृतत्व, सनातन धर्म और अखंड सुख के आधार हैं।"
+        "en": "Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss.",
+        "ne": "कृष्णको अविचल भक्तिले तीन गुण पार गराएर ब्रह्मभावका लागि योग्य बनाउँछ। उहाँ नै अविनाशी ब्रह्म, सनातन धर्म र अखण्ड आनन्दको आधार हुनुहुन्छ।",
+        "hi": "कृष्ण की अविचल भक्ति तीनों गुणों को पार कराकर ब्रह्मभाव के योग्य बनाती है। वे ही अविनाशी ब्रह्म, सनातन धर्म और अखंड आनंद के आधार हैं।"
       },
       "parts": [
         {

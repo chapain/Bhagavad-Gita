@@ -21,9 +21,9 @@
         "hi": "स्वभाव के अनुसार श्रद्धा के तीन रूप"
       },
       "descs": {
-        "en": "Arjuna asks about those who worship with faith but without following scripture; Kṛṣṇa replies that faith is threefold and follows each person's nature.",
-        "ne": "शास्त्रको विधि नअपनाई श्रद्धाले पूजा गर्नेहरूको अवस्था के हुन्छ भनेर अर्जुन सोध्छन्। कृष्ण उत्तर दिनुहुन्छ: श्रद्धा हरेकको स्वभावअनुसार तीन प्रकारको हुन्छ।",
-        "hi": "अर्जुन पूछते हैं कि शास्त्र-विधि का पालन किए बिना श्रद्धा से पूजा करने वालों की अवस्था क्या होती है। कृष्ण उत्तर देते हैं कि श्रद्धा प्रत्येक व्यक्ति के स्वभाव के अनुसार तीन प्रकार की होती है।"
+        "en": "Arjuna asks about those who worship with faith while setting aside scripture’s rule. The reply: faith is threefold—sāttvic, rājasic, or tāmasic—and follows each person’s nature; one is what one’s faith is.",
+        "ne": "शास्त्रविधि छोडेर श्रद्धाले पूजा गर्नेहरूको अवस्था के हुन्छ भनी अर्जुन सोध्छन्। उत्तर: श्रद्धा स्वभावअनुसार सात्त्विक, राजस र तामस गरी तीन प्रकारको हुन्छ—मानिस जस्तो श्रद्धा राख्छ, उस्तै बन्छ।",
+        "hi": "शास्त्रविधि छोड़कर श्रद्धा से पूजा करने वालों की स्थिति क्या होती है—अर्जुन पूछते हैं। उत्तर: श्रद्धा स्वभाव के अनुसार सात्त्विक, राजस और तामस तीन प्रकार की होती है—मनुष्य जैसी श्रद्धा रखता है, वैसा ही होता है।"
       },
       "parts": [
         {
@@ -579,14 +579,14 @@
     {
       "range": "17.04–17.04",
       "titles": {
-        "en": "Three kinds of worshippers",
-        "ne": "तीन प्रकारका पूजकहरू",
-        "hi": "तीन प्रकार के उपासक"
+        "en": "What each nature worships",
+        "ne": "हरेक स्वभावले के पुज्छ",
+        "hi": "हर स्वभाव किसकी पूजा करता है"
       },
       "descs": {
         "en": "Sāttvic people worship the gods; rājasic people worship yakṣas and rākṣasas; tāmasic people worship ghosts and spirits.",
-        "ne": "सात्त्विक स्वभावका मानिस देवताको पूजा गर्छन्; राजसहरू यक्ष र राक्षसको, तामसहरू भूत र प्रेतको पूजा गर्छन्।",
-        "hi": "सात्त्विक लोग देवताओं की; राजस यक्षों और राक्षसों की; तथा तामस भूत-प्रेतों की पूजा करते हैं।"
+        "ne": "सात्त्विक स्वभावका मानिस देवताको पूजा गर्छन्; राजसहरू यक्ष र राक्षसको; तामसहरू भूत-प्रेतको पूजा गर्छन्।",
+        "hi": "सात्त्विक लोग देवताओं की, राजस यक्षों और राक्षसों की, तथा तामस भूत-प्रेतों की पूजा करते हैं।"
       },
       "parts": [
         {
@@ -744,14 +744,14 @@
     {
       "range": "17.05–17.06",
       "titles": {
-        "en": "Those who torture themselves are demoniac",
-        "ne": "आफूलाई तड्पाउनेहरू आसुरी हुन्",
-        "hi": "स्वयं को कष्ट देने वाले आसुरी हैं"
+        "en": "Self-tormenting austerities are demoniac",
+        "ne": "आफूलाई तड्पाउने तप आसुरी हो",
+        "hi": "स्वयं को कष्ट देने वाला तप आसुरी है"
       },
       "descs": {
-        "en": "Driven by hypocrisy, ego and desire, some perform unscriptural austerities that torment the body and the Lord dwelling within it; their resolve is demoniac.",
-        "ne": "दम्भ, अहंकार र कामनाबाट प्रेरित भएर शास्त्रले नबताएका कठोर तपस्याले शरीर र शरीरभित्र वास गर्ने परमात्मालाई पीडा दिनेहरूको निश्चय आसुरी हुन्छ।",
-        "hi": "जो दम्भ, अहंकार और कामना से प्रेरित होकर शास्त्र में न बताई गई कठोर तपस्या करते हैं और शरीर तथा उसमें स्थित परमात्मा को कष्ट देते हैं, उनका संकल्प आसुरी होता है।"
+        "en": "Driven by hypocrisy, ego, and desire, those who perform harsh, unscriptural austerities that torment the body and the Lord within it have a demoniac resolve.",
+        "ne": "दम्भ, अहङ्कार र कामनाले प्रेरित भई शास्त्रबाहिरको कठोर तपद्वारा शरीर र भित्र बसेका परमात्मालाई पीडा दिनेहरूको निश्चय आसुरी हुन्छ।",
+        "hi": "दंभ, अहंकार और कामना से प्रेरित होकर शास्त्रविरुद्ध कठोर तप से शरीर और भीतर स्थित परमात्मा को कष्ट देने वालों का संकल्प आसुरी है।"
       },
       "parts": [
         {
@@ -1024,14 +1024,14 @@
     {
       "range": "17.07–17.07",
       "titles": {
-        "en": "Threefold food, sacrifice, austerity and gift",
-        "ne": "त्रिविध आहार, यज्ञ, तप र दान",
-        "hi": "त्रिविध आहार, यज्ञ, तप और दान"
+        "en": "Food, sacrifice, austerity, and giving are threefold",
+        "ne": "आहार, यज्ञ, तप र दान सबै त्रिविध छन्",
+        "hi": "आहार, यज्ञ, तप और दान सब त्रिविध हैं"
       },
       "descs": {
-        "en": "Food, sacrifice, austerity and gifts each have three forms; hear how they differ.",
-        "ne": "आहार, यज्ञ, तपस्या र दान प्रत्येक तीन प्रकारका हुन्छन्; तिनको भेद सुन।",
-        "hi": "आहार, यज्ञ, तपस्या और दान—ये सभी तीन प्रकार के हैं; उनका भेद सुनो।"
+        "en": "Food, sacrifice, austerity, and giving each divide into three kinds according to nature; hear how they differ.",
+        "ne": "आहार, यज्ञ, तप र दान प्रत्येक स्वभावअनुसार तीन प्रकारका हुन्छन्; तिनको भेद सुन।",
+        "hi": "आहार, यज्ञ, तप और दान प्रत्येक स्वभाव के अनुसार तीन प्रकार के होते हैं; उनका भेद सुनो।"
       },
       "parts": [
         {
@@ -1215,9 +1215,9 @@
         "hi": "हर स्वभाव का प्रिय आहार"
       },
       "descs": {
-        "en": "Sāttvic food supports life, strength and health; rājasic food is excessively sharp or heating and brings pain; tāmasic food is stale, impure or spoiled.",
-        "ne": "सात्त्विक आहारले आयु, बल र स्वास्थ्य बढाउँछ; राजस आहार अति तीखो वा तातो भई दुःख दिन्छ; तामस आहार बासी, अशुद्ध वा सडेको हुन्छ।",
-        "hi": "सात्त्विक आहार आयु, बल और स्वास्थ्य बढ़ाता है; राजस आहार अत्यधिक तीखा या गर्म होकर दुःख देता है; तामस आहार बासी, अशुद्ध या सड़ा होता है।"
+        "en": "Sāttvic food supports life, strength, and health; rājasic food is overly sharp, sour, or hot and brings pain; tāmasic food is stale, tasteless, impure, or spoiled.",
+        "ne": "सात्त्विक आहारले आयु, बल र स्वास्थ्य बढाउँछ; राजस आहार अति तीखो, अमिलो वा तातो भई दुःख दिन्छ; तामस आहार बासी, रसहीन, अशुद्ध वा सडेको हुन्छ।",
+        "hi": "सात्त्विक आहार आयु, बल और स्वास्थ्य बढ़ाता है; राजस आहार अत्यधिक तीखा, खट्टा या गर्म होकर दुःख देता है; तामस आहार बासी, रसहीन, अशुद्ध या सड़ा होता है।"
       },
       "parts": [
         {
@@ -1697,13 +1697,13 @@
       "range": "17.11–17.13",
       "titles": {
         "en": "Sacrifice by rule, for reward, or without faith",
-        "ne": "विधिले, फलका लागि वा श्रद्धाविना गरिने यज्ञ",
-        "hi": "विधि से, फल के लिए या श्रद्धा के बिना किया गया यज्ञ"
+        "ne": "विधिले, फलका लागि वा श्रद्धाविनाको यज्ञ",
+        "hi": "विधि से, फल के लिए या बिना श्रद्धा का यज्ञ"
       },
       "descs": {
-        "en": "Sāttvic sacrifice follows scriptural rule without desire for fruit; rājasic sacrifice seeks fruit or display; tāmasic sacrifice lacks rule, food offerings, mantra, fees and faith.",
-        "ne": "सात्त्विक यज्ञ शास्त्रविधिअनुसार फलको इच्छा बिना गरिन्छ; राजस यज्ञ फल वा देखावटका लागि हुन्छ; तामस यज्ञमा विधि, अन्नदान, मन्त्र, दक्षिणा र श्रद्धा हुँदैन।",
-        "hi": "सात्त्विक यज्ञ फल की इच्छा के बिना शास्त्र-विधि से किया जाता है; राजस यज्ञ फल या दिखावे के लिए होता है; तामस यज्ञ में विधि, अन्नदान, मन्त्र, दक्षिणा और श्रद्धा नहीं होती।"
+        "en": "Sāttvic sacrifice follows scriptural rule as duty without longing for fruit; rājasic sacrifice seeks reward or display; tāmasic sacrifice lacks rule, food offerings, mantra, gifts, and faith.",
+        "ne": "सात्त्विक यज्ञ फलको इच्छाविना कर्तव्य सम्झेर विधिपूर्वक गरिन्छ; राजस यज्ञ फल वा देखावटका लागि हुन्छ; तामस यज्ञमा विधि, अन्नदान, मन्त्र, दक्षिणा र श्रद्धा हुँदैन।",
+        "hi": "सात्त्विक यज्ञ फल की इच्छा के बिना कर्तव्य मानकर विधिपूर्वक किया जाता है; राजस यज्ञ फल या दिखावे के लिए होता है; तामस यज्ञ में विधि, अन्नदान, मंत्र, दक्षिणा और श्रद्धा नहीं होती।"
       },
       "parts": [
         {
@@ -2147,14 +2147,14 @@
     {
       "range": "17.14–17.16",
       "titles": {
-        "en": "Austerity of the body, speech and mind",
+        "en": "Austerity of body, speech, and mind",
         "ne": "शरीर, वाणी र मनको तप",
         "hi": "शरीर, वाणी और मन का तप"
       },
       "descs": {
-        "en": "Bodily austerity includes reverence, purity and nonviolence; speech is truthful, pleasant and beneficial; mental austerity includes serenity, self-control and purity of intent.",
-        "ne": "शरीरको तपमा आदर, शुद्धता र अहिंसा पर्छन्; वाणी सत्य, प्रिय र हितकारी हुन्छ; मनको तपमा प्रसन्नता, आत्मसंयम र भावशुद्धि पर्छन्।",
-        "hi": "शरीर के तप में आदर, शुद्धता और अहिंसा हैं; वाणी सत्य, प्रिय और हितकारी है; मन के तप में प्रसन्नता, आत्मसंयम और भावशुद्धि हैं।"
+        "en": "Bodily austerity joins reverence, purity, and non-violence; speech is truthful, pleasant, and beneficial; mental austerity cultivates serenity, gentleness, self-control, and purity of heart.",
+        "ne": "शरीरको तपमा आदर, शुद्धता र अहिंसा पर्छन्; वाणी सत्य, प्रिय र हितकारी हुन्छ; मनको तपमा प्रसन्नता, सौम्यता, आत्मसंयम र भावशुद्धि पर्छन्।",
+        "hi": "शरीर के तप में आदर, शुद्धता और अहिंसा हैं; वाणी सत्य, प्रिय और हितकारी है; मन के तप में प्रसन्नता, सौम्यता, आत्मसंयम और भावशुद्धि हैं।"
       },
       "parts": [
         {
@@ -2610,9 +2610,9 @@
         "hi": "तपस्या के तीन प्रकार"
       },
       "descs": {
-        "en": "Austerity performed with supreme faith and without desire for fruit is sāttvic; austerity for honour and display is rājasic; austerity practised in blind obstinacy to torment oneself or harm another is tāmasic.",
-        "ne": "तपका तीन प्रकार छन्: परम श्रद्धा र फलको इच्छा नराखी गरिएको तप सात्त्विक हो; सम्मान र देखावटका लागि गरिएको तप राजस हो; र मूढ हठले आफूलाई पीडा दिन वा अरूको नाश गर्न गरिएको तप तामस हो।",
-        "hi": "परम श्रद्धा से और फल की इच्छा के बिना की गई तपस्या सात्त्विक है; सम्मान और दिखावे के लिए की गई तपस्या राजस है; और मूढ़ हठ से स्वयं को पीड़ा देने या दूसरों का नाश करने के लिए की गई तपस्या तामस है।"
+        "en": "Practised with supreme faith and no desire for fruit, austerity is sāttvic; done for honour and display, rājasic; driven by blind obstinacy to harm oneself or another, tāmasic.",
+        "ne": "परम श्रद्धा र फलको इच्छाविना गरिएको तप सात्त्विक हो; सम्मान र देखावटका लागि राजस; र मूढ हठले आफूलाई पीडा दिन वा अरूको नाश गर्न गरिएको तामस हो।",
+        "hi": "परम श्रद्धा और फल की इच्छा के बिना किया गया तप सात्त्विक है; सम्मान और दिखावे के लिए राजस; तथा मूढ़ हठ से स्वयं को पीड़ा देने या दूसरों के नाश के लिए किया गया तामस है।"
       },
       "parts": [
         {
@@ -3089,9 +3089,9 @@
         "hi": "दान के तीन प्रकार"
       },
       "descs": {
-        "en": "Sāttvic giving is made to a worthy recipient at the right time and place without expectation; rājasic giving seeks a return or is reluctant; tāmasic giving is disrespectful and contemptuous.",
-        "ne": "सात्त्विक दान योग्य व्यक्तिलाई उचित समय र स्थानमा प्रत्युपकारको आशा नगरी दिइन्छ; राजस दान फलको आशाले वा अनिच्छाले दिइन्छ; तामस दान अनादर र हेलासहित दिइन्छ।",
-        "hi": "सात्त्विक दान योग्य व्यक्ति को उचित समय और स्थान पर बिना प्रत्युपकार की आशा के दिया जाता है; राजस दान फल की अपेक्षा से या अनिच्छा से दिया जाता है; तामस दान अनादर और तिरस्कार के साथ दिया जाता है।"
+        "en": "Sāttvic giving is offered to a worthy recipient at the right time and place expecting nothing back; rājasic giving seeks return or feels reluctant; tāmasic giving is disrespectful and contemptuous.",
+        "ne": "सात्त्विक दान योग्य पात्रलाई उचित समय र स्थानमा प्रत्युपकारको आशा नगरी दिइन्छ; राजस दान फलको आशाले वा अनिच्छाले दिइन्छ; तामस दान अनादर र हेलासहित दिइन्छ।",
+        "hi": "सात्त्विक दान योग्य पात्र को उचित समय और स्थान पर बिना प्रतिफल की आशा के दिया जाता है; राजस दान फल की अपेक्षा से या अनिच्छा से दिया जाता है; तामस दान अनादर और तिरस्कार से दिया जाता है।"
       },
       "parts": [
         {
@@ -3577,14 +3577,14 @@
     {
       "range": "17.23–17.27",
       "titles": {
-        "en": "Om, Tat, Sat: Brahman’s threefold designation",
+        "en": "Om, Tat, Sat: Brahman’s threefold mark",
         "ne": "ॐ, तत्, सत्: ब्रह्मको त्रिविध निर्देश",
         "hi": "ॐ, तत्, सत्: ब्रह्म का त्रिविध निर्देश"
       },
       "descs": {
-        "en": "Om, Tat and Sat are the threefold designation of Brahman. Om marks the start of prescribed sacrifice, giving and austerity; acts done with Tat are performed without desire for fruit; Sat denotes reality, goodness and steadfastness.",
-        "ne": "ॐ, तत् र सत् ब्रह्मका त्रिविध नाम हुन्। ॐले शास्त्रविहित यज्ञ, दान र तपको आरम्भ जनाउँछ; 'तत्' उच्चारण गरी कर्म फलको इच्छाबिना गरिन्छ; 'सत्' ले सत्य, शुभता र स्थिरतालाई जनाउँछ।",
-        "hi": "ॐ, तत् और सत् ब्रह्म के तीन नाम हैं। ॐ शास्त्र-विहित यज्ञ, दान और तप का आरम्भ सूचित करता है; 'तत्' का उच्चारण कर कर्म फल की इच्छा के बिना किए जाते हैं; 'सत्' सत्य, शुभता और स्थिरता को सूचित करता है।"
+        "en": "Om, Tat, and Sat form the threefold designation of Brahman. Om begins prescribed sacrifice, giving, and austerity; Tat marks acts free of fruit-seeking; Sat denotes reality, goodness, and steadfastness.",
+        "ne": "ॐ, तत् र सत् ब्रह्मका त्रिविध नाम हुन्। ॐले शास्त्रविहित यज्ञ, दान र तपको आरम्भ जनाउँछ; “तत्” उच्चारणले फलको इच्छाविना कर्म हुन्छ; “सत्” ले सत्य, शुभता र स्थिरता जनाउँछ।",
+        "hi": "ॐ, तत् और सत् ब्रह्म के तीन नाम हैं। ॐ शास्त्रविहित यज्ञ, दान और तप का आरंभ सूचित करता है; “तत्” से फल की इच्छा के बिना कर्म होते हैं; “सत्” सत्य, शुभता और स्थिरता का सूचक है।"
       },
       "parts": [
         {
@@ -4385,13 +4385,13 @@
       "range": "17.28–17.28",
       "titles": {
         "en": "Without faith, an act counts for nothing",
-        "ne": "श्रद्धा बिनाको कर्मको कुनै मूल्य छैन",
-        "hi": "श्रद्धा बिना किया कर्म का कोई मूल्य नहीं"
+        "ne": "श्रद्धाविनाको कर्मको कुनै मूल्य छैन",
+        "hi": "श्रद्धा बिना किए कर्म का कोई मूल्य नहीं"
       },
       "descs": {
-        "en": "Anything offered, given, performed or done without faith is called Asat; it has no value here or hereafter.",
-        "ne": "श्रद्धाविना चढाइएको, दिइएको वा गरिएको कुनै पनि कर्मलाई 'असत्' भनिन्छ; त्यसको न यस लोकमा फल हुन्छ, न परलोकमा।",
-        "hi": "श्रद्धा के बिना चढ़ाया, दिया, किया या सम्पन्न किया गया कोई भी कर्म 'असत्' कहलाता है; उसका न इस लोक में, न परलोक में कोई फल है।"
+        "en": "Anything offered, given, practised, or done without faith is called Asat—it has no value here or hereafter.",
+        "ne": "श्रद्धाविना चढाइएको, दिइएको वा गरिएको कुनै पनि कर्मलाई “असत्” भनिन्छ; त्यसको न यस लोकमा फल हुन्छ, न परलोकमा।",
+        "hi": "श्रद्धा के बिना चढ़ाया, दिया, किया या सम्पन्न किया गया कोई भी कर्म “असत्” कहलाता है; उसका न इस लोक में फल है, न परलोक में।"
       },
       "parts": [
         {
