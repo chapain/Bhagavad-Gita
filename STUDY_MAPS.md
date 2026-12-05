@@ -13,11 +13,11 @@ All 18 chapter maps are structurally reviewed. Chapters 1, 2 and 17 retain their
 | 5 | 7 | 8 | 5 |
 | 6 | 10 | 13 | 6 |
 | 7 | 7 | 8 | 4 |
-| 8 | 9 | 7 | 6 |
-| 9 | 11 | 8 | 6 |
+| 8 | 9 | 9 | 4 |
+| 9 | 11 | 10 | 5 |
 | 10 | 10 | 11 | 5 |
 | 11 | 14 | 12 | 6 |
-| 12 | 8 | 5 | 5 |
+| 12 | 8 | 6 | 4 |
 | 13 | 14 | 6 | 7 |
 | 14 | 12 | 7 | 5 |
 | 15 | 11 | 5 | 5 |
@@ -25,7 +25,7 @@ All 18 chapter maps are structurally reviewed. Chapters 1, 2 and 17 retain their
 | 17 | 11 | 11 | 5 |
 | 18 | 20 | 18 | 6 |
 
-**Total: 208 → 181 themes; 700 individual pearls.**
+**Total: 208 → 186 themes; 700 individual pearls.**
 
 Five or six verses is a guideline, not a slicing algorithm. A heading marks an argumentative, descriptive or emotional turn—not a fixed number of verses.
 
@@ -148,84 +148,89 @@ Refined on 2026-12-04 (owner decision) into a crisp thematic storyline: split se
 
 ## Chapter 7 — 8 turns
 
-Retain the already coherent opening turns. Split the final seven-verse passage at the real contrast: delusion in 24–27, freedom and knowledge at death in 28–30.
+Polished on 2026-12-04 (owner decision) for storyline clarity: retain the eight coherent turns from knowledge-and-realization through the two natures, living essence, crossing the guṇas’ māyā, four devotees, limited rewards, yoga-māyā’s veil, and knowing Kṛṣṇa even at death.
 
-1. **7.1–7.3 · Hear knowledge and realization; few know me truly** — With mind and refuge in Kṛṣṇa, hear knowledge together with realization. Few strive for perfection; rarer still is knowing him in truth.
-2. **7.4–7.7 · Two natures, one thread through everything** — The lower nature has eight aspects; the higher sustains life. Both give rise to beings, and everything rests on Kṛṣṇa like pearls on one thread.
-3. **7.8–7.11 · Recognise me in the world’s living essence** — Taste, light, fragrance, life, wisdom and strength reveal Kṛṣṇa’s presence. Even desire, when not opposed to dharma, belongs to this account.
-4. **7.12–7.15 · Cross the guṇas’ delusion through refuge** — The guṇas arise from Kṛṣṇa yet conceal him from the deluded. His māyā is hard to cross; refuge in him opens the way beyond it.
-5. **7.16–7.19 · Four devotees; the wise know Vāsudeva as all** — Distress, inquiry, need and wisdom bring people to devotion. All are noble; the wise, after many births, know Vāsudeva as everything.
-6. **7.20–7.23 · Limited desires bring limited rewards** — Desire draws people to other deities. Kṛṣṇa steadies their faith and grants the fruit, but that fruit ends; his own devotees come to him.
-7. **7.24–7.27 · Delusion hides the unborn Lord** — The unwise mistake the Unmanifest for a limited manifestation. Yoga-māyā and the opposites of desire and aversion veil the unborn, imperishable Lord.
-8. **7.28–7.30 · Beyond delusion, know me even at death** — Freed from duality, the steadfast worship Kṛṣṇa. Seeking release from ageing and death, they know Brahman, all of adhyātma and action, and know him even at death.
+1. **7.1–7.3 · Hear knowledge and realization; few know me truly** — With mind fixed and refuge in Kṛṣṇa, hear full knowledge together with lived realization. Among thousands, few strive for perfection; rarer still is knowing him in truth.
+2. **7.4–7.7 · Two natures, one thread holding everything** — Lower nature unfolds in eight elements; higher nature sustains life. All beings arise from both, and the whole universe is strung on Kṛṣṇa like pearls on a single thread.
+3. **7.8–7.11 · Recognise me in the world’s living essence** — Taste in water, light in sun and moon, fragrance of earth, seed of life, wisdom, and strength all reveal Kṛṣṇa—including desire unopposed to dharma.
+4. **7.12–7.15 · Cross the guṇas’ māyā through refuge** — The three guṇas spring from Kṛṣṇa yet delude the world from seeing him beyond them. His divine māyā is hard to cross: those who take refuge cross it, while the deluded and evildoers turn away.
+5. **7.16–7.19 · Four devotees; the wise know Vāsudeva as all** — Four virtuous types worship: the distressed, the seeker of knowledge, the seeker of gain, and the wise. All are noble, yet dearest is the wise one who after many births knows Vāsudeva as all.
+6. **7.20–7.23 · Limited desires bring limited rewards** — Desire pulls people toward other deities. Kṛṣṇa steadies their faith and grants what they seek, yet those fruits perish—while his own devotees come to him.
+7. **7.24–7.27 · Veiled by yoga-māyā: why the world misses me** — The unwise imagine the unmanifest has taken a limited human origin. Veiled by yoga-māyā, he is not obvious to all; the pairs of desire and aversion delude beings from birth.
+8. **7.28–7.30 · Beyond delusion, know me even at death** — Freed from sin and duality, the steadfast worship Kṛṣṇa. Seeking release from ageing and death, they know Brahman, all of adhyātma and action, and know him even at death.
 
-## Chapter 8 — 7 turns
+## Chapter 8 — 9 turns
 
-Join questions to definitions; keep ongoing remembrance with the final thought. Move verse 16 into the cosmic-return unit, rather than leaving it with the no-return practice.
+Refined on 2026-12-04 (owner decision) into a crisp thematic storyline: keep seven opening questions and concise definitions in 8.01–8.04; split final-thought remembrance while acting (8.05–8.07) from meditative departure (8.08–8.10); split departing with Om (8.11–8.13) from constant remembrance without return (8.14–8.15); then Brahmā’s cosmic cycles, the imperishable abode, the two paths, and standing in yoga.
 
-1. **8.1–8.4 · Arjuna’s questions and Kṛṣṇa’s definitions** — Arjuna asks about Brahman, adhyātma, action, the elements, deities and sacrifice. Kṛṣṇa defines them before explaining remembrance at death.
-2. **8.5–8.10 · Lifelong remembrance shapes the final thought** — The final remembered state directs departure. Therefore remember Kṛṣṇa while acting; steady practice, devotion and yogic concentration prepare the last moment.
-3. **8.11–8.15 · Om and devotion lead beyond rebirth** — For the imperishable goal, restrain the body’s gates and depart uttering Om. Constant, single-minded remembrance makes Kṛṣṇa easy to reach, without return.
-4. **8.16–8.19 · Brahmā’s day and night: worlds appear and dissolve** — Even Brahmā’s world is subject to return. Through his vast days and nights, beings repeatedly emerge from the unmanifest and dissolve into it.
-5. **8.20–8.22 · The imperishable abode beyond the cycles** — Beyond the dissolving unmanifest is the eternal, imperishable goal. It is Kṛṣṇa’s supreme abode, reached through undivided devotion, with no return.
-6. **8.23–8.26 · The bright path and the returning path** — Kṛṣṇa contrasts the bright northern path to Brahman with the dark southern path that returns. The teaching names the two paths and their different outcomes.
-7. **8.27–8.28 · Remain in yoga beyond ritual rewards** — Knowing the two paths prevents delusion: remain in yoga at all times. Such knowledge carries the yogi beyond the promised fruits of rites to the primal abode.
+1. **8.1–8.4 · Arjuna asks seven questions; Kṛṣṇa defines each** — Arjuna asks about Brahman, adhyātma, action, the elements, deities, sacrifice, and knowing Kṛṣṇa at death. Kṛṣṇa concisely defines each term before turning to the final moment.
+2. **8.5–8.7 · The final thought guides rebirth: remember me** — Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him.
+3. **8.8–8.10 · At death, devotion reaches the supreme Person** — With a mind steadied by constant practice, meditating on the ancient, all-knowing Seer subtler than an atom, and holding the vital breath between the brows, one reaches the supreme divine Person.
+4. **8.11–8.13 · Close the senses and depart uttering Om** — To reach the imperishable goal praised by Vedic knowers, restrain every gate of the body, steady mind and breath, and depart uttering the single syllable Om in remembrance.
+5. **8.14–8.15 · Constant remembrance frees from rebirth** — Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth.
+6. **8.16–8.19 · Brahmā’s day and night: worlds rise and dissolve** — Even Brahmā’s world is subject to return. Across his vast thousand-age days and nights, all beings repeatedly emerge from the unmanifest at dawn and dissolve into it at nightfall.
+7. **8.20–8.22 · The imperishable abode beyond the cycles** — Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return.
+8. **8.23–8.26 · The bright path and the returning path** — Two eternal departure paths unfold: the bright northern path of fire and light leading knowers of Brahman beyond return, and the dark southern path of smoke and night that brings rebirth.
+9. **8.27–8.28 · Remain in yoga beyond ritual rewards** — Knowing these two paths, no yogi is deluded—therefore remain steadfast in yoga at all times. Such wisdom surpasses the promised rewards of Vedas, sacrifices, austerities, and charity to reach the primal abode.
 
-## Chapter 9 — 8 turns
+## Chapter 9 — 10 turns
 
-Follow cosmic support, misunderstanding, true worship, the Lord’s universality, finite versus devoted destinations, offering, and the inclusive final promise.
+Refined on 2026-12-04 (owner decision) into a crisp thematic storyline: open with royal secret and cosmic support; split unbound supervision of nature (9.09–9.10) from the deluded despising human form (9.11–9.12); follow great souls and universal identity; split finite heavenly reward (9.20–9.21) from yogakṣema care and worship’s goal (9.22–9.25), closing with loving offering and open refuge.
 
-1. **9.1–9.3 · The royal secret asks for faith** — Knowledge with realization is the royal secret, purifying and imperishable. Faith opens this path; without it, one returns to death and rebirth.
-2. **9.4–9.8 · The Lord sustains and renews the world** — All beings rest in Kṛṣṇa, who remains beyond containment. Through prakṛti they dissolve and appear again, as the cycles of creation unfold.
-3. **9.9–9.12 · Unbound creator, misunderstood in human form** — Creation does not bind its unattached Lord. Yet the deluded dismiss his human appearance; their hopes, actions and knowledge are lost to delusion.
-4. **9.13–9.15 · Great souls worship in many ways** — Great souls know the imperishable source and worship steadfastly. Praise, vows, bowing and knowledge-sacrifice express devotion to the one and the manifold.
-5. **9.16–9.19 · I am the offering, its goal and life itself** — Kṛṣṇa identifies himself with sacrifice, parents, refuge, knowledge, rain and heat—even life and death. Worship meets the source and sustainer of everything.
-6. **9.20–9.25 · Temporary rewards—or coming to me** — Heaven’s pleasures end when merit is spent. Kṛṣṇa supplies what devotees lack and protects what they have; worship shapes the destination, and his devotees come to him.
-7. **9.26–9.29 · Offer everything with devotion** — A simple leaf or every act can be offered with devotion. Dedication frees action from bondage; the impartial Lord dwells with those who worship him.
-8. **9.30–9.34 · Devotion transforms and opens the way** — Past wrongdoing or birth does not bar devoted refuge. Kṛṣṇa closes with the same four instructions found in 18.65: fix your mind, be devoted, worship and bow.
+1. **9.1–9.3 · The royal secret calls for faith** — This royal knowledge and royal secret joins wisdom with direct realization—pure, joyful, and imperishable. Faith opens it; without faith, souls return along the round of death and rebirth.
+2. **9.4–9.8 · All beings rest in me as worlds rise and dissolve** — Like wide wind resting in space, all beings abide in Kṛṣṇa yet cannot contain him. At each age’s end they enter his nature, and again and again he sends the cosmos forth.
+3. **9.9–9.10 · Unbound by creation, I oversee nature** — Those vast acts of creation never bind him, seated unattached as a neutral witness. Under his supervision, prakṛti brings forth moving and unmoving beings and keeps the world turning.
+4. **9.11–9.12 · The deluded despise my human form** — Fools disregard him when he assumes human form, blind to his higher nature as great Lord of beings. Drawn to deluding traits, their hopes, works, and knowledge come to nothing.
+5. **9.13–9.15 · Great souls worship me with steadfast love** — Great souls shelter in divine nature, know him as the imperishable origin, and worship single-mindedly—glorifying him in praise, firm vows, bows, and the sacrifice of knowledge.
+6. **9.16–9.19 · I am the offering, its goal, and life itself** — He is the ritual and oblation, father and mother, witness, refuge, friend, and seed; he gives heat, sends or withholds rain, and is both immortality and death.
+7. **9.20–9.21 · Heaven’s reward ends when merit is spent** — Those seeking heaven through Vedic rites attain Indra’s world and enjoy celestial feasts—yet once their merit is exhausted, Heaven’s pleasures end and they return to the mortal world.
+8. **9.22–9.25 · I bear my devotees’ welfare; worship sets the goal** — For steadfast devotees who meditate solely on him, Kṛṣṇa supplies what devotees lack and protects what they have. Even worshippers of other gods unknowingly honour him—yet each reaches the object they worship.
+9. **9.26–9.29 · Even a leaf offered in love frees and unites** — A simple leaf, flower, fruit, or drop of water offered with devotion is gladly accepted. Offer every act, meal, and vow; freed from karma’s bonds, live in the impartial Lord who dwells in his devotees.
+10. **9.30–9.34 · No one is barred: fix your heart on me** — Even a grave wrongdoer who turns in undivided devotion soon grows righteous and never perishes; birth bars no one. Kṛṣṇa closes with the same four instructions found in 18.65: fix your mind, be devoted, worship, and bow.
 
 ## Chapter 10 — 11 turns
 
-Keep recognition separate from the request for meditation aids. Break the long catalogue at a change of subject: beings/powers, then time/language/life/death. Join the seed to the concluding summary.
+Polished on 2026-12-04 (owner decision) for storyline clarity and Hindi/Nepali honorific consistency: keep recognition separate from the request for meditation aids, trace the catalogue across cosmos, guides, nature, living powers, time/language, and human life, and close on one sustaining spark.
 
-1. **10.1–10.3 · Know the unborn source of gods and sages** — Kṛṣṇa speaks again for Arjuna’s good. Gods and sages do not know his origin; knowing him as unborn and beginningless frees one from sin.
-2. **10.4–10.7 · All qualities and ancient lineages arise from me** — The varied qualities of beings, great seers and ancient Manus arise from Kṛṣṇa. Knowing this glory brings unwavering yoga.
-3. **10.8–10.11 · Devotion is answered with understanding** — Knowing Kṛṣṇa as the source, devotees rejoice together in him. He gives discerning yoga and lights the lamp that dispels ignorance.
-4. **10.12–10.15 · Arjuna recognises the supreme Lord** — Arjuna affirms what the sages and Kṛṣṇa declare: the supreme Brahman and eternal Person. None knows this manifestation fully; the Lord alone knows himself.
-5. **10.16–10.18 · Tell me how to recognise and remember you** — Arjuna asks for the glories that pervade the world and the forms in which to contemplate Kṛṣṇa. He is never satisfied with hearing this nectar.
-6. **10.19–10.23 · Glories in the Self, gods and cosmic lights** — The endless list begins in outline: the Self in every heart, the sun and moon, Vedas, mind, consciousness, deities, fire and mountain.
-7. **10.24–10.26 · Glories in sacred leaders, Om and nature** — Priest, commander, ocean, seer, Om, japa, Himālaya and tree become signs of Kṛṣṇa’s presence, alongside celestial sages and the perfected.
-8. **10.27–10.31 · Glories among living beings and great powers** — Horse, elephant, king, weapon, serpent, lion, bird, wind, warrior and river illustrate the Lord’s excellence throughout the living world.
-9. **10.32–10.34 · Glories in time, language, life and death** — The list turns to beginnings and ends, Self-knowledge, debate, letters, timeless ordering, death and birth, and the powers of speech, memory and wisdom.
-10. **10.35–10.38 · Glories in song, seasons and human excellence** — Hymn, metre, month and spring lead to brilliance, resolve, exemplary people, wise policy and silence—the glories woven through human life.
-11. **10.39–10.42 · One source, endless glories, one sustaining part** — Every being has Kṛṣṇa as its seed; his glories have no end. All splendour is a spark of him, and one part of him sustains the whole world.
+1. **10.1–10.3 · Know the unborn source of gods and sages** — Speaking again for Arjuna’s good, the Lord declares that neither gods nor great seers know his origin. Knowing him as unborn, beginningless Lord of all worlds frees a mortal from delusion and sin.
+2. **10.4–10.7 · All qualities and ancient lineages flow from me** — Every human state—wisdom, truth, calm, joy, sorrow, fear, and forgiveness—as well as the seven great seers and ancient Manus spring from Kṛṣṇa. Knowing this glory firmly brings unwavering yoga.
+3. **10.8–10.11 · Loving devotion lights the lamp of wisdom** — Knowing Kṛṣṇa as the origin of all, the wise worship in love, delighting as they share his story. Out of compassion he gives discerning yoga and dispels inner darkness with the shining lamp of knowledge.
+4. **10.12–10.15 · Arjuna hails the supreme Lord who alone knows himself** — Arjuna affirms what the great sages declare: you are supreme Brahman, eternal Person, unborn and pervading all. Neither gods nor demons fathom your manifestation; you alone know yourself by yourself.
+5. **10.16–10.18 · Tell me how to recognise and remember you** — Arjuna asks to hear the divine glories that pervade every world and the forms in which to meditate on him—never growing tired of drinking these nectar-like words.
+6. **10.19–10.23 · Glories in the Self, gods, and cosmic lights** — Because his glories have no end, only the chief ones are named—starting with the Self seated in every heart, Viṣṇu, sun and moon, the Vedas, mind, consciousness, Śaṅkara, fire, and Meru.
+7. **10.24–10.26 · Glories in sacred guides, Om, and nature** — Priest Bṛhaspati, commander Skanda, ocean, great seers, the single syllable Om, silent japa, the Himālaya, sacred aśvattha tree, Nārada, and Kapila point to Kṛṣṇa’s presence.
+8. **10.27–10.31 · Glories among living beings and great powers** — Among horses, elephants, monarchs, thunderbolt, wish-cow, serpents, ocean-lord, time, lion, Garuḍa, purifying wind, Rāma, and the Ganges, every peak of life and power reflects him.
+9. **10.32–10.34 · Glories in time, language, life, and death** — The vision widens to beginning, middle, and end; Self-knowledge, reasoned debate, the letter A, endless Time, all-devouring death, coming life, speech, memory, and wisdom.
+10. **10.35–10.38 · Glories in song, seasons, and human excellence** — Sacred song, Gāyatrī metre, spring, brilliance, resolve, Arjuna among Pāṇḍavas, Vyāsa among sages, wise policy, and the silence of secrets show his splendour woven through human life.
+11. **10.39–10.42 · One seed, endless glories; one spark holds the world** — Kṛṣṇa is the seed of every being—nothing exists without him. His glories are endless: whatever shines with power or beauty is a spark of his splendour, and a single fragment sustains the entire universe.
 
 ## Chapter 11 — 12 turns
 
-Preserve changes of speaker and emotional turns: request, vision, awe, fear, destruction, Time’s reply, hymn, apology, request for the gentle form, restoration and devotion.
+Polished on 2026-12-04 (owner decision) for dramatic storyline flow and Hindi/Nepali grammar fixes (including honorifics for Arjuna and Sañjaya and natural Nepali case marking): request, divine eye, Sañjaya’s vision, awe, terror, devouring mouths, Time’s decree, hymn, apology, plea for gentle form, grace’s restoration, and undivided devotion.
 
-1. **11.1–11.4 · Arjuna asks to see the cosmic form** — Having heard the teaching, Arjuna asks to see the imperishable divine form—if Kṛṣṇa judges that he can see it.
-2. **11.5–11.8 · The gift of the divine eye** — Kṛṣṇa invites Arjuna to behold countless forms and the whole world in one body. Ordinary sight is insufficient: he grants the divine eye.
-3. **11.9–11.14 · Sañjaya narrates the overwhelming vision** — Sañjaya describes faces, weapons and radiance like a thousand suns. Arjuna sees the universe gathered into one and bows in wonder.
-4. **11.15–11.20 · Arjuna beholds an endless, blazing universe** — Arjuna sees gods and beings within the immeasurable form, without beginning or end. Sun-and-moon eyes and fiery mouths fill the worlds with awe.
-5. **11.21–11.25 · Wonder becomes terror; no bearing, no peace** — Heavenly hosts gaze, enter and praise; the worlds and Arjuna tremble. The blazing mouths leave him without direction or peace, pleading for grace.
-6. **11.26–11.30 · Warriors rush into the devouring mouths** — Warriors from both sides enter the terrible mouths, crushed between teeth. Rivers and moths portray their rush as the form devours the worlds.
-7. **11.31–11.34 · Time’s decree and Arjuna’s task** — Arjuna asks who this terrible form is. Kṛṣṇa answers: Time, destroyer of worlds. The warriors are already slain; Arjuna must rise as his instrument.
-8. **11.35–11.40 · Trembling gives way to a hymn of praise** — Arjuna bows with a faltering voice, then praises the primal Lord, greater than Brahmā, knower and known, embracing every direction.
-9. **11.41–11.44 · Forgive the familiarity of friendship** — Remembering careless words and casual treatment, Arjuna asks forgiveness. Before the father and teacher of the world, he prostrates and asks to be forgiven as a father forgives a son, or a friend a friend.
-10. **11.45–11.46 · Show me the familiar, gracious form** — Joy and fear remain together. Arjuna asks for the familiar crowned, four-armed form with mace and discus, rather than the overwhelming universal form.
-11. **11.47–11.50 · Grace restores the gentle form** — Kṛṣṇa explains the rare vision granted by grace, calms Arjuna’s fear and shows his own gracious form again.
-12. **11.51–11.55 · Restored to calm, learn undivided devotion** — Composed again, Arjuna hears that undivided devotion alone knows, sees and enters this form. Work for Kṛṣṇa, unattached and without enmity, leads to him.
+1. **11.1–11.4 · Arjuna asks to see the cosmic form** — With his delusion dispelled by what he has heard, Arjuna longs to behold the imperishable cosmic form—and asks Kṛṣṇa to reveal it if he judges Arjuna able to see it.
+2. **11.5–11.8 · The gift of the divine eye** — Kṛṣṇa invites Arjuna to behold hundreds and thousands of wonders and the whole universe within one body. Because ordinary eyes cannot bear it, he grants Arjuna divine sight.
+3. **11.9–11.14 · Sañjaya describes the dazzling universal form** — Sañjaya narrates the marvel of countless faces, ornaments, and weapons blazing like a thousand suns rising at once. Seeing the whole universe gathered in one place, Arjuna bows with folded hands.
+4. **11.15–11.20 · Arjuna beholds an endless, blazing universe** — Arjuna sees all gods and beings within that boundless form without beginning, middle, or end—blazing with sun-and-moon eyes and fiery radiance while the three worlds tremble.
+5. **11.21–11.25 · Wonder turns to terror: no bearing, no peace** — Hosts of gods enter the form, gazing and praising in awe, while the worlds and Arjuna shake. Faced with sky-touching, blazing mouths like the fire at time’s end, he loses direction and pleads for grace.
+6. **11.26–11.30 · Warriors rush into the devouring mouths** — Warriors from both sides surge into the fearsome mouths; some are crushed between the teeth. Like rivers racing to the sea and moths plunging into flame, the form devours all worlds.
+7. **11.31–11.34 · Time’s decree and Arjuna’s task** — Arjuna asks who this terrible being is. Kṛṣṇa answers: world-destroying Time. These warriors are already slain by him; Arjuna must rise, win glory, and act as his instrument.
+8. **11.35–11.40 · Trembling gives way to a hymn of praise** — Trembling with faltering voice, Arjuna bows again and pours out a hymn to the primal God—greater than Brahmā, knower and known, wind and fire, salutations before, behind, and on every side.
+9. **11.41–11.44 · Forgive the carelessness of friendship** — Remembering casual words and playful disrespect calling him simply “friend,” Arjuna prostrates before the father and peerless teacher of the world, asking pardon as a father forgives a son or friend a friend.
+10. **11.45–11.46 · Show me again your gentle, four-armed form** — Overjoyed to witness what was never seen before yet shaken with fear, Arjuna begs to behold the familiar crowned, four-armed form bearing mace and discus.
+11. **11.47–11.50 · By grace, the familiar gentle form returns** — Kṛṣṇa explains that neither Vedas nor austerities grant this vision—only grace. Soothing Arjuna’s fear, Vāsudeva lays aside the terrible form and reveals his gentle human presence once more.
+12. **11.51–11.55 · Calmed, Arjuna learns undivided devotion** — Restored to calm, Arjuna hears that even the gods long for this vision, yet undivided devotion alone knows, sees, and enters the Lord—working for him, unattached and without hatred for any being.
 
-## Chapter 12 — 5 turns
+## Chapter 12 — 6 turns
 
-Bring the manifest/unmanifest comparison together; join deliverance with the instruction to focus the heart. Keep the practice ladder intact and give the devotee’s qualities two memorable turns.
+Refined on 2026-12-04 (owner decision) into a crisp thematic storyline: split Arjuna’s question and preference for personal devotion (12.01–12.02) from the harder unmanifest path (12.03–12.05); follow with deliverance and heart-focus, the graded ladder of practice, and two vivid portraits of the dear devotee.
 
-1. **12.1–12.5 · Devotion or the unmanifest: the choice of path** — Arjuna compares devotion with the unmanifest path. Both reach Kṛṣṇa, but faith-filled personal devotion is praised; the unmanifest is harder for the embodied.
-2. **12.6–12.8 · Surrender and fix the heart on me** — Kṛṣṇa swiftly delivers those who dedicate action and meditate on him. Fix mind and intellect in him: the promise is to dwell in him.
-3. **12.9–12.12 · A ladder of practice ending in peace** — A graded path: if concentration is difficult, practise; if that is difficult, work for Kṛṣṇa. If needed, relinquish action’s fruits: renunciation brings peace.
-4. **12.13–12.16 · The devotee dear to me: harmless and steady** — The dear devotee hates no being, is compassionate and steady, neither disturbs the world nor is disturbed by it, free of expectation, and renounces all undertakings.
-5. **12.17–12.20 · Even-minded, faithful devotees are exceedingly dear** — Equal through praise and blame, friend and foe, the devotee remains content and steady. Those who follow this immortal dharma with faith are exceedingly dear.
+1. **12.1–12.2 · Arjuna asks who excels: devotion wins** — Arjuna asks who is better versed in yoga—steadfast personal devotees or worshippers of the imperishable unmanifest. The Lord answers that those who fix their minds on him with supreme faith are most united.
+2. **12.3–12.5 · The unmanifest path reaches me, yet is harder** — Self-controlled, equal-minded seekers who care for all beings and worship the indefinable unmanifest also reach him—yet for embodied beings the toil along the unmanifest path is far greater.
+3. **12.6–12.8 · Surrender work and fix the heart on me** — Kṛṣṇa swiftly lifts out of the ocean of mortal birth those who surrender all actions and meditate on him with undivided yoga. Fix mind and intellect in him, and live in him without doubt.
+4. **12.9–12.12 · A ladder of practice ending in peace** — A graded path meets each seeker: if steady focus is hard, practise regularly; if that is hard, work for Kṛṣṇa; if even that fails, renounce action’s fruits—from renunciation peace follows at once.
+5. **12.13–12.16 · The dear devotee: friendly, harmless, and steady** — Free of hatred, friendly, compassionate, content, and unpossessive, the dear devotee neither troubles the world nor is troubled by it—pure, capable, untroubled, and renouncing selfish undertakings.
+6. **12.17–12.20 · Even-minded, faithful devotees are exceedingly dear** — Beyond elation, anger, grief, and craving, equal to friend and foe, praise and blame, silent and content with whatever comes—those who follow this immortal dharma with faith are exceedingly dear.
 
 ## Chapter 13 — 6 turns
 

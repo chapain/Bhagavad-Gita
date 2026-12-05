@@ -1045,7 +1045,7 @@ artifacts are generated from source; never edit the outputs by hand.
 
 Owner: Dhruba Chapain. Licence: none — all rights reserved.
 
-**Content:** 18 chapters · 181 themes · 700 parts · 700 verses, each with
+**Content:** 18 chapters · 186 themes · 700 parts · 700 verses, each with
 Devanagari, IAST, a four-pāda division, word-by-word meanings, a literal
 translation and a paraphrase, in **English, Nepali and Hindi**. All chapter
 content is canonical in `source/ch1.json` … `source/ch18.json`, one compact file

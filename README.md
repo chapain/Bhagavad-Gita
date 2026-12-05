@@ -56,7 +56,7 @@ app and works with no internet connection.
 | | |
 |---|---|
 | Chapters · verses | 18 · 700 |
-| Themes · parts | 181 · 700 |
+| Themes · parts | 186 · 700 |
 | Word-instances glossed | 9,507 — each with English, Nepali **and** Hindi meanings |
 | Languages | English, नेपाली, हिन्दी (no English fallback anywhere) |
 
@@ -144,7 +144,7 @@ are confined to Core.
 Themes carry the chapter's story; verse cards are its individual pearls.
 All **18 chapter maps have been reviewed**: Chapters 1, 2 and 17 keep their
 approved maps, and the other 15 have genuine structural revisions. The book
-has **181 themes and 700 one-verse parts**. Most themes hold no more than six
+has **186 themes and 700 one-verse parts**. Most themes hold no more than six
 verses; three seven-verse arguments/portraits stay together deliberately.
 
 `STUDY_MAPS.md` gives every storyline, range and before/after count. The exact

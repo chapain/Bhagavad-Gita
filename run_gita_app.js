@@ -234,7 +234,7 @@ for (const c of DATA) {
 ok(redundantFields.length === 0, `compact schema has no duplicate labels or derived verse fields (${redundantFields.slice(0,3).join(',') || 'clean'})`);
 
 const allThemes = DATA.flatMap(c => c.themes);
-ok(allThemes.length === 181, `181 themes (got ${allThemes.length})`);
+ok(allThemes.length === 186, `186 themes (got ${allThemes.length})`);
 const mapContract = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 for (const chapter of DATA) {
   ok(chapter.themes.map(t=>t.range).join('|') === mapContract.approved_maps[chapter.num].join('|'),
@@ -375,13 +375,13 @@ ok(ch8Always.titles.en === 'Easily reached by one who remembers me always'
    && ch8Path.descs.ne.includes('उत्तरायण') && ch8Path.descs.hi.includes('दक्षिणायन')
    && reviewedPage(8).includes('The bright path and the returning path'),
    'chapter 8 separates no-return practice from cosmic return without losing the path facts');
-const ch9Soma = reviewedPart(9,'9.20'), ch9Care = reviewedTheme(9,'9.22');
-ok(ch9Care.range === '9.20–9.25' && ch9Soma.titles.en === 'Soma drinkers seek heaven'
+const ch9Soma = reviewedPart(9,'9.20'), ch9Heaven = reviewedTheme(9,'9.20'), ch9Care = reviewedTheme(9,'9.22');
+ok(ch9Heaven.range === '9.20–9.21' && ch9Care.range === '9.22–9.25' && ch9Soma.titles.en === 'Soma drinkers seek heaven'
    && ch9Soma.titles.ne.includes('स्वर्ग खोज्छन्') && ch9Soma.titles.hi.includes('स्वर्ग चाहते हैं')
    && ch9Care.descs.en.includes('supplies what devotees lack and protects what they have')
-   && ch9Care.descs.en.includes('Heaven’s pleasures end')
+   && ch9Heaven.descs.en.includes('Heaven’s pleasures end')
    && reviewedPage(9).includes(ch9Care.titles.en),
-   'chapter 9 pairs finite reward with sustained devotion, preserving the approved pearl');
+   'chapter 9 distinguishes finite heavenly reward from sustained devotion, preserving the approved pearl');
 const ch10Part = reviewedPart(10,'10.16');
 ok(ch10Part.descs.ne.includes('नछोडी बताइदिन')
    && ch10Part.descs.hi.includes('बिना कुछ छोड़े')
@@ -659,7 +659,7 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
 // liability rather than a help, so the build checks the facts it states.
 {
   const pm = fs.readFileSync(path.join(__dirname, 'PROJECT.md'), 'utf8');
-  ok(/18 chapters · 181 themes · 700 parts · 700 verses/.test(pm),
+  ok(/18 chapters · 186 themes · 700 parts · 700 verses/.test(pm),
      'PROJECT.md states the current totals');
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(pm),
      `PROJECT.md states the current UI key count (${Object.keys(UI.en).length})`);
