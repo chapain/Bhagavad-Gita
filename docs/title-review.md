@@ -290,7 +290,7 @@ want them to survive a regeneration.
 |  | 5.04 | The unwise distinguish sāṅkhya and yoga | The childish, not the wise, speak of sāṅkhya and yoga as different; one who is rightly established in even one of them attains the fruit of both. | ☐ | ☐ | ☐ |
 |  | 5.05 | Sāṅkhya and yoga reach the same goal | The state attained by the sāṅkhyas is also reached by the yogis; he who sees sāṅkhya and yoga as one — he truly sees. | ☐ | ☐ | ☐ |
 |  | 5.06 | Renunciation is hard without yoga | But renunciation, O mighty-armed one, is hard to attain without yoga; the sage endowed with yoga reaches Brahman before long. | ☐ | ☐ | ☐ |
-|  | 5.07 | The Self of all beings | Devoted to karma-yoga, of pure soul, self-conquered, senses conquered, whose self has become the self of all beings — though acting, he is not stained. | ☐ | ☐ | ☐ |
+|  | 5.07 | The Self of all beings acts unstained | Devoted to karma-yoga, of pure soul, self-conquered, senses conquered, whose self has become the self of all beings — though acting, he is not stained. | ☐ | ☐ | ☐ |
 |  | 5.08 | “I do nothing at all” | “I do nothing at all” — thus should the knower of truth established in yoga think, while seeing, hearing, touching, smelling, eating, moving, sleeping, breathing, | ☐ | ☐ | ☐ |
 |  | 5.09 | The senses among their objects | speaking, giving up, holding, opening and closing the eyes — holding that the senses move among the objects of the senses. | ☐ | ☐ | ☐ |
 |  | 5.10 | Act unattached, unstained like a lotus leaf | He who acts, offering all actions to Brahman and abandoning attachment, is not stained by sin, just as a lotus leaf is not wetted by water. | ☐ | ☐ | ☐ |
@@ -309,9 +309,9 @@ want them to survive a regeneration.
 |  | 5.23 | Who endures desire and anger’s impulse is a happy yogi | He who, even here, before the release of the body, is able to endure the impulse born of desire and anger — he is yoked in yoga, he is a happy man. | ☐ | ☐ | ☐ |
 |  | 5.24 | Joy and light within lead the yogi to Brahman-nirvāṇa | He who is happy within, who delights within, who is illumined within — that yogi, become Brahman, attains to Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
 |  | 5.25 | Sages with dispelled doubts reach Brahman-nirvāṇa | The seers whose sins are destroyed, whose doubts are cut, whose selves are controlled, who delight in the welfare of all beings — they attain Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
-|  | 5.26 | Free from desire and anger | For the ascetics free from desire and anger, whose thoughts are controlled, who know the Self — Brahman-nirvāṇa is present all around. | ☐ | ☐ | ☐ |
+|  | 5.26 | Self-knowing ascetics find Brahman-nirvāṇa all around | For the ascetics free from desire and anger, whose thoughts are controlled, who know the Self — Brahman-nirvāṇa is present all around. | ☐ | ☐ | ☐ |
 |  | 5.27 | Withdraw senses, fix gaze, equalise the breaths | Leaving external sense objects outside, fixing the vision between the eyebrows, making the out-breath and in-breath flow evenly within the nostrils — | ☐ | ☐ | ☐ |
-|  | 5.28 | Free of craving, fear and anger | — with senses, mind and intellect controlled, the sage intent on liberation, free from desire, fear and anger — he is ever free. | ☐ | ☐ | ☐ |
+|  | 5.28 | Free of craving, fear and anger, the sage is ever free | — with senses, mind and intellect controlled, the sage intent on liberation, free from desire, fear and anger — he is ever free. | ☐ | ☐ | ☐ |
 |  | 5.29 | Knowing me, friend of all beings, he attains peace | Knowing me as the enjoyer of sacrifices and austerities, the great Lord of all the worlds, the friend of all beings — he attains peace. | ☐ | ☐ | ☐ |
 
 
