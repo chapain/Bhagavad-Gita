@@ -357,7 +357,7 @@ ok(ch6Meditation.titles.en === 'Meditation: solitude, posture and focus'
    && ch6Renunciation.titles.en === 'He who acts without fruit-seeking: renouncer and yogi'
    && ch6Resolve.titles.en === 'Yoga: separation from suffering; practise with resolve'
    && ch6Resolve.descs.ne.includes('निराश नभई') && ch6Resolve.descs.hi.includes('निराश हुए बिना')
-   && ch6FormerLife.titles.en === 'He regains spiritual insight from a past life'
+   && ch6FormerLife.titles.en === 'He regains the insight of his former life'
    && ch6FormerLife.titles.en.length <= 54 && reviewedPage(6).includes(ch6Meditation.titles.en),
    'chapter 6 meditation, resolve and former-life insight retain their correct verses');
 const ch7Closing = reviewedTheme(7,'7.29');

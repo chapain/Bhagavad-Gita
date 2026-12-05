@@ -390,8 +390,8 @@
               },
               "paras": {
                 "en": "“What people call renunciation is the same as yoga — no one becomes a yogi without letting go of resolve.”",
-                "ne": "“जसलाई मानिसहरू संन्यास भन्छन्, त्यही योग हो — सङ्कल्प नत्यागी कोही योगी हुँदैन।”",
-                "hi": "“जिसे लोग संन्यास कहते हैं, वही योग है — संकल्प न छोड़े कोई योगी नहीं होता।”"
+                "ne": "“जसलाई मानिसहरूले संन्यास भन्छन्, त्यही योग हो — सङ्कल्प नत्यागी कोही योगी हुँदैन।”",
+                "hi": "“जिसे लोग संन्यास कहते हैं, वही योग है — संकल्प छोड़े बिना कोई योगी नहीं होता।”"
               }
             }
           ]
@@ -535,7 +535,7 @@
               ],
               "lits": {
                 "en": "For the sage who wishes to ascend in yoga, action is said to be the means; for him who has ascended, quiescence is said to be the means.",
-                "ne": "योगमा चढ्न चाहने ऋषिका निम्ति कर्म नै साधन भनिन्छ; चढिसकेकाका निम्ति शान्ति साधन भनिन्छ।",
+                "ne": "योगमा चढ्न चाहने मुनिका निम्ति कर्म नै साधन भनिन्छ; चढिसकेकाका निम्ति शान्ति साधन भनिन्छ।",
                 "hi": "योग में चढ़ना चाहने वाले मुनि के लिए कर्म ही साधन कहा जाता है; चढ़ चुके के लिए शान्ति ही साधन कही जाती है।"
               },
               "paras": {
@@ -709,21 +709,21 @@
       "range": "6.05–6.06",
       "titles": {
         "en": "Raise yourself: the self is friend or enemy",
-        "ne": "आफैँलाई उठाऊ: आत्मा नै मित्र वा शत्रु हो",
-        "hi": "स्वयं को उठाओ: आत्मा ही मित्र या शत्रु है"
+        "ne": "आफैँलाई उठाऊ: आत्मा नै आफ्नो मित्र वा शत्रु",
+        "hi": "स्वयं को उठाओ: आत्मा ही अपना मित्र या शत्रु"
       },
       "descs": {
         "en": "Lift yourself by the Self and never degrade yourself. For one who has mastered the self, it is a true friend; for one left unconquered, it acts like a hostile enemy.",
-        "ne": "आफ्नै आत्माले आफूलाई उठाऊ, कहिल्यै नखसाल। जसले आफूलाई जित्यो उसका लागि आत्मा मित्र हो; नजित्नेका लागि यही शत्रुझैँ व्यवहार गर्छ।",
+        "ne": "आफ्नै आत्माले आफूलाई उठाऊ, कहिल्यै नखसाल। जसले आफूलाई जित्यो उसका लागि आत्मा मित्र हो; नजित्नेका लागि यही आत्माले शत्रुझैँ व्यवहार गर्छ।",
         "hi": "स्वयं के द्वारा अपना उद्धार करो, अपने को गिराओ मत। जिसने स्वयं को जीत लिया उसके लिए आत्मा मित्र है; अजित के लिए यही शत्रु जैसा व्यवहार करता है।"
       },
       "parts": [
         {
           "range": "6.05–6.05",
           "titles": {
-            "en": "Raise yourself: the self is friend and enemy",
-            "ne": "आफैँलाई उठाऊ; आत्मा नै मित्र र शत्रु",
-            "hi": "स्वयं को उठाओ; आत्मा ही मित्र और शत्रु"
+            "en": "Lift yourself by the Self; never degrade it",
+            "ne": "आत्माद्वारा आफैँलाई उठाऊ, कहिल्यै नखसाल",
+            "hi": "स्वयं द्वारा अपना उद्धार करो, कभी न गिराओ"
           },
           "descs": {
             "en": "Let one lift the self by the Self and not degrade it; the Self is both friend and enemy of the self.",
@@ -791,7 +791,7 @@
                       "अवसादयेत्",
                       "avasādayet",
                       "should degrade",
-                      "ढलाउनुपर्छ",
+                      "गिराउनुपर्छ",
                       "गिराए"
                     ]
                   ]
@@ -878,13 +878,13 @@
               ],
               "lits": {
                 "en": "Let one raise the self by the Self and not degrade the self; for the Self alone is the friend of the self, and the Self alone is the enemy of the self.",
-                "ne": "आत्माद्वारा आत्मालाई उठाऊ, र आत्मालाई नढलाऊ; किनकि आत्मा नै आत्माको मित्र हो, र आत्मा नै आत्माको शत्रु हो।",
+                "ne": "आत्माद्वारा आत्मालाई उठाओस्, र आत्मालाई नगिराओस्; किनकि आत्मा नै आत्माको मित्र हो, र आत्मा नै आत्माको शत्रु हो।",
                 "hi": "आत्मा द्वारा आत्मा को उठाए, और आत्मा को न गिराए; क्योंकि आत्मा ही आत्मा का मित्र है, और आत्मा ही आत्मा का शत्रु है।"
               },
               "paras": {
                 "en": "“Raise yourself by your own Self; never let it sink. The Self is your own best friend — or your own worst enemy.”",
                 "ne": "“आफैँलाई आफ्नै आत्माले माथि उठाऊ, कहिल्यै नडुब्न देऊ। आत्मा तिम्रो आफ्नै सबैभन्दा राम्रो मित्र हो — वा सबैभन्दा ठूलो शत्रु।”",
-                "hi": "“अपने आपको अपनी ही आत्मा से ऊपर उठा, कभी डूबने मत दे। आत्मा तेरा अपना सबसे अच्छा मित्र है — या सबसे बड़ा शत्रु।”"
+                "hi": "“अपने आपको अपने ही आत्मा से ऊपर उठा, कभी डूबने मत दे। आत्मा तेरा अपना सबसे अच्छा मित्र है — या सबसे बड़ा शत्रु।”"
               }
             }
           ]
@@ -898,7 +898,7 @@
           },
           "descs": {
             "en": "To one who has mastered the self, the Self is a friend; to one who has not, it acts as an enemy.",
-            "ne": "आत्मजितका लागि आत्मा मित्र हुन्छ; नजित्नेका लागि त्यही शत्रुझैँ व्यवहार गर्छ।",
+            "ne": "आत्मजितका लागि आत्मा मित्र हुन्छ; नजित्नेका लागि त्यही आत्माले शत्रुझैँ व्यवहार गर्छ।",
             "hi": "आत्मजयी के लिए आत्मा मित्र है; जिसने नहीं जीता, उसके लिए वही शत्रु जैसा बरतता है।"
           },
           "sutras": [
@@ -1062,7 +1062,7 @@
               "paras": {
                 "en": "“Master yourself and the Self befriends you; fail to master yourself and the Self turns hostile.”",
                 "ne": "“आफूलाई जिते आत्मा मित्र बन्छ; नजिते आत्मा शत्रु बन्छ।”",
-                "hi": "“स्वयं को जीत — आत्मा मित्र बनती है; स्वयं को न जीत — आत्मा शत्रु बन जाती है।”"
+                "hi": "“स्वयं को जीत लो तो आत्मा मित्र बनता है; न जीतो तो वही शत्रु बन जाता है।”"
               }
             }
           ]
@@ -1227,7 +1227,7 @@
           },
           "descs": {
             "en": "Satisfied with knowledge and realisation, steady, senses conquered, he sees earth, stone and gold as equal.",
-            "ne": "ज्ञान-विज्ञानले तृप्त, अटल, जितेन्द्रिय व्यक्तिलाई माटो, ढुङ्गा र सुन समान लाग्छ।",
+            "ne": "ज्ञान-विज्ञानले तृप्त, अटल, जितेन्द्रिय व्यक्तिलाई माटो, ढुङ्गा र सुन समान लाग्छन्।",
             "hi": "ज्ञान-विज्ञान से तृप्त, अटल, जितेंद्रिय व्यक्ति को मिट्टी, पत्थर और सोना समान लगते हैं।"
           },
           "sutras": [
@@ -1376,9 +1376,9 @@
             "hi": "मित्र और शत्रु में समान"
           },
           "descs": {
-            "en": "He who is the same to friends, foes, the indifferent, the hateful, kin and the righteous excels.",
+            "en": "He who is the same to friends, foes, the indifferent, neutrals, those hated, kin, the righteous and even sinners excels.",
             "ne": "मित्र, शत्रु, उदासीन, मध्यस्थ, द्वेषी, आफन्त, सज्जन र पापीमा समान रहनेले उत्कृष्टता पाउँछ।",
-            "hi": "मित्र, शत्रु, उदासीन, द्वेषी, संबंधी और सज्जन में सम रहने वाला श्रेष्ठ है।"
+            "hi": "मित्र, शत्रु, उदासीन, मध्यस्थ, द्वेष्य, संबंधी, सज्जन और पापी सबमें सम रहने वाला श्रेष्ठ है।"
           },
           "sutras": [
             {
@@ -1543,9 +1543,9 @@
         {
           "range": "6.10–6.10",
           "titles": {
-            "en": "Alone, in solitude",
-            "ne": "एकान्तमा, एक्लै",
-            "hi": "एकान्त में, अकेला"
+            "en": "Practise yoga constantly in solitude",
+            "ne": "एकान्तमा एक्लै निरन्तर योगाभ्यास गर",
+            "hi": "एकांत में अकेले निरंतर योगाभ्यास करो"
           },
           "descs": {
             "en": "The yogi should practise constantly, alone in a quiet place, with mind controlled and free of desire.",
@@ -1857,9 +1857,9 @@
         {
           "range": "6.12–6.12",
           "titles": {
-            "en": "Calm the mind and senses",
-            "ne": "मन र इन्द्रिय शान्त",
-            "hi": "मन और इन्द्रियाँ शांत"
+            "en": "Focus the mind to purify the self",
+            "ne": "आत्मशुद्धिका लागि एकाग्र भई योग गर",
+            "hi": "आत्मशुद्धि के लिए एकाग्र होकर योग करो"
           },
           "descs": {
             "en": "There, with a one-pointed mind and the activity of mind and senses restrained, he practises yoga for self-purification.",
@@ -2163,7 +2163,7 @@
               "paras": {
                 "en": "“Keep the body, head, and neck straight and still; fix the gaze on the nose-tip, without glancing around —”",
                 "ne": "“शरीर, शिर र घाँटी सीधा र स्थिर राख; दृष्टि नाकको टुप्पोमा गाड, वरिपरि नहेरी —”",
-                "hi": "“शरीर, सिर और गर्दन सीधी और स्थिर रख; दृष्टि नाक की नोक पर गड़ा, बिना इधर-उधर देखे —”"
+                "hi": "“शरीर, सिर और गर्दन सीधे और स्थिर रख; दृष्टि नाक की नोक पर गड़ा, बिना इधर-उधर देखे —”"
               }
             }
           ]
@@ -2171,9 +2171,9 @@
         {
           "range": "6.14–6.14",
           "titles": {
-            "en": "Calm and fearless",
-            "ne": "शान्त, निर्भय",
-            "hi": "शांत, निर्भय"
+            "en": "Calm and fearless, sit with mind fixed on me",
+            "ne": "शान्त र निर्भय भई ममै चित्त लगाएर बस",
+            "hi": "शांत और निर्भय होकर मुझमें चित्त लगा बैठो"
           },
           "descs": {
             "en": "…serene and fearless, firm in discipline, with mind controlled and fixed on Kṛṣṇa, he sits devoted to him.",
@@ -2308,7 +2308,7 @@
           "range": "6.15–6.15",
           "titles": {
             "en": "The yogi attains the peace that rests in me",
-            "ne": "योगीले ममा रहने शान्ति पाउँछन्",
+            "ne": "योगीले ममा रहने शान्ति पाउँछ",
             "hi": "योगी मुझमें बसी शान्ति पाता है"
           },
           "descs": {
@@ -2664,9 +2664,9 @@
         {
           "range": "6.17–6.17",
           "titles": {
-            "en": "Moderate in food, sleep and work",
-            "ne": "आहार, निद्रा र कर्ममा संयमित",
-            "hi": "आहार, निद्रा और कर्म में संयमित"
+            "en": "Balanced living makes yoga end all sorrow",
+            "ne": "सन्तुलित जीवनले योग दुःखनाशक बन्छ",
+            "hi": "संतुलित जीवन से योग दुःखनाशक बनता है"
           },
           "descs": {
             "en": "For one moderate in food, recreation, effort, sleep and waking, yoga destroys sorrow.",
@@ -2806,7 +2806,7 @@
               "paras": {
                 "en": "“Balanced in food, recreation, work, sleep and waking — for such a person yoga dissolves all suffering.”",
                 "ne": "“खानपान, विहार, काम, निद्रा र जागरणमा सन्तुलित — यस्तो व्यक्तिका निम्ति योगले सबै कष्ट मेटाउँछ।”",
-                "hi": "“खानपान, विहार, काम, नींद और जागने में संतुलित — ऐसे व्यक्ति के लिए योग सब कष्ट पिघला देता है।”"
+                "hi": "“खानपान, विहार, काम, नींद और जागने में संतुलित — ऐसे व्यक्ति के लिए योग सब कष्ट मिटा देता है।”"
               }
             }
           ]
@@ -2814,9 +2814,9 @@
         {
           "range": "6.18–6.18",
           "titles": {
-            "en": "When the mind rests in the Self",
-            "ne": "जब मन आत्मामा स्थिर हुन्छ",
-            "hi": "जब मन आत्मा में स्थिर होता है"
+            "en": "Mind stilled in the Self: one is truly yoked",
+            "ne": "मन आत्मामा स्थिर भए योगयुक्त भनिन्छ",
+            "hi": "मन आत्मा में स्थिर हो तो योगयुक्त कहलाता है"
           },
           "descs": {
             "en": "When the trained mind rests in the Self alone, free of longing, one is called yoked.",
@@ -2962,8 +2962,8 @@
               },
               "paras": {
                 "en": "“When the trained mind settles in the Self, free from every craving — that is true establishment in yoga.”",
-                "ne": "“जब संयमित मन आत्मामै अडिन्छ, हरेक लोभबाट मुक्त — त्यही योगमा साँच्चै स्थापित हुनु हो।”",
-                "hi": "“जब प्रशिक्षित मन आत्मा में ही बसता है, हर लोभ से मुक्त — वही योग में सचमुच स्थापित होना है।”"
+                "ne": "“जब संयमित मन आत्मामै अडिन्छ, हरेक कामनाबाट मुक्त — त्यही योगमा साँच्चै स्थापित हुनु हो।”",
+                "hi": "“जब प्रशिक्षित मन आत्मा में ही बसता है, हर कामना से मुक्त — वही योग में सचमुच स्थापित होना है।”"
               }
             }
           ]
@@ -3471,7 +3471,7 @@
               ],
               "lits": {
                 "en": "— that joy, boundless, to be grasped by the intellect, beyond the senses, which one knows; and established in it, this one never moves from the truth —",
-                "ne": "— जुन अनन्त सुख इन्द्रियभन्दा पर र बुद्धिले ग्रहण गर्न सकिने छ, त्यसलाई मानिस जान्दछ; र जसमा स्थित भएर ऊ सत्यबाट विचलित हुँदैन —",
+                "ne": "— जुन अनन्त सुख इन्द्रियभन्दा पर र बुद्धिले ग्रहण गर्न सकिने छ, त्यसलाई मानिसले जान्दछ; र जसमा स्थित भएर ऊ सत्यबाट विचलित हुँदैन —",
                 "hi": "— जो अनन्त सुख इन्द्रियों से परे और बुद्धि से ग्रहण करने योग्य है, उसे मनुष्य जानता है; और जिसमें स्थित होकर वह सत्य से विचलित नहीं होता —"
               },
               "paras": {
@@ -3956,7 +3956,7 @@
               "paras": {
                 "en": "“Let go of every desire that resolve gives birth to; rein in all the senses with the mind —”",
                 "ne": "“सङ्कल्पबाट जन्मने सबै इच्छा छोड; मनले नै हरेक इन्द्रियलाई वशमा ल्याऊ —”",
-                "hi": "“संकल्प से जन्मने सब इच्छाओं को छोड़; मन से ही हर इन्द्रिय को काबू में ले —”"
+                "hi": "“संकल्प से जन्मने वाली सब इच्छाओं को छोड़; मन से ही हर इन्द्रिय को काबू में ले —”"
               }
             }
           ]
@@ -4106,7 +4106,7 @@
               "paras": {
                 "en": "“— step by step, let the intellect, steady in resolve, bring the mind to rest in the Self — and think of nothing else.”",
                 "ne": "“— क्रमशः, धैर्यले स्थिर भएको बुद्धिको सहाराले मनलाई आत्मामा विश्राम दिने गर — र अरू केही नसोच।”",
-                "hi": "“— क्रमशः, संकल्प से दृढ़ बुद्धि द्वारा मन को आत्मा में विश्राम दे — और कुछ और न सोच।”"
+                "hi": "“— क्रमशः, धैर्य से दृढ़ बुद्धि द्वारा मन को आत्मा में विश्राम दे — और कुछ और न सोच।”"
               }
             }
           ]
@@ -4116,7 +4116,7 @@
           "titles": {
             "en": "Wherever the mind wanders, bring it back",
             "ne": "जता मन भाग्छ, त्यतैबाट फर्काऊ",
-            "hi": "जहाँ मन भागे, वहीं से लौटा"
+            "hi": "जहाँ मन भागे, वहीं से लौटाओ"
           },
           "descs": {
             "en": "Wherever the wavering, restless mind wanders, he should draw it back and bring it under the Self’s control.",
@@ -4268,7 +4268,7 @@
                 "hi": "चंचल, अस्थिर मन जहाँ-जहाँ भटकता है, वहाँ-वहाँ से उसे रोककर आत्मा के वश में लाए।"
               },
               "paras": {
-                "en": "“Wherever the restless mind strays, bring it back, again and again, under the Self's control.”",
+                "en": "“Wherever the restless mind strays, bring it back, again and again, under the Self’s control.”",
                 "ne": "“बेचैन मन जहाँ-जहाँ भट्किन्छ, त्यहीँबाट बारम्बार फर्काएर आत्माको नियन्त्रणमा ल्याऊ।”",
                 "hi": "“बेचैन मन जहाँ-जहाँ भटकता है, वहीं से बार-बार लौटाकर आत्मा के नियंत्रण में ला।”"
               }
@@ -4419,8 +4419,8 @@
               },
               "paras": {
                 "en": "“Great bliss comes to the yogi whose mind is calm, passions cooled, who has become Brahman, spotless.”",
-                "ne": "“ठूलो आनन्द आउँछ त्यो योगीमा — जसको मन शान्त, कामनाहरू शान्त, जो ब्रह्मभूत र निष्कलङ्क भइसकेको छ।”",
-                "hi": "“बड़ा आनन्द मिलता है उस योगी को — जिसका मन शान्त, कामनाएँ शान्त, जो ब्रह्मभूत और निष्कलंक हो चुका है।”"
+                "ne": "“ठूलो आनन्द आउँछ त्यो योगीमा — जसको मन शान्त, आवेग शान्त, जो ब्रह्मभूत र निष्कलङ्क भइसकेको छ।”",
+                "hi": "“बड़ा आनन्द मिलता है उस योगी को — जिसका मन शान्त, आवेग शान्त, जो ब्रह्मभूत और निष्कलंक हो चुका है।”"
               }
             }
           ]
@@ -4429,7 +4429,7 @@
           "range": "6.28–6.28",
           "titles": {
             "en": "The purified reach bliss",
-            "ne": "शुद्ध योगीले परम सुख पाउँछन्",
+            "ne": "शुद्ध योगीले परम सुख पाउँछ",
             "hi": "शुद्ध योगी को परम सुख मिलता है"
           },
           "descs": {
@@ -4558,7 +4558,7 @@
               "lits": {
                 "en": "Thus constantly disciplining the self, the yogi, freed from stain, easily attains the endless joy of union with Brahman.",
                 "ne": "यसरी सधैँ आत्मालाई संयत गर्ने, निष्पाप योगीले ब्रह्मसंयोगको अनन्त सुख सजिलै प्राप्त गर्छ।",
-                "hi": "इस प्रकार सदा आत्मा को संयत करने वाला, निष्पाप योगी ब्रह्म-संयोग के अनन्त सुख को सहज ही प्राप्त होता है।"
+                "hi": "इस प्रकार सदा आत्मा को संयत करने वाला, निष्पाप योगी ब्रह्म-संयोग के अनन्त सुख को सहज ही प्राप्त करता है।"
               },
               "paras": {
                 "en": "“Practising this always, the purified yogi easily reaches the limitless joy of union with Brahman.”",
@@ -4591,7 +4591,7 @@
             "hi": "सब प्राणियों में आत्मा, आत्मा में सब प्राणी देखना"
           },
           "descs": {
-            "en": "One who sees the Self in all beings and all beings in the Self, seeing the same everywhere, reaches the Supreme.",
+            "en": "One who sees the Self in all beings and all beings in the Self, sees the same everywhere.",
             "ne": "सबै प्राणीमा आत्मा र आत्मामा सबै प्राणी देख्ने, योगयुक्त व्यक्तिले सबैतिर समान देख्छ।",
             "hi": "सब प्राणियों में आत्मा और आत्मा में सब प्राणियों को देखने वाला, सर्वत्र समदर्शी है।"
           },
@@ -4887,7 +4887,7 @@
               "lits": {
                 "en": "He who sees me everywhere and sees everything in me — for him I am not lost, and he is not lost to me.",
                 "ne": "जसले मलाई सर्वत्र देख्छ र सबै कुरा ममा देख्छ — उसका निम्ति म हराउँदिनँ, र ऊ पनि मबाट हराउँदैन।",
-                "hi": "जो मुझे सर्वत्र देखता है और सब कुछ मुझ में देखता है — उसके लिए मैं नष्ट नहीं होता, और वह मेरे लिए नष्ट नहीं होता।"
+                "hi": "जो मुझे सर्वत्र देखता है और सब कुछ मुझ में देखता है — उसके लिए मैं ओझल नहीं होता, और वह मेरे लिए ओझल नहीं होता।"
               },
               "paras": {
                 "en": "“Whoever sees me in all and all in me — I never leave him, and he never leaves me.”",
@@ -4957,7 +4957,7 @@
                       "bhajati",
                       "worships",
                       "भज्छ",
-                      "पूजा करता है"
+                      "भजता है"
                     ],
                     [
                       "एकत्वम्",
@@ -5044,12 +5044,12 @@
               "lits": {
                 "en": "The yogi who, established in unity, worships me abiding in all beings lives in me, whatever his way of life.",
                 "ne": "एकत्वमा स्थित, सबै प्राणीमा विद्यमान मलाई भज्ने योगी जस्तोसुकै जीवनशैली भए पनि ममै बाँच्छ।",
-                "hi": "एकत्व में स्थित, सब प्राणियों में विद्यमान मेरी पूजा करने वाला योगी जैसी भी जीवन-शैली हो, मुझ में ही रहता है।"
+                "hi": "एकत्व में स्थित, सब प्राणियों में विद्यमान मुझे भजने वाला योगी जैसी भी जीवन-शैली हो, मुझ में ही रहता है।"
               },
               "paras": {
                 "en": "“Established in oneness, the yogi worships me present in every being; whatever his life, he lives in me.”",
                 "ne": "“जो योगी एकत्वमा स्थित भएर सबै प्राणीमा रहेको मलाई भज्छ — ऊ जे गरे पनि ममै बस्छ।”",
-                "hi": "“जो योगी एकत्व में स्थित होकर सब प्राणियों में बसे मुझको पूजता है — वह जो भी करता है, मुझ में ही रहता है।”"
+                "hi": "“जो योगी एकत्व में स्थित होकर सब प्राणियों में बसे मुझे भजता है — वह जो भी करता है, मुझ में ही रहता है।”"
               }
             }
           ]
@@ -5057,9 +5057,9 @@
         {
           "range": "6.32–6.32",
           "titles": {
-            "en": "He who feels all as his own",
-            "ne": "सबैलाई आफूजस्तै",
-            "hi": "सबको अपने जैसा"
+            "en": "Feeling all joy and pain as one’s own: supreme yogi",
+            "ne": "सबैको सुख-दुःख आफ्नै मान्ने नै परम योगी",
+            "hi": "सबके सुख-दुःख को अपना मानने वाला ही परम योगी"
           },
           "descs": {
             "en": "One who sees pleasure and pain everywhere by likeness to himself is the supreme yogi.",
@@ -5218,7 +5218,7 @@
                 "hi": "आत्म-सादृश्य से सुख और दुःख में सर्वत्र समान देखने वाला — हे अर्जुन, वही परम योगी माना जाता है।"
               },
               "paras": {
-                "en": "“One who feels others' joy and pain as his own, seeing all equally — he is the greatest yogi, Arjuna.”",
+                "en": "“One who feels others’ joy and pain as his own, seeing all equally — he is the greatest yogi, Arjuna.”",
                 "ne": "“जो अरूको सुख-दुःखलाई आफ्नैजस्तो महसुस गर्छ, सबैलाई समान देख्छ — ऊ नै महान् योगी हो, अर्जुन।”",
                 "hi": "“जो दूसरों के सुख-दुःख को अपने जैसा अनुभव करता है, सबको समान देखता है — वही महान् योगी है, अर्जुन।”"
               }
@@ -5418,9 +5418,9 @@
                 "hi": "अर्जुन ने कहा: हे मधुसूदन, आपके द्वारा कहा गया यह समत्व-योग — चंचलता के कारण मैं इसकी कोई स्थिर नींव नहीं देखता।"
               },
               "paras": {
-                "en": "Arjuna asks: “This yoga of even-mindedness you describe — I don't see how it can last, since the mind is so restless.”",
+                "en": "Arjuna asks: “This yoga of even-mindedness you describe — I don’t see how it can last, since the mind is so restless.”",
                 "ne": "अर्जुन सोध्छन्: “तपाईंले वर्णन गर्नुभएको यो समबुद्धिको योग — यो कसरी टिक्छ, म देख्दिनँ, किनकि मन यति बेचैन छ।”",
-                "hi": "अर्जुन पूछते हैं: “आपके वर्णित समबुद्धि के इस योग की — मैं नहीं देखता कि यह कैसे टिकेगा, क्योंकि मन इतना बेचैन है।”"
+                "hi": "अर्जुन पूछते हैं: “आपके बताए समबुद्धि के इस योग को — मैं नहीं देखता कि यह कैसे टिकेगा, क्योंकि मन इतना बेचैन है।”"
               }
             }
           ]
@@ -5584,7 +5584,7 @@
               "paras": {
                 "en": "“The mind is wild, turbulent, stubborn, and strong — I think controlling it is as hard as catching the wind.”",
                 "ne": "“मन चञ्चल, अशान्त, जिद्दी र बलियो छ — यसलाई वशमा पार्नु हावा समात्नुजस्तै गाह्रो लाग्छ।”",
-                "hi": "“मन जंगली, उथल-पुथल, ज़िद्दी और बलवान् है — मुझे लगता है इसे काबू करना हवा पकड़ने जैसा कठिन है।”"
+                "hi": "“मन चंचल, अशांत, ज़िद्दी और बलवान् है — मुझे लगता है इसे काबू करना हवा पकड़ने जैसा कठिन है।”"
               }
             }
           ]
@@ -5771,9 +5771,9 @@
         {
           "range": "6.36–6.36",
           "titles": {
-            "en": "For the unrestrained, yoga is hard",
-            "ne": "असंयतका लागि योग कठिन",
-            "hi": "असंयत के लिए योग कठिन"
+            "en": "Hard for the unrestrained; won by self-mastery",
+            "ne": "असंयतलाई योग कठिन, संयमीलाई साध्य",
+            "hi": "असंयत को योग कठिन, संयमी को साध्य"
           },
           "descs": {
             "en": "Yoga is hard for the unrestrained, but within reach of the self-controlled who strive by right means.",
@@ -5912,7 +5912,7 @@
               },
               "paras": {
                 "en": "“Without self-mastery, yoga is very hard; but one who is self-controlled and strives rightly will attain it.”",
-                "ne": "“आत्मसंयम बिना योग धेरै कठिन छ; तर आत्मनियन्त्रित र उचित प्रयास गर्नेले यसलाई पाउनेछ।”",
+                "ne": "“आत्मसंयमविना योग धेरै कठिन छ; तर आत्मनियन्त्रित र उचित प्रयास गर्नेले यसलाई पाउनेछ।”",
                 "hi": "“आत्म-संयम के बिना योग बहुत कठिन है; किन्तु आत्म-नियंत्रित और उचित प्रयास करने वाला इसे पा लेगा।”"
               }
             }
@@ -6100,9 +6100,9 @@
         {
           "range": "6.38–6.38",
           "titles": {
-            "en": "Lost like a torn cloud",
-            "ne": "च्यातिएको बादलझैँ",
-            "hi": "फटे बादल जैसा"
+            "en": "Does he perish like a torn cloud?",
+            "ne": "के ऊ च्यातिएको बादलझैँ नष्ट हुन्छ?",
+            "hi": "क्या वह छिन्न बादल की तरह नष्ट हो जाता है?"
           },
           "descs": {
             "en": "Does he perish like a torn cloud, lost to both worlds, with no support on the path to Brahman?",
@@ -6243,7 +6243,7 @@
               ],
               "lits": {
                 "en": "Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman?",
-                "ne": "हे महाबाहो, दुवैबाट च्युत भएर, आधार बिना, ब्रह्मको मार्गमा अलमलिएर — ऊ च्यातिएको बादलझैँ नष्ट हुँदैन र?",
+                "ne": "हे महाबाहो, दुवैबाट च्युत भएर, आधारविना, ब्रह्मको मार्गमा अलमलिएर — ऊ च्यातिएको बादलझैँ नष्ट हुँदैन र?",
                 "hi": "हे महाबाहो, दोनों से च्युत होकर, बिना आधार, ब्रह्म के मार्ग में मोहित होकर — क्या वह छिन्न बादल के समान नष्ट नहीं होता?"
               },
               "paras": {
@@ -6444,8 +6444,8 @@
           "range": "6.40–6.40",
           "titles": {
             "en": "No doer of good comes to grief",
-            "ne": "कल्याणकारी नष्ट हुँदैन",
-            "hi": "कल्याणकारी नष्ट नहीं"
+            "ne": "शुभ कर्म गर्नेको कहिल्यै दुर्गति हुँदैन",
+            "hi": "शुभ कर्म करने वाले की दुर्गति नहीं होती"
           },
           "descs": {
             "en": "Kṛṣṇa answers: he is never destroyed here or hereafter; no one who does good comes to grief.",
@@ -6785,9 +6785,9 @@
         {
           "range": "6.42–6.42",
           "titles": {
-            "en": "Or in a family of yogis",
-            "ne": "वा योगीहरूको कुलमा",
-            "hi": "या योगियों के कुल में"
+            "en": "Or reborn among wise yogis: the rarest birth",
+            "ne": "वा ज्ञानी योगीकुलमा जन्म — अत्यन्त दुर्लभ",
+            "hi": "या ज्ञानी योगीकुल में जन्म — अत्यंत दुर्लभ"
           },
           "descs": {
             "en": "Or he is born into a family of wise yogis, a birth very hard to obtain.",
@@ -6942,9 +6942,9 @@
         {
           "range": "6.43–6.43",
           "titles": {
-            "en": "He regains spiritual insight from a past life",
-            "ne": "पूर्वजन्मको आध्यात्मिक ज्ञान फेरि पाउँछ",
-            "hi": "पूर्वजन्म का आध्यात्मिक ज्ञान फिर पाता है"
+            "en": "He regains the insight of his former life",
+            "ne": "पूर्वजन्मको बुद्धिसंयोग फेरि पाउँछ",
+            "hi": "पूर्वजन्म की बुद्धि का संयोग फिर पाता है"
           },
           "descs": {
             "en": "There he regains the insight of his former life and strives again toward perfection.",
@@ -7085,12 +7085,12 @@
         {
           "range": "6.44–6.44",
           "titles": {
-            "en": "Carried onward by former practice",
-            "ne": "पूर्वाभ्यासले अघि बढ्छ",
-            "hi": "पूर्वाभ्यास से आगे बढ़ता है"
+            "en": "Past practice carries him beyond the scriptural word",
+            "ne": "पूर्वाभ्यासले तानिन्छ; जिज्ञासुले शब्दब्रह्म नाघ्छ",
+            "hi": "पूर्वाभ्यास से खिंचता है; जिज्ञासु शब्दब्रह्म से परे"
           },
           "descs": {
-            "en": "Carried along by earlier practice even against his will, even one who only wishes to know yoga rises above ritual.",
+            "en": "Carried along by earlier practice even against his will, even one who only wishes to know yoga rises above the scriptural word.",
             "ne": "पूर्वाभ्यासले अनिच्छाले पनि तानिएर योग जान्न चाहने मात्रले शब्दब्रह्म पार गर्छ।",
             "hi": "पूर्व अभ्यास से अनिच्छा से भी खिंचकर योग जानने की इच्छा करने वाला भी शब्दब्रह्म को पार कर जाता है।"
           },
@@ -7233,8 +7233,8 @@
               },
               "paras": {
                 "en": "“His past practice carries him forward even against his will — even wanting to know yoga takes you beyond the Vedic word.”",
-                "ne": "“उसको पुरानो अभ्यासले उसलाई नचाहँदा पनि अगाडि बढाउँछ — योग जान्न चाहने मात्रले पनि शब्दब्रह्मभन्दा पर जान्छ।”",
-                "hi": "“वह पुराने अभ्यास की धक्का-मुक्की से, अपनी मर्ज़ी के बिना भी खिंचा चला आता है; योग का ज्ञान सिर्फ़ पाने की ख़्वाहिश रखने वाला भी शब्दब्रह्म से आगे निकल जाता है।”"
+                "ne": "“उसको पुरानो अभ्यासले उसलाई नचाहँदा पनि अगाडि बढाउँछ — योग जान्न चाहने मात्र पनि शब्दब्रह्मभन्दा पर जान्छ।”",
+                "hi": "“उसका पुराना अभ्यास उसे न चाहते हुए भी आगे खींच ले जाता है; योग जानने का केवल जिज्ञासु भी शब्दब्रह्म से ऊपर उठ जाता है।”"
               }
             }
           ]
@@ -7257,13 +7257,13 @@
         {
           "range": "6.45–6.45",
           "titles": {
-            "en": "Perfected through many births",
-            "ne": "धेरै जन्ममा सिद्ध",
-            "hi": "अनेक जन्मों में सिद्ध"
+            "en": "Perfected through many births, reaching the highest",
+            "ne": "अनेक जन्ममा सिद्ध योगीले परम गति पाउँछ",
+            "hi": "अनेक जन्मों में सिद्ध होकर परम गति पाता है"
           },
           "descs": {
             "en": "The yogi who strives with effort, is cleansed of sin and perfected over many births reaches the highest state.",
-            "ne": "प्रयत्नशील योगी पापरहित भई अनेक जन्ममा सिद्ध भएर परम गति पाउँछ।",
+            "ne": "प्रयत्नशील योगीले पापरहित भई अनेक जन्ममा सिद्ध भएर परम गति पाउँछ।",
             "hi": "प्रयत्नशील योगी पापरहित होकर अनेक जन्मों में सिद्ध होकर परम गति पाता है।"
           },
           "sutras": [
@@ -7664,7 +7664,7 @@
                       "bhajate",
                       "worships",
                       "भज्छ",
-                      "पूजा करता है"
+                      "भजता है"
                     ],
                     [
                       "यः",
@@ -7722,12 +7722,12 @@
               "lits": {
                 "en": "And among all yogis, he who, full of faith, worships me with his inmost self established in me — him I deem the most yoked, in my view.",
                 "ne": "र सबै योगीहरूमा, जो श्रद्धाले भरिएर, आफ्नो अन्तरात्मा ममा स्थिर गरेर मलाई भज्छ — मेरो दृष्टिमा उसैलाई म सबैभन्दा युक्त मान्छु।",
-                "hi": "और सब योगियों में, जो श्रद्धा से भरकर, अपने अन्तरात्मा को मुझ में स्थिर करके मेरी पूजा करता है — मेरी दृष्टि में उसे ही मैं सबसे युक्त मानता हूँ।"
+                "hi": "और सब योगियों में, जो श्रद्धा से भरकर, अपने अन्तरात्मा को मुझ में स्थिर करके मुझे भजता है — मेरी दृष्टि में उसे ही मैं सबसे युक्त मानता हूँ।"
               },
               "paras": {
                 "en": "“And among all yogis, the one who worships me with deep faith, his whole being fixed on me — he is the greatest of all, in my eyes.”",
                 "ne": "“र सबै योगीहरूमा, जो गहिरो श्रद्धाले, आफ्नो सम्पूर्ण अस्तित्व ममा टिकाएर मलाई भज्छ — मेरो नजरमा उही सबैभन्दा ठूलो हो।”",
-                "hi": "“और सब योगियों में, जो गहरी श्रद्धा से, अपने सम्पूर्ण अस्तित्व को मुझ में टिकाकर मेरी पूजा करता है — मेरी नज़र में वही सबसे बड़ा है।”"
+                "hi": "“और सब योगियों में, जो गहरी श्रद्धा से, अपने सम्पूर्ण अस्तित्व को मुझ में टिकाकर मुझे भजता है — मेरी नज़र में वही सबसे बड़ा है।”"
               }
             }
           ]
