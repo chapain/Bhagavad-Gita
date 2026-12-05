@@ -328,8 +328,10 @@ APP_JS_FILES = (
 )
 APP_CSS = _read_templates("css", APP_CSS_FILES)
 APP_JS = _read_templates("js", APP_JS_FILES)
-# Long historical notes marked @build-omit remain in source, not the phone shell.
-APP_JS = re.sub(r"^[ \t]*/\* @build-omit\b.*?\*/[ \t]*\n", "", APP_JS, flags=re.M | re.S)
+# Strip standalone full-line JS /* ... */ comments at build time (same rationale
+# as CSS below: owner comments stay in source/js/*.js, not in the phone shell).
+APP_JS = re.sub(r"^[ \t]*/\*.*?\*/[ \t]*\n", "", APP_JS, flags=re.M | re.S)
+APP_JS = re.sub(r"\n[ \t]*\n(\s*\n)*", "\n", APP_JS)
 
 # The owner's comments in the CSS are the WHY of every rule and stay in
 # source/ — but they were also shipping to every phone: 24,670 characters

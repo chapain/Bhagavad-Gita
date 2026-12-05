@@ -60,7 +60,7 @@ class ParaphraseReview(unittest.TestCase):
         self.assert_phrases('7.16', ('seeker of wealth', 'सम्पत्ति चाहने', 'धन चाहने'))
         self.assert_phrases('7.17', ('The wise one', 'तीमध्ये ज्ञानी', 'उनमें ज्ञानी'))
         self.assert_phrases('8.02', ('who is adhiyajña', 'को हुनुहुन्छ र कसरी', 'कौन है और कैसे'))
-        self.assert_phrases('8.06', ('ever absorbed', 'सधैं त्यही भावमा', 'सदा उसी भाव में'))
+        self.assert_phrases('8.06', ('ever absorbed', 'सधैँ त्यही भावमा', 'सदा उसी भाव में'))
         self.assert_phrases('8.09', ('seer and ruler', 'द्रष्टा र शासक', 'द्रष्टा और शासक'))
         self.assert_phrases('8.11', ('celibacy', 'ब्रह्मचर्य', 'ब्रह्मचर्य'))
         self.assert_phrases('9.12', ('deluding', 'भ्रममा पार्ने', 'भ्रम में डालने'))

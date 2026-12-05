@@ -28,7 +28,13 @@ mustContain(/function dataMergeImport/, 'merge exists');
 mustContain(/function dataExport/, 'export exists');
 mustContain(/function showData/, 'data view exists');
 mustContain(/gita-backup-/, 'export filename pattern');
-mustContain(/versioned/, 'mentions versioned schema in comment');
+const dataSrc = fs.readFileSync(path.join(__dirname, '..', 'source', 'js', '45-data.js'), 'utf8');
+if (!/versioned/.test(dataSrc)) {
+  console.error('FAIL: mentions versioned schema in comment');
+  failed++;
+} else {
+  console.log('PASS: mentions versioned schema in comment');
+}
 
 // Simulate validation logic in Node (copy of JS function)
 function dataValidateImport(obj){

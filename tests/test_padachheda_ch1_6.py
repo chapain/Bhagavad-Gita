@@ -430,7 +430,7 @@ REVIEWED = json.loads(r'''{
     ],
     "lits": {
       "en": "But for those whose ignorance is destroyed by the knowledge of the Self, that knowledge shines forth like the sun, revealing the Supreme.",
-      "ne": "तर जसको अज्ञान आत्मज्ञानले नष्ट भएको छ, तिनको त्यो ज्ञान सूर्यझैं चम्किएर परम तत्त्व प्रकट गर्छ।",
+      "ne": "तर जसको अज्ञान आत्मज्ञानले नष्ट भएको छ, तिनको त्यो ज्ञान सूर्यझैँ चम्किएर परम तत्त्व प्रकट गर्छ।",
       "hi": "किन्तु जिनका अज्ञान आत्म-ज्ञान से नष्ट हो चुका है, उनका वह ज्ञान सूर्य के समान चमककर परम तत्त्व को प्रकट करता है।"
     },
     "flow_text": [

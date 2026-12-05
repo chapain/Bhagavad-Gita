@@ -195,7 +195,7 @@ test('SRS updates at most once per verse across multi-question drills',()=>{
 });
 test('cloze drill uses active language glosses (ne/hi) rather than raw English',()=>{
   const dStart=html.indexOf('function lrDrill(');
-  const dEnd=html.indexOf('/* Learn public boundary',dStart);
+  const dEnd=html.indexOf('App.learn = Object.freeze({',dStart);
   assert(dStart>=0 && dEnd>dStart,'lrDrill must be emitted');
   const clozeCode=html.slice(dStart,dEnd);
   assert(!/\bc\.w\[2\]|\bx\[2\]/.test(clozeCode),'cloze drill must call lrGloss() instead of indexing [2]');

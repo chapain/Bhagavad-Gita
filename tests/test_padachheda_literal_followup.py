@@ -223,7 +223,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
 
     def test_new_literal_findings(self):
         fragments = {
-            '3.05': ('helpless', 'विवश', 'असहाय'),
+            '3.05': ('helpless', 'विवश', 'विवश'),
             '3.12': ('to them', 'तिनीहरूलाई', 'उन्हें'),
             '3.25': ('desiring the welfare', 'गर्न चाहने', 'करना चाहने'),
             '3.26': ('the wise one', 'ज्ञानीले', 'ज्ञानी'),

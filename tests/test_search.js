@@ -310,8 +310,7 @@ test('a note is independent of the favourites list', () => {
          'the note field is localized wherever it appears');
   assert(html.includes('class="m-note"') && html.includes('class="note-card"'),
          'a note can be written in the sheet and listed in saved');
-  assert(!/id=|FAVNOTE/.test(html.slice(html.indexOf('function removeFav('),
-                html.indexOf('function removeFav(') + 400)),
+  assert(!/id=|FAVNOTE/.test(body),
          'un-favouriting leaves the verse and its note alone');
 });
 
@@ -339,7 +338,7 @@ test('folded search highlighting marks ASCII-folded IAST matches without splitti
 
 test('srchAnnounced reports total hits including chapters and themes, not only verse hits', () => {
   const sStart = html.indexOf('let SRCH_HITS =');
-  const sEnd = html.indexOf('\n/* ==================== Learn by heart', sStart);
+  const sEnd = html.indexOf('\nconst LR_LEGACY_MAP_OPTIONS =', sStart);
   assert(sStart >= 0 && sEnd > sStart, '12-search module must be emitted');
   const srchCode = html.slice(sStart, sEnd);
   assert(/SRCH_TOTAL\s*=\s*total/.test(srchCode) && /resultCountLabel\(SRCH_TOTAL\)/.test(srchCode),

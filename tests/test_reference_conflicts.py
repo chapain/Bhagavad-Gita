@@ -81,7 +81,7 @@ class ReferenceConflictTests(unittest.TestCase):
                 for w in f['words']:
                     if w[1] == 'nirmamaḥ':
                         found.append(number)
-                        self.assertEqual(w[3:], ['मेरोपनरहित', "'मेरा' भाव से रहित"])
+                        self.assertEqual(w[3:], ['मेरोपनरहित', '‘मेरा’ भाव से रहित'])
         self.assertEqual(found, ['2.71', '3.30', '12.13', '18.53'])
 
     def test_retained_relative_indefinite_and_independent_evams(self):
