@@ -9,8 +9,8 @@
   },
   "subs": {
     "en": "Renunciation and the true yogi of action",
-    "ne": "त्याग र साँचो कर्मयोगी",
-    "hi": "त्याग और सच्चा कर्मयोगी"
+    "ne": "संन्यास र साँचो कर्मयोगी",
+    "hi": "संन्यास और सच्चा कर्मयोगी"
   },
   "themes": [
     {
@@ -29,9 +29,9 @@
         {
           "range": "5.01–5.01",
           "titles": {
-            "en": "Arjuna asks: renounce or act?",
-            "ne": "अर्जुन सोध्छन्: त्याग कि कर्म?",
-            "hi": "अर्जुन पूछते हैं: त्याग या कर्म?"
+            "en": "Arjuna asks: sannyāsa or karma-yoga?",
+            "ne": "अर्जुन सोध्छन्: कर्मसंन्यास कि कर्मयोग?",
+            "hi": "अर्जुन पूछते हैं: कर्मसंन्यास या कर्मयोग?"
           },
           "descs": {
             "en": "Arjuna asks: Kṛṣṇa praises both renouncing action and doing it — which is better, for certain?",
