@@ -462,8 +462,8 @@
                       "कारणम्",
                       "kāraṇam",
                       "the means",
-                      "कारण",
-                      "कारण"
+                      "साधन",
+                      "साधन"
                     ],
                     [
                       "उच्यते",
@@ -520,8 +520,8 @@
                       "कारणम्",
                       "kāraṇam",
                       "the means",
-                      "कारण",
-                      "कारण"
+                      "साधन",
+                      "साधन"
                     ],
                     [
                       "उच्यते",
@@ -1072,9 +1072,9 @@
     {
       "range": "6.07–6.09",
       "titles": {
-        "en": "The self-mastered see stone, gold, and foes alike",
-        "ne": "आत्मजयीले माटो, सुन र शत्रु-मित्र समान देख्छ",
-        "hi": "आत्मजयी मिट्टी, सोना और शत्रु-मित्र को समान देखता है"
+        "en": "Equal in joy and pain, gold and stone, friend and foe",
+        "ne": "आत्मजयीको समदृष्टि: सुख-दुःख, सुन-माटो र मित्र-शत्रुमा समान",
+        "hi": "आत्मजयी की समदृष्टि: सुख-दुःख, सोना-मिट्टी और मित्र-शत्रु में सम"
       },
       "descs": {
         "en": "At peace in heat and cold, honour and disgrace, the self-conquered yogi regards a clod, a stone, and gold as the same—and looks with equal mind on friend, foe, neutral, saint, and sinner.",
@@ -1085,9 +1085,9 @@
         {
           "range": "6.07–6.07",
           "titles": {
-            "en": "The self-conquered is at peace",
-            "ne": "जितात्मा शान्त हुन्छ",
-            "hi": "जितात्मा शान्त होता है"
+            "en": "Self-conquered and calm, equal in joy and pain",
+            "ne": "जितात्मा शान्त रही सुख-दुःखमा सम रहन्छ",
+            "hi": "जितात्मा शांत रह सुख-दुःख में सम रहता है"
           },
           "descs": {
             "en": "The self-conquered one is at peace, equal in cold and heat, pleasure and pain, honour and dishonour.",
@@ -1221,9 +1221,9 @@
         {
           "range": "6.08–6.08",
           "titles": {
-            "en": "A clod, a stone, and gold alike",
-            "ne": "ढिक्को, ढुङ्गा र सुन समान",
-            "hi": "ढेला, पत्थर और स्वर्ण समान"
+            "en": "Equal toward clod, stone and gold: truly yoked",
+            "ne": "माटो, ढुङ्गा र सुन समान देख्ने नै योगी",
+            "hi": "मिट्टी, पत्थर और स्वर्ण समान देखने वाला योगी"
           },
           "descs": {
             "en": "Satisfied with knowledge and realisation, steady, senses conquered, he sees earth, stone and gold as equal.",
@@ -1335,8 +1335,8 @@
                       "समलोष्ट",
                       "samaloṣṭa",
                       "to whom a clod of earth",
-                      "माटोझैँ",
-                      "मिट्टी के समान"
+                      "माटोको ढिक्को समान",
+                      "मिट्टी का ढेला समान"
                     ],
                     [
                       "अश्म",
@@ -1371,9 +1371,9 @@
         {
           "range": "6.09–6.09",
           "titles": {
-            "en": "Equal to friend and foe",
-            "ne": "मित्र र शत्रुमा समान",
-            "hi": "मित्र और शत्रु में समान"
+            "en": "Equal toward friend, foe and all: he excels",
+            "ne": "मित्र, शत्रु, साधु र पापीमा समबुद्धि नै श्रेष्ठ",
+            "hi": "मित्र, शत्रु, साधु और पापी में समबुद्धि श्रेष्ठ"
           },
           "descs": {
             "en": "He who is the same to friends, foes, the indifferent, neutrals, those hated, kin, the righteous and even sinners excels.",
@@ -1530,14 +1530,14 @@
     {
       "range": "6.10–6.15",
       "titles": {
-        "en": "Meditation: solitude, posture and focus",
-        "ne": "ध्यानमा एकान्त, आसन र एकाग्रता",
-        "hi": "ध्यान में एकांत, आसन और एकाग्रता"
+        "en": "Meditation: solitude, posture, focus and peace",
+        "ne": "ध्यानको विधि: एकान्त, आसन, एकाग्रता र परम शान्ति",
+        "hi": "ध्यान की विधि: एकांत, आसन, एकाग्रता और परम शांति"
       },
       "descs": {
         "en": "Prepare a clean, steady seat in solitude, hold body, neck, and head upright, and calm the senses. Serene, fearless, vowed to restraint, and focused on Kṛṣṇa, the yogi reaches supreme peace.",
-        "ne": "एकान्तमा शुद्ध र स्थिर आसन राख, शरीर, घाँटी र टाउको सीधा गर अनि मन सम्हाल। शान्त, निर्भय, संयमी र कृष्णमा एकाग्र योगीले परम शान्ति पाउँछ।",
-        "hi": "एकांत में शुद्ध और स्थिर आसन रखो, शरीर, गर्दन और सिर सीधे करो तथा मन सँभालो। शांत, निर्भय, संयमी और कृष्ण में एकाग्र योगी परम शांति पाता है।"
+        "ne": "एकान्तमा शुद्ध र स्थिर आसन बनाऊ, शरीर, शिर र घाँटी सीधा गर अनि मन सम्हाल। शान्त, निर्भय, संयमी र कृष्णमा एकाग्र योगीले परम शान्ति पाउँछ।",
+        "hi": "एकांत में शुद्ध और स्थिर आसन बनाओ, शरीर, सिर और गर्दन सीधे करो तथा मन सँभालो। शांत, निर्भय, संयमी और कृष्ण में एकाग्र योगी परम शांति पाता है।"
       },
       "parts": [
         {
@@ -1548,7 +1548,7 @@
             "hi": "एकांत में अकेले निरंतर योगाभ्यास करो"
           },
           "descs": {
-            "en": "The yogi should practise constantly, alone in a quiet place, with mind controlled and free of desire.",
+            "en": "The yogi should practise constantly, alone in a quiet place, with mind controlled and free of desire and possessiveness.",
             "ne": "योगीले एक्लै, एकान्तमा, मन वशमा राखी कामना र परिग्रहविना निरन्तर अभ्यास गर्नुपर्छ।",
             "hi": "योगी को अकेले, एकांत में, मन वश में रखकर कामना और परिग्रह के बिना निरंतर अभ्यास करना चाहिए।"
           },
@@ -1673,7 +1673,7 @@
               "lits": {
                 "en": "Let the yogi constantly discipline himself, abiding in a solitary place, alone, with mind and self controlled, free from desire and possessiveness.",
                 "ne": "योगीले एकान्त ठाउँमा, एक्लै, मन र आत्मा संयत गरेर, आशा र परिग्रहरहित भएर निरन्तर अभ्यास गर्नुपर्छ।",
-                "hi": "योगी को एकान्त स्थान में, अकेला, मन और आत्मा को वश में करके, आशा और परिग्रह से रहित होकर निरन्तर अभ्यास करना चाहिए।"
+                "hi": "योगी को एकान्त स्थान में, अकेले, मन और आत्मा को वश में करके, आशा और परिग्रह से रहित होकर निरन्तर अभ्यास करना चाहिए।"
               },
               "paras": {
                 "en": "“Practise yoga constantly, alone in a quiet place — mind and heart controlled, free from craving and clinging.”",
@@ -1820,7 +1820,7 @@
                     [
                       "अजिन",
                       "ajina",
-                      "antelope skin",
+                      "deer-skin",
                       "मृगछाला",
                       "मृग-छाला"
                     ],
@@ -1834,22 +1834,22 @@
                     [
                       "उत्तरम्",
                       "uttaram",
-                      "spread over",
-                      "फैलिएको",
-                      "फैला हुआ"
+                      "layered over",
+                      "माथि राखिएको",
+                      "क्रमशः ऊपर"
                     ]
                   ]
                 }
               ],
               "lits": {
                 "en": "Establishing in a pure spot a steady seat for himself, neither too high nor too low, covered with cloth, a deer-skin and kuśa grass,",
-                "ne": "शुद्ध भूमिमा आफ्ना निम्ति स्थिर आसन स्थापित गरेर — न धेरै अग्लो न धेरै होचो — वस्त्र, मृगछाला र कुशले ढाकेर,",
-                "hi": "शुद्ध भूमि में अपने लिए स्थिर आसन स्थापित कर — न बहुत ऊँचा न बहुत नीचा — वस्त्र, मृग-छाला और कुश से आच्छादित,"
+                "ne": "शुद्ध भूमिमा आफ्ना निम्ति स्थिर आसन स्थापित गरेर — न धेरै अग्लो न धेरै होचो — कुश, मृगछाला र वस्त्र क्रमशः बिछ्याएर,",
+                "hi": "शुद्ध भूमि में अपने लिए स्थिर आसन स्थापित कर — न बहुत ऊँचा न बहुत नीचा — कुश, मृगछाला और वस्त्र क्रमशः बिछाकर,"
               },
               "paras": {
                 "en": "“In a clean place, set up a firm seat — not too high or low, spread with cloth, skin, and sacred grass —”",
                 "ne": "“सफा ठाउँमा दृढ आसन बनाऊ — न अग्लो न होचो — कपडा, मृगछाला र कुश बिछ्याएर —”",
-                "hi": "“स्वच्छ स्थान में दृढ़ आसन बना — न ऊँचा न नीचा — कपड़े, खाल और पवित्र घास से बिछाकर —”"
+                "hi": "“स्वच्छ स्थान में दृढ़ आसन बना — न ऊँचा न नीचा — कुश, मृगछाला और वस्त्र बिछाकर —”"
               }
             }
           ]
@@ -2014,9 +2014,9 @@
         {
           "range": "6.13–6.13",
           "titles": {
-            "en": "Body, head and neck erect",
-            "ne": "शरीर, टाउको र घाँटी सीधा",
-            "hi": "शरीर, सिर और गर्दन सीधे"
+            "en": "Body, head and neck erect; gaze steady",
+            "ne": "शिर-शरीर सीधा, दृष्टि नासिकाग्रमा स्थिर",
+            "hi": "शरीर-सिर सीधे, दृष्टि नासिकाग्र पर स्थिर"
           },
           "descs": {
             "en": "Body, head and neck held erect and still, gaze steady, not looking about…",
@@ -2041,8 +2041,8 @@
                       "समम्",
                       "samam",
                       "straight",
-                      "समान",
-                      "समान"
+                      "सीधा",
+                      "सीधा"
                     ],
                     [
                       "काय",
@@ -2162,8 +2162,8 @@
               },
               "paras": {
                 "en": "“Keep the body, head, and neck straight and still; fix the gaze on the nose-tip, without glancing around —”",
-                "ne": "“शरीर, शिर र घाँटी सीधा र स्थिर राख; दृष्टि नाकको टुप्पोमा गाड, वरिपरि नहेरी —”",
-                "hi": "“शरीर, सिर और गर्दन सीधे और स्थिर रख; दृष्टि नाक की नोक पर गड़ा, बिना इधर-उधर देखे —”"
+                "ne": "“शरीर, शिर र घाँटी सीधा र स्थिर राख; दृष्टि नाकको टुप्पोमा टिकाऊ, वरिपरि नहेरी —”",
+                "hi": "“शरीर, सिर और गर्दन सीधे और स्थिर रख; दृष्टि नाक की नोक पर टिका, बिना इधर-उधर देखे —”"
               }
             }
           ]
@@ -2173,10 +2173,10 @@
           "titles": {
             "en": "Calm and fearless, sit with mind fixed on me",
             "ne": "शान्त र निर्भय भई ममै चित्त लगाएर बस",
-            "hi": "शांत और निर्भय होकर मुझमें चित्त लगा बैठो"
+            "hi": "शांत और निर्भय होकर मुझमें चित्त लगाकर बैठो"
           },
           "descs": {
-            "en": "…serene and fearless, firm in discipline, with mind controlled and fixed on Kṛṣṇa, he sits devoted to him.",
+            "en": "…serene and fearless, firm in the vow of brahmacarya, with mind controlled and fixed on Kṛṣṇa, he sits devoted to him.",
             "ne": "…प्रशान्त, निडर, ब्रह्मचर्यमा दृढ, मन वशमा राखी कृष्णमा चित्त लगाएर उहाँमै परायण भई बस्छ।",
             "hi": "…प्रशांत, निर्भय, ब्रह्मचर्य में दृढ़, मन वश में रखकर कृष्ण में चित्त लगाए, उन्हीं में परायण होकर बैठता है।"
           },
@@ -2307,9 +2307,9 @@
         {
           "range": "6.15–6.15",
           "titles": {
-            "en": "The yogi attains the peace that rests in me",
-            "ne": "योगीले ममा रहने शान्ति पाउँछ",
-            "hi": "योगी मुझमें बसी शान्ति पाता है"
+            "en": "The yogi attains supreme peace resting in me",
+            "ne": "योगीले ममा रहने परम निर्वाण-शान्ति पाउँछ",
+            "hi": "योगी मुझमें स्थित परम निर्वाण-शांति पाता है"
           },
           "descs": {
             "en": "Thus always disciplining himself, the yogi reaches the peace of nirvāṇa that rests in Kṛṣṇa.",
@@ -2430,7 +2430,7 @@
               "lits": {
                 "en": "Thus disciplining himself always, the yogi of controlled mind attains the peace of supreme nirvāṇa that abides in me.",
                 "ne": "यसरी सधैँ आत्मालाई संयत गर्दै, संयत मनको योगीले ममा अवस्थित परम निर्वाणको शान्ति प्राप्त गर्छ।",
-                "hi": "इस प्रकार सदा आत्मा को संयत करते हुए, वश में किए मन वाला योगी मुझ में स्थित परम निर्वाण की शान्ति को प्राप्त होता है।"
+                "hi": "इस प्रकार सदा आत्मा को संयत करते हुए, वश में किए मन वाला योगी मुझ में स्थित परम निर्वाण की शान्ति प्राप्त करता है।"
               },
               "paras": {
                 "en": "“Practising thus, the yogi with a stilled mind reaches the peace of liberation that rests in me.”",
@@ -2446,8 +2446,8 @@
       "range": "6.16–6.19",
       "titles": {
         "en": "Balance in life steadies the windless lamp",
-        "ne": "सन्तुलित जीवनमा हावाविनाको स्थिर दीपक",
-        "hi": "संतुलित जीवन में वायुरहित स्थिर दीपक"
+        "ne": "सन्तुलित जीवन र हावाविनाको स्थिर दीपक",
+        "hi": "संतुलित जीवन और वायुरहित स्थिर दीपक"
       },
       "descs": {
         "en": "Yoga is not for extremes of eating or fasting, sleeping or waking. Moderation in food, recreation, work, and rest ends sorrow—the trained mind rests in the Self like a lamp sheltered from wind.",
@@ -3485,9 +3485,9 @@
         {
           "range": "6.22–6.22",
           "titles": {
-            "en": "No gain is counted greater than this",
-            "ne": "यसभन्दा ठूलो लाभ अरू छैन",
-            "hi": "इससे बड़ा कोई लाभ नहीं"
+            "en": "Greatest gain: unshaken even by heavy sorrow",
+            "ne": "सर्वोच्च लाभ: ठूलो दुःखले पनि नहल्लिने अवस्था",
+            "hi": "सर्वोच्च लाभ: भारी दुःख से भी न डिगने वाली स्थिति"
           },
           "descs": {
             "en": "…gaining which no other gain seems greater, and in which even great sorrow does not shake one — that is yoga.",
@@ -3690,7 +3690,7 @@
                       "तम्",
                       "tam",
                       "that",
-                      "उसलाई",
+                      "त्यसलाई",
                       "उसे"
                     ],
                     [
@@ -3741,7 +3741,7 @@
                       "सः",
                       "saḥ",
                       "that",
-                      "ऊ",
+                      "त्यो",
                       "वह"
                     ],
                     [
@@ -3808,9 +3808,9 @@
     {
       "range": "6.24–6.28",
       "titles": {
-        "en": "Gently bring the wandering mind back to peace",
-        "ne": "भड्किएको मनलाई बिस्तारै शान्तिमा फर्काऊ",
-        "hi": "भटकते मन को धीरे-धीरे शांति में लौटाओ"
+        "en": "Bring the wandering mind back to bliss in Brahman",
+        "ne": "भड्किने मनलाई बिस्तारै फर्काएर ब्रह्मानन्द पाऊ",
+        "hi": "भटकते मन को धीरे-धीरे लौटाकर ब्रह्मानंद पाओ"
       },
       "descs": {
         "en": "Drop all desires born of resolve and guide the mind slowly to rest. Whenever the restless mind wanders, gently bring it back to the Self; steady practice stills passion and opens endless joy in Brahman.",
@@ -3821,9 +3821,9 @@
         {
           "range": "6.24–6.24",
           "titles": {
-            "en": "Abandon all desires born of intention",
-            "ne": "सङ्कल्पजन्य कामना त्याग",
-            "hi": "संकल्पजन्य कामनाएँ त्यागो"
+            "en": "Abandon all desires; rein in the senses",
+            "ne": "सबै कामना त्यागी मनले इन्द्रिय रोक",
+            "hi": "सब कामनाएँ त्यागकर मन से इंद्रियाँ रोको"
           },
           "descs": {
             "en": "Giving up all desires born of intention, and reining in the senses on every side with the mind…",
@@ -3964,9 +3964,9 @@
         {
           "range": "6.25–6.25",
           "titles": {
-            "en": "Slowly, gradually, let him come to rest",
-            "ne": "शनैः शनैः शान्त होस्",
-            "hi": "शनैः शनैः शांत होओ"
+            "en": "Slowly quiet the mind; rest in the Self alone",
+            "ne": "बिस्तारै स्थिर बुद्धिले मनलाई आत्मामा टिकाऊ",
+            "hi": "धीरे-धीरे स्थिर बुद्धि से मन आत्मा में टिकाओ"
           },
           "descs": {
             "en": "…let him come to rest slowly, step by step, with a steady intellect, and think of nothing else but the Self.",
@@ -3992,14 +3992,14 @@
                       "śanaiḥ",
                       "slowly",
                       "बिस्तारै",
-                      "धीरे-धीरे"
+                      "धीरे"
                     ],
                     [
                       "शनैः",
                       "śanaiḥ",
                       "gradually",
-                      "बिस्तारै",
-                      "धीरे-धीरे"
+                      "क्रमशः",
+                      "क्रमशः"
                     ],
                     [
                       "उपरमेत्",
@@ -4141,15 +4141,15 @@
                       "यतः",
                       "yataḥ",
                       "from whatever",
-                      "जसबाट",
-                      "जिससे"
+                      "जहाँबाट",
+                      "जहाँ से"
                     ],
                     [
                       "यतः",
                       "yataḥ",
                       "from whatever",
-                      "जसबाट",
-                      "जिससे"
+                      "जहाँबाट",
+                      "जहाँ से"
                     ],
                     [
                       "निश्चरति",
@@ -4199,15 +4199,15 @@
                       "ततः",
                       "tataḥ",
                       "from there",
-                      "त्यसबाट",
-                      "उससे"
+                      "त्यहाँबाट",
+                      "वहाँ से"
                     ],
                     [
                       "ततः",
                       "tataḥ",
                       "from there",
-                      "त्यसबाट",
-                      "उससे"
+                      "त्यहाँबाट",
+                      "वहाँ से"
                     ],
                     [
                       "नियम्य",
@@ -4278,9 +4278,9 @@
         {
           "range": "6.27–6.27",
           "titles": {
-            "en": "Supreme bliss comes to the stainless",
-            "ne": "निष्पापलाई परम सुख",
-            "hi": "निष्पाप को परम सुख"
+            "en": "Supreme bliss comes to the calm, stainless yogi",
+            "ne": "शान्त मन र ब्रह्मभूत योगीलाई उत्तम सुख",
+            "hi": "शांत मन और ब्रह्मभूत योगी को उत्तम सुख"
           },
           "descs": {
             "en": "Supreme bliss comes to the yogi whose mind is calm, passion stilled, stainless, and who has become Brahman.",
@@ -4428,9 +4428,9 @@
         {
           "range": "6.28–6.28",
           "titles": {
-            "en": "The purified reach bliss",
-            "ne": "शुद्ध योगीले परम सुख पाउँछ",
-            "hi": "शुद्ध योगी को परम सुख मिलता है"
+            "en": "The stainless yogi enjoys union with Brahman",
+            "ne": "निष्कलङ्क योगीले सजिलै ब्रह्मानन्द पाउँछ",
+            "hi": "निष्कलंक योगी सहज ही ब्रह्मानंद पाता है"
           },
           "descs": {
             "en": "Thus ever disciplining himself, the stainless yogi easily reaches the endless joy of contact with Brahman.",
@@ -4836,7 +4836,7 @@
                       "praṇaśyāmi",
                       "am lost",
                       "हराउँछु",
-                      "खो जाता हूँ"
+                      "ओझल होता हूँ"
                     ]
                   ]
                 },
@@ -4878,8 +4878,8 @@
                       "प्रणश्यति",
                       "praṇaśyati",
                       "is lost",
-                      "नष्ट हुन्छ",
-                      "नष्ट होता है"
+                      "हराउँछ",
+                      "ओझल होता है"
                     ]
                   ]
                 }
@@ -4900,9 +4900,9 @@
         {
           "range": "6.31–6.31",
           "titles": {
-            "en": "He lives in me, whatever his circumstances",
-            "ne": "जुनसुकै अवस्थामा पनि ऊ ममा रहन्छ",
-            "hi": "किसी भी अवस्था में वह मुझमें रहता है"
+            "en": "Worshipping me in all beings, he lives in me",
+            "ne": "सबैमा मलाई भज्ने योगी सधैँ ममै रहन्छ",
+            "hi": "सबमें मुझे भजने वाला योगी सदा मुझमें रहता है"
           },
           "descs": {
             "en": "The yogi who worships Kṛṣṇa as present in all beings lives in him, whatever his way of life.",
@@ -5429,7 +5429,7 @@
           "range": "6.34–6.34",
           "titles": {
             "en": "The mind is as hard to restrain as the wind",
-            "ne": "मनलाई वायुलाई झैँ वशमा राख्न कठिन छ",
+            "ne": "हावाझैँ चञ्चल मनलाई वशमा राख्न कठिन",
             "hi": "मन को वायु की तरह वश में करना कठिन है"
           },
           "descs": {
@@ -5541,8 +5541,8 @@
                       "मन्ये",
                       "manye",
                       "think",
-                      "म ठान्छु",
-                      "मैं मानता हूँ"
+                      "ठान्छु",
+                      "मानता हूँ"
                     ]
                   ]
                 },
@@ -5594,9 +5594,9 @@
     {
       "range": "6.35–6.36",
       "titles": {
-        "en": "Tame the mind by practice and detachment",
-        "ne": "अभ्यास र वैराग्यले मन वशमा आउँछ",
-        "hi": "अभ्यास और वैराग्य से मन वश में आता है"
+        "en": "Master the mind through practice and restraint",
+        "ne": "अभ्यास, वैराग्य र आत्मसंयमले मन वशमा",
+        "hi": "अभ्यास, वैराग्य और आत्मसंयम से मन वश में"
       },
       "descs": {
         "en": "Undoubtedly the mind is hard to curb, yet it yields to steady practice and detachment. Yoga is hard for the unrestrained, but attainable by the self-controlled who strive by the right means.",
@@ -5885,8 +5885,8 @@
                       "शक्यः",
                       "śakyaḥ",
                       "attainable",
-                      "सक्ने",
-                      "सकता"
+                      "साध्य",
+                      "साध्य"
                     ],
                     [
                       "अवाप्तुम्",
@@ -5936,9 +5936,9 @@
         {
           "range": "6.37–6.37",
           "titles": {
-            "en": "Arjuna asks: what befalls one who fails?",
-            "ne": "अर्जुन सोध्छन्: चुक्नेको के हुन्छ?",
-            "hi": "अर्जुन पूछते हैं: चूकने वाले का क्या?"
+            "en": "Arjuna asks: what befalls a faithful fallen yogi?",
+            "ne": "अर्जुन सोध्छन्: श्रद्धावान् योगभ्रष्टको गति के हुन्छ?",
+            "hi": "अर्जुन पूछते हैं: श्रद्धावान योगभ्रष्ट की गति क्या?"
           },
           "descs": {
             "en": "Arjuna asks: what becomes of one who has faith but cannot control himself and falls away from yoga?",
@@ -6406,8 +6406,8 @@
                       "उपपद्यते",
                       "upapadyate",
                       "is found",
-                      "उचित हुन्छ",
-                      "उचित है"
+                      "देखिन्छ",
+                      "मिलता है"
                     ]
                   ]
                 }
@@ -6584,7 +6584,7 @@
                       "कल्याणकृत्",
                       "kalyāṇakṛt",
                       "the doer of good",
-                      "कल्याणकारी",
+                      "शुभ कर्म गर्ने",
                       "कल्याण करने वाला"
                     ],
                     [
@@ -6642,9 +6642,9 @@
         {
           "range": "6.41–6.41",
           "titles": {
-            "en": "Born in a family of the pure and prosperous",
-            "ne": "शुद्ध र सम्पन्नहरूको घरमा जन्म",
-            "hi": "शुद्ध और समृद्ध जनों के घर में जन्म"
+            "en": "After righteous worlds, reborn in a pure house",
+            "ne": "पुण्यलोकपछि शुद्ध र सम्पन्न घरमा पुनर्जन्म",
+            "hi": "पुण्यलोक के बाद शुद्ध और समृद्ध घर में जन्म"
           },
           "descs": {
             "en": "The one who fell from yoga reaches the worlds of the righteous, then is born in a pure and prosperous family.",
@@ -6975,9 +6975,9 @@
                     [
                       "तम्",
                       "tam",
-                      "him",
-                      "उसलाई",
-                      "उसे"
+                      "that",
+                      "त्यो",
+                      "उस"
                     ],
                     [
                       "बुद्धिसंयोगम्",
@@ -7578,9 +7578,9 @@
         {
           "range": "6.47–6.47",
           "titles": {
-            "en": "The yogi who worships me with faith is most united",
-            "ne": "श्रद्धाले मलाई भज्ने योगी मलाई सबैभन्दा युक्त लाग्छ",
-            "hi": "श्रद्धा से मुझे भजने वाला योगी मुझे सबसे युक्त लगता है"
+            "en": "Faithfully devoted with whole heart: highest yogi",
+            "ne": "श्रद्धाले मलाई भज्ने योगी नै मेरो मतमा युक्ततम",
+            "hi": "श्रद्धा से मुझे भजने वाला योगी मेरे मत में युक्ततम"
           },
           "descs": {
             "en": "Among all yogis, the one who worships Kṛṣṇa with faith and his inmost self absorbed in him is the most yoked.",
