@@ -265,7 +265,8 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # rather than recording a further independent repair. Later changes net to
 # zero through 8.10 (including synonym and compound-token false matches);
 # 6.13 straight and 7.23 indeed then removed two misses (984 → 982).
-ROW_LITERAL_CENSUS = 960
+# 15.14 lit.en aligned पचामि from "I cook" to "I digest" (matching row gloss; 960 → 959).
+ROW_LITERAL_CENSUS = 959
 
 
 def _fold_diacritics(word):
