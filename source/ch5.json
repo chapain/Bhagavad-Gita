@@ -2924,12 +2924,12 @@
     {
       "range": "5.19–5.23",
       "titles": {
-        "en": "Steady in joy and grief, beyond fleeting pleasure",
-        "ne": "सुख-दुःखमा समभाव, क्षणिक भोगभन्दा पर",
-        "hi": "सुख-दुःख में समभाव, क्षणिक भोग से परे"
+        "en": "Equanimity, inner joy, and mastering desire and anger",
+        "ne": "समभाव, भित्री आनन्द र काम-क्रोधमाथि संयम",
+        "hi": "समभाव, भीतरी आनन्द और काम-क्रोध पर संयम"
       },
       "descs": {
-        "en": "Equanimity conquers rebirth right here. Unmoved by pleasant or unpleasant events, finding joy within, the wise recognise contact-born pleasures as wombs of pain and withstand desire and anger while alive.",
+        "en": "Equanimity conquers rebirth right here. Unmoved by pleasant or unpleasant events, finding joy within, the wise recognise contact-born pleasures as sources of sorrow and withstand desire and anger while alive.",
         "ne": "समभावले यहीँ जन्म-मृत्यु जितिन्छ। प्रिय-अप्रियमा अविचल र आत्मामै सुखी ज्ञानीले विषयसुखलाई दुःखको कारण चिन्छन् र जीवित छँदै काम-क्रोधको वेग सहन्छन्।",
         "hi": "समभाव से यहीं जन्म-मृत्यु जीत ली जाती है। प्रिय-अप्रिय में अचल और आत्मा में सुखी ज्ञानी विषयसुख को दुःख का कारण जानते हैं तथा जीवित रहते काम-क्रोध का वेग सह लेते हैं।"
       },
@@ -3128,7 +3128,7 @@
           },
           "descs": {
             "en": "He neither rejoices at the pleasant nor is disturbed by the unpleasant — steady, undeluded, resting in Brahman.",
-            "ne": "प्रियमा हर्षित र अप्रियमा विचलित नहुने, स्थिरबुद्धि र मोहरहित ब्रह्मवित् ब्रह्ममा स्थित हुन्छ।",
+            "ne": "प्रियमा हर्षित र अप्रियमा विचलित नहुने, स्थिरबुद्धि र मोहरहित ब्रह्मज्ञ ब्रह्ममा स्थित हुन्छ।",
             "hi": "प्रिय पाकर हर्षित और अप्रिय पाकर विचलित न होने वाला, स्थिरबुद्धि और मोहरहित ब्रह्मवेत्ता ब्रह्म में स्थित है।"
           },
           "sutras": [
@@ -3156,8 +3156,8 @@
                       "प्रहृष्येत्",
                       "prahṛṣyet",
                       "would rejoice",
-                      "रम्थ्यो",
-                      "हर्षित होता"
+                      "रमोस्",
+                      "हर्षित हो"
                     ],
                     [
                       "प्रियम्",
@@ -3192,7 +3192,7 @@
                       "उद्विजेत्",
                       "udvijet",
                       "would be perturbed",
-                      "व्यथित हुन्थ्यो",
+                      "व्यथित होओस्",
                       "व्यथित हो"
                     ],
                     [
@@ -3276,7 +3276,7 @@
                 "hi": "प्रिय वस्तु पाकर न हर्षित होता है, अप्रिय पाकर न विचलित; स्थिर बुद्धि, अमोहित — ब्रह्मज्ञ वह ब्रह्म में ही स्थित रहता है।"
               },
               "paras": {
-                "en": "“Pleasure doesn't elate him, pain doesn't upset him — the knower of Brahman stands firm in Brahman, unshaken.”",
+                "en": "“Pleasure doesn’t elate him, pain doesn’t upset him — the knower of Brahman stands firm in Brahman, unshaken.”",
                 "ne": "“सुखले उसलाई उल्लासित गर्दैन, दुःखले विचलित गर्दैन — ब्रह्मज्ञ ब्रह्ममै अचल उभिन्छ।”",
                 "hi": "“सुख उसे उल्लसित नहीं करता, दुःख उसे विचलित नहीं करता — ब्रह्मज्ञ ब्रह्म में ही अचल खड़ा रहता है।”"
               }
@@ -3457,14 +3457,14 @@
         {
           "range": "5.22–5.22",
           "titles": {
-            "en": "Contact-born pleasures are wombs of pain",
-            "ne": "संयोगजन्य भोग दुःखका योनि",
-            "hi": "संयोगजन्य भोग दुःख की योनियाँ"
+            "en": "Contact-born pleasures are sources of sorrow",
+            "ne": "सम्पर्कजन्य भोग दुःखका स्रोत हुन्",
+            "hi": "संपर्कजन्य भोग दुःख के स्रोत हैं"
           },
           "descs": {
-            "en": "Pleasures born of contact are wombs of sorrow; they begin and end, and the wise take no delight in them.",
-            "ne": "सम्पर्कजन्य भोग दुःखका योनि हुन्; तिनको आदि र अन्त छ, ज्ञानी तिनमा रमाउँदैनन्।",
-            "hi": "संपर्क से जन्मे भोग दुःख की योनि हैं; उनका आदि और अंत है, ज्ञानी उनमें नहीं रमते।"
+            "en": "Pleasures born of contact are sources of sorrow; they begin and end, and the wise take no delight in them.",
+            "ne": "सम्पर्कजन्य भोग दुःखका स्रोत हुन्; तिनको आदि र अन्त छ, ज्ञानी तिनमा रमाउँदैनन्।",
+            "hi": "संपर्क से जन्मे भोग दुःख के स्रोत हैं; उनका आदि और अंत है, ज्ञानी उनमें नहीं रमते।"
           },
           "sutras": [
             {
@@ -3608,7 +3608,7 @@
               "lits": {
                 "en": "Indeed, the pleasures born of contact with the senses are only wombs of sorrow; they have a beginning and an end, O son of Kuntī — the wise do not rejoice in them.",
                 "ne": "निश्चय नै इन्द्रियसम्पर्कबाट जन्मेका भोगहरू दुःखकै स्रोत हुन्; तिनको आदि र अन्त्य हुन्छ, हे कुन्तीपुत्र — ज्ञानीहरू तिनमा रम्दैनन्।",
-                "hi": "निश्चय ही इन्द्रिय-संपर्क से उत्पन्न सुख दुःख के ही गर्भ हैं; उनका आदि और अन्त होता है, हे कुन्तीपुत्र — ज्ञानी उनमें रमते नहीं।"
+                "hi": "निश्चय ही इन्द्रिय-संपर्क से उत्पन्न सुख दुःख के ही स्रोत हैं; उनका आदि और अन्त होता है, हे कुन्तीपुत्र — ज्ञानी उनमें रमते नहीं।"
               },
               "paras": {
                 "en": "“Sense-born pleasures only breed suffering — they come and go. The wise take no delight in them.”",
@@ -3621,9 +3621,9 @@
         {
           "range": "5.23–5.23",
           "titles": {
-            "en": "Enduring the impulse born of desire and anger",
-            "ne": "काम र क्रोधबाट उत्पन्न वेग सहनु",
-            "hi": "काम और क्रोध से उठे वेग को सहना"
+            "en": "Who endures desire and anger’s impulse is a happy yogi",
+            "ne": "काम-क्रोधको वेग सहने नै योगी र सुखी",
+            "hi": "काम-क्रोध का वेग सहने वाला ही योगी और सुखी"
           },
           "descs": {
             "en": "One who can withstand the surge of desire and anger even here is a yogi and a happy man.",

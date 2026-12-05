@@ -69,9 +69,9 @@ CORRECTED_TITLES = {
         "hi": "बुद्धि, आत्मा और शरण सब उसी में",
     },
     "5.22": {
-        "en": "Contact-born pleasures are wombs of pain",
-        "ne": "संयोगजन्य भोग दुःखका योनि",
-        "hi": "संयोगजन्य भोग दुःख की योनियाँ",
+        "en": "Contact-born pleasures are sources of sorrow",
+        "ne": "सम्पर्कजन्य भोग दुःखका स्रोत हुन्",
+        "hi": "संपर्कजन्य भोग दुःख के स्रोत हैं",
     },
     "6.29–6.32": {
         "en": "See one Self in all; share their joy and pain",
