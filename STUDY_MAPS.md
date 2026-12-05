@@ -51,7 +51,7 @@ The 10-turn pilot map is retained; refined on 2026-12-04 for storyline flow and 
 7. **1.26–1.30 · Arjuna sees his kin—and falters** — Seeing teachers, kinsmen, and friends on both sides, compassion turns physical: his limbs fail, his mouth dries, his bow slips, and his mind reels.
 8. **1.31–1.37 · No victory is worth killing his kin** — Ill omens lead him to reject victory and kingdom; he argues that killing kin brings sin, not joy—not even dominion over the three worlds is worth it.
 9. **1.38–1.44 · The ruin that follows a family’s destruction** — He links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.
-10. **1.45–1.47 · A great sin, an unarmed death, and grief** — He calls the choice a great sin and would rather be killed unarmed; laying down his bow and arrows, he sinks down in grief.
+10. **1.45–1.47 · A great sin—better killed unarmed; Arjuna drops his bow in grief** — He calls the choice a great sin and would rather be killed unarmed; laying down his bow and arrows, he sinks down in grief.
 
 ## Chapter 2 — 23 turns
 
@@ -61,7 +61,7 @@ Refined on 2026-12-04 (owner decision) so every theme carries one clear idea and
 2. **2.4–2.6 · Arjuna cannot bring himself to fight** — Arjuna cannot bring himself to raise his bow against revered teachers; he would rather beg and cannot see whether victory or defeat is better.
 3. **2.7–2.10 · Arjuna surrenders; Kṛṣṇa begins to teach** — Arjuna admits his confusion about duty and asks for guidance as Kṛṣṇa’s disciple. No kingdom can ease his grief; when he falls silent, Kṛṣṇa begins to speak.
 4. **2.11–2.13 · The wise do not grieve; the Self outlasts the body** — The wise grieve neither for the living nor the dead. None of us ever ceased to exist; just as the embodied Self passes through childhood, youth, and old age, it passes into another body.
-5. **2.14–2.15 · Endure the passing pairs of pleasure and pain** — Contacts of the senses with their objects bring fleeting heat and cold, pleasure and pain—endure them. The steady person unshaken by these is fit for immortality.
+5. **2.14–2.15 · Endure the passing pairs; the steady are fit for immortality** — Contacts of the senses with their objects bring fleeting heat and cold, pleasure and pain—endure them. The steady person unshaken by these is fit for immortality.
 6. **2.16–2.18 · The real does not perish; bodies do** — The unreal has no lasting being; the real never ceases. Bodies come to an end, but the imperishable Self that pervades all does not—therefore fight.
 7. **2.19–2.21 · The Self neither kills nor is killed** — The Self is unborn, eternal and inexhaustible. Knowing this, one cannot regard it as the killer or the slain.
 8. **2.22–2.25 · Bodies change; the Self remains untouched** — As a person changes worn clothes for new ones, the embodied Self leaves old bodies and takes new ones. No weapon, fire, water or wind can alter it; it is unmanifest and unchanging.
