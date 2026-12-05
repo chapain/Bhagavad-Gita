@@ -284,7 +284,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 5.01 | Arjuna asks: renounce or act? | Arjuna said: You praise renunciation of actions, O Kṛṣṇa, and also the yoga of action; tell me for certain which one of the two is better. | ☐ | ☐ | ☐ |
+|  | 5.01 | Arjuna asks: sannyāsa or karma-yoga? | Arjuna said: You praise renunciation of actions, O Kṛṣṇa, and also the yoga of action; tell me for certain which one of the two is better. | ☐ | ☐ | ☐ |
 |  | 5.02 | Both lead to good; karma-yoga excels renunciation | The Blessed Lord said: Both renunciation and karma-yoga lead to the supreme good; but of the two, karma-yoga is superior to the renunciation of action. | ☐ | ☐ | ☐ |
 |  | 5.03 | He who neither hates nor longs is free | He is to be known as ever-renouncing who neither hates nor longs; free from the pairs of opposites, O mighty-armed one, he is easily released from bondage. | ☐ | ☐ | ☐ |
 |  | 5.04 | The unwise distinguish sāṅkhya and yoga | The childish, not the wise, speak of sāṅkhya and yoga as different; one who is rightly established in even one of them attains the fruit of both. | ☐ | ☐ | ☐ |
