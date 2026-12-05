@@ -188,7 +188,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
                 for part in theme["parts"]:
                     expected["verse"][part["sutras"][0]["n"]] = part["titles"]
 
-        self.assertEqual(len(expected["theme"]), 169)
+        self.assertEqual(len(expected["theme"]), 170)
         self.assertEqual(len(expected["verse"]), 700)
         self.assertEqual(set(found["theme"]), set(expected["theme"]))
         self.assertEqual(set(found["verse"]), set(expected["verse"]))

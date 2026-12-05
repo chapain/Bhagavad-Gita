@@ -5502,16 +5502,16 @@
       ]
     },
     {
-      "range": "2.31–2.34",
+      "range": "2.31–2.33",
       "titles": {
-        "en": "Duty, sin, and the cost of turning away",
-        "ne": "कर्तव्यबाट फर्कँदा पाप र अपयश",
-        "hi": "कर्तव्य से मुड़ने पर पाप और अपयश"
+        "en": "A kṣatriya’s duty and the sin of turning away",
+        "ne": "क्षत्रियको कर्तव्य र धर्म छाड्दाको पाप",
+        "hi": "क्षत्रिय का कर्तव्य और धर्म छोड़ने का पाप"
       },
       "descs": {
-        "en": "For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one's dharma and glory, inviting sin and disgrace.",
-        "ne": "क्षत्रियका लागि धर्मयुद्ध कर्तव्य र स्वर्गको खुला ढोका हो। त्यसबाट पछि हट्दा स्वधर्म र कीर्ति त्यागेर पापको भागी र अपयशको पात्र बन्नुपर्छ।",
-        "hi": "क्षत्रिय के लिए धर्मयुद्ध कर्तव्य और स्वर्ग का खुला द्वार है। उससे हटने पर स्वधर्म और कीर्ति छोड़कर पाप और अपयश मोल लेना पड़ता है।"
+        "en": "For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one’s dharma and glory, incurring sin.",
+        "ne": "क्षत्रियका लागि धर्मयुद्ध कर्तव्य र स्वर्गको खुला ढोका हो। त्यसबाट पछि हट्दा स्वधर्म र कीर्ति त्यागेर पापको भागी बन्नुपर्छ।",
+        "hi": "क्षत्रिय के लिए धर्मयुद्ध कर्तव्य और स्वर्ग का खुला द्वार है। उससे हटने पर स्वधर्म और कीर्ति छोड़कर पाप का भागी बनना पड़ता है।"
       },
       "parts": [
         {
@@ -5998,7 +5998,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.34–2.36",
+      "titles": {
+        "en": "The disgrace of retreating from battle",
+        "ne": "युद्धबाट पछि हट्दाको अपकीर्ति",
+        "hi": "युद्ध से पीछे हटने की अपकीर्ति"
+      },
+      "descs": {
+        "en": "People will speak of everlasting shame, worse than death for one held in honour. Great warriors will think he fled from fear, and enemies will mock his strength.",
+        "ne": "सम्मानित व्यक्तिका लागि अपकीर्ति मृत्युभन्दा कठोर हुन्छ। महारथीहरूले डरले भागेको ठान्नेछन्, र शत्रुहरूले पराक्रमको निन्दा गर्नेछन्।",
+        "hi": "सम्मानित व्यक्ति के लिए अपकीर्ति मृत्यु से भी कठोर होती है। महारथी इसे भय से भागना समझेंगे, और शत्रु पराक्रम की निंदा करेंगे।"
+      },
+      "parts": [
         {
           "range": "2.34–2.34",
           "titles": {
@@ -6148,22 +6163,7 @@
               }
             }
           ]
-        }
-      ]
-    },
-    {
-      "range": "2.35–2.38",
-      "titles": {
-        "en": "Disgrace, victory, and equanimity",
-        "ne": "अपयश, विजय र समभाव",
-        "hi": "अपयश, विजय और समभाव"
-      },
-      "descs": {
-        "en": "Other warriors may call Arjuna a coward. Slain, he gains heaven; victorious, he enjoys the earth. The instruction is to hold pleasure and pain, gain and loss, victory and defeat alike.",
-        "ne": "अरू वीरहरूले अर्जुनलाई कायर भनेर अपमान गर्नेछन्। मारिए स्वर्ग, विजयी भए पृथ्वीको सुख पाउँछन्—कृष्ण यही सम्झाउनुहुन्छ। सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान मानेर लडे पाप लाग्दैन।",
-        "hi": "अन्य योद्धा अर्जुन को कायर कहेंगे। मारे जाने पर स्वर्ग मिलता है और विजयी होने पर पृथ्वी का सुख मिलता है। सुख-दुःख, लाभ-हानि और जय-पराजय को समान मानकर लड़ने से पाप नहीं लगता।"
-      },
-      "parts": [
+        },
         {
           "range": "2.35–2.35",
           "titles": {
@@ -6484,7 +6484,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "2.37–2.38",
+      "titles": {
+        "en": "Slain, heaven; victorious, the earth — fight in equanimity",
+        "ne": "मरे स्वर्ग, जिते पृथ्वीको राज; समभावले लड",
+        "hi": "मरे तो स्वर्ग, जीते तो पृथ्वी का राज; समभाव से लड़ो"
+      },
+      "descs": {
+        "en": "Slain, Arjuna wins heaven; victorious, he enjoys the earth. Holding pleasure and pain, gain and loss, victory and defeat alike, he incurs no sin.",
+        "ne": "मारिए स्वर्ग र विजयी भए पृथ्वीको सुख मिल्छ। सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान मानेर लड्दा पाप लाग्दैन।",
+        "hi": "मारे जाने पर स्वर्ग और विजयी होने पर पृथ्वी का सुख मिलता है। सुख-दुःख, लाभ-हानि और जय-पराजय को समान मानकर लड़ने से पाप नहीं लगता।"
+      },
+      "parts": [
         {
           "range": "2.37–2.37",
           "titles": {

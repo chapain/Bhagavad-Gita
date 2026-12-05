@@ -7,7 +7,7 @@ All 18 chapter maps are structurally reviewed. Chapters 1, 2 and 17 retain their
 | Chapter | Previous themes | Reviewed themes | Maximum verses per theme |
 |---|---:|---:|---:|
 | 1 | 10 | 10 | 7 |
-| 2 | 19 | 19 | 5 |
+| 2 | 19 | 20 | 5 |
 | 3 | 12 | 10 | 5 |
 | 4 | 13 | 10 | 5 |
 | 5 | 7 | 6 | 6 |
@@ -25,7 +25,7 @@ All 18 chapter maps are structurally reviewed. Chapters 1, 2 and 17 retain their
 | 17 | 11 | 11 | 5 |
 | 18 | 20 | 18 | 6 |
 
-**Total: 208 → 169 themes; 700 individual pearls.**
+**Total: 208 → 170 themes; 700 individual pearls.**
 
 Five or six verses is a guideline, not a slicing algorithm. A heading marks an argumentative, descriptive or emotional turn—not a fixed number of verses.
 
@@ -53,9 +53,9 @@ The previously reviewed pilot map and teaching copy are retained.
 9. **1.38–1.44 · The ruin that follows a family’s destruction** — He links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.
 10. **1.45–1.47 · A great sin, an unarmed death, and grief** — He calls the choice a great sin and would rather be killed unarmed; his final words give way to grief.
 
-## Chapter 2 — 19 turns
+## Chapter 2 — 20 turns
 
-The previously reviewed pilot map and teaching copy are retained.
+Split on 2026-12-04 (owner decision): 2.31–2.34 and 2.35–2.38 re-cut into 2.31–2.33 (kṣatriya’s duty and sin), 2.34–2.36 (the three-verse disgrace arc), and 2.37–2.38 (heaven or earth — fight in equanimity). All other themes from the reviewed pilot map are retained.
 
 1. **2.1–2.3 · Kṛṣṇa rebukes Arjuna’s dejection** — Seeing Arjuna overwhelmed by grief, Kṛṣṇa rebukes his despair and urges him to cast off weakness and rise.
 2. **2.4–2.6 · Arjuna cannot bring himself to fight** — Arjuna cannot bring himself to raise his bow against revered teachers; he would rather beg and cannot see whether victory or defeat is better.
@@ -65,17 +65,18 @@ The previously reviewed pilot map and teaching copy are retained.
 6. **2.19–2.21 · The Self neither kills nor is killed** — The Self is unborn, eternal and inexhaustible. Knowing this, one cannot regard it as the killer or the slain.
 7. **2.22–2.25 · Bodies change; the Self remains untouched** — As a person changes worn clothes for new ones, the embodied Self leaves old bodies and takes new ones. No weapon, fire, water or wind can alter it; it is unmanifest and unchanging.
 8. **2.26–2.30 · Birth and death are certain; grieve for none** — Even if you think the Self is born and dies, birth and death are certain. Beings appear between unmanifest beginnings and ends; the embodied Self remains inviolable, so grieve for none.
-9. **2.31–2.34 · Duty, sin, and the cost of turning away** — For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one's dharma and glory, inviting sin and disgrace.
-10. **2.35–2.38 · Disgrace, victory, and equanimity** — Other warriors may call Arjuna a coward. Slain, he gains heaven; victorious, he enjoys the earth. The instruction is to hold pleasure and pain, gain and loss, victory and defeat alike.
-11. **2.39–2.41 · Yoga’s wisdom is one-pointed** — The teaching turns from Sāṅkhya to yoga: no sincere effort is lost, and the resolute intellect holds to one aim rather than branching without end.
-12. **2.42–2.46 · Beyond the Veda’s promised rewards** — Those drawn to ritual rewards mistake them for the whole of the Veda. Rise beyond the three guṇas; to one who knows, the Vedas are like a well when water is everywhere.
-13. **2.47–2.50 · Act without clinging to the fruits** — Act without making results your motive, and do not cling to inaction. Evenness in success and failure is yoga; yoga is skill in action.
-14. **2.51–2.53 · A steady intellect attains yoga** — The wise let go of action's fruits and the bonds of birth. When the intellect crosses delusion and rests unmoved in samādhi, yoga is attained.
-15. **2.54–2.58 · Arjuna asks: how does the steady sage live?** — Arjuna asks how the steady sage speaks, sits and moves. Kṛṣṇa begins the answer: content in the Self, untroubled by sorrow or joy, with the senses drawn in like a tortoise's limbs.
-16. **2.59–2.61 · The taste remains; the senses must be reined in** — Objects may fall away while their taste remains; only seeing the Supreme removes that lingering relish. Until then, even the striving sage must restrain the turbulent senses.
-17. **2.62–2.63 · How desire leads to ruin** — Dwelling on sense objects breeds attachment, desire and anger; anger clouds memory and judgment, and the person is lost.
-18. **2.64–2.68 · Self-control brings serenity** — Moving among sense objects without attraction or aversion, the self-controlled attain serenity. Without peace there is no happiness, and the senses must be mastered.
-19. **2.69–2.72 · The sage reaches the Brāhmī state** — What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter the sage without disturbing him; this is the Brāhmī state.
+9. **2.31–2.33 · A kṣatriya’s duty and the sin of turning away** — For a kṣatriya, a righteous war is a duty and an open door to heaven. To refuse it is to abandon one’s dharma and glory, incurring sin.
+10. **2.34–2.36 · The disgrace of retreating from battle** — People will speak of everlasting shame, worse than death for one held in honour. Great warriors will think he fled from fear, and enemies will mock his strength.
+11. **2.37–2.38 · Slain, heaven; victorious, the earth — fight in equanimity** — Slain, Arjuna wins heaven; victorious, he enjoys the earth. Holding pleasure and pain, gain and loss, victory and defeat alike, he incurs no sin.
+12. **2.39–2.41 · Yoga’s wisdom is one-pointed** — The teaching turns from Sāṅkhya to yoga: no sincere effort is lost, and the resolute intellect holds to one aim rather than branching without end.
+13. **2.42–2.46 · Beyond the Veda’s promised rewards** — Those drawn to ritual rewards mistake them for the whole of the Veda. Rise beyond the three guṇas; to one who knows, the Vedas are like a well when water is everywhere.
+14. **2.47–2.50 · Act without clinging to the fruits** — Act without making results your motive, and do not cling to inaction. Evenness in success and failure is yoga; yoga is skill in action.
+15. **2.51–2.53 · A steady intellect attains yoga** — The wise let go of action's fruits and the bonds of birth. When the intellect crosses delusion and rests unmoved in samādhi, yoga is attained.
+16. **2.54–2.58 · Arjuna asks: how does the steady sage live?** — Arjuna asks how the steady sage speaks, sits and moves. Kṛṣṇa begins the answer: content in the Self, untroubled by sorrow or joy, with the senses drawn in like a tortoise's limbs.
+17. **2.59–2.61 · The taste remains; the senses must be reined in** — Objects may fall away while their taste remains; only seeing the Supreme removes that lingering relish. Until then, even the striving sage must restrain the turbulent senses.
+18. **2.62–2.63 · How desire leads to ruin** — Dwelling on sense objects breeds attachment, desire and anger; anger clouds memory and judgment, and the person is lost.
+19. **2.64–2.68 · Self-control brings serenity** — Moving among sense objects without attraction or aversion, the self-controlled attain serenity. Without peace there is no happiness, and the senses must be mastered.
+20. **2.69–2.72 · The sage reaches the Brāhmī state** — What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter the sage without disturbing him; this is the Brāhmī state.
 
 ## Chapter 3 — 10 turns
 
