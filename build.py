@@ -33,7 +33,7 @@ It runs, in order:
     3b2. tests/test_recitation.js  canonical recall in all languages (needs node)
     3b3. tests/test_recite_review.js  self-assessed scheduling and backup (needs node)
     3c. tests/test_search.js   search normalization / result-count regressions (needs node)
-    3d. tests/test_theme_stage_navigation.js  the chapter's 170 themes render one at a time and loop (needs node)
+    3d. tests/test_theme_stage_navigation.js  the chapter's 173 themes render one at a time and loop (needs node)
     4. browser_checks.py      425 live-browser checks over http (416 over file://): behaviour
                               plus per-context error capture and desktop/light-dark axe sweeps (needs playwright)
     5. source/check_artifact_drift.py  that the COMMIT reproduces itself: every
@@ -148,7 +148,7 @@ def main():
         ok &= run([node, "tests/test_search.js"], ROOT,
                   "search normalization regressions", tail=3)
         ok &= run([node, "tests/test_theme_stage_navigation.js"], ROOT,
-                  "theme stage navigation (170 themes)", tail=3)
+                  "theme stage navigation (173 themes)", tail=3)
         ok &= run([node, "tests/test_offline_navigation.js"], ROOT,
                   "offline navigation routing", tail=3)
         ok &= run([node, "tests/test_data_backup.js"], ROOT,

@@ -1075,27 +1075,27 @@ def run(pw, url, offline_capable=False):
     ok(fonts["ok"] and "Noto Serif Devanagari" in fonts["list"],
        f"the bundled Devanagari font loads ({fonts['list']})")
 
-    # The theme stage: chapter 2's 20 themes one at a time, reached by Next,
+    # The theme stage: chapter 2's 23 themes one at a time, reached by Next,
     # the circle closing after the last. The first verse row opens its verse.
     pg.evaluate("showChapter(1, 0)")
     pg.wait_for_timeout(600)
     n_themes = pg.locator(".stage-rail .stage-tick").count()
-    ok(n_themes == 20, f"chapter 2 maps its 20 themes on the rail ({n_themes})")
+    ok(n_themes == 23, f"chapter 2 maps its 23 themes on the rail ({n_themes})")
     visited = pg.evaluate("""async () => {
         const seen = [];
-        for (let i = 0; i < 20; i++) {
+        for (let i = 0; i < 23; i++) {
             seen.push(document.querySelector('.stage-title').textContent);
             App.views.themeStep(1);
             await new Promise(r => setTimeout(r, 60));
         }
         return seen;
     }""")
-    ok(len(set(visited)) == 20 and pg.evaluate("state.theme") == 0,
-       f"twenty Next steps visit all 20 themes and land back on the first ({pg.evaluate('state.theme')})")
+    ok(len(set(visited)) == 23 and pg.evaluate("state.theme") == 0,
+       f"twenty-three Next steps visit all 23 themes and land back on the first ({pg.evaluate('state.theme')})")
     ok(pg.locator('#stagePrev').is_disabled(), "first theme disables Previous")
     pg.keyboard.press('ArrowLeft')
     ok(pg.evaluate('state.theme') == 0, "Left arrow cannot wrap backward from the first theme")
-    pg.evaluate('App.views.theme(1,19)')
+    pg.evaluate('App.views.theme(1,22)')
     ok(pg.locator('#stageNext').inner_text() == 'First theme →' and pg.locator('#stagePrev').is_enabled(),
        "last theme names the forward wrap and permits Previous")
     pg.locator('#stageNext').click(); pg.wait_for_timeout(300)

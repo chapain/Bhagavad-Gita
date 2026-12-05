@@ -234,7 +234,7 @@ for (const c of DATA) {
 ok(redundantFields.length === 0, `compact schema has no duplicate labels or derived verse fields (${redundantFields.slice(0,3).join(',') || 'clean'})`);
 
 const allThemes = DATA.flatMap(c => c.themes);
-ok(allThemes.length === 170, `170 themes (got ${allThemes.length})`);
+ok(allThemes.length === 173, `173 themes (got ${allThemes.length})`);
 const mapContract = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 for (const chapter of DATA) {
   ok(chapter.themes.map(t=>t.range).join('|') === mapContract.approved_maps[chapter.num].join('|'),
@@ -242,13 +242,14 @@ for (const chapter of DATA) {
 }
 const ch2Themes = DATA[1].themes;
 const CH2_THEME_RANGES = [
-  '2.01–2.03', '2.04–2.06', '2.07–2.10', '2.11–2.15', '2.16–2.18',
-  '2.19–2.21', '2.22–2.25', '2.26–2.30', '2.31–2.33', '2.34–2.36',
-  '2.37–2.38', '2.39–2.41', '2.42–2.46', '2.47–2.50', '2.51–2.53',
-  '2.54–2.58', '2.59–2.61', '2.62–2.63', '2.64–2.68', '2.69–2.72'
+  '2.01–2.03', '2.04–2.06', '2.07–2.10', '2.11–2.13', '2.14–2.15',
+  '2.16–2.18', '2.19–2.21', '2.22–2.25', '2.26–2.28', '2.29–2.30',
+  '2.31–2.33', '2.34–2.36', '2.37–2.38', '2.39–2.41', '2.42–2.46',
+  '2.47–2.50', '2.51–2.53', '2.54–2.58', '2.59–2.61', '2.62–2.63',
+  '2.64–2.65', '2.66–2.68', '2.69–2.72'
 ];
-ok(ch2Themes.length === 20 && ch2Themes.map(t => t.range).join('|') === CH2_THEME_RANGES.join('|'),
-   'chapter 2 follows the approved 20-theme verse map');
+ok(ch2Themes.length === 23 && ch2Themes.map(t => t.range).join('|') === CH2_THEME_RANGES.join('|'),
+   'chapter 2 follows the approved 23-theme verse map');
 ok(ch2Themes.every(t => t.parts.reduce((n, p) => n + p.sutras.length, 0) <= 5),
    'chapter 2 themes contain no more than five verses');
 const ch17Themes = DATA[16].themes;
@@ -658,7 +659,7 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
 // liability rather than a help, so the build checks the facts it states.
 {
   const pm = fs.readFileSync(path.join(__dirname, 'PROJECT.md'), 'utf8');
-  ok(/18 chapters · 170 themes · 700 parts · 700 verses/.test(pm),
+  ok(/18 chapters · 173 themes · 700 parts · 700 verses/.test(pm),
      'PROJECT.md states the current totals');
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(pm),
      `PROJECT.md states the current UI key count (${Object.keys(UI.en).length})`);
