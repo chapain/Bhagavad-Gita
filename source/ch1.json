@@ -209,7 +209,7 @@
           "titles": {
             "en": "Seeing the Pāṇḍava formation, Duryodhana nears Droṇa",
             "ne": "पाण्डव व्यूह देखेर दुर्योधन द्रोणाचार्यकहाँ पुग्छन्",
-            "hi": "पांडव व्यूह देख दुर्योधन द्रोणाचार्य के पास जाता है"
+            "hi": "पांडव व्यूह देख दुर्योधन द्रोणाचार्य के पास जाते हैं"
           },
           "descs": {
             "en": "Duryodhana sees the Pāṇḍava army drawn up for battle and goes to his teacher Droṇa.",
@@ -721,9 +721,9 @@
         {
           "range": "1.05–1.05",
           "titles": {
-            "en": "More Pāṇḍava champions",
-            "ne": "थप पाण्डव महारथीहरू",
-            "hi": "अन्य पाण्डव महारथी"
+            "en": "More Pāṇḍava kings and champions named",
+            "ne": "थप पाण्डव राजा र वीरहरूको नाम",
+            "hi": "और पांडव राजाओं व वीरों के नाम"
           },
           "descs": {
             "en": "The list continues with more allied kings and champions.",
@@ -1865,7 +1865,7 @@
           "range": "1.12–1.12",
           "titles": {
             "en": "To cheer Duryodhana, Bhīṣma roars and blows his conch",
-            "ne": "दुर्योधनलाई हर्षित गर्न भीष्मले सिंहनाद र शङ्खनाद गर्छन्",
+            "ne": "दुर्योधनलाई हर्षित गर्न भीष्म सिंहनाद र शङ्खनाद गर्छन्",
             "hi": "दुर्योधन को हर्षित करने भीष्म सिंहनाद और शंखनाद करते हैं"
           },
           "descs": {
@@ -2208,7 +2208,7 @@
           "range": "1.14–1.14",
           "titles": {
             "en": "Kṛṣṇa and Arjuna sound their conches",
-            "ne": "कृष्ण र अर्जुनले दिव्य शङ्ख बजाउँछन्",
+            "ne": "कृष्ण र अर्जुन दिव्य शङ्ख बजाउँछन्",
             "hi": "कृष्ण और अर्जुन अपने दिव्य शंख बजाते हैं"
           },
           "descs": {
@@ -3138,7 +3138,7 @@
           "titles": {
             "en": "Arjuna raises his bow as battle nears",
             "ne": "युद्ध सुरु हुन लाग्दा अर्जुन धनुष उठाउँछन्",
-            "hi": "युद्ध शुरू होने से पहले अर्जुन धनुष उठाता है"
+            "hi": "युद्ध शुरू होने से पहले अर्जुन धनुष उठाते हैं"
           },
           "descs": {
             "en": "As the fighting is about to begin, Arjuna sees the Kauravas in array and raises his bow.",
@@ -4122,8 +4122,8 @@
           "range": "1.26–1.26",
           "titles": {
             "en": "Arjuna sees teachers and relatives",
-            "ne": "अर्जुनले गुरु र आफन्तहरू देख्छन्",
-            "hi": "अर्जुन गुरु और संबंधियों को देखता है"
+            "ne": "अर्जुन गुरु र आफन्तहरू देख्छन्",
+            "hi": "अर्जुन गुरु और संबंधियों को देखते हैं"
           },
           "descs": {
             "en": "Arjuna sees fathers, grandfathers, teachers, uncles, brothers, sons and friends standing in the ranks.",
@@ -7647,7 +7647,7 @@
           "titles": {
             "en": "Grief-stricken, Arjuna lays down his bow and sits",
             "ne": "शोकले व्यथित अर्जुन धनुष-बाण त्यागेर रथमा बस्छन्",
-            "hi": "शोक से व्यथित अर्जुन धनुष-बाण छोड़ रथ में बैठता है"
+            "hi": "शोक से व्यथित अर्जुन धनुष-बाण छोड़ रथ में बैठते हैं"
           },
           "descs": {
             "en": "Having spoken, he sits down in the chariot, drops his bow and arrows, overwhelmed with grief — the stage is set for the teaching.",

@@ -1973,7 +1973,7 @@
           "titles": {
             "en": "Learn the five causes",
             "ne": "पाँच कारण जान",
-            "hi": "पाँच कारण जान"
+            "hi": "पाँच कारण जानो"
           },
           "descs": {
             "en": "A new question: what brings action about? Kṛṣṇa begins to name the five causes behind every deed.",
@@ -4165,9 +4165,9 @@
         {
           "range": "18.27–18.27",
           "titles": {
-            "en": "The rājasic agent",
-            "ne": "राजस कर्ता",
-            "hi": "राजस कर्ता"
+            "en": "Rājasic agent: greedy, swayed by joy and grief",
+            "ne": "राजसिक कर्ता: लोभी, आसक्त र हर्ष-शोकमा चञ्चल",
+            "hi": "राजसिक कर्ता: लोभी, आसक्त और हर्ष-शोक से विचलित"
           },
           "descs": {
             "en": "The rājasic doer is passionate, greedy for results, and swung between joy and sorrow.",
@@ -4294,9 +4294,9 @@
         {
           "range": "18.28–18.28",
           "titles": {
-            "en": "Deceitful, lazy, stubborn",
-            "ne": "छली, अल्छी, हठी",
-            "hi": "छली, आलसी, हठी"
+            "en": "Tāmasic agent: unruly, deceitful, stubborn, lazy",
+            "ne": "तामसिक कर्ता: अस्थिर, कपटी, हठी र अल्छी",
+            "hi": "तामसिक कर्ता: अस्थिर, कपटी, हठी और आलसी"
           },
           "descs": {
             "en": "The tāmasic doer is undisciplined, deceitful, lazy, and always putting things off.",
@@ -4951,9 +4951,9 @@
         {
           "range": "18.32–18.32",
           "titles": {
-            "en": "Wrapped in darkness",
-            "ne": "अन्धकारले ढाकिएको बुद्धि",
-            "hi": "अंधकार से ढकी बुद्धि"
+            "en": "Tāmasic intellect takes wrong for right",
+            "ne": "तामसिक बुद्धिले अधर्मलाई धर्म र सबै उल्टो देख्छ",
+            "hi": "तामसिक बुद्धि अधर्म को धर्म और सब उल्टा देखती है"
           },
           "descs": {
             "en": "The tāmasic intellect, wrapped in darkness, takes wrong for right and sees everything upside down.",
@@ -7441,7 +7441,7 @@
           "titles": {
             "en": "Do not abandon natural duty: all acts have defects",
             "ne": "स्वाभाविक कर्म दोषले नछोड; सबै कर्म दोषले ढाकिएका छन्",
-            "hi": "स्वाभाविक कर्म दोष से न छोड़; सब कर्म दोष से ढके हैं"
+            "hi": "स्वाभाविक कर्म दोष से न छोड़ो; सब कर्म दोष से ढके हैं"
           },
           "descs": {
             "en": "One should not give up the work one’s nature gives just because it has faults; every undertaking has faults, as fire has smoke.",
@@ -9273,7 +9273,7 @@
           "titles": {
             "en": "Your own nature will compel you",
             "ne": "आफ्नै स्वभावले तिमीलाई बाध्य पार्छ",
-            "hi": "तेरा अपना स्वभाव तुझे विवश करेगा"
+            "hi": "तुम्हारा अपना स्वभाव तुम्हें विवश करेगा"
           },
           "descs": {
             "en": "Bound by action born of his own nature, he will helplessly do what he now refuses to do.",
@@ -9731,7 +9731,7 @@
           "titles": {
             "en": "Reflect on it fully, then do as you will",
             "ne": "राम्ररी विचार गरी जे चाहन्छौ गर",
-            "hi": "भली-भाँति विचार कर जो चाहे कर"
+            "hi": "भली-भाँति विचार कर जो चाहो करो"
           },
           "descs": {
             "en": "Kṛṣṇa has now given the secret of secrets, and invites Arjuna to think it over fully and then choose freely.",
@@ -9908,9 +9908,9 @@
         {
           "range": "18.64–18.64",
           "titles": {
-            "en": "The most secret",
-            "ne": "सबैभन्दा गोप्य",
-            "hi": "सबसे गुह्य"
+            "en": "Hear my deepest secret—you are dearly loved",
+            "ne": "मेरो परमगुह्य वचन फेरि सुन—तिमी मलाई अति प्रिय छौ",
+            "hi": "मेरा परमगुह्य वचन फिर सुनो—तुम मुझे अति प्रिय हो"
           },
           "descs": {
             "en": "A closing movement begins: out of love for Arjuna, Kṛṣṇa speaks the most secret word once more, for his good.",
@@ -10081,7 +10081,7 @@
           "titles": {
             "en": "Fix your mind on me, be my devotee",
             "ne": "मन ममा राख, भक्त बन",
-            "hi": "मन मुझमें रख, भक्त बन"
+            "hi": "मन मुझमें रखो, भक्त बनो"
           },
           "descs": {
             "en": "He asks for a mind fixed on him, devotion, worship and bowing, and promises that Arjuna will reach him.",
@@ -10252,7 +10252,7 @@
           "titles": {
             "en": "Take refuge in me alone; I free you from all sins",
             "ne": "सबै धर्म त्यागी मेरो शरण आऊ; म पापबाट मुक्त गर्छु",
-            "hi": "सब धर्म छोड़ मेरी शरण आ; मैं पापों से मुक्त करूँगा"
+            "hi": "सब धर्म छोड़ मेरी शरण आओ; मैं पापों से मुक्त करूँगा"
           },
           "descs": {
             "en": "The climax: give up all dharma and adharma — even the sense of being the doer — take refuge in Kṛṣṇa alone, and be freed from sin.",
@@ -10593,9 +10593,9 @@
         {
           "range": "18.68–18.68",
           "titles": {
-            "en": "The teacher’s reward",
-            "ne": "सिकाउनेको फल",
-            "hi": "सिखाने वाले का फल"
+            "en": "Who teaches this to devotees comes to me",
+            "ne": "मेरा भक्तलाई यो परमगुह्य सिकाउने ममै आउँछ",
+            "hi": "मेरे भक्तों को यह परमगुह्य सिखाने वाला मुझे पाता है"
           },
           "descs": {
             "en": "Whoever shares it with Kṛṣṇa’s devotees, out of supreme devotion, will surely come to him.",
@@ -10757,9 +10757,9 @@
         {
           "range": "18.69–18.69",
           "titles": {
-            "en": "No one dearer",
-            "ne": "उसभन्दा प्यारो कोही छैन",
-            "hi": "कोई प्रियतर नहीं"
+            "en": "No one on earth is dearer to me than that teacher",
+            "ne": "पृथ्वीमा त्योभन्दा प्रिय र हितकारी मेरो अरू कोही छैन",
+            "hi": "पृथ्वी पर उससे प्रिय और हितकारी मेरा और कोई नहीं"
           },
           "descs": {
             "en": "No one serves Kṛṣṇa better than such a teacher, and none will be dearer to him.",
