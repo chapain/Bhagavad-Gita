@@ -234,7 +234,7 @@ for (const c of DATA) {
 ok(redundantFields.length === 0, `compact schema has no duplicate labels or derived verse fields (${redundantFields.slice(0,3).join(',') || 'clean'})`);
 
 const allThemes = DATA.flatMap(c => c.themes);
-ok(allThemes.length === 173, `173 themes (got ${allThemes.length})`);
+ok(allThemes.length === 181, `181 themes (got ${allThemes.length})`);
 const mapContract = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 for (const chapter of DATA) {
   ok(chapter.themes.map(t=>t.range).join('|') === mapContract.approved_maps[chapter.num].join('|'),
@@ -333,7 +333,7 @@ ok(ch18SattvicRenouncer.titles.en === 'Unpleasant acts not hated, pleasant ones 
    && reviewedPage(18).includes(ch18SattvicRenouncer.titles.en),
    '18.10 preserves the unpleasant/pleasant action contrast ×3');
 const ch3Enemy = reviewedTheme(3,'3.36');
-ok(ch3Enemy.titles.en === 'Desire and anger conceal wisdom'
+ok(ch3Enemy.titles.en === 'What drives sin? Desire and anger veil wisdom'
    && ch3Enemy.descs.ne.includes('सर्वभक्षी शत्रु') && ch3Enemy.descs.hi.includes('सर्वभक्षी शत्रु')
    && reviewedPage(3).includes(ch3Enemy.titles.en),
    'chapter 3 retains the all-devouring enemy and its correct thematic location ×3');
@@ -659,7 +659,7 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
 // liability rather than a help, so the build checks the facts it states.
 {
   const pm = fs.readFileSync(path.join(__dirname, 'PROJECT.md'), 'utf8');
-  ok(/18 chapters · 173 themes · 700 parts · 700 verses/.test(pm),
+  ok(/18 chapters · 181 themes · 700 parts · 700 verses/.test(pm),
      'PROJECT.md states the current totals');
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(pm),
      `PROJECT.md states the current UI key count (${Object.keys(UI.en).length})`);

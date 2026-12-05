@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-01, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-05, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -882,13 +882,13 @@ once, with the verse range, rather than repeated in the prose below.
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t2 | Duryodhana names the warriors of both armies | 1.04–1.09 | ☐ | ☐ | ☐ |
 |  | 1.t3 | Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
-|  | 3.t6 | Kṛṣṇa acts although he needs nothing, lest the world fall apart. The wise likewise support others through example without disturbing their understanding. | 3.22–3.26 | ☐ | ☐ | ☐ |
-|  | 3.t7 | Ego claims to be the doer; the knower sees the guṇas at work. Do not unsettle partial knowers; surrender action to Kṛṣṇa and fight without fever. | 3.27–3.30 | ☐ | ☐ | ☐ |
-|  | 4.t3 | People approach Kṛṣṇa through differing aims and worship. He establishes the fourfold order, yet remains the imperishable non-doer, untainted by action. | 4.11–4.14 | ☐ | ☐ | ☐ |
-|  | 5.t6 | The inwardly joyful sage, free of desire and anger, reaches Brahman-nirvāṇa. Sense and breath discipline, and knowing Kṛṣṇa as everyone’s friend, bring peace. | 5.24–5.29 | ☐ | ☐ | ☐ |
-|  | 6.t3 | Prepare a quiet seat, hold the body upright and still the mind. With fearlessness, restraint and attention on Kṛṣṇa, meditation leads to peace. | 6.10–6.15 | ☐ | ☐ | ☐ |
-|  | 6.t7 | The yogi sees the Self in all beings and all beings in the Self, and sees Kṛṣṇa everywhere. Seeing others’ pleasure and pain as one’s own is the highest yoga. | 6.29–6.32 | ☐ | ☐ | ☐ |
-|  | 6.t11 | Effort over many births brings perfection. Be a yogi; among yogis Kṛṣṇa esteems highest the one who worships him with faith and an inwardly devoted heart. | 6.45–6.47 | ☐ | ☐ | ☐ |
+|  | 3.t7 | Kṛṣṇa has nothing unattained in the three worlds, yet keeps acting lest the worlds fall into chaos. Likewise, the wise act unattached for the world’s good without unsettling attached minds. | 3.22–3.26 | ☐ | ☐ | ☐ |
+|  | 3.t8 | Deluded ego claims “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every act to Kṛṣṇa and fight without fever. | 3.27–3.30 | ☐ | ☐ | ☐ |
+|  | 4.t4 | In whatever way people seek refuge, Kṛṣṇa responds in kind; all walk his path. Those seeking quick success in worldly work worship the gods, where fruit comes swiftly. | 4.11–4.12 | ☐ | ☐ | ☐ |
+|  | 5.t8 | Shutting out external objects, fixing the gaze, balancing the breaths, and freeing the mind of craving, fear, and anger, the sage knows Kṛṣṇa as Lord of sacrifices and friend of all beings—and attains peace. | 5.27–5.29 | ☐ | ☐ | ☐ |
+|  | 6.t4 | Prepare a clean, steady seat in solitude, hold body, neck, and head upright, and calm the senses. Serene, fearless, vowed to restraint, and focused on Kṛṣṇa, the yogi reaches supreme peace. | 6.10–6.15 | ☐ | ☐ | ☐ |
+|  | 6.t8 | The yogi sees the Self in all beings and all beings in the Self, and beholds Kṛṣṇa everywhere. Living in unity and feeling every being’s joy and sorrow as one’s own is the highest yoga. | 6.29–6.32 | ☐ | ☐ | ☐ |
+|  | 6.t13 | Striving across many births purifies and perfects the yogi, who surpasses ascetics, scholars, and ritualists. Therefore be a yogi—and highest of all is the one who worships Kṛṣṇa with faith and an absorbed heart. | 6.45–6.47 | ☐ | ☐ | ☐ |
 |  | 7.t2 | The lower nature has eight aspects; the higher sustains life. Both give rise to beings, and everything rests on Kṛṣṇa like pearls on one thread. | 7.04–7.07 | ☐ | ☐ | ☐ |
 |  | 7.t3 | Taste, light, fragrance, life, wisdom and strength reveal Kṛṣṇa’s presence. Even desire, when not opposed to dharma, belongs to this account. | 7.08–7.11 | ☐ | ☐ | ☐ |
 |  | 7.t4 | The guṇas arise from Kṛṣṇa; their states delude the world, which does not recognise him beyond them. His māyā is hard to cross; those who take refuge in him cross it. | 7.12–7.15 | ☐ | ☐ | ☐ |
@@ -929,7 +929,7 @@ once, with the verse range, rather than repeated in the prose below.
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
-|  | 4.t10 | The doubter perishes: neither this world, nor the next, nor happiness. Actions do not bind one who renounces them through yoga; the sword of knowledge cuts doubt: Kṛṣṇa calls Arjuna to rise. | 4.40–4.42 | ☐ | ☐ | ☐ |
+|  | 4.t12 | The faithless doubter loses this world, the next, and all happiness. Actions cannot bind one whose doubt is cut by wisdom; Kṛṣṇa urges Arjuna to slash heart-born doubt with the sword of knowledge and stand up. | 4.40–4.42 | ☐ | ☐ | ☐ |
 
 ### name-not-in-verse — theme summary across 5 verses: check the scene (1)
 

@@ -16,14 +16,14 @@
     {
       "range": "6.01–6.04",
       "titles": {
-        "en": "Renunciation prepares the ascent in yoga",
-        "ne": "संन्यासबाट योगको आरोहणतिर",
-        "hi": "संन्यास से योग के आरोहण की ओर"
+        "en": "Selfless action starts the ascent in yoga",
+        "ne": "निष्काम कर्मले योगको आरोहण सुरु गर्छ",
+        "hi": "निष्काम कर्म योग का आरोहण आरंभ करता है"
       },
       "descs": {
-        "en": "Renunciation means relinquishing attachment to results and resolve, not merely rites. Action prepares the ascent; stillness belongs to the one established in yoga.",
-        "ne": "संन्यास कर्मकाण्ड मात्र छोड्नु होइन, कर्मफलको आसक्ति र सङ्कल्प छोड्नु हो। कर्मले योगको आरोहण तयार गर्छ; योगारूढलाई शम साधन बन्छ।",
-        "hi": "संन्यास केवल कर्मकांड छोड़ना नहीं, फलासक्ति और संकल्प छोड़ना है। कर्म योग के आरोहण की तैयारी है; योगारूढ़ के लिए शम साधन है।"
+        "en": "Acting without clinging to fruit makes one both renouncer and yogi—true renunciation drops selfish resolve, not mere ritual fire. Action lifts the beginner; serenity sustains one who has climbed.",
+        "ne": "फलको आशविना कर्तव्य गर्ने व्यक्ति नै संन्यासी र योगी हो—सच्चा संन्यास कर्मकाण्ड होइन, सङ्कल्पको त्याग हो। आरम्भमा कर्म साधन बन्छ; योगारूढ भएपछि शान्ति।",
+        "hi": "फल की आशा के बिना कर्तव्य करने वाला ही संन्यासी और योगी है—सच्चा संन्यास केवल कर्मकांड नहीं, संकल्प का त्याग है। आरोहण के लिए कर्म साधन है; योगारूढ़ के लिए शांति।"
       },
       "parts": [
         {
@@ -706,16 +706,16 @@
       ]
     },
     {
-      "range": "6.05–6.09",
+      "range": "6.05–6.06",
       "titles": {
-        "en": "Self-mastery brings an equal vision",
-        "ne": "आत्मसंयमले समदृष्टि ल्याउँछ",
-        "hi": "आत्मसंयम समदृष्टि लाता है"
+        "en": "Raise yourself: the self is friend or enemy",
+        "ne": "आफैँलाई उठाऊ: आत्मा नै मित्र वा शत्रु हो",
+        "hi": "स्वयं को उठाओ: आत्मा ही मित्र या शत्रु है"
       },
       "descs": {
-        "en": "Raise rather than degrade yourself: the self can be friend or enemy. Mastery brings steadiness in opposites and equal regard for things and people.",
-        "ne": "आफूलाई उठाऊ, नखसाल; आत्मा मित्र वा शत्रु बन्न सक्छ। आत्मसंयमले द्वन्द्वमा स्थिरता र वस्तु तथा मानिसप्रति समदृष्टि ल्याउँछ।",
-        "hi": "स्वयं को उठाओ, गिराओ मत; आत्मा मित्र या शत्रु बन सकता है। आत्मसंयम द्वंद्वों में स्थिरता और वस्तुओं व लोगों के प्रति समदृष्टि देता है।"
+        "en": "Lift yourself by the Self and never degrade yourself. For one who has mastered the self, it is a true friend; for one left unconquered, it acts like a hostile enemy.",
+        "ne": "आफ्नै आत्माले आफूलाई उठाऊ, कहिल्यै नखसाल। जसले आफूलाई जित्यो उसका लागि आत्मा मित्र हो; नजित्नेका लागि यही शत्रुझैँ व्यवहार गर्छ।",
+        "hi": "स्वयं के द्वारा अपना उद्धार करो, अपने को गिराओ मत। जिसने स्वयं को जीत लिया उसके लिए आत्मा मित्र है; अजित के लिए यही शत्रु जैसा व्यवहार करता है।"
       },
       "parts": [
         {
@@ -1066,7 +1066,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "6.07–6.09",
+      "titles": {
+        "en": "The self-mastered see stone, gold, and foes alike",
+        "ne": "आत्मजयीले माटो, सुन र शत्रु-मित्र समान देख्छ",
+        "hi": "आत्मजयी मिट्टी, सोना और शत्रु-मित्र को समान देखता है"
+      },
+      "descs": {
+        "en": "At peace in heat and cold, honour and disgrace, the self-conquered yogi regards a clod, a stone, and gold as the same—and looks with equal mind on friend, foe, neutral, saint, and sinner.",
+        "ne": "शीत-उष्ण र मान-अपमानमा शान्त आत्मजयी योगीले माटो, ढुङ्गा र सुनलाई एउटै ठान्छ—र मित्र, शत्रु, उदासीन, साधु तथा पापी सबैमा समबुद्धि राख्छ।",
+        "hi": "शीत-उष्ण और मान-अपमान में शांत आत्मजयी योगी मिट्टी, पत्थर और सोने को एक समान मानता है—तथा मित्र, शत्रु, उदासीन, साधु और पापी सबमें समबुद्धि रखता है।"
+      },
+      "parts": [
         {
           "range": "6.07–6.07",
           "titles": {
@@ -1520,9 +1535,9 @@
         "hi": "ध्यान में एकांत, आसन और एकाग्रता"
       },
       "descs": {
-        "en": "Prepare a quiet seat, hold the body upright and still the mind. With fearlessness, restraint and attention on Kṛṣṇa, meditation leads to peace.",
-        "ne": "एकान्तमा स्थिर आसन राख, शरीर सीधा गर र मन सम्हाल। निर्भयता, संयम र कृष्णमा ध्यान राख्दा साधना शान्तितिर पुग्छ।",
-        "hi": "एकांत में स्थिर आसन रखो, शरीर सीधा करो और मन सँभालो। निर्भयता, संयम और कृष्ण में ध्यान से साधना शांति तक पहुँचती है।"
+        "en": "Prepare a clean, steady seat in solitude, hold body, neck, and head upright, and calm the senses. Serene, fearless, vowed to restraint, and focused on Kṛṣṇa, the yogi reaches supreme peace.",
+        "ne": "एकान्तमा शुद्ध र स्थिर आसन राख, शरीर, घाँटी र टाउको सीधा गर अनि मन सम्हाल। शान्त, निर्भय, संयमी र कृष्णमा एकाग्र योगीले परम शान्ति पाउँछ।",
+        "hi": "एकांत में शुद्ध और स्थिर आसन रखो, शरीर, गर्दन और सिर सीधे करो तथा मन सँभालो। शांत, निर्भय, संयमी और कृष्ण में एकाग्र योगी परम शांति पाता है।"
       },
       "parts": [
         {
@@ -2430,14 +2445,14 @@
     {
       "range": "6.16–6.19",
       "titles": {
-        "en": "Moderation steadies the windless lamp",
-        "ne": "संयमित जीवनमा स्थिर दीपक",
-        "hi": "संयमित जीवन में स्थिर दीपक"
+        "en": "Balance in life steadies the windless lamp",
+        "ne": "सन्तुलित जीवनमा हावाविनाको स्थिर दीपक",
+        "hi": "संतुलित जीवन में वायुरहित स्थिर दीपक"
       },
       "descs": {
-        "en": "Neither excess nor deprivation supports yoga. Balanced food, effort and sleep let the mind rest in the Self, steady as a lamp without wind.",
-        "ne": "अति वा अभावले योग सिद्ध हुँदैन। आहार, प्रयत्न र निद्राको सन्तुलनमा मन आत्मामा विश्राम गर्छ, हावाविनाको दीपकझैँ स्थिर हुन्छ।",
-        "hi": "अति या अभाव से योग सिद्ध नहीं होता। आहार, प्रयत्न और निद्रा के संतुलन में मन आत्मा में ठहरता है, वायुरहित दीपक की तरह स्थिर।"
+        "en": "Yoga is not for extremes of eating or fasting, sleeping or waking. Moderation in food, recreation, work, and rest ends sorrow—the trained mind rests in the Self like a lamp sheltered from wind.",
+        "ne": "अति वा अभावको आहार र निद्रामा योग हुँदैन। भोजन, विहार, कर्म र विश्रामको सन्तुलनले दुःख हर्छ—संयमित मन हावाविनाको दीपकझैँ आत्मामा स्थिर हुन्छ।",
+        "hi": "अति या अभाव के आहार और निद्रा से योग नहीं होता। भोजन, विहार, कर्म और विश्राम का संतुलन दुःख हरता है—संयमित मन वायुरहित दीपक की तरह आत्मा में स्थिर हो जाता है।"
       },
       "parts": [
         {
@@ -3115,14 +3130,14 @@
     {
       "range": "6.20–6.23",
       "titles": {
-        "en": "Stillness reveals joy beyond sorrow",
-        "ne": "स्थिरतामा दुःखभन्दा परको सुख",
-        "hi": "स्थिरता में दुःख से परे सुख"
+        "en": "In stillness lies joy unshaken by sorrow",
+        "ne": "स्थिर मनमा दुःखले नहल्लाउने आनन्द",
+        "hi": "स्थिर मन में दुःख से अचल आनंद"
       },
       "descs": {
-        "en": "The stilled mind beholds the Self and finds joy beyond the senses. No gain is greater; even deep sorrow cannot shake it. Practise without discouragement.",
-        "ne": "स्थिर मनले आत्मालाई देखेर इन्द्रियभन्दा परको सुख पाउँछ। यसभन्दा ठूलो लाभ छैन; ठूलो दुःखले पनि विचलित गर्दैन। निराश नभई अभ्यास गर।",
-        "hi": "स्थिर मन आत्मा को देखकर इंद्रियों से परे सुख पाता है। इससे बड़ा लाभ नहीं; बड़ा दुःख भी विचलित नहीं करता। निराश हुए बिना अभ्यास करो।"
+        "en": "Restrained by yoga, the quiet mind beholds the Self and tastes boundless joy beyond the senses. No gain feels greater; even heavy grief cannot shake it. Practise this severance from sorrow with resolve.",
+        "ne": "योगले स्थिर भएको मनले आत्मालाई देख्छ र इन्द्रियभन्दा परको असीम सुख पाउँछ। यसभन्दा ठूलो लाभ हुँदैन; ठूलो दुःखले पनि हल्लाउँदैन। निराश नभई यो दुःख-वियोगको अभ्यास गर।",
+        "hi": "योग से स्थिर मन आत्मा को देखता है और इंद्रियों से परे असीम सुख पाता है। इससे बड़ा कोई लाभ नहीं; भारी दुःख भी इसे नहीं हिलाता। निराश हुए बिना इस दुःख-वियोग का अभ्यास करो।"
       },
       "parts": [
         {
@@ -3793,14 +3808,14 @@
     {
       "range": "6.24–6.28",
       "titles": {
-        "en": "Bring the wandering mind back to peace",
-        "ne": "भड्किएको मनलाई शान्तिमा फर्काऊ",
-        "hi": "भटकते मन को शांति में लौटाओ"
+        "en": "Gently bring the wandering mind back to peace",
+        "ne": "भड्किएको मनलाई बिस्तारै शान्तिमा फर्काऊ",
+        "hi": "भटकते मन को धीरे-धीरे शांति में लौटाओ"
       },
       "descs": {
-        "en": "Let go of all desires born of resolve and return the mind gently, again and again, to the Self. Persistent practice quiets passion and brings the joy of Brahman.",
-        "ne": "सङ्कल्पबाट जन्मेका सबै कामना छोड र भड्किएको मनलाई बिस्तारै, बारम्बार आत्मामा फर्काऊ। निरन्तर अभ्यासले रजस् शान्त भएर ब्रह्मको आनन्द मिल्छ।",
-        "hi": "संकल्प से जन्मी सभी कामनाएँ छोड़ो और भटकते मन को धीरे-धीरे, बार-बार आत्मा में लौटाओ। निरंतर अभ्यास से रजस् शांत होता है और ब्रह्मानंद मिलता है।"
+        "en": "Drop all desires born of resolve and guide the mind slowly to rest. Whenever the restless mind wanders, gently bring it back to the Self; steady practice stills passion and opens endless joy in Brahman.",
+        "ne": "सङ्कल्पबाट जन्मेका कामना छोडेर मनलाई बिस्तारै शान्त पार। चञ्चल मन जहाँ-जहाँ भड्किन्छ, त्यहाँबाट आत्मतिर फर्काऊ; निरन्तर अभ्यासले रजस् शान्त भई ब्रह्मानन्द मिल्छ।",
+        "hi": "संकल्प से जन्मी सब कामनाएँ छोड़कर मन को धीरे-धीरे शांत करो। चंचल मन जहाँ-जहाँ भटके, वहीं से आत्मा में लौटाओ; निरंतर अभ्यास से रजस् शांत होकर अनंत ब्रह्मानंद मिलता है।"
       },
       "parts": [
         {
@@ -4563,9 +4578,9 @@
         "hi": "सबमें एक आत्मा देखो, सुख-दुःख अपना जानो"
       },
       "descs": {
-        "en": "The yogi sees the Self in all beings and all beings in the Self, and sees Kṛṣṇa everywhere. Seeing others’ pleasure and pain as one’s own is the highest yoga.",
-        "ne": "योगी सबै प्राणीमा आत्मा र आत्मामा सबै प्राणी देख्छ, अनि सर्वत्र कृष्णलाई देख्छ। अरूको सुख-दुःख आफ्नै समान देख्नु सर्वोच्च योग हो।",
-        "hi": "योगी सब प्राणियों में आत्मा और आत्मा में सब प्राणियों को देखता है, और सर्वत्र कृष्ण को देखता है। दूसरों के सुख-दुःख को अपने समान देखना सर्वोच्च योग है।"
+        "en": "The yogi sees the Self in all beings and all beings in the Self, and beholds Kṛṣṇa everywhere. Living in unity and feeling every being’s joy and sorrow as one’s own is the highest yoga.",
+        "ne": "योगीले सबै प्राणीमा आत्मा र आत्मामा सबै प्राणी देख्छ, अनि सर्वत्र कृष्णलाई देख्छ। एकतामा बसेर अरूको सुख-दुःख आफ्नै समान देख्नु सर्वोच्च योग हो।",
+        "hi": "योगी सब प्राणियों में आत्मा और आत्मा में सब प्राणियों को देखता है, और सर्वत्र कृष्ण को देखता है। एकता में स्थित होकर सबके सुख-दुःख को अपने समान देखना सर्वोच्च योग है।"
       },
       "parts": [
         {
@@ -5213,16 +5228,16 @@
       ]
     },
     {
-      "range": "6.33–6.36",
+      "range": "6.33–6.34",
       "titles": {
-        "en": "The restless mind yields to practice",
-        "ne": "चञ्चल मन अभ्यासले सम्हालिन्छ",
-        "hi": "चंचल मन अभ्यास से सँभलता है"
+        "en": "Arjuna objects: the mind is restless as wind",
+        "ne": "अर्जुनको शङ्का: मन हावाझैँ चञ्चल छ",
+        "hi": "अर्जुन की शंका: मन वायु जैसा चंचल है"
       },
       "descs": {
-        "en": "Arjuna says the mind is as hard to hold as the wind. Kṛṣṇa acknowledges its restlessness, but answers with practice, dispassion and proper effort.",
-        "ne": "मन हावाजस्तै सम्हाल्न कठिन छ भन्ने अर्जुनको शङ्का कृष्णले स्वीकार गर्नुहुन्छ। तर अभ्यास, वैराग्य र उचित प्रयत्नले यसलाई सम्हाल्न सकिन्छ।",
-        "hi": "अर्जुन कहता है कि मन वायु जैसा कठिन है। कृष्ण उसकी चंचलता स्वीकारते हैं, पर अभ्यास, वैराग्य और उचित प्रयत्न से उसे सँभालना संभव है।"
+        "en": "Arjuna sees no steady ground for this yoga of equanimity: the mind is restless, turbulent, forceful, and stubborn—as hard to hold in check as the wind itself.",
+        "ne": "मनको चञ्चलताले यो समता-योग टिक्दैन जस्तो अर्जुनलाई लाग्छ: मन चञ्चल, प्रमथनकारी, बलवान् र हठी छ—हावालाई जस्तै सम्हाल्न कठिन।",
+        "hi": "मन की चंचलता से इस समता-योग की स्थिरता अर्जुन को कठिन लगती है: मन चंचल, विक्षोभकारी, बलवान और हठी है—वायु की तरह वश में करना कठिन।"
       },
       "parts": [
         {
@@ -5573,7 +5588,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "6.35–6.36",
+      "titles": {
+        "en": "Tame the mind by practice and detachment",
+        "ne": "अभ्यास र वैराग्यले मन वशमा आउँछ",
+        "hi": "अभ्यास और वैराग्य से मन वश में आता है"
+      },
+      "descs": {
+        "en": "Undoubtedly the mind is hard to curb, yet it yields to steady practice and detachment. Yoga is hard for the unrestrained, but attainable by the self-controlled who strive by the right means.",
+        "ne": "मन निश्चय नै चञ्चल र रोक्न कठिन छ, तर निरन्तर अभ्यास र वैराग्यले वशमा आउँछ। असंयमीलाई योग कठिन भए पनि उचित उपायले प्रयत्न गर्ने संयमीले यसलाई पाउँछ।",
+        "hi": "निःसंदेह मन चंचल और रोकना कठिन है, पर निरंतर अभ्यास और वैराग्य से वश में आता है। असंयमी के लिए योग कठिन है, किंतु उचित उपाय से प्रयत्न करने वाला संयमी इसे पा सकता है।"
+      },
+      "parts": [
         {
           "range": "6.35–6.35",
           "titles": {
@@ -5893,14 +5923,14 @@
     {
       "range": "6.37–6.39",
       "titles": {
-        "en": "Arjuna fears the fate of a fallen yogi",
-        "ne": "योगभ्रष्टको गतिबारे अर्जुनको डर",
-        "hi": "योगभ्रष्ट की गति पर अर्जुन का भय"
+        "en": "Arjuna asks: what befalls a fallen yogi?",
+        "ne": "अर्जुन सोध्छन्: योगभ्रष्टको गति के हुन्छ?",
+        "hi": "अर्जुन पूछते हैं: योगभ्रष्ट की गति क्या होती है?"
       },
       "descs": {
-        "en": "What happens to the faithful seeker who fails? Arjuna fears being lost like a torn cloud and asks Kṛṣṇa to remove this doubt completely.",
-        "ne": "श्रद्धावान् साधक योगबाट विचलित भए के हुन्छ? चुँडिएको बादलझैँ हराउने डरले अर्जुनले कृष्णलाई यो संशय पूर्ण हटाउन आग्रह गर्छन्।",
-        "hi": "श्रद्धावान साधक योग से विचलित हो तो क्या होता है? छिन्न बादल जैसा खो जाने के भय से अर्जुन कृष्ण से संशय पूरी तरह हटाने को कहता है।"
+        "en": "What happens to a faithful seeker whose mind slips before reaching perfection? Fearing he might vanish like a torn cloud between two worlds, Arjuna asks Kṛṣṇa to dispel this doubt completely.",
+        "ne": "श्रद्धावान् साधक सिद्धि नपुग्दै योगबाट चिप्लियो भने के हुन्छ? चुँडिएको बादलझैँ दुवैतिरबाट हराउने डरले अर्जुन कृष्णसँग यो संशय पूरै हटाउन आग्रह गर्छन्।",
+        "hi": "श्रद्धावान साधक सिद्धि से पहले ही योग से विचलित हो जाए तो क्या होता है? छिन्न बादल की तरह दोनों ओर से नष्ट होने के भय से अर्जुन कृष्ण से यह संशय पूरी तरह दूर करने का आग्रह करते हैं।"
       },
       "parts": [
         {
@@ -6405,9 +6435,9 @@
         "hi": "जन्म-जन्म में शुभ प्रयास व्यर्थ नहीं जाता"
       },
       "descs": {
-        "en": "Kṛṣṇa assures him that good effort never ends in ruin. A favourable rebirth restores earlier insight; former practice carries the seeker onward.",
-        "ne": "कृष्णले शुभ कर्म गर्नेको दुर्गति हुँदैन भन्ने आश्वासन दिनुहुन्छ। अनुकूल पुनर्जन्ममा पूर्वबुद्धि फर्किन्छ र अघिल्लो अभ्यासले साधकलाई अघि लैजान्छ।",
-        "hi": "कृष्ण आश्वस्त करते हैं कि शुभ कर्म करने वाले की दुर्गति नहीं होती। अनुकूल पुनर्जन्म में पूर्वबुद्धि लौटती है और पुराना अभ्यास आगे ले जाता है।"
+        "en": "No doer of good ever comes to grief, here or hereafter. After righteous worlds, the fallen yogi is reborn in a pure or yogic family, regains past insight, and is carried onward by former practice.",
+        "ne": "शुभ कर्म गर्नेको न यहाँ न परलोकमा दुर्गति हुन्छ। पुण्यलोकपछि योगभ्रष्ट शुद्ध वा योगीकुलमा जन्मिन्छ, पूर्वजन्मको बुद्धि पुनः पाउँछ र अघिल्लो अभ्यासले उसलाई अघि लैजान्छ।",
+        "hi": "शुभ कर्म करने वाले की न यहाँ न परलोक में दुर्गति होती है। पुण्यलोक के बाद योगभ्रष्ट शुद्ध या योगीकुल में जन्म लेता है, पूर्वजन्म की बुद्धि पुनः पाता है और पुराना अभ्यास उसे आगे ले जाता है।"
       },
       "parts": [
         {
@@ -7219,9 +7249,9 @@
         "hi": "निरंतर साधना से पूर्ण भक्ति की ओर"
       },
       "descs": {
-        "en": "Effort over many births brings perfection. Be a yogi; among yogis Kṛṣṇa esteems highest the one who worships him with faith and an inwardly devoted heart.",
-        "ne": "अनेक जन्मको प्रयत्नले सिद्धि मिल्छ। योगी बन; योगीमध्ये कृष्णले अन्तःकरण उहाँमा राखेर श्रद्धासहित भजन गर्नेलाई श्रेष्ठ मान्नुहुन्छ।",
-        "hi": "अनेक जन्मों का प्रयत्न सिद्धि देता है। योगी बनो; योगियों में कृष्ण उसे श्रेष्ठ मानते हैं जो अंतःकरण उनमें रखकर श्रद्धा से भजन करता है।"
+        "en": "Striving across many births purifies and perfects the yogi, who surpasses ascetics, scholars, and ritualists. Therefore be a yogi—and highest of all is the one who worships Kṛṣṇa with faith and an absorbed heart.",
+        "ne": "अनेक जन्मको प्रयत्नले योगी शुद्ध र सिद्ध हुन्छ; ऊ तपस्वी, ज्ञानी र कर्मीभन्दा श्रेष्ठ छ। त्यसैले योगी बन—सबैभन्दा श्रेष्ठ ऊ हो जो श्रद्धासहित भित्री हृदयले कृष्णलाई भज्छ।",
+        "hi": "अनेक जन्मों के प्रयत्न से योगी शुद्ध और सिद्ध होता है; वह तपस्वी, ज्ञानी और कर्मी से श्रेष्ठ है। इसलिए योगी बनो—सबसे श्रेष्ठ वही है जो श्रद्धा और अंतःकरण से कृष्ण का भजन करता है।"
       },
       "parts": [
         {

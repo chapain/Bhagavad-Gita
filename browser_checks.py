@@ -1618,18 +1618,18 @@ def run(pw, url, offline_capable=False):
     mp.evaluate("""() => {
         window.__previousLearn = localStorage.getItem('gitaLearn');
         localStorage.setItem('gitaLearn', JSON.stringify({
-            3: {story: 1, themes: {0: 1, 2: 1}, held: {'3.06': 1}}
+            5: {story: 1, themes: {0: 1, 6: 1}, held: {'5.27': 1}}
         }));
-        showLearn(2);
+        showLearn(4);
     }""")
     mp.wait_for_selector(".lr-chip.ok")
-    progress = mp.evaluate("JSON.parse(JSON.stringify(lrGet(3)))")
-    ok(progress['story'] == 0 and progress['themes'] == {'1': 1}
-       and progress['held'] == {'3.06': 1},
+    progress = mp.evaluate("JSON.parse(JSON.stringify(lrGet(5)))")
+    ok(progress['story'] == 0 and progress['themes'] == {'7': 1}
+       and progress['held'] == {'5.27': 1},
        "regrouping remaps only retained theme ranges and preserves held verses")
     ok(mp.locator(".lr-chip.ok").count() == 1
-       and mp.locator(".lr-chip.ok .t").inner_text() == "Act without hypocrisy or attachment",
-       "the visible learned theme is the retained 3.6–3.9 group, not the old numeric index")
+       and mp.locator(".lr-chip.ok .t").inner_text() == "Still the senses, know me as friend, find peace",
+       "the visible learned theme is the retained 5.27–5.29 group, not the old numeric index")
     mp.evaluate("""() => {
         if(window.__previousLearn === null) localStorage.removeItem('gitaLearn');
         else localStorage.setItem('gitaLearn', window.__previousLearn);

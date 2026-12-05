@@ -16,14 +16,14 @@
     {
       "range": "5.01–5.05",
       "titles": {
-        "en": "Renunciation and action share one goal",
-        "ne": "संन्यास र कर्मयोगको लक्ष्य एउटै",
-        "hi": "संन्यास और कर्मयोग का लक्ष्य एक"
+        "en": "Renounce or act? Both reach one goal",
+        "ne": "संन्यास कि कर्मयोग? दुवैको लक्ष्य एउटै",
+        "hi": "संन्यास या कर्मयोग? दोनों का लक्ष्य एक"
       },
       "descs": {
-        "en": "Arjuna asks which way is better. Both lead to the highest good; karma-yoga excels, and the wise see Sāṅkhya and yoga as reaching the same goal.",
-        "ne": "कुन मार्ग श्रेष्ठ भन्ने अर्जुनको प्रश्नमा दुवैले परम कल्याण दिने उत्तर आउँछ। कर्मयोग श्रेष्ठ छ; ज्ञानीले साङ्ख्य र योगको लक्ष्य एउटै देख्छन्।",
-        "hi": "अर्जुन पूछता है कौन-सा मार्ग श्रेष्ठ है। दोनों परम कल्याण देते हैं, कर्मयोग श्रेष्ठ है; ज्ञानी सांख्य और योग का लक्ष्य एक देखते हैं।"
+        "en": "Arjuna asks whether renouncing action or practising karma-yoga is better. Both lead to the highest good, karma-yoga excels, and the wise see Sāṅkhya and yoga as one path to the same goal.",
+        "ne": "कर्मसंन्यास र कर्मयोगमध्ये कुन श्रेष्ठ हो भनी अर्जुन सोध्छन्। दुवैले परम कल्याण दिन्छन्, कर्मयोग श्रेष्ठ छ, र ज्ञानीले साङ्ख्य तथा योगलाई एउटै लक्ष्यमा पुग्ने देख्छन्।",
+        "hi": "कर्मसंन्यास और कर्मयोग में कौन-सा मार्ग श्रेष्ठ है—अर्जुन पूछते हैं। दोनों परम कल्याण देते हैं, कर्मयोग श्रेष्ठ है, और ज्ञानी सांख्य तथा योग को एक ही लक्ष्य तक पहुँचने वाला देखते हैं।"
       },
       "parts": [
         {
@@ -886,14 +886,14 @@
     {
       "range": "5.06–5.10",
       "titles": {
-        "en": "Act without being stained: the lotus leaf",
-        "ne": "कमलको पातझैँ कर्मले नलिप्त बन",
-        "hi": "कमलपत्र की तरह कर्म से अलिप्त रहो"
+        "en": "Offer work, untouched like a lotus leaf",
+        "ne": "कमलको पातझैँ कर्ममा अलिप्त रह",
+        "hi": "कमलपत्र की तरह कर्म में अलिप्त रहो"
       },
       "descs": {
-        "en": "Yoga prepares renunciation. The self-mastered knower sees the senses acting, offers work to Brahman and remains unstained like a lotus leaf.",
-        "ne": "योगले संन्यासको आधार बनाउँछ। आत्मसंयमी ज्ञानीले इन्द्रियको क्रिया देख्छ, कर्म ब्रह्ममा अर्पण गर्छ र कमलको पातझैँ अलिप्त रहन्छ।",
-        "hi": "योग संन्यास की तैयारी करता है। आत्मसंयमी ज्ञानी इंद्रियों की क्रिया देखता है, कर्म ब्रह्म को अर्पित करता है और कमलपत्र की तरह अलिप्त रहता है।"
+        "en": "True renunciation is hard without yoga. The self-mastered knower sees the senses moving among objects, thinks “I do nothing,” and offers every act to Brahman—unstained as a lotus leaf by water.",
+        "ne": "योगविना संन्यास कठिन छ। आत्मसंयमी ज्ञानीले इन्द्रियहरू विषयमा चलेको देख्छ, “म केही गर्दिनँ” ठान्छ र सबै कर्म ब्रह्ममा अर्पण गरेर कमलको पातझैँ अलिप्त रहन्छ।",
+        "hi": "योग के बिना संन्यास कठिन है। आत्मसंयमी ज्ञानी इंद्रियों को विषयों में प्रवृत्त देखकर “मैं कुछ नहीं करता” समझता है और सब कर्म ब्रह्म को अर्पित कर कमलपत्र की तरह अलिप्त रहता है।"
       },
       "parts": [
         {
@@ -1658,14 +1658,14 @@
     {
       "range": "5.11–5.13",
       "titles": {
-        "en": "Purifying work and the nine-gated city",
-        "ne": "शुद्धिका लागि कर्म र नवद्वारको नगर",
-        "hi": "शुद्धि का कर्म और नौ-द्वार वाला नगर"
+        "en": "Act for purity; rest in the nine-gated city",
+        "ne": "शुद्धिका लागि कर्म गर; नवद्वारको नगरमा शान्त बस",
+        "hi": "शुद्धि के लिए कर्म करो; नौ-द्वार नगर में शांत रहो"
       },
       "descs": {
-        "en": "The yogi acts for inner purification and gives up the fruit for peace. Mentally renouncing action, the embodied one rests in the nine-gated city.",
-        "ne": "योगीले आत्मशुद्धिका लागि कर्म र शान्तिका लागि फलत्याग गर्छ। मनले कर्मत्याग गरेको देही नवद्वारको नगरमा सुखपूर्वक बस्छ।",
-        "hi": "योगी आत्मशुद्धि के लिए कर्म और शांति के लिए फलत्याग करता है। मन से कर्मत्याग किया देही नौ-द्वार वाले नगर में सुख से रहता है।"
+        "en": "Yogis act unattached simply to purify the heart, relinquishing fruit for lasting peace. Mentally renouncing all actions, the embodied soul dwells happily in the body’s nine-gated city.",
+        "ne": "योगीहरू आत्मशुद्धिका लागि अनासक्त कर्म गर्छन् र फल त्यागेर स्थिर शान्ति पाउँछन्। मनले सबै कर्म त्यागेको देही शरीररूपी नवद्वारको नगरमा सुखपूर्वक बस्छ।",
+        "hi": "योगी आत्मशुद्धि के लिए अनासक्त कर्म करते हैं और फल त्यागकर स्थायी शांति पाते हैं। मन से सब कर्म त्यागकर देही शरीररूपी नौ-द्वार वाले नगर में सुखपूर्वक रहता है।"
       },
       "parts": [
         {
@@ -2128,16 +2128,16 @@
       ]
     },
     {
-      "range": "5.14–5.18",
+      "range": "5.14–5.15",
       "titles": {
-        "en": "Knowledge removes ignorance and sees equally",
-        "ne": "ज्ञानले अज्ञान हटाउँछ र समदृष्टि दिन्छ",
-        "hi": "ज्ञान अज्ञान हटाता है और समदृष्टि देता है"
+        "en": "Nature acts; the Lord takes no sin or merit",
+        "ne": "प्रकृतिले काम गर्छ; प्रभु पाप-पुण्य लिनुहुन्न",
+        "hi": "प्रकृति कर्म करती है; प्रभु पाप-पुण्य नहीं लेते"
       },
       "descs": {
-        "en": "Nature acts; ignorance conceals knowledge. Self-knowledge shines like the sun, and the wise see equally across differences of birth and form.",
-        "ne": "प्रकृतिले कर्म गर्छ; अज्ञानले ज्ञान ढाक्छ। आत्मज्ञान सूर्यझैँ प्रकाशमान भएपछि ज्ञानीले जाति र रूपका भेदमा पनि समान आत्मा देख्छ।",
-        "hi": "प्रकृति कर्म करती है; अज्ञान ज्ञान ढकता है। आत्मज्ञान सूर्य की तरह प्रकाशित होकर ज्ञानी को जन्म और रूप के भेदों में समान दृष्टि देता है।"
+        "en": "The Lord creates neither agency, nor actions, nor their fruits—only nature operates. The all-pervading One accepts neither sin nor merit; beings are bewildered because ignorance veils knowledge.",
+        "ne": "प्रभु न कर्तापन, न कर्म, न कर्मफल रच्नुहुन्छ—स्वभाव वा प्रकृति नै चल्छ। सर्वव्यापी प्रभु कसैको पाप वा पुण्य लिनुहुन्न; अज्ञानले ज्ञान ढाकेकाले प्राणी मोहित हुन्छन्।",
+        "hi": "प्रभु न कर्तापन, न कर्म, न कर्मफल रचते हैं—केवल स्वभाव या प्रकृति ही कार्य करती है। सर्वव्यापी प्रभु किसी का पाप या पुण्य नहीं लेते; अज्ञान से ज्ञान ढके होने पर प्राणी मोहित होते हैं।"
       },
       "parts": [
         {
@@ -2460,7 +2460,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "5.16–5.18",
+      "titles": {
+        "en": "Knowledge shines like the sun, seeing all equally",
+        "ne": "ज्ञान सूर्यझैँ चम्कन्छ र सबैमा समदृष्टि दिन्छ",
+        "hi": "ज्ञान सूर्य की तरह चमकता है और समदृष्टि देता है"
+      },
+      "descs": {
+        "en": "When Self-knowledge scatters ignorance, it shines like the sun and frees from return. Thus absorbed in the Supreme, the wise look equally on scholar, cow, elephant, dog, and outcaste alike.",
+        "ne": "आत्मज्ञानले अज्ञान नष्ट हुँदा त्यो सूर्यझैँ चम्कन्छ र पुनर्जन्मबाट मुक्त गर्छ। परमतत्त्वमा निष्ठ ज्ञानीले विद्वान्, गाई, हात्ती, कुकुर र चाण्डाल सबैलाई समान देख्छन्।",
+        "hi": "आत्मज्ञान से अज्ञान मिटने पर वह सूर्य की तरह प्रकाशित होता है और पुनर्जन्म से मुक्त करता है। परमतत्त्व में स्थित ज्ञानी विद्वान, गाय, हाथी, कुत्ते और चांडाल सबको समान दृष्टि से देखते हैं।"
+      },
+      "parts": [
         {
           "range": "5.16–5.16",
           "titles": {
@@ -2909,14 +2924,14 @@
     {
       "range": "5.19–5.23",
       "titles": {
-        "en": "Evenness and freedom from fleeting pleasures",
-        "ne": "समभाव र क्षणिक सुखबाट मुक्ति",
-        "hi": "समभाव और क्षणिक सुखों से मुक्ति"
+        "en": "Steady in joy and grief, beyond fleeting pleasure",
+        "ne": "सुख-दुःखमा समभाव, क्षणिक भोगभन्दा पर",
+        "hi": "सुख-दुःख में समभाव, क्षणिक भोग से परे"
       },
       "descs": {
-        "en": "Equal vision steadies joy and disappointment. Happiness within outlasts sense pleasures; master desire and anger while still alive.",
-        "ne": "समदृष्टिले प्रिय र अप्रिय दुवैमा स्थिर बनाउँछ। विषयसुख क्षणिक छन्, आत्माको सुख टिक्छ; जीवित छँदै काम र क्रोधको वेग सहन सिक।",
-        "hi": "समदृष्टि प्रिय और अप्रिय में स्थिर रखती है। विषयसुख क्षणिक हैं, आत्मसुख स्थायी है; जीवित रहते काम और क्रोध का वेग सहना सीखो।"
+        "en": "Equanimity conquers rebirth right here. Unmoved by pleasant or unpleasant events, finding joy within, the wise recognise contact-born pleasures as wombs of pain and withstand desire and anger while alive.",
+        "ne": "समभावले यहीँ जन्म-मृत्यु जितिन्छ। प्रिय-अप्रियमा अविचल र आत्मामै सुखी ज्ञानीले विषयसुखलाई दुःखको कारण चिन्छन् र जीवित छँदै काम-क्रोधको वेग सहन्छन्।",
+        "hi": "समभाव से यहीं जन्म-मृत्यु जीत ली जाती है। प्रिय-अप्रिय में अचल और आत्मा में सुखी ज्ञानी विषयसुख को दुःख का कारण जानते हैं तथा जीवित रहते काम-क्रोध का वेग सह लेते हैं।"
       },
       "parts": [
         {
@@ -3791,16 +3806,16 @@
       ]
     },
     {
-      "range": "5.24–5.29",
+      "range": "5.24–5.26",
       "titles": {
-        "en": "Inner joy, restrained senses, and peace in the Lord",
-        "ne": "अन्तःसुख, इन्द्रियसंयम र प्रभुमा शान्ति",
-        "hi": "अंतःसुख, इन्द्रिय-संयम और प्रभु में शांति"
+        "en": "Inner joy and light lead to Brahman-nirvāṇa",
+        "ne": "भित्री सुख र प्रकाशबाट ब्रह्मनिर्वाण",
+        "hi": "भीतरी सुख और प्रकाश से ब्रह्मनिर्वाण"
       },
       "descs": {
-        "en": "The inwardly joyful sage, free of desire and anger, reaches Brahman-nirvāṇa. Sense and breath discipline, and knowing Kṛṣṇa as everyone’s friend, bring peace.",
-        "ne": "अन्तःसुखमा रमाउने, काम-क्रोधरहित ऋषिले ब्रह्मनिर्वाण पाउँछ। इन्द्रिय र प्राणसंयम अनि कृष्णलाई सबैका मित्र भनेर जान्दा शान्ति मिल्छ।",
-        "hi": "अंतःसुख में स्थित काम-क्रोधरहित ऋषि ब्रह्मनिर्वाण पाता है। इंद्रिय-प्राणसंयम और कृष्ण को सबका मित्र जानने से शांति मिलती है।"
+        "en": "Happy, delighted, and illumined within, the yogi attains Brahman-nirvāṇa. For self-controlled seers whose sins are washed away, doubts cut, and desire and anger gone, peace in Brahman lies all around.",
+        "ne": "भित्रै सुखी, रमाउने र प्रकाशित योगीले ब्रह्मनिर्वाण पाउँछ। पाप हटेका, संशय काटिएका, लोकहितमा रत र काम-क्रोधरहित आत्मज्ञानी ऋषिहरूलाई सर्वत्र ब्रह्मनिर्वाण प्राप्त हुन्छ।",
+        "hi": "भीतर ही सुखी, रमण करने वाला और प्रकाशित योगी ब्रह्मनिर्वाण पाता है। पापमुक्त, संशयरहित, सबके हित में तत्पर और काम-क्रोध से मुक्त आत्मज्ञानी ऋषियों के लिए सर्वत्र ब्रह्मनिर्वाण है।"
       },
       "parts": [
         {
@@ -4231,7 +4246,22 @@
               }
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "5.27–5.29",
+      "titles": {
+        "en": "Still the senses, know me as friend, find peace",
+        "ne": "इन्द्रिय शान्त पार, मलाई मित्र जान र शान्ति पाऊ",
+        "hi": "इंद्रियाँ शांत करो, मुझे मित्र जानो और शांति पाओ"
+      },
+      "descs": {
+        "en": "Shutting out external objects, fixing the gaze, balancing the breaths, and freeing the mind of craving, fear, and anger, the sage knows Kṛṣṇa as Lord of sacrifices and friend of all beings—and attains peace.",
+        "ne": "बाहिरी विषय छोडेर दृष्टि र प्राण स्थिर राख्ने, इच्छा, भय र क्रोधरहित मुनिले कृष्णलाई यज्ञका भोक्ता र सबै प्राणीका मित्र भनेर जान्छ—र परम शान्ति पाउँछ।",
+        "hi": "बाहरी विषय छोड़कर दृष्टि और प्राण स्थिर रखने वाला, इच्छा, भय और क्रोध से मुक्त मुनि कृष्ण को यज्ञों का भोक्ता और सब प्राणियों का मित्र जानकर परम शांति पाता है।"
+      },
+      "parts": [
         {
           "range": "5.27–5.27",
           "titles": {
