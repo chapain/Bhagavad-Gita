@@ -2859,7 +2859,7 @@ def run(pw, url, offline_capable=False):
     # control, and it must keep saying it once while the reader steps.
     for lng, phrase in (("en", "In Thematic study, hit Next and go through the themes to understand what the chapter is about"),
                         ("ne", "विषयगत अध्ययनमा, अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्"),
-                        ("hi", "विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें")):
+                        ("hi", "विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे में है समझें")):
         c = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
         q = c.new_page()
         loop_errors = []
