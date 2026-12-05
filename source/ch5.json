@@ -379,7 +379,7 @@
           "range": "5.03–5.03",
           "titles": {
             "en": "He who neither hates nor longs is free",
-            "ne": "न घृणा न चाह, त्यही मुक्त",
+            "ne": "न द्वेष न चाह, त्यही मुक्त",
             "hi": "न द्वेष न चाह, वही मुक्त"
           },
           "descs": {
@@ -685,8 +685,8 @@
               ],
               "lits": {
                 "en": "The childish, not the wise, speak of sāṅkhya and yoga as different; one who is rightly established in even one of them attains the fruit of both.",
-                "ne": "बालकहरूले मात्र, ज्ञानीले होइन, साङ्ख्य र योगलाई फरक भन्छन्; एउटामा पनि ठीकसँग स्थित व्यक्तिले दुवैको फल पाउँछ।",
-                "hi": "बालक ही, ज्ञानी नहीं, सांख्य और योग को भिन्न कहते हैं; एक में भी ठीक से स्थित व्यक्ति दोनों का फल पाता है।"
+                "ne": "अज्ञानीहरूले मात्र, पण्डितले होइन, साङ्ख्य र योगलाई फरक भन्छन्; एउटामा पनि ठीकसँग स्थित व्यक्तिले दुवैको फल पाउँछ।",
+                "hi": "अज्ञानी ही, पण्डित नहीं, सांख्य और योग को भिन्न कहते हैं; एक में भी ठीक से स्थित व्यक्ति दोनों का फल पाता है।"
               },
               "paras": {
                 "en": "“Only the immature think knowledge and action are separate paths. Truly grounded in either, you reap the fruit of both.”",
@@ -875,7 +875,7 @@
               },
               "paras": {
                 "en": "“Knowledge and action lead to the same goal. Whoever sees them as one sees truly.”",
-                "ne": "“ज्ञान र कर्म एउटै लक्ष्यतिर लैजान्छन्। जसले तिनलाई एकै देख्छ, ऊ साँच्चै देख्ने हो।”",
+                "ne": "“ज्ञान र कर्मले एउटै लक्ष्यतिर लैजान्छन्। जसले तिनलाई एकै देख्छ, ऊ साँच्चै देख्ने हो।”",
                 "hi": "“ज्ञान और कर्म एक ही लक्ष्य तक ले जाते हैं। जो उन्हें एक देखता है, वह सचमुच देखने वाला है।”"
               }
             }
@@ -1028,12 +1028,12 @@
               ],
               "lits": {
                 "en": "But renunciation, O mighty-armed one, is hard to attain without yoga; the sage endowed with yoga reaches Brahman before long.",
-                "ne": "तर हे महाबाहो, योगबिना संन्यास पाउन गाह्रो छ; योगयुक्त ऋषि छिट्टै ब्रह्ममा पुग्छ।",
+                "ne": "तर हे महाबाहो, योगविना संन्यास पाउन गाह्रो छ; योगयुक्त ऋषि छिट्टै ब्रह्ममा पुग्छ।",
                 "hi": "किन्तु हे महाबाहो, योग के बिना संन्यास प्राप्त करना कठिन है; योग से युक्त मुनि शीघ्र ही ब्रह्म को प्राप्त होता है।"
               },
               "paras": {
                 "en": "“Giving up action without inner yoga is very hard; but the yogi of action attains Brahman quickly.”",
-                "ne": "“भित्री योग बिना कर्म त्याग्नु धेरै कठिन छ; तर कर्मयोगी छिट्टै ब्रह्ममा पुग्छ।”",
+                "ne": "“भित्री योगविना कर्म त्याग्नु धेरै कठिन छ; तर कर्मयोगी छिट्टै ब्रह्ममा पुग्छ।”",
                 "hi": "“भीतरी योग के बिना कर्म त्यागना बहुत कठिन है; किन्तु कर्मयोगी शीघ्र ब्रह्म तक पहुँचता है।”"
               }
             }
@@ -1042,9 +1042,9 @@
         {
           "range": "5.07–5.07",
           "titles": {
-            "en": "The Self of all beings",
-            "ne": "सबै प्राणीको आत्मा",
-            "hi": "सब प्राणियों की आत्मा"
+            "en": "The Self of all beings acts unstained",
+            "ne": "सबै प्राणीको आत्मा बनेको योगी कर्ममा अलिप्त",
+            "hi": "सब प्राणियों की आत्मा बना योगी कर्म में अलिप्त"
           },
           "descs": {
             "en": "The pure, self-conquered karma-yogi, who sees himself in all beings, is not stained though he acts.",
@@ -1648,7 +1648,7 @@
               "paras": {
                 "en": "“Offer every action to Brahman and drop attachment — sin cannot touch you, any more than water wets a lotus leaf.”",
                 "ne": "“हरेक कर्म ब्रह्ममा अर्पण गर र आसक्ति छोड — पापले तिमीलाई छुन सक्दैन, जसरी पानीले कमलको पात भिजाउन सक्दैन।”",
-                "hi": "“हर कर्म ब्रह्म में अर्पण करो और आसक्ति छोड़ दो — पाप तुझे छू नहीं सकता, जैसे जल कमल के पत्ते को नहीं भिगो सकता।”"
+                "hi": "“हर कर्म ब्रह्म में अर्पण कर और आसक्ति छोड़ दे — पाप तुझे छू नहीं सकता, जैसे जल कमल के पत्ते को नहीं भिगो सकता।”"
               }
             }
           ]
@@ -2120,7 +2120,7 @@
               "paras": {
                 "en": "“The self-mastered soul dwells happily in the body — its nine-gated city — having surrendered all actions in the mind, doing nothing and causing nothing.”",
                 "ne": "“आफूलाई वशमा राख्ने व्यक्ति नौ द्वारको नगररूपी शरीरमा सुखले बस्छ, मनमै सबै कर्म समर्पण गरेर, न केही गर्छ न केही गराउँछ।”",
-                "hi": "“आत्म-विजयी आत्मा शरीर — नौ द्वारों वाले नगर — में सुख से रहती है, मन में ही सब कर्म समर्पण करके, न कुछ करती है न कराती है।”"
+                "hi": "“आत्म-विजयी देही शरीर — नौ द्वारों वाले नगर — में सुख से रहता है, मन में ही सब कर्म समर्पण करके, न कुछ करता है न कराता है।”"
               }
             }
           ]
@@ -2280,7 +2280,7 @@
               "lits": {
                 "en": "The Lord neither creates agency nor actions for the world, nor the connection of action with its fruit; it is nature that acts.",
                 "ne": "भगवान् न लोकको कर्तृत्व सिर्जना गर्नुहुन्छ न कर्म, न कर्मफलको संयोग; स्वभाव नै प्रवृत्त हुन्छ।",
-                "hi": "भगवान् न लोक का कर्तृत्व बनाते हैं, न कर्म, न कर्म-फल का संयोग; प्रकृति ही कर्म करती है।"
+                "hi": "भगवान् न लोक का कर्तृत्व बनाते हैं, न कर्म, न कर्म-फल का संयोग; स्वभाव ही प्रवृत्त होता है।"
               },
               "paras": {
                 "en": "“The Lord neither makes people doers nor creates their deeds, nor does he join deeds to their results. It is nature that is at work.”",
@@ -2485,7 +2485,7 @@
           },
           "descs": {
             "en": "For those whose ignorance is destroyed by knowledge of the Self, it shines like the sun, revealing the Supreme.",
-            "ne": "आत्मज्ञानले जसको अज्ञान नष्ट भएको छ, उसका लागि त्यो ज्ञान सूर्यझैँ परमलाई प्रकाशित गर्छ।",
+            "ne": "आत्मज्ञानले जसको अज्ञान नष्ट भएको छ, उसका लागि त्यो ज्ञानले सूर्यझैँ परमलाई प्रकाशित गर्छ।",
             "hi": "आत्मज्ञान से जिनका अज्ञान नष्ट हो गया है, उनके लिए वह ज्ञान सूर्य की तरह परम को प्रकाशित करता है।"
           },
           "sutras": [
@@ -2627,8 +2627,8 @@
               },
               "paras": {
                 "en": "“When ignorance is destroyed by Self-knowledge, wisdom blazes like the sun and reveals the Supreme.”",
-                "ne": "“जब अज्ञान आत्मज्ञानले नष्ट हुन्छ, ज्ञान सूर्यझैँ बलेर परम तत्त्व देखाउँछ।”",
-                "hi": "“जब अज्ञान आत्म-ज्ञान से नष्ट होता है, ज्ञान सूर्य की तरह जलकर परम सत्य को दिखा देता है।”"
+                "ne": "“जब अज्ञान आत्मज्ञानले नष्ट हुन्छ, ज्ञान सूर्यझैँ चम्केर परम सत्य देखाउँछ।”",
+                "hi": "“जब अज्ञान आत्म-ज्ञान से नष्ट होता है, ज्ञान सूर्य की तरह प्रकाशित होकर परम सत्य को दिखा देता है।”"
               }
             }
           ]
@@ -2909,12 +2909,12 @@
               "lits": {
                 "en": "The wise look equally on a brāhmaṇa endowed with learning and humility, a cow, an elephant, a dog, and even an outcaste.",
                 "ne": "ज्ञानीहरूले विद्या र विनययुक्त ब्राह्मण, गाई, हात्ती, कुकुर र चाण्डाललाई पनि समान दृष्टिले हेर्छन्।",
-                "hi": "ज्ञानी विद्या और विनय से युक्त ब्राह्मण, गाय, हाथी, कुत्ता और चाण्डाल को भी समान दृष्टि से देखते हैं।"
+                "hi": "ज्ञानी विद्या और विनय से युक्त ब्राह्मण, गाय, हाथी, कुत्ते और चाण्डाल को भी समान दृष्टि से देखते हैं।"
               },
               "paras": {
                 "en": "“With equal vision the wise see a learned and humble brāhmaṇa, a cow, an elephant, a dog — and an outcaste — all alike.”",
                 "ne": "“समान दृष्टिले ज्ञानीहरू विद्या र विनयले सम्पन्न ब्राह्मण, गाई, हात्ती, कुकुर — र चाण्डाल — सबैलाई एकै देख्छन्।”",
-                "hi": "“समान दृष्टि से ज्ञानी विद्वान और विनयी ब्राह्मण, गाय, हाथी, कुत्ता — और चाण्डाल — सबको एक जैसा देखते हैं।”"
+                "hi": "“समान दृष्टि से ज्ञानी विद्वान और विनयी ब्राह्मण, गाय, हाथी, कुत्ते — और चाण्डाल — सबको एक जैसा देखते हैं।”"
               }
             }
           ]
@@ -2924,12 +2924,12 @@
     {
       "range": "5.19–5.23",
       "titles": {
-        "en": "Steady in joy and grief, beyond fleeting pleasure",
-        "ne": "सुख-दुःखमा समभाव, क्षणिक भोगभन्दा पर",
-        "hi": "सुख-दुःख में समभाव, क्षणिक भोग से परे"
+        "en": "Equanimity, inner joy, and mastering desire and anger",
+        "ne": "समभाव, भित्री आनन्द र काम-क्रोधमाथि संयम",
+        "hi": "समभाव, भीतरी आनन्द और काम-क्रोध पर संयम"
       },
       "descs": {
-        "en": "Equanimity conquers rebirth right here. Unmoved by pleasant or unpleasant events, finding joy within, the wise recognise contact-born pleasures as wombs of pain and withstand desire and anger while alive.",
+        "en": "Equanimity conquers rebirth right here. Unmoved by pleasant or unpleasant events, finding joy within, the wise recognise contact-born pleasures as sources of sorrow and withstand desire and anger while alive.",
         "ne": "समभावले यहीँ जन्म-मृत्यु जितिन्छ। प्रिय-अप्रियमा अविचल र आत्मामै सुखी ज्ञानीले विषयसुखलाई दुःखको कारण चिन्छन् र जीवित छँदै काम-क्रोधको वेग सहन्छन्।",
         "hi": "समभाव से यहीं जन्म-मृत्यु जीत ली जाती है। प्रिय-अप्रिय में अचल और आत्मा में सुखी ज्ञानी विषयसुख को दुःख का कारण जानते हैं तथा जीवित रहते काम-क्रोध का वेग सह लेते हैं।"
       },
@@ -3128,7 +3128,7 @@
           },
           "descs": {
             "en": "He neither rejoices at the pleasant nor is disturbed by the unpleasant — steady, undeluded, resting in Brahman.",
-            "ne": "प्रियमा हर्षित र अप्रियमा विचलित नहुने, स्थिरबुद्धि र मोहरहित ब्रह्मवित् ब्रह्ममा स्थित हुन्छ।",
+            "ne": "प्रियमा हर्षित र अप्रियमा विचलित नहुने, स्थिरबुद्धि र मोहरहित ब्रह्मज्ञ ब्रह्ममा स्थित हुन्छ।",
             "hi": "प्रिय पाकर हर्षित और अप्रिय पाकर विचलित न होने वाला, स्थिरबुद्धि और मोहरहित ब्रह्मवेत्ता ब्रह्म में स्थित है।"
           },
           "sutras": [
@@ -3156,8 +3156,8 @@
                       "प्रहृष्येत्",
                       "prahṛṣyet",
                       "would rejoice",
-                      "रम्थ्यो",
-                      "हर्षित होता"
+                      "रमोस्",
+                      "हर्षित हो"
                     ],
                     [
                       "प्रियम्",
@@ -3192,7 +3192,7 @@
                       "उद्विजेत्",
                       "udvijet",
                       "would be perturbed",
-                      "व्यथित हुन्थ्यो",
+                      "व्यथित होओस्",
                       "व्यथित हो"
                     ],
                     [
@@ -3276,7 +3276,7 @@
                 "hi": "प्रिय वस्तु पाकर न हर्षित होता है, अप्रिय पाकर न विचलित; स्थिर बुद्धि, अमोहित — ब्रह्मज्ञ वह ब्रह्म में ही स्थित रहता है।"
               },
               "paras": {
-                "en": "“Pleasure doesn't elate him, pain doesn't upset him — the knower of Brahman stands firm in Brahman, unshaken.”",
+                "en": "“Pleasure doesn’t elate him, pain doesn’t upset him — the knower of Brahman stands firm in Brahman, unshaken.”",
                 "ne": "“सुखले उसलाई उल्लासित गर्दैन, दुःखले विचलित गर्दैन — ब्रह्मज्ञ ब्रह्ममै अचल उभिन्छ।”",
                 "hi": "“सुख उसे उल्लसित नहीं करता, दुःख उसे विचलित नहीं करता — ब्रह्मज्ञ ब्रह्म में ही अचल खड़ा रहता है।”"
               }
@@ -3457,14 +3457,14 @@
         {
           "range": "5.22–5.22",
           "titles": {
-            "en": "Contact-born pleasures are wombs of pain",
-            "ne": "संयोगजन्य भोग दुःखका योनि",
-            "hi": "संयोगजन्य भोग दुःख की योनियाँ"
+            "en": "Contact-born pleasures are sources of sorrow",
+            "ne": "सम्पर्कजन्य भोग दुःखका स्रोत हुन्",
+            "hi": "संपर्कजन्य भोग दुःख के स्रोत हैं"
           },
           "descs": {
-            "en": "Pleasures born of contact are wombs of sorrow; they begin and end, and the wise take no delight in them.",
-            "ne": "सम्पर्कजन्य भोग दुःखका योनि हुन्; तिनको आदि र अन्त छ, ज्ञानी तिनमा रमाउँदैनन्।",
-            "hi": "संपर्क से जन्मे भोग दुःख की योनि हैं; उनका आदि और अंत है, ज्ञानी उनमें नहीं रमते।"
+            "en": "Pleasures born of contact are sources of sorrow; they begin and end, and the wise take no delight in them.",
+            "ne": "सम्पर्कजन्य भोग दुःखका स्रोत हुन्; तिनको आदि र अन्त छ, ज्ञानी तिनमा रमाउँदैनन्।",
+            "hi": "संपर्क से जन्मे भोग दुःख के स्रोत हैं; उनका आदि और अंत है, ज्ञानी उनमें नहीं रमते।"
           },
           "sutras": [
             {
@@ -3608,7 +3608,7 @@
               "lits": {
                 "en": "Indeed, the pleasures born of contact with the senses are only wombs of sorrow; they have a beginning and an end, O son of Kuntī — the wise do not rejoice in them.",
                 "ne": "निश्चय नै इन्द्रियसम्पर्कबाट जन्मेका भोगहरू दुःखकै स्रोत हुन्; तिनको आदि र अन्त्य हुन्छ, हे कुन्तीपुत्र — ज्ञानीहरू तिनमा रम्दैनन्।",
-                "hi": "निश्चय ही इन्द्रिय-संपर्क से उत्पन्न सुख दुःख के ही गर्भ हैं; उनका आदि और अन्त होता है, हे कुन्तीपुत्र — ज्ञानी उनमें रमते नहीं।"
+                "hi": "निश्चय ही इन्द्रिय-संपर्क से उत्पन्न सुख दुःख के ही स्रोत हैं; उनका आदि और अन्त होता है, हे कुन्तीपुत्र — ज्ञानी उनमें रमते नहीं।"
               },
               "paras": {
                 "en": "“Sense-born pleasures only breed suffering — they come and go. The wise take no delight in them.”",
@@ -3621,9 +3621,9 @@
         {
           "range": "5.23–5.23",
           "titles": {
-            "en": "Enduring the impulse born of desire and anger",
-            "ne": "काम र क्रोधबाट उत्पन्न वेग सहनु",
-            "hi": "काम और क्रोध से उठे वेग को सहना"
+            "en": "Who endures desire and anger’s impulse is a happy yogi",
+            "ne": "काम-क्रोधको वेग सहने नै योगी र सुखी",
+            "hi": "काम-क्रोध का वेग सहने वाला ही योगी और सुखी"
           },
           "descs": {
             "en": "One who can withstand the surge of desire and anger even here is a yogi and a happy man.",
@@ -3808,12 +3808,12 @@
     {
       "range": "5.24–5.26",
       "titles": {
-        "en": "Inner joy and light lead to Brahman-nirvāṇa",
-        "ne": "भित्री सुख र प्रकाशबाट ब्रह्मनिर्वाण",
-        "hi": "भीतरी सुख और प्रकाश से ब्रह्मनिर्वाण"
+        "en": "Inner light, welfare of all, and Brahman-nirvāṇa",
+        "ne": "भित्री प्रकाश, लोकहित र सर्वत्र ब्रह्मनिर्वाण",
+        "hi": "भीतरी प्रकाश, लोकहित और सर्वत्र ब्रह्मनिर्वाण"
       },
       "descs": {
-        "en": "Happy, delighted, and illumined within, the yogi attains Brahman-nirvāṇa. For self-controlled seers whose sins are washed away, doubts cut, and desire and anger gone, peace in Brahman lies all around.",
+        "en": "Happy, delighted, and illumined within, the yogi attains Brahman-nirvāṇa. For self-controlled seers whose sins are washed away, doubts cut, devoted to the welfare of all, and desire and anger gone, peace in Brahman lies all around.",
         "ne": "भित्रै सुखी, रमाउने र प्रकाशित योगीले ब्रह्मनिर्वाण पाउँछ। पाप हटेका, संशय काटिएका, लोकहितमा रत र काम-क्रोधरहित आत्मज्ञानी ऋषिहरूलाई सर्वत्र ब्रह्मनिर्वाण प्राप्त हुन्छ।",
         "hi": "भीतर ही सुखी, रमण करने वाला और प्रकाशित योगी ब्रह्मनिर्वाण पाता है। पापमुक्त, संशयरहित, सबके हित में तत्पर और काम-क्रोध से मुक्त आत्मज्ञानी ऋषियों के लिए सर्वत्र ब्रह्मनिर्वाण है।"
       },
@@ -3822,7 +3822,7 @@
           "range": "5.24–5.24",
           "titles": {
             "en": "Joy and light within lead the yogi to Brahman-nirvāṇa",
-            "ne": "भित्रै सुख र प्रकाश भएको योगी ब्रह्मनिर्वाण पाउँछ",
+            "ne": "भित्रै सुख र प्रकाश भएको योगीले ब्रह्मनिर्वाण पाउँछ",
             "hi": "भीतर सुख और प्रकाश वाला योगी ब्रह्मनिर्वाण पाता है"
           },
           "descs": {
@@ -3962,7 +3962,7 @@
               },
               "paras": {
                 "en": "“One whose joy, delight, and light are all within — that yogi, already one with Brahman, reaches liberation in Brahman.”",
-                "ne": "“जसको सुख, आनन्द र प्रकाश सबै भित्र छन् — त्यो योगी, ब्रह्मसँग एक भएर, ब्रह्ममा मुक्ति पाउँछ।”",
+                "ne": "“जसको सुख, आनन्द र प्रकाश सबै भित्र छन् — त्यो योगीले, ब्रह्मसँग एक भएर, ब्रह्ममा मुक्ति पाउँछ।”",
                 "hi": "“जिसका सुख, आनन्द और प्रकाश सब भीतर हैं — वह योगी, ब्रह्म से एक होकर, ब्रह्म में मुक्ति पाता है।”"
               }
             }
@@ -3972,8 +3972,8 @@
           "range": "5.25–5.25",
           "titles": {
             "en": "Sages with dispelled doubts reach Brahman-nirvāṇa",
-            "ne": "संशय मेटेका ऋषि ब्रह्मनिर्वाण पाउँछन्",
-            "hi": "संशय से मुक्त ऋषि ब्रह्म-निर्वाण पाते हैं"
+            "ne": "संशय मेटेका ऋषिले ब्रह्मनिर्वाण पाउँछन्",
+            "hi": "संशय से मुक्त ऋषि ब्रह्मनिर्वाण पाते हैं"
           },
           "descs": {
             "en": "Seers whose sins and doubts are gone, who are self-controlled and rejoice in the welfare of all, reach Brahman-nirvāṇa.",
@@ -4101,12 +4101,12 @@
               "lits": {
                 "en": "The seers whose sins are destroyed, whose doubts are cut, whose selves are controlled, who delight in the welfare of all beings — they attain Brahman-nirvāṇa.",
                 "ne": "जसका पाप नष्ट छन्, सन्देह काटिएका छन्, आत्मा वशमा छ, र सबै प्राणीको हितमा रम्छन् — ती ऋषिहरूले ब्रह्मनिर्वाण पाउँछन्।",
-                "hi": "जिनके पाप नष्ट हैं, सन्देह कटे हैं, आत्मा वश में है, और जो सब प्राणियों के हित में रमते हैं — वे मुनि ब्रह्म-निर्वाण को प्राप्त होते हैं।"
+                "hi": "जिनके पाप नष्ट हैं, सन्देह कटे हैं, आत्मा वश में है, और जो सब प्राणियों के हित में रमते हैं — वे ऋषि ब्रह्म-निर्वाण को प्राप्त होते हैं।"
               },
               "paras": {
                 "en": "“Sages cleansed of sin, free of doubt, self-mastered, devoted to the good of all — they reach liberation in Brahman.”",
-                "ne": "“पापबाट शुद्ध, सन्देहरहित, आत्मविजयी, सबैको हितमा लाग्ने ऋषिहरू — तिनीहरू ब्रह्ममा मुक्ति पाउँछन्।”",
-                "hi": "“पाप से शुद्ध, सन्देह-रहित, आत्म-विजयी, सबके हित में लगे मुनि — वे ब्रह्म में मुक्ति पाते हैं।”"
+                "ne": "“पापबाट शुद्ध, सन्देहरहित, आत्मविजयी, सबैको हितमा लाग्ने ऋषिहरू — तिनीहरूले ब्रह्ममा मुक्ति पाउँछन्।”",
+                "hi": "“पाप से शुद्ध, सन्देह-रहित, आत्म-विजयी, सबके हित में लगे ऋषि — वे ब्रह्म में मुक्ति पाते हैं।”"
               }
             }
           ]
@@ -4114,14 +4114,14 @@
         {
           "range": "5.26–5.26",
           "titles": {
-            "en": "Free from desire and anger",
-            "ne": "इच्छा–क्रोधबाट मुक्त",
-            "hi": "इच्छा-क्रोध से मुक्त"
+            "en": "Self-knowing ascetics find Brahman-nirvāṇa all around",
+            "ne": "काम-क्रोधरहित आत्मज्ञानीलाई सर्वत्र ब्रह्मनिर्वाण",
+            "hi": "काम-क्रोधरहित आत्मज्ञानी के लिए सर्वत्र ब्रह्मनिर्वाण"
           },
           "descs": {
-            "en": "For ascetics free of desire and anger, who know the Self, Brahman-nirvāṇa is near at hand.",
-            "ne": "कामना-क्रोधरहित, आत्मज्ञानी तपस्वीका लागि ब्रह्मनिर्वाण नजिकै हुन्छ।",
-            "hi": "काम-क्रोध से रहित, आत्मज्ञानी तपस्वियों के लिए ब्रह्मनिर्वाण निकट ही है।"
+            "en": "For ascetics free of desire and anger, who know the Self, Brahman-nirvāṇa lies all around.",
+            "ne": "कामना-क्रोधरहित, आत्मज्ञानी तपस्वीका लागि सर्वत्र ब्रह्मनिर्वाण रहन्छ।",
+            "hi": "काम-क्रोध से रहित, आत्मज्ञानी तपस्वियों के लिए सर्वत्र ब्रह्मनिर्वाण है।"
           },
           "sutras": [
             {
@@ -4240,9 +4240,9 @@
                 "hi": "इच्छा और क्रोध से मुक्त, मन को वश में करने वाले, आत्मा को जानने वाले यति के लिए — ब्रह्म-निर्वाण चारों ओर है।"
               },
               "paras": {
-                "en": "“To those free of desire and anger, masters of their thoughts, who know the Self — liberation in Brahman is near at hand.”",
-                "ne": "“इच्छा र क्रोधबाट मुक्त, मनमाथि विजय पाएका, आत्मालाई चिन्नेहरूका निम्ति — ब्रह्ममा मुक्ति नजिकै छ।”",
-                "hi": "“इच्छा और क्रोध से मुक्त, मन पर विजय पाए, आत्मा को जानने वालों के लिए — ब्रह्म में मुक्ति निकट ही है।”"
+                "en": "“To those free of desire and anger, masters of their thoughts, who know the Self — liberation in Brahman lies all around.”",
+                "ne": "“इच्छा र क्रोधबाट मुक्त, मनमाथि विजय पाएका, आत्मालाई चिन्नेहरूका निम्ति — ब्रह्ममा मुक्ति सर्वत्र छ।”",
+                "hi": "“इच्छा और क्रोध से मुक्त, मन पर विजय पाए, आत्मा को जानने वालों के लिए — ब्रह्म में मुक्ति सर्वत्र है।”"
               }
             }
           ]
@@ -4436,9 +4436,9 @@
         {
           "range": "5.28–5.28",
           "titles": {
-            "en": "Free of craving, fear and anger",
-            "ne": "इच्छा, भय, क्रोधरहित",
-            "hi": "इच्छा, भय, क्रोध से रहित"
+            "en": "Free of craving, fear and anger, the sage is ever free",
+            "ne": "इच्छा, भय र क्रोधरहित मुनि सधैँ मुक्त",
+            "hi": "इच्छा, भय और क्रोध से रहित मुनि सदा मुक्त"
           },
           "descs": {
             "en": "…with senses, mind and intellect controlled, intent on liberation, free of desire, fear and anger — one is forever free.",
@@ -4750,7 +4750,7 @@
               ],
               "lits": {
                 "en": "Knowing me as the enjoyer of sacrifices and austerities, the great Lord of all the worlds, the friend of all beings — he attains peace.",
-                "ne": "मलाई यज्ञ र तपस्या भोग्ने, सबै लोकको महान् स्वामी, सबै प्राणीको मित्र जानेर — ऊ शान्ति प्राप्त गर्छ।",
+                "ne": "मलाई यज्ञ र तपस्या भोग्ने, सबै लोकको महान् स्वामी, सबै प्राणीको मित्र जानेर — उसले शान्ति प्राप्त गर्छ।",
                 "hi": "मुझे यज्ञों और तपों का भोक्ता, सब लोकों का महान् स्वामी, सब प्राणियों का मित्र जानकर — वह शान्ति को प्राप्त होता है।"
               },
               "paras": {
