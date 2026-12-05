@@ -279,7 +279,7 @@ test('chapters and themes are searchable by name, and only as passages', () => {
   const passages = ctx.__passages;
   assert.equal(passages.filter(p => p.kind === 'chapter').length, 18,
                'every chapter is a passage result');
-  assert.equal(passages.filter(p => p.kind === 'theme').length, 186,
+  assert.equal(passages.filter(p => p.kind === 'theme').length, 189,
                'every theme is a passage result');
   // Match exactly the way passageHits() does: the stored exact + folded keys.
   const hit = (kind, query) => passages.filter(p => p.kind === kind &&

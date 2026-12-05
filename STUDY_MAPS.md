@@ -18,14 +18,14 @@ All 18 chapter maps are structurally reviewed. Chapters 1, 2 and 17 retain their
 | 10 | 10 | 11 | 5 |
 | 11 | 14 | 12 | 6 |
 | 12 | 8 | 6 | 4 |
-| 13 | 14 | 6 | 7 |
+| 13 | 14 | 7 | 7 |
 | 14 | 12 | 7 | 5 |
 | 15 | 11 | 5 | 5 |
 | 16 | 10 | 5 | 6 |
 | 17 | 11 | 11 | 5 |
-| 18 | 20 | 18 | 6 |
+| 18 | 20 | 20 | 6 |
 
-**Total: 208 → 186 themes; 700 individual pearls.**
+**Total: 208 → 189 themes; 700 individual pearls.**
 
 Five or six verses is a guideline, not a slicing algorithm. A heading marks an argumentative, descriptive or emotional turn—not a fixed number of verses.
 
@@ -232,84 +232,87 @@ Refined on 2026-12-04 (owner decision) into a crisp thematic storyline: split Ar
 5. **12.13–12.16 · The dear devotee: friendly, harmless, and steady** — Free of hatred, friendly, compassionate, content, and unpossessive, the dear devotee neither troubles the world nor is troubled by it—pure, capable, untroubled, and renouncing selfish undertakings.
 6. **12.17–12.20 · Even-minded, faithful devotees are exceedingly dear** — Beyond elation, anger, grief, and craving, equal to friend and foe, praise and blame, silent and content with whatever comes—those who follow this immortal dharma with faith are exceedingly dear.
 
-## Chapter 13 — 6 turns
+## Chapter 13 — 7 turns
 
-Replace fourteen fragments with six teaching turns: field, preparation for knowledge, knowable Brahman, nature/experiencer, paths to equal vision, and the untouched Self. Keep the complete Brahman portrait together.
+Refined on 2026-12-04 (owner decision) into a crisp thematic storyline: keep field and knower (13.01–13.06), knowledge-qualities (13.07–13.11), knowable Brahman (13.12–13.18), and prakṛti/puruṣa (13.19–13.23); split paths of realisation including hearing (13.24–13.25) from field-knower union and seeing the equal imperishable Lord (13.26–13.28); close on space/sun discernment.
 
-1. **13.1–13.6 · The field, its knower and its contents** — The body is the field; Kṛṣṇa is its knower in every field. The teaching names its sources, elements, senses, desires and changing experiences.
-2. **13.7–13.11 · The qualities that are themselves knowledge** — Humility, non-violence, restraint, detachment, devotion and sustained Self-knowledge prepare understanding. These dispositions are themselves declared knowledge.
-3. **13.12–13.18 · Brahman: the knowable light in every heart** — Beginningless Brahman pervades all, beyond senses and divisions, sustaining every being. It is the light of lights in every heart; knowing this leads to Kṛṣṇa’s being.
-4. **13.19–13.23 · Nature, the experiencer and release from birth** — Prakṛti acts and puruṣa experiences; attachment to the guṇas brings birth. Know the supreme witness in the body and the truth of nature to pass beyond rebirth.
-5. **13.24–13.28 · Different paths, one Lord in all beings** — Meditation, knowledge, action and faithful hearing lead to vision. All beings arise from the union of the field and its knower; seeing the imperishable Lord equally in every being, one does not harm the Self and reaches the goal.
-6. **13.29–13.34 · Nature acts; the Self illumines all, discernment frees** — Nature acts; the Self remains untouched like space and illumines the field like the sun. Seeing the one within the many and distinguishing field from knower brings freedom.
+1. **13.1–13.6 · The body is the field; know me as its knower** — The body is called the field, and Kṛṣṇa is the knower in every field. The seers sing its elements, senses, intellect, ego, and changing states of desire and aversion.
+2. **13.7–13.11 · The qualities that are themselves knowledge** — Humility, non-violence, forgiveness, service to the teacher, purity, detachment, unwavering devotion, and sustained Self-knowledge—these dispositions are declared to be knowledge itself.
+3. **13.12–13.18 · Brahman: the knowable light in every heart** — Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being.
+4. **13.19–13.23 · Nature acts, puruṣa experiences; knowing frees** — Both prakṛti and puruṣa are beginningless. Nature causes action while puruṣa experiences pleasure and pain; attachment to the guṇas drives rebirth. Knowing nature and the supreme witness within ends return.
+5. **13.24–13.25 · Paths to behold the Self—even through hearing** — Some behold the Self through meditation, others through knowledge, and others through karma-yoga. Even those who do not know these paths yet worship by faithfully hearing from others cross beyond death.
+6. **13.26–13.28 · See the same imperishable Lord in every being** — All beings arise from the union of the field and its knower. Seeing the imperishable Lord abiding equally in every perishing being, one truly sees, does not harm the Self, and reaches the supreme goal.
+7. **13.29–13.34 · Nature acts; the Self illumines all, discernment frees** — Prakṛti alone performs all actions; the Self remains unstained like space and lights the entire field as the sun lights the world. Discerning field from knower and release from nature brings supreme freedom.
 
 ## Chapter 14 — 7 turns
 
-Group the binding mechanisms, prevailing signs and consequences separately, rather than giving each two-verse observation its own theme. Preserve Arjuna’s question, the witness’s marks and devotion as distinct turns.
+Polished on 2026-12-04 (owner decision) for storyline clarity and Hindi honorific consistency: supreme knowledge and birth of beings, the three binding guṇas, recognising which prevails, fruit and rebirth, crossing them to immortality, Arjuna’s question on marks of the guṇātīta, and crossing the guṇas through undivided devotion.
 
-1. **14.1–14.4 · Liberating knowledge and the birth of beings** — The highest knowledge leads beyond creation and dissolution. Kṛṣṇa describes the great womb and himself as the seed-giving father of all forms.
-2. **14.5–14.9 · Three guṇas, three ways of binding** — Sattva binds through happiness and knowledge, rajas through craving and action, tamas through ignorance and inertia. All three bind the embodied Self.
-3. **14.10–14.13 · Recognise which guṇa is prevailing** — The guṇas overcome one another in turn. Illumination marks sattva; greed and restless activity mark rajas; darkness and confusion mark tamas.
-4. **14.14–14.18 · The guṇas shape fruit, rebirth and destiny** — A prevailing guṇa shapes the next birth and the fruit of action. Knowledge, greed and delusion lead respectively upward, to the middle, or downward.
-5. **14.19–14.20 · The guṇas act; the Self is beyond them** — The guṇas alone act; the Self is beyond them. The seer who knows this passes beyond birth, death, old age and sorrow to immortality.
-6. **14.21–14.25 · Arjuna asks; the marks of one beyond the guṇas** — Arjuna asks how such a person is known, lives and crosses the guṇas. Kṛṣṇa answers: no hatred or craving, a steady witness, equal in pleasure and pain, honour and disgrace, friend and foe.
-7. **14.26–14.27 · Devotion crosses the guṇas to Brahman** — Unwavering devotion to Kṛṣṇa crosses the guṇas and makes one fit for Brahman. He is the basis of immortality, eternal dharma and absolute bliss.
+1. **14.1–14.4 · Supreme knowledge and the birth of all beings** — This supreme knowledge frees sages from birth at creation and turmoil at dissolution. Great prakṛti is the womb into which the Lord places the seed—he is the seed-giving father of all forms.
+2. **14.5–14.9 · Three guṇas, three ways of binding the soul** — Sattva, rajas, and tamas bind the imperishable embodied Self: sattva through attachment to joy and knowledge, rajas through craving and action, and tamas through ignorance, sloth, and heedlessness.
+3. **14.10–14.13 · Recognise which guṇa is prevailing** — The three guṇas continually overpower one another. Clear illumination signals rising sattva; greed, restless drive, and craving mark rajas; darkness, inertia, and delusion show tamas prevailing.
+4. **14.14–14.18 · The guṇas shape fruit, rebirth, and destiny** — The prevailing guṇa shapes both action’s fruit and the next birth. Sattva yields purity and rises upward; rajas brings sorrow and stays midway; tamas breeds ignorance and sinks downward.
+5. **14.19–14.20 · See the guṇas act; cross them to immortality** — Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality.
+6. **14.21–14.25 · Arjuna asks; the marks of one beyond the guṇas** — Arjuna asks the signs, conduct, and path of one who transcends the guṇas. The answer: neither hating nor craving light, activity, or delusion, seated as an unshaken witness—equal in joy and pain, gold and stone, praise and blame.
+7. **14.26–14.27 · Undivided devotion crosses the guṇas to Brahman** — Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss.
 
 ## Chapter 15 — 5 turns
 
-Keep cutting the tree with seeking its source; group the whole soul-journey and its recognition. Join light, nourishment, digestion and knowledge as divine sustenance; gather the three-person distinction and conclusion.
+Polished on 2026-12-04 (owner decision) for storyline clarity: cutting the inverted world-tree, the self-luminous abode of no return, the soul’s journey across bodies, the Lord sustaining world/body/memory, and the Supreme Person (Puruṣottama).
 
-1. **15.1–15.4 · Cut the world-tree and seek its source** — The upside-down tree grows through guṇas and attachment to action. Cut its roots with detachment, then seek the primal Person and the state without return.
-2. **15.5–15.6 · Who reaches the imperishable abode** — Free of pride, delusion, attachment and opposing pleasures, the undeluded reach the supreme abode. Neither sun, moon nor fire lights it; there is no return.
-3. **15.7–15.11 · The soul’s journey and the eyes that see it** — The living soul — as if an eternal portion of Kṛṣṇa — carries mind and senses from body to body, as wind carries fragrance. The disciplined see this; the deluded fail to recognise it.
-4. **15.12–15.15 · The Lord sustains world, body and understanding** — Light, nourishment, digestion, memory, knowledge and forgetfulness arise from Kṛṣṇa. Seated in every heart, he is the one to be known through the Vedas.
-5. **15.16–15.20 · The Supreme Person beyond both kinds of being** — Beyond the perishable and imperishable stands the sustaining Supreme Person. Knowing Kṛṣṇa as Puruṣottama brings wholehearted worship and completes this secret teaching.
+1. **15.1–15.4 · Cut the inverted world-tree and seek its source** — The imperishable aśvattha tree grows roots above and branches below, nourished by the guṇas and karma’s bonds. Cut its deep roots with firm detachment, then seek the primal Person and the goal of no return.
+2. **15.5–15.6 · The self-luminous abode of no return** — Free of pride, delusion, and attachment, ever steady in the Self beyond pleasure and pain, the wise reach that supreme abode—neither sun, moon, nor fire lights it, and none who go there return.
+3. **15.7–15.11 · The soul’s journey—and who has eyes to see it** — An eternal portion of the Lord becomes the living soul, drawing mind and senses across bodies as wind carries scent. Striving yogis see it clearly; the deluded and unrefined miss it completely.
+4. **15.12–15.15 · I sustain world, body, and the heart’s memory** — The radiance of sun, moon, and fire, earth’s nourishment, digestive fire, and memory, knowledge, and forgetfulness all flow from Kṛṣṇa—seated in every heart as the one to be known through the Vedas.
+5. **15.16–15.20 · The Supreme Person beyond perishable and imperishable** — Beyond both the perishable and imperishable stands the sustaining Supreme Person, Puruṣottama. Knowing Kṛṣṇa thus brings wholehearted worship, full wisdom, and completion of this most secret teaching.
 
 ## Chapter 16 — 5 turns
 
-Make the five turns explicit: contrasting natures, false worldview, craving/boast, empty worship and downfall, then the practical exit. Never split the continuous self-boast in 13–15.
+Polished on 2026-12-04 (owner decision) for storyline clarity: divine vs. demoniac natures, the godless worldview, desire and boasting, hollow sacrifice and downward fall, closing hell’s three gates and letting scripture guide action.
 
-1. **16.1–16.5 · Divine and demoniac: freedom or bondage** — The divine qualities are set against hypocrisy, pride and anger. One nature frees, the other binds; Kṛṣṇa reassures Arjuna that he is born to the divine.
-2. **16.6–16.10 · A false view becomes destructive conduct** — The demoniac reject truth, purity, a foundation and a Lord. Insatiable desire and false conviction turn that worldview into harmful deeds.
-3. **16.11–16.16 · Desire, boast and the net of delusion** — Boundless worry and unjust gain feed the boast of wealth, power and superiority. Entangled in desire and false self-praise, the deluded fall into misery.
-4. **16.17–16.20 · Empty sacrifice and hatred deepen the fall** — Sacrifice becomes display without rule; ego turns to hatred of the Lord in oneself and others. Repeated demoniac births carry this conduct downward.
-5. **16.21–16.24 · Close hell’s gates and let scripture guide action** — Abandon desire, anger and greed—the three gates of ruin. Do not follow impulse alone; scripture must guide what to do and what not to do.
+1. **16.1–16.5 · Divine nature frees, demoniac binds—do not grieve** — Fearlessness, purity, non-violence, truth, and compassion define the divine nature, set against hypocrisy, arrogance, pride, and anger. One leads to freedom, the other to bondage—Arjuna is born to the divine.
+2. **16.6–16.10 · A godless view turns into destructive conduct** — Those of demoniac nature lack truth, purity, and right conduct, claiming the world rests on no foundation and no Lord. Gripped by insatiable desire, pride, and false vows, they act to ruin the world.
+3. **16.11–16.16 · Desire, boasting, and the net of delusion** — Burdened by endless cares and chasing wealth unjustly for pleasure, they boast of conquest, power, and superiority—“who is equal to me?” Caught in delusion’s net, they fall into a foul hell.
+4. **16.17–16.20 · Empty sacrifice and hatred deepen the fall** — Stubborn and intoxicated with wealth, they offer hollow sacrifices for show and hate the Lord dwelling in their own and others’ bodies. Cast repeatedly into demoniac wombs, they sink to the lowest state.
+5. **16.21–16.24 · Close hell’s gates and let scripture guide action** — Desire, anger, and greed are the triple gate to hell and ruin of the self—abandon all three. Rejecting scripture to follow impulse brings no joy or perfection; let scripture guide what to do and avoid.
 
 ## Chapter 17 — 11 turns
 
-The previously reviewed pilot map and teaching copy are retained.
+Preserved map (11 turns), polished on 2026-12-04 (owner decision) for storyline clarity, typographic quotes, and Hindi grammar fix (`17.28` `किए कर्म का`).
 
-1. **17.1–17.3 · Faith takes three forms, shaped by nature** — Arjuna asks about those who worship with faith but without following scripture; Kṛṣṇa replies that faith is threefold and follows each person's nature.
-2. **17.4 · Three kinds of worshippers** — Sāttvic people worship the gods; rājasic people worship yakṣas and rākṣasas; tāmasic people worship ghosts and spirits.
-3. **17.5–17.6 · Those who torture themselves are demoniac** — Driven by hypocrisy, ego and desire, some perform unscriptural austerities that torment the body and the Lord dwelling within it; their resolve is demoniac.
-4. **17.7 · Threefold food, sacrifice, austerity and gift** — Food, sacrifice, austerity and gifts each have three forms; hear how they differ.
-5. **17.8–17.10 · The food each nature loves** — Food dear to each is threefold — sāttvic, rājasic and tāmasic; hear what each is.
-6. **17.11–17.13 · Sacrifice by rule, for reward, or without faith** — Sāttvic sacrifice follows scriptural rule without desire for fruit; rājasic sacrifice seeks fruit or display; tāmasic sacrifice lacks rule, food offerings, mantra, fees and faith.
-7. **17.14–17.16 · Austerity of the body, speech and mind** — Austerity is threefold: of the body, of speech, and of the mind.
-8. **17.17–17.19 · Three kinds of austerity** — Austerity performed with supreme faith and without desire for fruit is sāttvic; austerity for honour and display is rājasic; austerity involving self-torture is tāmasic.
-9. **17.20–17.22 · Three kinds of giving** — Sāttvic giving is made to a worthy recipient at the right time and place without expectation; rājasic giving seeks a return or is reluctant; tāmasic giving is disrespectful and contemptuous.
-10. **17.23–17.27 · Om, Tat, Sat: the words that make an act sacred** — Om, Tat and Sat are the threefold designation of Brahman. Om marks the start of prescribed sacrifice, giving and austerity; acts done with Tat are performed without desire for fruit; Sat denotes reality, goodness and steadfastness.
-11. **17.28 · Without faith, an act counts for nothing** — Anything offered, given, performed or done without faith is called Asat; it has no value here or hereafter.
+1. **17.1–17.3 · Faith takes three forms, shaped by nature** — Arjuna asks about those who worship with faith while setting aside scripture’s rule. The reply: faith is threefold—sāttvic, rājasic, or tāmasic—and follows each person’s nature; one is what one’s faith is.
+2. **17.4–17.4 · What each nature worships** — Sāttvic people worship the gods; rājasic people worship yakṣas and rākṣasas; tāmasic people worship ghosts and spirits.
+3. **17.5–17.6 · Self-tormenting austerities are demoniac** — Driven by hypocrisy, ego, and desire, those who perform harsh, unscriptural austerities that torment the body and the Lord within it have a demoniac resolve.
+4. **17.7–17.7 · Food, sacrifice, austerity, and giving are threefold** — Food, sacrifice, austerity, and giving each divide into three kinds according to nature; hear how they differ.
+5. **17.8–17.10 · The food each nature loves** — Sāttvic food supports life, strength, and health; rājasic food is overly sharp, sour, or hot and brings pain; tāmasic food is stale, tasteless, impure, or spoiled.
+6. **17.11–17.13 · Sacrifice by rule, for reward, or without faith** — Sāttvic sacrifice follows scriptural rule as duty without longing for fruit; rājasic sacrifice seeks reward or display; tāmasic sacrifice lacks rule, food offerings, mantra, gifts, and faith.
+7. **17.14–17.16 · Austerity of body, speech, and mind** — Bodily austerity joins reverence, purity, and non-violence; speech is truthful, pleasant, and beneficial; mental austerity cultivates serenity, gentleness, self-control, and purity of heart.
+8. **17.17–17.19 · Three kinds of austerity** — Practised with supreme faith and no desire for fruit, austerity is sāttvic; done for honour and display, rājasic; driven by blind obstinacy to harm oneself or another, tāmasic.
+9. **17.20–17.22 · Three kinds of giving** — Sāttvic giving is offered to a worthy recipient at the right time and place expecting nothing back; rājasic giving seeks return or feels reluctant; tāmasic giving is disrespectful and contemptuous.
+10. **17.23–17.27 · Om, Tat, Sat: Brahman’s threefold mark** — Om, Tat, and Sat form the threefold designation of Brahman. Om begins prescribed sacrifice, giving, and austerity; Tat marks acts free of fruit-seeking; Sat denotes reality, goodness, and steadfastness.
+11. **17.28–17.28 · Without faith, an act counts for nothing** — Anything offered, given, practised, or done without faith is called Asat—it has no value here or hereafter.
 
-## Chapter 18 — 18 turns
+## Chapter 18 — 20 turns
 
-Gather the opening definition and retained duties; complete the five-causes discussion before the knowledge classification. Pair action with doer, separate preparation for Brahman from mature devotion, and keep reflection before the final secret.
+Refined on 2026-12-04 (owner decision) into a crisp 20-turn thematic storyline: opening sannyāsa vs. tyāga, threefold relinquishment, and the five causes of action; split action (18.23–18.25) from the doer (18.26–18.28) so each guṇa-triad stands alone; follow with intellect, resolve, happiness, natural duties, worship through work, renunciation, and supreme devotion; split surrendering work for grace (18.56–18.58) from nature compelling ego (18.59–18.60); close on refuge, final promise, transmission, Arjuna’s clarity, and Sañjaya’s assurance.
 
-1. **18.1–18.6 · Sannyāsa and tyāga: not abandonment of purifying duties** — Arjuna asks about sannyāsa and tyāga. Kṛṣṇa distinguishes desired action from its fruits: sacrifice, giving and austerity must continue, without attachment.
-2. **18.7–18.12 · Three kinds of relinquishment and their fruits** — Deluded abandonment is tāmasic, fear-driven abandonment rājasic; duty without attachment is sāttvic. True relinquishment gives up the fruit, not all bodily action.
-3. **18.13–18.17 · Five causes, not the Self alone, produce action** — Body, agent, instruments, effort and destiny accomplish action. Mistaking the Self alone for the doer is ignorance; freedom from ego removes bondage.
-4. **18.18–18.22 · Knowledge under the three guṇas** — After naming the impulse and basis of action, Kṛṣṇa classifies knowledge: seeing the one, seeing separate beings, or clinging to a fragment as the whole.
-5. **18.23–18.28 · Action and doer under the three guṇas** — Compare action with its doer: duty and steadiness without ego, craving and agitation, or deluded action with heedlessness and a lazy doer.
-6. **18.29–18.32 · Three intellects distinguish—or distort—duty** — The intellect may clearly distinguish action, duty, fear and freedom; recognise them imperfectly; or invert right and wrong under darkness.
-7. **18.33–18.35 · Three kinds of fortitude: steady, fruit-seeking, stubborn** — Fortitude holds mind and senses steadily, clings to aims for their fruit, or refuses to release sleep, fear and sorrow. The guṇas shape what persists.
-8. **18.36–18.39 · Happiness changes from poison to nectar—or back** — Sāttvic happiness matures from difficulty into clarity; rājasic pleasure reverses into pain. Tāmasic happiness deludes through sleep, sloth and heedlessness.
-9. **18.40–18.44 · Nature gives different duties to different lives** — No being is free of the guṇas. The four varṇas’ duties express qualities born of nature: wisdom, courage, livelihood and service.
-10. **18.45–18.48 · One’s own work becomes worship and perfection** — Worship the source of beings through your own duty. Natural work, even imperfect, need not be abandoned: every undertaking has faults like fire has smoke.
-11. **18.49–18.53 · Renunciation prepares one for Brahman** — Freedom from attachment leads to freedom from action. Purified intellect, restraint, solitude, meditation and release of ego make one fit for Brahman.
-12. **18.54–18.55 · Serenity opens to supreme devotion** — The Brahman-realised one is serene, equal to all, without grief or craving. Supreme devotion reveals Kṛṣṇa in truth and leads into him.
-13. **18.56–18.60 · Dedicate action; ego cannot defeat nature** — Resting in Kṛṣṇa, dedicate every act and cross difficulties by grace. An ego-driven refusal to fight is vain: one’s own nature still compels action.
-14. **18.61–18.63 · Refuge in the heart; reflect and choose** — The Lord dwells in every heart: take refuge wholly for peace. Kṛṣṇa then asks Arjuna to reflect fully on the teaching and act as he chooses.
-15. **18.64–18.66 · The final promise: surrender and do not grieve** — Out of love, Kṛṣṇa gives the supreme secret: fix your mind on him, worship and bow. Take refuge in him alone; he promises freedom from all sin.
-16. **18.67–18.71 · Who may receive, teach and hear this dialogue** — Do not give this teaching to one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Devoted teaching, study and faithful hearing are honoured; even the listener is freed.
-17. **18.72–18.73 · Arjuna has heard; doubt gone, he will act** — Kṛṣṇa asks whether the teaching was heard and delusion removed. Arjuna answers that memory is restored, doubt is gone, and he will act as instructed.
-18. **18.74–18.78 · Sañjaya’s remembrance and final assurance** — Sañjaya rejoices in the dialogue and vision heard through Vyāsa’s grace. His closing assurance joins Kṛṣṇa and Arjuna with prosperity, victory and steadfast wisdom.
+1. **18.1–18.6 · Sannyāsa and tyāga: never drop purifying duty** — Arjuna asks how sannyāsa differs from tyāga. Sannyāsa drops desire-driven acts; tyāga drops all fruits. Sacrifice, giving, and austerity purify the wise—perform them without attachment or craving for results.
+2. **18.7–18.12 · Three kinds of relinquishment and their fruits** — Dropping duty from delusion is tāmasic; from fear of hardship, rājasic; doing duty because it ought to be done, without attachment, is sāttvic. Since the embodied cannot drop all action, renounce its fruit.
+3. **18.13–18.17 · Five causes, not the Self alone, produce action** — Ground, agent, instruments, efforts, and providence are the five causes of every act. Taking the pure Self alone as doer is mistaken; free of ego and taint, one neither kills nor is bound.
+4. **18.18–18.22 · Knowledge under the three guṇas** — After naming the three impulses and bases of action, Kṛṣṇa distinguishes threefold knowledge: seeing one undivided reality in all beings, seeing only separate fragments, or clinging irrationally to a part as the whole.
+5. **18.23–18.25 · Action under the three guṇas** — Sāttvic action performs ordained duty without attachment, liking, or hatred; rājasic action chases desire with ego and heavy strain; tāmasic action begins in delusion, blind to consequence, loss, or harm.
+6. **18.26–18.28 · The doer under the three guṇas** — The sāttvic agent is unattached, ego-free, resolute, and steady in success or failure; the rājasic agent is impassioned, greedy, and swayed by joy and grief; the tāmasic agent is unruly, stubborn, deceitful, and slothful.
+7. **18.29–18.32 · Three intellects discern—or distort—duty** — Sāttvic intellect clearly knows action and restraint, duty and fear, bondage and freedom; rājasic intellect judges right and wrong imperfectly; tāmasic intellect, wrapped in darkness, takes wrong for right.
+8. **18.33–18.35 · Three kinds of resolve: steady, grasping, stubborn** — Sāttvic fortitude holds mind, breath, and senses steadily in yoga; rājasic fortitude clings to duty, pleasure, and wealth for their fruit; tāmasic fortitude refuses to let go of sleep, fear, grief, and conceit.
+9. **18.36–18.39 · Happiness: poison to nectar—or nectar to poison** — Sāttvic joy tastes like poison at first yet ripens into nectar born of serene clarity; rājasic pleasure begins like nectar from sense contact and turns to poison; tāmasic pleasure deludes through sleep and sloth.
+10. **18.40–18.44 · Nature gives different duties to different lives** — No being on earth or in heaven is free of the three guṇas. The duties of the four orders reflect qualities born of each person’s own nature—wisdom, courage, livelihood, and service.
+11. **18.45–18.48 · Your own duty becomes worship and perfection** — Devoted to your own natural duty, worship the source of all beings and attain perfection. Never abandon innate work even if flawed—every undertaking carries faults, just as fire carries smoke.
+12. **18.49–18.53 · Renunciation readies the heart for Brahman** — With unattached intellect and conquered self, one reaches actionless perfection. Clear wisdom, firm restraint, solitude, measured food, meditation, and shedding ego, pride, and possessiveness make one fit for Brahman.
+13. **18.54–18.55 · Serenity in Brahman opens to supreme devotion** — Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once.
+14. **18.56–18.58 · Surrender all work and cross hardship by grace** — Taking refuge in Kṛṣṇa, mentally dedicate every action to him and attain the eternal state by grace. Keep your mind fixed on him to cross every obstacle; refusing to listen out of ego leads to ruin.
+15. **18.59–18.60 · Ego’s refusal fails: nature compels you to act** — If out of ego you say “I will not fight,” that resolve is vain—your own nature will drive you. Bound by duty born of your innate qualities, even what delusion rejects you will helplessly do.
+16. **18.61–18.63 · Refuge in the heart; now reflect and choose** — The Lord abides in every heart, turning all beings as on a wheel through māyā. Take refuge in him with your whole being for supreme peace; then reflect fully on this deepest secret and act as you choose.
+17. **18.64–18.66 · The final promise: surrender and do not grieve** — Out of deep love, Kṛṣṇa shares his supreme word: fix your mind on him, be devoted, worship, and bow. Abandon all dharmas and take refuge in him alone—he promises freedom from all sin; do not grieve.
+18. **18.67–18.71 · Who may receive, teach, and hear this dialogue** — Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Teaching devotees brings supreme love, studying is knowledge-worship, and even the faithful listener is freed.
+19. **18.72–18.73 · Arjuna has heard; doubt gone, he will act** — Kṛṣṇa asks whether Arjuna listened with one-pointed mind and if his delusion has vanished. Arjuna answers that by grace his delusion is destroyed, memory is restored, doubts are gone—he will act according to his word.
+20. **18.74–18.78 · Sañjaya’s joy and closing assurance** — By Vyāsa’s grace Sañjaya heard this wondrous dialogue. Remembering both the words and Hari’s cosmic form fills him with joy; wherever Kṛṣṇa and Arjuna stand, there abide fortune, victory, glory, and firm morality.

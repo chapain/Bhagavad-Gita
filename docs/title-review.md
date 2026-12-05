@@ -909,15 +909,15 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 11.t10 | Overjoyed to witness what was never seen before yet shaken with fear, Arjuna begs to behold the familiar crowned, four-armed form bearing mace and discus. | 11.45–11.46 | ☐ | ☐ | ☐ |
 |  | 12.t3 | Kṛṣṇa swiftly lifts out of the ocean of mortal birth those who surrender all actions and meditate on him with undivided yoga. Fix mind and intellect in him, and live in him without doubt. | 12.06–12.08 | ☐ | ☐ | ☐ |
 |  | 12.t4 | A graded path meets each seeker: if steady focus is hard, practise regularly; if that is hard, work for Kṛṣṇa; if even that fails, renounce action’s fruits—from renunciation peace follows at once. | 12.09–12.12 | ☐ | ☐ | ☐ |
-|  | 13.t3 | Beginningless Brahman pervades all, beyond senses and divisions, sustaining every being. It is the light of lights in every heart; knowing this leads to Kṛṣṇa’s being. | 13.12–13.18 | ☐ | ☐ | ☐ |
-|  | 14.t5 | Seeing the guṇas as the only agents and knowing the one beyond them, the seer attains Kṛṣṇa’s being. Transcending the guṇas, the embodied one reaches immortality beyond birth, death, old age and sorrow. | 14.19–14.20 | ☐ | ☐ | ☐ |
-|  | 14.t7 | Unwavering devotion to Kṛṣṇa crosses the guṇas and makes one fit for Brahman. He is the basis of immortality, eternal dharma and absolute bliss. | 14.26–14.27 | ☐ | ☐ | ☐ |
-|  | 15.t4 | Light, nourishment, digestion, memory, knowledge and forgetfulness arise from Kṛṣṇa. Seated in every heart, he is the one to be known through the Vedas. | 15.12–15.15 | ☐ | ☐ | ☐ |
-|  | 15.t5 | Beyond the perishable and imperishable stands the sustaining Supreme Person. Knowing Kṛṣṇa as Puruṣottama brings wholehearted worship and completes this secret teaching. | 15.16–15.20 | ☐ | ☐ | ☐ |
-|  | 18.t12 | The Brahman-realised one is serene, equal to all, without grief or craving. Supreme devotion reveals Kṛṣṇa in truth and leads into him. | 18.54–18.55 | ☐ | ☐ | ☐ |
-|  | 18.t13 | Resting in Kṛṣṇa, dedicate every act and cross difficulties by grace. An ego-driven refusal to fight is vain: one’s own nature still compels action. | 18.56–18.60 | ☐ | ☐ | ☐ |
-|  | 18.t15 | Out of love, Kṛṣṇa gives the supreme secret: fix your mind on him, worship and bow. Take refuge in him alone; he promises freedom from all sin. | 18.64–18.66 | ☐ | ☐ | ☐ |
-|  | 18.t16 | Do not give this teaching to one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Devoted teaching, study and faithful hearing are honoured; even the listener is freed. | 18.67–18.71 | ☐ | ☐ | ☐ |
+|  | 13.t3 | Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being. | 13.12–13.18 | ☐ | ☐ | ☐ |
+|  | 14.t5 | Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality. | 14.19–14.20 | ☐ | ☐ | ☐ |
+|  | 14.t7 | Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss. | 14.26–14.27 | ☐ | ☐ | ☐ |
+|  | 15.t4 | The radiance of sun, moon, and fire, earth’s nourishment, digestive fire, and memory, knowledge, and forgetfulness all flow from Kṛṣṇa—seated in every heart as the one to be known through the Vedas. | 15.12–15.15 | ☐ | ☐ | ☐ |
+|  | 15.t5 | Beyond both the perishable and imperishable stands the sustaining Supreme Person, Puruṣottama. Knowing Kṛṣṇa thus brings wholehearted worship, full wisdom, and completion of this most secret teaching. | 15.16–15.20 | ☐ | ☐ | ☐ |
+|  | 18.t13 | Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once. | 18.54–18.55 | ☐ | ☐ | ☐ |
+|  | 18.t14 | Taking refuge in Kṛṣṇa, mentally dedicate every action to him and attain the eternal state by grace. Keep your mind fixed on him to cross every obstacle; refusing to listen out of ego leads to ruin. | 18.56–18.58 | ☐ | ☐ | ☐ |
+|  | 18.t17 | Out of deep love, Kṛṣṇa shares his supreme word: fix your mind on him, be devoted, worship, and bow. Abandon all dharmas and take refuge in him alone—he promises freedom from all sin; do not grieve. | 18.64–18.66 | ☐ | ☐ | ☐ |
+|  | 18.t18 | Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Teaching devotees brings supreme love, studying is knowledge-worship, and even the faithful listener is freed. | 18.67–18.71 | ☐ | ☐ | ☐ |
 
 ### name-not-in-verse — theme summary across 2 verses: check the scene (1)
 
@@ -935,7 +935,7 @@ once, with the verse range, rather than repeated in the prose below.
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
-|  | 18.t4 | After naming the impulse and basis of action, Kṛṣṇa classifies knowledge: seeing the one, seeing separate beings, or clinging to a fragment as the whole. | 18.18–18.22 | ☐ | ☐ | ☐ |
+|  | 18.t4 | After naming the three impulses and bases of action, Kṛṣṇa distinguishes threefold knowledge: seeing one undivided reality in all beings, seeing only separate fragments, or clinging irrationally to a part as the whole. | 18.18–18.22 | ☐ | ☐ | ☐ |
 
 ---
 

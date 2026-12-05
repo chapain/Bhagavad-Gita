@@ -246,7 +246,7 @@ for (const [ci, ch] of DATA.entries()) {
   if(ci < 17) assert(foot.includes(`onclick="showChapter(${ci + 1})"`), `chapter ${ch.num}: next chapter`);
   else assert(!foot.includes('stage-next-ch'), 'chapter 18: no next chapter');
 }
-assert.equal(themesSeen, 186, 'every theme of the book was put on the stage');
+assert.equal(themesSeen, 189, 'every theme of the book was put on the stage');
 assert.equal(portraitsRead, 18, 'every chapter\'s first row opens its first verse');
 assert.equal(typeof ctx.App.views.theme, 'function', 'the stage is reachable through the frozen App.views');
 assert(ctx.App.views.theme === ctx.showThemeStage && ctx.App.views.themeStep === ctx.themeStep,

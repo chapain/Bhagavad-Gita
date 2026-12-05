@@ -16,14 +16,14 @@
     {
       "range": "13.01–13.06",
       "titles": {
-        "en": "The field, its knower and its contents",
-        "ne": "क्षेत्र, क्षेत्रज्ञ र क्षेत्रका तत्त्व",
-        "hi": "क्षेत्र, क्षेत्रज्ञ और क्षेत्र के तत्त्व"
+        "en": "The body is the field; know me as its knower",
+        "ne": "शरीर क्षेत्र हो; मलाई सबै क्षेत्रको क्षेत्रज्ञ जान",
+        "hi": "शरीर क्षेत्र है; मुझे सब क्षेत्रों का क्षेत्रज्ञ जानो"
       },
       "descs": {
-        "en": "The body is the field; Kṛṣṇa is its knower in every field. The teaching names its sources, elements, senses, desires and changing experiences.",
-        "ne": "शरीर क्षेत्र हो; कृष्ण सबै क्षेत्रका क्षेत्रज्ञ हुनुहुन्छ। शिक्षाले यसको प्रमाण, तत्त्व, इन्द्रिय, इच्छा र परिवर्तनशील अनुभूति बताउँछ।",
-        "hi": "शरीर क्षेत्र है; कृष्ण सभी क्षेत्रों के क्षेत्रज्ञ हैं। शिक्षा उसके प्रमाण, तत्त्व, इंद्रियाँ, इच्छाएँ और परिवर्तनशील अनुभव बताती है।"
+        "en": "The body is called the field, and Kṛṣṇa is the knower in every field. The seers sing its elements, senses, intellect, ego, and changing states of desire and aversion.",
+        "ne": "शरीरलाई क्षेत्र भनिन्छ, र कृष्ण सबै क्षेत्रका क्षेत्रज्ञ हुनुहुन्छ। ऋषिहरूले यसका तत्त्व, इन्द्रिय, बुद्धि, अहङ्कार तथा इच्छा-द्वेषका विकार गाएका छन्।",
+        "hi": "शरीर को क्षेत्र कहा जाता है, और कृष्ण सभी क्षेत्रों के क्षेत्रज्ञ हैं। ऋषियों ने इसके तत्त्व, इंद्रियाँ, बुद्धि, अहंकार तथा इच्छा-द्वेष के विकार गाए हैं।"
       },
       "parts": [
         {
@@ -1037,13 +1037,13 @@
       "range": "13.07–13.11",
       "titles": {
         "en": "The qualities that are themselves knowledge",
-        "ne": "ज्ञान भनिएका आचरण",
-        "hi": "ज्ञान कहलाने वाले आचरण"
+        "ne": "ज्ञान भनिएका आचरण र गुणहरू",
+        "hi": "ज्ञान कहलाने वाले आचरण और गुण"
       },
       "descs": {
-        "en": "Humility, non-violence, restraint, detachment, devotion and sustained Self-knowledge prepare understanding. These dispositions are themselves declared knowledge.",
-        "ne": "विनय, अहिंसा, संयम, अनासक्ति, भक्ति र आत्मज्ञानको निरन्तर निष्ठाले बोध तयार गर्छन्। यी आचरणलाई नै ज्ञान भनिएको छ।",
-        "hi": "विनय, अहिंसा, संयम, अनासक्ति, भक्ति और आत्मज्ञान की निरंतर निष्ठा बोध की तैयारी हैं। इन आचरणों को ही ज्ञान कहा गया है।"
+        "en": "Humility, non-violence, forgiveness, service to the teacher, purity, detachment, unwavering devotion, and sustained Self-knowledge—these dispositions are declared to be knowledge itself.",
+        "ne": "विनय, अहिंसा, क्षमा, गुरुसेवा, शुद्धि, अनासक्ति, अनन्य भक्ति र आत्मज्ञानमा निरन्तर निष्ठा—यी आचरणलाई नै ज्ञान भनिएको छ।",
+        "hi": "विनय, अहिंसा, क्षमा, गुरुसेवा, शुद्धि, अनासक्ति, अनन्य भक्ति और आत्मज्ञान में निरंतर निष्ठा—इन्हीं आचरणों को ज्ञान कहा गया है।"
       },
       "parts": [
         {
@@ -1673,9 +1673,9 @@
         "hi": "ब्रह्म: हर हृदय की ज्ञेय ज्योति"
       },
       "descs": {
-        "en": "Beginningless Brahman pervades all, beyond senses and divisions, sustaining every being. It is the light of lights in every heart; knowing this leads to Kṛṣṇa’s being.",
-        "ne": "अनादि ब्रह्म इन्द्रिय र विभाजनभन्दा पर भएर सबैमा व्याप्त र सबैको आधार छ। त्यो हरेक हृदयको ज्योतिहरूको ज्योति हो; यो ज्ञानले कृष्णको भावमा पुर्‍याउँछ।",
-        "hi": "अनादि ब्रह्म इंद्रियों और विभाजन से परे सबमें व्याप्त और सबका आधार है। वह हर हृदय में ज्योतियों की ज्योति है; यह ज्ञान कृष्ण के भाव तक ले जाता है।"
+        "en": "Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being.",
+        "ne": "अनादि ब्रह्म इन्द्रियभन्दा पर रहेर पनि सबैलाई धान्छ, अविभक्त भएर पनि विभक्तझैँ देखिन्छ। यो हरेक हृदयमा ज्योतिको ज्योति हो; यसलाई जान्ने भक्त कृष्णको भाव पाउँछ।",
+        "hi": "अनादि ब्रह्म इंद्रियों से परे रहकर भी सबको धारण करता है, अविभक्त होकर भी विभक्त सा दिखता है। वह हर हृदय में ज्योतियों की ज्योति है; इसे जानकर भक्त कृष्ण का भाव पाता है।"
       },
       "parts": [
         {
@@ -2796,14 +2796,14 @@
     {
       "range": "13.19–13.23",
       "titles": {
-        "en": "Nature, the experiencer and release from birth",
-        "ne": "प्रकृति, भोक्ता र पुनर्जन्मबाट मुक्ति",
-        "hi": "प्रकृति, भोक्ता और पुनर्जन्म से मुक्ति"
+        "en": "Nature acts, puruṣa experiences; knowing frees",
+        "ne": "प्रकृतिले कर्म गर्छ, पुरुष भोक्ता; जान्दा मुक्ति",
+        "hi": "प्रकृति कर्म करती है, पुरुष भोक्ता; जानने से मुक्ति"
       },
       "descs": {
-        "en": "Prakṛti acts and puruṣa experiences; attachment to the guṇas brings birth. Know the supreme witness in the body and the truth of nature to pass beyond rebirth.",
-        "ne": "प्रकृति कर्मको कारण र पुरुष सुख-दुःखको भोक्ता हो; गुणासक्तिले जन्म हुन्छ। देहको परम साक्षी र प्रकृतिको तत्त्व जानेर पुनर्जन्मबाट पार हुन्छ।",
-        "hi": "प्रकृति कर्म का कारण और पुरुष सुख-दुःख का भोक्ता है; गुणासक्ति जन्म लाती है। देह के परम साक्षी और प्रकृति का तत्त्व जानकर पुनर्जन्म से पार होते हैं।"
+        "en": "Both prakṛti and puruṣa are beginningless. Nature causes action while puruṣa experiences pleasure and pain; attachment to the guṇas drives rebirth. Knowing nature and the supreme witness within ends return.",
+        "ne": "प्रकृति र पुरुष दुवै अनादि छन्। प्रकृति कार्यकारणको हेतु र पुरुष सुख-दुःखको भोक्ता हो; गुणासक्तिले जन्म हुन्छ। प्रकृति र देहस्थ परम साक्षीलाई जान्ने फेरि जन्मिँदैन।",
+        "hi": "प्रकृति और पुरुष दोनों अनादि हैं। प्रकृति कार्य-कारण का हेतु और पुरुष सुख-दुःख का भोक्ता है; गुणासक्ति से जन्म होता है। प्रकृति और देहस्थ परम साक्षी को जानने वाला फिर नहीं जन्मता।"
       },
       "parts": [
         {
@@ -3608,16 +3608,16 @@
       ]
     },
     {
-      "range": "13.24–13.28",
+      "range": "13.24–13.25",
       "titles": {
-        "en": "Different paths, one Lord in all beings",
-        "ne": "फरक मार्ग, सबैमा एउटै प्रभु",
-        "hi": "भिन्न मार्ग, सबमें एक प्रभु"
+        "en": "Paths to behold the Self—even through hearing",
+        "ne": "आत्मदर्शनका मार्ग—श्रद्धाले सुनेर पनि मुक्ति",
+        "hi": "आत्मदर्शन के मार्ग—श्रद्धा से सुनकर भी मुक्ति"
       },
       "descs": {
-        "en": "Meditation, knowledge, action and faithful hearing lead to vision. All beings arise from the union of the field and its knower; seeing the imperishable Lord equally in every being, one does not harm the Self and reaches the goal.",
-        "ne": "ध्यान, ज्ञान, कर्म र श्रद्धापूर्ण श्रवणले दर्शनतिर लैजान्छन्। सबै प्राणी क्षेत्र र क्षेत्रज्ञको संयोगबाट उत्पन्न हुन्छन्। सबै प्राणीमा समान रूपमा स्थित अविनाशी प्रभुलाई देख्दा आत्मालाई हानि नगरी परमगति पाइन्छ।",
-        "hi": "ध्यान, ज्ञान, कर्म और श्रद्धापूर्ण श्रवण दर्शन तक ले जाते हैं। सभी प्राणी क्षेत्र और क्षेत्रज्ञ के संयोग से उत्पन्न होते हैं। सभी प्राणियों में समान रूप से स्थित अविनाशी प्रभु को देखकर आत्मा को हानि पहुँचाए बिना परमगति मिलती है।"
+        "en": "Some behold the Self through meditation, others through knowledge, and others through karma-yoga. Even those who do not know these paths yet worship by faithfully hearing from others cross beyond death.",
+        "ne": "कोही ध्यानले, कोही ज्ञानयोगले र कोही कर्मयोगले आत्मदर्शन गर्छन्। यी मार्ग नजान्नेहरू पनि अरूबाट श्रद्धापूर्वक सुनेर उपासना गरे मृत्यु पार गर्छन्।",
+        "hi": "कुछ ध्यान से, कुछ ज्ञानयोग से और कुछ कर्मयोग से आत्मदर्शन करते हैं। जो इन्हें नहीं जानते, वे भी दूसरों से श्रद्धापूर्वक सुनकर उपासना करें तो मृत्यु पार कर जाते हैं।"
       },
       "parts": [
         {
@@ -3933,7 +3933,22 @@
               "anvaya_iast": "anye tu evam ajānantaḥ anyebhyaḥ śrutvā upāsate; śrutiparāyaṇāḥ te api ca eva mṛtyum atitaranti."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "13.26–13.28",
+      "titles": {
+        "en": "See the same imperishable Lord in every being",
+        "ne": "सबै प्राणीमा एउटै अविनाशी प्रभुलाई देख",
+        "hi": "सब प्राणियों में एक ही अविनाशी प्रभु को देखो"
+      },
+      "descs": {
+        "en": "All beings arise from the union of the field and its knower. Seeing the imperishable Lord abiding equally in every perishing being, one truly sees, does not harm the Self, and reaches the supreme goal.",
+        "ne": "सबै प्राणी क्षेत्र र क्षेत्रज्ञको संयोगबाट उत्पन्न हुन्छन्। नष्ट हुने सबै प्राणीमा समान बसेका अविनाशी प्रभुलाई देख्नेले नै साँचो देख्छ, आत्मालाई हानि गर्दैन र परमगति पाउँछ।",
+        "hi": "सभी प्राणी क्षेत्र और क्षेत्रज्ञ के संयोग से उत्पन्न होते हैं। नश्वर प्राणियों में समान स्थित अविनाशी प्रभु को देखने वाला ही सच्चा द्रष्टा है—वह आत्मा को हानि नहीं पहुँचाता और परमगति पाता है।"
+      },
+      "parts": [
         {
           "range": "13.26–13.26",
           "titles": {
@@ -4380,9 +4395,9 @@
         "hi": "प्रकृति कर्म करती है; आत्मा सबको प्रकाशित करता है, विवेक मुक्ति देता है"
       },
       "descs": {
-        "en": "Nature acts; the Self remains untouched like space and illumines the field like the sun. Seeing the one within the many and distinguishing field from knower brings freedom.",
-        "ne": "प्रकृतिले कर्म गर्छ; आत्मा आकाशझैँ अलिप्त र सूर्यझैँ क्षेत्रको प्रकाशक रहन्छ। अनेकमा एउटै देखेर क्षेत्र-क्षेत्रज्ञको भेद जान्दा मुक्ति मिल्छ।",
-        "hi": "प्रकृति कर्म करती है; आत्मा आकाश की तरह अलिप्त और सूर्य की तरह क्षेत्र का प्रकाशक है। अनेक में एक और क्षेत्र-क्षेत्रज्ञ का भेद जानने से मुक्ति मिलती है।"
+        "en": "Prakṛti alone performs all actions; the Self remains unstained like space and lights the entire field as the sun lights the world. Discerning field from knower and release from nature brings supreme freedom.",
+        "ne": "प्रकृतिले मात्र सबै कर्म गर्छ; आत्मा आकाशझैँ अलिप्त रहन्छ र सूर्यले संसार उज्यालो पारेझैँ क्षेत्रलाई प्रकाशित गर्छ। क्षेत्र-क्षेत्रज्ञको भेद जान्ने मुक्त हुन्छ।",
+        "hi": "प्रकृति ही सब कर्म करती है; आत्मा आकाश की तरह अलिप्त रहता है और सूर्य की तरह पूरे क्षेत्र को प्रकाशित करता है। क्षेत्र-क्षेत्रज्ञ का भेद और प्रकृति से मुक्ति जानने वाले मुक्त होते हैं।"
       },
       "parts": [
         {

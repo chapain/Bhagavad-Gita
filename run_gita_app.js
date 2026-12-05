@@ -234,7 +234,7 @@ for (const c of DATA) {
 ok(redundantFields.length === 0, `compact schema has no duplicate labels or derived verse fields (${redundantFields.slice(0,3).join(',') || 'clean'})`);
 
 const allThemes = DATA.flatMap(c => c.themes);
-ok(allThemes.length === 186, `186 themes (got ${allThemes.length})`);
+ok(allThemes.length === 189, `189 themes (got ${allThemes.length})`);
 const mapContract = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 for (const chapter of DATA) {
   ok(chapter.themes.map(t=>t.range).join('|') === mapContract.approved_maps[chapter.num].join('|'),
@@ -267,10 +267,10 @@ ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity'
    && ch17Austerity.titles.ne === 'तपका तीन प्रकार'
    && ch17Austerity.titles.hi === 'तपस्या के तीन प्रकार'
    && ch17Asat && ch17Asat.titles.en === 'Without faith, an act counts for nothing'
-   && ch17Asat.titles.ne === 'श्रद्धा बिनाको कर्मको कुनै मूल्य छैन'
-   && ch17Asat.titles.hi === 'श्रद्धा बिना किया कर्म का कोई मूल्य नहीं'
-   && ch17Austerity.descs.en.includes('without desire for fruit')
-   && ch17Austerity.descs.ne.includes('फलको इच्छा नराखी')
+   && ch17Asat.titles.ne === 'श्रद्धाविनाको कर्मको कुनै मूल्य छैन'
+   && ch17Asat.titles.hi === 'श्रद्धा बिना किए कर्म का कोई मूल्य नहीं'
+   && ch17Austerity.descs.en.includes('no desire for fruit')
+   && ch17Austerity.descs.ne.includes('फलको इच्छाविना')
    && ch17Austerity.descs.hi.includes('फल की इच्छा के बिना')
    && ch17Asat.descs.en.includes('called Asat')
    && ch17Asat.descs.ne.includes('असत्')
@@ -659,7 +659,7 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
 // liability rather than a help, so the build checks the facts it states.
 {
   const pm = fs.readFileSync(path.join(__dirname, 'PROJECT.md'), 'utf8');
-  ok(/18 chapters · 186 themes · 700 parts · 700 verses/.test(pm),
+  ok(/18 chapters · 189 themes · 700 parts · 700 verses/.test(pm),
      'PROJECT.md states the current totals');
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(pm),
      `PROJECT.md states the current UI key count (${Object.keys(UI.en).length})`);

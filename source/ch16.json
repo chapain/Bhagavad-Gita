@@ -16,14 +16,14 @@
     {
       "range": "16.01–16.05",
       "titles": {
-        "en": "Divine and demoniac: freedom or bondage",
-        "ne": "दैवी र आसुरी: मुक्ति वा बन्धन",
-        "hi": "दैवी और आसुरी: मुक्ति या बंधन"
+        "en": "Divine nature frees, demoniac binds—do not grieve",
+        "ne": "दैवी स्वभावले मुक्ति, आसुरीले बन्धन—शोक नगर",
+        "hi": "दैवी स्वभाव से मुक्ति, आसुरी से बंधन—शोक मत करो"
       },
       "descs": {
-        "en": "The divine qualities are set against hypocrisy, pride and anger. One nature frees, the other binds; Kṛṣṇa reassures Arjuna that he is born to the divine.",
-        "ne": "दैवी गुणको विपरीत दम्भ, दर्प र क्रोध छन्। एउटा स्वभावले मुक्ति र अर्कोले बन्धन दिन्छ; कृष्णले अर्जुनलाई दैवी सम्पदामा जन्मेको आश्वासन दिनुहुन्छ।",
-        "hi": "दैवी गुणों के विपरीत दंभ, दर्प और क्रोध हैं। एक स्वभाव मुक्ति देता है, दूसरा बंधन; कृष्ण अर्जुन को दैवी संपदा में जन्मा होने का आश्वासन देते हैं।"
+        "en": "Fearlessness, purity, non-violence, truth, and compassion define the divine nature, set against hypocrisy, arrogance, pride, and anger. One leads to freedom, the other to bondage—Arjuna is born to the divine.",
+        "ne": "अभय, शुद्धि, अहिंसा, सत्य र दया दैवी गुण हुन्; दम्भ, दर्प, अभिमान र क्रोध आसुरी। एउटाले मुक्ति र अर्कोले बन्धन दिन्छ—अर्जुन दैवी सम्पदामा जन्मेकाले शोक नगर्न आश्वासन मिल्छ।",
+        "hi": "अभय, शुद्धि, अहिंसा, सत्य और दया दैवी गुण हैं; दंभ, दर्प, अभिमान और क्रोध आसुरी। एक मुक्ति देता है, दूसरा बंधन—अर्जुन दैवी संपदा में जन्मे हैं, इसलिए शोक न करने का आश्वासन मिलता है।"
       },
       "parts": [
         {
@@ -816,14 +816,14 @@
     {
       "range": "16.06–16.10",
       "titles": {
-        "en": "A false view becomes destructive conduct",
-        "ne": "मिथ्या दृष्टिबाट विनाशकारी आचरण",
-        "hi": "मिथ्या दृष्टि से विनाशकारी आचरण"
+        "en": "A godless view turns into destructive conduct",
+        "ne": "ईश्वरहीन दृष्टि विनाशकारी आचरण बन्छ",
+        "hi": "ईश्वरहीन दृष्टि विनाशकारी आचरण बनती है"
       },
       "descs": {
-        "en": "The demoniac reject truth, purity, a foundation and a Lord. Insatiable desire and false conviction turn that worldview into harmful deeds.",
-        "ne": "आसुरी स्वभावले सत्य, शुद्धि, आधार र ईश्वर अस्वीकार गर्छ। अतृप्त कामना र मिथ्या विश्वासले यो दृष्टि हानिकारक कर्ममा बदलिन्छ।",
-        "hi": "आसुरी स्वभाव सत्य, शुद्धि, आधार और ईश्वर को अस्वीकारता है। अतृप्त कामना और मिथ्या विश्वास इस दृष्टि को हानिकारक कर्म में बदलते हैं।"
+        "en": "Those of demoniac nature lack truth, purity, and right conduct, claiming the world rests on no foundation and no Lord. Gripped by insatiable desire, pride, and false vows, they act to ruin the world.",
+        "ne": "आसुरी स्वभावका मानिसमा सत्य, शुद्धि र सदाचार हुँदैन; जगत् आधारहीन र ईश्वरहीन ठान्छन्। अतृप्त कामना, घमण्ड र मिथ्या व्रतले तिनीहरू संसारको नाश गर्ने कर्म गर्छन्।",
+        "hi": "आसुरी स्वभाव वालों में सत्य, शुद्धि और सदाचार नहीं होता; वे जगत को आधारहीन और ईश्वरहीन मानते हैं। अतृप्त कामना, घमंड और मिथ्या व्रत से वे जगत के नाश के कर्म करते हैं।"
       },
       "parts": [
         {
@@ -1616,14 +1616,14 @@
     {
       "range": "16.11–16.16",
       "titles": {
-        "en": "Desire, boast and the net of delusion",
-        "ne": "कामना, आत्मश्लाघा र मोहको जाल",
-        "hi": "कामना, आत्मश्लाघा और मोह का जाल"
+        "en": "Desire, boasting, and the net of delusion",
+        "ne": "कामना, घमण्ड र मोहको जाल",
+        "hi": "कामना, घमंड और मोह का जाल"
       },
       "descs": {
-        "en": "Boundless worry and unjust gain feed the boast of wealth, power and superiority. Entangled in desire and false self-praise, the deluded fall into misery.",
-        "ne": "असीम चिन्ता र अन्यायपूर्ण कमाइले धन, शक्ति र श्रेष्ठताको घमण्ड बढाउँछ। कामना र आत्मश्लाघाको जालमा परेका मूढ दूषित नरकमा खस्छन्।",
-        "hi": "असीम चिंता और अन्यायपूर्ण कमाई धन, शक्ति और श्रेष्ठता का घमंड बढ़ाते हैं। कामना और आत्मश्लाघा में फँसे मूढ़ दूषित नरक में गिरते हैं।"
+        "en": "Burdened by endless cares and chasing wealth unjustly for pleasure, they boast of conquest, power, and superiority—“who is equal to me?” Caught in delusion’s net, they fall into a foul hell.",
+        "ne": "मृत्युसम्म नटुङ्गिने चिन्ता र भोगका लागि अन्यायपूर्ण धनसङ्ग्रह गर्दै तिनीहरू “मजस्तो को छ?” भनी घमण्ड गर्छन्। मोहको जालमा फसेर अशुद्ध नरकमा खस्छन्।",
+        "hi": "मृत्यु तक न समाप्त होने वाली चिंताओं और भोग के लिए अन्याय से धन जुटाते हुए वे “मेरे समान कौन है?” का घमंड करते हैं। मोह के जाल में फँसकर अपवित्र नरक में गिरते हैं।"
       },
       "parts": [
         {
@@ -2501,9 +2501,9 @@
         "hi": "दंभपूर्ण यज्ञ और द्वेष अधोगति गहरा करते हैं"
       },
       "descs": {
-        "en": "Sacrifice becomes display without rule; ego turns to hatred of the Lord in oneself and others. Repeated demoniac births carry this conduct downward.",
-        "ne": "विधिविनाको यज्ञ प्रदर्शन बन्छ; अहङ्कारमा डुबेका मानिसले आफ्ना र अरूका देहमा रहेका प्रभुप्रति द्वेष राख्छन्। बारम्बारको आसुरी जन्मले अधोगति बढ्छ।",
-        "hi": "विधिहीन यज्ञ प्रदर्शन बनता है; अहंकार अपने और दूसरे के देहस्थ प्रभु से द्वेष करता है। बार-बार के आसुरी जन्म अधोगति बढ़ाते हैं।"
+        "en": "Stubborn and intoxicated with wealth, they offer hollow sacrifices for show and hate the Lord dwelling in their own and others’ bodies. Cast repeatedly into demoniac wombs, they sink to the lowest state.",
+        "ne": "धनको मदमा हठी भई देखावटी यज्ञ गर्छन् र आफ्ना तथा अरूका देहमा रहेका प्रभुप्रति द्वेष राख्छन्। बारम्बार आसुरी योनिमा पर्दै अधम गतिमा पुग्छन्।",
+        "hi": "धन के मद में हठी होकर दिखावटी यज्ञ करते हैं और अपने तथा दूसरों के देह में स्थित प्रभु से द्वेष करते हैं। बार-बार आसुरी योनियों में गिरकर अधम गति को प्राप्त होते हैं।"
       },
       "parts": [
         {
@@ -3095,9 +3095,9 @@
         "hi": "नरक के द्वार छोड़कर शास्त्रानुसार कर्म करो"
       },
       "descs": {
-        "en": "Abandon desire, anger and greed—the three gates of ruin. Do not follow impulse alone; scripture must guide what to do and what not to do.",
-        "ne": "आत्मनाशका तीन द्वार—काम, क्रोध र लोभ—छोड। इच्छाको आवेग मात्र नपछ्याऊ; गर्नुपर्ने र नगर्नुपर्ने कर्ममा शास्त्रलाई प्रमाण मान।",
-        "hi": "आत्मनाश के तीन द्वार—काम, क्रोध और लोभ—छोड़ो। केवल इच्छा के आवेग पर मत चलो; करने और न करने योग्य कर्म में शास्त्र को प्रमाण मानो।"
+        "en": "Desire, anger, and greed are the triple gate to hell and ruin of the self—abandon all three. Rejecting scripture to follow impulse brings no joy or perfection; let scripture guide what to do and avoid.",
+        "ne": "काम, क्रोध र लोभ आत्मनाश गर्ने नरकका तीन द्वार हुन्—तिनै त्याग। शास्त्र छोडेर इच्छाअनुसार चल्दा सुख वा सिद्धि मिल्दैन; गर्नुपर्ने र नगर्नुपर्ने कर्ममा शास्त्रलाई प्रमाण मान।",
+        "hi": "काम, क्रोध और लोभ आत्मनाश करने वाले नरक के तीन द्वार हैं—तीनों को त्यागो। शास्त्र छोड़कर इच्छा से चलने पर सुख या सिद्धि नहीं मिलती; करने और न करने योग्य कर्म में शास्त्र को प्रमाण मानो।"
       },
       "parts": [
         {
