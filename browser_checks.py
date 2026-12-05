@@ -2551,7 +2551,7 @@ def run(pw, url, offline_capable=False):
         else (ROOT / "chapter" / "18" / "index.html").as_uri()
     q.goto(ch18_url, wait_until="load", timeout=30000)
     q.wait_for_timeout(300)
-    ok(q.locator("details.theme").count() == 18
+    ok(q.locator("details.theme").count() == 20
        and q.locator("details.theme[open]").count() == 0
        and not q.locator(".theme-body .vrow").first.is_visible(),
        "chapter landing first shows collapsed theme titles, not verse titles/descriptions")
