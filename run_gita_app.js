@@ -103,7 +103,7 @@ ok(UI && typeof UI === 'object', 'UI extracted');
   const start = scriptBody.indexOf('let verseViewState = null;');
   const end = scriptBody.indexOf('function setReaderSize(', start);
   const wordsStart = scriptBody.indexOf('function toggleWords(el){');
-  const wordsEnd = scriptBody.indexOf('/* The master hide/show switch', wordsStart);
+  const wordsEnd = scriptBody.indexOf('function refreshWordsBtn(){', wordsStart);
   let passed = false;
   try {
     if (start < 0 || end < 0 || wordsStart < 0 || wordsEnd < 0) throw Error('reader functions missing');

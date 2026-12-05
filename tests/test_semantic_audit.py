@@ -606,7 +606,7 @@ class SemanticAuditTests(unittest.TestCase):
         self.assertLessEqual(len(NEGATION_BASELINE_TWO_LANE), 1)
         # and the rule now reads the verbs it used to miss
         self.assertEqual(negation_count("म तिनीहरूलाई मार्न चाहन्नँ", "ne"), 1)
-        self.assertEqual(negation_count("यदि मैले कर्म नगरें भने", "ne"), 1)
+        self.assertEqual(negation_count("यदि मैले कर्म नगरेँ भने", "ne"), 1)
         self.assertEqual(negation_count("तर तिमी जान्दैनौ", "ne"), 1)
 
     def test_the_two_one_nine_hantar_gloss(self):
@@ -658,7 +658,7 @@ class SemanticAuditTests(unittest.TestCase):
             ("8.06", "भावम्", ["state", "भावलाई", "भाव को"]),
             ("8.09", "कविम्", ["the seer", "ऋषि", "ऋषि"]),
             ("8.09", "अनुशासितारम्", ["the ruler", "शासक", "शासक"]),
-            ("8.09", "धातारम्", ["the support, sustainer", "धाता", "धर्ता"]),
+            ("8.09", "धातारम्", ["the support, sustainer", "धाता", "धाता"]),
             ("9.10", "हेतुना", ["reason", "कारणले", "कारण से"]),
             ("9.10", "अनेन", ["this", "यस", "इस"]),
             ("10.12", "पुरुषम्", ["the Person", "पुरुष", "पुरुष"]),

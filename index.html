@@ -1605,9 +1605,6 @@
 
 <script>
 let DATA = null;
-/* The verses arrive from data/ch<N>.js — one file per chapter, loaded by the
-   script tags at the end of <body>. The loader assembles DATA and boots the
-   app when the last one lands. */
 const GITA_CH = {};
 const CH_LEN = [47,72,43,42,29,47,30,28,34,42,55,20,34,27,20,24,28,78];
 const _chWait = {};
@@ -1638,7 +1635,7 @@ function gitaLoadFail(){ var b = document.getElementById('bootNote');
   if (b) b.textContent = 'Could not load the verse data. Check your connection and reload.'; }
 window.__gitaLoaded = function(){};
 
-const UI = {"en": {"app_sub": "श्रीमद्भगवद्गीता · chapters → themes → verses · each verse in its 4 quarters", "app_title": "Bhagavad Gita — an Interactive Study", "anvaya": "Anvaya", "back_chapter_one": "← Back to chapter", "back_chapters": "← Back to chapters", "back_to_theme": "← Back to theme", "back_to_x": "← Back to {x}", "back_ways": "← Back to the Three Ways", "breadcrumb": "Breadcrumb navigation", "chapter": "Chapter", "chapters": "Chapters", "choose_title": "How would you like to receive this chapter?", "clear": "Clear", "click_hint": "Click any verse title to show the Sanskrit verse", "click_hint_pada": "Tap this verse to reveal all four pādas", "click_pada_meanings": "Tap a pāda to see its word-by-word meanings", "close_verse": "Close verse", "copy_link": "Copy verse link", "copy_verse_text": "Copy verse text", "data_backed_up": "Last backup: {d}", "data_chapters": "chapters", "data_clear": "Clear all data", "data_clear_desc": "Remove all favourites, notes and Learn progress from this browser.", "data_clear_q": "Clear all favourites, notes and Learn progress from this browser? This cannot be undone.", "data_cleared": "All data cleared", "data_current": "Currently in this browser", "data_export": "Export backup", "data_export_desc": "Download a JSON file with your favourites, notes and Learn progress.", "data_exported": "Backup downloaded", "data_foot": "Your backup is a plain JSON file. Keep it private — it contains your personal notes.", "data_held": "verses held", "data_import": "Import backup", "data_import_desc": "Restore from a backup file. Existing data will be merged.", "data_import_failed": "Could not read backup — not a valid Gita backup file", "data_imported": "Backup restored — {n} favourites, {m} notes, {k} chapters of progress", "backup_never": "No backup yet — export one", "backup_today": "Backed up today", "backup_yesterday": "Backed up yesterday", "backup_n_days": "Last backup {n} days ago", "search_meant": "No exact match for “{q}” — showing the same words without diacritics.", "data_local_note": "Progress is kept in this browser only. Export a backup so you don't lose it.", "data_never_backed": "No backup exported yet", "data_notes": "notes", "data_sub": "Favourites, notes and Learn progress live in this browser. Export a backup, or import one you saved before.", "data_title": "Your data", "method_link": "How this edition was made", "fav_down": "↓", "fav_move_down": "Move favorite down", "fav_move_up": "Move favorite up", "fav_note": "note", "fav_note_ph": "why this verse matters to you…", "fav_up": "↑", "favorites": "Favorites", "footer": "ॐ · A study edition of the Bhagavad Gita — every verse shown in its traditional four quarters (pādas), with Sanskrit, transliteration, word-by-word meanings, a literal translation and a flowing paraphrase.", "guide_chapter": "Start with Thematic study: read each theme’s summary, then its verses.", "guide_learn": "After thematic study, you can choose Learn by heart to practise recall.", "guide_explore": "How to explore", "guide_verse": "Tap a verse or any of its four quarters to reveal word-by-word meanings.", "guide_way": "Start at chapter 1 and read on in order — one yoga after another, from action through devotion to knowledge.", "hide_meanings": "Hide meanings", "home": "Home", "home_plain": "home", "in_other_words": "In other words", "language": "Interface language", "learn_after": "After “{t}” — what comes next?", "learn_again": "Walk it again", "learn_all_done": "Every theme of chapter {n} is yours.", "learn_begin": "Begin", "learn_done_free": "Done for now", "learn_free": "Practise as long as you like", "learn_free_d": "A verse from this theme, its four quarters shuffled. Put them in order, then shuffle another — as often as you wish.", "learn_free_go": "Practise the quarters →", "learn_held": "Held", "learn_held_n": "{a} of {b} verses held", "learn_lad_blind": "From the heart", "learn_lad_blind_s": "all hidden — tap to peek", "learn_lad_first": "First words", "learn_lad_first_s": "opening word of each quarter", "learn_lad_full": "Full read", "learn_lad_full_s": "every word open", "learn_lad_half": "Half hidden", "learn_lad_half_s": "every other word hidden", "learn_ladder": "Memory ladder", "learn_land_d": "You have met the verses. Practise the quarters, or test recall — as gently as you like.", "learn_local": "Progress is kept in this browser only. The separate Practice section leaves it unchanged.", "learn_mark_held": "Mark held", "learn_meet": "Meet the verses", "learn_original": "Original śloka", "learn_original_hint": "The joined text as recited; the ladder shows its word-by-word split.", "learn_missing": "Quarter {q} of {v} — which word is missing?", "learn_next_theme": "Next theme →", "learn_next_verse": "Next verse →", "learn_nextis": "Not there yet — next comes", "learn_order_all": "The whole story — all {n} beats, in order", "learn_order_few": "Put these {n} beats back in the order they happen", "learn_qorder": "Put the four quarters of {v} back in order", "learn_read_d": "Walk down it once, slowly. Notice how each beat causes the next — that chain is what you will remember.", "learn_read_go": "I've read it →", "learn_read_h": "The story of chapter {n}", "learn_recall_opt": "Test recall →", "learn_recite": "Recite from memory", "learn_recite_prompt": "Recite this verse, then reveal it to check yourself.", "learn_recite_reveal": "Reveal verse", "learn_recite_again": "Practise again", "learn_recite_remembered": "I remembered", "learn_recite_note": "Practise again schedules tomorrow; remembered verses advance when due. Recall practice stays separate.", "learn_recite_due": "Recitation reviews due: {n}", "learn_recite_caught": "No recitation reviews due today", "learn_recite_review": "Review recitation", "learn_recite_next": "Next recitation review: {d}", "learn_recite_save_failed": "Could not save recitation progress in this browser.", "learn_restart": "Start this chapter over", "learn_restart_q": "Forget your progress for this chapter and start again?", "learn_retry": "Select again →", "learn_reveal": "Recall, then tap to see", "learn_revisit": "{n} to revisit", "learn_s1": "The Story", "learn_s1_d": "Learn the {n} themes in order — the storyline of this chapter.", "learn_s2": "The Verses", "learn_s2_d": "Theme by theme — meet each verse, then recall it. {a} of {b} held.", "learn_s3": "The quarters", "learn_s3_d": "Put each śloka back together, pāda by pāda — the way the mouth learns it.", "learn_shuffle": "Shuffle another verse", "learn_step": "Step {a} of {b}", "learn_story_done": "The story of chapter {n} is yours", "learn_story_done_d": "You can say what happens, in order, without looking. Every verse now has somewhere to belong.", "learn_sub": "First the story, then the verses. The story is the thread; without it the verses are beads on the floor.", "learn_tap_blank": "Tap a hidden word to peek", "learn_test": "Self-test", "learn_theme_done_d": "Held — {n} recalled without the page in front of you.", "learn_thread_ok": "That's the thread.", "learn_to_verses": "On to the verses →", "learn_unhold": "Unmark", "learn_vorder": "Put the verses of “{t}” back in order", "learn_walked": "{p}% of this chapter walked", "learn_which": "Which verse says this?", "learn_yes": "Yes.", "link_copied": "Link copied", "literal": "Literal", "meter_anustubh": "anuṣṭubh", "meter_irregular": "irregular", "meter_padas": "{n} quarters", "meter_padas_of": "{n} quarters of {k}", "meter_syllables": "{n} syllables", "meter_trishtubh": "triṣṭubh", "next": "Next →", "next_random": "Next Random", "next_chapter": "Next chapter →", "next_theme": "Next theme →", "first_theme": "First theme →", "next_verse_ref": "Next: Verse {v} →", "no_favorites": "No saved verses yet — open any verse and tap Add to favorites.", "no_results": "No matches — try a verse number (e.g. 2.47), a Sanskrit word, or an English word.", "note_label": "Your note", "note_ph": "what this verse means to you…", "notes_title": "Your notes", "of": "of", "oob_chapter": "The Gita has only 18 chapters.", "oob_verse": "Chapter {ch} has only {n} verses.", "open_verse": "Open verse", "opt_chapter": "Thematic study", "opt_chapter_d": "One theme at a time — open a theme to read its verses, tap any verse for word-by-word meanings.", "opt_full": "Verses with translation", "opt_full_d": "Each verse with its literal translation and the flowing paraphrase.", "opt_learn_d": "First the storyline, then the verses — recalled, not re-read.", "opt_learn_g": "कण्ठस्थ", "opt_learn_s": "Learn by heart", "opt_study_d": "Themes and their verses, with word-by-word meanings.", "opt_study_s": "Study guide", "pada_label": "Quarter", "pick_theme": "Pick a theme to open its verses.", "play": "Practice", "play_all": "The whole Gītā", "play_ch": "One chapter", "play_m1": "What does it say?", "play_m1_d": "Read the Sanskrit. Choose the sense that belongs to this verse.", "play_m2": "What comes next?", "play_m2_d": "The Gītā is a chain. Given this verse, which śloka follows?", "play_m3": "Rebuild the śloka", "play_m3_d": "Four quarters, shuffled. Put them back in order.", "play_q1": "What does this śloka say?", "play_q2": "After this, which śloka comes next?", "play_round": "Questions completed: {n}", "play_scope": "Where from?", "play_sub": "Quick exercises in meaning, sequence and the four quarters, whenever you like. Your Learn by heart progress stays unchanged.", "play_title": "Practice", "prev_theme": "← Previous theme", "previous": "← Previous", "random": "Random", "range_chapters": "Chapters {a}–{b}", "reader_size": "Text size", "reader_size_decrease": "Make text smaller", "reader_size_increase": "Make text larger", "reader_size_reset": "Reset text size", "recent_verses": "Recently viewed", "remove_fav": "✕ remove", "result": "result", "results": "results", "save_verse": "Add to favorites", "saved_verse": "In favorites", "search_tab": "Search", "search_label": "Search verses", "search_ph": "Search e.g. 1.1", "search_results": "Search results", "search_in_chapters": "Chapters", "search_in_themes": "Themes", "search_in_verses": "Verses", "search_word_match": "word: {w}", "search_try": "Try a verse number like 2.47, a Sanskrit word like dharmakṣetra, or a phrase from the translation.", "sec_bhakti": "भक्तिमार्ग · The Way of Bhakti", "sec_bhakti_desc": "Chapters 7–12 · devotion and surrender to the Lord.", "sec_jnana": "ज्ञानमार्ग · The Way of Jñāna", "sec_jnana_desc": "Chapters 13–18 · knowledge, the guṇas, and liberation.", "sec_karma": "कर्ममार्ग · The Way of Karma", "sec_karma_desc": "Chapters 1–6 · action, duty, and renouncing the fruits of action.", "sections_sub": "The Gita's eighteen chapters in three ways — action ripening into devotion, and devotion into knowledge.", "sections_title": "The Three Ways", "share": "Share", "share_hint": "Like this verse? Copy the link and share it with friends.", "shared_hint": "Click the verse to show/hide the word-by-word meanings.", "shared_label": "Shared verse", "show_meanings": "Show meanings", "skip_to_content": "Skip to content", "srs_all_caught_up": "Recall practice caught up · {n} verses tracked", "srs_ch_due": "Recall practice: {n} verses due", "srs_due_many": "Recall practice: {n} verses due", "srs_due_one": "Recall practice: 1 verse due", "srs_review_btn": "Practise recall", "srs_review_done": "Recall practice complete for today.", "srs_review_more": "Continue recall practice · {n} still due", "srs_streak": "{n}-day practice streak", "tab_bhakti": "Way of Bhakti", "tab_jnana": "Way of Jñāna", "tab_karma": "Way of Karma", "tag_sub": "18 chapters · 700 verses · study edition", "theme_dark": "Switch to dark mode", "theme_light": "Switch to light mode", "stage_verse_hint": "Click a verse title for the Sanskrit verse", "stage_all_themes": "All {n} themes", "stage_in_theme": "Verses in this theme", "stage_keys": "Arrow keys move between themes", "stage_theme_jump": "Jump to a theme", "stage_loop": "In Thematic study, hit Next and go through the themes to understand what the chapter is about, and go through the verses to remember what they say — repeat until you remember.", "theme_sg": "Theme", "themes": "Themes", "verse": "Verse", "verse_copied": "Verse copied", "verse_of_day": "Verse of the Day", "verse_topic": "Verse topic", "verses": "verses", "welcome_enter": "Enter the Gita", "welcome_foot": "ॐ 700 verses · three ways · one goal", "welcome_sub": "The timeless dialogue between Kṛṣṇa and Arjuna on the battlefield of Kurukṣetra — 700 verses, three ways, one goal.", "welcome_title": "Welcome to the Bhagavad Gita", "wip": "A work in progress — still building, still fixing, and dedicated to making the Gītā easier to study."}, "ne": {"anvaya": "अन्वयः", "app_sub": "श्रीमद्भगवद्गीता · अध्याय → विषय → श्लोक · प्रत्येक श्लोक यसका ४ पादमा", "app_title": "भगवद्गीता — एक अन्तरक्रियात्मक अध्ययन", "back_chapter_one": "← अध्यायमा फर्कनुहोस्", "back_chapters": "← अध्यायहरूमा फर्कनुहोस्", "back_to_theme": "← विषयमा फर्कनुहोस्", "back_to_x": "← {x}मा फर्कनुहोस्", "back_ways": "← तीन मार्गमा फर्कनुहोस्", "breadcrumb": "नेभिगेसन मार्ग", "chapter": "अध्याय", "chapters": "अध्यायहरू", "choose_title": "यो अध्याय कसरी पढ्न चाहनुहुन्छ?", "clear": "मेट्नुहोस्", "click_hint": "संस्कृत श्लोक देखाउन कुनै पनि श्लोकको शीर्षकमा क्लिक गर्नुहोस्", "click_hint_pada": "चारै पाद हेर्न यो श्लोकमा ट्याप गर्नुहोस्", "click_pada_meanings": "शब्दार्थ हेर्न कुनै पादमा ट्याप गर्नुहोस्", "close_verse": "श्लोक बन्द गर्नुहोस्", "copy_link": "श्लोक लिङ्क कपी गर्नुहोस्", "copy_verse_text": "श्लोक पाठ कपी गर्नुहोस्", "data_backed_up": "पछिल्लो ब्याकअप: {d}", "data_chapters": "अध्याय", "data_clear": "सबै डाटा मेटाउनुहोस्", "data_clear_desc": "यस ब्राउजरबाट सबै मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति हटाउनुहोस्।", "data_clear_q": "यस ब्राउजरबाट सबै मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति मेटाउने? यो फिर्ता गर्न सकिँदैन।", "data_cleared": "सबै डाटा मेटियो", "data_current": "यस ब्राउजरमा अहिले", "data_export": "ब्याकअप निर्यात", "data_export_desc": "मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति भएको ब्याकअप फाइल डाउनलोड गर्नुहोस्।", "data_exported": "ब्याकअप डाउनलोड भयो", "data_foot": "तपाईंको ब्याकअप सामान्य फाइल हो। यसलाई गोप्य राख्नुहोस् — यसमा तपाईंका व्यक्तिगत टिप्पणीहरू छन्।", "data_held": "कण्ठस्थ श्लोक", "data_import": "ब्याकअप आयात", "data_import_desc": "ब्याकअप फाइलबाट पुनर्स्थापना गर्नुहोस्। यसमा भएका विवरण हालका विवरणसँग मिलाइनेछन्।", "data_import_failed": "ब्याकअप पढ्न सकिएन — मान्य गीता ब्याकअप फाइल होइन", "data_imported": "ब्याकअप पुनर्स्थापित — {n} मनपर्ने, {m} टिप्पणी, {k} अध्यायको प्रगति", "backup_never": "अझै ब्याकअप छैन — एउटा निर्यात गर्नुहोस्", "backup_today": "आजै ब्याकअप गरिएको", "backup_yesterday": "हिजो ब्याकअप गरिएको", "backup_n_days": "पछिल्लो ब्याकअप {n} दिनअघि", "search_meant": "“{q}” हुबहु भेटिएन — मात्रा चिह्नबिना ती नै शब्द देखाइएका छन्।", "data_local_note": "प्रगति यस ब्राउजरमा मात्र रहन्छ। नहराओस् भनी ब्याकअप निर्यात गर्नुहोस्।", "data_never_backed": "अझै ब्याकअप निर्यात गरिएको छैन", "data_notes": "टिप्पणी", "data_sub": "मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति यस ब्राउजरमा मात्र रहन्छन्। ब्याकअप निर्यात गर्नुहोस्, वा पहिले सेभ गरेको फाइल आयात गर्नुहोस्।", "data_title": "तपाईंको डाटा", "method_link": "यो संस्करण कसरी तयार पारियो?", "fav_down": "↓", "fav_move_down": "मनपर्ने श्लोक तल सार्नुहोस्", "fav_move_up": "मनपर्ने श्लोक माथि सार्नुहोस्", "fav_note": "टिप्पणी", "fav_note_ph": "यो श्लोक किन महत्त्वपूर्ण छ…", "fav_up": "↑", "favorites": "मनपर्ने", "footer": "ॐ · भगवद्गीताको अध्ययन संस्करण — प्रत्येक श्लोक यसका परम्परागत चार पादमा, संस्कृत, शब्दार्थ, शाब्दिक अनुवाद र सरल अर्थसहित।", "guide_chapter": "पहिले विषयगत अध्ययनमा हरेक विषयको परिचय, त्यसपछि त्यसका श्लोक पढ्नुहोस्।", "guide_learn": "विषयगत अध्ययनपछि सम्झने अभ्यासका लागि कण्ठस्थ रोज्न सक्नुहुन्छ।", "guide_explore": "यस अध्ययनमा कसरी अघि बढ्ने", "guide_verse": "शब्दार्थ हेर्न श्लोक वा त्यसको कुनै पादमा थिच्नुहोस्।", "guide_way": "अध्याय १ बाट सुरु गरी एक योगपछि अर्को योग क्रमैसँग पढ्नुहोस् — कर्मबाट भक्ति हुँदै ज्ञानसम्म।", "hide_meanings": "अर्थ लुकाउनुहोस्", "home": "गृह", "home_plain": "गृह", "in_other_words": "सरल अर्थमा", "language": "एपको भाषा", "learn_after": "“{t}” पछि — के आउँछ?", "learn_again": "फेरि पढ्नुहोस्", "learn_all_done": "तपाईंले अध्याय {n} का सबै विषय पूरा गर्नुभयो।", "learn_begin": "सुरु गर्नुहोस्", "learn_done_free": "अहिलेलाई पुग्यो", "learn_free": "मन लागुन्जेल अभ्यास गर्नुहोस्", "learn_free_d": "यस विषयको कुनै श्लोक, यसका चार पाद मिसाइएका हुन्छन्। क्रममा मिलाउनुहोस्, अनि अर्को श्लोक झिक्नुहोस् — जति पटक चाहनुहुन्छ।", "learn_free_go": "पाद अभ्यास गर्नुहोस् →", "learn_held": "कण्ठस्थ", "learn_held_n": "{b} श्लोकमध्ये {a} कण्ठस्थ", "learn_lad_blind": "हृदयबाट", "learn_lad_blind_s": "सबै गुप्त — हेर्न थिच्नुहोस्", "learn_lad_first": "पहिलो शब्द", "learn_lad_first_s": "प्रत्येक पादको पहिलो शब्द", "learn_lad_full": "पूर्ण पठन", "learn_lad_full_s": "सबै शब्द खुला", "learn_lad_half": "आधा गुप्त", "learn_lad_half_s": "एक-एक शब्द बिराएर लुकाइएको", "learn_ladder": "कण्ठस्थ सोपान", "learn_land_d": "श्लोक भेटियो। पाद मिलाएर अभ्यास गर्नुहोस्, वा स्मरण जाँच गर्नुहोस् — आफ्नै गतिमा।", "learn_local": "प्रगति यही ब्राउजरमा मात्र रहन्छ। छुट्टै अभ्यासले यो प्रगति बदल्दैन।", "learn_mark_held": "कण्ठस्थ भयो", "learn_meet": "श्लोकहरूसँग परिचय", "learn_original": "मूल श्लोक", "learn_original_hint": "पाठ गर्ने जोडिएको श्लोक; माथि शब्द छुट्याएर देखाइएको छ।", "learn_missing": "{v} को {q}औँ पाद — कुन शब्द छुट्यो?", "learn_next_theme": "अर्को विषय →", "learn_next_verse": "अर्को श्लोक →", "learn_nextis": "अहँ — अब आउने हो", "learn_order_all": "पूरा कथा — सबै {n} चरण, क्रमैसँग", "learn_order_few": "यी {n} चरणलाई घटनाक्रममा मिलाउनुहोस्", "learn_qorder": "{v} का चार पादलाई क्रममा मिलाउनुहोस्", "learn_read_d": "एकपटक बिस्तारै पढ्दै जानुहोस्। हरेक चरणले अर्कोलाई कसरी जन्माउँछ — त्यही शृङ्खला सम्झनामा बस्छ।", "learn_read_go": "पढेँ →", "learn_read_h": "अध्याय {n} को कथा", "learn_recall_opt": "स्मरण जाँच →", "learn_recite": "सम्झेर पाठ गर्नुहोस्", "learn_recite_prompt": "यो श्लोक सम्झेर पाठ गर्नुहोस्, अनि हेरेर जाँच्नुहोस्।", "learn_recite_reveal": "श्लोक हेर्नुहोस्", "learn_recite_again": "फेरि अभ्यास गर्नुहोस्", "learn_recite_remembered": "सम्झेँ", "learn_recite_note": "फेरि अभ्यास रोज्दा भोलि दोहोर्‍याउने पालो आउँछ; सम्झेका श्लोक पालो आएपछि अघि बढ्छन्। स्मरण अभ्यास छुट्टै रहन्छ।", "learn_recite_due": "पाठको पुनरावृत्ति बाँकी: {n}", "learn_recite_caught": "आज पाठको पुनरावृत्ति बाँकी छैन", "learn_recite_review": "पाठ दोहोर्‍याउनुहोस्", "learn_recite_next": "पाठको अर्को पुनरावृत्ति: {d}", "learn_recite_save_failed": "यस ब्राउजरमा पाठको प्रगति सुरक्षित गर्न सकिएन।", "learn_restart": "यो अध्याय सुरुदेखि", "learn_restart_q": "यस अध्यायको प्रगति मेटेर फेरि सुरु गर्ने?", "learn_retry": "फेरि चयन गर्नुहोस् →", "learn_reveal": "सम्झनुहोस्, अनि थिच्नुहोस्", "learn_revisit": "{n} फेरि हेर्न बाँकी", "learn_s1": "कथा", "learn_s1_d": "{n} वटा विषय क्रमैसँग सिक्नुहोस् — यही यस अध्यायको कथासूत्र हो।", "learn_s2": "श्लोकहरू", "learn_s2_d": "विषय-विषय गरी — हरेक श्लोकसँग परिचित हुनुहोस्, अनि सम्झनुहोस्। {b} मध्ये {a} भयो।", "learn_s3": "चार पाद", "learn_s3_d": "श्लोकलाई पाद-पाद मिलाएर कण्ठस्थ पार्नुहोस् — मुखले सिक्ने बाटो।", "learn_shuffle": "अर्को श्लोक झिक्नुहोस्", "learn_step": "चरण {a} / {b}", "learn_story_done": "अध्याय {n} को कथा तपाईंको भयो", "learn_story_done_d": "अब नहेरीकनै क्रमैसँग भन्न सक्नुहुन्छ। हरेक श्लोकले आफ्नो ठाउँ पायो।", "learn_sub": "पहिले कथा, अनि श्लोक। कथा नै धागो हो; धागोबिना श्लोकहरू भुइँमा छरिएका मणि हुन्।", "learn_tap_blank": "लुकेको शब्द देखाउन थिच्नुहोस्", "learn_test": "आत्म-परीक्षा", "learn_theme_done_d": "भयो — {n} पानाविनै सम्झनुभयो।", "learn_thread_ok": "यही हो धागो।", "learn_to_verses": "अब श्लोकतिर →", "learn_unhold": "हटाउनुहोस्", "learn_vorder": "“{t}” का श्लोकहरू क्रममा मिलाउनुहोस्", "learn_walked": "यो अध्यायको {p}% पढियो", "learn_which": "कुन श्लोकले यो भन्छ?", "learn_yes": "ठीक!", "link_copied": "लिङ्क कपी भयो", "literal": "शाब्दिक अनुवाद", "meter_anustubh": "अनुष्टुभ्", "meter_irregular": "अनियमित", "meter_padas": "{n} पाद", "meter_padas_of": "{n} पाद (प्रत्येक {k} अक्षर)", "meter_syllables": "{n} अक्षर", "meter_trishtubh": "त्रिष्टुभ्", "next": "अर्को →", "next_random": "अर्को यादृच्छिक", "next_chapter": "अर्को अध्याय →", "next_theme": "अर्को विषय →", "first_theme": "पहिलो विषय →", "next_verse_ref": "अर्को: श्लोक {v} →", "no_favorites": "अहिलेसम्म कुनै सुरक्षित श्लोक छैन — कुनै श्लोक खोल्नुहोस् र मनपर्नेमा थप्नुहोस्।", "no_results": "केही भेटिएन — श्लोक सङ्ख्या (जस्तै २.४७), संस्कृत, नेपाली वा अङ्ग्रेजी शब्द प्रयास गर्नुहोस्।", "note_label": "तपाईंको टिप्पणी", "note_ph": "यो श्लोक तपाईंका लागि के अर्थ राख्छ…", "notes_title": "तपाईंका टिप्पणीहरू", "of": "मध्ये", "oob_chapter": "गीतामा १८ अध्याय मात्र छन्।", "oob_verse": "अध्याय {ch} मा {n} श्लोक मात्र छन्।", "open_verse": "श्लोक खोल्नुहोस्", "opt_chapter": "विषयगत अध्ययन", "opt_chapter_d": "एक पटकमा एउटा विषय — श्लोक पढ्न विषय खोल्नुहोस्, शब्दार्थका लागि कुनै श्लोकमा ट्याप गर्नुहोस्।", "opt_full": "अनुवादसहित श्लोक", "opt_full_d": "प्रत्येक श्लोक शाब्दिक अनुवाद र सरल अर्थसहित।", "opt_learn_d": "पहिले कथासूत्र, अनि श्लोक — पढेर होइन, सम्झेर।", "opt_learn_g": "कण्ठस्थ", "opt_learn_s": "कण्ठस्थ", "opt_study_d": "विषय र तिनका श्लोकहरू — शब्दार्थसहित।", "opt_study_s": "अध्ययन गाइड", "pada_label": "पाद", "pick_theme": "यसका श्लोकहरू खोल्न विषय छान्नुहोस्।", "play": "अभ्यास", "play_all": "पूरा गीता", "play_ch": "एउटा अध्याय", "play_m1": "के भन्छ?", "play_m1_d": "संस्कृत पढ्नुहोस्। यस श्लोकको अर्थ छान्नुहोस्।", "play_m2": "अर्को के आउँछ?", "play_m2_d": "गीता शृङ्खला हो। यो श्लोकपछि कुन श्लोक आउँछ?", "play_m3": "श्लोक जोड्नुहोस्", "play_m3_d": "चार पाद मिसाइएका छन्। क्रममा मिलाउनुहोस्।", "play_q1": "यो श्लोकले के भन्छ?", "play_q2": "यसपछि कुन श्लोक आउँछ?", "play_round": "पूरा भएका प्रश्न: {n}", "play_scope": "कहाँबाट?", "play_sub": "अर्थ, क्रम र चार पादमा छोटो अभ्यास, जुनसुकै बेला। कण्ठस्थको प्रगति बदलिँदैन।", "play_title": "अभ्यास", "prev_theme": "← अघिल्लो विषय", "previous": "← अघिल्लो", "random": "यादृच्छिक", "range_chapters": "अध्याय {a}–{b}", "reader_size": "अक्षरको आकार", "reader_size_decrease": "अक्षर सानो बनाउनुहोस्", "reader_size_increase": "अक्षर ठूलो बनाउनुहोस्", "reader_size_reset": "अक्षरको आकार सामान्य गर्नुहोस्", "recent_verses": "हालै हेरिएका", "remove_fav": "✕ हटाउनुहोस्", "result": "परिणाम", "results": "परिणामहरू", "save_verse": "मनपर्नेमा थप्नुहोस्", "saved_verse": "मनपर्नेमा", "search_tab": "खोज", "search_label": "श्लोक खोज्नुहोस्", "search_ph": "खोज्नुहोस् जस्तै १.१", "search_results": "खोज परिणामहरू", "search_in_chapters": "अध्यायहरू", "search_in_themes": "विषयहरू", "search_in_verses": "श्लोकहरू", "search_word_match": "शब्द: {w}", "search_try": "२.४७ जस्तो श्लोक सङ्ख्या, धर्मक्षेत्र जस्तो संस्कृत शब्द, वा अनुवादको कुनै वाक्यांश खोजिहेर्नुहोस्।", "sec_bhakti": "भक्तिमार्ग", "sec_bhakti_desc": "अध्याय ७–१२ · भगवान्प्रतिको भक्ति र समर्पण।", "sec_jnana": "ज्ञानमार्ग", "sec_jnana_desc": "अध्याय १३–१८ · ज्ञान, गुण र मुक्ति।", "sec_karma": "कर्ममार्ग", "sec_karma_desc": "अध्याय १–६ · कर्म, कर्तव्य र कर्मफलको त्याग।", "sections_sub": "गीताका अठार अध्याय तीन मार्गमा — कर्मबाट भक्ति हुँदै ज्ञानसम्म, क्रमैसँग परिपक्व हुँदै।", "sections_title": "तीन मार्ग", "share": "साझा गर्नुहोस्", "share_hint": "यो श्लोक मन पर्‍यो? लिङ्क कपी गरेर साथीहरूसँग साझा गर्नुहोस्।", "shared_hint": "शब्दार्थ हेर्न/लुकाउन श्लोकमा क्लिक गर्नुहोस्।", "shared_label": "साझा श्लोक", "show_meanings": "अर्थ देखाउनुहोस्", "skip_to_content": "मुख्य सामग्रीमा जानुहोस्", "srs_all_caught_up": "आजको स्मरण अभ्यास पूरा · {n} श्लोक अभ्यासमा", "srs_ch_due": "स्मरण अभ्यास बाँकी: {n} श्लोक", "srs_due_many": "स्मरण अभ्यास बाँकी: {n} श्लोक", "srs_due_one": "स्मरण अभ्यास बाँकी: १ श्लोक", "srs_review_btn": "स्मरण अभ्यास गर्नुहोस्", "srs_review_done": "आजको स्मरण अभ्यास पूरा भयो।", "srs_review_more": "स्मरण अभ्यास जारी राख्नुहोस् · अझै {n} बाँकी", "srs_streak": "{n} दिनको निरन्तर अभ्यास", "tab_bhakti": "भक्तिमार्ग", "tab_jnana": "ज्ञानमार्ग", "tab_karma": "कर्ममार्ग", "tag_sub": "१८ अध्याय · ७०० श्लोक · अध्ययन संस्करण", "theme_dark": "डार्क मोडमा जानुहोस्", "theme_light": "लाइट मोडमा जानुहोस्", "stage_verse_hint": "संस्कृत श्लोक हेर्न श्लोक शीर्षकमा क्लिक गर्नुहोस्", "stage_all_themes": "सबै {n} विषय", "stage_in_theme": "यस विषयका श्लोकहरू", "stage_keys": "तीर चिन्हले विषय बदल्छ", "stage_theme_jump": "विषयमा जानुहोस्", "stage_loop": "विषयगत अध्ययनमा, अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्, र श्लोक-श्लोक गरी श्लोक के भन्छन् सम्झनुहोस् — याद नभएसम्म दोहोर्‍याउनुहोस्।", "theme_sg": "विषय", "themes": "विषयहरू", "verse": "श्लोक", "verse_copied": "श्लोक कपी भयो", "verse_of_day": "आजको श्लोक", "verse_topic": "श्लोक विषय", "verses": "श्लोकहरू", "welcome_enter": "गीतामा प्रवेश गर्नुहोस्", "welcome_foot": "ॐ ७०० श्लोक · तीन मार्ग · एउटै लक्ष्य", "welcome_sub": "कुरुक्षेत्रको युद्धभूमिमा कृष्ण र अर्जुनको कालातीत संवाद — ७०० श्लोक, तीन मार्ग, एउटै लक्ष्य।", "welcome_title": "भगवद्गीतामा स्वागत छ", "wip": "निर्माणाधीन — अझै बन्दै, सुधार्दै; गीताको अध्ययन सजिलो बनाउनु नै लक्ष्य।"}, "hi": {"anvaya": "अन्वयः", "app_sub": "श्रीमद्भगवद्गीता · अध्याय → विषय → श्लोक · प्रत्येक श्लोक अपने ४ पादों में", "app_title": "भगवद्गीता — एक अन्तरक्रियात्मक अध्ययन", "back_chapter_one": "← अध्याय पर लौटें", "back_chapters": "← अध्यायों पर लौटें", "back_to_theme": "← विषय पर लौटें", "back_to_x": "← {x} पर लौटें", "back_ways": "← तीन मार्गों पर लौटें", "breadcrumb": "नेविगेशन पथ", "chapter": "अध्याय", "chapters": "अध्याय", "choose_title": "इस अध्याय को आप कैसे पढ़ना चाहेंगे?", "clear": "हटाएँ", "click_hint": "संस्कृत श्लोक दिखाने के लिए किसी श्लोक के शीर्षक पर क्लिक करें", "click_hint_pada": "चारों पाद देखने के लिए इस श्लोक पर टैप करें", "click_pada_meanings": "शब्दार्थ देखने के लिए किसी पाद पर टैप करें", "close_verse": "श्लोक बंद करें", "copy_link": "श्लोक लिंक कॉपी करें", "copy_verse_text": "श्लोक पाठ कॉपी करें", "data_backed_up": "पिछला बैकअप: {d}", "data_chapters": "अध्याय", "data_clear": "सभी डेटा मिटाएँ", "data_clear_desc": "इस ब्राउज़र से सभी पसंदीदा, नोट्स और कण्ठस्थ प्रगति हटाएँ।", "data_clear_q": "इस ब्राउज़र से सभी पसंदीदा, नोट्स और कण्ठस्थ प्रगति मिटा दें? इसे वापस नहीं लाया जा सकता।", "data_cleared": "सभी डेटा मिटा दिया गया", "data_current": "इस ब्राउज़र में अभी", "data_export": "बैकअप निर्यात", "data_export_desc": "पसंदीदा, नोट्स और कण्ठस्थ प्रगति वाली बैकअप फ़ाइल डाउनलोड करें।", "data_exported": "बैकअप डाउनलोड हुआ", "data_foot": "आपका बैकअप एक सामान्य फ़ाइल है। इसे निजी रखें — इसमें आपके व्यक्तिगत नोट्स हैं।", "data_held": "कण्ठस्थ श्लोक", "data_import": "बैकअप आयात", "data_import_desc": "बैकअप फ़ाइल से पुनर्स्थापित करें। मौजूदा डेटा मर्ज हो जाएगा।", "data_import_failed": "बैकअप पढ़ा नहीं जा सका — मान्य गीता बैकअप फ़ाइल नहीं है", "data_imported": "बैकअप पुनर्स्थापित — {n} पसंदीदा, {m} नोट्स, {k} अध्यायों की प्रगति", "backup_never": "अभी बैकअप नहीं — एक निर्यात करें", "backup_today": "आज ही बैकअप लिया", "backup_yesterday": "कल बैकअप लिया", "backup_n_days": "पिछला बैकअप {n} दिन पहले", "search_meant": "“{q}” ठीक वैसा नहीं मिला — बिना मात्राओं के वही शब्द दिखाए गए हैं।", "data_local_note": "प्रगति केवल इस ब्राउज़र में रहती है। बैकअप निर्यात करें ताकि यह खो न जाए।", "data_never_backed": "अभी तक कोई बैकअप निर्यात नहीं किया गया", "data_notes": "नोट्स", "data_sub": "पसंदीदा, नोट्स और कण्ठस्थ प्रगति केवल इस ब्राउज़र में रहती है। बैकअप निर्यात करें, या पहले सहेजी हुई फ़ाइल आयात करें।", "data_title": "आपका डेटा", "method_link": "यह संस्करण कैसे बना", "fav_down": "↓", "fav_move_down": "पसंदीदा श्लोक नीचे ले जाएँ", "fav_move_up": "पसंदीदा श्लोक ऊपर ले जाएँ", "fav_note": "टिप्पणी", "fav_note_ph": "यह श्लोक आपके लिए क्यों महत्त्वपूर्ण है…", "fav_up": "↑", "favorites": "पसंदीदा", "footer": "ॐ · भगवद्गीता का अध्ययन संस्करण — प्रत्येक श्लोक अपने पारंपरिक चार पादों में, संस्कृत, शब्दार्थ, शाब्दिक अनुवाद और सरल अर्थ सहित।", "guide_chapter": "पहले विषयगत अध्ययन में हर विषय का परिचय, फिर उसके श्लोक पढ़ें।", "guide_learn": "विषयगत अध्ययन के बाद स्मरण के अभ्यास के लिए कंठस्थ चुन सकते हैं।", "guide_explore": "इस अध्ययन को कैसे करें", "guide_verse": "शब्दार्थ देखने के लिए श्लोक या उसके किसी एक पाद पर टैप करें।", "guide_way": "अध्याय १ से आरम्भ करके एक योग के बाद दूसरा योग क्रम से पढ़ें — कर्म से भक्ति, और भक्ति से ज्ञान तक।", "hide_meanings": "अर्थ छिपाएँ", "home": "गृह", "home_plain": "गृह", "in_other_words": "सरल शब्दों में", "language": "ऐप की भाषा", "learn_after": "“{t}” के बाद — क्या आता है?", "learn_again": "फिर से चलें", "learn_all_done": "अध्याय {n} के सभी विषय आपके हुए।", "learn_begin": "आरम्भ करें", "learn_done_free": "अभी के लिए बस", "learn_free": "जब तक मन करे अभ्यास करें", "learn_free_d": "इस विषय का कोई श्लोक, उसके चारों पाद मिश्रित। क्रम में लगाएँ, फिर दूसरा श्लोक निकालें — जितनी बार चाहें।", "learn_free_go": "पादों का अभ्यास करें →", "learn_held": "कंठस्थ", "learn_held_n": "{b} में से {a} श्लोक कंठस्थ", "learn_lad_blind": "हृदय से", "learn_lad_blind_s": "सब गुप्त — देखने के लिए टैप करें", "learn_lad_first": "प्रथम शब्द", "learn_lad_first_s": "प्रत्येक पाद का पहला शब्द", "learn_lad_full": "पूर्ण पठन", "learn_lad_full_s": "सभी शब्द खुले", "learn_lad_half": "आधा गुप्त", "learn_lad_half_s": "एक अंतर एक शब्द गुप्त", "learn_ladder": "कंठस्थ सोपान", "learn_land_d": "श्लोक मिल गए। पाद जोड़कर अभ्यास करें, या स्मरण जाँचें — जितना नरम चाहें।", "learn_local": "प्रगति केवल इसी ब्राउज़र में रहती है। अलग अभ्यास इस प्रगति को नहीं बदलता।", "learn_mark_held": "कंठस्थ हुआ", "learn_meet": "श्लोकों से परिचय", "learn_original": "मूल श्लोक", "learn_original_hint": "पाठ के लिए जुड़ा हुआ श्लोक; ऊपर शब्द अलग-अलग दिखाए गए हैं।", "learn_missing": "{v} का {q}वाँ पाद — कौन-सा शब्द छूटा?", "learn_next_theme": "अगला विषय →", "learn_next_verse": "अगला श्लोक →", "learn_nextis": "अभी नहीं — अब आता है", "learn_order_all": "पूरी कथा — सभी {n} चरण, क्रम से", "learn_order_few": "इन {n} चरणों को घटनाक्रम में लगाएँ", "learn_qorder": "{v} के चारों पादों को क्रम में लगाएँ", "learn_read_d": "एक बार धीरे-धीरे चलें। हर चरण अगले को कैसे जन्म देता है — वही शृंखला याद रहती है।", "learn_read_go": "पढ़ लिया →", "learn_read_h": "अध्याय {n} की कथा", "learn_recall_opt": "स्मरण जाँच →", "learn_recite": "स्मरण से पाठ करें", "learn_recite_prompt": "इस श्लोक का स्मरण से पाठ करें, फिर खोलकर जाँचें।", "learn_recite_reveal": "श्लोक दिखाएँ", "learn_recite_again": "फिर अभ्यास करें", "learn_recite_remembered": "याद आया", "learn_recite_note": "फिर अभ्यास चुनने पर कल दोहराने की बारी आएगी; याद हुए श्लोक बारी आने पर आगे बढ़ते हैं। स्मरण अभ्यास अलग रहता है।", "learn_recite_due": "पाठ की पुनरावृत्ति बाकी: {n}", "learn_recite_caught": "आज पाठ की पुनरावृत्ति बाकी नहीं है", "learn_recite_review": "पाठ दोहराएँ", "learn_recite_next": "पाठ की अगली पुनरावृत्ति: {d}", "learn_recite_save_failed": "इस ब्राउज़र में पाठ की प्रगति सहेजी नहीं जा सकी।", "learn_restart": "यह अध्याय फिर से", "learn_restart_q": "इस अध्याय की प्रगति मिटाकर फिर से आरम्भ करें?", "learn_retry": "फिर चयन करें →", "learn_reveal": "स्मरण करें, फिर टैप करें", "learn_revisit": "{n} फिर देखने हैं", "learn_s1": "कथा", "learn_s1_d": "{n} विषय क्रम से सीखें — यही इस अध्याय का कथासूत्र है।", "learn_s2": "श्लोक", "learn_s2_d": "विषय-दर-विषय — हर श्लोक से मिलें, फिर उसे स्मरण करें। {b} में से {a} हुए।", "learn_s3": "चार पाद", "learn_s3_d": "श्लोक को पाद-पाद जोड़कर कंठस्थ करें — मुख से सीखने का मार्ग।", "learn_shuffle": "दूसरा श्लोक निकालें", "learn_step": "चरण {a} / {b}", "learn_story_done": "अध्याय {n} की कथा आपकी हुई", "learn_story_done_d": "अब बिना देखे क्रम से कह सकते हैं। हर श्लोक को अपनी जगह मिल गई।", "learn_sub": "पहले कथा, फिर श्लोक। कथा ही धागा है; धागे बिना श्लोक बिखरे मोती हैं।", "learn_tap_blank": "छिपे शब्द को देखने के लिए टैप करें", "learn_test": "आत्म-परीक्षा", "learn_theme_done_d": "हुआ — {n} बिना पन्ना देखे स्मरण किए।", "learn_thread_ok": "यही है धागा।", "learn_to_verses": "अब श्लोकों की ओर →", "learn_unhold": "हटाएँ", "learn_vorder": "“{t}” के श्लोकों को क्रम में लगाएँ", "learn_walked": "इस अध्याय का {p}% चला", "learn_which": "कौन-सा श्लोक यह कहता है?", "learn_yes": "ठीक!", "link_copied": "लिंक कॉपी हुआ", "literal": "शाब्दिक अनुवाद", "meter_anustubh": "अनुष्टुभ्", "meter_irregular": "अनियमित", "meter_padas": "{n} पाद", "meter_padas_of": "{n} पाद (प्रत्येक {k} अक्षर)", "meter_syllables": "{n} अक्षर", "meter_trishtubh": "त्रिष्टुभ्", "next": "अगला →", "next_random": "अगला यादृच्छिक", "next_chapter": "अगला अध्याय →", "next_theme": "अगला विषय →", "first_theme": "पहला विषय →", "next_verse_ref": "अगला: श्लोक {v} →", "no_favorites": "अभी कोई सहेजा गया श्लोक नहीं — किसी श्लोक को खोलकर पसंदीदा में जोड़ें पर टैप करें।", "no_results": "कुछ नहीं मिला — श्लोक संख्या (जैसे २.४७), संस्कृत या अंग्रेज़ी शब्द आज़माएँ।", "note_label": "आपकी टिप्पणी", "note_ph": "यह श्लोक आपके लिए क्या अर्थ रखता है…", "notes_title": "आपकी टिप्पणियाँ", "of": "में से", "oob_chapter": "गीता में केवल १८ अध्याय हैं।", "oob_verse": "अध्याय {ch} में केवल {n} श्लोक हैं।", "open_verse": "श्लोक खोलें", "opt_chapter": "विषयगत अध्ययन", "opt_chapter_d": "एक बार में एक विषय — श्लोक पढ़ने के लिए विषय खोलें, शब्दार्थ के लिए किसी श्लोक पर टैप करें।", "opt_full": "अनुवादसहित श्लोक", "opt_full_d": "प्रत्येक श्लोक शाब्दिक अनुवाद और सरल अर्थ सहित।", "opt_learn_d": "पहले कथासूत्र, फिर श्लोक — पढ़कर नहीं, स्मरण करके।", "opt_learn_g": "कण्ठस्थ", "opt_learn_s": "कंठस्थ", "opt_study_d": "विषय और उनके श्लोक — शब्दार्थ सहित।", "opt_study_s": "अध्ययन गाइड", "pada_label": "पाद", "pick_theme": "इसके श्लोक खोलने के लिए विषय चुनें।", "play": "अभ्यास", "play_all": "पूरी गीता", "play_ch": "एक अध्याय", "play_m1": "क्या कहता है?", "play_m1_d": "संस्कृत पढ़ें। इस श्लोक का अर्थ चुनें।", "play_m2": "आगे क्या आता है?", "play_m2_d": "गीता एक शृंखला है। इस श्लोक के बाद कौन-सा श्लोक आता है?", "play_m3": "श्लोक जोड़ें", "play_m3_d": "चार पाद मिश्रित। क्रम में लगाएँ।", "play_q1": "यह श्लोक क्या कहता है?", "play_q2": "इसके बाद कौन-सा श्लोक आता है?", "play_round": "पूरे हुए प्रश्न: {n}", "play_scope": "कहाँ से?", "play_sub": "अर्थ, क्रम और चार पादों का छोटा अभ्यास, जब चाहें। कंठस्थ की प्रगति नहीं बदलती।", "play_title": "अभ्यास", "prev_theme": "← पिछला विषय", "previous": "← पिछला", "random": "यादृच्छिक", "range_chapters": "अध्याय {a}–{b}", "reader_size": "पाठ का आकार", "reader_size_decrease": "अक्षर छोटा करें", "reader_size_increase": "अक्षर बड़ा करें", "reader_size_reset": "अक्षर का आकार सामान्य करें", "recent_verses": "हाल में देखे गए", "remove_fav": "✕ हटाएँ", "result": "परिणाम", "results": "परिणाम", "save_verse": "पसंदीदा में जोड़ें", "saved_verse": "पसंदीदा में", "search_tab": "खोजें", "search_label": "श्लोक खोजें", "search_ph": "खोजें जैसे १.१", "search_results": "खोज परिणाम", "search_in_chapters": "अध्याय", "search_in_themes": "विषय", "search_in_verses": "श्लोक", "search_word_match": "शब्द: {w}", "search_try": "२.४७ जैसी श्लोक संख्या, धर्मक्षेत्र जैसा संस्कृत शब्द, या अनुवाद का कोई वाक्यांश खोजें।", "sec_bhakti": "भक्तिमार्ग", "sec_bhakti_desc": "अध्याय ७–१२ · भगवान् के प्रति भक्ति और समर्पण।", "sec_jnana": "ज्ञानमार्ग", "sec_jnana_desc": "अध्याय १३–१८ · ज्ञान, गुण और मुक्ति।", "sec_karma": "कर्ममार्ग", "sec_karma_desc": "अध्याय १–६ · कर्म, कर्तव्य और कर्म-फल का त्याग।", "sections_sub": "गीता के अठारह अध्याय तीन मार्गों में — कर्म से भक्ति, और भक्ति से ज्ञान तक, क्रम से परिपक्व होते हुए।", "sections_title": "तीन मार्ग", "share": "शेयर करें", "share_hint": "यह श्लोक पसंद आया? लिंक कॉपी करके मित्रों के साथ साझा करें।", "shared_hint": "शब्दार्थ देखने/छिपाने के लिए श्लोक पर क्लिक करें।", "shared_label": "साझा श्लोक", "show_meanings": "अर्थ दिखाएँ", "skip_to_content": "मुख्य सामग्री पर जाएँ", "srs_all_caught_up": "आज का स्मरण अभ्यास पूरा · {n} श्लोक अभ्यास में", "srs_ch_due": "स्मरण अभ्यास बाकी: {n} श्लोक", "srs_due_many": "स्मरण अभ्यास बाकी: {n} श्लोक", "srs_due_one": "स्मरण अभ्यास बाकी: १ श्लोक", "srs_review_btn": "स्मरण अभ्यास करें", "srs_review_done": "आज का स्मरण अभ्यास पूरा हुआ।", "srs_review_more": "स्मरण अभ्यास जारी रखें · अब भी {n} शेष", "srs_streak": "{n} दिन का निरन्तर अभ्यास", "tab_bhakti": "भक्तिमार्ग", "tab_jnana": "ज्ञानमार्ग", "tab_karma": "कर्ममार्ग", "tag_sub": "१८ अध्याय · ७०० श्लोक · अध्ययन संस्करण", "theme_dark": "डार्क मोड पर जाएँ", "theme_light": "लाइट मोड पर जाएँ", "stage_verse_hint": "संस्कृत श्लोक देखने के लिए श्लोक शीर्षक पर क्लिक करें", "stage_all_themes": "सभी {n} विषय", "stage_in_theme": "इस विषय के श्लोक", "stage_keys": "तीर कुंजियाँ विषय बदलती हैं", "stage_theme_jump": "विषय पर जाएँ", "stage_loop": "विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें, और श्लोक दर श्लोक श्लोक क्या कहते हैं याद रखें — याद आने तक दोहराते रहें।", "theme_sg": "विषय", "themes": "विषय", "verse": "श्लोक", "verse_copied": "श्लोक कॉपी हुआ", "verse_of_day": "आज का श्लोक", "verse_topic": "श्लोक विषय", "verses": "श्लोक", "welcome_enter": "गीता में प्रवेश करें", "welcome_foot": "ॐ ७०० श्लोक · तीन मार्ग · एक लक्ष्य", "welcome_sub": "कुरुक्षेत्र के रणक्षेत्र में कृष्ण और अर्जुन का कालातीत संवाद — ७०० श्लोक, तीन मार्ग, एक लक्ष्य।", "welcome_title": "भगवद्गीता में आपका स्वागत है", "wip": "निर्माणाधीन — अभी बन रहा है, सुधर रहा है; गीता का अध्ययन सरल बनाना ही ध्येय है।"}};
+const UI = {"en": {"app_sub": "श्रीमद्भगवद्गीता · chapters → themes → verses · each verse in its 4 quarters", "app_title": "Bhagavad Gita — an Interactive Study", "anvaya": "Anvaya", "back_chapter_one": "← Back to chapter", "back_chapters": "← Back to chapters", "back_to_theme": "← Back to theme", "back_to_x": "← Back to {x}", "back_ways": "← Back to the Three Ways", "breadcrumb": "Breadcrumb navigation", "chapter": "Chapter", "chapters": "Chapters", "choose_title": "How would you like to receive this chapter?", "clear": "Clear", "click_hint": "Click any verse title to show the Sanskrit verse", "click_hint_pada": "Tap this verse to reveal all four pādas", "click_pada_meanings": "Tap a pāda to see its word-by-word meanings", "close_verse": "Close verse", "copy_link": "Copy verse link", "copy_verse_text": "Copy verse text", "data_backed_up": "Last backup: {d}", "data_chapters": "chapters", "data_clear": "Clear all data", "data_clear_desc": "Remove all favourites, notes and Learn progress from this browser.", "data_clear_q": "Clear all favourites, notes and Learn progress from this browser? This cannot be undone.", "data_cleared": "All data cleared", "data_current": "Currently in this browser", "data_export": "Export backup", "data_export_desc": "Download a JSON file with your favourites, notes and Learn progress.", "data_exported": "Backup downloaded", "data_foot": "Your backup is a plain JSON file. Keep it private — it contains your personal notes.", "data_held": "verses held", "data_import": "Import backup", "data_import_desc": "Restore from a backup file. Existing data will be merged.", "data_import_failed": "Could not read backup — not a valid Gita backup file", "data_imported": "Backup restored — {n} favourites, {m} notes, {k} chapters of progress", "backup_never": "No backup yet — export one", "backup_today": "Backed up today", "backup_yesterday": "Backed up yesterday", "backup_n_days": "Last backup {n} days ago", "search_meant": "No exact match for “{q}” — showing the same words without diacritics.", "data_local_note": "Progress is kept in this browser only. Export a backup so you don't lose it.", "data_never_backed": "No backup exported yet", "data_notes": "notes", "data_sub": "Favourites, notes and Learn progress live in this browser. Export a backup, or import one you saved before.", "data_title": "Your data", "method_link": "How this edition was made", "fav_down": "↓", "fav_move_down": "Move favorite down", "fav_move_up": "Move favorite up", "fav_note": "note", "fav_note_ph": "why this verse matters to you…", "fav_up": "↑", "favorites": "Favorites", "footer": "ॐ · A study edition of the Bhagavad Gita — every verse shown in its traditional four quarters (pādas), with Sanskrit, transliteration, word-by-word meanings, a literal translation and a flowing paraphrase.", "guide_chapter": "Start with Thematic study: read each theme’s summary, then its verses.", "guide_learn": "After thematic study, you can choose Learn by heart to practise recall.", "guide_explore": "How to explore", "guide_verse": "Tap a verse or any of its four quarters to reveal word-by-word meanings.", "guide_way": "Start at chapter 1 and read on in order — one yoga after another, from action through devotion to knowledge.", "hide_meanings": "Hide meanings", "home": "Home", "home_plain": "home", "in_other_words": "In other words", "language": "Interface language", "learn_after": "After “{t}” — what comes next?", "learn_again": "Walk it again", "learn_all_done": "Every theme of chapter {n} is yours.", "learn_begin": "Begin", "learn_done_free": "Done for now", "learn_free": "Practise as long as you like", "learn_free_d": "A verse from this theme, its four quarters shuffled. Put them in order, then shuffle another — as often as you wish.", "learn_free_go": "Practise the quarters →", "learn_held": "Held", "learn_held_n": "{a} of {b} verses held", "learn_lad_blind": "From the heart", "learn_lad_blind_s": "all hidden — tap to peek", "learn_lad_first": "First words", "learn_lad_first_s": "opening word of each quarter", "learn_lad_full": "Full read", "learn_lad_full_s": "every word open", "learn_lad_half": "Half hidden", "learn_lad_half_s": "every other word hidden", "learn_ladder": "Memory ladder", "learn_land_d": "You have met the verses. Practise the quarters, or test recall — as gently as you like.", "learn_local": "Progress is kept in this browser only. The separate Practice section leaves it unchanged.", "learn_mark_held": "Mark held", "learn_meet": "Meet the verses", "learn_original": "Original śloka", "learn_original_hint": "The joined text as recited; the ladder shows its word-by-word split.", "learn_missing": "Quarter {q} of {v} — which word is missing?", "learn_next_theme": "Next theme →", "learn_next_verse": "Next verse →", "learn_nextis": "Not there yet — next comes", "learn_order_all": "The whole story — all {n} beats, in order", "learn_order_few": "Put these {n} beats back in the order they happen", "learn_qorder": "Put the four quarters of {v} back in order", "learn_read_d": "Walk down it once, slowly. Notice how each beat causes the next — that chain is what you will remember.", "learn_read_go": "I've read it →", "learn_read_h": "The story of chapter {n}", "learn_recall_opt": "Test recall →", "learn_recite": "Recite from memory", "learn_recite_prompt": "Recite this verse, then reveal it to check yourself.", "learn_recite_reveal": "Reveal verse", "learn_recite_again": "Practise again", "learn_recite_remembered": "I remembered", "learn_recite_note": "Practise again schedules tomorrow; remembered verses advance when due. Recall practice stays separate.", "learn_recite_due": "Recitation reviews due: {n}", "learn_recite_caught": "No recitation reviews due today", "learn_recite_review": "Review recitation", "learn_recite_next": "Next recitation review: {d}", "learn_recite_save_failed": "Could not save recitation progress in this browser.", "learn_restart": "Start this chapter over", "learn_restart_q": "Forget your progress for this chapter and start again?", "learn_retry": "Select again →", "learn_reveal": "Recall, then tap to see", "learn_revisit": "{n} to revisit", "learn_s1": "The Story", "learn_s1_d": "Learn the {n} themes in order — the storyline of this chapter.", "learn_s2": "The Verses", "learn_s2_d": "Theme by theme — meet each verse, then recall it. {a} of {b} held.", "learn_s3": "The quarters", "learn_s3_d": "Put each śloka back together, pāda by pāda — the way the mouth learns it.", "learn_shuffle": "Shuffle another verse", "learn_step": "Step {a} of {b}", "learn_story_done": "The story of chapter {n} is yours", "learn_story_done_d": "You can say what happens, in order, without looking. Every verse now has somewhere to belong.", "learn_sub": "First the story, then the verses. The story is the thread; without it the verses are beads on the floor.", "learn_tap_blank": "Tap a hidden word to peek", "learn_test": "Self-test", "learn_theme_done_d": "Held — {n} recalled without the page in front of you.", "learn_thread_ok": "That's the thread.", "learn_to_verses": "On to the verses →", "learn_unhold": "Unmark", "learn_vorder": "Put the verses of “{t}” back in order", "learn_walked": "{p}% of this chapter walked", "learn_which": "Which verse says this?", "learn_yes": "Yes.", "link_copied": "Link copied", "literal": "Literal", "meter_anustubh": "anuṣṭubh", "meter_irregular": "irregular", "meter_padas": "{n} quarters", "meter_padas_of": "{n} quarters of {k}", "meter_syllables": "{n} syllables", "meter_trishtubh": "triṣṭubh", "next": "Next →", "next_random": "Next Random", "next_chapter": "Next chapter →", "next_theme": "Next theme →", "first_theme": "First theme →", "next_verse_ref": "Next: Verse {v} →", "no_favorites": "No saved verses yet — open any verse and tap Add to favorites.", "no_results": "No matches — try a verse number (e.g. 2.47), a Sanskrit word, or an English word.", "note_label": "Your note", "note_ph": "what this verse means to you…", "notes_title": "Your notes", "of": "of", "oob_chapter": "The Gita has only 18 chapters.", "oob_verse": "Chapter {ch} has only {n} verses.", "open_verse": "Open verse", "opt_chapter": "Thematic study", "opt_chapter_d": "One theme at a time — open a theme to read its verses, tap any verse for word-by-word meanings.", "opt_full": "Verses with translation", "opt_full_d": "Each verse with its literal translation and the flowing paraphrase.", "opt_learn_d": "First the storyline, then the verses — recalled, not re-read.", "opt_learn_g": "कण्ठस्थ", "opt_learn_s": "Learn by heart", "opt_study_d": "Themes and their verses, with word-by-word meanings.", "opt_study_s": "Study guide", "pada_label": "Quarter", "pick_theme": "Pick a theme to open its verses.", "play": "Practice", "play_all": "The whole Gītā", "play_ch": "One chapter", "play_m1": "What does it say?", "play_m1_d": "Read the Sanskrit. Choose the sense that belongs to this verse.", "play_m2": "What comes next?", "play_m2_d": "The Gītā is a chain. Given this verse, which śloka follows?", "play_m3": "Rebuild the śloka", "play_m3_d": "Four quarters, shuffled. Put them back in order.", "play_q1": "What does this śloka say?", "play_q2": "After this, which śloka comes next?", "play_round": "Questions completed: {n}", "play_scope": "Where from?", "play_sub": "Quick exercises in meaning, sequence and the four quarters, whenever you like. Your Learn by heart progress stays unchanged.", "play_title": "Practice", "prev_theme": "← Previous theme", "previous": "← Previous", "random": "Random", "range_chapters": "Chapters {a}–{b}", "reader_size": "Text size", "reader_size_decrease": "Make text smaller", "reader_size_increase": "Make text larger", "reader_size_reset": "Reset text size", "recent_verses": "Recently viewed", "remove_fav": "✕ remove", "result": "result", "results": "results", "save_verse": "Add to favorites", "saved_verse": "In favorites", "search_tab": "Search", "search_label": "Search verses", "search_ph": "Search e.g. 1.1", "search_results": "Search results", "search_in_chapters": "Chapters", "search_in_themes": "Themes", "search_in_verses": "Verses", "search_word_match": "word: {w}", "search_try": "Try a verse number like 2.47, a Sanskrit word like dharmakṣetra, or a phrase from the translation.", "sec_bhakti": "भक्तिमार्ग · The Way of Bhakti", "sec_bhakti_desc": "Chapters 7–12 · devotion and surrender to the Lord.", "sec_jnana": "ज्ञानमार्ग · The Way of Jñāna", "sec_jnana_desc": "Chapters 13–18 · knowledge, the guṇas, and liberation.", "sec_karma": "कर्ममार्ग · The Way of Karma", "sec_karma_desc": "Chapters 1–6 · action, duty, and renouncing the fruits of action.", "sections_sub": "The Gita's eighteen chapters in three ways — action ripening into devotion, and devotion into knowledge.", "sections_title": "The Three Ways", "share": "Share", "share_hint": "Like this verse? Copy the link and share it with friends.", "shared_hint": "Click the verse to show/hide the word-by-word meanings.", "shared_label": "Shared verse", "show_meanings": "Show meanings", "skip_to_content": "Skip to content", "srs_all_caught_up": "Recall practice caught up · {n} verses tracked", "srs_ch_due": "Recall practice: {n} verses due", "srs_due_many": "Recall practice: {n} verses due", "srs_due_one": "Recall practice: 1 verse due", "srs_review_btn": "Practise recall", "srs_review_done": "Recall practice complete for today.", "srs_review_more": "Continue recall practice · {n} still due", "srs_streak": "{n}-day practice streak", "tab_bhakti": "Way of Bhakti", "tab_jnana": "Way of Jñāna", "tab_karma": "Way of Karma", "tag_sub": "18 chapters · 700 verses · study edition", "theme_dark": "Switch to dark mode", "theme_light": "Switch to light mode", "stage_verse_hint": "Click a verse title for the Sanskrit verse", "stage_all_themes": "All {n} themes", "stage_in_theme": "Verses in this theme", "stage_keys": "Arrow keys move between themes", "stage_theme_jump": "Jump to a theme", "stage_loop": "In Thematic study, hit Next and go through the themes to understand what the chapter is about, and go through the verses to remember what they say — repeat until you remember.", "theme_sg": "Theme", "themes": "Themes", "verse": "Verse", "verse_copied": "Verse copied", "verse_of_day": "Verse of the Day", "verse_topic": "Verse topic", "verses": "verses", "welcome_enter": "Enter the Gita", "welcome_foot": "ॐ 700 verses · three ways · one goal", "welcome_sub": "The timeless dialogue between Kṛṣṇa and Arjuna on the battlefield of Kurukṣetra — 700 verses, three ways, one goal.", "welcome_title": "Welcome to the Bhagavad Gita", "wip": "A work in progress — still building, still fixing, and dedicated to making the Gītā easier to study."}, "ne": {"anvaya": "अन्वयः", "app_sub": "श्रीमद्भगवद्गीता · अध्याय → विषय → श्लोक · प्रत्येक श्लोक यसका ४ पादमा", "app_title": "भगवद्गीता — एक अन्तरक्रियात्मक अध्ययन", "back_chapter_one": "← अध्यायमा फर्कनुहोस्", "back_chapters": "← अध्यायहरूमा फर्कनुहोस्", "back_to_theme": "← विषयमा फर्कनुहोस्", "back_to_x": "← {x}मा फर्कनुहोस्", "back_ways": "← तीन मार्गमा फर्कनुहोस्", "breadcrumb": "नेभिगेसन मार्ग", "chapter": "अध्याय", "chapters": "अध्यायहरू", "choose_title": "यो अध्याय कसरी पढ्न चाहनुहुन्छ?", "clear": "मेट्नुहोस्", "click_hint": "संस्कृत श्लोक देखाउन कुनै पनि श्लोकको शीर्षकमा क्लिक गर्नुहोस्", "click_hint_pada": "चारै पाद हेर्न यो श्लोकमा ट्याप गर्नुहोस्", "click_pada_meanings": "शब्दार्थ हेर्न कुनै पादमा ट्याप गर्नुहोस्", "close_verse": "श्लोक बन्द गर्नुहोस्", "copy_link": "श्लोक लिङ्क कपी गर्नुहोस्", "copy_verse_text": "श्लोक पाठ कपी गर्नुहोस्", "data_backed_up": "पछिल्लो ब्याकअप: {d}", "data_chapters": "अध्याय", "data_clear": "सबै डाटा मेटाउनुहोस्", "data_clear_desc": "यस ब्राउजरबाट सबै मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति हटाउनुहोस्।", "data_clear_q": "यस ब्राउजरबाट सबै मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति मेटाउने? यो फिर्ता गर्न सकिँदैन।", "data_cleared": "सबै डाटा मेटियो", "data_current": "यस ब्राउजरमा अहिले", "data_export": "ब्याकअप निर्यात", "data_export_desc": "मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति भएको ब्याकअप फाइल डाउनलोड गर्नुहोस्।", "data_exported": "ब्याकअप डाउनलोड भयो", "data_foot": "तपाईंको ब्याकअप सामान्य फाइल हो। यसलाई गोप्य राख्नुहोस् — यसमा तपाईंका व्यक्तिगत टिप्पणीहरू छन्।", "data_held": "कण्ठस्थ श्लोक", "data_import": "ब्याकअप आयात", "data_import_desc": "ब्याकअप फाइलबाट पुनर्स्थापना गर्नुहोस्। यसमा भएका विवरण हालका विवरणसँग मिलाइनेछन्।", "data_import_failed": "ब्याकअप पढ्न सकिएन — मान्य गीता ब्याकअप फाइल होइन", "data_imported": "ब्याकअप पुनर्स्थापित — {n} मनपर्ने, {m} टिप्पणी, {k} अध्यायको प्रगति", "backup_never": "अझै ब्याकअप छैन — एउटा निर्यात गर्नुहोस्", "backup_today": "आजै ब्याकअप गरिएको", "backup_yesterday": "हिजो ब्याकअप गरिएको", "backup_n_days": "पछिल्लो ब्याकअप {n} दिनअघि", "search_meant": "“{q}” हुबहु भेटिएन — मात्रा चिह्नबिना ती नै शब्द देखाइएका छन्।", "data_local_note": "प्रगति यस ब्राउजरमा मात्र रहन्छ। नहराओस् भनी ब्याकअप निर्यात गर्नुहोस्।", "data_never_backed": "अझै ब्याकअप निर्यात गरिएको छैन", "data_notes": "टिप्पणी", "data_sub": "मनपर्ने, टिप्पणी र कण्ठस्थ प्रगति यस ब्राउजरमा मात्र रहन्छन्। ब्याकअप निर्यात गर्नुहोस्, वा पहिले सेभ गरेको फाइल आयात गर्नुहोस्।", "data_title": "तपाईंको डाटा", "method_link": "यो संस्करण कसरी तयार पारियो?", "fav_down": "↓", "fav_move_down": "मनपर्ने श्लोक तल सार्नुहोस्", "fav_move_up": "मनपर्ने श्लोक माथि सार्नुहोस्", "fav_note": "टिप्पणी", "fav_note_ph": "यो श्लोक किन महत्त्वपूर्ण छ…", "fav_up": "↑", "favorites": "मनपर्ने", "footer": "ॐ · भगवद्गीताको अध्ययन संस्करण — प्रत्येक श्लोक यसका परम्परागत चार पादमा, संस्कृत, शब्दार्थ, शाब्दिक अनुवाद र सरल अर्थसहित।", "guide_chapter": "पहिले विषयगत अध्ययनमा हरेक विषयको परिचय, त्यसपछि त्यसका श्लोक पढ्नुहोस्।", "guide_learn": "विषयगत अध्ययनपछि सम्झने अभ्यासका लागि कण्ठस्थ रोज्न सक्नुहुन्छ।", "guide_explore": "यस अध्ययनमा कसरी अघि बढ्ने", "guide_verse": "शब्दार्थ हेर्न श्लोक वा त्यसको कुनै पादमा थिच्नुहोस्।", "guide_way": "अध्याय १ बाट सुरु गरी एक योगपछि अर्को योग क्रमैसँग पढ्नुहोस् — कर्मबाट भक्ति हुँदै ज्ञानसम्म।", "hide_meanings": "अर्थ लुकाउनुहोस्", "home": "गृह", "home_plain": "गृह", "in_other_words": "सरल अर्थमा", "language": "एपको भाषा", "learn_after": "“{t}” पछि — के आउँछ?", "learn_again": "फेरि पढ्नुहोस्", "learn_all_done": "तपाईंले अध्याय {n} का सबै विषय पूरा गर्नुभयो।", "learn_begin": "सुरु गर्नुहोस्", "learn_done_free": "अहिलेलाई पुग्यो", "learn_free": "मन लागुन्जेल अभ्यास गर्नुहोस्", "learn_free_d": "यस विषयको कुनै श्लोक, यसका चार पाद मिसाइएका हुन्छन्। क्रममा मिलाउनुहोस्, अनि अर्को श्लोक झिक्नुहोस् — जति पटक चाहनुहुन्छ।", "learn_free_go": "पाद अभ्यास गर्नुहोस् →", "learn_held": "कण्ठस्थ", "learn_held_n": "{b} श्लोकमध्ये {a} कण्ठस्थ", "learn_lad_blind": "हृदयबाट", "learn_lad_blind_s": "सबै गुप्त — हेर्न थिच्नुहोस्", "learn_lad_first": "पहिलो शब्द", "learn_lad_first_s": "प्रत्येक पादको पहिलो शब्द", "learn_lad_full": "पूर्ण पठन", "learn_lad_full_s": "सबै शब्द खुला", "learn_lad_half": "आधा गुप्त", "learn_lad_half_s": "एक-एक शब्द बिराएर लुकाइएको", "learn_ladder": "कण्ठस्थ सोपान", "learn_land_d": "श्लोक भेटियो। पाद मिलाएर अभ्यास गर्नुहोस्, वा स्मरण जाँच गर्नुहोस् — आफ्नै गतिमा।", "learn_local": "प्रगति यही ब्राउजरमा मात्र रहन्छ। छुट्टै अभ्यासले यो प्रगति बदल्दैन।", "learn_mark_held": "कण्ठस्थ भयो", "learn_meet": "श्लोकहरूसँग परिचय", "learn_original": "मूल श्लोक", "learn_original_hint": "पाठ गर्ने जोडिएको श्लोक; माथि शब्द छुट्याएर देखाइएको छ।", "learn_missing": "{v} को {q}औँ पाद — कुन शब्द छुट्यो?", "learn_next_theme": "अर्को विषय →", "learn_next_verse": "अर्को श्लोक →", "learn_nextis": "अहँ — अब आउने हो", "learn_order_all": "पूरा कथा — सबै {n} चरण, क्रमैसँग", "learn_order_few": "यी {n} चरणलाई घटनाक्रममा मिलाउनुहोस्", "learn_qorder": "{v} का चार पादलाई क्रममा मिलाउनुहोस्", "learn_read_d": "एकपटक बिस्तारै पढ्दै जानुहोस्। हरेक चरणले अर्कोलाई कसरी जन्माउँछ — त्यही शृङ्खला सम्झनामा बस्छ।", "learn_read_go": "पढेँ →", "learn_read_h": "अध्याय {n} को कथा", "learn_recall_opt": "स्मरण जाँच →", "learn_recite": "सम्झेर पाठ गर्नुहोस्", "learn_recite_prompt": "यो श्लोक सम्झेर पाठ गर्नुहोस्, अनि हेरेर जाँच्नुहोस्।", "learn_recite_reveal": "श्लोक हेर्नुहोस्", "learn_recite_again": "फेरि अभ्यास गर्नुहोस्", "learn_recite_remembered": "सम्झेँ", "learn_recite_note": "फेरि अभ्यास रोज्दा भोलि दोहोर्‍याउने पालो आउँछ; सम्झेका श्लोक पालो आएपछि अघि बढ्छन्। स्मरण अभ्यास छुट्टै रहन्छ।", "learn_recite_due": "पाठको पुनरावृत्ति बाँकी: {n}", "learn_recite_caught": "आज पाठको पुनरावृत्ति बाँकी छैन", "learn_recite_review": "पाठ दोहोर्‍याउनुहोस्", "learn_recite_next": "पाठको अर्को पुनरावृत्ति: {d}", "learn_recite_save_failed": "यस ब्राउजरमा पाठको प्रगति सुरक्षित गर्न सकिएन।", "learn_restart": "यो अध्याय सुरुदेखि", "learn_restart_q": "यस अध्यायको प्रगति मेटेर फेरि सुरु गर्ने?", "learn_retry": "फेरि चयन गर्नुहोस् →", "learn_reveal": "सम्झनुहोस्, अनि थिच्नुहोस्", "learn_revisit": "{n} फेरि हेर्न बाँकी", "learn_s1": "कथा", "learn_s1_d": "{n} वटा विषय क्रमैसँग सिक्नुहोस् — यही यस अध्यायको कथासूत्र हो।", "learn_s2": "श्लोकहरू", "learn_s2_d": "विषय-विषय गरी — हरेक श्लोकसँग परिचित हुनुहोस्, अनि सम्झनुहोस्। {b} मध्ये {a} भयो।", "learn_s3": "चार पाद", "learn_s3_d": "श्लोकलाई पाद-पाद मिलाएर कण्ठस्थ पार्नुहोस् — मुखले सिक्ने बाटो।", "learn_shuffle": "अर्को श्लोक झिक्नुहोस्", "learn_step": "चरण {a} / {b}", "learn_story_done": "अध्याय {n} को कथा तपाईंको भयो", "learn_story_done_d": "अब नहेरीकनै क्रमैसँग भन्न सक्नुहुन्छ। हरेक श्लोकले आफ्नो ठाउँ पायो।", "learn_sub": "पहिले कथा, अनि श्लोक। कथा नै धागो हो; धागोबिना श्लोकहरू भुइँमा छरिएका मणि हुन्।", "learn_tap_blank": "लुकेको शब्द देखाउन थिच्नुहोस्", "learn_test": "आत्म-परीक्षा", "learn_theme_done_d": "भयो — {n} पानाविनै सम्झनुभयो।", "learn_thread_ok": "यही हो धागो।", "learn_to_verses": "अब श्लोकतिर →", "learn_unhold": "हटाउनुहोस्", "learn_vorder": "“{t}” का श्लोकहरू क्रममा मिलाउनुहोस्", "learn_walked": "यो अध्यायको {p}% पढियो", "learn_which": "कुन श्लोकले यो भन्छ?", "learn_yes": "ठीक!", "link_copied": "लिङ्क कपी भयो", "literal": "शाब्दिक अनुवाद", "meter_anustubh": "अनुष्टुभ्", "meter_irregular": "अनियमित", "meter_padas": "{n} पाद", "meter_padas_of": "{n} पाद (प्रत्येक {k} अक्षर)", "meter_syllables": "{n} अक्षर", "meter_trishtubh": "त्रिष्टुभ्", "next": "अर्को →", "next_random": "अर्को यादृच्छिक", "next_chapter": "अर्को अध्याय →", "next_theme": "अर्को विषय →", "first_theme": "पहिलो विषय →", "next_verse_ref": "अर्को: श्लोक {v} →", "no_favorites": "अहिलेसम्म कुनै सुरक्षित श्लोक छैन — कुनै श्लोक खोल्नुहोस् र मनपर्नेमा थप्नुहोस्।", "no_results": "केही भेटिएन — श्लोक सङ्ख्या (जस्तै २.४७), संस्कृत, नेपाली वा अङ्ग्रेजी शब्द प्रयास गर्नुहोस्।", "note_label": "तपाईंको टिप्पणी", "note_ph": "यो श्लोक तपाईंका लागि के अर्थ राख्छ…", "notes_title": "तपाईंका टिप्पणीहरू", "of": "मध्ये", "oob_chapter": "गीतामा १८ अध्याय मात्र छन्।", "oob_verse": "अध्याय {ch} मा {n} श्लोक मात्र छन्।", "open_verse": "श्लोक खोल्नुहोस्", "opt_chapter": "विषयगत अध्ययन", "opt_chapter_d": "एक पटकमा एउटा विषय — श्लोक पढ्न विषय खोल्नुहोस्, शब्दार्थका लागि कुनै श्लोकमा ट्याप गर्नुहोस्।", "opt_full": "अनुवादसहित श्लोक", "opt_full_d": "प्रत्येक श्लोक शाब्दिक अनुवाद र सरल अर्थसहित।", "opt_learn_d": "पहिले कथासूत्र, अनि श्लोक — पढेर होइन, सम्झेर।", "opt_learn_g": "कण्ठस्थ", "opt_learn_s": "कण्ठस्थ", "opt_study_d": "विषय र तिनका श्लोकहरू — शब्दार्थसहित।", "opt_study_s": "अध्ययन गाइड", "pada_label": "पाद", "pick_theme": "यसका श्लोकहरू खोल्न विषय छान्नुहोस्।", "play": "अभ्यास", "play_all": "पूरा गीता", "play_ch": "एउटा अध्याय", "play_m1": "के भन्छ?", "play_m1_d": "संस्कृत पढ्नुहोस्। यस श्लोकको अर्थ छान्नुहोस्।", "play_m2": "अर्को के आउँछ?", "play_m2_d": "गीता शृङ्खला हो। यो श्लोकपछि कुन श्लोक आउँछ?", "play_m3": "श्लोक जोड्नुहोस्", "play_m3_d": "चार पाद मिसाइएका छन्। क्रममा मिलाउनुहोस्।", "play_q1": "यो श्लोकले के भन्छ?", "play_q2": "यसपछि कुन श्लोक आउँछ?", "play_round": "पूरा भएका प्रश्न: {n}", "play_scope": "कहाँबाट?", "play_sub": "अर्थ, क्रम र चार पादमा छोटो अभ्यास, जुनसुकै बेला। कण्ठस्थको प्रगति बदलिँदैन।", "play_title": "अभ्यास", "prev_theme": "← अघिल्लो विषय", "previous": "← अघिल्लो", "random": "यादृच्छिक", "range_chapters": "अध्याय {a}–{b}", "reader_size": "अक्षरको आकार", "reader_size_decrease": "अक्षर सानो बनाउनुहोस्", "reader_size_increase": "अक्षर ठूलो बनाउनुहोस्", "reader_size_reset": "अक्षरको आकार सामान्य गर्नुहोस्", "recent_verses": "हालै हेरिएका", "remove_fav": "✕ हटाउनुहोस्", "result": "परिणाम", "results": "परिणामहरू", "save_verse": "मनपर्नेमा थप्नुहोस्", "saved_verse": "मनपर्नेमा", "search_tab": "खोज", "search_label": "श्लोक खोज्नुहोस्", "search_ph": "खोज्नुहोस् जस्तै १.१", "search_results": "खोज परिणामहरू", "search_in_chapters": "अध्यायहरू", "search_in_themes": "विषयहरू", "search_in_verses": "श्लोकहरू", "search_word_match": "शब्द: {w}", "search_try": "२.४७ जस्तो श्लोक सङ्ख्या, धर्मक्षेत्र जस्तो संस्कृत शब्द, वा अनुवादको कुनै वाक्यांश खोजिहेर्नुहोस्।", "sec_bhakti": "भक्तिमार्ग", "sec_bhakti_desc": "अध्याय ७–१२ · भगवान्प्रतिको भक्ति र समर्पण।", "sec_jnana": "ज्ञानमार्ग", "sec_jnana_desc": "अध्याय १३–१८ · ज्ञान, गुण र मुक्ति।", "sec_karma": "कर्ममार्ग", "sec_karma_desc": "अध्याय १–६ · कर्म, कर्तव्य र कर्मफलको त्याग।", "sections_sub": "गीताका अठार अध्याय तीन मार्गमा — कर्मबाट भक्ति हुँदै ज्ञानसम्म, क्रमैसँग परिपक्व हुँदै।", "sections_title": "तीन मार्ग", "share": "साझा गर्नुहोस्", "share_hint": "यो श्लोक मन पर्‍यो? लिङ्क कपी गरेर साथीहरूसँग साझा गर्नुहोस्।", "shared_hint": "शब्दार्थ हेर्न/लुकाउन श्लोकमा क्लिक गर्नुहोस्।", "shared_label": "साझा श्लोक", "show_meanings": "अर्थ देखाउनुहोस्", "skip_to_content": "मुख्य सामग्रीमा जानुहोस्", "srs_all_caught_up": "आजको स्मरण अभ्यास पूरा · {n} श्लोक अभ्यासमा", "srs_ch_due": "स्मरण अभ्यास बाँकी: {n} श्लोक", "srs_due_many": "स्मरण अभ्यास बाँकी: {n} श्लोक", "srs_due_one": "स्मरण अभ्यास बाँकी: १ श्लोक", "srs_review_btn": "स्मरण अभ्यास गर्नुहोस्", "srs_review_done": "आजको स्मरण अभ्यास पूरा भयो।", "srs_review_more": "स्मरण अभ्यास जारी राख्नुहोस् · अझै {n} बाँकी", "srs_streak": "{n} दिनको निरन्तर अभ्यास", "tab_bhakti": "भक्तिमार्ग", "tab_jnana": "ज्ञानमार्ग", "tab_karma": "कर्ममार्ग", "tag_sub": "१८ अध्याय · ७०० श्लोक · अध्ययन संस्करण", "theme_dark": "डार्क मोडमा जानुहोस्", "theme_light": "लाइट मोडमा जानुहोस्", "stage_verse_hint": "संस्कृत श्लोक हेर्न श्लोक शीर्षकमा क्लिक गर्नुहोस्", "stage_all_themes": "सबै {n} विषय", "stage_in_theme": "यस विषयका श्लोकहरू", "stage_keys": "तीर चिन्हले विषय बदल्छ", "stage_theme_jump": "विषयमा जानुहोस्", "stage_loop": "विषयगत अध्ययनमा, अर्को थिच्दै विषय-विषय गरी अध्याय के हो बुझ्नुहोस्, र श्लोक-श्लोक गरी श्लोक के भन्छन् सम्झनुहोस् — याद नभएसम्म दोहोर्‍याउनुहोस्।", "theme_sg": "विषय", "themes": "विषयहरू", "verse": "श्लोक", "verse_copied": "श्लोक कपी भयो", "verse_of_day": "आजको श्लोक", "verse_topic": "श्लोक विषय", "verses": "श्लोकहरू", "welcome_enter": "गीतामा प्रवेश गर्नुहोस्", "welcome_foot": "ॐ ७०० श्लोक · तीन मार्ग · एउटै लक्ष्य", "welcome_sub": "कुरुक्षेत्रको युद्धभूमिमा कृष्ण र अर्जुनको कालातीत संवाद — ७०० श्लोक, तीन मार्ग, एउटै लक्ष्य।", "welcome_title": "भगवद्गीतामा स्वागत छ", "wip": "निर्माणाधीन — अझै बन्दै, सुधार्दै; गीताको अध्ययन सजिलो बनाउनु नै लक्ष्य।"}, "hi": {"anvaya": "अन्वयः", "app_sub": "श्रीमद्भगवद्गीता · अध्याय → विषय → श्लोक · प्रत्येक श्लोक अपने ४ पादों में", "app_title": "भगवद्गीता — एक अन्तरक्रियात्मक अध्ययन", "back_chapter_one": "← अध्याय पर लौटें", "back_chapters": "← अध्यायों पर लौटें", "back_to_theme": "← विषय पर लौटें", "back_to_x": "← {x} पर लौटें", "back_ways": "← तीन मार्गों पर लौटें", "breadcrumb": "नेविगेशन पथ", "chapter": "अध्याय", "chapters": "अध्याय", "choose_title": "इस अध्याय को आप कैसे पढ़ना चाहेंगे?", "clear": "हटाएँ", "click_hint": "संस्कृत श्लोक दिखाने के लिए किसी श्लोक के शीर्षक पर क्लिक करें", "click_hint_pada": "चारों पाद देखने के लिए इस श्लोक पर टैप करें", "click_pada_meanings": "शब्दार्थ देखने के लिए किसी पाद पर टैप करें", "close_verse": "श्लोक बंद करें", "copy_link": "श्लोक लिंक कॉपी करें", "copy_verse_text": "श्लोक पाठ कॉपी करें", "data_backed_up": "पिछला बैकअप: {d}", "data_chapters": "अध्याय", "data_clear": "सभी डेटा मिटाएँ", "data_clear_desc": "इस ब्राउज़र से सभी पसंदीदा, नोट्स और कण्ठस्थ प्रगति हटाएँ।", "data_clear_q": "इस ब्राउज़र से सभी पसंदीदा, नोट्स और कण्ठस्थ प्रगति मिटा दें? इसे वापस नहीं लाया जा सकता।", "data_cleared": "सभी डेटा मिटा दिया गया", "data_current": "इस ब्राउज़र में अभी", "data_export": "बैकअप निर्यात", "data_export_desc": "पसंदीदा, नोट्स और कण्ठस्थ प्रगति वाली बैकअप फ़ाइल डाउनलोड करें।", "data_exported": "बैकअप डाउनलोड हुआ", "data_foot": "आपका बैकअप एक सामान्य फ़ाइल है। इसे निजी रखें — इसमें आपके व्यक्तिगत नोट्स हैं।", "data_held": "कण्ठस्थ श्लोक", "data_import": "बैकअप आयात", "data_import_desc": "बैकअप फ़ाइल से पुनर्स्थापित करें। मौजूदा डेटा मर्ज हो जाएगा।", "data_import_failed": "बैकअप पढ़ा नहीं जा सका — मान्य गीता बैकअप फ़ाइल नहीं है", "data_imported": "बैकअप पुनर्स्थापित — {n} पसंदीदा, {m} नोट्स, {k} अध्यायों की प्रगति", "backup_never": "अभी बैकअप नहीं — एक निर्यात करें", "backup_today": "आज ही बैकअप लिया", "backup_yesterday": "कल बैकअप लिया", "backup_n_days": "पिछला बैकअप {n} दिन पहले", "search_meant": "“{q}” ठीक वैसा नहीं मिला — बिना मात्राओं के वही शब्द दिखाए गए हैं।", "data_local_note": "प्रगति केवल इस ब्राउज़र में रहती है। बैकअप निर्यात करें ताकि यह खो न जाए।", "data_never_backed": "अभी तक कोई बैकअप निर्यात नहीं किया गया", "data_notes": "नोट्स", "data_sub": "पसंदीदा, नोट्स और कण्ठस्थ प्रगति केवल इस ब्राउज़र में रहते हैं। बैकअप निर्यात करें, या पहले सहेजी हुई फ़ाइल आयात करें।", "data_title": "आपका डेटा", "method_link": "यह संस्करण कैसे बना", "fav_down": "↓", "fav_move_down": "पसंदीदा श्लोक नीचे ले जाएँ", "fav_move_up": "पसंदीदा श्लोक ऊपर ले जाएँ", "fav_note": "टिप्पणी", "fav_note_ph": "यह श्लोक आपके लिए क्यों महत्त्वपूर्ण है…", "fav_up": "↑", "favorites": "पसंदीदा", "footer": "ॐ · भगवद्गीता का अध्ययन संस्करण — प्रत्येक श्लोक अपने पारंपरिक चार पादों में, संस्कृत, शब्दार्थ, शाब्दिक अनुवाद और सरल अर्थ सहित।", "guide_chapter": "पहले विषयगत अध्ययन में हर विषय का परिचय, फिर उसके श्लोक पढ़ें।", "guide_learn": "विषयगत अध्ययन के बाद स्मरण के अभ्यास के लिए कंठस्थ चुन सकते हैं।", "guide_explore": "इस अध्ययन को कैसे करें", "guide_verse": "शब्दार्थ देखने के लिए श्लोक या उसके किसी एक पाद पर टैप करें।", "guide_way": "अध्याय १ से आरम्भ करके एक योग के बाद दूसरा योग क्रम से पढ़ें — कर्म से भक्ति, और भक्ति से ज्ञान तक।", "hide_meanings": "अर्थ छिपाएँ", "home": "गृह", "home_plain": "गृह", "in_other_words": "सरल शब्दों में", "language": "ऐप की भाषा", "learn_after": "“{t}” के बाद — क्या आता है?", "learn_again": "फिर से पढ़ें", "learn_all_done": "अध्याय {n} के सभी विषय आपके हुए।", "learn_begin": "आरम्भ करें", "learn_done_free": "अभी के लिए बस", "learn_free": "जब तक मन करे अभ्यास करें", "learn_free_d": "इस विषय का कोई श्लोक, उसके चारों पाद मिश्रित हैं। क्रम में लगाएँ, फिर दूसरा श्लोक निकालें — जितनी बार चाहें।", "learn_free_go": "पादों का अभ्यास करें →", "learn_held": "कंठस्थ", "learn_held_n": "{b} में से {a} श्लोक कंठस्थ", "learn_lad_blind": "हृदय से", "learn_lad_blind_s": "सब गुप्त — देखने के लिए टैप करें", "learn_lad_first": "प्रथम शब्द", "learn_lad_first_s": "प्रत्येक पाद का पहला शब्द", "learn_lad_full": "पूर्ण पठन", "learn_lad_full_s": "सभी शब्द खुले", "learn_lad_half": "आधा गुप्त", "learn_lad_half_s": "एक-एक शब्द छोड़कर छिपाया गया", "learn_ladder": "कंठस्थ सोपान", "learn_land_d": "श्लोक मिल गए। पाद जोड़कर अभ्यास करें, या स्मरण जाँचें — अपनी गति से।", "learn_local": "प्रगति केवल इसी ब्राउज़र में रहती है। अलग अभ्यास इस प्रगति को नहीं बदलता।", "learn_mark_held": "कंठस्थ हुआ", "learn_meet": "श्लोकों से परिचय", "learn_original": "मूल श्लोक", "learn_original_hint": "पाठ के लिए जुड़ा हुआ श्लोक; ऊपर शब्द अलग-अलग दिखाए गए हैं।", "learn_missing": "{v} का {q}वाँ पाद — कौन-सा शब्द छूटा?", "learn_next_theme": "अगला विषय →", "learn_next_verse": "अगला श्लोक →", "learn_nextis": "अभी नहीं — अब आता है", "learn_order_all": "पूरी कथा — सभी {n} चरण, क्रम से", "learn_order_few": "इन {n} चरणों को घटनाक्रम में लगाएँ", "learn_qorder": "{v} के चारों पादों को क्रम में लगाएँ", "learn_read_d": "एक बार धीरे-धीरे पढ़ते जाएँ। हर चरण अगले को कैसे जन्म देता है — वही शृंखला याद रहती है।", "learn_read_go": "पढ़ लिया →", "learn_read_h": "अध्याय {n} की कथा", "learn_recall_opt": "स्मरण जाँच →", "learn_recite": "स्मरण से पाठ करें", "learn_recite_prompt": "इस श्लोक का स्मरण से पाठ करें, फिर खोलकर जाँचें।", "learn_recite_reveal": "श्लोक दिखाएँ", "learn_recite_again": "फिर अभ्यास करें", "learn_recite_remembered": "याद आया", "learn_recite_note": "फिर अभ्यास चुनने पर कल दोहराने की बारी आएगी; याद हुए श्लोक बारी आने पर आगे बढ़ते हैं। स्मरण अभ्यास अलग रहता है।", "learn_recite_due": "पाठ की पुनरावृत्ति बाकी: {n}", "learn_recite_caught": "आज पाठ की पुनरावृत्ति बाकी नहीं है", "learn_recite_review": "पाठ दोहराएँ", "learn_recite_next": "पाठ की अगली पुनरावृत्ति: {d}", "learn_recite_save_failed": "इस ब्राउज़र में पाठ की प्रगति सहेजी नहीं जा सकी।", "learn_restart": "यह अध्याय फिर से", "learn_restart_q": "इस अध्याय की प्रगति मिटाकर फिर से आरम्भ करें?", "learn_retry": "फिर चयन करें →", "learn_reveal": "स्मरण करें, फिर टैप करें", "learn_revisit": "{n} फिर देखने हैं", "learn_s1": "कथा", "learn_s1_d": "{n} विषय क्रम से सीखें — यही इस अध्याय का कथासूत्र है।", "learn_s2": "श्लोक", "learn_s2_d": "विषय-दर-विषय — हर श्लोक से मिलें, फिर उसे स्मरण करें। {b} में से {a} हुए।", "learn_s3": "चार पाद", "learn_s3_d": "श्लोक को पाद-पाद जोड़कर कंठस्थ करें — मुख से सीखने का मार्ग।", "learn_shuffle": "दूसरा श्लोक निकालें", "learn_step": "चरण {a} / {b}", "learn_story_done": "अध्याय {n} की कथा आपकी हुई", "learn_story_done_d": "अब बिना देखे क्रम से कह सकते हैं। हर श्लोक को अपनी जगह मिल गई।", "learn_sub": "पहले कथा, फिर श्लोक। कथा ही धागा है; धागे बिना श्लोक बिखरे मोती हैं।", "learn_tap_blank": "छिपे शब्द को देखने के लिए टैप करें", "learn_test": "आत्म-परीक्षा", "learn_theme_done_d": "हुआ — {n} बिना पन्ना देखे स्मरण किए।", "learn_thread_ok": "यही है धागा।", "learn_to_verses": "अब श्लोकों की ओर →", "learn_unhold": "हटाएँ", "learn_vorder": "“{t}” के श्लोकों को क्रम में लगाएँ", "learn_walked": "इस अध्याय का {p}% पढ़ा गया", "learn_which": "कौन-सा श्लोक यह कहता है?", "learn_yes": "ठीक!", "link_copied": "लिंक कॉपी हुआ", "literal": "शाब्दिक अनुवाद", "meter_anustubh": "अनुष्टुभ्", "meter_irregular": "अनियमित", "meter_padas": "{n} पाद", "meter_padas_of": "{n} पाद (प्रत्येक {k} अक्षर)", "meter_syllables": "{n} अक्षर", "meter_trishtubh": "त्रिष्टुभ्", "next": "अगला →", "next_random": "अगला यादृच्छिक", "next_chapter": "अगला अध्याय →", "next_theme": "अगला विषय →", "first_theme": "पहला विषय →", "next_verse_ref": "अगला: श्लोक {v} →", "no_favorites": "अभी कोई सहेजा गया श्लोक नहीं — किसी श्लोक को खोलकर पसंदीदा में जोड़ें पर टैप करें।", "no_results": "कुछ नहीं मिला — श्लोक संख्या (जैसे २.४७), संस्कृत, हिन्दी या अंग्रेज़ी शब्द आज़माएँ।", "note_label": "आपकी टिप्पणी", "note_ph": "यह श्लोक आपके लिए क्या अर्थ रखता है…", "notes_title": "आपकी टिप्पणियाँ", "of": "में से", "oob_chapter": "गीता में केवल १८ अध्याय हैं।", "oob_verse": "अध्याय {ch} में केवल {n} श्लोक हैं।", "open_verse": "श्लोक खोलें", "opt_chapter": "विषयगत अध्ययन", "opt_chapter_d": "एक बार में एक विषय — श्लोक पढ़ने के लिए विषय खोलें, शब्दार्थ के लिए किसी श्लोक पर टैप करें।", "opt_full": "अनुवादसहित श्लोक", "opt_full_d": "प्रत्येक श्लोक शाब्दिक अनुवाद और सरल अर्थ सहित।", "opt_learn_d": "पहले कथासूत्र, फिर श्लोक — पढ़कर नहीं, स्मरण करके।", "opt_learn_g": "कण्ठस्थ", "opt_learn_s": "कंठस्थ", "opt_study_d": "विषय और उनके श्लोक — शब्दार्थ सहित।", "opt_study_s": "अध्ययन गाइड", "pada_label": "पाद", "pick_theme": "इसके श्लोक खोलने के लिए विषय चुनें।", "play": "अभ्यास", "play_all": "पूरी गीता", "play_ch": "एक अध्याय", "play_m1": "क्या कहता है?", "play_m1_d": "संस्कृत पढ़ें। इस श्लोक का अर्थ चुनें।", "play_m2": "आगे क्या आता है?", "play_m2_d": "गीता एक शृंखला है। इस श्लोक के बाद कौन-सा श्लोक आता है?", "play_m3": "श्लोक जोड़ें", "play_m3_d": "चार पाद मिश्रित हैं। क्रम में लगाएँ।", "play_q1": "यह श्लोक क्या कहता है?", "play_q2": "इसके बाद कौन-सा श्लोक आता है?", "play_round": "पूरे हुए प्रश्न: {n}", "play_scope": "कहाँ से?", "play_sub": "अर्थ, क्रम और चार पादों का छोटा अभ्यास, जब चाहें। कंठस्थ की प्रगति नहीं बदलती।", "play_title": "अभ्यास", "prev_theme": "← पिछला विषय", "previous": "← पिछला", "random": "यादृच्छिक", "range_chapters": "अध्याय {a}–{b}", "reader_size": "पाठ का आकार", "reader_size_decrease": "अक्षर छोटा करें", "reader_size_increase": "अक्षर बड़ा करें", "reader_size_reset": "अक्षर का आकार सामान्य करें", "recent_verses": "हाल में देखे गए", "remove_fav": "✕ हटाएँ", "result": "परिणाम", "results": "परिणाम", "save_verse": "पसंदीदा में जोड़ें", "saved_verse": "पसंदीदा में", "search_tab": "खोजें", "search_label": "श्लोक खोजें", "search_ph": "खोजें जैसे १.१", "search_results": "खोज परिणाम", "search_in_chapters": "अध्याय", "search_in_themes": "विषय", "search_in_verses": "श्लोक", "search_word_match": "शब्द: {w}", "search_try": "२.४७ जैसी श्लोक संख्या, धर्मक्षेत्र जैसा संस्कृत शब्द, या अनुवाद का कोई वाक्यांश खोजें।", "sec_bhakti": "भक्तिमार्ग", "sec_bhakti_desc": "अध्याय ७–१२ · भगवान् के प्रति भक्ति और समर्पण।", "sec_jnana": "ज्ञानमार्ग", "sec_jnana_desc": "अध्याय १३–१८ · ज्ञान, गुण और मुक्ति।", "sec_karma": "कर्ममार्ग", "sec_karma_desc": "अध्याय १–६ · कर्म, कर्तव्य और कर्म-फल का त्याग।", "sections_sub": "गीता के अठारह अध्याय तीन मार्गों में — कर्म से भक्ति, और भक्ति से ज्ञान तक, क्रम से परिपक्व होते हुए।", "sections_title": "तीन मार्ग", "share": "साझा करें", "share_hint": "यह श्लोक पसंद आया? लिंक कॉपी करके मित्रों के साथ साझा करें।", "shared_hint": "शब्दार्थ देखने/छिपाने के लिए श्लोक पर क्लिक करें।", "shared_label": "साझा श्लोक", "show_meanings": "अर्थ दिखाएँ", "skip_to_content": "मुख्य सामग्री पर जाएँ", "srs_all_caught_up": "आज का स्मरण अभ्यास पूरा · {n} श्लोक अभ्यास में", "srs_ch_due": "स्मरण अभ्यास बाकी: {n} श्लोक", "srs_due_many": "स्मरण अभ्यास बाकी: {n} श्लोक", "srs_due_one": "स्मरण अभ्यास बाकी: १ श्लोक", "srs_review_btn": "स्मरण अभ्यास करें", "srs_review_done": "आज का स्मरण अभ्यास पूरा हुआ।", "srs_review_more": "स्मरण अभ्यास जारी रखें · अब भी {n} शेष", "srs_streak": "{n} दिन का निरन्तर अभ्यास", "tab_bhakti": "भक्तिमार्ग", "tab_jnana": "ज्ञानमार्ग", "tab_karma": "कर्ममार्ग", "tag_sub": "१८ अध्याय · ७०० श्लोक · अध्ययन संस्करण", "theme_dark": "डार्क मोड पर जाएँ", "theme_light": "लाइट मोड पर जाएँ", "stage_verse_hint": "संस्कृत श्लोक देखने के लिए श्लोक शीर्षक पर क्लिक करें", "stage_all_themes": "सभी {n} विषय", "stage_in_theme": "इस विषय के श्लोक", "stage_keys": "तीर कुंजियाँ विषय बदलती हैं", "stage_theme_jump": "विषय पर जाएँ", "stage_loop": "विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे में है समझें, और श्लोक दर श्लोक श्लोक क्या कहते हैं याद रखें — याद आने तक दोहराते रहें।", "theme_sg": "विषय", "themes": "विषय", "verse": "श्लोक", "verse_copied": "श्लोक कॉपी हुआ", "verse_of_day": "आज का श्लोक", "verse_topic": "श्लोक विषय", "verses": "श्लोक", "welcome_enter": "गीता में प्रवेश करें", "welcome_foot": "ॐ ७०० श्लोक · तीन मार्ग · एक लक्ष्य", "welcome_sub": "कुरुक्षेत्र के रणक्षेत्र में कृष्ण और अर्जुन का कालातीत संवाद — ७०० श्लोक, तीन मार्ग, एक लक्ष्य।", "welcome_title": "भगवद्गीता में आपका स्वागत है", "wip": "निर्माणाधीन — अभी बन रहा है, सुधर रहा है; गीता का अध्ययन सरल बनाना ही ध्येय है।"}};
 const READER_SIZES = [80,90,100,110,120,130,140];
 function savedReaderSize(){
   let size = 100;
@@ -1666,9 +1663,6 @@ let GITA_RESTORING = false, GITA_PENDING_RESTORE = null, GITA_SESSION_TIMER = nu
     GITA_SESSION_MIRROR = false;
 const state = { chapter:null, theme:null, idx:0, lang:savedLang(), view:'welcome', section:null, shared:null,
                 readerSize:savedReaderSize() };
-/* Feature files publish their supported cross-feature operations here. Keeping
-   one namespace makes dependencies visible without introducing a framework or
-   changing the single-script build. */
 const App = Object.create(null);
 const SESSION_FIELDS = new Set(['chapter','theme','idx','lang','view','section','shared',
   'readerSize','origin','lrAt','keepScroll','mode','gpos','pStart','pEnd','navList','navIdx']);
@@ -1881,8 +1875,6 @@ function L(k){ const u = UI[state.lang] || UI.en; return (u[k] !== undefined) ? 
 function Lof(cur,tot){ const rev=['ne','hi'].includes(state.lang);
   const c = numL(cur), t = numL(tot);   // numL → Devanagari digits in ne/hi
   return rev ? `${t} ${L('of')} ${c}` : `${c} ${L('of')} ${t}`; }
-/* Inline stroke icons. Emoji in UI chrome render differently on every OS and
-   read as dated; currentColor strokes match the type and follow both themes. */
 const ICONS = {
   home:'<svg class="ic" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>',
   star:'<svg class="ic" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
@@ -1901,7 +1893,6 @@ function applyStatic(){ $('#appTitle').textContent = L('app_title'); $('#appSub'
   const sl = $('#skipLink'); if(sl) sl.textContent = L('skip_to_content');
   $('#tagVerses').textContent = L('tag_sub'); $('#appFooter').textContent = L('footer');
   const footData = $('#footDataLink'); if(footData) footData.textContent = L('data_title') + ' · ' + L('data_export') + ' / ' + L('data_import');
-  /* The method page is static, so only its label is ours to translate. */
   const footMethod = $('#footMethodLink'); if(footMethod) footMethod.textContent = L('method_link');
   $('#clearBtn').setAttribute('aria-label', L('clear'));
   $('#randLbl').textContent = L('random'); $('#favLbl').textContent = L('favorites');
@@ -1912,7 +1903,6 @@ function applyStatic(){ $('#appTitle').textContent = L('app_title'); $('#appSub'
   const langGroup = document.querySelector('#langbar .seg'); if(langGroup) langGroup.setAttribute('aria-label', L('language'));
   const breadcrumb = $('#crumbs'); if(breadcrumb) breadcrumb.setAttribute('aria-label', L('breadcrumb'));
   { const pb = $('#playLbl'); if(pb) pb.textContent = L('play'); }
-  /* Phase 3.3 — bottom tab labels (mobile). */
   const th = $('#tabHomeLbl'); if(th) th.textContent = L('home');
   const ts = $('#tabSearchLbl'); if(ts) ts.textContent = L('search_tab');
   const tr = $('#tabRandLbl'); if(tr) tr.textContent = L('random');
@@ -1920,9 +1910,6 @@ function applyStatic(){ $('#appTitle').textContent = L('app_title'); $('#appSub'
   const tf = $('#tabFavLbl'); if(tf) tf.textContent = L('favorites');
   App.library.syncSearchControl();
   if(App.reader && App.reader.syncSize) App.reader.syncSize(); }
-/* Phase 3.3 — keep the bottom tab bar in sync with state.view. Reading
-   (read/themes/verses/learn) all map to Home because the tab bar is for
-   top-level destinations, not in-chapter sub-views. */
 function syncTabs(){
   const bar = $('#tabbar'); if(!bar) return;
   let tab = 'home';
@@ -1933,20 +1920,12 @@ function syncTabs(){
     case 'welcome': case 'sections': case 'chapters': tab = 'home'; break;
     default: /* read/themes/verses/learn = inside content -> Home */ tab = 'home';
   }
-  /* Random is a transient action (it jumps straight to a verse), so it
-     never stays current — you land back in reading. The bar is a nav of
-     destinations, so the active one is aria-current="page"; there are no
-     tabpanels for a tab role to point at. */
   bar.querySelectorAll('.tab-btn').forEach(b=>{
     if(b.dataset.tab === tab) b.setAttribute('aria-current','page');
     else b.removeAttribute('aria-current');
   });
 }
 function tabGoSearch(){
-  /* On phones the search input stays in the sticky top toolbar; tapping
-     the Search tab just focuses it (the first tap on desktop/tablet
-     goes through the toolbar button path instead, which shows a search
-     results page from any field value). */
   if(window.matchMedia('(max-width:760px)').matches){
     try{ const si = $('#searchInput'); si.focus(); si.select(); }catch(e){}
     App.library.search();
@@ -1954,7 +1933,6 @@ function tabGoSearch(){
     App.library.search();
   }
 }
-
 function syncLang(l){
   state.lang = l;
   try{ document.documentElement.lang = l; }catch(e){}
@@ -1967,9 +1945,6 @@ function syncLang(l){
 function setLang(l){
   if(!GITA_LANGS.includes(l)) return;   // ignore a stale bookmark or a bad call
   syncLang(l);
-  /* Keep a per-tab copy as well as the site-wide default. A service-worker
-     refresh in this tab must not pick up a different language chosen in
-     another tab. The page's history snapshot is a third, same-entry fallback. */
   try{ sessionStorage.setItem('gitaLang', l); }catch(e){}
   try{ localStorage.setItem('gitaLang', l); }catch(e){}
   // Remember which verse the modal is showing: App.library.search()/App.library.showFavorites()
@@ -1982,10 +1957,6 @@ function setLang(l){
   else if(state.view === 'search'){ App.library.search(); }
   else if(state.view === 'favorites'){ App.library.showFavorites(); }
   else if(state.view === 'learn'){ App.learn.relanguage(state.chapter); }
-  /* Practice rebuilds the question it is showing, in the new language, rather
-     than quitting the exercise: the Practice feature holds the verse and option
-     order, and only the prompt, the note and the numerals were language-bound.
-     If no question is open, fall back to the menu. */
   else if(state.view === 'play'){ App.play.relanguage(); }
   else {
     const ch = state.chapter, th = state.theme;
@@ -2000,7 +1971,6 @@ function setLang(l){
 }
 const $ = s => document.querySelector(s);
 const crumbs = $('#crumbs'), view = $('#view');
-
 // ---------- global verse index (search / favorites / random) ----------
 const VERSES = [];
 let FAV_LIST = [];
@@ -2015,11 +1985,6 @@ function buildIndex(){
   });
 }
 function verseLoc(id){ return VERSES.find(v=>v.id===id); }
-/* VERSES belongs to this module (see test_mutable_feature_state_has_one_owner);
-   other modules reach it through versesMatching() rather than by name. */
-/* The search screen (12-search.js) walks the whole index and tests each verse
-   against its own query rules; it is handed the location, the searchable text
-   and the folded text so the arrays stay here. */
 function versesMatching(match){
   const out = [];
   VERSES.forEach((loc, i)=>{ if(match(loc, VERSE_TEXT[i], VERSE_FOLDED_TEXT[i])) out.push(loc); });
@@ -2027,13 +1992,8 @@ function versesMatching(match){
 }
 function verseAt(loc){ const t = DATA[loc.ci].themes[loc.ti]; return sutraAt(t, loc.si).s; }
 function normTxt(s){ return String(s||'').normalize('NFD').toLowerCase(); }
-/* Typographic and keyboard apostrophes are one character to a reader, so a
-   query typed with ' reaches a title printed with ’ (and the reverse). */
 function searchExactKey(s){ return normTxt(s).replace(/[’‘]/g, "'").replace(/\s+/g, ''); }
 function hasSearchDiacritics(s){ return /[\u0300-\u036f]/.test(normTxt(s)); }
-/* Search-only ASCII fallback for the IAST verse field. These are deliberate
-   keyboard spellings, not the validator's Sanskrit comparison rules. Marked
-   IAST queries stay exact, preserving a/ā, ś/ṣ and t/ṭ. */
 function searchFoldKey(s){
   return searchExactKey(s)
     .replace(/r\u0323\u0304/g, 'rri')  // ṝ -> rri
@@ -2048,10 +2008,6 @@ function searchFoldKey(s){
     .replace(/e{2,}/g, 'i')            // ee... -> i
     .replace(/o{2,}/g, 'u')            // oo... -> u
     .replace(/c(?!h)/g, 'ch')          // IAST c <-> common ch
-    /* Any remaining Latin diacritic is dropped so a plain keyboard reaches the
-       word: ṅ ṭ ḍ ḥ ṃ ñ ś leftovers. This is the ASCII path only — a query that
-       already carries diacritics stays exact (see prepareSearchQuery), so
-       a/ā, t/ṭ and ś/ṣ remain distinguishable for a reader who types them. */
     .replace(/[\u0300-\u036f]/g, '');
 }
 function prepareSearchQuery(s){
@@ -2074,15 +2030,9 @@ function fmtRange(r){ const parts = String(r).split(/[–-]/).map(x=>x.trim()?fm
 function digitNorm(s){ return String(s).replace(/[०-९]/g, d => '0123456789'['०१२३४५६७८९'.indexOf(d)]); }
 function devaDigits(s){ return String(s).replace(/[0-9]/g, d => '०१२३४५६७८९'[d]); }
 function numL(n){ return (state.lang==='ne'||state.lang==='hi') ? devaDigits(n) : String(n); }
-/* Display-only variants of fmtN / fmtRange: identical text, but with Devanagari
-   digits in ne/hi. The plain fmtN/fmtRange stay ASCII because VERSES[].norm and
-   the search matcher compare against them. */
 function fmtNL(n){ return numL(fmtN(n)); }
 function fmtRangeL(r){ return numL(fmtRange(r)); }
 function chaptersRange(a, b){ return L('range_chapters').replace('{a}', numL(a)).replace('{b}', numL(b)); }
-/* Display lines are derived from the canonical verse text. Splitting on the
-   danda preserves its order (including the mid-verse speakers in 1.21/1.28);
-   IAST `uvāca` marks the speaker segment. */
 function verseLines(s){
   if(!s || typeof s.d !== 'string' || typeof s.t !== 'string') return [];
   const ds = s.d.split('।').map(x=>x.trim()).filter(Boolean);
@@ -2090,9 +2040,6 @@ function verseLines(s){
   if(ds.length !== ts.length) return [];
   return ds.map((d,i)=>({k:ts[i].endsWith('uvāca')?'s':'l', d, t:ts[i]}));
 }
-/* Compute the metre only when it is displayed. The canonical data needs just
-   each pāda's syllable count in `flow`; the UI formats this shape in the
-   reader's language and uses Devanagari digits in ne/hi. */
 function meterShape(s){
   const pads = (s && Array.isArray(s.flow) ? s.flow : []).filter(x=>x.k==='p');
   const total = pads.reduce((sum,x)=>sum + (Number(x.n)||0), 0), n = pads.length;
@@ -2140,9 +2087,6 @@ function buildVerseText(){
     })));
   });
 }
-/* A chapter or a theme is a passage, not a verse: it has no number to open and
-   its result belongs in its own group. Indexed separately so the verse index
-   stays positional (VERSE_TEXT[i] belongs to VERSES[i]). */
 const SEARCH_PASSAGES = [];
 function buildPassages(){
   SEARCH_PASSAGES.length = 0;
@@ -2164,8 +2108,6 @@ function assembleData(){
   buildIndex(); buildVerseText(); buildPassages();
 }
 function allChReady(){ for(var n=1;n<=18;n++) if(!GITA_CH[n]||!GITA_CH[n].themes) return false; return true; }
-
-
 // ---------- favorites (localStorage with in-memory fallback) ----------
 let FAV = [], FAVNOTE = {};
 // ---------- dark mode ----------
@@ -2198,7 +2140,6 @@ try{
   if(mq.addEventListener) mq.addEventListener('change', onSys);
   else if(mq.addListener) mq.addListener(onSys);
 }catch(e){}
-
 function favNoteLoad(){
   try{
     const o = JSON.parse(localStorage.getItem('gitaFavNotes') || '{}');
@@ -2212,8 +2153,6 @@ function favNoteSave(){ try{ localStorage.setItem('gitaFavNotes', JSON.stringify
 function favLoad(){
   try{
     const a = JSON.parse(localStorage.getItem('gitaFavs') || '[]');
-    /* keep only well-formed verse ids, so a corrupt entry cannot poison the
-       favourites list or render a broken card */
     return Array.isArray(a) ? a.filter(x => typeof x === 'string' && /^\d{1,2}\.\d{1,2}$/.test(x)) : [];
   }catch(e){ return []; }
 }
@@ -2286,18 +2225,11 @@ function showFavorites(){
   });
   announceView();
 }
-/* Removing a verse from the saved list is not the same as erasing what the
-   reader wrote about it. The note is a separate act with a separate store; it
-   survives, and it stays visible in the notes list. Losing a paragraph to a
-   button that says "remove" is the worst kind of data loss — silent and
-   unrecoverable. */
 function removeFav(id){
   const i = FAV.indexOf(id);
   if(i>=0){ FAV.splice(i,1); favSave(); }
   showFavorites();
 }
-/* Favourites are a personal collection, so the reader orders them and can say
-   why a verse matters. Both are stored beside the list itself. */
 function moveFav(i, d){
   const j = i + d;
   if(j < 0 || j >= FAV.length) return;
@@ -2309,10 +2241,6 @@ function setFavNote(id, text){
   if(text) FAVNOTE[id] = text; else delete FAVNOTE[id];
   favNoteSave();
 }
-/* A note belongs to the verse, not to the saved list: any verse can carry one,
-   written from the reader sheet or from the saved card, and every one of them
-   is listed together. Stored in the same `gitaFavNotes` key the backup schema
-   already ships, so months of notes keep importing. */
 function noteGet(id){ return FAVNOTE[id] || ''; }
 function noteCount(){ return notesList().length; }
 function notesList(){
@@ -2341,17 +2269,14 @@ function notesHtml(){
         <div class="nc-text">${esc(n.text)}</div>
       </div>`;}).join('')}</div></div>`;
 }
-
 // ---------- random verse ----------
 function randomVerse(){
   if(!allChReady()){ loadAllChapters().then(randomVerse); return; }
   const v = VERSES[Math.floor(Math.random()*VERSES.length)];
   App.reader.open(v.ci, v.ti, v.si, 'random');
 }
-
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function vCount(t){ return t.parts.reduce((a,p)=>a+p.sutras.length,0); }
-
 function crumb(label, action, isLast){
   const b = document.createElement('button'); b.textContent = label;
   // Long chapter names are truncated with CSS; keep the full text available as a
@@ -2360,8 +2285,6 @@ function crumb(label, action, isLast){
   if(isLast){ b.className='cur'; b.disabled=true; } else b.onclick = action;
   return b;
 }
-/* On phones the header scrolls away, so a deeper view would otherwise open
-   mid-page. Jump to the top whenever we actually move to a different view. */
 let LAST_VIEW_SIG = null;
 function scrollViewTop(){
   const sig = [state.view, state.section, state.chapter, state.theme].join('|');
@@ -2371,10 +2294,6 @@ function scrollViewTop(){
   if(state.keepScroll) return;
   try{ window.scrollTo({top:0, behavior:'auto'}); }catch(e){ window.scrollTo(0,0); }
 }
-/* Speak the new view to screen readers. This app never navigates, so the only
-   signal a non-sighted reader gets is this live region — the same signature
-   scrollViewTop already dedupes on, so it fires exactly once per real change
-   and stays silent when a re-render lands on the same place. */
 function resultCountLabel(n){
   const count = numL(n);
   return `${count} ${L(n === 1 ? 'result' : 'results')}`;
@@ -2398,15 +2317,9 @@ function announceView(){
   if(msg) el.textContent = msg;
   syncTabs();
 }
-/* These lists run four to five screens on a phone, and the only way back used to
-   be the crumb at the very top. backFoot() repeats that one button at the end —
-   same destination, same wording, so there is nothing new to learn. */
 function backFoot(onclick, label){
   return `<div class="back-foot"><button class="back-top" onclick="${onclick}">${esc(label)}</button></div>`;
 }
-
-/* Theme ranges arrive padded (2.01-2.03); humans read 2.1-2.3 (PROJECT.md).
-   The builder has _drange() for the static pages; the app needs it at runtime. */
 function _drangeJS(r){
   r = String(r||'');
   r = r.replace(/(\d+)\.0*(\d+)\s*[–-]\s*(\d+)\.0*(\d+)/g, function(m,a,b,c,d){
@@ -2415,10 +2328,6 @@ function _drangeJS(r){
   });
   return r.replace(/(\d+)\.0*(\d+)/g, function(m,a,b){ return a+'.'+parseInt(b,10); });
 }
-
-/* Public Library boundary. Mutable indexes and saved-list navigation stay in
-   this file; Reader and routing consume snapshots and lookup operations rather
-   than reaching into those arrays directly. */
 App.library = Object.freeze({
   location: verseLoc,
   verse: verseAt,
@@ -2440,30 +2349,18 @@ App.library = Object.freeze({
   ready: allChReady,
   isFavorite(id){ return FAV.includes(id); },
   favoriteLocations(){ return FAV_LIST.slice(); },
-  /* Notes are the library's data, written by the reader sheet and by the saved
-     cards; nobody else keeps a copy. */
   note: noteGet,
   setNote: setFavNote,
   notes: notesList,
   noteCount
 });
-/* ==================== 12-search — the search screen ====================
-   Split out of 10-library.js (2026-11-04) which kept the index, the saved list and
-   this screen in 677 of the 700 lines the monolith guard allows. Builders it calls
-   (prepareSearchQuery, searchTextMatches, SEARCH_PASSAGES, verseAt, sutraAt,
-   allChReady) stay in 10-library.js, which loads first; it walks the index through
-   versesMatching(). Results are owned here and read via srchAnnounced(). */
 let SRCH_HITS = [], SRCH_TOTAL = 0;
-/* Set only when C3 rescued a diacritic query onto its plain reading; read by
-   the search render and by the screen-reader announcement, cleared otherwise. */
 let SRCH_NOTE = '';
 // ---------- search ----------
 let searchTimer = null;
 function onSearchInput(v){
   clearTimeout(searchTimer); searchTimer = setTimeout(doSearch, 220); searchX();
 }
-/* the in-field ✕ exists only while there is text to clear — the modern
-   pattern; a standing "Clear" button was dead chrome on an empty field */
 function searchX(){ const f = document.querySelector('.sw-field');
   if(f) f.classList.toggle('has-x', ($('#searchInput').value || '').length > 0); }
 function hlSearchText(text, q){
@@ -2520,10 +2417,6 @@ function pickSearch(q){
   searchX();
   doSearch();
 }
-
-/* Free text searched more than the verse line: the phrase may come from a word
-   gloss, which the card does not otherwise show, so name the word that matched
-   rather than leaving the reader to wonder why a verse is in the list. */
 function glossHit(s, q){
   const LI = {en:0, ne:1, hi:2}[state.lang] || 0;
   for(const f of (s.flow || [])) for(const w of (f.words || [])){
@@ -2569,9 +2462,6 @@ function doSearch(){
   rememberOrigin();
   App.session.update({view:'search', chapter:null, theme:null}); App.views.persist(); App.views.renderCrumbs();
   const nq = prepareSearchQuery(q);
-  /* Accept whatever separator the reader's keyboard gives. On a Devanagari
-     layout the danda । sits where the full stop is, so १।१ is the natural way to
-     type 1.1; also allow : - / , the double danda, and stray surrounding dandas. */
   const num = digitNorm(q).replace(/^[\s।॥]+|[\s।॥]+$/g, '')
                           .match(/^(\d{1,2})[.।॥:\-\/,\s]+(\d{1,2})$/);
   let hits, passages = [];
@@ -2597,19 +2487,12 @@ function doSearch(){
       }
     }
   } else {
-    /* Free text. The index holds verse numbers as ASCII ("1.1"), so a query in
-       Devanagari digits — १, १७ — has to be converted too, or typing १ finds
-       nothing while 1 finds the whole chapter. Try both forms. */
     const nqd = prepareSearchQuery(digitNorm(q).replace(/[।॥]/g, '.'));
     hits = versesMatching((loc, exact, folded) =>
       searchTextMatches(exact, folded, nq) ||
       (nqd.exact !== nq.exact && searchTextMatches(exact, folded, nqd)));
     passages = passageHits(nq, nqd);
   }
-  /* C3: a marked query that found nothing is almost always a slip on one
-     vowel, not a word the book lacks. Re-run the same search on the plain
-     reading before declaring zero. The results are real, so the count stays
-     honest and the reader is told why the screen changed. */
   SRCH_NOTE = '';
   let total = hits.length + passages.length;
   if(total === 0){
@@ -2666,20 +2549,9 @@ function clearSearch(){
   searchX();
   goToOrigin();
 }
-
-/* Library's announceView speaks the count and the relaxed-query note; both are
-   this module's state, so the read travels through a function. */
 function srchAnnounced(){
   return resultCountLabel(SRCH_TOTAL) + (SRCH_NOTE ? ' · ' + SRCH_NOTE : '');
 }
-/* ==================== Learn by heart ==================== */
-/* ---------------- progress ----------------
-   One key for all 18 chapters. Hardened like the favourites: a parse that
-   succeeds still has to yield the shape we expect, or one bad value would
-   throw on every render with no way back but clearing site data. */
-/* Theme positions may change; stored completion needs its verse-range map.
-   Historical maps are data, not guessed from the new index. Canonical verse
-   holdings and favourites are independent and must never be reset here. */
 const LR_LEGACY_MAP_OPTIONS = {"1":[["1.01–1.03","1.04–1.06","1.07–1.09","1.10–1.11","1.12–1.13","1.14–1.16","1.17–1.19","1.20–1.23","1.24–1.27","1.28–1.30","1.31–1.31","1.32–1.35","1.36–1.37","1.38–1.39","1.40–1.41","1.42–1.44","1.45–1.46","1.47–1.47"],["1.01–1.03","1.04–1.09","1.10–1.11","1.12–1.13","1.14–1.19","1.20–1.25","1.26–1.30","1.31–1.37","1.38–1.44","1.45–1.47"]],"2":[["2.01–2.03","2.04–2.06","2.07–2.09","2.10–2.10","2.11–2.13","2.14–2.15","2.16–2.18","2.19–2.21","2.22–2.25","2.26–2.30","2.31–2.32","2.33–2.36","2.37–2.38","2.39–2.40","2.41–2.41","2.42–2.44","2.45–2.45","2.46–2.46","2.47–2.48","2.49–2.53","2.54–2.58","2.59–2.61","2.62–2.63","2.64–2.68","2.69–2.72"],["2.01–2.03","2.04–2.06","2.07–2.10","2.11–2.15","2.16–2.18","2.19–2.21","2.22–2.25","2.26–2.30","2.31–2.34","2.35–2.38","2.39–2.41","2.42–2.46","2.47–2.50","2.51–2.53","2.54–2.58","2.59–2.61","2.62–2.63","2.64–2.68","2.69–2.72"]],"3":[["3.01–3.02","3.03–3.05","3.06–3.09","3.10–3.13","3.14–3.16","3.17–3.19","3.20–3.24","3.25–3.29","3.30–3.32","3.33–3.35","3.36–3.39","3.40–3.43"]],"4":[["4.01–4.03","4.04–4.04","4.05–4.09","4.10–4.12","4.13–4.15","4.16–4.18","4.19–4.23","4.24–4.24","4.25–4.30","4.31–4.33","4.34–4.35","4.36–4.41","4.42–4.42"]],"5":[["5.01–5.02","5.03–5.06","5.07–5.12","5.13–5.16","5.17–5.21","5.22–5.26","5.27–5.29"]],"6":[["6.01–6.04","6.05–6.09","6.10–6.15","6.16–6.17","6.18–6.23","6.24–6.26","6.27–6.32","6.33–6.36","6.37–6.43","6.44–6.47"]],"7":[["7.01–7.03","7.04–7.07","7.08–7.11","7.12–7.15","7.16–7.19","7.20–7.23","7.24–7.30"]],"8":[["8.01–8.02","8.03–8.04","8.05–8.07","8.08–8.11","8.12–8.16","8.17–8.19","8.20–8.22","8.23–8.26","8.27–8.28"]],"9":[["9.01–9.03","9.04–9.06","9.07–9.10","9.11–9.15","9.16–9.19","9.20–9.21","9.22–9.25","9.26–9.28","9.29–9.31","9.32–9.33","9.34–9.34"]],"10":[["10.01–10.03","10.04–10.07","10.08–10.11","10.12–10.14","10.15–10.18","10.19–10.20","10.21–10.26","10.27–10.34","10.35–10.39","10.40–10.42"]],"11":[["11.01–11.04","11.05–11.08","11.09–11.14","11.15–11.18","11.19–11.23","11.24–11.27","11.28–11.31","11.32–11.34","11.35–11.35","11.36–11.40","11.41–11.44","11.45–11.48","11.49–11.51","11.52–11.55"]],"12":[["12.01–12.02","12.03–12.05","12.06–12.07","12.08–12.08","12.09–12.12","12.13–12.16","12.17–12.19","12.20–12.20"]],"13":[["13.01–13.02","13.03–13.04","13.05–13.06","13.07–13.11","13.12–13.12","13.13–13.16","13.17–13.18","13.19–13.21","13.22–13.23","13.24–13.25","13.26–13.28","13.29–13.30","13.31–13.32","13.33–13.34"]],"14":[["14.01–14.02","14.03–14.04","14.05–14.08","14.09–14.10","14.11–14.13","14.14–14.15","14.16–14.16","14.17–14.18","14.19–14.20","14.21–14.21","14.22–14.25","14.26–14.27"]],"15":[["15.01–15.03","15.04–15.05","15.06–15.06","15.07–15.09","15.10–15.10","15.11–15.11","15.12–15.14","15.15–15.15","15.16–15.17","15.18–15.19","15.20–15.20"]],"16":[["16.01–16.03","16.04–16.04","16.05–16.05","16.06–16.08","16.09–16.12","16.13–16.15","16.16–16.17","16.18–16.20","16.21–16.22","16.23–16.24"]],"17":[["17.01–17.03","17.04–17.04","17.05–17.06","17.07–17.07","17.08–17.10","17.11–17.13","17.14–17.16","17.17–17.19","17.20–17.22","17.23–17.27","17.28–17.28"]],"18":[["18.01–18.04","18.05–18.06","18.07–18.12","18.13–18.18","18.19–18.22","18.23–18.25","18.26–18.28","18.29–18.32","18.33–18.35","18.36–18.39","18.40–18.44","18.45–18.48","18.49–18.55","18.56–18.60","18.61–18.62","18.63–18.66","18.67–18.71","18.72–18.73","18.74–18.77","18.78–18.78"]]};
 function lrAll(){
   try{
@@ -2776,7 +2648,6 @@ function lrReset(n){
   showLearn(state.chapter);
 }
 function fmt(s, o){ return String(s).replace(/\{(\w+)\}/g, (m,k)=> k in o ? o[k] : m); }
-
 let LR_RANDOM_STATE = null;
 function lrRandom(){
   if(LR_RANDOM_STATE == null) return Math.random();
@@ -2793,11 +2664,7 @@ const lrShuffle = a => { a = a.slice();
   for(let i=a.length-1;i>0;i--){ const j=Math.floor(lrRandom()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
   return a; };
 const lrSample = (arr,n) => lrShuffle(arr).slice(0,n);
-/* every verse of a theme, flattened — parts are one verse each now, but the
-   container is still there, so never assume */
 function thVerses(t){ const out=[]; t.parts.forEach(p=>p.sutras.forEach(s=>out.push(s))); return out; }
-
-/* ---------------- the path ---------------- */
 function showLearn(ci){
   if(!GITA_CH[ci+1]||!GITA_CH[ci+1].themes){ loadChapter(ci+1).then(()=>showLearn(ci)).catch(gitaLoadFail); return; }
   App.library.rememberOrigin();
@@ -2807,14 +2674,12 @@ function showLearn(ci){
   const total = ch.themes.length, done = Object.keys(p.themes).length;
   const nv = chVerseN(ch), nh = Object.keys(p.held||{}).length;
   const pct = Math.round((p.story + done + nh) / (1 + total + nv) * 100);
-  /* A5: the backup state, said once on the path where progress is earned. */
   const backupLine = (App.data && App.data.backupLine) ? App.data.backupLine() : '';
   const s1done = !!p.story, s2done = total > 0 && done === total,
         s3done = nv > 0 && nh === nv;
   const firstOpen = !s1done ? 1 : (!s2done ? 2 : (!s3done ? 3 : 0));
   const stepCls = (k, isDone) =>
     'lr-step' + (isDone ? ' done' : (firstOpen === k ? ' now' : ''));
-
   view.innerHTML = `
     ${App.views.breadcrumbs([[L('sections_title'),'App.views.sections()'],
       [App.views.wayName(Math.ceil(ch.num/6)), `App.views.chapters(${Math.ceil(ch.num/6)})`],
@@ -2828,7 +2693,6 @@ function showLearn(ci){
         · ${esc(fmt(L('learn_held_n'),{a:numL(nh),b:numL(nv)}))}</div>
       ${srsBarHtml(ci)}
       ${reciteBarHtml(ci)}
-
       <div class="${stepCls(1, s1done)}">
         <div class="lr-badge">${s1done?'✓':numL(1)}</div>
         <div class="lr-body">
@@ -2838,7 +2702,6 @@ function showLearn(ci){
             ${esc(p.story?L('learn_again'):L('learn_begin'))}</button>
         </div>
       </div>
-
       <div class="${stepCls(2, s2done)}">
         <div class="lr-badge">${s2done?'✓':numL(2)}</div>
         <div class="lr-body">
@@ -2852,7 +2715,6 @@ function showLearn(ci){
             </button>`).join('')}</div>
         </div>
       </div>
-
       <div class="${stepCls(3, s3done)}">
         <div class="lr-badge">${s3done?'✓':numL(3)}</div>
         <div class="lr-body">
@@ -2861,7 +2723,6 @@ function showLearn(ci){
           <button class="lr-ghost" onclick="lrFreeCh(${ci})">${esc(L('learn_free_go'))}</button>
         </div>
       </div>
-
       <div class="lr-foot">
         <span>${esc(L('learn_local'))}</span>
         ${backupLine ? `<button class="foot-link lr-backup" onclick="App.data.show()">${esc(backupLine)}</button>` : ''}
@@ -2870,10 +2731,6 @@ function showLearn(ci){
     </div>` + backFoot(`App.views.chapters(${state.section||0})`, L('back_chapters'));
   scrollViewTop();
 }
-/* Re-enter the learn path in the new language, as near as possible to where
-   the reader was. The current QUESTION is unrecoverable — it was generated
-   from the old language's strings — but the theme or the story step is not,
-   so restart that rather than the whole chapter. */
 function lrRelang(ci){
   const at = state.lrAt;
   if(at && at.kind === 'recite') return lrRecite(ci, at.ti, at.k, !!at.revealed, at.review);
@@ -2881,12 +2738,7 @@ function lrRelang(ci){
   if(at && at.kind === 'story') return lrStory(ci, 0);
   showLearn(ci);
 }
-
-/* ---------------- stage 1: the story ----------------
-   Small chapters get read -> whole chain. Larger ones earn the middle two
-   steps; drilling four stages over six themes is ceremony, not teaching. */
 function lrPlan(ch){ return ch.themes.length >= 10 ? [0,1,2,3] : [0,3]; }
-
 function lrStory(ci, step, seed){
   App.session.update({view:'learn', chapter:ci, theme:null}); App.views.persist();
   const ch = DATA[ci], th = ch.themes, plan = lrPlan(ch);
@@ -2927,7 +2779,6 @@ function lrStory(ci, step, seed){
       nxt === undefined ? ()=>lrStoryDone(ci) : ()=>lrStory(ci, nxt));
   });
 }
-
 var lrTest = 0, lrOpen = {};
 function lrStoryRead(ci, ch, th, k, n){
   view.innerHTML = `
@@ -2967,12 +2818,8 @@ function lrStoryDone(ci){
     </div></div>`;
   scrollViewTop();
 }
-
-/* ---------------- stage 2: the verses of one theme ---------------- */
 function lrTheme(ci, ti, k){
   App.session.update({view:'learn', chapter:ci, theme:ti}); App.views.persist();
-  /* Remember the sub-view so a reload returns to this verse/theme, not the
-     chapter's learning-path landing page. */
   const ch = DATA[ci], t = ch.themes[ti], vs = thVerses(t);
   App.session.update({lrAt:{kind:'theme', ti:ti, k:k, stage:k < vs.length ? 'meet' : 'land'}});
   if(k < vs.length) return lrMeet(ci, ti, k, vs);
@@ -3098,7 +2945,6 @@ function lrMeet(ci, ti, k, vs){
     </div>` + backFoot(`App.views.chapter(${ci})`, L('back_chapter_one'));
   scrollViewTop();
 }
-
 function lrMeetGo(d){
   if(state.view !== 'learn' || !state.lrAt || state.lrAt.kind !== 'theme' || state.lrAt.stage !== 'meet' || !LV || !LV.vs) return;
   if($('#modalBg') && $('#modalBg').classList.contains('open')) return;
@@ -3114,11 +2960,6 @@ function lrTog(i){
   w.hidden = !open;
   const b = box.querySelector('.lr-q-toggle'); if(b) b.setAttribute('aria-expanded', open);
 }
-
-/* Is a word worth blanking? Judge the gloss by its CONTENT word: an early
-   filter on /^(the|of|and)/ threw away "of all sacrifices" and "the great
-   elements" — the best words in those verses — leaving four verses in the
-   Gita with no cloze at all. */
 function lrMeaty(w){
   if(!w || !w[0] || !w[2]) return false;
   if(w[0].length < 4) return false;
@@ -3139,16 +2980,6 @@ function lrDrill(ci, ti, vs, seed){
   }));
   const items = [];
   vs.forEach(s=>{
-    /* meaning -> verse. Distractors come from the same CHAPTER so the choice
-       turns on what the verse says, not on which line looks unfamiliar. */
-    /* Options are shown as the verse's FIRST PADA, so a distractor whose first
-       pada is identical to the answer would render two indistinguishable
-       choices with one marked wrong. 6.15 and 6.28 open with the same line
-       (युञ्जन्नेवं सदात्मानं) — rare, but it must never happen. */
-    /* Options are WHOLE ŚLOKAS, not opening lines — a first pāda is not a
-       verse, and picking between four fragments is a shallower task than
-       picking between four ślokas (owner 2026-09-01). Full verses are also
-       unique book-wide, where four pairs share a first pāda. */
     const _full = v => slokaDeva(v);
     const mine = _full(s);
     const wrong = lrSample(others.filter(o=>o.n!==s.n && _full(o)!==mine), 3);
@@ -3157,7 +2988,6 @@ function lrDrill(ci, ti, vs, seed){
       opts: lrShuffle([s].concat(wrong)).map(o=>
         ({oid:'verse:'+o.n, label: _full(o), iast:slokaIast(o), sub: fmtNL(o.n), deva:1, ok:o===s})),
       note: `${esc(fmtNL(s.n))} — ${esc(T(s.lits))}`});
-
     const qs = (s.flow||[]).filter(f=>f.k==='p');
     const cands = [];
     qs.forEach(function(q,qi){
@@ -3197,7 +3027,6 @@ function lrDrill(ci, ti, vs, seed){
     ask: esc(fmt(L('learn_vorder'),{t:T(t.titles)})),
     chips: vs.map((s,i)=>({id:i, label: T(s.paras).slice(0, 64) + '…'})),
     answer: vs.map((_,i)=>i)});
-
   vs.forEach(qv=>{
     const qq = (qv.flow||[]).filter(f=>f.k==='p');
     if(qq.length > 2) items.push({kind:'order', vn:qv.n, qid:'drill:pada-order:'+qv.n,
@@ -3205,7 +3034,6 @@ function lrDrill(ci, ti, vs, seed){
       chips: qq.map((q,i)=>({id:i, label:q.d + pDanda(i, qq.length), iast:(q.t||'') + pDandaLatn(i, qq.length), deva:1})),
       answer: qq.map((_,i)=>i)});
   });
-
   App.drills.run(ci, lrShuffle(items), t ? T(t.titles) : L('srs_review_btn'), ()=>{
     if(!t) return srsFinishReview(ci);
     const p = lrGet(ch.num); p.themes[ti] = 1; lrPut(ch.num, p);
@@ -3223,11 +3051,6 @@ function lrDrill(ci, ti, vs, seed){
   });
   });
 }
-
-
-
-/* Learn public boundary. Session details are implemented in the adjacent
-   feature file but exposed here as one supported interface. */
 App.learn = Object.freeze({
   show: showLearn,
   relanguage: lrRelang,
@@ -3255,8 +3078,6 @@ App.learn = Object.freeze({
   shuffle: lrShuffle,
   sample: lrSample
 });
-/* Spaced repetition (Phase B) — 5-step Leitner schedule across 3 stages:
-   New (0) -> Learning (box 1..2: 1d, 3d) -> Review (box 3..5: 7d, 21d, 60d). */
 const SRS_DAYS = [0, 1, 3, 7, 21, 60];
 function srsToday(d){
   d = d instanceof Date ? d : new Date();
@@ -3332,17 +3153,12 @@ function srsDueAll(today){
     const due = Object.keys(srs).filter(vn => srs[vn].due <= t);
     if(due.length){
       total += due.length;
-      /* Start with what has waited longest, not with the lowest chapter
-         number: a chapter-3 verse due a week ago outranks a chapter-1 verse
-         that fell due this morning. */
       const earliest = due.reduce((m, vn) => (srs[vn].due < m ? srs[vn].due : m), srs[due[0]].due);
       if(firstDue === null || earliest < firstDue){ firstDue = earliest; firstCi = n - 1; }
     }
   }
   return {total, firstCi, firstDue};
 }
-/* One wording for "what is due", used by the welcome badge and by the screen
-   that ends a review — so the two can never disagree about the number. */
 function srsDueLabel(n){
   return n === 1 ? L('srs_due_one') : fmt(L('srs_due_many'), {n:numL(n)});
 }
@@ -3385,10 +3201,6 @@ function lrReview(ci, seed){
   lrDrill(ci, -1, vs, seed);
 }
 function srsFinishReview(ci){
-  /* A session covers at most seven verses of one chapter, so "Review complete
-     for today" was false whenever more was due — the badge on the welcome
-     screen counts every chapter. Say how much is left and offer the next
-     session; only claim completion when nothing is due anywhere. */
   const left = srsDueAll();
   const more = left.total
     ? `<p>${esc(srsDueLabel(left.total))}</p>
@@ -3402,19 +3214,12 @@ function srsFinishReview(ci){
     </div></div>`;
   scrollViewTop();
 }
-
-/* Learn session boundary: Core stores the returned plain object and never
-   reaches into the memorization feature's mutable working state. */
 function learnSessionSnapshot(){
   const snap = {at:state.lrAt || null,
     test:typeof lrTest === 'number' ? lrTest : 0,
     open:typeof lrOpen === 'object' && lrOpen ? lrOpen : {},
     level:typeof LV === 'object' && LV ? LV.level : 'full',
     shown:typeof LV === 'object' && LV ? LV.shown : {}};
-  /* The sub-view is a position in a theme map. Stamp the map so a reload
-     after a revised map (same theme count, different ranges) restarts the
-     chapter's path instead of resuming a verse that now belongs elsewhere —
-     or, worse, being read as "theme finished" by lrTheme()'s k >= vs check. */
   const ci = Number.isInteger(state.chapter) ? state.chapter : null;
   if(ci != null && DATA && DATA[ci] && Array.isArray(DATA[ci].themes))
     snap.map = DATA[ci].themes.map(t=>t.range);
@@ -3431,10 +3236,6 @@ function restoreLearnSession(snap){
   const ci = Number.isInteger(snap.chapter) ? snap.chapter : null;
   if(ci == null) return;
   const at = snap.learn.at;
-  /* A saved theme position only means something under the map it was saved
-     with. No stamp (a pre-update tab) or a different stamp: start the path
-     cleanly rather than resuming by a stale index. Held verses and theme
-     completions live in localStorage and are untouched by this. */
   const ch = DATA && DATA[ci];
   const map = Array.isArray(snap.learn.map) ? snap.learn.map : null;
   if(!ch || !Array.isArray(ch.themes) || !map
@@ -3478,7 +3279,6 @@ function restoreLearnSession(snap){
   }else showLearn(ci);
   if(snap.learn.quiz) App.drills.restore(snap.learn.quiz);
 }
-/* Recitation has its own self-assessed schedule, independent of quiz SRS. */
 function reciteDate(s){
   if(typeof s !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
   const d = new Date(s + 'T00:00:00Z');
@@ -3571,17 +3371,6 @@ function pReciteNext(ch, vn){
   const p = lrAll()[ch], e = p && p.recite && p.recite[vn];
   return e ? `<p class="lr-recite-note">${esc(fmt(L('learn_recite_next'), {d:numL(e.due)}))}</p>` : '';
 }
-/* ==================== 27-learn-free — free practice ====================
-   Split out of 20-learn.js (2026-11-04) before the next feature needed the room:
-   that module held the path, the story, the disclosure, the drill and this mode
-   in 686 of 700 lines. This mode has its own state (FP) and no scoring, so it
-   moves whole; 20-learn.js's screens still call lrFree/lrFreeCh by name, and
-   25-learn-session.js still restores FP. lrShuffle and thVerses stay behind. */
-/* ---------------- free practice ----------------
-   After a theme is held, the reader may keep going for as long as they like:
-   one verse from this theme with its four pādas shuffled, reorder, then pull
-   another. Deliberately OUTSIDE the queue engine — nothing is scored, nothing
-   is required, and leaving costs nothing. Practice, not examination. */
 var FP = {ci:0, ti:0, v:null, order:[], deal:[], picked:[]};
 function lrFree(ci, ti){
   App.session.update({view:'learn', chapter:ci, theme:ti}); App.views.persist();
@@ -3601,8 +3390,6 @@ function lrFreePick(){
     ? ch.themes.reduce((a,th)=>a.concat(thVerses(th)), [])
     : thVerses(ch.themes[FP.ti]);
   const t = FP.ti < 0 ? null : ch.themes[FP.ti];
-  /* avoid handing back the same verse twice running when the theme has
-     more than one to choose from */
   let v = vs[Math.floor(Math.random()*vs.length)];
   if(vs.length > 1 && FP.v){
     let guard = 0;
@@ -3610,12 +3397,6 @@ function lrFreePick(){
   }
   FP.v = v; FP.picked = [];
   FP.order = (v.flow||[]).filter(f=>f.k==='p');
-  /* The pādas must appear SHUFFLED or there is nothing to put in order — they
-     were rendering in their natural sequence, which made the whole mode a
-     no-op (owner 2026-09-01). Shuffle a display order ONCE per verse and keep
-     it in state: reshuffling inside the paint would move the chips on every
-     tap. Guard against the identity permutation, which would look like the
-     bug even though the code was right. */
   const n = FP.order.length;
   let deal = FP.order.map((_,i)=>i);
   for(let guard=0; guard<20; guard++){
@@ -3664,8 +3445,6 @@ function lrFreeTap(i){
     FP.picked.push(i);
     lrFreePaint();
   }else{
-    /* wrong pāda: shake the chip, say which one comes next, and let them try
-       again. No score, no penalty — this is free practice inside Learn. */
     const btns = document.querySelectorAll('#fpChips .lr-chip2');
     btns.forEach(b=>{ if(b.getAttribute('onclick') === 'lrFreeTap(' + i + ')'){
       b.classList.add('shake'); setTimeout(()=>b.classList.remove('shake'), 380); }});
@@ -3674,8 +3453,6 @@ function lrFreeTap(i){
       `<b class="dv" lang="sa">${esc(FP.order[want].d)}</b></div>`;
   }
 }
-
-/* Unaided recitation is self-assessed; it never writes quiz or held state. */
 function lrRecite(ci, ti, k, revealed, review){
   const ch = DATA[ci], t = ch && ch.themes[ti];
   const vs = t ? thVerses(t) : [], v = vs[k];
@@ -3709,18 +3486,7 @@ function lrRecite(ci, ti, k, revealed, review){
   const heading = document.getElementById('reciteHeading');
   if(heading) heading.focus({preventScroll:true});
 }
-/* ---------------- Practice ----------------
-   A front door onto the drill engine that needs no path, no progress and no
-   commitment: open it from the tool row at any time, pick a scope and a mode,
-   and answer as long as you like. Deliberately UNSCORED and unsaved — Learn by
-   heart is the path with gating and progress; Practice is the quick exercise
-   you drop into. If Practice started tracking progress the two would blur
-   (owner 2026-09-01; renamed from Play 2026-12-03).
-   The internal route/API stay `play` / `App.play` so saved sessions and
-   bookmarks keep working; only reader-facing wording changes.
-   Everything here reuses lrRun/lrPaint/lrPick/lrChip. */
 var PL = {scope:'all', ch:0, mode:0, run:0, q:null, active:false};
-
 function showPlay(){
   if(!App.library.ready()){ loadAllChapters().then(showPlay); return; }
   PL.active = false;
@@ -3730,7 +3496,6 @@ function showPlay(){
     <div class="lrn fade-in">
       <h2 class="view-title">${esc(L('play_title'))}</h2>
       <div class="view-sub">${esc(L('play_sub'))}</div>
-
       <div class="pl-scope">
         <span class="pl-lb">${esc(L('play_scope'))}</span>
         <button class="lr-ghost${PL.scope==='all'?' on':''}" onclick="plScope('all')">${esc(L('play_all'))}</button>
@@ -3739,7 +3504,6 @@ function showPlay(){
             ${DATA.map((c,i)=>`<option value="${i}"${i===PL.ch?' selected':''}>${esc(L('chapter'))} ${numL(c.num)} · ${esc(T(c.names))}</option>`).join('')}
           </select>` : ''}
       </div>
-
       <div class="pl-modes">
         ${[[1,'play_m1','play_m1_d'],[2,'play_m2','play_m2_d'],[3,'play_m3','play_m3_d']].map(([m,tk,d])=>`
           <button class="pl-mode" onclick="plStart(${m})">
@@ -3752,8 +3516,6 @@ function showPlay(){
 }
 function plScope(s){ PL.scope = s; showPlay(); }
 function plChooseChapter(ci){ PL.ch = ci; showPlay(); }
-
-/* The pool Practice draws from: the whole book, or one chapter. */
 function plPool(){
   const out = [];
   DATA.forEach((c,ci)=>{
@@ -3781,7 +3543,6 @@ function saAsk(s){
     + (s.t ? `<div class="giast" lang="sa-Latn">${esc(slokaIast(s))}</div>` : '')
     + `</div>`;
 }
-
 function plNextId(n){
   const p = n.split('.');
   return p[0] + '.' + String(+p[1] + 1).padStart(2,'0');
@@ -3790,20 +3551,13 @@ function plStart(mode){
   PL.mode = mode; PL.run = 0; PL.q = null; PL.active = true;
   plNext();
 }
-/* One question at a time, drawn fresh — an endless exercise, not a finite queue. */
 function plNext(keep){
   const pool = plPool();
   if(pool.length < 4){ showPlay(); return; }
-  /* `keep` rebuilds the question that is already on screen — used when the
-     reader switches language mid-exercise. */
   let s = keep ? (pool.find(v=>v.n === keep.n) || pool[Math.floor(Math.random()*pool.length)])
                : pool[Math.floor(Math.random()*pool.length)];
   let item;
-
   if(PL.mode === 1){
-    /* Manana: the śloka is given; the work is to take its sense.
-       Distractors are other paraphrases, preferably the same chapter so
-       the topic cannot give the answer away. */
     const sense = o => T(o.paras);
     const mine = sense(s);
     const same = pool.filter(o=>o.n.split('.')[0]===s.n.split('.')[0] && o.n!==s.n && sense(o)!==mine);
@@ -3817,10 +3571,7 @@ function plNext(keep){
       ask: esc(L('play_q1')) + saAsk(s),
       opts: four.map(o=>({oid:'verse:'+o.n, label:sense(o), ok:o===s})),
       note: `${esc(fmtNL(s.n))} — ${esc(T(s.lits))}`};
-
   }else if(PL.mode === 2){
-    /* Sandarbha: the argument is a chain. Given this verse, which follows?
-       Last-of-chapter verses have no successor — draw again. */
     if(!keep){
       let guard = 0;
       while(guard++ < 40 && !pool.find(o=>o.n===plNextId(s.n)))
@@ -3840,7 +3591,6 @@ function plNext(keep){
       ask: esc(L('play_q2')) + saAsk(s),
       opts: four2.map(o=>({oid:'verse:'+o.n, label:plFull(o), iast:slokaIast(o), deva:1, ok:o===nxt})),
       note: esc(T(nxt.lits))};
-
   }else{
     const qq = (s.flow||[]).filter(f=>f.k==='p');
     PL.q = {n:s.n, ord:[]};
@@ -3850,13 +3600,10 @@ function plNext(keep){
       answer: qq.map((_,i)=>i)};
   }
   item.qid = 'play:'+PL.mode+':'+s.n;
-  /* A one-item run: when it finishes, deal another. That is the endless exercise. */
   App.drills.run(0, [item], L('play_title') + (PL.run ? ' · ' + fmt(L('play_round'),{n:numL(PL.run)}) : ''),
         ()=>{ PL.run++; plNext(); },
         {fn:'App.play.show()', label:'play_title'});
 }
-
-
 function playSessionSnapshot(){
   const snap = {scope:PL.scope, ch:PL.ch, mode:PL.mode, run:PL.run,
     q:PL.q || null, active:!!PL.active};
@@ -3894,14 +3641,7 @@ App.play = Object.freeze({
   slokaDeva,
   slokaIast
 });
-/* ---------------- the drill engine ----------------
-   One queue. A miss is not a failure: it goes to the back and comes round
-   again, and the run ends only when the queue is genuinely empty. */
 var LQ=[], LQi=0, LQmiss=0, LQdone=null, LQlab='', LQpick=[], LQci=0, LQsrs={};
-/* Where the queue's footer should lead. The learn path is inside a chapter;
-   Practice is not — it passed ci=0 and so offered "back to chapter", which sent
-   the reader to chapter 1 from an exercise that spans the whole Gītā (owner
-   2026-09-01). A Practice footer returns to Practice, never to Learn. */
 var LQback = null;
 function lrRun(ci, items, label, done, back){
   LQci=ci; LQback=back||null; LQ=items.slice(); LQi=0; LQmiss=0; LQlab=label; LQdone=done; LQsrs={}; lrPaint();
@@ -3934,9 +3674,6 @@ function lrPaint(resumeUi){
   if(LQi >= LQ.length) return typeof LQdone === 'function' ? LQdone() : App.learn.show(LQci);
   const it = LQ[LQi];
   if(!resumeUi) LQpick = [];
-  /* A one-item queue (Practice) has no Learn progress to show: the bar would sit
-     at 0% forever and the counter would read "1 / 1". Show completed questions
-     instead, the useful count in an endless exercise (owner 2026-09-01). */
   const single = LQ.length === 1 && LQback;
   const pct = Math.round(LQi/LQ.length*100);
   const head = single
@@ -3944,8 +3681,6 @@ function lrPaint(resumeUi){
     : `<div class="lr-prog"><i style="width:${pct}%"></i></div>
        <div class="lr-progl">${esc(LQlab)} · ${numL(LQi+1)} / ${numL(LQ.length)}${
          LQmiss?' · '+esc(fmt(L('learn_revisit'),{n:numL(LQmiss)})):''}</div>`;
-  /* Re-shuffle options on every fresh paint. Restore paints use the validated
-     option/chip order from this tab's snapshot instead. */
   if(it.kind === 'pick' && it._seen && !resumeUi) it.opts = App.learn.shuffle(it.opts);
   it._seen = 1;
   let body;
@@ -4142,14 +3877,8 @@ function lrChip(el, id){
   const it = LQ[LQi], want = it.answer[LQpick.length];
   const fb = document.getElementById('lrFb');
   if(id === want){
-    /* Clear any standing "not there yet" the moment the reader gets it right.
-       Without this the correction stays on screen for the rest of the question
-       and reads as though the new, correct answer were also wrong
-       (owner 2026-09-01). */
     if(fb) fb.innerHTML = '';
     LQpick.push(id); el.disabled = true; el.classList.add('used');
-    /* carry the chip's script class through, or a Devanagari pāda drops back
-       to the Latin face the moment it is placed */
     const dv = el.classList.contains('dv') ? ' dv' : '';
     const chp = it.chips.find(c=>c.id===id);
     const iast = (chp && chp.iast) ? `<span class="giast" lang="sa-Latn">${esc(chp.iast)}</span>` : '';
@@ -4168,8 +3897,6 @@ function lrChip(el, id){
     fb.innerHTML = `<div class="bad">${esc(L('learn_nextis'))} <b>${esc(r?r.label:'')}</b></div>`;
   }
 }
-
-
 function captureQuizSession(){
   const root = document.getElementById('view'), kind = state.view === 'play' ? 'play'
     : state.lrAt && state.lrAt.kind;
@@ -4199,7 +3926,6 @@ function captureQuizSession(){
   quiz.ui = ui;
   return quiz;
 }
-
 App.drills = Object.freeze({
   run: lrRun,
   paint: lrPaint,
@@ -4213,7 +3939,6 @@ function renderCrumbs(){
   if(state.view!=='search' && state.view!=='favorites') return;
   const o = state.origin || { view:'welcome' };
   const clear = fn => { $('#searchInput').value=''; fn(); };
-
   let label, action;
   if(o.view === 'welcome'){
     label = L('home_plain');            action = ()=>clear(showWelcome);
@@ -4234,7 +3959,6 @@ function renderCrumbs(){
   } else {
     label = L('sections_title');        action = ()=>clear(showSections);
   }
-
   const b = document.createElement('button');
   b.className = 'back-top';
   b.textContent = L('back_to_x').replace('{x}', label);
@@ -4242,14 +3966,11 @@ function renderCrumbs(){
   b.onclick = action;
   crumbs.appendChild(b);
 }
-
 function showChapters(section){
   const _from = (section-1)*6+1, _to = Math.min(18, section*6);
   const _need = [];
   for(let n=_from;n<=_to;n++) if(!GITA_CH[n]||!GITA_CH[n].themes) _need.push(n);
   if(_need.length){ Promise.all(_need.map(loadChapter)).then(()=>showChapters(section)).catch(function(){}); return; }
-  /* The Three Ways is the door; there is no flat all-18 list. Every chapter
-     list lives inside its way, so the niṣṭhā framing is never skipped. */
   App.session.update({view:'chapters', section:section, chapter:null, theme:null}); persistView(); renderCrumbs();
   const list = DATA.filter(ch => ch && ch.num >= (section-1)*6+1 && ch.num <= section*6);
   view.innerHTML = `
@@ -4265,7 +3986,6 @@ function showChapters(section){
         </div>`;}).join('')}
     </div>` + backFoot('showSections()', L('back_ways'));
 }
-
 function daySpec(){
   const d = new Date();
   const dayNum = d.getFullYear()*10000 + (d.getMonth()+1)*100 + d.getDate();
@@ -4393,7 +4113,6 @@ function showSections(){
     </div>
     `;
 }
-
 function wayCrumbs(items){
   return `<nav class="way-crumb fade-in" aria-label="${esc(L('breadcrumb'))}">` + items.map((it,i)=>{
     const last = i === items.length - 1;
@@ -4407,14 +4126,7 @@ function wayName(k){ /* the trail carries the Sanskrit mārga name, as the
   rooted in the tradition, in every language (owner 2026-10-09, HANDOFF §7.1:
   the UI says मार्ग; निष्ठा belongs to the verses — 3.3 is dvividhā, two) */
   return L('sec_'+['','karma','bhakti','jnana'][k]); }
-/* The chapter's three views live in one quiet "View mode" chooser under the
-   breadcrumb (owner, 2026-08-28) — a book folio control, not a strip of pills.
-   Mula is the default because that is what a chapter *is*; the rest are views. */
 function modeSwitch(ci){
-  /* Phase 3.1: compact tab strip. No framing card, no "How would you like…"
-     label — with only two modes (read / learn) a question is dead weight.
-     Quiet underlined tabs read like a book ("the text" / "memorize"), not a
-     setup wizard. */
   const m = state.view === 'learn' ? 'learn' : 'chapter';
   const btn = (mode, lab, fn, tip) =>
     `<button class="ms-btn${m === mode ? ' on' : ''}" title="${tip}" aria-pressed="${m === mode ? 'true' : 'false'}" onclick="${fn}">${lab}</button>`;
@@ -4462,8 +4174,6 @@ function showChapter(ci, anchorTi){
       ${stageContentsHtml(ch, at)}
       ${at === n - 1 ? colophonHtml(ch) : ''}
     </div>` + stageFoot(ci);
-  /* A theme asked for by name (deep link / back / search result) is scrolled
-     to; the first visit to a chapter just shows the stage where it sits. */
   if(asked != null){
     requestAnimationFrame(()=>{
       const el = document.getElementById('themeStage');
@@ -4471,14 +4181,7 @@ function showChapter(ci, anchorTi){
     });
   }
 }
-/* Alias for the older routes / back-links / stored view state. Phase 3.1 merged
-   the per-theme page and the continuous-reading page into this one chapter
-   view; a #theme=N.T link (published by the generated chapter pages) and the
-   verse sheet's "back to theme" both land here with that theme opened. */
 function showVerses(ci,ti){ showChapter(ci, ti); }
-
-
-/* Views owns route-level rendering and address persistence. */
 App.views = Object.freeze({
   renderCrumbs,
   persist: persistView,
@@ -4489,9 +4192,6 @@ App.views = Object.freeze({
   chapters: showChapters,
   chapter: showChapter,
   verses: showVerses,
-  /* the theme stage (42-theme-stage.js): put a theme on the stage of the open
-     chapter, or step by ±1 (wrapping); reached from the stage's own controls,
-     ←/→ (50-reader.js) and the phone swipe (60-runtime.js). */
   theme: showThemeStage,
   themeStep,
   breadcrumbs: wayCrumbs,
@@ -4500,8 +4200,6 @@ App.views = Object.freeze({
   modeSwitch
 });
 const STAGE_MEMORY = 'gita.theme.v1';
-/* Where the reader left each chapter, so returning lands on that theme rather
-   than always on the first. Per chapter, in localStorage, tiny. */
 function stageRecall(ci){
   try{
     const m = JSON.parse(localStorage.getItem(STAGE_MEMORY) || '{}');
@@ -4518,16 +4216,11 @@ function stageAnnounce(msg){
   const el = document.getElementById('srStatus');
   if(el) el.textContent = msg;
 }
-/* "Theme 3 of 19" — the same ne/hi word order Lof() uses (१९ मध्ये ३). */
 function themeCountText(cur, total){
   const c = numL(cur + 1), t = numL(total);
   return ['ne','hi'].includes(state.lang)
     ? `${L('theme_sg')} ${t} ${L('of')} ${c}` : `${L('theme_sg')} ${c} ${L('of')} ${t}`;
 }
-/* The portrait's folio label: the theme's number in the reader's script —
-   Latin in English, Devanagari in ne/hi — spelled with its name so it is not
-   a bare digit: "Theme 1", "विषय १". Screen readers already have the title
-   and the counter, so it is decorative here (aria-hidden). */
 function themeLabel(ti){ return `${L('theme_sg')} ${numL(ti + 1)}`; }
 function stageRailHtml(ch, ti){
   const t = ch.themes[ti];
@@ -4575,17 +4268,12 @@ function stageContentsHtml(ch, ti){
         `<span class="toc-rng">${esc(fmtRangeL(t.range))}</span><span class="toc-name">${esc(T(t.titles))}</span></button></li>`).join('')}</ol>
     </details>`;
 }
-/* The chapter's exits: back to its six, and on to the next chapter for a
-   sequential reader — the loop never says "done", so this does. */
 function stageFoot(ci){
   const ch = DATA[ci], next = DATA[ci + 1];
   return `<div class="back-foot stage-foot"><button class="back-top" onclick="showChapters(${Math.ceil(ch.num / 6)})">${esc(L('back_chapters'))}</button>` +
     (next ? `<button class="back-top stage-next-ch" onclick="showChapter(${ci + 1})">${esc(L('next_chapter'))}</button>` : '') +
     `</div>`;
 }
-/* Move the open chapter to a theme. The route and the rail/count/portrait
-   regions update in place — the page is not re-rendered — so the button that
-   was pressed keeps focus and the tabs above do not flash. */
 function showThemeStage(ci, ti, fromToc){
   const ch = DATA[ci];
   if(!ch || !ch.themes || !ch.themes.length) return;
@@ -4627,7 +4315,6 @@ function themeStep(d){
   if(d < 0 && at === 0) return;
   showThemeStage(state.chapter, d > 0 && at === n - 1 ? 0 : at + d);
 }
-/* Data backup (Phase 5.4) — versioned JSON export/import for favs, notes, Learn */
 const DATA_SCHEMA_VERSION = 1;
 function dataLastBackup(){
   try{
@@ -4641,16 +4328,9 @@ function dataMarkBackup(iso){
     try{ localStorage.setItem('gitaBackupAt',d); }catch(e){}
   }
 }
-/* A5 — export/import existed on the #data screen, but a reader who never
-   opened that screen never learned it existed. This is the one muted line on
-   the Learn path: it names the state in words that invite a click, and it is
-   the same timestamp the badge reads, compared as calendar days rather than
-   milliseconds so "yesterday" survives a DST shift. */
 function dataBackupLine(){
   const last = dataLastBackup();
   const st = dataStats(dataCurrentSnapshot());
-  /* Nothing written yet means nothing to lose: a first visit should not open
-     with a warning. Returns '' so the caller renders no control at all. */
   if(!last) return (st.favs + st.notes + st.chapters) > 0 ? L('backup_never') : '';
   const p = last.split('-').map(Number);
   const then = Date.UTC(p[0], p[1] - 1, p[2]);
@@ -4782,11 +4462,6 @@ function dataMergeImport(imported){
     out.story=Math.max(cur.story||0,im.story||0)?1:0;
     out.themes={};
     const curThemes=cur.themes||{},impThemes=im.themes||{};
-    /* Theme numbers are positions in a map, not stable names: importing a
-       backup made under a different map must not read its flag 4 as ours.
-       Current flags are kept as they are; imported ones are carried across
-       by verse range, and only where that range still exists. With no map on
-       either side, or one shared map, the historical union is still right. */
     for(const t in curThemes) if(curThemes[t]===1) out.themes[t]=1;
     const curMap=Array.isArray(cur.map)&&cur.map.length?cur.map:null;
     const impMap=Array.isArray(im.map)&&im.map.length?im.map:null;
@@ -4795,9 +4470,7 @@ function dataMergeImport(imported){
     if(!curMap&&!impMap){
       for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
     }else if(curMap&&!impMap){
-      /* Unversioned import: its indices cannot be trusted under our map. */
     }else if(!curMap&&impMap){
-      /* Fresh record: keep the imported map; lrGet() migrates it later. */
       for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
     }else if(sameMap){
       for(const t in impThemes) if(impThemes[t]===1) out.themes[t]=1;
@@ -4955,11 +4628,6 @@ App.data = Object.freeze({
   markBackup:dataMarkBackup,
   version:DATA_SCHEMA_VERSION
 });
-/* Scripture presentation: the pāda block, the measure-and-shrink fit, the verse
-   card's two shapes, reader text size, the ⋯ menu and the word-meaning switches.
-   Split out of 50-reader.js on 2026-11-04 (604 of a 700-line guard); the sheet
-   itself — opening, note field, history, sharing, navigation — stayed there.
-   verseViewState lives here because every function below reads it. */
 // pāda display: Devanagari block with pādas on separate lines (speakers inline)
 function pDanda(i, total){
   if(total === 2) return (i===0) ? ' ।' : ' ॥';
@@ -4969,9 +4637,7 @@ function pDandaLatn(i, total){
   if(total === 2) return (i===0) ? ' |' : ' ||';
   return (i%4===1)?' |':((i%4===3)?' ||':'');
 }
-/* verseLines(): two lines in source order, plus any speaker. */
 function padaBlockDeva(s, withNum){
-  /* withNum: number inside the final line's closing daṇḍas — ॥ १.२५ ॥ */
   const ls = verseLines(s), last = ls.reduce((a,it,i)=> it.k === 's' ? a : i, -1);
   let html = withNum ? '<div class="m-vlines">' : '', li = 0;
   for(let i = 0; i < ls.length; i++){
@@ -4997,23 +4663,15 @@ function padaBlockDeva(s, withNum){
   if(withNum) html += '</div>';
   return html;
 }
-/* Two lines, never three: shrink --verse-fit until each line's text fits
-   the card's inner width (not the line's clientWidth: 0 inline on phones,
-   shrink-to-fit on desktop). The numbered line reserves the number's real
-   reach past the text - its gap plus its width - measured, so the same
-   formula fits the desktop tail (out of flow after the daṇḍa) and the phone
-   one (in flow, so the centred block carries it). +1px tolerance. */
 function fitWholeVerse(){
   const v = $('#modal .m-whole-verse');
   if(!v || !v.clientWidth) return;
   const pf = parseFloat, ms = [...v.querySelectorAll('.gline-main')],
     r = document.createRange(), cs = getComputedStyle(v);
-  /* inner width: clientWidth less padding and the card's 1px borders */
   const inner = v.clientWidth - pf(cs.paddingLeft) - pf(cs.paddingRight) - 2;
   const over = () => ms.some(el => { if(!el.firstChild) return false;
     r.selectNode(el.firstChild);
     const tr = r.getBoundingClientRect(), tail = el.querySelector('.gl-tail');
-    /* how far the number reaches past the text: the gap plus its width */
     const num = tail ? tail.getBoundingClientRect().right - tr.right : 0;
     return tr.width > inner - num + 1; });
   let f = 1;
@@ -5022,15 +4680,7 @@ function fitWholeVerse(){
 }
 addEventListener('resize', fitWholeVerse);
 if(document.fonts) document.fonts.ready.then(fitWholeVerse);
-
-/* Option 1 - one verse box, two shapes. The two HTML strings are rebuilt for
-   every verse. Keep this mutable state out of App.reader: that namespace is
-   frozen, so assigning App.reader.currentVerseState would silently fail. */
 let verseViewState = null;
-
-/* Option 1 - one verse box, two shapes. The card itself converts in place;
-   pāda and speaker controls own their clicks so revealing word meanings never
-   collapses the expanded verse. */
 function setVerseView(expanded){
   if(!verseViewState) return;
   const container = document.getElementById('verseContainer');
@@ -5045,8 +4695,6 @@ function setVerseView(expanded){
   content.classList.toggle('m-verse', on);
   container.classList.toggle('expanded-mode', on);
   if(on){
-    /* The expanded card contains real buttons, so it must not also claim to
-       be a button or create nested interactive controls. */
     content.removeAttribute('role');
     content.removeAttribute('tabindex');
     content.removeAttribute('aria-label');
@@ -5131,9 +4779,6 @@ function toggleWords(el){
   el.setAttribute('aria-expanded', String(open));
   refreshWordsBtn();
 }
-/* The master hide/show switch only means something once at least one quarter
-   is open — before that there is no meaning on screen to hide. So it waits,
-   disabled, until a pada is clicked (owner, 2026-08-27). */
 function refreshWordsBtn(){
   const btn = document.querySelector('#modal .wb-btn');
   if(!btn) return;
@@ -5198,9 +4843,6 @@ function openModal(ci,ti,si, mode, navIdx, invoker, restoring){
   const close = $('#modal .m-close'); if(close) close.focus({preventScroll:true});
   if(restoring) MODAL_HIST = true;
   else pushModalHistory();
-  /* every verse has an address: the sheet writes #v=2.47 so the open verse
-     can be shared. The session snapshot marks this as an in-app modal; on a
-     reload it is restored as a sheet, while a copied #v= link stays an invite. */
   updateModalAddress();
   saveSessionSnapshot();
 }
@@ -5221,12 +4863,7 @@ function closeModal(){
   }
   App.views.persist();
 }
-/* ---------- share a verse: native share sheet where available, else copy ---------- */
 function shareUrl(){
-  /* When the app runs from a downloaded copy (file://), a file path is
-     useless to the recipient — and feeding one to the native share sheet
-     crashes some Chromes. Share the live site's address instead (the og:url
-     tag carries it), so shares from ANY copy land on the public verse. */
   const og = document.querySelector('meta[property="og:url"]');
   const root = (og ? og.content : 'https://chapain.github.io/Bhagavad-Gita/').replace(/\/$/, '');
   const n = App.library.entryAt(DATA[state.chapter].themes[state.theme], state.idx).s.n;
@@ -5254,9 +4891,6 @@ function copyTextToClipboard(t, msgKey){
 function copyVerseLink(){
   copyTextToClipboard($('#spLink').textContent, 'link_copied');
 }
-/* D1: the copy follows the reader's language — Devanagari, IAST only where the
-   app shows it (en), the literal in that language, then the link. Not the
-   paraphrase: a verse in a chat, not an essay. Rationale: PROJECT.md. */
 function verseShareParts(){
   const ch = DATA[state.chapter], t = ch.themes[state.theme];
   const {s} = App.library.entryAt(t, state.idx);
@@ -5269,10 +4903,6 @@ function verseShareText(){
   lines.push(T(s.lits), url);
   return lines.filter(Boolean).join('\n\n');
 }
-/* The same verse as formatted text, so Notes, Docs, a chat and the reader's
-   own email paste it as a verse with a heading and a real link rather than as
-   a run-on paragraph. Deliberately plain markup: chat apps strip CSS and a
-   pasted stylesheet would only make the recipient's client do extra work. */
 function verseShareHtml(){
   const {s, url} = verseShareParts();
   const lit = state.lang === 'en' ? 'en' : state.lang;
@@ -5333,7 +4963,6 @@ function openVerseById(id){
   }
   openModal(loc.ci, loc.ti, loc.si, mode, navIdx);
 }
-/* ---------- mobile: Android hardware / iOS swipe "back" closes the verse sheet ---------- */
 let MODAL_HIST = false, MODAL_POPPING = false, MODAL_RETURN_FOCUS = null;
 function pushModalHistory(){
   if(MODAL_HIST) return;
@@ -5352,9 +4981,6 @@ window.addEventListener('popstate', ()=>{
     MODAL_POPPING = true; closeModal(); MODAL_POPPING = false;
   }
 });
-
-
-/* At the end, name the actual destination, not the chapter's first verse. */
 function themeNextLabel(t){
   return state.idx === state.pEnd
     ? fmt(L('next_verse_ref'), {v:fmtNL(App.library.entryAt(t, state.pStart).s.n)})
@@ -5378,9 +5004,6 @@ function fillModal(){
   let speakerId = 0;
   function wordsHtml(it, id){
     const ws = it.words || [];
-    /* The glosses ride with the rows as JSON: a verse has several word
-       containers (four pādas plus speaker lines), so a global would be
-       overwritten by whichever rendered last. */
     return `<div class="words" id="${id}" data-words="${esc(JSON.stringify(ws))}">${ws.map((w,i)=>`<div class="wrow" role="button" tabindex="0" data-wi="${i}" aria-expanded="false"><span class="wdeva" lang="sa">${w[0]}</span><span class="wiast" lang="sa-Latn">${esc(w[1])}</span><span class="wmean">${esc(w[2+LI] || w[2])}</span></div>`).join('')}</div>`;
   }
   function spkHtml(list){
@@ -5404,12 +5027,7 @@ function fillModal(){
   }
   recentVersesRecord(s.n);
   const isSaved = App.library.isFavorite(s.n);
-  /* A note belongs to the verse, not to the saved list — every verse can carry
-     one, and it is kept whether or not the verse is a favourite. */
   const noteText = App.library.note(s.n);
-
-  /* Option 1: the whole verse and the four-quarter grid are both prepared up
-     front, then swapped into the same box by toggleVerseExpansion(). */
   const wholeVerseHtml = `${padaBlockDeva(s, true)}
       <span class="verse-expand-hint" aria-hidden="true">${esc(L('click_hint_pada'))}</span>`;
   const padaGridHtml = `<span class="sr-only" id="wordsHint">${esc(L('click_pada_meanings'))}</span>
@@ -5495,12 +5113,9 @@ function fillModal(){
   const nt = $('#modal .m-note textarea');
   if(nt && nt.value){ nt.style.height='auto'; nt.style.height=nt.scrollHeight+'px'; }
 }
-
 function restoreModalSession(modalSnap){
   if(!modalSnap) return;
   const modal = document.getElementById('modal');
-  /* Option 1: the quarters live in the converted verse box now, so rebuild
-     that shape before the saved word-split ids can be re-applied. */
   if(modalSnap.verseExpanded) setVerseView(true);
   restoreSessionDetails(modal, modalSnap.openDetails);
   (Array.isArray(modalSnap.openWords) ? modalSnap.openWords : []).forEach(id=>{
@@ -5524,7 +5139,6 @@ function navSutra(d){
   let chapter=state.chapter, theme=state.theme, idx=state.idx,
       gpos=state.gpos, navIdx=state.navIdx, pStart=state.pStart, pEnd=state.pEnd;
   if(state.mode === 'theme'){
-    /* Previous stops at the theme's first verse; only Next wraps forward. */
     if(d < 0 && idx <= pStart) return;
     idx = d > 0 && idx >= pEnd ? pStart : Math.max(pStart, Math.min(pEnd, idx + d));
   } else if(state.mode === 'book'){
@@ -5546,17 +5160,8 @@ function navSutra(d){
   const title = $('#modalTitle'); if(title) title.focus({preventScroll:true});
   const m = $('#modal'); if(m) m.scrollTo({top:0, behavior:'smooth'});
 }
-/* ---------- D2: one word, all three glosses ----------
-   It sits on the word rows, never the verse line: the printed verse is
-   sandhi-joined (2.47 prints कर्मण्येवाधिकारस्ते as one token while its words
-   are कर्मणि / एव / अधिकारः / ते), so a token cannot be mapped to a word
-   without inventing a boundary. Tap, Enter/Space and contextmenu all reach it
-   too — this is not a gesture-only feature. Full rationale: PROJECT.md. */
 let PEEK_ROW = null, PEEK_BOX = null, PEEK_TIMER = 0, PEEK_LONG = false, PEEK_XY = null;
-
 function langEndonym(l){
-  /* The three endonyms are literals in the header switcher, not UI copy; read
-     that one source rather than keeping a second copy of "नेपाली" in JS. */
   const b = document.querySelector('.lang-btn[data-lang="' + l + '"]');
   return b ? b.textContent.trim() : l;
 }
@@ -5586,15 +5191,12 @@ function openWordPeek(row){
   PEEK_ROW = row; PEEK_BOX = box;
 }
 function toggleWordPeek(row){ if(row && row === PEEK_ROW) closeWordPeek(); else openWordPeek(row); }
-
 document.addEventListener('pointerdown', e=>{
   const row = e.target && e.target.closest ? e.target.closest('.wrow') : null;
   if(!row){ closeWordPeek(); return; }
   if(e.pointerType === 'mouse' && e.button !== 0) return;
   PEEK_LONG = false; PEEK_XY = [e.clientX, e.clientY];
   clearTimeout(PEEK_TIMER);
-  /* 450 ms, and any move past 10 px cancels — a scroll flick must never open a
-     peek halfway down the page. */
   PEEK_TIMER = setTimeout(function(){ PEEK_TIMER = 0; openWordPeek(row); PEEK_LONG = true; }, 450);
 }, true);
 function peekPointerEnd(){ if(PEEK_TIMER){ clearTimeout(PEEK_TIMER); PEEK_TIMER = 0; } }
@@ -5607,8 +5209,6 @@ document.addEventListener('pointermove', e=>{
 document.addEventListener('click', e=>{
   const row = e.target && e.target.closest ? e.target.closest('.wrow') : null;
   if(!row) return;
-  /* A long press ends in a click as well; ignore ONLY that click so keyboard
-     Enter/Space (which never fires pointerdown) still toggles the peek. */
   if(PEEK_LONG){ PEEK_LONG = false; return; }
   toggleWordPeek(row);
 });
@@ -5617,10 +5217,7 @@ document.addEventListener('contextmenu', e=>{
   if(!row) return;
   e.preventDefault(); peekPointerEnd(); openWordPeek(row);
 });
-
 document.addEventListener('keydown', e=>{
-  /* Keyboard parity (audit 2026-08-30): the tappable divs carry role="button"
-     tabindex="0"; Enter/Space must do what the tap does. */
   if((e.key==='Enter' || e.key===' ') && !e.defaultPrevented && document.activeElement
      && document.activeElement.matches && document.activeElement.matches('[role="button"]')){
     e.preventDefault(); document.activeElement.click(); return;
@@ -5641,7 +5238,6 @@ document.addEventListener('keydown', e=>{
       }
       return;
     }
-    /* Escape closes the word peek first, then the overflow menu, then the sheet. */
     if(e.key==='Escape' && PEEK_ROW){ closeWordPeek(); return; }
     if(e.key==='Escape'){
       const menu = $('#mVerseMenu');
@@ -5664,17 +5260,11 @@ document.addEventListener('keydown', e=>{
     if(e.key==='ArrowRight'){ e.preventDefault(); App.learn.navigate(1); }
     return;
   }
-  /* The theme stage (42-theme-stage.js): ←/→ move between the chapter's
-     themes, the same keys the sheet uses for its verses. */
   if(state.view === 'chapter' && document.getElementById('themeStage')){
     if(e.key==='ArrowLeft'){ e.preventDefault(); App.views.themeStep(-1); }
     if(e.key==='ArrowRight'){ e.preventDefault(); App.views.themeStep(1); }
   }
 });
-
-
-
-/* Reader owns the verse sheet and scripture presentation helpers used by cards. */
 App.reader = Object.freeze({
   open: openModal,
   openId: openVerseById,
@@ -5688,9 +5278,6 @@ App.reader = Object.freeze({
   syncSize: applyReaderSize,
   toggleVerseExpansion: toggleVerseExpansion
 });
-/* Keep a lightweight, per-tab checkpoint current. In addition to explicit
-   route changes this catches disclosure toggles, search text, modal controls,
-   and scroll position before either a manual reload or the SW update reload. */
 let GITA_SCROLL_TIMER = null;
 const checkpointSoon = () => scheduleSessionSave();
 document.addEventListener('click', checkpointSoon, true);
@@ -5707,10 +5294,6 @@ window.addEventListener('pagehide', ()=>saveSessionSnapshot());
 document.addEventListener('visibilitychange', ()=>{
   if(document.visibilityState === 'hidden') saveSessionSnapshot();
 });
-
-/* Learn-by-heart: swipe between verses of the open theme (same as Previous/Next).
-   The theme stage (42-theme-stage.js) answers the same gesture with the chapter's
-   themes — swipe left → next theme, swipe right → previous. */
 (function(){
   const el = document.getElementById('view'); if(!el) return;
   let x0=null, y0=null, t0=0, lock=null;
@@ -5737,8 +5320,6 @@ document.addEventListener('visibilitychange', ()=>{
     else if(state.view === 'chapter') App.views.themeStep(dx < 0 ? 1 : -1);
   }, {passive:true});
 })();
-
-/* ---------- mobile: horizontal swipe inside the verse sheet = prev / next ---------- */
 (function(){
   const bg = $('#modalBg'); if(!bg) return;
   let x0=null, y0=null, t0=0, lock=null;
@@ -5761,16 +5342,9 @@ document.addEventListener('visibilitychange', ()=>{
     App.reader.navigate(dx < 0 ? 1 : -1);              // swipe left → next, swipe right → previous
   }, {passive:true});
 })();
-/* Offline support when served over http(s): the service worker caches the app so
-   it opens with no connection and "Add to Home Screen" behaves like a real app.
-   Deliberately skipped for file:// (WhatsApp/Drive downloads) — SWs are not
-   allowed there and would throw. Failure is always non-fatal. */
 if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
   window.addEventListener('load', function(){
     navigator.serviceWorker.register(appBase() + 'sw.js').catch(function(){ /* offline cache unavailable — app still works */ });
-    /* A new SW skipWaiting()+claim() does not replace the JS already running.
-       Reload only when this tab already had a controller — first install must
-       not bounce the reader. */
     var had = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', function(){
       if (had){ saveSessionSnapshot(); location.reload(); }
@@ -5806,21 +5380,12 @@ function gitaBoot(){
     }
     watchSessionRestore(restore);
   }
-  /* Deep links: the chapter landing pages (and shared messages) can open a
-     specific verse — index.html#v=2.47 — or a whole chapter (#chapter=7). */
   (function(){
-
     var v = /^#v=([1-9][0-9]?\.[0-9]{1,2})$/.exec(location.hash || '');
     if (v) { var hp = v[1].split('.');
       var vref = hp[0] + '.' + (hp[1].length === 1 ? '0' + hp[1] : hp[1]);
       var loc = App.library.location(vref);
-      /* Owner 2026-08-31: a shared verse lands as an INVITATION, not a popup —
-         the verse is shown on the welcome page with "click to see the
-         meanings"; the four-pāda sheet opens when the receiver clicks. */
       if (loc) { App.session.update({shared:loc}); App.views.welcome(); return; }
-      /* Out of range (#v=2.99) or a chapter that does not exist (#v=19.1):
-         fall back to the welcome page instead of a blank one — and never ask
-         for data/ch19.js: it is not there and its rejection used to escape. */
       var hn = parseInt(hp[0], 10);
       if (hn > 18) { App.views.welcome(); return; }
       loadChapter(hn).then(function(){
@@ -5873,7 +5438,6 @@ function gitaBoot(){
   var _idle = window.requestIdleCallback || function(fn){ setTimeout(fn, 1200); };
   _idle(function(){ loadAllChapters(); });
 }
-
 (function(){
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
   var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part';

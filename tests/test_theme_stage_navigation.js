@@ -75,7 +75,7 @@ ctx.L = key => {
 
 // Run the built reader's real navigation with the DOM side-effects stubbed.
 const navStart = html.indexOf('function navSutra(d){');
-const navEnd = html.indexOf('/* ---------- D2:', navStart);
+const navEnd = html.indexOf('let PEEK_ROW = null,', navStart);
 assert(navStart >= 0 && navEnd > navStart, 'built reader navigation exists');
 let fills = 0;
 const rc = vm.createContext({
@@ -216,7 +216,7 @@ for (const [ci, ch] of DATA.entries()) {
     `chapter ${ch.num}: the loop speaks Nepali in नेपाली, in the house idiom (विषय-विषय गरी)`);
   ctx.state.lang = 'hi';
   ctx.showChapter(ci, at);
-  assert(view.innerHTML.includes('विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे है समझें'),
+  assert(view.innerHTML.includes('विषयगत अध्ययन में, अगला दबाते हुए विषय दर विषय अध्याय किस बारे में है समझें'),
     `chapter ${ch.num}: the loop speaks Hindi in हिन्दी`);
   ctx.state.lang = 'en';
   ctx.showChapter(ci, 0);

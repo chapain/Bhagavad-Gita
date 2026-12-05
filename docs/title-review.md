@@ -209,7 +209,7 @@ want them to survive a regeneration.
 |  | 3.20 | Janaka attained perfection; act for world welfare | Indeed by action alone did Janaka and others attain perfection; even having regard for the welfare of the world, you should act. | ☐ | ☐ | ☐ |
 |  | 3.21 | As the great one does, so do others | Whatever the best person does, that indeed the common person does; whatever he makes the standard, the world follows. | ☐ | ☐ | ☐ |
 |  | 3.22 | Nothing I need, yet I act | For me, O Pārtha, there is nothing to be done in the three worlds, nothing unattained to be attained — yet I continue to act. | ☐ | ☐ | ☐ |
-|  | 3.23 | All would follow my example | If I did not ever engage in action untiringly ... For people follow my path in all respects, O Pārtha. | ☐ | ☐ | ☐ |
+|  | 3.23 | All would follow my example | If I did not ever engage in action untiringly … For people follow my path in all respects, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 3.24 | These worlds would perish | These worlds would perish if I did not perform action; I would be the maker of chaos and would destroy these creatures. | ☐ | ☐ | ☐ |
 |  | 3.25 | Act as the unwise do—but without attachment | As the unwise act, attached to action, O Bhārata, so should the wise act, unattached, desiring the welfare of the world. | ☐ | ☐ | ☐ |
 |  | 3.26 | Do not unsettle the ignorant | Let the wise one not create disturbance in the minds of the ignorant who are attached to action; acting himself with devotion, let him encourage them to perform all actions. | ☐ | ☐ | ☐ |
@@ -475,7 +475,7 @@ want them to survive a regeneration.
 |  | 9.29 | Equal to all, I dwell in those who worship me | I am the same to all beings; none is dear or hated by me; but those who worship me with devotion — they are in me, and I am in them. | ☐ | ☐ | ☐ |
 |  | 9.30 | Even a grave sinner, if wholly devoted, is righteous | Even if a man of very evil conduct worships me with single-minded devotion, he is to be regarded as good, for he is rightly resolved. | ☐ | ☐ | ☐ |
 |  | 9.31 | My devotee never perishes | Quickly he becomes righteous of soul and attains lasting peace; know this for certain, O son of Kuntī: my devotee never perishes. | ☐ | ☐ | ☐ |
-|  | 9.32 | All who take refuge reach the supreme goal | For those who take refuge in me, O Pārtha — even those of sinful birth, women, traders and labourers — they too reach the supreme goal. | ☐ | ☐ | ☐ |
+|  | 9.32 | All who take refuge reach the supreme goal | For those who take refuge in me, O Pārtha — even those of sinful birth, women, vaiśyas and śūdras — they too reach the supreme goal. | ☐ | ☐ | ☐ |
 |  | 9.33 | Having come to this fleeting world, worship me | How much more then the holy brāhmaṇas and the devoted royal sages! Having come to this impermanent, joyless world, worship me. | ☐ | ☐ | ☐ |
 |  | 9.34 | Fix your mind on me, worship and bow; you reach me | Fix your mind on me, be my devotee, offer to me, bow to me — thus yoking the self to me, intent on me, you shall surely come to me. | ☐ | ☐ | ☐ |
 
@@ -495,7 +495,7 @@ want them to survive a regeneration.
 |  | 10.09 | Speaking of me, my devotees rejoice | Their thoughts on me, their lives given to me, enlightening one another, always speaking of me — they are content and rejoice. | ☐ | ☐ | ☐ |
 |  | 10.10 | To loving devotees I give wisdom to reach me | To them, ever devoted, worshipping me with love, I give the yoga of discernment, by which they come to me. | ☐ | ☐ | ☐ |
 |  | 10.11 | I destroy the darkness with the lamp of knowledge | Out of compassion for them, dwelling in their hearts, I destroy the darkness born of ignorance with the shining lamp of knowledge. | ☐ | ☐ | ☐ |
-|  | 10.12 | You are the supreme Brahman | Arjuna said: You are the supreme Brahman, the supreme light, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
+|  | 10.12 | You are the supreme Brahman | Arjuna said: You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
 |  | 10.13 | All the sages say so | All the seers call you — Nārada the divine sage, Asita, Devala, Vyāsa — and you yourself tell me. | ☐ | ☐ | ☐ |
 |  | 10.14 | Neither gods nor demons know your manifestation | I hold all this you tell me as true, Keśava; indeed, neither gods nor demons, O Lord, know your manifestation. | ☐ | ☐ | ☐ |
 |  | 10.15 | You alone know yourself by yourself | You yourself know yourself by yourself, O supreme Person — O source of beings, Lord of beings, God of gods, Lord of the world! | ☐ | ☐ | ☐ |
@@ -512,16 +512,16 @@ want them to survive a regeneration.
 |  | 10.26 | The aśvattha, Nārada, Kapila | Among all trees I am the aśvattha; among the divine sages, Nārada; among the gandharvas, Citraratha; among the perfected, the sage Kapila. | ☐ | ☐ | ☐ |
 |  | 10.27 | Uccaiḥśravas, Airāvata, the king | Among horses know me as Uccaiḥśravas, born of nectar; among lordly elephants, Airāvata; among men, the king. | ☐ | ☐ | ☐ |
 |  | 10.28 | The thunderbolt, Kāmadhuk, Vāsuki | Among weapons I am the thunderbolt; among cows I am Kāmadhuk; I am Kandarpa, the procreator; among serpents, Vāsuki. | ☐ | ☐ | ☐ |
-|  | 10.29 | Ananta, Varuṇa, Aryaman, Yama | I am Ananta among serpents; Varuṇa among aquatic beings; among the ancestors I am Aryaman; among rulers, Yama. | ☐ | ☐ | ☐ |
+|  | 10.29 | Ananta, Varuṇa, Aryaman, Yama | I am Ananta among nāgas; Varuṇa among aquatic beings; among the ancestors I am Aryaman; among rulers, Yama. | ☐ | ☐ | ☐ |
 |  | 10.30 | Prahlāda, time, the lion, Garuḍa | Among the demons I am Prahlāda; among the calculators, time; among beasts I am the lion; among birds, Garuḍa. | ☐ | ☐ | ☐ |
-|  | 10.31 | The wind, Rāma, the Ganges | Among purifiers I am the wind; among warriors I am Rāma; among fishes I am the makara; among streams I am the Ganges. | ☐ | ☐ | ☐ |
+|  | 10.31 | The wind, Rāma, the Ganges | Among purifiers I am the wind; among weapon-bearers I am Rāma; among fishes I am the makara; among streams I am the Ganges. | ☐ | ☐ | ☐ |
 |  | 10.32 | The beginning, middle and end of all | Of creations I am the beginning, the middle, and also the end, O Arjuna; among the sciences I am the science of the Self; among debaters, the argument. | ☐ | ☐ | ☐ |
 |  | 10.33 | Among letters, the letter a | Among letters I am the letter A; among compounds the dvandva; I am indeed inexhaustible time; I am the ordainer facing everywhere. | ☐ | ☐ | ☐ |
 |  | 10.34 | I am death and the origin of things to come | I am all-devouring death and the birth of all that will be; among women I am fame, fortune, speech, memory, wisdom, constancy and forbearance. | ☐ | ☐ | ☐ |
 |  | 10.35 | The Bṛhat-sāma, the Gāyatrī, the spring | Among the Sāma-chants I am the Bṛhat-sāma; among metres the Gāyatrī; among months I am Mārgaśīrṣa; among seasons the spring. | ☐ | ☐ | ☐ |
-|  | 10.36 | The gambling of cheats, the splendour of the splendid | I am the dice of the gamblers; I am the splendour of the splendid; I am victory, I am determination; I am the goodness of the good. | ☐ | ☐ | ☐ |
+|  | 10.36 | The gambling of cheats, the splendour of the splendid | I am the gambling of the deceitful; I am the splendour of the splendid; I am victory, I am determination; I am the goodness of the good. | ☐ | ☐ | ☐ |
 |  | 10.37 | Among the Pāṇḍavas, Arjuna | Among the Vṛṣṇis I am Vāsudeva; among the Pāṇḍavas, Arjuna; among the sages I am Vyāsa; among the poets, Uśanā the poet. | ☐ | ☐ | ☐ |
-|  | 10.38 | The silence of secrets | I am the rod of the punishers; among those seeking victory I am policy; I am the silence of the secret; among the knowing I am knowledge. | ☐ | ☐ | ☐ |
+|  | 10.38 | The silence of secrets | I am the rod of those who subdue; among those seeking victory I am policy; I am the silence of the secret; among the knowing I am knowledge. | ☐ | ☐ | ☐ |
 |  | 10.39 | Whatever is the seed of all beings | And whatever is the seed of all beings, that I am, O Arjuna; no being, moving or unmoving, exists without me. | ☐ | ☐ | ☐ |
 |  | 10.40 | There is no end to my glories | There is no end to my divine glories, O scorcher of foes; this is but a summary declared by me of the extent of my glory. | ☐ | ☐ | ☐ |
 |  | 10.41 | Whatever is glorious is a spark of my splendour | Whatever being is glorious, radiant or powerful — know that to be born of a portion of my splendour. | ☐ | ☐ | ☐ |
@@ -570,7 +570,7 @@ want them to survive a regeneration.
 |  | 11.36 | The world rejoices in your glory | Arjuna said: It is fitting, Hṛṣīkeśa, that the world rejoices and delights in your glory; the rākṣasas flee in fear in all directions, and the hosts of siddhas bow to you. | ☐ | ☐ | ☐ |
 |  | 11.37 | Why should they not bow to you? | Why should they not bow to you, O great soul, greater than Brahmā, the primal creator — O infinite Lord of gods, abode of the universe; you are the imperishable, and that which is being, non-being … | ☐ | ☐ | ☐ |
 |  | 11.38 | You are the primal God, the ancient person | You are the primal God, the ancient Person, the supreme refuge of this universe; you are the knower and the known, the supreme abode; by you this universe is pervaded, O infinite form. | ☐ | ☐ | ☐ |
-|  | 11.39 | You are Vāyu, Yama, Agni, the moon | You are wind, death, fire, Varuṇa, the moon, and the progenitor — and the great grandsire; I bow to you a thousand times — again and yet again I bow to you. | ☐ | ☐ | ☐ |
+|  | 11.39 | You are Vāyu, Yama, Agni, the moon | You are wind, Yama, fire, Varuṇa, the moon, and the progenitor — and the great grandsire; I bow to you a thousand times — again and yet again I bow to you. | ☐ | ☐ | ☐ |
 |  | 11.40 | Salutation on every side | I bow to you from the front and from behind; I bow to you on every side, O all! You are of infinite might and measureless vigour; you pervade all, and so you are all. | ☐ | ☐ | ☐ |
 |  | 11.41 | Whatever I said, calling you “friend” | Whatever I said in rash familiarity — 'O Kṛṣṇa, O Yādava, O friend' — not knowing your majesty, whether in carelessness or in love, | ☐ | ☐ | ☐ |
 |  | 11.42 | Whatever disrespect I showed in sport | and whatever disrespect I showed you for the sake of jest in sport, rest, sitting or at meals, alone or before others, O Acyuta — that I beg you to forgive, O immeasurable one. | ☐ | ☐ | ☐ |
@@ -593,7 +593,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 12.01 | Devotees or worshippers of the unmanifest: who excels? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the better knowers of yoga? | ☐ | ☐ | ☐ |
+|  | 12.01 | Devotees or worshippers of the unmanifest: who excels? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the best knowers of yoga? | ☐ | ☐ | ☐ |
 |  | 12.02 | Those who worship with supreme faith are most united | The Blessed Lord said: Those who, fixing their minds on me, ever united, worship me with supreme faith — them I deem the most yoked. | ☐ | ☐ | ☐ |
 |  | 12.03 | Some worship the imperishable unmanifest | But those who worship the imperishable, the indefinable, the unmanifest — the all-pervading, unthinkable, unchanging, immovable, eternal — | ☐ | ☐ | ☐ |
 |  | 12.04 | Self-controlled, equal, caring for all, they reach me | — controlling all the senses, of equal mind everywhere, rejoicing in the welfare of all beings — they too reach me. | ☐ | ☐ | ☐ |
@@ -608,7 +608,7 @@ want them to survive a regeneration.
 |  | 12.13 | Hating no being, friendly and compassionate | He who hates no being, is friendly and compassionate, free from possessiveness and ego, equal in pleasure and pain, forgiving — | ☐ | ☐ | ☐ |
 |  | 12.14 | Ever content, resolved, given to me | — ever content, a yogi, self-controlled, of firm resolve, mind and intellect offered to me — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
 |  | 12.15 | Neither disturbs the world nor is disturbed by it | He by whom the world is not disturbed, and who is not disturbed by the world — freed from joy, anger, fear and anxiety — he is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.16 | Unattached, pure, capable, untroubled | He who is unattached, pure, capable, indifferent, free from anxiety, renouncing all undertakings — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.16 | Unattached, pure, capable, untroubled | He who is free from expectation, pure, capable, indifferent, free from anxiety, renouncing all undertakings — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
 |  | 12.17 | Neither joy, hate, grief nor desire: my dear devotee | He who neither rejoices nor hates, neither grieves nor desires, renouncing good and evil — that devoted one is dear to me. | ☐ | ☐ | ☐ |
 |  | 12.18 | Equal to friend and foe, honour and dishonour | Equal to friend and foe, to honour and dishonour, to cold and heat, pleasure and pain, free from attachment — | ☐ | ☐ | ☐ |
 |  | 12.19 | Silent, satisfied with anything | — equal in blame and praise, silent, content with anything, homeless, of steady mind, full of devotion — that man is dear to me. | ☐ | ☐ | ☐ |
@@ -702,7 +702,7 @@ want them to survive a regeneration.
 |  | 15.06 | My supreme abode needs no light; none return from it | Neither the sun nor the moon nor fire illumines that abode of mine; having gone there, none returns — that is my supreme abode. | ☐ | ☐ | ☐ |
 |  | 15.07 | My own eternal part, the soul, draws mind and senses | An eternal portion of myself, become a living soul in the world of life, draws around itself the senses, of which the mind is the sixth, which abide in prakṛti. | ☐ | ☐ | ☐ |
 |  | 15.08 | The soul carries senses as wind carries fragrance | When the lord of the body takes up a body, and when he departs from it, he goes taking these with him, as the wind carries fragrance from its seat. | ☐ | ☐ | ☐ |
-|  | 15.09 | Enjoying through the senses | Presiding over hearing, touch, sight, taste and smell, and the mind, he enjoys the sense-objects. | ☐ | ☐ | ☐ |
+|  | 15.09 | Enjoying through the senses | Presiding over hearing, sight, touch, taste and smell, and the mind, he enjoys the sense-objects. | ☐ | ☐ | ☐ |
 |  | 15.10 | Who sees the soul, and who does not? | The deluded do not see him as he departs, dwells, or enjoys, joined with the guṇas; but those with the eye of knowledge see him. | ☐ | ☐ | ☐ |
 |  | 15.11 | Striving yogis see the Self; the unrefined do not | The striving yogis see him established in the Self; but the undisciplined, though striving, do not see him, lacking true understanding. | ☐ | ☐ | ☐ |
 |  | 15.12 | I am the light | The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine. | ☐ | ☐ | ☐ |
@@ -806,7 +806,7 @@ want them to survive a regeneration.
 |  | 18.18 | Knowledge, action, agent | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action. | ☐ | ☐ | ☐ |
 |  | 18.19 | Knowledge, action, agent: threefold by the guṇas | Knowledge, action and agent are declared threefold by the distinction of the guṇas — hear them as they are in the enumeration of the guṇas. | ☐ | ☐ | ☐ |
 |  | 18.20 | Sāttvic knowledge sees the undivided in all beings | That knowledge by which one sees one imperishable being in all beings, undivided in the divided — know that as sāttvic. | ☐ | ☐ | ☐ |
-|  | 18.21 | Rājasic knowledge sees beings as separate | But the knowledge that sees manifold and separate beings in all beings — know that as rājasic. | ☐ | ☐ | ☐ |
+|  | 18.21 | Rājasic knowledge sees beings as separate | But the knowledge that sees manifold and distinct states of being in all beings — know that as rājasic. | ☐ | ☐ | ☐ |
 |  | 18.22 | Irrational, clinging to a part | And the knowledge that clings to one single effect as if it were the whole, without reason, without truth, trivial — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.23 | Sāttvic action seeks no fruit | Action done as prescribed, without attachment, without desire or aversion, by one who seeks no fruit — is declared sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.24 | Rājasic action serves desire | But action done with great effort, by one seeking the fulfilment of desires or full of ego — is declared rājasic. | ☐ | ☐ | ☐ |
@@ -852,7 +852,7 @@ want them to survive a regeneration.
 |  | 18.64 | Hear my deepest secret—you are dearly loved | Hear again my supreme word, the most secret of all: you are dearly loved by me, so I shall speak for your good. | ☐ | ☐ | ☐ |
 |  | 18.65 | Fix your mind on me, be my devotee | Fix your mind on me, be my devotee, offer to me, bow to me — you shall surely come to me; I promise you truly, for you are dear to me. | ☐ | ☐ | ☐ |
 |  | 18.66 | Take refuge in me alone; I free you from all sins | Abandon all dharmas and take refuge in me alone; I will free you from all sins — grieve not. | ☐ | ☐ | ☐ |
-|  | 18.67 | Who should not receive this teaching | This is never to be spoken by you to one without austerity, nor to the faithless, nor to one who does not serve, nor to one who reviles me. | ☐ | ☐ | ☐ |
+|  | 18.67 | Who should not receive this teaching | This is never to be spoken by you to one without austerity, nor to one without devotion, nor to one who does not serve, nor to one who reviles me. | ☐ | ☐ | ☐ |
 |  | 18.68 | Who teaches this to devotees comes to me | He who teaches this supreme secret among my devotees, having offered supreme devotion to me, shall come to me alone, without doubt. | ☐ | ☐ | ☐ |
 |  | 18.69 | No one on earth is dearer to me than that teacher | None among men does me greater service than he; and none shall be dearer to me on earth than he. | ☐ | ☐ | ☐ |
 |  | 18.70 | One who studies this dialogue worships me by knowledge | And he who studies this sacred dialogue of ours — by him I am worshipped with the sacrifice of knowledge; so I deem. | ☐ | ☐ | ☐ |

@@ -388,7 +388,7 @@ NE_NEG_VERB = {
     "जान्दैनौ",        # "you do not know" (4.05)
     "नजान्ने",         # "how should we not know" (1.39)
     "नगर",             # prohibitive "do not do" — शोक नगर (16.05, 18.66)
-    "नगरें",           # "if I did not act" (3.24)
+    "नगरेँ",           # "if I did not act" (3.24)
     "लागिनँ",           # "if I did not engage" (3.23)
     "नगरोस्",          # "let him not unsettle" (3.29)
     "नसोचोस्",         # "let him not think" (6.25)
@@ -564,7 +564,7 @@ class IvaLiteralAudit(unittest.TestCase):
         for ref, expected in {
             "1.30": {"en": "seems to reel", "ne": "चकराएझैँ", "hi": "मानो"},
             "3.02": {"en": "seem to confuse", "ne": "मानौँ", "hi": "मानो"},
-            "18.38": {"en": "like poison", "ne": "विषझैं", "hi": "विष के समान"},
+            "18.38": {"en": "like poison", "ne": "विषझैँ", "hi": "विष के समान"},
         }.items():
             verse = load_verse(ref)
             self.assertIn("इव", [row[0] for row in rows_of(verse)])
