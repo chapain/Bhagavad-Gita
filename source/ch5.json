@@ -2949,8 +2949,8 @@
           "sutras": [
             {
               "n": "5.19",
-              "anvaya": "येषां मनः साम्ये स्थितं तैः इह एव सर्गः जितः; हि ब्रह्म निर्दोषं समं, तस्मात् ते ब्रह्मणि स्थिताः।",
-              "anvaya_iast": "yeṣāṃ manaḥ sāmye sthitaṃ taiḥ iha eva sargaḥ jitaḥ; hi brahma nirdoṣaṃ samaṃ, tasmāt te brahmaṇi sthitāḥ.",
+              "anvaya": "येषां मनः साम्ये स्थितं तैः इह एव सर्गः जितः; ब्रह्म हि निर्दोषं समं, तस्मात् ते ब्रह्मणि स्थिताः।",
+              "anvaya_iast": "yeṣāṃ manaḥ sāmye sthitaṃ taiḥ iha eva sargaḥ jitaḥ; brahma hi nirdoṣaṃ samaṃ, tasmāt te brahmaṇi sthitāḥ.",
               "d": "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः । निर्दोषं हि समं ब्रह्म तस्माद्ब्रह्मणि ते स्थिताः",
               "t": "ihaiva tairjitaḥ sargo yeṣāṃ sāmye sthitaṃ manaḥ । nirdoṣaṃ hi samaṃ brahma tasmādbrahmaṇi te sthitāḥ",
               "flow": [
@@ -3469,8 +3469,8 @@
           "sutras": [
             {
               "n": "5.22",
-              "anvaya": "हि कौन्तेय! ये संस्पर्शजाः भोगाः ते दुःखयोनयः एव, आद्यन्तवन्तः; बुधः तेषु न रमते।",
-              "anvaya_iast": "hi kaunteya! ye saṃsparśajāḥ bhogāḥ te duḥkhayonayaḥ eva, ādyantavantaḥ; budhaḥ teṣu na ramate.",
+              "anvaya": "कौन्तेय! ये हि संस्पर्शजाः भोगाः ते दुःखयोनयः एव, आद्यन्तवन्तः; बुधः तेषु न रमते।",
+              "anvaya_iast": "kaunteya! ye hi saṃsparśajāḥ bhogāḥ te duḥkhayonayaḥ eva, ādyantavantaḥ; budhaḥ teṣu na ramate.",
               "d": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते । आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः",
               "t": "ye hi saṃsparśajā bhogā duḥkhayonaya eva te । ādyantavantaḥ kaunteya na teṣu ramate budhaḥ",
               "flow": [

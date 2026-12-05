@@ -4646,8 +4646,8 @@
           "sutras": [
             {
               "n": "1.29",
-              "anvaya": "मम गात्राणि सीदन्ति, मुखं च परिशुष्यति, मे शरीरे वेपथुः च रोमहर्षः च जायते।",
-              "anvaya_iast": "mama gātrāṇi sīdanti, mukhaṃ ca pariśuṣyati, me śarīre vepathuḥ ca romaharṣaḥ ca jāyate.",
+              "anvaya": "मम गात्राणि सीदन्ति, मुखं च परिशुष्यति, शरीरे मे वेपथुः च रोमहर्षः च जायते।",
+              "anvaya_iast": "mama gātrāṇi sīdanti, mukhaṃ ca pariśuṣyati, śarīre me vepathuḥ ca romaharṣaḥ ca jāyate.",
               "d": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति । वेपथुश्च शरीरे मे रोमहर्षश्च जायते",
               "t": "sīdanti mama gātrāṇi mukhaṃ ca pariśuṣyati । vepathuśca śarīre me romaharṣaśca jāyate",
               "flow": [
@@ -4810,8 +4810,8 @@
           "sutras": [
             {
               "n": "1.30",
-              "anvaya": "हस्तात् गाण्डीवं स्रंसते, त्वक् च एव परिदह्यते, अवस्थातुं च न शक्नोमि, मे मनः च भ्रमति इव।",
-              "anvaya_iast": "hastāt gāṇḍīvaṃ sraṃsate, tvak ca eva paridahyate, avasthātuṃ ca na śaknomi, me manaḥ ca bhramati iva.",
+              "anvaya": "हस्तात् गाण्डीवं स्रंसते, त्वक् च एव परिदह्यते, अवस्थातुं च न शक्नोमि, मनः च मे भ्रमति इव।",
+              "anvaya_iast": "hastāt gāṇḍīvaṃ sraṃsate, tvak ca eva paridahyate, avasthātuṃ ca na śaknomi, manaḥ ca me bhramati iva.",
               "d": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते । न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः",
               "t": "gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate । na ca śaknomyavasthātuṃ bhramatīva ca me manaḥ",
               "flow": [
@@ -5160,8 +5160,8 @@
           "sutras": [
             {
               "n": "1.32",
-              "anvaya": "कृष्ण! विजयं न काङ्क्षे, राज्यं च सुखानि च न; गोविन्द! नः राज्येन किम्, भोगैः जीवितेन वा किम्?",
-              "anvaya_iast": "kṛṣṇa! vijayaṃ na kāṅkṣe, rājyaṃ ca sukhāni ca na; govinda! naḥ rājyena kim, bhogaiḥ jīvitena vā kim?",
+              "anvaya": "कृष्ण! विजयं न काङ्क्षे, राज्यं च सुखानि च न; गोविन्द! राज्येन नः किम्, भोगैः जीवितेन वा किम्?",
+              "anvaya_iast": "kṛṣṇa! vijayaṃ na kāṅkṣe, rājyaṃ ca sukhāni ca na; govinda! rājyena naḥ kim, bhogaiḥ jīvitena vā kim?",
               "d": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च । किं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा",
               "t": "na kāṅkṣe vijayaṃ kṛṣṇa na ca rājyaṃ sukhāni ca । kiṃ no rājyena govinda kiṃ bhogairjīvitena vā",
               "flow": [
@@ -5680,8 +5680,8 @@
           "sutras": [
             {
               "n": "1.35",
-              "anvaya": "मधुसूदन! त्रैलोक्यराज्यस्य हेतोः अपि घ्नतः अपि एतान् हन्तुं न इच्छामि, महीकृते नु किम्?",
-              "anvaya_iast": "madhusūdana! trailokyarājyasya hetoḥ api ghnataḥ api etān hantuṃ na icchāmi, mahīkṛte nu kim?",
+              "anvaya": "मधुसूदन! त्रैलोक्यराज्यस्य हेतोः अपि घ्नतः अपि एतान् हन्तुं न इच्छामि, महीकृते किं नु?",
+              "anvaya_iast": "madhusūdana! trailokyarājyasya hetoḥ api ghnataḥ api etān hantuṃ na icchāmi, mahīkṛte kiṃ nu?",
               "d": "एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन । अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते",
               "t": "etānna hantumicchāmi ghnato’pi madhusūdana । api trailokyarājyasya hetoḥ kiṃ nu mahīkṛte",
               "flow": [
@@ -7486,8 +7486,8 @@
           "sutras": [
             {
               "n": "1.46",
-              "anvaya": "यदि शस्त्रपाणयः धार्तराष्ट्राः अप्रतीकारम् अशस्त्रं माम् रणे हन्युः, तत् मे क्षेमतरं भवेत्।",
-              "anvaya_iast": "yadi śastrapāṇayaḥ dhārtarāṣṭrāḥ apratīkāram aśastraṃ mām raṇe hanyuḥ, tat me kṣemataraṃ bhavet.",
+              "anvaya": "यदि शस्त्रपाणयः धार्तराष्ट्राः अप्रतीकारम् अशस्त्रं मां रणे हन्युः, तत् मे क्षेमतरं भवेत्।",
+              "anvaya_iast": "yadi śastrapāṇayaḥ dhārtarāṣṭrāḥ apratīkāram aśastraṃ māṃ raṇe hanyuḥ, tat me kṣemataraṃ bhavet.",
               "d": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः । धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्",
               "t": "yadi māmapratīkāramaśastraṃ śastrapāṇayaḥ । dhārtarāṣṭrā raṇe hanyustanme kṣemataraṃ bhavet",
               "flow": [

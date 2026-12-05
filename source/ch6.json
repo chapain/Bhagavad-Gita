@@ -733,8 +733,8 @@
           "sutras": [
             {
               "n": "6.05",
-              "anvaya": "आत्मना आत्मानम् उद्धरेत्, आत्मानं न अवसादयेत्; हि आत्मा एव आत्मनः बन्धुः, आत्मा एव आत्मनः रिपुः।",
-              "anvaya_iast": "ātmanā ātmānam uddharet, ātmānaṃ na avasādayet; hi ātmā eva ātmanaḥ bandhuḥ, ātmā eva ātmanaḥ ripuḥ.",
+              "anvaya": "आत्मना आत्मानम् उद्धरेत्, आत्मानं न अवसादयेत्; आत्मा एव हि आत्मनः बन्धुः, आत्मा एव आत्मनः रिपुः।",
+              "anvaya_iast": "ātmanā ātmānam uddharet, ātmānaṃ na avasādayet; ātmā eva hi ātmanaḥ bandhuḥ, ātmā eva ātmanaḥ ripuḥ.",
               "d": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः",
               "t": "uddharedātmanātmānaṃ nātmānamavasādayet । ātmaiva hyātmano bandhurātmaiva ripurātmanaḥ",
               "flow": [
@@ -2470,8 +2470,8 @@
           "sutras": [
             {
               "n": "6.16",
-              "anvaya": "अर्जुन! अत्यश्नतः तु योगः न अस्ति, एकान्तम् अनश्नतः च न, अतिस्वप्नशीलस्य च न, जाग्रतः च एव न।",
-              "anvaya_iast": "arjuna! atyaśnataḥ tu yogaḥ na asti, ekāntam anaśnataḥ ca na, atisvapnaśīlasya ca na, jāgrataḥ ca eva na.",
+              "anvaya": "अर्जुन! अत्यश्नतः तु योगः न अस्ति, एकान्तम् अनश्नतः च न, अतिस्वप्नशीलस्य च न, जाग्रतः च न एव।",
+              "anvaya_iast": "arjuna! atyaśnataḥ tu yogaḥ na asti, ekāntam anaśnataḥ ca na, atisvapnaśīlasya ca na, jāgrataḥ ca na eva.",
               "d": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन",
               "t": "nātyaśnatastu yogo’sti na caikāntamanaśnataḥ । na cātisvapnaśīlasya jāgrato naiva cārjuna",
               "flow": [
@@ -4290,8 +4290,8 @@
           "sutras": [
             {
               "n": "6.27",
-              "anvaya": "हि प्रशान्तमनसं शान्तरजसं ब्रह्मभूतम् अकल्मषम् एनं योगिनम् उत्तमं सुखम् उपैति।",
-              "anvaya_iast": "hi praśāntamanasaṃ śāntarajasaṃ brahmabhūtam akalmaṣam enaṃ yoginam uttamaṃ sukham upaiti.",
+              "anvaya": "प्रशान्तमनसं हि शान्तरजसं ब्रह्मभूतम् अकल्मषम् एनं योगिनम् उत्तमं सुखम् उपैति।",
+              "anvaya_iast": "praśāntamanasaṃ hi śāntarajasaṃ brahmabhūtam akalmaṣam enaṃ yoginam uttamaṃ sukham upaiti.",
               "d": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् । उपैति शान्तरजसं ब्रह्मभूतमकल्मषम्",
               "t": "praśāntamanasaṃ hyenaṃ yoginaṃ sukhamuttamam । upaiti śāntarajasaṃ brahmabhūtamakalmaṣam",
               "flow": [
@@ -5440,8 +5440,8 @@
           "sutras": [
             {
               "n": "6.34",
-              "anvaya": "कृष्ण! हि मनः चञ्चलं प्रमाथि बलवत् दृढम्; अहं तस्य निग्रहं वायोः इव सुदुष्करं मन्ये।",
-              "anvaya_iast": "kṛṣṇa! hi manaḥ cañcalaṃ pramāthi balavat dṛḍham; ahaṃ tasya nigrahaṃ vāyoḥ iva suduṣkaraṃ manye.",
+              "anvaya": "कृष्ण! मनः हि चञ्चलं प्रमाथि बलवत् दृढम्; अहं तस्य निग्रहं वायोः इव सुदुष्करं मन्ये।",
+              "anvaya_iast": "kṛṣṇa! manaḥ hi cañcalaṃ pramāthi balavat dṛḍham; ahaṃ tasya nigrahaṃ vāyoḥ iva suduṣkaraṃ manye.",
               "d": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम् । तस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम्",
               "t": "cañcalaṃ hi manaḥ kṛṣṇa pramāthi balavaddṛḍham । tasyāhaṃ nigrahaṃ manye vāyoriva suduṣkaram",
               "flow": [
@@ -6269,8 +6269,8 @@
           "sutras": [
             {
               "n": "6.39",
-              "anvaya": "कृष्ण! मे एतं संशयम् अशेषतः छेत्तुम् अर्हसि; हि त्वत् अन्यः अस्य संशयस्य छेत्ता न उपपद्यते।",
-              "anvaya_iast": "kṛṣṇa! me etaṃ saṃśayam aśeṣataḥ chettum arhasi; hi tvat anyaḥ asya saṃśayasya chettā na upapadyate.",
+              "anvaya": "कृष्ण! एतं मे संशयम् अशेषतः छेत्तुम् अर्हसि; त्वत् अन्यः हि अस्य संशयस्य छेत्ता न उपपद्यते।",
+              "anvaya_iast": "kṛṣṇa! etaṃ me saṃśayam aśeṣataḥ chettum arhasi; tvat anyaḥ hi asya saṃśayasya chettā na upapadyate.",
               "d": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः । त्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते",
               "t": "etanme saṃśayaṃ kṛṣṇa chettumarhasyaśeṣataḥ । tvadanyaḥ saṃśayasyāsya chettā na hyupapadyate",
               "flow": [
@@ -6455,8 +6455,8 @@
           "sutras": [
             {
               "n": "6.40",
-              "anvaya": "श्रीभगवानुवाच — पार्थ! तस्य इह न एव अमुत्र न विनाशः विद्यते; तात! हि कल्याणकृत् कश्चित् दुर्गतिं न गच्छति।",
-              "anvaya_iast": "śrībhagavānuvāca — pārtha! tasya iha na eva amutra na vināśaḥ vidyate; tāta! hi kalyāṇakṛt kaścit durgatiṃ na gacchati.",
+              "anvaya": "श्रीभगवानुवाच — पार्थ! तस्य न एव इह न अमुत्र विनाशः विद्यते; तात! कश्चित् कल्याणकृत् हि दुर्गतिं न गच्छति।",
+              "anvaya_iast": "śrībhagavānuvāca — pārtha! tasya na eva iha na amutra vināśaḥ vidyate; tāta! kaścit kalyāṇakṛt hi durgatiṃ na gacchati.",
               "d": "श्रीभगवानुवाच । पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति",
               "t": "śrībhagavānuvāca । pārtha naiveha nāmutra vināśastasya vidyate । na hi kalyāṇakṛtkaściddurgatiṃ tāta gacchati",
               "flow": [

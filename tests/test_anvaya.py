@@ -43,7 +43,7 @@ class AnvayaTests(unittest.TestCase):
         self.assertNotIn('प्रवदन्ति', verses[42]['anvaya'])
         self.assertIn('आत्मना आत्मनि एव', verses[54]['anvaya'])
         self.assertIn('परन्तप!', verses[8]['anvaya'])
-        self.assertIn('अधिपत्यम्', verses[7]['anvaya'])
+        self.assertIn('आधिपत्यम्', verses[7]['anvaya'])
         self.assertIn('इव', verses[66]['anvaya'])
         self.assertIn('यद्वत्', verses[69]['anvaya'])
 
@@ -63,7 +63,7 @@ class AnvayaTests(unittest.TestCase):
         chapter = json.loads((ROOT / 'source/ch4.json').read_text(encoding='utf-8'))
         verses = [v for t in chapter['themes'] for p in t['parts'] for v in p['sutras']]
         self.assertEqual(len([v for v in verses if 'anvaya' in v]), 42)
-        self.assertIn('भक्तः सखा च असि इति', verses[2]['anvaya'])
+        self.assertIn('भक्तः मे सखा च असि इति', verses[2]['anvaya'])
         self.assertEqual(verses[5]['anvaya'].count('अपि'), 2)
         self.assertIn('ज्ञानावस्थितचेतसः', verses[22]['anvaya'])
         self.assertIn('ब्रह्मार्पणं', verses[23]['anvaya'])
@@ -149,8 +149,60 @@ class AnvayaTests(unittest.TestCase):
         self.assertNotIn('किम् इति आहुः', by_id['16.08'])
         self.assertIn('न उ इह', by_id['17.28'])
         self.assertIn('कृषिगौरक्ष्यवाणिज्यं', by_id['18.44'])
-        self.assertNotIn('त्वं', by_id['18.58'])
+        self.assertIn('त्वम्', by_id['18.58'])
         self.assertIn('इमं परमं गुह्यम्', by_id['18.68'])
+
+    def test_paninian_anvaya_fidelity_and_grammar_invariants(self):
+        all_verses = []
+        for chapter in range(1, 19):
+            data = json.loads((ROOT / f'source/ch{chapter}.json').read_text(encoding='utf-8'))
+            all_verses.extend(v for t in data['themes'] for p in t['parts'] for v in p['sutras'])
+        by_id = {v['n']: v['anvaya'] for v in all_verses}
+        # Key lexical & grammatical audit fixes
+        self.assertIn('आधिपत्यम्', by_id['2.08'])
+        self.assertIn('पूरुषः', by_id['3.19'])
+        words = lambda txt: [re.sub(r'[।?!,;—]+', '', w) for w in txt.split()]
+        self.assertEqual(words(by_id['3.22']).count('च'), 1)
+        self.assertIn('वर्ते एव च', by_id['3.22'])
+        self.assertIn('असंशयः', by_id['8.07'])
+        self.assertIn('सर्वभूतानि', by_id['9.07'])
+        self.assertIn('अविधिपूर्वकं यजन्ति', by_id['9.23'])
+        self.assertNotIn('अस्ति', words(by_id['10.07']))
+        self.assertNotIn('तत्', words(by_id['10.14']))
+        self.assertIn('पिता इव पुत्रस्य, सखा इव सख्युः', by_id['11.44'])
+        self.assertIn('ईदृक्', by_id['11.49'])
+        self.assertIn('इति तथा उक्त्वा', by_id['11.50'])
+        self.assertIn('श्रद्दधानाः', by_id['12.20'])
+        self.assertIn('क्षेत्रज्ञं च अपि', by_id['13.02'])
+        self.assertIn('अतितरन्ति एव', by_id['13.25'])
+        self.assertIn('किमाचारः', by_id['14.21'])
+        self.assertEqual(words(by_id['17.28']).count('तत्'), 1)
+        self.assertIn('चेत् त्वम् अहङ्कारात्', by_id['18.58'])
+        self.assertIn('शृणुयात् अपि', by_id['18.71'])
+        self.assertIn('मोहः नष्टः, मया स्मृतिः लब्धा', by_id['18.73'])
+
+        # Pāṇinian mo 'nusvāraḥ (8.3.23) & clause-initial enclitic invariants
+        vowels = set('अआइईउऊऋॠऌएऐओऔॐ')
+        strict_enclitics = {'हि', 'तु', 'च', 'वा', 'एव', 'इव', 'चेत्', 'स्म', 'ह', 'उ', 'वै', 'मे', 'नः', 'वः', 'त्वा', 'एनम्', 'एनं'}
+        for v in all_verses:
+            vr, anv = v['n'], v['anvaya']
+            self.assertRegex(anv, r'[।?!]$', vr)
+            toks = anv.split()
+            for i, tk in enumerate(toks):
+                m = re.match(r'^(.+?)([।?!,;—]*)$', tk)
+                body, punct = m.group(1), m.group(2)
+                nxt = toks[i + 1] if i + 1 < len(toks) else ''
+                nxt0 = nxt[:1]
+                if body.endswith('ं'):
+                    self.assertNotIn(punct, ('।', '?', '!', ';'), f'{vr}: {tk}')
+                    self.assertNotEqual(nxt, '—', f'{vr}: {tk} —')
+                    self.assertNotIn(nxt0, vowels, f'{vr}: {tk} {nxt}')
+            for clause in re.split(r'[।;?!—]+', anv):
+                clause = clause.strip()
+                if not clause:
+                    continue
+                first = re.sub(r'^[,]+|[,]+$', '', clause.split()[0])
+                self.assertNotIn(first, strict_enclitics, f'{vr}: clause-initial {first!r} in {clause!r}')
 
     def test_reader_places_optional_unboxed_sanskrit_before_literal(self):
         reader = (ROOT / 'source/js/50-reader.js').read_text(encoding='utf-8')
