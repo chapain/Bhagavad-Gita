@@ -892,9 +892,9 @@
         {
           "range": "6.06–6.06",
           "titles": {
-            "en": "Friend if conquered, enemy if not",
-            "ne": "जितिए मित्र, नजितिए शत्रु",
-            "hi": "वश में हो तो मित्र, नहीं तो शत्रु"
+            "en": "Mastered, the self is a friend; unmastered, an enemy",
+            "ne": "आफूलाई जिते आत्मा मित्र, नजिते शत्रु",
+            "hi": "स्वयं को जीते तो आत्मा मित्र, न जीते तो शत्रु"
           },
           "descs": {
             "en": "To one who has mastered the self, the Self is a friend; to one who has not, it acts as an enemy.",

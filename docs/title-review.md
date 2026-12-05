@@ -324,7 +324,7 @@ want them to survive a regeneration.
 |  | 6.03 | Action for the ascending, stillness for the ascended | For the sage who wishes to ascend in yoga, action is said to be the means; for him who has ascended, quiescence is said to be the means. | ☐ | ☐ | ☐ |
 |  | 6.04 | Clinging to nothing, he has risen in yoga | When one is attached neither to sense-objects nor to actions, having abandoned every resolve — then he is said to have ascended in yoga. | ☐ | ☐ | ☐ |
 |  | 6.05 | Lift yourself by the Self; never degrade it | Let one raise the self by the Self and not degrade the self; for the Self alone is the friend of the self, and the Self alone is the enemy of the self. | ☐ | ☐ | ☐ |
-|  | 6.06 | Friend if conquered, enemy if not | For him who has conquered the self by the Self, the Self is a friend; but for him who has not conquered the self, the Self abides as an enemy, hostile. | ☐ | ☐ | ☐ |
+|  | 6.06 | Mastered, the self is a friend; unmastered, an enemy | For him who has conquered the self by the Self, the Self is a friend; but for him who has not conquered the self, the Self abides as an enemy, hostile. | ☐ | ☐ | ☐ |
 |  | 6.07 | The self-conquered is at peace | The self-conquered, tranquil one is established in the Self — equal in cold and heat, pleasure and pain, honour and dishonour. | ☐ | ☐ | ☐ |
 |  | 6.08 | A clod, a stone, and gold alike | He who is satisfied with knowledge and realization, whose self is steadfast, whose senses are conquered, to whom a clod of earth, a stone and gold are the same — he is called yoked. | ☐ | ☐ | ☐ |
 |  | 6.09 | Equal to friend and foe | He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels. | ☐ | ☐ | ☐ |
