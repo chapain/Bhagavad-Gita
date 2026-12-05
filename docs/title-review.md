@@ -358,7 +358,7 @@ want them to survive a regeneration.
 |  | 6.37 | Arjuna asks: what befalls one who fails? | Arjuna said: He who, full of faith but unable to control himself, whose mind has fallen away from yoga — not attaining perfection in yoga — what end does he reach, O Kṛṣṇa? | ☐ | ☐ | ☐ |
 |  | 6.38 | Lost like a torn cloud | Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman? | ☐ | ☐ | ☐ |
 |  | 6.39 | This doubt you must dispel | This doubt of mine you should dispel wholly, O Kṛṣṇa; no other than you is found to destroy this doubt. | ☐ | ☐ | ☐ |
-|  | 6.40 | No doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my son, goes to evil. | ☐ | ☐ | ☐ |
+|  | 6.40 | No doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my dear, goes to evil. | ☐ | ☐ | ☐ |
 |  | 6.41 | Born in a family of the pure and prosperous | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
 |  | 6.42 | Or in a family of yogis | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
 |  | 6.43 | He regains spiritual insight from a past life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
