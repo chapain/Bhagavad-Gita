@@ -53,7 +53,7 @@ want them to survive a regeneration.
 |  | 1.02 | Seeing the Pāṇḍava formation, Duryodhana nears Droṇa | Sañjaya said: Seeing the Pāṇḍava army drawn up in battle-array, Duryodhana then approached his teacher, and the king spoke these words. | ☐ | ☐ | ☐ |
 |  | 1.03 | Behold the Pāṇḍava army formed by your pupil | Behold, O teacher, this great army of the sons of Pāṇḍu, arrayed for battle by the son of Drupada, your wise disciple. | ☐ | ☐ | ☐ |
 |  | 1.04 | Bowmen equal in battle to Bhīma and Arjuna | Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior. | ☐ | ☐ | ☐ |
-|  | 1.05 | More Pāṇḍava kings and champions named | And Dhṛṣṭaketu, Cekitāna, the valiant king of Kāśi, Purujit, Kuntibhoja, and Śaibya, the bull among men. | ☐ | ☐ | ☐ |
+|  | 1.05 | More Pāṇḍava kings and champions named | And Dhṛṣṭaketu, Cekitāna, the valiant king of Kāśī, Purujit, Kuntibhoja, and Śaibya, the bull among men. | ☐ | ☐ | ☐ |
 |  | 1.06 | Abhimanyu and the warriors | The mighty Yudhāmanyu and the valiant Uttamaujas, the son of Subhadrā, and the sons of Draupadī — all great chariot-warriors. | ☐ | ☐ | ☐ |
 | ⚑ | 1.07 | Duryodhana prepares to name his leading warriors | But know, O best of the twice-born, those who are distinguished among us — the leaders of my army; I name them to you for your information. | ☐ | ☐ | ☐ |
 |  | 1.08 | Bhīṣma, Karṇa, Kṛpa, Aśvatthāmā and others | You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well. | ☐ | ☐ | ☐ |
@@ -114,7 +114,7 @@ want them to survive a regeneration.
 |  | 2.05 | Better to beg than kill revered teachers | Better to eat alms-food even here in this world than to slay these noble, great-souled teachers. Killing these very teachers — even for the sake of wealth and desires — I would taste pleasures … | ☐ | ☐ | ☐ |
 |  | 2.06 | Victory or defeat—which is better? | Nor do we know which is better for us — to conquer them or be conquered. The very sons of Dhṛtarāṣṭra stand before us; killing them, we should not care to live. | ☐ | ☐ | ☐ |
 |  | 2.07 | Teach me, I am your disciple | My nature is overcome by the defect of weakness; my mind is confused about duty. I ask you: tell me for certain what is good. I am your disciple; teach me, who have taken refuge in you. | ☐ | ☐ | ☐ |
-|  | 2.08 | This grief no kingdom could drive away | I do not see what could drive away this grief that dries up my senses, even if I obtained a prosperous, unrivaled kingdom on earth and sovereignty even over the gods. | ☐ | ☐ | ☐ |
+|  | 2.08 | This grief no kingdom could drive away | I do not see what could drive away this grief that dries up my senses, even if I obtained a prosperous, unrivalled kingdom on earth and sovereignty even over the gods. | ☐ | ☐ | ☐ |
 |  | 2.09 | I will not fight, he said | Sañjaya said: O scorcher of foes, having spoken thus to Hṛṣīkeśa, Arjuna said to Govinda, 'I will not fight' — and fell silent. | ☐ | ☐ | ☐ |
 |  | 2.10 | Kṛṣṇa speaks as if smiling | To him, as he grieved between the two armies, Hṛṣīkeśa, as if smiling, spoke these words, O descendant of Bharata. | ☐ | ☐ | ☐ |
 |  | 2.11 | The wise grieve neither for living nor dead | The Blessed Lord said: You grieve for those who should not be grieved for, yet speak words of wisdom. The wise grieve neither for the living nor for the dead. | ☐ | ☐ | ☐ |
@@ -536,7 +536,7 @@ want them to survive a regeneration.
 |  | 11.02 | I have heard how beings arise and pass | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
 |  | 11.03 | I want to see your form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
 |  | 11.04 | If you think I can see it, show me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
-|  | 11.05 | Behold my hundreds and thousands of forms | The Blessed Lord said: Behold, O Pārtha, my divine forms by the hundred and thousand, of various kinds, colors and shapes. | ☐ | ☐ | ☐ |
+|  | 11.05 | Behold my hundreds and thousands of forms | The Blessed Lord said: Behold, O Pārtha, my divine forms by the hundred and thousand, of various kinds, colours and shapes. | ☐ | ☐ | ☐ |
 |  | 11.06 | The Vasus, Rudras, Aśvins | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 11.07 | See the whole world in my body | Behold now the whole universe, moving and unmoving, gathered in one body here in mine, O Guḍākeśa — and whatever else you wish to see. | ☐ | ☐ | ☐ |
 |  | 11.08 | Your eyes cannot see me; I give you divine sight | But you cannot see me with your own eye; I give you the divine eye — behold my divine sovereignty. | ☐ | ☐ | ☐ |
@@ -564,7 +564,7 @@ want them to survive a regeneration.
 |  | 11.30 | You lick up all the worlds | You lick up all the worlds with your flaming mouths, devouring them on every side; your terrible rays blaze, filling the whole universe with radiance, O Viṣṇu. | ☐ | ☐ | ☐ |
 |  | 11.31 | Tell me who you are | Tell me who you are, O terrible form; I bow to you — be gracious, O best of gods! I long to know you, the primeval one; I do not understand your workings. | ☐ | ☐ | ☐ |
 |  | 11.32 | I am time, destroyer of worlds | The Blessed Lord said: I am Time, the world-destroyer, grown mature; I have come to destroy these worlds — even without you, none of these warriors arrayed against you will remain. | ☐ | ☐ | ☐ |
-|  | 11.33 | Rise: they are slain already; be my instrument | Therefore arise and win glory; conquer your enemies and enjoy the thriving kingdom — they are already slain by me; be only the instrument, O Sāvyasācin. | ☐ | ☐ | ☐ |
+|  | 11.33 | Rise: they are slain already; be my instrument | Therefore arise and win glory; conquer your enemies and enjoy the thriving kingdom — they are already slain by me; be only the instrument, O Savyasācin. | ☐ | ☐ | ☐ |
 |  | 11.34 | They are already slain by me | Slay Droṇa, Bhīṣma, Jayadratha, Karṇa and the other warrior-heroes — already killed by me; do not be distressed, fight — you shall conquer your rivals in battle. | ☐ | ☐ | ☐ |
 |  | 11.35 | Trembling, with faltering voice | Sañjaya said: Hearing these words of Keśava, the crowned Arjuna, trembling and greatly afraid, folded his palms and, bowing again, spoke to Kṛṣṇa with faltering voice. | ☐ | ☐ | ☐ |
 |  | 11.36 | The world rejoices in your glory | Arjuna said: It is fitting, Hṛṣīkeśa, that the world rejoices and delights in your glory; the rākṣasas flee in fear in all directions, and the hosts of siddhas bow to you. | ☐ | ☐ | ☐ |
