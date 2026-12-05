@@ -697,22 +697,22 @@ want them to survive a regeneration.
 |  | 15.01 | The aśvattha: roots above, branches below | The Blessed Lord said: They speak of the imperishable aśvattha with its root above and branches below; the Vedas are its leaves — he who knows it is a knower of the Vedas. | ☐ | ☐ | ☐ |
 |  | 15.02 | Branches spread above and below | Its branches spread above and below, nourished by the guṇas, with sense-objects as their shoots; and below its roots stretch down, binding to action in the world of men. | ☐ | ☐ | ☐ |
 |  | 15.03 | Cut this rooted tree with detachment | Its true form is not perceived here, nor its end, nor its beginning, nor its support; having cut this firmly-rooted aśvattha with the strong axe of detachment, | ☐ | ☐ | ☐ |
-|  | 15.04 | Seek the goal of no return; take refuge in the source | — then that state must be sought, going to which none returns again; and I take refuge in that primal Person from whom flows the ancient course. | ☐ | ☐ | ☐ |
-|  | 15.05 | Free of pride and delusion, they reach it | Free from pride and delusion, having conquered the fault of attachment, ever established in the Self, desires turned away — freed from the pairs known as pleasure and pain, the undeluded reach … | ☐ | ☐ | ☐ |
+|  | 15.04 | Seek the goal of no return; take refuge in the source | — then that state must be sought, going to which none returns again; saying, ‘I take refuge in that primal Person from whom flows the ancient course.’ | ☐ | ☐ | ☐ |
+|  | 15.05 | Free of pride and delusion, the wise reach that state | Free from pride and delusion, having conquered the fault of attachment, ever established in the Self, desires turned away — freed from the pairs known as pleasure and pain, the undeluded reach … | ☐ | ☐ | ☐ |
 |  | 15.06 | My supreme abode needs no light; none return from it | Neither the sun nor the moon nor fire illumines that abode of mine; having gone there, none returns — that is my supreme abode. | ☐ | ☐ | ☐ |
 |  | 15.07 | My own eternal part, the soul, draws mind and senses | An eternal portion of myself, become a living soul in the world of life, draws around itself the senses, of which the mind is the sixth, which abide in prakṛti. | ☐ | ☐ | ☐ |
 |  | 15.08 | The soul carries senses as wind carries fragrance | When the lord of the body takes up a body, and when he departs from it, he goes taking these with him, as the wind carries fragrance from its seat. | ☐ | ☐ | ☐ |
 |  | 15.09 | Enjoying through the senses | Presiding over hearing, sight, touch, taste and smell, and the mind, he enjoys the sense-objects. | ☐ | ☐ | ☐ |
 |  | 15.10 | Who sees the soul, and who does not? | The deluded do not see him as he departs, dwells, or enjoys, joined with the guṇas; but those with the eye of knowledge see him. | ☐ | ☐ | ☐ |
 |  | 15.11 | Striving yogis see the Self; the unrefined do not | The striving yogis see him established in the Self; but the undisciplined, though striving, do not see him, lacking true understanding. | ☐ | ☐ | ☐ |
-|  | 15.12 | I am the light | The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine. | ☐ | ☐ | ☐ |
+|  | 15.12 | The light of sun, moon and fire is mine | The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine. | ☐ | ☐ | ☐ |
 |  | 15.13 | I sustain earth’s beings and nourish plants | Entering the earth I sustain all beings with my energy; becoming the sap-laden moon I nourish all herbs. | ☐ | ☐ | ☐ |
-|  | 15.14 | As digestive fire I digest the four kinds of food | Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I cook the four kinds of food. | ☐ | ☐ | ☐ |
+|  | 15.14 | As digestive fire I digest the four kinds of food | Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I digest the four kinds of food. | ☐ | ☐ | ☐ |
 |  | 15.15 | I dwell in hearts; memory and knowledge come from me | I am seated in the heart of all; from me come memory, knowledge and their removal; by all the Vedas I alone am to be known — I am the author of Vedānta and the knower of the Vedas. | ☐ | ☐ | ☐ |
 |  | 15.16 | The perishable and the imperishable | There are two persons in this world: the perishable and the imperishable. The perishable is all beings; the unchanging is called the imperishable. | ☐ | ☐ | ☐ |
 |  | 15.17 | Beyond both stands the eternal Supreme Person | But there is another, the supreme Person, called the supreme Self — the eternal Lord who, entering the three worlds, sustains them. | ☐ | ☐ | ☐ |
 |  | 15.18 | Why I am Puruṣottama | Since I transcend the perishable and am higher than the imperishable, I am known in the world and in the Veda as the highest Person. | ☐ | ☐ | ☐ |
-|  | 15.19 | The knower of the highest | He who, undeluded, knows me as the highest Person — knowing all, he worships me with all his being, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 15.19 | The knower of Puruṣottama knows all and worships me | He who, undeluded, knows me as the highest Person — knowing all, he worships me with all his being, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 15.20 | Knowing this secret teaching brings fulfilment | Thus this most secret teaching has been declared by me, O sinless one; understanding this, one becomes wise and has accomplished all, O Bhārata. | ☐ | ☐ | ☐ |
 
 

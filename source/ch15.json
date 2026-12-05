@@ -374,7 +374,7 @@
               },
               "paras": {
                 "en": "“Its branches spread everywhere, fed by the three qualities, with the objects of the senses as sprouts; its roots, reaching below, bind one to action in the human world.”",
-                "ne": "“यसका हाँगा जताततै फैलिन्छन्, तीन गुणले पोषित, इन्द्रियविषयहरू टुसा भएर; तलका जराहरू मानव संसारमा कर्मसँग बाँध्छन्।”",
+                "ne": "“यसका हाँगा जताततै फैलिन्छन्, तीन गुणले पोषित, इन्द्रियविषयहरू टुसा भएर; तलका जराहरूले मानव संसारमा कर्मसँग बाँध्छन्।”",
                 "hi": "“इसकी शाखाएँ हर ओर फैलती हैं, तीन गुणों से पोषित, इन्द्रिय-विषयों को अंकुर बनाए; नीचे की जड़ें मानव-लोक में कर्म से बाँधती हैं।”"
               },
               "anvaya": "गुणप्रवृद्धाः विषयप्रवालाः तस्य शाखाः अधः च ऊर्ध्वं प्रसृताः; मनुष्यलोके कर्मानुबन्धीनि मूलानि अधः च अनुसन्ततानि।",
@@ -537,9 +537,9 @@
                     [
                       "सुविरूढ",
                       "suvirūḍha",
-                      "firmly-rooted",
-                      "दृढ जरा भएको",
-                      "दृढ़ जड़ वाला"
+                      "firmly grown",
+                      "गहिरो गाडिएको",
+                      "गहरा जमा हुआ"
                     ],
                     [
                       "मूलम्",
@@ -787,14 +787,14 @@
                 }
               ],
               "lits": {
-                "en": "— then that state must be sought, going to which none returns again; and I take refuge in that primal Person from whom flows the ancient course.",
-                "ne": "— त्यसपछि त्यो अवस्था खोज्नुपर्छ, जहाँ पुगेर कोही फेरि फर्कदैन; र म त्यो आदि पुरुषको शरण लिन्छु, जसबाट पुरातन प्रवाह बग्छ।",
-                "hi": "— तब उस अवस्था की खोज करनी चाहिए, जहाँ पहुँचकर कोई फिर नहीं लौटता; और मैं उस आदि पुरुष की शरण लेता हूँ, जिससे पुरातन धारा बहती है।"
+                "en": "— then that state must be sought, going to which none returns again; saying, ‘I take refuge in that primal Person from whom flows the ancient course.’",
+                "ne": "— त्यसपछि त्यो अवस्था खोज्नुपर्छ, जहाँ पुगेर कोही फेरि फर्कदैन; — ‘म त्यो आदि पुरुषको शरण लिन्छु, जसबाट पुरातन प्रवाह बग्छ’ भन्दै।",
+                "hi": "— तब उस अवस्था की खोज करनी चाहिए, जहाँ पहुँचकर कोई फिर नहीं लौटता; — ‘मैं उस आदि पुरुष की शरण लेता हूँ, जिससे पुरातन धारा बहती है’ कहते हुए।"
               },
               "paras": {
-                "en": "“— and then seek that goal from which no one returns. I surrender to that primeval Person, the source of the eternal stream.”",
-                "ne": "“— र अनि त्यो लक्ष्य खोज्नुपर्छ, जहाँबाट कोही फर्कदैन। म त्यो आदि पुरुषमा समर्पण गर्छु — शाश्वत धाराको स्रोत।”",
-                "hi": "“— और फिर उस लक्ष्य की खोज करो, जहाँ से कोई नहीं लौटता। मैं उस आद्य पुरुष में समर्पण करता हूँ — शाश्वत धारा का स्रोत।”"
+                "en": "“— and then seek that goal from which no one returns. Say, ‘I surrender to that primeval Person, the source of the eternal stream.’”",
+                "ne": "“— र अनि त्यो लक्ष्य खोज्नुपर्छ, जहाँबाट कोही फर्कदैन। ‘म त्यो आदि पुरुषमा समर्पण गर्छु — शाश्वत धाराको स्रोत’ भन्ने भावले।”",
+                "hi": "“— और फिर उस लक्ष्य की खोज करो, जहाँ से कोई नहीं लौटता। ‘मैं उस आद्य पुरुष में समर्पण करता हूँ — शाश्वत धारा का स्रोत’ इस भाव से।”"
               },
               "anvaya": "ततः तत् पदं परिमार्गितव्यं यस्मिन् गताः भूयः न निवर्तन्ति — यतः पुराणी प्रवृत्तिः प्रसृता तम् एव च आद्यं पुरुषं प्रपद्ये।",
               "anvaya_iast": "tataḥ tat padaṃ parimārgitavyaṃ yasmin gatāḥ bhūyaḥ na nivartanti — yataḥ purāṇī pravṛttiḥ prasṛtā tam eva ca ādyaṃ puruṣaṃ prapadye."
@@ -806,9 +806,9 @@
     {
       "range": "15.05–15.06",
       "titles": {
-        "en": "The self-luminous abode of no return",
-        "ne": "स्वयंप्रकाश अविनाशी परमधाम",
-        "hi": "स्वयंप्रकाश अविनाशी परमधाम"
+        "en": "Who reaches the supreme abode of no return",
+        "ne": "मान-मोहमुक्त ज्ञानीले पाउने परमधाम",
+        "hi": "मान-मोह से मुक्त ज्ञानी का परमधाम"
       },
       "descs": {
         "en": "Free of pride, delusion, and attachment, ever steady in the Self beyond pleasure and pain, the wise reach that supreme abode—neither sun, moon, nor fire lights it, and none who go there return.",
@@ -819,14 +819,14 @@
         {
           "range": "15.05–15.05",
           "titles": {
-            "en": "Free of pride and delusion, they reach it",
-            "ne": "मान र मोहबाट मुक्त भई पुग्छन्",
-            "hi": "मान और मोह से मुक्त होकर पहुँचते हैं"
+            "en": "Free of pride and delusion, the wise reach that state",
+            "ne": "मान-मोहमुक्त ज्ञानी अव्यय पदमा पुग्छन्",
+            "hi": "मान-मोह से मुक्त ज्ञानी अव्यय पद पहुँचते हैं"
           },
           "descs": {
             "en": "Free of pride and delusion, with attachment conquered and desire stilled, the undeluded reach that eternal state.",
-            "ne": "मान-मोहरहित, आसक्ति जितेका, कामना शान्त भएका मोहरहित व्यक्ति त्यो अव्यय पद पाउँछन्।",
-            "hi": "मान-मोह से रहित, आसक्ति जीते हुए, कामना शांत किए मोहरहित लोग उस अव्यय पद को पाते हैं।"
+            "ne": "मान-मोहरहित, आसक्ति जितेका, कामना शान्त भएका अमोहित व्यक्तिले त्यो अव्यय पद पाउँछन्।",
+            "hi": "मान-मोह से रहित, आसक्ति जीते हुए, कामना शांत किए अमोहित लोग उस अव्यय पद को पाते हैं।"
           },
           "sutras": [
             {
@@ -959,7 +959,7 @@
               "paras": {
                 "en": "“Freed from pride and confusion, conquering the taint of clinging, ever dwelling in the Self, desireless — beyond joy and sorrow — the wise reach that eternal abode.”",
                 "ne": "“अभिमान र भ्रमबाट मुक्त, आसक्तिको दाग जितेर, सधैँ आत्मामा बस्ने, इच्छारहित — सुख-शोकभन्दा पर — ज्ञानीहरू त्यो नित्य धाममा पुग्छन्।”",
-                "hi": "“अभिमान और भ्रम से मुक्त, आसक्ति के दाग को जीतकर, सदा आत्मा में रहने वाला, इच्छा-रहित — सुख-शोक से परे — ज्ञानी उस नित्य धाम तक पहुँचते हैं।”"
+                "hi": "“अभिमान और भ्रम से मुक्त, आसक्ति के दाग को जीतकर, सदा आत्मा में रहने वाले, इच्छा-रहित — सुख-शोक से परे — ज्ञानी उस नित्य धाम तक पहुँचते हैं।”"
               },
               "anvaya": "निर्मानमोहाः, जितसङ्गदोषाः, अध्यात्मनित्याः, विनिवृत्तकामाः, सुखदुःखसंज्ञैः द्वन्द्वैः विमुक्ताः अमूढाः तत् अव्ययं पदं गच्छन्ति।",
               "anvaya_iast": "nirmānamohāḥ, jitasaṅgadoṣāḥ, adhyātmanityāḥ, vinivṛttakāmāḥ, sukhaduḥkhasaṃjñaiḥ dvandvaiḥ vimuktāḥ amūḍhāḥ tat avyayaṃ padaṃ gacchanti."
@@ -970,8 +970,8 @@
           "range": "15.06–15.06",
           "titles": {
             "en": "My supreme abode needs no light; none return from it",
-            "ne": "सूर्य-चन्द्र-अग्निले नचम्कने मेरो धामबाट फर्किँदैनन्",
-            "hi": "सूर्य-चंद्र-अग्नि से अप्रकाशित मेरे धाम से लौटना नहीं"
+            "ne": "सूर्य-चन्द्रले नप्रकाशिने परमधामबाट कोही फर्कँदैन",
+            "hi": "सूर्य-चंद्र-अग्नि जिसे न चमकाएँ, वह मेरा परमधाम"
           },
           "descs": {
             "en": "The sun, moon and fire do not illumine that supreme abode; having gone there, none returns.",
@@ -1132,7 +1132,7 @@
               "lits": {
                 "en": "Neither the sun nor the moon nor fire illumines that abode of mine; having gone there, none returns — that is my supreme abode.",
                 "ne": "न सूर्य, न चन्द्रमा, न अग्निले मेरो त्यो धामलाई उज्यालो बनाउँछन्; त्यहाँ पुगेर कोही फर्कदैन — त्यही मेरो परम धाम हो।",
-                "hi": "न सूर्य, न चन्द्रमा, न अग्नि उस मेरे धाम को प्रकाशित करते हैं; वहाँ पहुँचकर कोई नहीं लौटता — वही मेरा परम धाम है।"
+                "hi": "न सूर्य, न चन्द्रमा, न अग्नि मेरे उस धाम को प्रकाशित करते हैं; वहाँ पहुँचकर कोई नहीं लौटता — वही मेरा परम धाम है।"
               },
               "paras": {
                 "en": "“My highest home is not lit by sun, moon, or fire; once reached, no one ever returns — that is my supreme abode.”",
@@ -1282,8 +1282,8 @@
               ],
               "lits": {
                 "en": "An eternal portion of myself, become a living soul in the world of life, draws around itself the senses, of which the mind is the sixth, which abide in prakṛti.",
-                "ne": "मेरो नै अनन्त अंश, जीवलोकमा जीवात्मा बनेर, प्रकृतिमा रहने इन्द्रियहरूलाई — जसको छैटौँ मन हो — आफूतिर तान्छ।",
-                "hi": "मेरा ही अनन्त अंश, जीव-लोक में जीवात्मा बनकर, प्रकृति में रहने वाली इन्द्रियों को — जिनमें मन छठा है — अपनी ओर खींचता है।"
+                "ne": "मेरो नै सनातन अंशले, जीवलोकमा जीवात्मा बनेर, प्रकृतिमा रहने इन्द्रियहरूलाई — जसको छैटौँ मन हो — आफूतिर तान्छ।",
+                "hi": "मेरा ही सनातन अंश, जीव-लोक में जीवात्मा बनकर, प्रकृति में रहने वाली इन्द्रियों को — जिनमें मन छठा है — अपनी ओर खींचता है।"
               },
               "paras": {
                 "en": "“The living soul in this world is my own eternal portion; it draws to itself the five senses and the mind, which rest in nature.”",
@@ -1475,7 +1475,7 @@
           },
           "descs": {
             "en": "Presiding over hearing, sight, touch, taste, smell and the mind, he enjoys sense-objects.",
-            "ne": "श्रवण, दृष्टि, स्पर्श, रस, गन्ध र मनको अधिष्ठाता भई ऊ विषय भोग्छ।",
+            "ne": "श्रवण, दृष्टि, स्पर्श, रस, गन्ध र मनको अधिष्ठाता भई उसले विषय भोग्छ।",
             "hi": "श्रवण, दृष्टि, स्पर्श, रस, गंध और मन का अधिष्ठाता होकर वह विषय भोगता है।"
           },
           "sutras": [
@@ -1617,7 +1617,7 @@
               ],
               "lits": {
                 "en": "Presiding over hearing, sight, touch, taste and smell, and the mind, he enjoys the sense-objects.",
-                "ne": "श्रवण, दर्शन, स्पर्श, रसना र घ्राण, र मनमाथि अधिकार गरेर, ऊ इन्द्रियविषयहरूको भोग गर्छ।",
+                "ne": "श्रवण, दर्शन, स्पर्श, रसना र घ्राण, र मनमाथि अधिकार गरेर, उसले इन्द्रियविषयहरूको भोग गर्छ।",
                 "hi": "श्रवण, दर्शन, स्पर्श, रसना और घ्राण, और मन पर अधिकार रखकर, वह इन्द्रिय-विषयों का भोग करता है।"
               },
               "paras": {
@@ -1784,7 +1784,7 @@
           "range": "15.11–15.11",
           "titles": {
             "en": "Striving yogis see the Self; the unrefined do not",
-            "ne": "प्रयत्नशील योगी देख्छन्, असंयमीले देख्दैनन्",
+            "ne": "प्रयत्नशील योगीले देख्छन्, असंयमीले देख्दैनन्",
             "hi": "प्रयत्नशील योगी देखते हैं, असंयमी नहीं देखते"
           },
           "descs": {
@@ -1962,9 +1962,9 @@
         {
           "range": "15.12–15.12",
           "titles": {
-            "en": "I am the light",
-            "ne": "म ज्योति हुँ",
-            "hi": "मैं ज्योति हूँ"
+            "en": "The light of sun, moon and fire is mine",
+            "ne": "सूर्य-चन्द्र-अग्निको तेज मेरै हो",
+            "hi": "सूर्य-चंद्र-अग्नि का तेज मेरा ही है"
           },
           "descs": {
             "en": "The light in the sun, moon and fire that illumines the world is Kṛṣṇa’s light.",
@@ -2118,12 +2118,12 @@
               "lits": {
                 "en": "The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine.",
                 "ne": "सूर्यमा रहेको, सम्पूर्ण संसारलाई उज्यालो बनाउने ज्योति, र चन्द्रमा र अग्निमा रहेको ज्योति — त्यो ज्योति मेरै हो भनी जान।",
-                "hi": "सूर्य में रहने वाला, जो सम्पूर्ण जगत् को प्रकाशित करता है, और चन्द्रमा तथा अग्नि में रहने वाला प्रकाश — उस प्रकाश को मेरा ही जान।"
+                "hi": "सूर्य में रहने वाला जो तेज सम्पूर्ण जगत् को प्रकाशित करता है, और चन्द्रमा तथा अग्नि में रहने वाला प्रकाश — उस प्रकाश को मेरा ही जान।"
               },
               "paras": {
                 "en": "“The light of the sun that lights the whole world, the light of the moon and of fire — know it all as mine.”",
                 "ne": "“सूर्यको प्रकाश, जसले सम्पूर्ण संसार उज्यालो बनाउँछ, र चन्द्रमा र आगोको प्रकाश — ती सबै मेरै हुन् भनी जान।”",
-                "hi": "“सूर्य का प्रकाश, जो सम्पूर्ण संसार को उजाला करता है, और चन्द्रमा तथा अग्नि का प्रकाश — उसे सब मेरा ही जान।”"
+                "hi": "“सूर्य का प्रकाश, जो सम्पूर्ण संसार को प्रकाशित करता है, और चन्द्रमा तथा अग्नि का प्रकाश — उस सबको मेरा ही जान।”"
               },
               "anvaya": "यत् आदित्यगतं तेजः अखिलं जगत् भासयते, यत् चन्द्रमसि, यत् च अग्नौ, तत् तेजः मामकं विद्धि।",
               "anvaya_iast": "yat ādityagataṃ tejaḥ akhilaṃ jagat bhāsayate, yat candramasi, yat ca agnau, tat tejaḥ māmakaṃ viddhi."
@@ -2416,12 +2416,12 @@
                 }
               ],
               "lits": {
-                "en": "Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I cook the four kinds of food.",
+                "en": "Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I digest the four kinds of food.",
                 "ne": "प्राणीहरूका शरीरमा पाचक अग्नि बनेर, प्राण र अपानसँग जोडिएर, म चार प्रकारको अन्न पचाउँछु।",
                 "hi": "प्राणियों के शरीरों में पाचक अग्नि बनकर, प्राण और अपान से युक्त होकर, मैं चार प्रकार के अन्न को पचाता हूँ।"
               },
               "paras": {
-                "en": "“I become the digestive fire in all living bodies; joined with the in-breath and out-breath, I digest the four kinds of food.”",
+                "en": "“Dwelling inside every living creature as the digestive warmth, teamed with the in-breath and out-breath, I break down all four sorts of food.”",
                 "ne": "“सबै जीवित शरीरमा पाचक अग्नि बनेर, आउने र जाने श्वाससँग जोडिएर, म चार किसिमको अन्न पचाउँछु।”",
                 "hi": "हर देह में पाचन की आग बनकर, साँसों के आने-जाने के साथ जुड़कर, मैं ही चारों तरह का अन्न पचाता हूँ।"
               },
@@ -2435,7 +2435,7 @@
           "titles": {
             "en": "I dwell in hearts; memory and knowledge come from me",
             "ne": "म हृदयमा; मबाट स्मृति, ज्ञान र तिनको हरण",
-            "hi": "मैं हृदय में; मुझसे स्मृति, ज्ञान और उनका अपोहन"
+            "hi": "मैं हृदय में; मुझसे स्मृति, ज्ञान और उनका हरण"
           },
           "descs": {
             "en": "He is seated in every heart; from him come memory, knowledge and their loss; he alone is known through all the Vedas.",
@@ -2559,7 +2559,7 @@
                       "sarvaiḥ",
                       "all",
                       "सबै",
-                      "सबसे"
+                      "सभी"
                     ],
                     [
                       "अहम्",
@@ -2693,14 +2693,14 @@
                       "इमौ",
                       "imau",
                       "these",
-                      "यी दुई",
+                      "यी",
                       "ये दोनों"
                     ],
                     [
                       "पुरुषौ",
                       "puruṣau",
                       "persons",
-                      "दुई पुरुष",
+                      "पुरुष",
                       "दो पुरुष"
                     ],
                     [
@@ -2822,7 +2822,7 @@
               "paras": {
                 "en": "“Two persons exist in the world: the perishable and the imperishable. All beings are the perishable; the unchanging Self is the imperishable.”",
                 "ne": "संसारमा दुई किसिमका पुरुष छन् — नासिने र ननासिने। जति प्राणी छन् ती नासिने; नबदलिने आत्मा चाहिँ अक्षर।",
-                "hi": "दुनिया में दो तरह के पुरुष हैं — एक जो बीत जाता है, दूसरा जो नहीं बीतता। सब जीव पहले वाले हैं; न बदलने वाली आत्मा दूसरी।"
+                "hi": "दुनिया में दो तरह के पुरुष हैं — एक जो बीत जाता है, दूसरा जो नहीं बीतता। सब जीव पहले वाले हैं; न बदलने वाला आत्म-तत्त्व दूसरा।"
               },
               "anvaya": "लोके इमौ द्वौ पुरुषौ — क्षरः च अक्षरः एव च; क्षरः सर्वाणि भूतानि, कूटस्थः अक्षरः उच्यते।",
               "anvaya_iast": "loke imau dvau puruṣau — kṣaraḥ ca akṣaraḥ eva ca; kṣaraḥ sarvāṇi bhūtāni, kūṭasthaḥ akṣaraḥ ucyate."
@@ -2951,8 +2951,8 @@
                       "बिभर्ति",
                       "bibharti",
                       "sustains",
-                      "धान्छ",
-                      "धारण करता है"
+                      "धान्नुहुन्छ",
+                      "धारण करते हैं"
                     ],
                     [
                       "अव्ययः",
@@ -2974,12 +2974,12 @@
               "lits": {
                 "en": "But there is another, the supreme Person, called the supreme Self — the eternal Lord who, entering the three worlds, sustains them.",
                 "ne": "तर अर्को परम पुरुष हुनुहुन्छ — परमात्मा भनिनुभएका — नित्य स्वामी, जसले तीनै लोकमा प्रवेश गरेर तिनलाई धान्नुहुन्छ।",
-                "hi": "किन्तु दूसरा परम पुरुष है — परम आत्मा कहा गया — नित्य स्वामी, जो तीनों लोकों में प्रवेश करके उन्हें धारण करता है।"
+                "hi": "किन्तु दूसरे उत्तम पुरुष हैं — परमात्मा कहे गए — नित्य स्वामी, जो तीनों लोकों में प्रवेश करके उन्हें धारण करते हैं।"
               },
               "paras": {
                 "en": "“Yet beyond both is the highest Person, called the supreme Self — the changeless Lord who enters the three worlds and supports them.”",
                 "ne": "यी दुवैभन्दा पर अझ एक हुनुहुन्छ — परमात्मा। नबदलिने ती स्वामी तीनै लोकभित्र पसेर तिनलाई थामिरहनुभएको छ।",
-                "hi": "पर इन दोनों से ऊपर एक और है, जिसे परमात्मा कहते हैं — वह अटल स्वामी जो तीनों लोकों में व्याप्त होकर उन्हें धारण किए हुए हैं।"
+                "hi": "पर इन दोनों से ऊपर एक और हैं, जिन्हें परमात्मा कहते हैं — वे अटल स्वामी जो तीनों लोकों में व्याप्त होकर उन्हें धारण किए हुए हैं।"
               },
               "anvaya": "उत्तमः पुरुषः तु अन्यः परमात्मा इति उदाहृतः, यः अव्ययः ईश्वरः लोकत्रयम् आविश्य बिभर्ति।",
               "anvaya_iast": "uttamaḥ puruṣaḥ tu anyaḥ paramātmā iti udāhṛtaḥ, yaḥ avyayaḥ īśvaraḥ lokatrayam āviśya bibharti."
@@ -3160,9 +3160,9 @@
         {
           "range": "15.19–15.19",
           "titles": {
-            "en": "The knower of the highest",
-            "ne": "सर्वोच्चको ज्ञाता",
-            "hi": "सर्वोच्च का ज्ञाता"
+            "en": "The knower of Puruṣottama knows all and worships me",
+            "ne": "पुरुषोत्तम जान्ने सर्वज्ञले मलाई सर्वभावले भज्छ",
+            "hi": "पुरुषोत्तम जानने वाला सर्वज्ञ मुझे सर्वभाव से भजता है"
           },
           "descs": {
             "en": "One who, undeluded, knows him as the supreme Person knows all, and worships him with all his being.",
@@ -3258,7 +3258,7 @@
                       "bhajati",
                       "worships",
                       "भज्छ",
-                      "पूजा करता है"
+                      "भजता है"
                     ],
                     [
                       "माम्",
@@ -3295,12 +3295,12 @@
               "lits": {
                 "en": "He who, undeluded, knows me as the highest Person — knowing all, he worships me with all his being, O Bhārata.",
                 "ne": "हे भारत, जसले, अमोहित भएर, मलाई परम पुरुष जान्दछ — सबै जानेर, ऊ सम्पूर्ण भावले मलाई भज्छ।",
-                "hi": "हे भारत, जो, अमोहित होकर, मुझे परम पुरुष जानता है — सब जानकर, वह सम्पूर्ण भाव से मेरी पूजा करता है।"
+                "hi": "हे भारत, जो, अमोहित होकर, मुझे परम पुरुष जानता है — सब जानकर, वह सम्पूर्ण भाव से मुझे भजता है।"
               },
               "paras": {
                 "en": "“One who, free of delusion, knows me as the Supreme Person — knowing everything, he worships me with his whole heart, Arjuna.”",
                 "ne": "“जो, मोहबाट मुक्त भएर, मलाई परम पुरुष चिन्छ — सबै जानेर, ऊ पूरा हृदयले मलाई भज्छ, अर्जुन।”",
-                "hi": "भ्रम हट जाने पर जो मुझे उस सर्वोच्च पुरुष के रूप में जान लेता है, अर्जुन, वह सब कुछ जान गया — और पूरे मन से मुझे पूजता है।"
+                "hi": "भ्रम हट जाने पर जो मुझे उस सर्वोच्च पुरुष के रूप में जान लेता है, अर्जुन, वह सब कुछ जान गया — और पूरे मन से मुझे भजता है।"
               },
               "anvaya": "भारत! यः असम्मूढः माम् एवं पुरुषोत्तमं जानाति, सः सर्ववित् सर्वभावेन मां भजति।",
               "anvaya_iast": "bhārata! yaḥ asammūḍhaḥ mām evaṃ puruṣottamaṃ jānāti, saḥ sarvavit sarvabhāvena māṃ bhajati."
