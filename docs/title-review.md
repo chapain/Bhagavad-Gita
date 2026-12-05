@@ -323,20 +323,20 @@ want them to survive a regeneration.
 |  | 6.02 | Renunciation is yoga | That which they call renunciation, know that to be yoga, O son of Pāṇḍu; for none becomes a yogi who has not renounced resolve. | ☐ | ☐ | ☐ |
 |  | 6.03 | Action for the ascending, stillness for the ascended | For the sage who wishes to ascend in yoga, action is said to be the means; for him who has ascended, quiescence is said to be the means. | ☐ | ☐ | ☐ |
 |  | 6.04 | Clinging to nothing, he has risen in yoga | When one is attached neither to sense-objects nor to actions, having abandoned every resolve — then he is said to have ascended in yoga. | ☐ | ☐ | ☐ |
-|  | 6.05 | Raise yourself: the self is friend and enemy | Let one raise the self by the Self and not degrade the self; for the Self alone is the friend of the self, and the Self alone is the enemy of the self. | ☐ | ☐ | ☐ |
+|  | 6.05 | Lift yourself by the Self; never degrade it | Let one raise the self by the Self and not degrade the self; for the Self alone is the friend of the self, and the Self alone is the enemy of the self. | ☐ | ☐ | ☐ |
 |  | 6.06 | Friend if conquered, enemy if not | For him who has conquered the self by the Self, the Self is a friend; but for him who has not conquered the self, the Self abides as an enemy, hostile. | ☐ | ☐ | ☐ |
 |  | 6.07 | The self-conquered is at peace | The self-conquered, tranquil one is established in the Self — equal in cold and heat, pleasure and pain, honour and dishonour. | ☐ | ☐ | ☐ |
 |  | 6.08 | A clod, a stone, and gold alike | He who is satisfied with knowledge and realization, whose self is steadfast, whose senses are conquered, to whom a clod of earth, a stone and gold are the same — he is called yoked. | ☐ | ☐ | ☐ |
 |  | 6.09 | Equal to friend and foe | He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels. | ☐ | ☐ | ☐ |
-|  | 6.10 | Alone, in solitude | Let the yogi constantly discipline himself, abiding in a solitary place, alone, with mind and self controlled, free from desire and possessiveness. | ☐ | ☐ | ☐ |
+|  | 6.10 | Practise yoga constantly in solitude | Let the yogi constantly discipline himself, abiding in a solitary place, alone, with mind and self controlled, free from desire and possessiveness. | ☐ | ☐ | ☐ |
 |  | 6.11 | A clean place and a seat neither high nor low | Establishing in a pure spot a steady seat for himself, neither too high nor too low, covered with cloth, a deer-skin and kuśa grass, | ☐ | ☐ | ☐ |
-|  | 6.12 | Calm the mind and senses | making the mind one-pointed, restraining the activities of the mind and the senses, seated on that seat, let him practise yoga for the purification of the self. | ☐ | ☐ | ☐ |
+|  | 6.12 | Focus the mind to purify the self | making the mind one-pointed, restraining the activities of the mind and the senses, seated on that seat, let him practise yoga for the purification of the self. | ☐ | ☐ | ☐ |
 |  | 6.13 | Body, head and neck erect | Steady, holding body, head and neck straight and unmoving, gazing at the tip of his own nose, not looking about, | ☐ | ☐ | ☐ |
-|  | 6.14 | Calm and fearless | with a serene mind, fearless, firm in the vow of brahmacarya, the mind controlled, thoughts resting on me — let the yoked one sit, devoted to me. | ☐ | ☐ | ☐ |
+|  | 6.14 | Calm and fearless, sit with mind fixed on me | with a serene mind, fearless, firm in the vow of brahmacarya, the mind controlled, thoughts resting on me — let the yoked one sit, devoted to me. | ☐ | ☐ | ☐ |
 |  | 6.15 | The yogi attains the peace that rests in me | Thus disciplining himself always, the yogi of controlled mind attains the peace of supreme nirvāṇa that abides in me. | ☐ | ☐ | ☐ |
 |  | 6.16 | Yoga is not attained through extremes | Verily yoga is not attained by him who eats too much nor by him who does not eat at all, nor by him who sleeps too much nor by him who keeps awake too much, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 6.17 | Moderate in food, sleep and work | For him who is temperate in food and recreation, temperate in his efforts, temperate in sleep and waking, yoga becomes the destroyer of sorrow. | ☐ | ☐ | ☐ |
-|  | 6.18 | When the mind rests in the Self | When the well-trained mind rests in the Self alone, free from longing for all objects of desire — then one is said to be yoked. | ☐ | ☐ | ☐ |
+|  | 6.17 | Balanced living makes yoga end all sorrow | For him who is temperate in food and recreation, temperate in his efforts, temperate in sleep and waking, yoga becomes the destroyer of sorrow. | ☐ | ☐ | ☐ |
+|  | 6.18 | Mind stilled in the Self: one is truly yoked | When the well-trained mind rests in the Self alone, free from longing for all objects of desire — then one is said to be yoked. | ☐ | ☐ | ☐ |
 |  | 6.19 | A steady mind is like a lamp sheltered from wind | As a lamp placed in a windless spot does not flicker — this simile is declared of a yogi of controlled mind, practising yoga of the Self. | ☐ | ☐ | ☐ |
 |  | 6.20 | Beholding the Self, content in the Self | That in which the mind, restrained by the practice of yoga, comes to rest, and beholding the Self by the self, one is content in the Self alone — | ☐ | ☐ | ☐ |
 |  | 6.21 | A joy the senses cannot reach | — that joy, boundless, to be grasped by the intellect, beyond the senses, which one knows; and established in it, this one never moves from the truth — | ☐ | ☐ | ☐ |
@@ -350,20 +350,20 @@ want them to survive a regeneration.
 |  | 6.29 | See the Self in all beings and all beings in the Self | The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self. | ☐ | ☐ | ☐ |
 |  | 6.30 | Seeing me everywhere, we are never lost to each other | He who sees me everywhere and sees everything in me — for him I am not lost, and he is not lost to me. | ☐ | ☐ | ☐ |
 |  | 6.31 | He lives in me, whatever his circumstances | The yogi who, established in unity, worships me abiding in all beings lives in me, whatever his way of life. | ☐ | ☐ | ☐ |
-|  | 6.32 | He who feels all as his own | He who, through the likeness of the self, sees the same everywhere, in pleasure and in pain — he is deemed the supreme yogi, O Arjuna. | ☐ | ☐ | ☐ |
+|  | 6.32 | Feeling all joy and pain as one’s own: supreme yogi | He who, through the likeness of the self, sees the same everywhere, in pleasure and in pain — he is deemed the supreme yogi, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 6.33 | Arjuna: the mind is too restless for this | Arjuna said: This yoga of equanimity declared by you, O Madhusūdana — I see no firm foundation for it, because of restlessness. | ☐ | ☐ | ☐ |
 |  | 6.34 | The mind is as hard to restrain as the wind | Verily the mind is restless, turbulent, strong and unyielding, O Kṛṣṇa; I think it is as hard to restrain as the wind. | ☐ | ☐ | ☐ |
 |  | 6.35 | The mind is restrained by practice and detachment | The Blessed Lord said: Undoubtedly the mind is restless and hard to restrain, O mighty-armed one; but it is restrained, O son of Kuntī, by practice and by dispassion. | ☐ | ☐ | ☐ |
-|  | 6.36 | For the unrestrained, yoga is hard | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
+|  | 6.36 | Hard for the unrestrained; won by self-mastery | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
 |  | 6.37 | Arjuna asks: what befalls one who fails? | Arjuna said: He who, full of faith but unable to control himself, whose mind has fallen away from yoga — not attaining perfection in yoga — what end does he reach, O Kṛṣṇa? | ☐ | ☐ | ☐ |
-|  | 6.38 | Lost like a torn cloud | Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman? | ☐ | ☐ | ☐ |
+|  | 6.38 | Does he perish like a torn cloud? | Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman? | ☐ | ☐ | ☐ |
 |  | 6.39 | This doubt you must dispel | This doubt of mine you should dispel wholly, O Kṛṣṇa; no other than you is found to destroy this doubt. | ☐ | ☐ | ☐ |
 |  | 6.40 | No doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my dear, goes to evil. | ☐ | ☐ | ☐ |
 |  | 6.41 | Born in a family of the pure and prosperous | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
-|  | 6.42 | Or in a family of yogis | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
-|  | 6.43 | He regains spiritual insight from a past life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
-|  | 6.44 | Carried onward by former practice | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
-|  | 6.45 | Perfected through many births | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |
+|  | 6.42 | Or reborn among wise yogis: the rarest birth | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
+|  | 6.43 | He regains the insight of his former life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
+|  | 6.44 | Past practice carries him beyond the scriptural word | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
+|  | 6.45 | Perfected through many births, reaching the highest | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |
 |  | 6.46 | The yogi excels ascetics, knowers and ritualists | The yogi is greater than the ascetics, deemed greater than even the men of knowledge, and greater than the men of action; therefore be a yogi, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 6.47 | The yogi who worships me with faith is most united | And among all yogis, he who, full of faith, worships me with his inmost self established in me — him I deem the most yoked, in my view. | ☐ | ☐ | ☐ |
 
