@@ -243,7 +243,7 @@ want them to survive a regeneration.
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I bring myself into being. | ☐ | ☐ | ☐ |
 |  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good, for the destruction of the evil-doers, for the establishment of dharma, I take birth age after age. | ☐ | ☐ | ☐ |
 |  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he is not born again; he comes to me, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 4.10 | Free from attachment, fear and anger | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
+|  | 4.10 | Refuged in me and purified by wisdom, many reach me | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
 |  | 4.11 | As they approach me, so I respond | In whatever way people take refuge in me, in that same way I favour them; people follow my path in every way, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 4.12 | Those who want quick fruit worship gods | Those who desire the success of actions worship the gods here; indeed, in this human world success born of action comes quickly. | ☐ | ☐ | ☐ |
 |  | 4.13 | I made the fourfold order, yet I am the non-doer | The fourfold order was created by me according to the distinction of guṇas and actions; though I am its author, know me as the non-doer and imperishable. | ☐ | ☐ | ☐ |
@@ -362,8 +362,8 @@ want them to survive a regeneration.
 |  | 6.43 | He regains the insight of his former life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
 |  | 6.44 | Past practice carries him beyond the scriptural word | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
 |  | 6.45 | Perfected through many births, reaching the highest | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |
-|  | 6.46 | The yogi excels ascetics, knowers and ritualists | The yogi is greater than the ascetics, deemed greater than even the men of knowledge, and greater than the men of action; therefore be a yogi, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 6.47 | Faithfully devoted with whole heart: highest yogi | And among all yogis, he who, full of faith, worships me with his inmost self established in me — him I deem the most yoked, in my view. | ☐ | ☐ | ☐ |
+|  | 6.46 | The yogi excels ascetics and scholars; be a yogi | The yogi is greater than the ascetics, deemed greater than even the men of knowledge, and greater than the men of action; therefore be a yogi, O Arjuna. | ☐ | ☐ | ☐ |
+|  | 6.47 | Highest is the yogi who worships me with full faith | And among all yogis, he who, full of faith, worships me with his inmost self established in me — him I deem the most yoked, in my view. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 7 — Jñāna-Vijñāna Yoga · verses 7.01–7.30 · 30 titles, 0 flagged
@@ -393,7 +393,7 @@ want them to survive a regeneration.
 |  | 7.21 | Whatever form a devotee worships, I steady that faith | Whatever form a devotee desires to worship with faith, I render that very faith of his steady. | ☐ | ☐ | ☐ |
 |  | 7.22 | Through that worship, desires granted by me | United with that faith, he engages in the worship of that deity, and from it obtains his desires — which are verily ordained by me. | ☐ | ☐ | ☐ |
 |  | 7.23 | Finite fruit: god-worshippers go to gods, mine to me | But the fruit of those of little understanding comes to an end; the worshippers of the gods go to the gods, and my devotees indeed come to me. | ☐ | ☐ | ☐ |
-|  | 7.24 | The unwise think the unmanifest became manifest | The unintelligent, not knowing my higher nature — imperishable and unsurpassed — think of me, the unmanifest, as one who has taken on manifestation. | ☐ | ☐ | ☐ |
+|  | 7.24 | The unwise think me, the unmanifest, merely manifest | The unintelligent, not knowing my higher nature — imperishable and unsurpassed — think of me, the unmanifest, as one who has taken on manifestation. | ☐ | ☐ | ☐ |
 |  | 7.25 | Veiled by yoga-māyā, I am not known to all | I am not manifest to all, being enveloped by yoga-māyā; this deluded world does not know me, the unborn, the imperishable. | ☐ | ☐ | ☐ |
 |  | 7.26 | I know all beings past, present, future; none knows me | I know, O Arjuna, the beings that have passed, that exist now, and that are to come; but no one knows me. | ☐ | ☐ | ☐ |
 |  | 7.27 | Desire and aversion delude beings at birth | By the delusion of the pairs of opposites, arising from desire and aversion, O Bhārata, all beings go to delusion at birth, O scorcher of foes. | ☐ | ☐ | ☐ |
@@ -874,11 +874,14 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (23)
+### name-not-in-verse — first person: the verse is spoken by this person (26)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t2 | Duryodhana names the warriors of both armies | 1.04–1.09 | ☐ | ☐ | ☐ |
+|  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
+|  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
+|  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
 |  | 8.t2 | Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him. | 8.05–8.07 | ☐ | ☐ | ☐ |
 |  | 8.t5 | Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth. | 8.14–8.15 | ☐ | ☐ | ☐ |
 |  | 8.t7 | Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return. | 8.20–8.22 | ☐ | ☐ | ☐ |
