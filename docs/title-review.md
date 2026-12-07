@@ -872,7 +872,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (20)
+### name-not-in-verse — first person: the verse is spoken by this person (15)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -880,11 +880,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 10.t2 | Every human state—wisdom, truth, calm, joy, sorrow, fear, and forgiveness—as well as the seven great seers and ancient Manus spring from Kṛṣṇa. Knowing this glory firmly brings unwavering yoga. | 10.04–10.07 | ☐ | ☐ | ☐ |
-|  | 10.t3 | Knowing Kṛṣṇa as the origin of all, the wise worship in love, delighting as they share his story. Out of compassion he gives discerning yoga and dispels inner darkness with the shining lamp of knowledge. | 10.08–10.11 | ☐ | ☐ | ☐ |
-|  | 10.t5 | Arjuna asks to hear the divine glories that pervade every world and the forms in which to meditate on him—never growing tired of drinking these nectar-like words. | 10.16–10.18 | ☐ | ☐ | ☐ |
-|  | 10.t7 | Priest Bṛhaspati, commander Skanda, ocean, great seers, the single syllable Om, silent japa, the Himālaya, sacred aśvattha tree, Nārada, and Kapila point to Kṛṣṇa’s presence. | 10.24–10.26 | ☐ | ☐ | ☐ |
-|  | 10.t11 | Kṛṣṇa is the seed of every being—nothing exists without him. His glories are endless: whatever shines with power or beauty is a spark of his splendour, and a single fragment sustains the entire universe. | 10.39–10.42 | ☐ | ☐ | ☐ |
 |  | 11.t9 | Remembering casual words and playful disrespect calling him simply “friend,” Arjuna prostrates before the father and peerless teacher of the world, asking pardon as a father forgives a son or friend a friend. | 11.41–11.44 | ☐ | ☐ | ☐ |
 |  | 11.t10 | Overjoyed to witness what was never seen before yet shaken with fear, Arjuna begs to behold the familiar crowned, four-armed form bearing mace and discus. | 11.45–11.46 | ☐ | ☐ | ☐ |
 |  | 12.t3 | Kṛṣṇa swiftly lifts out of the ocean of mortal birth those who surrender all actions and meditate on him with undivided yoga. Fix mind and intellect in him, and live in him without doubt. | 12.06–12.08 | ☐ | ☐ | ☐ |
