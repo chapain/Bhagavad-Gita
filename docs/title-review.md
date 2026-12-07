@@ -710,14 +710,14 @@ want them to survive a regeneration.
 |  | 15.20 | Knowing this secret teaching brings fulfilment | Thus this most secret teaching has been declared by me, O sinless one; understanding this, one becomes wise and has accomplished all, O Bhārata. | ☐ | ☐ | ☐ |
 
 
-### Chapter 16 — Daivāsura-Sampad-Vibhāga Yoga · verses 16.01–16.24 · 24 titles, 1 flagged
+### Chapter 16 — Daivāsura-Sampad-Vibhāga Yoga · verses 16.01–16.24 · 24 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 16.01 | Fearlessness and purity | The Blessed Lord said: Fearlessness, purity of heart, steadfastness in knowledge and yoga, charity, self-control, sacrifice, study of scripture, austerity and uprightness, | ☐ | ☐ | ☐ |
 |  | 16.02 | Non-violence and truth | — non-violence, truth, freedom from anger, renunciation, peace, absence of slander, compassion toward beings, non-covetousness, gentleness, modesty and steadiness — | ☐ | ☐ | ☐ |
 |  | 16.03 | Vigour and forgiveness | — vigour, forgiveness, fortitude, purity, freedom from malice and from excessive pride — these belong to one born to the divine destiny, O Bhārata. | ☐ | ☐ | ☐ |
-| ⚑ | 16.04 | Six marks of the demoniac | Hypocrisy, arrogance, self-conceit, anger, harshness and ignorance belong to one born to the demoniac destiny, O Pārtha. | ☐ | ☐ | ☐ |
+|  | 16.04 | Hypocrisy, arrogance and anger mark the demoniac | Hypocrisy, arrogance, self-conceit, anger, harshness and ignorance belong to one born to the demoniac destiny, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 16.05 | Divine nature frees, demonic binds; do not grieve | The divine endowment leads to liberation, the demoniac to bondage — grieve not, O Pāṇḍava, for you are born to the divine destiny. | ☐ | ☐ | ☐ |
 |  | 16.06 | Two natures: divine explained; now hear demonic | There are two creations of beings in this world — the divine and the demoniac; the divine has been described at length — now hear from me of the demoniac, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 16.07 | Without truth or purity | The demoniac do not know right action or renunciation; there is no purity, no conduct, no truth in them. | ☐ | ☐ | ☐ |
@@ -731,15 +731,13 @@ want them to survive a regeneration.
 |  | 16.15 | Who else is like me? | 'I am rich and well-born; who else is like me? I will sacrifice, I will give, I will rejoice' — thus deluded by ignorance. | ☐ | ☐ | ☐ |
 |  | 16.16 | Ensnared by delusion and pleasure, they fall to hell | Bewildered by many thoughts, wrapped in the net of delusion, devoted to sensual pleasures, they fall into a foul hell. | ☐ | ☐ | ☐ |
 |  | 16.17 | Sacrifice in name only | Self-conceited, stubborn, filled with the pride of wealth, they perform sacrifices in name only, with hypocrisy, not according to the rule. | ☐ | ☐ | ☐ |
-|  | 16.18 | Hatred toward the Lord | Filled with ego, power, pride, desire and anger, hating me in their own and in others' bodies, these malicious beings — | ☐ | ☐ | ☐ |
+|  | 16.18 | Hating me in their own and others’ bodies | Filled with ego, power, pride, desire and anger, hating me in their own and in others' bodies, these malicious beings — | ☐ | ☐ | ☐ |
 |  | 16.19 | I cast the cruel again and again into demonic births | — these evil, cruel haters, the vilest of men, I cast again and again into demoniac wombs in the rounds of rebirth. | ☐ | ☐ | ☐ |
 |  | 16.20 | The lowest state | Entering a demoniac womb, deluded birth after birth, never reaching me, they sink to the lowest state, O son of Kuntī. | ☐ | ☐ | ☐ |
 |  | 16.21 | Desire, anger and greed: three gates of hell | Threefold is this gate of hell, the destroyer of the self: desire, anger and greed — therefore abandon these three. | ☐ | ☐ | ☐ |
 |  | 16.22 | Freed from the three gates, one reaches the highest | Freed from these three gates of darkness, O son of Kuntī, a man works for his own good and attains the supreme goal. | ☐ | ☐ | ☐ |
 |  | 16.23 | Ignoring scripture for desire brings no perfection | He who, casting aside the ordinance of scripture, acts by the impulse of desire — he attains neither perfection, nor happiness, nor the supreme goal. | ☐ | ☐ | ☐ |
 |  | 16.24 | Let scripture be your guide | Therefore let the scripture be your authority in determining what is to be done and not done; knowing what is ordained by the scripture, act here accordingly. | ☐ | ☐ | ☐ |
-
-* ⚑ **16.04** — number unsupported. Advisory text: “Six marks of the demoniac”
 
 
 ### Chapter 17 — Śraddhā-Traya-Vibhāga Yoga · verses 17.01–17.28 · 28 titles, 0 flagged
@@ -870,7 +868,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (10)
+### name-not-in-verse — first person: the verse is spoken by this person (8)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -878,8 +876,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 14.t5 | Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality. | 14.19–14.20 | ☐ | ☐ | ☐ |
-|  | 14.t7 | Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss. | 14.26–14.27 | ☐ | ☐ | ☐ |
 |  | 18.t13 | Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once. | 18.54–18.55 | ☐ | ☐ | ☐ |
 |  | 18.t14 | Taking refuge in Kṛṣṇa, mentally dedicate every action to him and attain the eternal state by grace. Keep your mind fixed on him to cross every obstacle; refusing to listen out of ego leads to ruin. | 18.56–18.58 | ☐ | ☐ | ☐ |
 |  | 18.t17 | Out of deep love, Kṛṣṇa shares his supreme word: fix your mind on him, be devoted, worship, and bow. Abandon all dharmas and take refuge in him alone—he promises freedom from all sin; do not grieve. | 18.64–18.66 | ☐ | ☐ | ☐ |
@@ -924,21 +920,13 @@ evidence for each verdict.
 ☐ keep   ☐ revise   ☐ fix
 
 
-## number-unsupported — the verse lists the things but never says the number (4)
+## number-unsupported — the verse lists the things but never says the number (3)
 
 ### 1.15 · title says 'three' but the verse does not
 
 > Three conches: Pāñcajanya, Devadatta, Pauṇḍra
 
 *the verse says:* Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra.
-
-☐ keep   ☐ revise   ☐ fix
-
-### 16.04 · title says 'six' but the verse does not
-
-> Six marks of the demoniac
-
-*the verse says:* Hypocrisy, arrogance, self-conceit, anger, harshness and ignorance belong to one born to the demoniac destiny, O Pārtha.
 
 ☐ keep   ☐ revise   ☐ fix
 
