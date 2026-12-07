@@ -611,7 +611,7 @@ want them to survive a regeneration.
 |  | 12.20 | They who follow this immortal dharma are dearest | But those who follow this immortal dharma, as declared, with faith, making me the supreme goal — those devotees are exceedingly dear to me. | ☐ | ☐ | ☐ |
 
 
-### Chapter 13 — Kṣetra-Kṣetrajña-Vibhāga Yoga · verses 13.01–13.34 · 34 titles, 1 flagged
+### Chapter 13 — Kṣetra-Kṣetrajña-Vibhāga Yoga · verses 13.01–13.34 · 34 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
@@ -638,8 +638,8 @@ want them to survive a regeneration.
 |  | 13.21 | Attachment to the guṇas causes birth | Puruṣa, seated in prakṛti, enjoys the guṇas born of prakṛti; attachment to the guṇas is the cause of birth in good and evil wombs. | ☐ | ☐ | ☐ |
 |  | 13.22 | The witness and Lord | The witness, the approver, the sustainer, the enjoyer, the great Lord — and called the supreme Self: this supreme puruṣa in the body. | ☐ | ☐ | ☐ |
 |  | 13.23 | Knowing puruṣa and prakṛti, one is not reborn | He who thus knows puruṣa and prakṛti with its guṇas — whatever his way of life, he is not born again. | ☐ | ☐ | ☐ |
-| ⚑ | 13.24 | The three paths | Some see the Self within the self by the self through meditation; others by the yoga of knowledge; still others by the yoga of action. | ☐ | ☐ | ☐ |
-|  | 13.25 | The path of hearing | Others, not knowing thus, worship after hearing from others; and they too cross beyond death, devoted to what they have heard. | ☐ | ☐ | ☐ |
+|  | 13.24 | Beholding the Self by meditation, knowledge, or action | Some see the Self within the self by the self through meditation; others by the yoga of knowledge; still others by the yoga of action. | ☐ | ☐ | ☐ |
+|  | 13.25 | Crossing beyond death by hearing with faith | Others, not knowing thus, worship after hearing from others; and they too cross beyond death, devoted to what they have heard. | ☐ | ☐ | ☐ |
 |  | 13.26 | All beings arise from union of field and its knower | Whatever being is born, moving or unmoving — know it, O bull of the Bhāratas, to be from the union of the field and its knower. | ☐ | ☐ | ☐ |
 |  | 13.27 | Seeing the Lord alike in all, he truly sees | He who sees the supreme Lord standing equally in all beings, not perishing as they perish — he truly sees. | ☐ | ☐ | ☐ |
 |  | 13.28 | Seeing the Lord equally, one does not harm the Self | For seeing the Lord equally established everywhere, he does not harm the Self by the self; therefore he attains the supreme goal. | ☐ | ☐ | ☐ |
@@ -649,8 +649,6 @@ want them to survive a regeneration.
 |  | 13.32 | As space is unstained, so the Self in the body | As the all-pervading space is not stained, being subtle, so the Self, present in every body, is not stained. | ☐ | ☐ | ☐ |
 |  | 13.33 | The knower lights the field as the sun the world | As the one sun illumines this whole world, so the knower of the field illumines the whole field, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 13.34 | Know field, knower and freedom from nature | Those who thus know, with the eye of knowledge, the distinction between the field and its knower, and the liberation of beings from prakṛti — they reach the supreme. | ☐ | ☐ | ☐ |
-
-* ⚑ **13.24** — number unsupported. Advisory text: “The three paths”
 
 
 ### Chapter 14 — Guṇa-Traya-Vibhāga Yoga · verses 14.01–14.27 · 27 titles, 0 flagged
@@ -872,7 +870,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (11)
+### name-not-in-verse — first person: the verse is spoken by this person (10)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -880,7 +878,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 13.t3 | Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being. | 13.12–13.18 | ☐ | ☐ | ☐ |
 |  | 14.t5 | Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality. | 14.19–14.20 | ☐ | ☐ | ☐ |
 |  | 14.t7 | Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss. | 14.26–14.27 | ☐ | ☐ | ☐ |
 |  | 18.t13 | Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once. | 18.54–18.55 | ☐ | ☐ | ☐ |
@@ -927,21 +924,13 @@ evidence for each verdict.
 ☐ keep   ☐ revise   ☐ fix
 
 
-## number-unsupported — the verse lists the things but never says the number (5)
+## number-unsupported — the verse lists the things but never says the number (4)
 
 ### 1.15 · title says 'three' but the verse does not
 
 > Three conches: Pāñcajanya, Devadatta, Pauṇḍra
 
 *the verse says:* Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra.
-
-☐ keep   ☐ revise   ☐ fix
-
-### 13.24 · title says 'three' but the verse does not
-
-> The three paths
-
-*the verse says:* Some see the Self within the self by the self through meditation; others by the yoga of knowledge; still others by the yoga of action.
 
 ☐ keep   ☐ revise   ☐ fix
 
