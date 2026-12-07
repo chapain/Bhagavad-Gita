@@ -872,7 +872,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (13)
+### name-not-in-verse — first person: the verse is spoken by this person (11)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -880,8 +880,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 12.t3 | Kṛṣṇa swiftly lifts out of the ocean of mortal birth those who surrender all actions and meditate on him with undivided yoga. Fix mind and intellect in him, and live in him without doubt. | 12.06–12.08 | ☐ | ☐ | ☐ |
-|  | 12.t4 | A graded path meets each seeker: if steady focus is hard, practise regularly; if that is hard, work for Kṛṣṇa; if even that fails, renounce action’s fruits—from renunciation peace follows at once. | 12.09–12.12 | ☐ | ☐ | ☐ |
 |  | 13.t3 | Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being. | 13.12–13.18 | ☐ | ☐ | ☐ |
 |  | 14.t5 | Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality. | 14.19–14.20 | ☐ | ☐ | ☐ |
 |  | 14.t7 | Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss. | 14.26–14.27 | ☐ | ☐ | ☐ |
