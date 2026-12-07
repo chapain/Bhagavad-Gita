@@ -533,7 +533,7 @@ want them to survive a regeneration.
 |  | 11.03 | I want to see your form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
 |  | 11.04 | If you think I can see it, show me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
 |  | 11.05 | Behold my hundreds and thousands of forms | The Blessed Lord said: Behold, O Pārtha, my divine forms by the hundred and thousand, of various kinds, colours and shapes. | ☐ | ☐ | ☐ |
-|  | 11.06 | The Vasus, Rudras, Aśvins | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 11.06 | Behold the Ādityas, Vasus, Rudras, Aśvins | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 11.07 | See the whole world in my body | Behold now the whole universe, moving and unmoving, gathered in one body here in mine, O Guḍākeśa — and whatever else you wish to see. | ☐ | ☐ | ☐ |
 |  | 11.08 | Your eyes cannot see me; I give you divine sight | But you cannot see me with your own eye; I give you the divine eye — behold my divine sovereignty. | ☐ | ☐ | ☐ |
 |  | 11.09 | The great Lord of yoga showed his form | Sañjaya said: Having spoken thus, O king, the great Lord of yoga, Hari, showed Pārtha his supreme divine form. | ☐ | ☐ | ☐ |
@@ -872,7 +872,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (15)
+### name-not-in-verse — first person: the verse is spoken by this person (13)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -880,8 +880,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 11.t9 | Remembering casual words and playful disrespect calling him simply “friend,” Arjuna prostrates before the father and peerless teacher of the world, asking pardon as a father forgives a son or friend a friend. | 11.41–11.44 | ☐ | ☐ | ☐ |
-|  | 11.t10 | Overjoyed to witness what was never seen before yet shaken with fear, Arjuna begs to behold the familiar crowned, four-armed form bearing mace and discus. | 11.45–11.46 | ☐ | ☐ | ☐ |
 |  | 12.t3 | Kṛṣṇa swiftly lifts out of the ocean of mortal birth those who surrender all actions and meditate on him with undivided yoga. Fix mind and intellect in him, and live in him without doubt. | 12.06–12.08 | ☐ | ☐ | ☐ |
 |  | 12.t4 | A graded path meets each seeker: if steady focus is hard, practise regularly; if that is hard, work for Kṛṣṇa; if even that fails, renounce action’s fruits—from renunciation peace follows at once. | 12.09–12.12 | ☐ | ☐ | ☐ |
 |  | 13.t3 | Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being. | 13.12–13.18 | ☐ | ☐ | ☐ |

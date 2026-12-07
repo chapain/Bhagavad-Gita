@@ -34,9 +34,9 @@
             "hi": "आपके अध्यात्म उपदेश से मेरा मोह मिटा"
           },
           "descs": {
-            "en": "Arjuna opens the chapter saying Kṛṣṇa’s words about the supreme secret have removed his delusion.",
-            "ne": "अर्जुन भन्छन्: परम गुह्य आत्मज्ञानका बारेमा कृष्णका वचनले उनको मोह गयो।",
-            "hi": "अर्जुन कहते हैं: परम गुह्य आत्मज्ञान पर कृष्ण के वचनों से उनका मोह दूर हो गया।"
+            "en": "By the supreme secret of the Self that you have spoken out of compassion for me, this delusion of mine is gone.",
+            "ne": "मप्रति अनुग्रहका निम्ति तपाईंले भन्नुभएको अध्यात्मसंज्ञित परम गोप्य वचनले मेरो यो मोह हट्यो।",
+            "hi": "मुझ पर अनुग्रह के लिए आपने जो अध्यात्म-संज्ञित परम गुह्य वचन कहा है, उससे मेरा यह मोह दूर हो गया।"
           },
           "sutras": [
             {
@@ -75,8 +75,8 @@
                       "मत्",
                       "mat",
                       "for me",
-                      "मलाई",
-                      "मुझे"
+                      "मप्रति (मेरो)",
+                      "मुझ पर (मेरे)"
                     ],
                     [
                       "अनुग्रहाय",
@@ -226,9 +226,9 @@
             "hi": "प्राणियों की उत्पत्ति और प्रलय सुना"
           },
           "descs": {
-            "en": "He has heard in detail of the origin and dissolution of beings and of Kṛṣṇa’s imperishable greatness.",
-            "ne": "उनले प्राणीहरूको उत्पत्ति र प्रलय र कृष्णको अविनाशी महिमा विस्तारमा सुनेका छन्।",
-            "hi": "उन्होंने प्राणियों की उत्पत्ति और प्रलय तथा कृष्ण की अविनाशी महिमा विस्तार से सुनी है।"
+            "en": "I have heard from you in detail the origin and dissolution of beings, O lotus-eyed one, as well as your imperishable greatness.",
+            "ne": "हे कमलपत्राक्ष, प्राणीहरूको उत्पत्ति र प्रलय तथा तपाईंको अविनाशी माहात्म्य मैले तपाईंबाट विस्तारमा सुनेँ।",
+            "hi": "हे कमलपत्राक्ष, प्राणियों की उत्पत्ति और प्रलय तथा आपकी अविनाशी महिमा मैंने आपसे विस्तारपूर्वक सुनी है।"
           },
           "sutras": [
             {
@@ -383,9 +383,9 @@
             "hi": "आपका रूप देखना चाहता हूँ"
           },
           "descs": {
-            "en": "Having heard Kṛṣṇa describe himself, he longs to see his divine, cosmic form.",
-            "ne": "कृष्णले वर्णन गर्नुभएझैँ उहाँको ऐश्वर्य रूप हेर्न अर्जुन चाहन्छन्।",
-            "hi": "कृष्ण ने जैसा अपना वर्णन किया, उनका ऐश्वर्य रूप देखने की अर्जुन की इच्छा है।"
+            "en": "Just as you have declared yourself to be, O supreme Lord, I wish to behold your sovereign cosmic form, O Puruṣottama.",
+            "ne": "हे परमेश्वर, तपाईंले आफूलाई जसरी भन्नुभएको छ, हे पुरुषोत्तम, तपाईंको त्यही ऐश्वर्य रूप म देख्न चाहन्छु।",
+            "hi": "हे परमेश्वर, जैसा आपने अपने को कहा है, हे पुरुषोत्तम, आपके उसी ऐश्वर्य रूप को मैं देखना चाहता हूँ।"
           },
           "sutras": [
             {
@@ -504,8 +504,8 @@
                       "ऐश्वरम्",
                       "aiśvaram",
                       "divine, cosmic",
-                      "दिव्य",
-                      "दिव्य"
+                      "ऐश्वर्ययुक्त (ईश्वरीय)",
+                      "ऐश्वर्ययुक्त (ईश्वरीय)"
                     ],
                     [
                       "पुरुषोत्तम",
@@ -540,9 +540,9 @@
             "hi": "देख सकूँ ऐसा लगे तो दिखाइए"
           },
           "descs": {
-            "en": "If Kṛṣṇa thinks Arjuna can bear it, he asks to be shown his imperishable Self.",
-            "ne": "आफूले हेर्न सक्छु भन्ने ठान्नुहुन्छ भने कृष्णले अविनाशी आत्मरूप देखाइदिनुहोस् भनी उनी अनुरोध गर्छन्।",
-            "hi": "यदि कृष्ण समझें कि वे देख सकते हैं, तो अर्जुन अविनाशी आत्मरूप दिखाने की प्रार्थना करते हैं।"
+            "en": "If you think it can be seen by me, O Lord, then O Lord of yoga, reveal to me your imperishable Self.",
+            "ne": "हे प्रभो, यदि मैले त्यो रूप देख्न सक्छु भनी तपाईं ठान्नुहुन्छ भने, हे योगेश्वर, मलाई आफ्नो अविनाशी स्वरूप देखाउनुहोस्।",
+            "hi": "हे प्रभो, यदि आप मानते हैं कि मेरे द्वारा वह देखा जा सकता है, तो हे योगेश्वर, मुझे अपना अविनाशी स्वरूप दिखाइए।"
           },
           "sutras": [
             {
@@ -708,14 +708,14 @@
     {
       "range": "11.05–11.08",
       "titles": {
-        "en": "The gift of the divine eye",
-        "ne": "दिव्य दृष्टिको वरदान",
-        "hi": "दिव्य दृष्टि का वरदान"
+        "en": "I grant you the divine eye to behold my cosmic form",
+        "ne": "मेरो विश्वरूप हेर्न म दिव्य दृष्टि दिन्छु",
+        "hi": "मेरा विश्वरूप देखने को मैं दिव्य दृष्टि देता हूँ"
       },
       "descs": {
-        "en": "Kṛṣṇa invites Arjuna to behold hundreds and thousands of wonders and the whole universe within one body. Because ordinary eyes cannot bear it, he grants Arjuna divine sight.",
-        "ne": "कृष्ण अर्जुनलाई सयौँ-हजारौँ अद्भुत रूप र एउटै शरीरमा सम्पूर्ण जगत् हेर्न भन्नुहुन्छ। साधारण आँखाले नसक्ने भएकाले उहाँ दिव्य दृष्टि दिनुहुन्छ।",
-        "hi": "कृष्ण अर्जुन को सैकड़ों-हज़ारों अद्भुत रूप और एक ही शरीर में समस्त जगत देखने को कहते हैं। साधारण आँखें यह नहीं देख सकतीं, इसलिए वे दिव्य दृष्टि देते हैं।"
+        "en": "Behold my hundreds and thousands of divine forms and the entire universe gathered within my one body. Because your mortal eyes cannot see me thus, I grant you divine sight to behold my sovereign yoga.",
+        "ne": "मेरा सयौँ-हजारौँ दिव्य रूप र मेरो एउटै शरीरमा अटाएको चर-अचर सारा जगत् हेर। तिम्रो साधारण आँखाले मलाई यसरी देख्न नसक्ने भएकाले म तिमीलाई दिव्य दृष्टि दिन्छु।",
+        "hi": "मेरे सैकड़ों-हज़ारों दिव्य रूप और मेरे एक ही शरीर में स्थित चर-अचर समस्त जगत को देखो। तुम्हारे ये नेत्र मुझे इस प्रकार नहीं देख सकते, इसलिए मैं तुम्हें दिव्य दृष्टि देता हूँ।"
       },
       "parts": [
         {
@@ -726,9 +726,9 @@
             "hi": "मेरे सैकड़ों-हज़ारों रूप देखो"
           },
           "descs": {
-            "en": "Kṛṣṇa agrees: behold his forms by the hundred and thousand, of every kind and colour.",
-            "ne": "कृष्ण सहमत हुनुहुन्छ: उहाँका सयौँ र हजारौँ, नाना प्रकार र रङका रूप हेर।",
-            "hi": "कृष्ण सहमत होते हैं: उनके सैकड़ों और हज़ारों, अनेक प्रकार और रंगों के रूप देखो।"
+            "en": "Behold, Pārtha, my divine forms by the hundred and by the thousand, of manifold kinds, colours, and shapes.",
+            "ne": "हे पार्थ, नाना प्रकार, रङ र आकृतिका मेरा सयौँ र हजारौँ दिव्य रूपहरू हेर।",
+            "hi": "हे पार्थ, नाना प्रकार, वर्ण और आकृतियों वाले मेरे सैकड़ों और हज़ारों दिव्य रूपों को देखो।"
           },
           "sutras": [
             {
@@ -885,14 +885,14 @@
         {
           "range": "11.06–11.06",
           "titles": {
-            "en": "The Vasus, Rudras, Aśvins",
-            "ne": "वसु, रुद्र, अश्विनीकुमार",
-            "hi": "वसु, रुद्र, अश्विनीकुमार"
+            "en": "Behold the Ādityas, Vasus, Rudras, Aśvins",
+            "ne": "आदित्य, वसु, रुद्र र अश्विनीकुमार हेर",
+            "hi": "आदित्य, वसु, रुद्र और अश्विनीकुमार देखो"
           },
           "descs": {
-            "en": "He points to the Ādityas, Vasus, Rudras, Aśvins and Maruts, and wonders never seen before.",
-            "ne": "उहाँ आदित्य, वसु, रुद्र, अश्विनी, मरुत्हरू र पहिले कहिल्यै नदेखिएका आश्चर्य देखाउनुहुन्छ।",
-            "hi": "वे आदित्य, वसु, रुद्र, अश्विनी, मरुत् और पहले कभी न देखे आश्चर्य दिखाते हैं।"
+            "en": "Behold the Ādityas, Vasus, Rudras, twin Aśvins, and Maruts, and many wonders never seen before, Bhārata.",
+            "ne": "हे भारत, आदित्य, वसु, रुद्र, अश्विनीकुमार र मरुत्हरू तथा पहिले कहिल्यै नदेखिएका अनेक आश्चर्यहरू हेर।",
+            "hi": "हे भारत, आदित्य, वसु, रुद्र, अश्विनीकुमार और मरुतों तथा पहले कभी न देखे गए अनेक आश्चर्यों को देखो।"
           },
           "sutras": [
             {
@@ -1040,9 +1040,9 @@
             "hi": "मेरे शरीर में सारा जगत् देखो"
           },
           "descs": {
-            "en": "The whole universe, moving and unmoving, can be seen gathered in his one body.",
-            "ne": "चर-अचरसहित सारा जगत् उहाँको एउटै शरीरमा एकत्रित देखिन्छ।",
-            "hi": "चर-अचर सहित सारा जगत् उनके एक ही शरीर में एकत्र दिखता है।"
+            "en": "Behold today in my body the entire universe, moving and unmoving, gathered in one place, and whatever else you wish to see.",
+            "ne": "हे गुडाकेश, आज मेरो शरीरमा एकै ठाउँमा स्थित चर-अचर सारा जगत् र तिमीले देख्न चाहेको अरू सब हेर।",
+            "hi": "हे गुडाकेश, आज मेरे शरीर में एक ही स्थान पर स्थित चर-अचर सारा जगत् और जो कुछ भी तुम देखना चाहते हो, वह देखो।"
           },
           "sutras": [
             {
@@ -1211,9 +1211,9 @@
             "hi": "अपने नेत्रों से नहीं देख सकते; मैं दिव्य दृष्टि देता हूँ"
           },
           "descs": {
-            "en": "Arjuna’s own eye cannot see it, so Kṛṣṇa gives him a divine eye.",
-            "ne": "अर्जुनको आफ्नै आँखाले यो देख्न सक्दैन, त्यसैले कृष्ण दिव्य दृष्टि दिनुहुन्छ।",
-            "hi": "अर्जुन की अपनी आँख इसे नहीं देख सकती, इसलिए कृष्ण दिव्य दृष्टि देते हैं।"
+            "en": "You cannot see me with this mortal eye of yours; I give you the divine eye — behold my sovereign yoga!",
+            "ne": "तर तिमीले आफ्नै यस आँखाले मलाई देख्न सक्दैनौ; म तिमीलाई दिव्य चक्षु दिन्छु — मेरो ईश्वरीय योग हेर!",
+            "hi": "किन्तु तुम अपने इस नेत्र से मुझे नहीं देख सकते; मैं तुम्हें दिव्य चक्षु देता हूँ — मेरा ईश्वरीय योग देखो!"
           },
           "sutras": [
             {
@@ -2221,9 +2221,9 @@
             "hi": "आपके शरीर में सब प्राणी देखता हूँ"
           },
           "descs": {
-            "en": "He sees all gods, all kinds of beings, Brahmā on the lotus, sages and divine serpents within Kṛṣṇa’s body.",
-            "ne": "कृष्णको शरीरमा उनी सबै देवता, प्राणीसमूह, कमलासनस्थ ब्रह्मा, ऋषि र दिव्य सर्प देख्छन्।",
-            "hi": "कृष्ण के शरीर में वे सब देवता, प्राणिसमूह, कमलासन ब्रह्मा, ऋषि और दिव्य सर्प देखते हैं।"
+            "en": "Within your body, O God, I see all the gods, all hosts of beings, Brahmā seated on the lotus, and all sages and divine serpents.",
+            "ne": "हे देव, तपाईंको देहमा म सबै देवता, प्राणीसमूह, कमलासनमा विराजमान ब्रह्मा, सम्पूर्ण ऋषि र दिव्य सर्पहरू देख्छु।",
+            "hi": "हे देव, आपके देह में मैं सब देवताओं, प्राणि-समूहों, कमलासन पर विराजमान ब्रह्मा, सब ऋषियों और दिव्य सर्पों को देखता हूँ।"
           },
           "sutras": [
             {
@@ -2427,9 +2427,9 @@
             "hi": "अनन्त भुजाएँ, आदि-मध्य-अन्त नहीं"
           },
           "descs": {
-            "en": "He sees countless arms, bellies, mouths and eyes, a form endless on every side with no beginning, middle or end.",
-            "ne": "असङ्ख्य बाहु, पेट, मुख र आँखा, सबैतिर अनन्त, आदि-मध्य-अन्त नभएको रूप उनी देख्छन्।",
-            "hi": "असंख्य भुजा, पेट, मुख और नेत्र, सब ओर अनंत, आदि-मध्य-अंत से रहित रूप वे देखते हैं।"
+            "en": "I see you of boundless form on every side with countless arms, bellies, mouths, and eyes — I see in you no end, no middle, and no beginning.",
+            "ne": "म तपाईंलाई असङ्ख्य बाहु, उदर, मुख र नेत्रयुक्त अनन्त रूपमा देख्छु — हे विश्वेश्वर, तपाईंको न अन्त्य, न मध्य, न आदि देख्छु।",
+            "hi": "मैं आपको असंख्य भुजा, उदर, मुख और नेत्रों वाले अनंत रूप में देखता हूँ — हे विश्वेश्वर, मैं आपका न अंत, न मध्य, न आदि देखता हूँ।"
           },
           "sutras": [
             {
@@ -2605,9 +2605,9 @@
             "hi": "तेज की प्रज्वलित राशि"
           },
           "descs": {
-            "en": "Crowned, bearing mace and discus, a mass of light blazing like fire and sun, hard to look at.",
-            "ne": "मुकुट, गदा र चक्रधारी, अग्नि र सूर्यझैँ बल्ने तेजपुञ्ज, हेर्न कठिन।",
-            "hi": "मुकुट, गदा और चक्रधारी, अग्नि और सूर्य जैसा जलता तेजपुंज, देखने में कठिन।"
+            "en": "I see you crowned, bearing mace and discus, an immeasurable mass of light blazing everywhere like fire and sun, dazzling to behold.",
+            "ne": "म तपाईंलाई मुकुट, गदा र चक्रधारी, प्रदीप्त अग्नि र सूर्यझैँ चारैतिर बल्ने अप्रमेय तेजपुञ्जका रूपमा देख्छु।",
+            "hi": "मैं आपको मुकुट, गदा और चक्रधारी, प्रदीप्त अग्नि और सूर्य के समान सब ओर जलते अप्रमेय तेजपुंज के रूप में देखता हूँ।"
           },
           "sutras": [
             {
@@ -2762,9 +2762,9 @@
             "hi": "आप अक्षर, परम ज्ञातव्य हैं"
           },
           "descs": {
-            "en": "Arjuna recognises him as the Imperishable, the supreme object of knowledge and refuge of the universe, guardian of eternal dharma.",
-            "ne": "अर्जुन उहाँलाई अक्षर, परम जान्नुपर्ने, जगत्को परम आश्रय र सनातन धर्मका रक्षक चिन्छन्।",
-            "hi": "अर्जुन उन्हें अक्षर, परम ज्ञेय, जगत् के परम आश्रय और सनातन धर्म के रक्षक के रूप में पहचानते हैं।"
+            "en": "You are the Imperishable, the supreme to be known, the ultimate refuge of this universe, the guardian of eternal dharma, and the eternal Puruṣa.",
+            "ne": "तपाईं नै जान्नुपर्ने परम अक्षर, यस विश्वको परम आश्रय, शाश्वत धर्मका रक्षक र अविनाशी सनातन पुरुष हुनुहुन्छ।",
+            "hi": "आप ही जानने योग्य परम अक्षर, इस विश्व के परम आश्रय, शाश्वत धर्म के रक्षक और अविनाशी सनातन पुरुष हैं।"
           },
           "sutras": [
             {
@@ -2911,15 +2911,15 @@
                       "मतः",
                       "mataḥ",
                       "deemed",
-                      "मानिन्छ",
-                      "माना जाता है"
+                      "मानिनुहुन्छ (ठानिनुहुन्छ)",
+                      "माने जाते हैं"
                     ],
                     [
                       "मे",
                       "me",
                       "by me",
-                      "मबाट",
-                      "मुझसे"
+                      "मद्वारा (मेरो विचारमा)",
+                      "मेरे द्वारा"
                     ]
                   ]
                 }
@@ -2947,9 +2947,9 @@
             "hi": "सूर्य और चन्द्र नेत्र"
           },
           "descs": {
-            "en": "With no beginning, middle or end, infinite power, countless arms and sun and moon for eyes, he blazes, burning the universe with his radiance.",
-            "ne": "आदि-मध्य-अन्त नभएको, अनन्त शक्ति, असङ्ख्य बाहु र चन्द्र-सूर्यरूपी नेत्रले जगत् तेजले तताउँदै उहाँ चम्कनुहुन्छ।",
-            "hi": "आदि-मध्य-अंत से रहित, अनंत शक्ति, असंख्य भुजाओं और चंद्र-सूर्य रूपी नेत्रों से जगत् को तेज से तपाते हुए वे चमक रहे हैं।"
+            "en": "Without beginning, middle, or end, of infinite power, with sun and moon for eyes and blazing fire for mouths, I see you heating this universe with your radiance.",
+            "ne": "आदि-मध्य-अन्तरहित, अनन्त वीर्य र बाहु भएका, चन्द्र-सूर्यरूपी नेत्र र प्रदीप्त अग्निरूपी मुखले विश्वलाई आफ्नै तेजले तताउँदै गरेको म तपाईंलाई देख्छु।",
+            "hi": "आदि-मध्य-अंत से रहित, अनंत सामर्थ्य और भुजाओं वाले, चंद्र-सूर्य रूपी नेत्र और प्रदीप्त अग्नि रूपी मुख से विश्व को अपने तेज से तपाते हुए मैं आपको देखता हूँ।"
           },
           "sutras": [
             {
@@ -3074,7 +3074,7 @@
               },
               "paras": {
                 "en": "“Without beginning, middle, or end, infinite in might, countless-armed, sun-and-moon-eyed — I see you, fire-mouthed, burning up the world with your brilliance.”",
-                "ne": "न सुरु देखिन्छ, न बीच, न अन्त्य। शक्ति असीम छ, पाखुरा गन्नै सकिन्न, आँखा त सूर्य र चन्द्रमा। मुख बलेको आगोजस्तै छ, र तपाईंको तेजले सारा जगत् तातिरहेछ।",
+                "ne": "“न सुरु देखिन्छ, न बीच, न अन्त्य। शक्ति असीम छ, पाखुरा गन्नै सकिन्न, आँखा सूर्य र चन्द्रमा छन्। मुख बलेको आगोजस्तै छ, र तपाईंको तेजले सारा जगत् तातिरहेछ।”",
                 "hi": "“न आदि दिखता है, न मध्य, न अन्त। आपकी शक्ति असीम है, बाहुएँ अनगिनत और आँखें सूर्य-चन्द्र हैं। आपके मुख जलती आग जैसे हैं; आपके तेज से जगत् तप रहा है।”"
               },
               "anvaya": "अनादिमध्यान्तम्, अनन्तवीर्यम्, अनन्तबाहुं, शशिसूर्यनेत्रं, दीप्तहुताशवक्त्रं, स्वतेजसा इदं विश्वं तपन्तं त्वां पश्यामि।",
@@ -3090,9 +3090,9 @@
             "hi": "तीनों लोक काँपते हैं"
           },
           "descs": {
-            "en": "The space between heaven and earth and all directions are filled by him alone; seeing this terrible form, the three worlds tremble.",
-            "ne": "स्वर्ग र पृथ्वीबीचको आकाश र सबै दिशा उहाँले मात्र भर्नुभएको छ; यो उग्र रूप देखेर तीन लोक काँप्छन्।",
-            "hi": "स्वर्ग और पृथ्वी के बीच का आकाश और सब दिशाएँ उन्हीं से भरी हैं; यह उग्र रूप देखकर तीनों लोक काँपते हैं।"
+            "en": "The space between heaven and earth and all directions are pervaded by you alone; seeing this wondrous and terrible form of yours, the three worlds tremble.",
+            "ne": "स्वर्ग र पृथ्वीबीचको आकाश तथा सबै दिशा तपाईं एक्लैले व्याप्त छन्; तपाईंको यो अद्भुत र उग्र रूप देखेर तीनै लोक काँप्छन्।",
+            "hi": "स्वर्ग और पृथ्वी के बीच का आकाश तथा सब दिशाएँ आप अकेले से ही व्याप्त हैं; आपका यह अद्भुत और उग्र रूप देखकर तीनों लोक काँप रहे हैं।"
           },
           "sutras": [
             {
@@ -3291,9 +3291,9 @@
         "hi": "विस्मय भय बनता है: न दिशा, न शांति"
       },
       "descs": {
-        "en": "Hosts of gods enter the form, gazing and praising in awe, while the worlds and Arjuna shake. Faced with sky-touching, blazing mouths like the fire at time’s end, he loses direction and pleads for grace.",
-        "ne": "देवगण विस्मयले स्तुति गर्दै त्यस रूपमा पस्छन्, तर लोकहरू र अर्जुन काँप्छन्। प्रलयाग्निझैँ दन्केका मुख देखेर दिशा र शान्ति हराउँदा अर्जुन कृपा माग्छन्।",
-        "hi": "देवगण विस्मय से स्तुति करते हुए उस रूप में प्रवेश करते हैं, पर लोक और अर्जुन काँपते हैं। प्रलयाग्नि जैसे दहकते मुख देखकर दिशा और शांति खो बैठने पर अर्जुन कृपा माँगते हैं।"
+        "en": "Hosts of gods enter you, gazing and praising in awe, while the worlds and I tremble. Seeing your sky-touching form and fanged mouths blazing like the fire at time’s end, I lose all bearings and peace and plead for your grace.",
+        "ne": "देवगण विस्मयले स्तुति गर्दै तपाईंमा पस्छन्, तर लोकहरू र म काँप्छौँ। आकाश छुने रूप र प्रलयाग्निझैँ दन्केका मुख देखेर दिशा र शान्ति हराउँदा म तपाईंको कृपा माग्छु।",
+        "hi": "देवगण विस्मय से स्तुति करते हुए आपमें प्रवेश करते हैं, पर लोक और मैं काँपते हैं। आकाश छूता रूप और प्रलयाग्नि जैसे दहकते मुख देखकर दिशा और शांति खो बैठने पर मैं आपकी कृपा माँगता हूँ।"
       },
       "parts": [
         {
@@ -3304,9 +3304,9 @@
             "hi": "देवसमूह आपमें प्रवेश करते हैं"
           },
           "descs": {
-            "en": "Hosts of gods enter him; some, afraid, praise him with folded hands, while seers and siddhas sing his glory.",
-            "ne": "देवगण उहाँमा प्रवेश गर्छन्; कतिपय डराई हात जोडेर स्तुति गर्छन्, ऋषि र सिद्धहरू महिमा गाउँछन्।",
-            "hi": "देवगण उनमें प्रवेश करते हैं; कुछ डरकर हाथ जोड़कर स्तुति करते हैं, ऋषि और सिद्ध महिमा गाते हैं।"
+            "en": "Hosts of gods enter you; some, afraid, praise you with folded hands, while great seers and siddhas extol you with abundant hymns.",
+            "ne": "देवसमूहहरू तपाईंमा पस्छन्; कोही डराएर हात जोडी प्रार्थना गर्छन् भने महर्षि र सिद्धहरू स्वस्ति भनी स्तुति गर्छन्।",
+            "hi": "देवसमूह आपमें प्रवेश करते हैं; कुछ डरकर हाथ जोड़ प्रार्थना करते हैं और महर्षि व सिद्धगण स्वस्ति कहकर स्तुति करते हैं।"
           },
           "sutras": [
             {
@@ -3489,9 +3489,9 @@
             "hi": "रुद्र, आदित्य, वसु विस्मित"
           },
           "descs": {
-            "en": "The Rudras, Ādityas, Vasus, Sādhyas and others gaze at him in wonder.",
-            "ne": "रुद्र, आदित्य, वसु, साध्य आदि आश्चर्यले उहाँलाई हेर्छन्।",
-            "hi": "रुद्र, आदित्य, वसु, साध्य आदि आश्चर्य से उन्हें देखते हैं।"
+            "en": "The Rudras, Ādityas, Vasus, Sādhyas, Viśve-devas, Aśvins, Maruts, ancestors, and hosts of gandharvas, yakṣas, asuras, and siddhas all gaze upon you in amazement.",
+            "ne": "रुद्र, आदित्य, वसु, साध्य, विश्वेदेव, अश्विनीकुमार, मरुत्, पितृ तथा गन्धर्व, यक्ष, असुर र सिद्धहरू सबै विस्मित भई तपाईंलाई हेर्छन्।",
+            "hi": "रुद्र, आदित्य, वसु, साध्य, विश्वेदेव, अश्विनीकुमार, मरुत, पितर तथा गंधर्व, यक्ष, असुर और सिद्धगण सब विस्मित होकर आपको देखते हैं।"
           },
           "sutras": [
             {
@@ -3681,9 +3681,9 @@
             "hi": "आपका उग्र रूप देखकर लोक और मैं काँपते हैं"
           },
           "descs": {
-            "en": "Seeing his immense form with many mouths, eyes and fearsome fangs, the worlds tremble — and so does Arjuna.",
-            "ne": "धेरै मुख, आँखा र डरलाग्दा दाह्रा भएको विशाल रूप देखेर लोक र अर्जुन पनि काँप्छन्।",
-            "hi": "अनेक मुख, नेत्र और भयानक दाढ़ों वाला विशाल रूप देखकर लोक काँपते हैं — और अर्जुन भी।"
+            "en": "Seeing your immense form with many mouths, eyes, arms, thighs, feet, bellies, and fearsome fangs, the worlds tremble — and so do I.",
+            "ne": "अनेक मुख, नेत्र, बाहु, जाँघ, पाद, उदर र भयानक दाह्रा भएको तपाईंको महान् रूप देखेर लोकहरू काँप्छन् — र म पनि।",
+            "hi": "अनेक मुख, नेत्र, बाहु, जाँघ, चरण, उदर और भयानक दाढ़ों वाला आपका महान् रूप देखकर सब लोक काँप रहे हैं — और मैं भी।"
           },
           "sutras": [
             {
@@ -3838,9 +3838,9 @@
             "hi": "आकाश छूते, नाना वर्णों से जलते"
           },
           "descs": {
-            "en": "Touching the sky, blazing in many colours, with gaping mouths and fiery eyes, his sight shakes Arjuna’s very core.",
-            "ne": "आकाश छुने, अनेक रङमा चम्कने, खुला मुख र ज्वालामय आँखा भएको रूप देखेर अर्जुनको अन्तरात्मा हल्लिन्छ।",
-            "hi": "आकाश को छूता, अनेक रंगों में दमकता, खुले मुख और ज्वलंत नेत्रों वाला रूप देखकर अर्जुन का अंतर हिल जाता है।"
+            "en": "Seeing you touching the sky, blazing in many colours with gaping mouths and fiery eyes, my inmost heart trembles and I find neither steadiness nor peace, O Viṣṇu.",
+            "ne": "आकाश छुने, अनेक रङमा प्रदीप्त, खुला मुख र विशाल प्रज्वलित नेत्रयुक्त तपाईंलाई देखेर मेरो अन्तरात्मा काँप्छ र म धैर्य वा शान्ति पाउँदिनँ, हे विष्णो।",
+            "hi": "आकाश को छूते, अनेक रंगों में प्रदीप्त, खुले मुख और विशाल ज्वलंत नेत्रों वाले आपको देखकर मेरी अंतरात्मा काँप उठती है और मैं धैर्य या शांति नहीं पाता, हे विष्णो।"
           },
           "sutras": [
             {
@@ -3992,9 +3992,9 @@
                 "hi": "आकाश को छूने वाला, देदीप्यमान, अनेक रंगों वाला, खुले मुखों और देदीप्यमान विशाल नेत्रों वाला — आपको देखकर मेरा अन्तर हृदय काँपता है; मुझे न स्थिरता मिलती है न शान्ति, हे विष्णु।"
               },
               "paras": {
-                "en": "Beholding your sky-touching, blazing, many-coloured form — gaping mouths, wide flaming eyes — my heart is shaken; I find no steadiness or calm, O Viṣṇu.",
-                "ne": "आकाश छुने, दनदनी बलेको, अनेक रङ्गको रूप — खुला मुख, फराकिला बलेका आँखा — देखेर मेरो हृदय काँप्छ; मलाई न स्थिरता भेटिन्छ न शान्ति, हे विष्णु।",
-                "hi": "आकाश को छूते, देदीप्यमान, अनेक रंगों वाले रूप को — खुले मुख, चौड़ी जलती आँखें — देखकर मेरा हृदय काँप उठता है; मुझे न स्थिरता मिलती है न शान्ति, हे विष्णु।"
+                "en": "“Beholding your sky-touching, blazing, many-coloured form — gaping mouths, wide flaming eyes — my heart is shaken; I find no steadiness or calm, O Viṣṇu.”",
+                "ne": "“आकाश छुने, दनदनी बलेको, अनेक रङ्गको रूप — खुला मुख, फराकिला बलेका आँखा — देखेर मेरो हृदय काँप्छ; मलाई न स्थिरता भेटिन्छ न शान्ति, हे विष्णु।”",
+                "hi": "“आकाश को छूते, देदीप्यमान, अनेक रंगों वाले रूप को — खुले मुख, चौड़ी जलती आँखें — देखकर मेरा हृदय काँप उठता है; मुझे न स्थिरता मिलती है न शान्ति, हे विष्णु।”"
               },
               "anvaya": "विष्णो! नभःस्पृशं दीप्तम् अनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रं त्वां हि दृष्ट्वा प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च।",
               "anvaya_iast": "viṣṇo! nabhaḥspṛśaṃ dīptam anekavarṇaṃ vyāttānanaṃ dīptaviśālanetraṃ tvāṃ hi dṛṣṭvā pravyathitāntarātmā dhṛtiṃ na vindāmi śamaṃ ca."
@@ -4009,9 +4009,9 @@
             "hi": "प्रलयकाल की अग्नि जैसे"
           },
           "descs": {
-            "en": "Seeing the fearful mouths, like the fire at the end of time, Arjuna loses his sense of direction and peace.",
-            "ne": "कालाग्निजस्ता भयानक दाह्रा भएका मुख देखेर अर्जुन दिशा र शान्ति गुमाउँछन्।",
-            "hi": "कालाग्नि जैसी भयानक दाढ़ों वाले मुख देखकर अर्जुन दिशा और शांति खो बैठते हैं।"
+            "en": "Seeing your mouths terrible with fangs and blazing like the fire at time’s end, I lose my bearings and find no peace; be gracious, O Lord of gods!",
+            "ne": "प्रलयाग्निजस्ता भयानक दाह्रा भएका तपाईंका मुख देखेर म दिशा चिन्दिनँ र शान्ति पाउँदिनँ; हे देवेश, जगन्निवास, कृपा गर्नुहोस्!",
+            "hi": "प्रलयाग्नि के समान भयानक दाढ़ों वाले आपके मुखों को देखकर मैं दिशाएँ नहीं जान पाता और शांति नहीं पाता; हे देवेश, जगन्निवास, प्रसन्न होइए!"
           },
           "sutras": [
             {
@@ -4043,8 +4043,8 @@
                       "ते",
                       "te",
                       "your",
-                      "तपाईंको",
-                      "आपका"
+                      "तपाईंका",
+                      "आपके"
                     ],
                     [
                       "मुखानि",
@@ -4177,9 +4177,9 @@
                 "hi": "प्रलयकाल की अग्नि के समान जलते, भयानक दाढ़ों वाले आपके भयंकर मुख देखकर, मैं दिशाएँ नहीं पहचानता, और न मुझे शान्ति मिलती है; हे देवों के स्वामी, जगत् के आश्रय, कृपा कीजिए।"
               },
               "paras": {
-                "en": "Beholding your dreadful fanged mouths, blazing like the fire of destruction, I lose all bearings and find no comfort; have mercy, Lord of gods.",
-                "ne": "विनाशकालको आगोजस्तै दनदनी बलेका, भयानक दाँत भएका मुखहरू देखेर, म दिशा नै चिन्दिनँ र मनमा चैन पाउँदिनँ; कृपा गर्नुहोस्, हे देवताका स्वामी।",
-                "hi": "विनाश-काल की अग्नि की तरह दहकते, भयानक दाढ़ों वाले मुख देखकर, मैं दिशा ही नहीं पहचानता और न मुझे चैन मिलता है; कृपा कीजिए, हे देवों के स्वामी।"
+                "en": "“Beholding your dreadful fanged mouths, blazing like the fire of destruction, I lose all bearings and find no comfort; have mercy, Lord of gods.”",
+                "ne": "“विनाशकालको आगोजस्तै दनदनी बलेका, भयानक दाँत भएका मुखहरू देखेर, म दिशा नै चिन्दिनँ र मनमा चैन पाउँदिनँ; कृपा गर्नुहोस्, हे देवताका स्वामी।”",
+                "hi": "“विनाश-काल की अग्नि की तरह दहकते, भयानक दाढ़ों वाले मुख देखकर, मैं दिशा ही नहीं पहचानता और न मुझे चैन मिलता है; कृपा कीजिए, हे देवों के स्वामी।”"
               },
               "anvaya": "देवेश! जगन्निवास! कालानलसन्निभानि दंष्ट्राकरालानि च ते मुखानि दृष्ट्वा एव दिशः न जाने, शर्म च न लभे; प्रसीद।",
               "anvaya_iast": "deveśa! jagannivāsa! kālānalasannibhāni daṃṣṭrākarālāni ca te mukhāni dṛṣṭvā eva diśaḥ na jāne, śarma ca na labhe; prasīda."
@@ -4196,9 +4196,9 @@
         "hi": "योद्धा विनाशकारी मुखों की ओर दौड़ते हैं"
       },
       "descs": {
-        "en": "Warriors from both sides surge into the fearsome mouths; some are crushed between the teeth. Like rivers racing to the sea and moths plunging into flame, the form devours all worlds.",
-        "ne": "दुवै पक्षका योद्धा भयानक मुखभित्र पस्छन्; कोही दाँतबीच पिसिन्छन्। समुद्रतिर बग्ने नदी र आगोमा हाम फाल्ने पुतलीझैँ त्यो रूपले सबै लोक निल्छ।",
-        "hi": "दोनों पक्षों के योद्धा भयानक मुखों में समाते हैं; कुछ दाँतों के बीच पिसते हैं। समुद्र की ओर दौड़ती नदियों और अग्नि में गिरते पतंगों की तरह वह रूप सब लोकों को निगलता है।"
+        "en": "Warriors from both sides surge into your fearsome mouths; some are caught crushed between your teeth. Like rivers racing to the sea and moths plunging into flame, you devour all worlds with blazing jaws.",
+        "ne": "दुवै पक्षका योद्धा तपाईंका भयानक मुखभित्र पस्छन्; कोही दाँतबीच पिसिन्छन्। समुद्रतिर बग्ने नदी र आगोमा हाम फाल्ने पुतलीझैँ तपाईं ज्वालामय मुखले सबै लोक निल्नुहुन्छ।",
+        "hi": "दोनों पक्षों के योद्धा आपके भयानक मुखों में समाते हैं; कुछ दाँतों के बीच पिसते हैं। समुद्र की ओर दौड़ती नदियों और अग्नि में गिरते पतंगों की तरह आप ज्वलंत मुखों से सब लोकों को निगलते हैं।"
       },
       "parts": [
         {
@@ -4209,9 +4209,9 @@
             "hi": "धृतराष्ट्र के पुत्र और प्रमुख योद्धा"
           },
           "descs": {
-            "en": "Arjuna names Dhṛtarāṣṭra’s sons, the kings, Bhīṣma, Droṇa, Karṇa and leading warriors from his own side; the sentence continues in the next verse.",
-            "ne": "अर्जुन धृतराष्ट्रका छोरा, राजाहरू, भीष्म, द्रोण, कर्ण र आफ्ना पक्षका प्रमुख योद्धाहरूको उल्लेख गर्छन्; वाक्य अर्को श्लोकमा अघि बढ्छ।",
-            "hi": "अर्जुन धृतराष्ट्र के पुत्रों, राजाओं, भीष्म, द्रोण, कर्ण और अपने पक्ष के प्रमुख योद्धाओं का उल्लेख करते हैं; वाक्य अगले श्लोक में आगे बढ़ता है।"
+            "en": "All these sons of Dhṛtarāṣṭra with hosts of kings, Bhīṣma, Droṇa, Karṇa, and our own chief warriors too… (the sentence continues in the next verse).",
+            "ne": "राजाहरूका समूहसहित धृतराष्ट्रका यी सबै छोरा, भीष्म, द्रोण, सूतपुत्र कर्ण र हाम्रा प्रमुख योद्धाहरू पनि… (वाक्य अर्को श्लोकमा पूरा हुन्छ)।",
+            "hi": "राजाओं के समूहों सहित धृतराष्ट्र के ये सब पुत्र, भीष्म, द्रोण, सूतपुत्र कर्ण और हमारे प्रमुख योद्धा भी… (वाक्य अगले श्लोक में पूर्ण होता है)।"
           },
           "sutras": [
             {
@@ -4401,9 +4401,9 @@
             "hi": "मुखों में प्रवेश; कुछ के सिर दाँतों में पिसते हैं"
           },
           "descs": {
-            "en": "They rush into his fearful fanged mouths; some are seen caught between the teeth, their heads crushed.",
-            "ne": "तिनी भयानक दाह्रायुक्त मुखमा हतारिन्छन्; कतिपय दाँतबीच टाउको च्यापिएर झुण्डिएका देखिन्छन्।",
-            "hi": "वे भयानक दाढ़ों वाले मुखों में दौड़ते हैं; कुछ दाँतों के बीच सिर चूर्ण होकर लटके दिखते हैं।"
+            "en": "…rush into your fearful fanged mouths; some are seen caught between your teeth with their heads crushed.",
+            "ne": "…वेगपूर्वक तपाईंका भयानक दाह्रायुक्त मुखमा पस्छन्; कोही टाउको पिसिएर दाँतबीच अड्किएका देखिन्छन्।",
+            "hi": "…वेगपूर्वक आपके भयानक दाढ़ों वाले मुखों में प्रवेश कर रहे हैं; कुछ के सिर चूर्ण होकर दाँतों के बीच फँसे दिखते हैं।"
           },
           "sutras": [
             {
@@ -4428,8 +4428,8 @@
                       "ते",
                       "te",
                       "your",
-                      "तपाईंको",
-                      "आपका"
+                      "तपाईंका",
+                      "आपके"
                     ],
                     [
                       "त्वरमाणाः",
@@ -4536,7 +4536,7 @@
               "paras": {
                 "en": "“— hurrying, they plunge into your frightful, fanged mouths; some are seen wedged between your teeth, their heads ground to powder.”",
                 "ne": "“— हतारिँदै तिनीहरू तपाईंका भयानक मुखभित्र पस्छन्; कोही दाँतहरूका बीचमा अड्किएर, टाउका पिसिएका अवस्थामा देखिन्छन्।”",
-                "hi": "वे वेग से आपके डरावने मुखों में घुस रहे हैं; कुछ सिर चूर हुए, दाँतों की दरारों में फँसे दिखते हैं।"
+                "hi": "“— वे वेग से आपके डरावने मुखों में घुस रहे हैं; कुछ के सिर चूर होकर दाँतों के बीच फँसे दिखते हैं।”"
               },
               "anvaya": "दंष्ट्राकरालानि भयानकानि ते वक्त्राणि त्वरमाणाः विशन्ति; केचित् दशनान्तरेषु विलग्नाः चूर्णितैः उत्तमाङ्गैः सन्दृश्यन्ते।",
               "anvaya_iast": "daṃṣṭrākarālāni bhayānakāni te vaktrāṇi tvaramāṇāḥ viśanti; kecit daśanāntareṣu vilagnāḥ cūrṇitaiḥ uttamāṅgaiḥ sandṛśyante."
@@ -4551,9 +4551,9 @@
             "hi": "नदियाँ सागर में बहें जैसे वीर आपके मुखों में जाते हैं"
           },
           "descs": {
-            "en": "As many river currents rush toward the ocean, so these mortal heroes pour into his blazing mouths.",
-            "ne": "नदीका अनेक धारा समुद्रतिर दौडेझैँ यी मर्त्यलोकका वीरहरू उहाँका ज्वालामुखमा पस्छन्।",
-            "hi": "जैसे नदियों की अनेक धाराएँ समुद्र की ओर दौड़ती हैं, वैसे ये मर्त्यलोक के वीर उनके ज्वलंत मुखों में प्रवेश करते हैं।"
+            "en": "As many river currents rush headlong into the ocean, so these heroes of the mortal world pour into your blazing mouths.",
+            "ne": "नदीका अनेक जलप्रवाह समुद्रतिर दौडेझैँ मर्त्यलोकका यी वीरहरू तपाईंका प्रज्वलित मुखमा पस्छन्।",
+            "hi": "जैसे नदियों के अनेक जलप्रवाह समुद्र की ओर दौड़ते हैं, वैसे ही मर्त्यलोक के ये वीर आपके ज्वलंत मुखों में प्रवेश कर रहे हैं।"
           },
           "sutras": [
             {
@@ -4650,8 +4650,8 @@
                       "तव",
                       "tava",
                       "your",
-                      "तपाईंको",
-                      "आपका"
+                      "तपाईंका",
+                      "आपके"
                     ],
                     [
                       "अमी",
@@ -4722,9 +4722,9 @@
             "hi": "पतंगे अग्नि में जैसे लोक विनाश हेतु मुखों में जाते हैं"
           },
           "descs": {
-            "en": "As moths fly at full speed into a blazing fire to perish, so these people rush into his mouths to perish.",
-            "ne": "पतङ्गहरू नाशका लागि दन्किरहेको आगोमा द्रुत गतिले पसेझैँ यी मानिस नाशका लागि उहाँका मुखमा पस्छन्।",
-            "hi": "जैसे पतंगे नाश के लिए जलती आग में तेज़ी से गिरते हैं, वैसे ये लोग नाश के लिए उनके मुखों में प्रवेश करते हैं।"
+            "en": "As moths rush at full speed into a blazing fire to perish, so all these peoples rush at full speed into your mouths to perish.",
+            "ne": "पतङ्गहरू नाशका लागि पूर्ण वेगले दन्किरहेको आगोमा पसेझैँ यी लोकहरू नाशका लागि पूर्ण वेगले तपाईंका मुखमा पस्छन्।",
+            "hi": "जैसे पतंगे नाश के लिए पूरे वेग से जलती आग में गिरते हैं, वैसे ही ये सब लोक नाश के लिए पूरे वेग से आपके मुखों में प्रवेश करते हैं।"
           },
           "sutras": [
             {
@@ -4850,8 +4850,8 @@
                       "तव",
                       "tava",
                       "your",
-                      "तपाईंको",
-                      "आपका"
+                      "तपाईंका",
+                      "आपके"
                     ],
                     [
                       "अपि",
@@ -4900,9 +4900,9 @@
             "hi": "आप सब लोकों को चाटते हैं"
           },
           "descs": {
-            "en": "He licks up all the worlds with his flaming mouths, devouring them, and his fierce rays scorch the universe.",
-            "ne": "उहाँ ज्वालामय मुखले सबै लोक चाट्दै निल्नुहुन्छ, र उग्र किरणले सारा जगत् पोल्नुहुन्छ।",
-            "hi": "वे ज्वलंत मुखों से सब लोकों को चाटकर निगल रहे हैं, और उनकी उग्र किरणें सारे जगत् को तपा रही हैं।"
+            "en": "Devouring on every side, you lick up all the worlds with flaming mouths, and your fierce rays fill and scorch the entire universe, O Viṣṇu.",
+            "ne": "हे विष्णो, प्रज्वलित मुखहरूले सबै लोकलाई चारैतिरबाट निल्दै तपाईं बारम्बार चाट्नुहुन्छ, र तपाईंका उग्र किरणले सारा जगत् तताउँछन्।",
+            "hi": "हे विष्णो, प्रज्वलित मुखों से सब लोकों को चारों ओर से निगलते हुए आप बार-बार चाट रहे हैं, और आपकी उग्र किरणें सारे जगत् को तपा रही हैं।"
           },
           "sutras": [
             {
@@ -4921,7 +4921,7 @@
                       "lelihyase",
                       "you lick",
                       "चाट्नुहुन्छ",
-                      "चाटते हो"
+                      "चाटते हैं"
                     ],
                     [
                       "ग्रसमानः",
@@ -5028,8 +5028,8 @@
                       "तव",
                       "tava",
                       "your",
-                      "तपाईंको",
-                      "आपका"
+                      "तपाईंका",
+                      "आपकी"
                     ],
                     [
                       "उग्राः",
@@ -5042,8 +5042,8 @@
                       "प्रतपन्ति",
                       "pratapanti",
                       "blaze",
-                      "बल्छन्",
-                      "जलते हैं"
+                      "तताउँछन् (बल्छन्)",
+                      "तपाती हैं (जलती हैं)"
                     ],
                     [
                       "विष्णो",
@@ -5062,8 +5062,8 @@
               },
               "paras": {
                 "en": "“You lap up the worlds with your burning jaws, swallowing them wholly; your fierce rays fill the universe and scorch it, O Viṣṇu.”",
-                "ne": "बलिरहेका मुखले तपाईं लोकहरूलाई जिब्रोले सोहोर्दै चारैतिरबाट निल्दै हुनुहुन्छ; तपाईंको उग्र तापले सारा ब्रह्माण्ड पोलिरहेको छ, हे विष्णु।",
-                "hi": "जलते हुए मुँह से आप लोकों को जीभ से समेटते हुए चारों ओर से निगल रहे हैं; आपकी उग्र आँच से सारा ब्रह्माण्ड तप रहा है, हे विष्णु।"
+                "ne": "“बलिरहेका मुखले तपाईं लोकहरूलाई जिब्रोले सोहोर्दै चारैतिरबाट निल्दै हुनुहुन्छ; तपाईंको उग्र तापले सारा ब्रह्माण्ड पोलिरहेको छ, हे विष्णु।”",
+                "hi": "“जलते हुए मुखों से आप लोकों को जीभ से समेटते हुए चारों ओर से निगल रहे हैं; आपकी उग्र आँच से सारा ब्रह्माण्ड तप रहा है, हे विष्णु।”"
               },
               "anvaya": "विष्णो! ज्वलद्भिः वदनैः समन्तात् समग्रान् लोकान् ग्रसमानः लेलिह्यसे; तव उग्राः भासः समग्रं जगत् तेजोभिः आपूर्य प्रतपन्ति।",
               "anvaya_iast": "viṣṇo! jvaladbhiḥ vadanaiḥ samantāt samagrān lokān grasamānaḥ lelihyase; tava ugrāḥ bhāsaḥ samagraṃ jagat tejobhiḥ āpūrya pratapanti."
@@ -5093,9 +5093,9 @@
             "hi": "आप कौन हैं, कहिए"
           },
           "descs": {
-            "en": "Arjuna bows and asks him to say who this terrible form is, wanting to know the primal Being.",
-            "ne": "अर्जुन नमस्कार गरी यो उग्र रूप को हो भनी सोध्छन्, आदिपुरुषलाई जान्न चाहन्छन्।",
-            "hi": "अर्जुन नमस्कार करके पूछते हैं कि यह उग्र रूप कौन है; वे आदिपुरुष को जानना चाहते हैं।"
+            "en": "I bow to you, O supreme God; tell me who you are in this fierce form, for I wish to know you, the primal Being, and do not understand your workings.",
+            "ne": "हे देववर, म तपाईंलाई प्रणाम गर्छु; उग्र रूप भएका तपाईं को हुनुहुन्छ मलाई भन्नुहोस्, किनकि म तपाईं आदिपुरुषको प्रवृत्ति बुझ्दिनँ।",
+            "hi": "हे देववर, मैं आपको प्रणाम करता हूँ; उग्र रूप वाले आप कौन हैं यह मुझे बताइए, क्योंकि मैं आप आदिपुरुष की प्रवृत्ति को नहीं समझ पा रहा हूँ।"
           },
           "sutras": [
             {
@@ -5292,9 +5292,9 @@
             "hi": "मैं काल हूँ, लोकनाशक"
           },
           "descs": {
-            "en": "The answer: he is Time, the world-destroyer, grown mature; even without Arjuna, none of the warriors will survive.",
-            "ne": "उत्तर: उहाँ लोकनाशक काल हुनुहुन्छ, प्रवृद्ध हुनुभएका; अर्जुनविना पनि कुनै योद्धा बाँच्ने छैन।",
-            "hi": "उत्तर: वे लोकों का नाश करने वाले प्रवृद्ध काल हैं; अर्जुन के बिना भी कोई योद्धा नहीं बचेगा।"
+            "en": "I am world-destroying Time, grown mighty and engaged here in annihilating the worlds; even without you, none of the warriors arrayed in the opposing ranks shall survive.",
+            "ne": "म लोकक्षयकारी प्रवृद्ध काल हुँ र यहाँ लोकहरूको संहार गर्न प्रवृत्त छु; तिमीविना पनि प्रतिपक्षका यी कुनै योद्धा बाँच्ने छैनन्।",
+            "hi": "मैं लोकों का क्षय करने वाला प्रवृद्ध काल हूँ और यहाँ लोकों का संहार करने में प्रवृत्त हूँ; तुम्हारे बिना भी प्रतिपक्ष में खड़े ये सब योद्धा नहीं रहेंगे।"
           },
           "sutras": [
             {
@@ -5505,9 +5505,9 @@
             "hi": "उठो, ये पहले ही मारे गए हैं; निमित्तमात्र बनो"
           },
           "descs": {
-            "en": "So Arjuna should rise, win glory, conquer his enemies — they are already slain, and he need only be the instrument.",
-            "ne": "त्यसैले अर्जुनले उठेर यश पाउनू, शत्रु जित्नू — तिनीहरू पहिल्यै मारिइसकेका छन्; उनी निमित्त मात्र बनून्।",
-            "hi": "इसलिए अर्जुन उठें, यश पाएँ, शत्रु जीतें — वे पहले ही मारे जा चुके हैं; अर्जुन केवल निमित्त बनें।"
+            "en": "Therefore rise, win glory, conquer your foes, and enjoy a thriving kingdom; they have already been slain by me — be merely the instrument, O Savyasācin.",
+            "ne": "त्यसैले उठ र यश पाऊ, शत्रु जितेर समृद्ध राज्य भोग गर; यी सबै मैले पहिल्यै मारिसकेको छु — हे सव्यसाची, तिमी निमित्त मात्र बन।",
+            "hi": "इसलिए उठो और यश पाओ, शत्रुओं को जीतकर समृद्ध राज्य भोगो; ये सब मेरे द्वारा पहले ही मारे जा चुके हैं — हे सव्यसाची, तुम केवल निमित्त बनो।"
           },
           "sutras": [
             {
@@ -5553,8 +5553,8 @@
                       "लभस्व",
                       "labhasva",
                       "win",
-                      "जित",
-                      "जीत"
+                      "प्राप्त गर",
+                      "प्राप्त कर"
                     ]
                   ]
                 },
@@ -5668,8 +5668,8 @@
                       "भव",
                       "bhava",
                       "be",
-                      "होऊ",
-                      "बनो"
+                      "बन",
+                      "बन"
                     ],
                     [
                       "सव्यसाचिन्",
@@ -5704,9 +5704,9 @@
             "hi": "वे मेरे द्वारा पहले ही मारे जा चुके"
           },
           "descs": {
-            "en": "Droṇa, Bhīṣma, Jayadratha, Karṇa and the other heroes are already killed by Kṛṣṇa; Arjuna should strike without fear.",
-            "ne": "द्रोण, भीष्म, जयद्रथ, कर्ण र अरू वीरहरू कृष्णले पहिल्यै मारिसक्नुभएको छ; अर्जुनले निर्भय भई प्रहार गर्नू।",
-            "hi": "द्रोण, भीष्म, जयद्रथ, कर्ण और अन्य वीर कृष्ण द्वारा पहले ही मारे जा चुके हैं; अर्जुन निर्भय होकर प्रहार करें।"
+            "en": "Slay Droṇa, Bhīṣma, Jayadratha, Karṇa, and the other warrior-heroes already killed by me; do not be distressed — fight, and you shall conquer your rivals in battle.",
+            "ne": "मैले पहिल्यै मारिसकेका द्रोण, भीष्म, जयद्रथ, कर्ण र अरू वीर योद्धाहरूलाई तिमीले मार; व्यथित नहोऊ, युद्ध गर — रणमा शत्रुहरूलाई जित्नेछौ।",
+            "hi": "मेरे द्वारा पहले ही मारे जा चुके द्रोण, भीष्म, जयद्रथ, कर्ण तथा अन्य वीर योद्धाओं को तुम मारो; व्यथित मत होओ, युद्ध करो — रण में शत्रुओं को जीतोगे।"
           },
           "sutras": [
             {
@@ -5852,7 +5852,7 @@
                       "व्यथिष्ठाः",
                       "vyathiṣṭhāḥ",
                       "be distressed",
-                      "व्यथित हुनु",
+                      "व्यथित होऊ",
                       "व्यथित हो"
                     ]
                   ]
@@ -5875,7 +5875,7 @@
                       "jetāsi",
                       "you will conquer",
                       "जित्नेछौ",
-                      "जीतोगे"
+                      "जीतेगा"
                     ],
                     [
                       "रणे",
@@ -6124,9 +6124,9 @@
             "hi": "आपकी कीर्ति में जगत् हर्षित होता है"
           },
           "descs": {
-            "en": "It is right that the world rejoices in Kṛṣṇa’s glory, rākṣasas flee in fear and the perfected bow to him.",
-            "ne": "जगत्ले कृष्णको महिमामा हर्षित हुनु, राक्षस भयले भाग्नु र सिद्धहरू नमस्कार गर्नु उचित हो।",
-            "hi": "जगत् का कृष्ण की महिमा से हर्षित होना, राक्षसों का भय से भागना और सिद्धों का नमस्कार करना उचित है।"
+            "en": "Rightly, Hṛṣīkeśa, the world rejoices and delights in your glory; terrified rākṣasas flee in all directions, and all hosts of siddhas bow to you.",
+            "ne": "हे हृषीकेश, तपाईंको कीर्तिले जगत् हर्षित र अनुरागयुक्त हुनु उचितै हो; भयभीत राक्षसहरू दसों दिशामा भाग्छन् र सिद्धसमूहले तपाईंलाई नमस्कार गर्छन्।",
+            "hi": "हे हृषीकेश, आपकी कीर्ति से जगत् का हर्षित और अनुरक्त होना उचित ही है; भयभीत राक्षस दिशाओं में भाग रहे हैं और सब सिद्धगण आपको नमस्कार करते हैं।"
           },
           "sutras": [
             {
@@ -6323,9 +6323,9 @@
             "hi": "वे आपको नमन क्यों न करें?"
           },
           "descs": {
-            "en": "Why should they not bow to him, greater than Brahmā, the infinite Lord, the imperishable beyond being and non-being?",
-            "ne": "ब्रह्माभन्दा श्रेष्ठ, अनन्त, सत्-असत्भन्दा पर, अक्षर उहाँलाई किन नमस्कार नगर्ने?",
-            "hi": "ब्रह्मा से भी श्रेष्ठ, अनंत, सत्-असत् से परे अक्षर उन्हें वे क्यों नमस्कार न करें?"
+            "en": "And why should they not bow to you, O great soul, greater even than Brahmā the primal creator? You are the Imperishable — being, non-being, and what lies beyond both.",
+            "ne": "आदि सृष्टिकर्ता ब्रह्माभन्दा पनि महान् तपाईंसामु तिनीहरू किन नझुकून्? हे अनन्त देवेश, तपाईं नै सत्, असत् र ती दुवैभन्दा परको अक्षर हुनुहुन्छ।",
+            "hi": "आदि सृष्टिकर्ता ब्रह्मा से भी महान् आपके आगे वे क्यों न झुकें? हे अनंत देवेश, आप ही सत्, असत् और उन दोनों से परे का अक्षर तत्व हैं।"
           },
           "sutras": [
             {
@@ -6529,9 +6529,9 @@
             "hi": "आप आदिदेव, पुराण पुरुष"
           },
           "descs": {
-            "en": "He is the primal God, the ancient Person, the world’s supreme refuge, the knower and the known, the goal.",
-            "ne": "उहाँ आदिदेव, पुराण पुरुष, जगत्का परम आश्रय, ज्ञाता र ज्ञेय, परम धाम हुनुहुन्छ।",
-            "hi": "वे आदिदेव, पुराण पुरुष, जगत् के परम आश्रय, ज्ञाता और ज्ञेय, परम धाम हैं।"
+            "en": "You are the primal God, the ancient Person, the supreme refuge of this universe, the knower, the known, and the highest abode; by you the universe is pervaded.",
+            "ne": "तपाईं आदिदेव, पुराण पुरुष, विश्वको परम निधान, वेत्ता, वेद्य र परम धाम हुनुहुन्छ; हे अनन्तरूप, तपाईंद्वारा नै विश्व व्याप्त छ।",
+            "hi": "आप आदिदेव, पुराण पुरुष, विश्व के परम निधान, वेत्ता, वेद्य और परम धाम हैं; हे अनंतरूप, आपसे ही यह विश्व व्याप्त है।"
           },
           "sutras": [
             {
@@ -6735,9 +6735,9 @@
             "hi": "आप वायु, यम, अग्नि, चन्द्र"
           },
           "descs": {
-            "en": "He is wind, death, fire, Varuṇa, the moon and the great-grandfather of all; Arjuna bows again and again.",
-            "ne": "उहाँ वायु, यम, अग्नि, वरुण, चन्द्रमा र प्रपितामह हुनुहुन्छ; अर्जुन बारम्बार नमस्कार गर्छन्।",
-            "hi": "वे वायु, यम, अग्नि, वरुण, चंद्रमा और प्रपितामह हैं; अर्जुन बार-बार नमस्कार करते हैं।"
+            "en": "You are Vāyu, Yama, Agni, Varuṇa, the moon, Prajāpati, and the great-grandsire; salutations to you a thousand times, and again and yet again salutations to you!",
+            "ne": "तपाईं वायु, यम, अग्नि, वरुण, चन्द्रमा, प्रजापति र प्रपितामह हुनुहुन्छ; तपाईंलाई हजार पटक नमस्कार छ, र फेरि पनि बारम्बार नमस्कार छ!",
+            "hi": "आप वायु, यम, अग्नि, वरुण, चंद्रमा, प्रजापति और प्रपितामह हैं; आपको हज़ार बार नमस्कार हो, और फिर भी बार-बार नमस्कार हो!"
           },
           "sutras": [
             {
@@ -6948,9 +6948,9 @@
             "hi": "सब ओर से नमस्कार"
           },
           "descs": {
-            "en": "He bows from front and back and on every side to the One of infinite might who pervades all.",
-            "ne": "अनन्त पराक्रमी र सबैलाई व्याप्त गर्नुहुने उहाँलाई अगाडि, पछाडि र सबै दिशाबाट नमस्कार।",
-            "hi": "अनंत पराक्रमी और सबको व्याप्त करने वाले उन्हें आगे, पीछे और सब दिशाओं से नमस्कार।"
+            "en": "Salutations to you from before, from behind, and from every side, O All! Of infinite power and boundless might, you pervade all and therefore you are all.",
+            "ne": "हे सर्व, तपाईंलाई अगाडि, पछाडि र सबैतिरबाट नमस्कार छ! अनन्त वीर्य र अमित पराक्रम भएका तपाईंले सबैलाई व्याप्त गर्नुभएको छ, त्यसैले तपाईं नै सर्वस्व हुनुहुन्छ।",
+            "hi": "हे सर्व, आपको आगे, पीछे और सब ओर से नमस्कार हो! अनंत वीर्य और अमित पराक्रम वाले आप सबको व्याप्त किए हुए हैं, इसलिए आप ही सब कुछ हैं।"
           },
           "sutras": [
             {
@@ -7144,14 +7144,14 @@
     {
       "range": "11.41–11.44",
       "titles": {
-        "en": "Forgive the carelessness of friendship",
-        "ne": "मित्रताको असावधानी क्षमा गरिदिनुहोस्",
-        "hi": "मित्रता की असावधानी क्षमा कीजिए"
+        "en": "Pardon my familiar words as a father forgives a son",
+        "ne": "पिताले छोरालाई झैँ मेरो धृष्टता क्षमा गर्नुहोस्",
+        "hi": "पिता जैसे पुत्र को, मेरी धृष्टता क्षमा कीजिए"
       },
       "descs": {
-        "en": "Remembering casual words and playful disrespect calling him simply “friend,” Arjuna prostrates before the father and peerless teacher of the world, asking pardon as a father forgives a son or friend a friend.",
-        "ne": "साधारण “सखा” भनेर बोलिएका असावधान वचन सम्झँदै अर्जुन जगत्का पिता र अतुलनीय गुरुसामु दण्डवत् गर्छन्—पिताले पुत्रलाई वा मित्रले मित्रलाई झैँ क्षमा माग्दै।",
-        "hi": "साधारण “सखा” कहकर बोले गए असावधान वचन याद करते हुए अर्जुन जगत के पिता और अतुलनीय गुरु के आगे दंडवत करते हैं—जैसे पिता पुत्र को या मित्र मित्र को क्षमा करता है।"
+        "en": "Not knowing your greatness, whatever I rashly said calling you “O Kṛṣṇa, O friend,” or whatever disrespect I showed in jest—I bow before you, the father and peerless teacher of the world, imploring you to forgive me as a father forgives a son.",
+        "ne": "तपाईंको महिमा नजानी ‘हे कृष्ण, हे सखा’ भनी लापरवाही वा प्रेमले मैले जे भनेँ वा हाँसोमा जे अनादर गरेँ—जगत्का पिता र अतुल्य गुरु तपाईंलाई प्रणाम गर्दै पिताले छोरालाई र मित्रले मित्रलाई झैँ क्षमा गर्न प्रार्थना गर्छु।",
+        "hi": "आपकी महिमा न जानकर ‘हे कृष्ण, हे सखा’ कहकर प्रमाद या प्रेम से मैंने जो कहा या परिहास में जो अनादर किया—जगत के पिता और अतुल्य गुरु आपको प्रणाम कर पिता जैसे पुत्र को और मित्र जैसे मित्र को क्षमा करने की प्रार्थना करता हूँ।"
       },
       "parts": [
         {
@@ -7162,9 +7162,9 @@
             "hi": "‘सखा’ कहकर जो कहा"
           },
           "descs": {
-            "en": "Arjuna asks forgiveness for the rash familiarity with which he addressed Kṛṣṇa as “friend”, not knowing his greatness.",
-            "ne": "महिमा नजानी “सखा” भनी लापरवाह रूपमा बोलेकोमा अर्जुन क्षमा माग्छन्।",
-            "hi": "महिमा न जानकर “सखा” कहकर लापरवाही से बोलने के लिए अर्जुन क्षमा माँगते हैं।"
+            "en": "Not knowing this greatness of yours, whatever I rashly said out of carelessness or affection, thinking of you merely as a friend — “O Kṛṣṇa, O Yādava, O friend”…",
+            "ne": "तपाईंको यो महिमा नजानेर सखा मानी प्रमाद वा प्रेमले मैले ‘हे कृष्ण, हे यादव, हे सखे’ भनी जे धृष्टतापूर्वक भनेँ…",
+            "hi": "आपकी इस महिमा को न जानकर सखा मानकर प्रमाद या प्रेम से मैंने ‘हे कृष्ण, हे यादव, हे सखे’ कहकर जो हठपूर्वक कहा…"
           },
           "sutras": [
             {
@@ -7239,8 +7239,8 @@
                       "कृष्ण",
                       "kṛṣṇa",
                       "Kṛṣṇa",
-                      "हे कृष्ण",
-                      "हे कृष्ण"
+                      "कृष्ण",
+                      "कृष्ण"
                     ],
                     [
                       "हे",
@@ -7253,8 +7253,8 @@
                       "यादव",
                       "yādava",
                       "Yādava",
-                      "हे यादव",
-                      "हे यादव"
+                      "यादव",
+                      "यादव"
                     ],
                     [
                       "हे",
@@ -7267,8 +7267,8 @@
                       "सखे",
                       "sakhe",
                       "friend",
-                      "हे मित्र",
-                      "हे मित्र"
+                      "सखा (मित्र)",
+                      "सखा (मित्र)"
                     ],
                     [
                       "इति",
@@ -7382,9 +7382,9 @@
             "hi": "हँसी में जो अपमान किया"
           },
           "descs": {
-            "en": "And for any disrespect shown in play, rest, sitting or at meals, alone or before others.",
-            "ne": "र खेल, विश्राम, बस्दा वा भोजनमा, एक्लै वा सबैका सामु गरेको अनादरका लागि पनि।",
-            "hi": "और खेल, विश्राम, बैठते या भोजन के समय, अकेले या सबके सामने किए अनादर के लिए भी।"
+            "en": "…and whatever disrespect I showed you in jest while at play, resting, sitting, or eating, alone or before others — all that I beg you, the immeasurable Acyuta, to forgive.",
+            "ne": "…र विहार, शयन, आसन वा भोजनमा एक्लै वा अरूका सामु हाँसोमा तपाईंप्रति जे अनादर भयो — हे अच्युत, अप्रमेय तपाईंबाट म त्यसको क्षमा माग्छु।",
+            "hi": "…और विहार, शयन, आसन या भोजन में अकेले अथवा सबके सामने परिहास में आपका जो अनादर हुआ — हे अच्युत, अप्रमेय आपसे मैं उसकी क्षमा माँगता हूँ।"
           },
           "sutras": [
             {
@@ -7431,7 +7431,7 @@
                       "asi",
                       "you were",
                       "हुनुभयो",
-                      "थे"
+                      "हैं (हुए)"
                     ]
                   ]
                 },
@@ -7551,9 +7551,9 @@
                     [
                       "अप्रमेयम्",
                       "aprameyam",
-                      "O immeasurable one",
-                      "हे अप्रमेय",
-                      "हे अप्रमेय"
+                      "the immeasurable one",
+                      "अप्रमेय",
+                      "अप्रमेय"
                     ]
                   ]
                 }
@@ -7581,9 +7581,9 @@
             "hi": "जगत् के पिता, अतुल्य गुरु"
           },
           "descs": {
-            "en": "Kṛṣṇa is father of the world, its supreme object of worship and teacher, with no equal in the three worlds.",
-            "ne": "कृष्ण जगत्का पिता, परम पूज्य र गुरु हुनुहुन्छ, तीन लोकमा उहाँको बराबरी कोही छैन।",
-            "hi": "कृष्ण जगत् के पिता, परम पूज्य और गुरु हैं, तीनों लोकों में उनके समान कोई नहीं।"
+            "en": "You are the father of this moving and unmoving world, its supreme object of worship and greatest teacher; none equals you in the three worlds — how could any surpass you?",
+            "ne": "तपाईं यस चराचर लोकका पिता, परम पूज्य र गरिष्ठ गुरु हुनुहुन्छ; तीन लोकमा तपाईंसमान कोही छैन भने अधिक कसरी होला?",
+            "hi": "आप इस चराचर लोक के पिता, परम पूज्य और गरिष्ठ गुरु हैं; तीनों लोकों में आपके समान कोई नहीं, फिर अधिक कैसे हो सकता है?"
           },
           "sutras": [
             {
@@ -7672,8 +7672,8 @@
                       "गरीयान्",
                       "garīyān",
                       "the greatest",
-                      "सबैभन्दा ठूलो",
-                      "सबसे बड़ा"
+                      "सबैभन्दा महान् (श्रद्धेय)",
+                      "सबसे महान् (श्रद्धेय)"
                     ]
                   ]
                 },
@@ -7764,7 +7764,7 @@
               },
               "paras": {
                 "en": "“You are the father of all that moves and stands; you are the supreme object of reverence, the greatest teacher. In the three worlds nothing equals you — let alone surpasses you.”",
-                "ne": "चल्ने-नचल्ने सबैका पिता तपाईं नै; पुज्नुपर्ने सबैभन्दा ठूला गुरु पनि तपाईं नै। तीन लोक खोज्दा तपाईंको बराबरी कोही भेटिन्न — माथिको कुरा त परै जाओस्।",
+                "ne": "“चल्ने-नचल्ने सबैका पिता तपाईं नै हुनुहुन्छ; पुज्नुपर्ने सबैभन्दा महान् गुरु पनि तपाईं नै। तीन लोकमा तपाईंको बराबरी कोही छैन — माथिको कुरा त परै जाओस्।”",
                 "hi": "“आप चल और अचल — सबके पिता हैं; आप परम पूज्य और सबसे बड़े गुरु हैं। तीनों लोकों में आपके बराबर कुछ नहीं — आपसे ऊपर तो कुछ कैसे हो सकता है?”"
               },
               "anvaya": "अप्रतिमप्रभाव! अस्य चराचरस्य लोकस्य पिता असि, त्वं पूज्यः च गरीयान् गुरुः; लोकत्रये अपि त्वत्समः न अस्ति, अन्यः अभ्यधिकः कुतः?",
@@ -7780,9 +7780,9 @@
             "hi": "जैसे पिता पुत्र को क्षमा करता है"
           },
           "descs": {
-            "en": "Arjuna prostrates, seeking grace, to be forgiven as a father forgives a son, a friend a friend, a lover a beloved.",
-            "ne": "अर्जुन साष्टाङ्ग दण्डवत् गरी पिताले छोराको, मित्रले मित्रको, प्रियले प्रियाको जसरी क्षमा माग्छन्।",
-            "hi": "अर्जुन साष्टांग प्रणाम करके पिता द्वारा पुत्र के, मित्र द्वारा मित्र के, प्रिय द्वारा प्रिया के समान क्षमा माँगते हैं।"
+            "en": "Therefore, bowing and prostrating my body, I implore your grace, O adorable Lord: bear with me as a father with a son, a friend with a friend, or a lover with a beloved.",
+            "ne": "त्यसैले साष्टाङ्ग दण्डवत् प्रणाम गरी म तपाईं स्तुत्य ईशसँग कृपा माग्छु: पिताले छोराको, मित्रले मित्रको र प्रियले प्रियाको अपराध झैँ मेरो अपराध क्षमा गर्नुहोस्।",
+            "hi": "इसलिए साष्टांग प्रणाम कर मैं आप स्तुत्य ईश से कृपा माँगता हूँ: पिता जैसे पुत्र का, मित्र जैसे मित्र का और प्रिय जैसे प्रिया का अपराध सहता है, वैसे ही मुझे क्षमा कीजिए।"
           },
           "sutras": [
             {
@@ -7988,9 +7988,9 @@
         "hi": "परिचित सौम्य, चतुर्भुज रूप दिखाइए"
       },
       "descs": {
-        "en": "Overjoyed to witness what was never seen before yet shaken with fear, Arjuna begs to behold the familiar crowned, four-armed form bearing mace and discus.",
-        "ne": "पहिले कहिल्यै नदेखेको दर्शनले हर्षित तर भयले व्याकुल अर्जुन फेरि मुकुट, गदा र चक्रसहितको परिचित चतुर्भुज सौम्य रूप देखाउन प्रार्थना गर्छन्।",
-        "hi": "अपूर्व दर्शन से हर्षित किंतु भय से व्याकुल अर्जुन पुनः मुकुट, गदा और चक्र धारण किए परिचित चतुर्भुज सौम्य रूप देखने की प्रार्थना करते हैं।"
+        "en": "Overjoyed to behold what was never seen before, yet with my mind trembling in fear, I beg you for grace: appear to me again in your familiar four-armed form wearing crown, mace, and discus.",
+        "ne": "पहिले कहिल्यै नदेखेको रूप देखेर हर्षित भए पनि भयले मेरो मन व्याकुल छ; हे देवेश, प्रसन्न भई मुकुट, गदा र चक्रसहितको उही परिचित चतुर्भुज सौम्य रूप मलाई फेरि देखाउनुहोस्।",
+        "hi": "पहले कभी न देखा रूप देखकर हर्षित होने पर भी भय से मेरा मन व्याकुल है; हे देवेश, प्रसन्न होकर मुकुट, गदा और चक्र धारण किए वही परिचित चतुर्भुज सौम्य रूप मुझे फिर दिखाइए।"
       },
       "parts": [
         {
@@ -8001,9 +8001,9 @@
             "hi": "हर्षित पर भयभीत हूँ; फिर वह रूप दिखाइए"
           },
           "descs": {
-            "en": "Delighted by the unseen sight yet shaking with fear, he asks Kṛṣṇa to show his gracious, familiar form.",
-            "ne": "नदेखेको दृश्य देखेर हर्षित भए पनि भयले काँपेका अर्जुन कृष्णलाई आफ्नो सौम्य रूप देखाउन प्रार्थना गर्छन्।",
-            "hi": "अदृष्ट को देखकर हर्षित होकर भी भय से काँपते अर्जुन कृष्ण से अपना सौम्य रूप दिखाने को कहते हैं।"
+            "en": "Delighted at seeing what was never seen before, yet with my mind trembling in fear, I pray: be gracious and show me that familiar form of yours, O Lord of gods!",
+            "ne": "अदृष्टपूर्व दृश्य देखेर म हर्षित छु तर मेरो मन भयले काँपिरहेछ; हे देवेश, प्रसन्न भई मलाई आफ्नो उही सौम्य रूप देखाउनुहोस्!",
+            "hi": "अदृष्टपूर्व रूप देखकर मैं हर्षित हूँ किंतु मेरा मन भय से काँप रहा है; हे देवेश, प्रसन्न होकर मुझे अपना वही सौम्य रूप दिखाइए!"
           },
           "sutras": [
             {
@@ -8193,9 +8193,9 @@
             "hi": "मुकुट, गदा, चक्र सहित चतुर्भुज रूप दिखाइए"
           },
           "descs": {
-            "en": "He longs to see Kṛṣṇa again crowned and with mace and discus, in his four-armed form.",
-            "ne": "उनी कृष्णलाई फेरि मुकुट, गदा र चक्रसहित चतुर्भुज रूपमा देख्न चाहन्छन्।",
-            "hi": "वे कृष्ण को फिर मुकुट, गदा और चक्र सहित चतुर्भुज रूप में देखना चाहते हैं।"
+            "en": "I wish to see you just as before, wearing a crown and bearing mace and discus in hand; assume that very four-armed form, O thousand-armed cosmic Being!",
+            "ne": "मुकुट, गदा र चक्र हातमा लिएको पहिलेकै रूपमा म तपाईंलाई देख्न चाहन्छु; हे सहस्रबाहो विश्वमूर्ते, उही चतुर्भुज रूपमा प्रकट हुनुहोस्!",
+            "hi": "मुकुट, गदा और चक्र हाथ में लिए पहले ही के रूप में मैं आपको देखना चाहता हूँ; हे सहस्रबाहो विश्वमूर्ते, उसी चतुर्भुज रूप में प्रकट होइए!"
           },
           "sutras": [
             {
@@ -8355,8 +8355,8 @@
               },
               "paras": {
                 "en": "“I wish to see you again as before — with crown, mace, and discus; appear in that four-armed shape, O cosmic form.”",
-                "ne": "फेरि पहिलेकै रूपमा हेर्न मन छ — शिरमा मुकुट, हातमा गदा र चक्र। हे विश्वरूप, त्यही चतुर्भुज रूप देखाइदिनुहोस्।",
-                "hi": "फिर वही पुराना रूप देखने को जी करता है — सिर पर मुकुट, हाथ में गदा और चक्र। हे विश्वरूप, वही चार भुजाओं वाला रूप दिखा दीजिए।"
+                "ne": "“म तपाईंलाई फेरि पहिलेकै रूपमा हेर्न चाहन्छु — शिरमा मुकुट, हातमा गदा र चक्र लिएको। हे विश्वरूप, त्यही चतुर्भुज रूपमा प्रकट हुनुहोस्।”",
+                "hi": "“मैं आपको फिर पहले ही के रूप में देखना चाहता हूँ — सिर पर मुकुट, हाथ में गदा और चक्र लिए। हे विश्वरूप, उसी चार भुजाओं वाले रूप में प्रकट होइए।”"
               },
               "anvaya": "सहस्रबाहो! विश्वमूर्ते! अहं त्वां तथा एव किरीटिनं गदिनं चक्रहस्तं द्रष्टुम् इच्छामि; तेन एव चतुर्भुजेन रूपेण भव।",
               "anvaya_iast": "sahasrabāho! viśvamūrte! ahaṃ tvāṃ tathā eva kirīṭinaṃ gadinaṃ cakrahastaṃ draṣṭum icchāmi; tena eva caturbhujena rūpeṇa bhava."
@@ -8386,9 +8386,9 @@
             "hi": "मेरी कृपा से तूने देखा"
           },
           "descs": {
-            "en": "Kṛṣṇa replies: by his grace, Arjuna has seen this supreme, luminous, infinite, universal form, which none other has seen.",
-            "ne": "कृष्ण भन्नुहुन्छ: कृपाले अर्जुनले यो परम, तेजोमय, अनन्त, विश्वरूप देखे, जुन अरू कसैले देखेका छैनन्।",
-            "hi": "कृष्ण कहते हैं: कृपा से अर्जुन ने यह परम, तेजोमय, अनंत, विश्वरूप देखा, जिसे पहले किसी और ने नहीं देखा।"
+            "en": "By my grace and through my own yoga power, Arjuna, I have shown you this supreme, radiant, universal, infinite, primal form, never seen before by anyone other than you.",
+            "ne": "हे अर्जुन, प्रसन्न भएर मैले आफ्नै योगशक्तिले तिमीलाई यो तेजोमय, अनन्त र आद्य परमरूप देखाएँ, जुन तिमीबाहेक पहिले कसैले देखेको थिएन।",
+            "hi": "हे अर्जुन, प्रसन्न होकर मैंने अपनी योगशक्ति से तुम्हें यह तेजोमय, अनंत और आद्य परमरूप दिखाया है, जिसे तुम्हारे सिवा पहले किसी ने नहीं देखा।"
           },
           "sutras": [
             {
@@ -8606,9 +8606,9 @@
             "hi": "वेद या तप से नहीं देखा जा सकता"
           },
           "descs": {
-            "en": "It cannot be seen by Vedic study, sacrifice, gifts, rites or fierce austerities — only Arjuna has seen it.",
-            "ne": "यो वेदाध्ययन, यज्ञ, दान, कर्म वा उग्र तपले देख्न सकिँदैन — अर्जुनले मात्र देखे।",
-            "hi": "यह वेदाध्ययन, यज्ञ, दान, कर्म या उग्र तप से नहीं देखा जा सकता — केवल अर्जुन ने देखा।"
+            "en": "Neither by study of the Vedas and sacrifices, nor by gifts, rituals, or fierce austerities can I be seen in this form in the world of men by anyone other than you.",
+            "ne": "हे कुरुप्रवीर, वेदाध्ययन, यज्ञ, दान, क्रिया वा उग्र तपले मनुष्यलोकमा तिमीबाहेक अरू कसैले मलाई यस रूपमा देख्न सक्दैन।",
+            "hi": "हे कुरुप्रवीर, वेदाध्ययन, यज्ञ, दान, क्रिया या उग्र तप से मनुष्यलोक में तुम्हारे सिवा कोई दूसरा मुझे इस रूप में नहीं देख सकता।"
           },
           "sutras": [
             {
@@ -8798,9 +8798,9 @@
             "hi": "मत डरो, विमूढ़ मत होओ"
           },
           "descs": {
-            "en": "He should not be afraid or bewildered; free of fear and glad of heart, he can see the former form again.",
-            "ne": "भयभीत वा मोहित नहुनू; निर्भय र प्रसन्नचित्त भई उही पुरानो रूप फेरि हेर्नू।",
-            "hi": "भयभीत या मोहित न हो; निर्भय और प्रसन्नचित्त होकर वही पहला रूप फिर देखो।"
+            "en": "Do not be afraid or bewildered on seeing this terrible form of mine; free from fear and glad at heart, behold once more this familiar form of mine.",
+            "ne": "मेरो यो घोर रूप देखेर तिमीलाई व्यथा र विमूढभाव नहोस्; निर्भय र प्रसन्नचित्त भई मेरो उही परिचित रूप फेरि हेर।",
+            "hi": "मेरे इस घोर रूप को देखकर तुम्हें व्यथा और विमूढ़भाव न हो; निर्भय और प्रसन्नचित्त होकर मेरा वही परिचित रूप फिर देखो।"
           },
           "sutras": [
             {
@@ -9001,8 +9001,8 @@
                 "hi": "मेरे इस भयंकर रूप को देखकर न डर, न मोहित हो; भय हटाकर, प्रसन्न हृदय से, मेरा यह वही रूप फिर देख।"
               },
               "paras": {
-                "en": "“Fear not, nor be confused, at this dread vision of mine. With fear gone and heart at ease, look again upon that form of mine again.”",
-                "ne": "यो डरलाग्दो दृश्यले तर्सिनु पर्दैन, अलमलिनु पनि पर्दैन। मन थामेर, ढुक्क भएर, अब मेरो त्यही रूप फेरि हेर।",
+                "en": "“Fear not, nor be confused, at this dread vision of mine. With fear gone and heart at ease, look once more upon that familiar form of mine.”",
+                "ne": "“मेरो यो भयानक दृश्य देखेर नडराऊ, अलमलमा पनि नपर। मनबाट डर हटाएर, प्रसन्न भई अब मेरो उही रूप फेरि हेर।”",
                 "hi": "“मेरे इस भयानक दृश्य को देखकर न डर, न उलझन में पड़। भय जाने पर, सहज हृदय से, मेरा वही रूप फिर देख।”"
               },
               "anvaya": "मम इदम् ईदृक् घोरं रूपं दृष्ट्वा ते व्यथा मा, विमूढभावः च मा; व्यपेतभीः प्रीतमनाः त्वं पुनः तत् एव मे इदं रूपं प्रपश्य।",
@@ -9239,9 +9239,9 @@
             "hi": "अब मैं शान्त होकर अपने स्वभाव में लौटा"
           },
           "descs": {
-            "en": "Seeing the gracious human form, Arjuna says he is composed and restored to his own nature.",
-            "ne": "सौम्य मानव रूप देखेर अर्जुन भन्छन्: अब उनी स्थिर भए र आफ्नो प्रकृतिमा फर्किए।",
-            "hi": "सौम्य मानव रूप देखकर अर्जुन कहते हैं: अब वे स्थिर हो गए और अपनी प्रकृति में लौट आए।"
+            "en": "Seeing this gentle human form of yours, Janārdana, I am now composed in mind and restored to my natural state.",
+            "ne": "हे जनार्दन, तपाईंको यो सौम्य मानुष रूप देखेर अब म स्थिरचित्त भई आफ्नै स्वाभाविक अवस्थामा फर्किएँ।",
+            "hi": "हे जनार्दन, आपका यह सौम्य मानुष रूप देखकर अब मैं स्थिरचित्त होकर अपनी स्वाभाविक अवस्था में लौट आया हूँ।"
           },
           "sutras": [
             {
@@ -9417,9 +9417,9 @@
             "hi": "देवता भी यह रूप देखना चाहते हैं"
           },
           "descs": {
-            "en": "This form is very hard to see; even the gods always long for a vision of it.",
-            "ne": "यो रूप हेर्न अति कठिन छ; देवताहरू पनि सधैँ यसको दर्शन चाहन्छन्।",
-            "hi": "यह रूप देखना अत्यंत कठिन है; देवता भी सदा इसके दर्शन की इच्छा करते हैं।"
+            "en": "This form of mine that you have seen is exceedingly hard to behold; even the gods ever long for a vision of this form.",
+            "ne": "तिमीले देखेको मेरो यो रूप देख्न अत्यन्त दुर्लभ छ; देवताहरू पनि यस रूपको दर्शनका निम्ति सधैँ आकाङ्क्षी रहन्छन्।",
+            "hi": "तुमने मेरा जो यह रूप देखा है वह अत्यंत सुदुर्दर्श है; देवता भी इस रूप के दर्शन की सदा आकांक्षा करते हैं।"
           },
           "sutras": [
             {
@@ -9580,7 +9580,7 @@
               "paras": {
                 "en": "Kṛṣṇa said: “The form you have seen is exceedingly hard to behold — even the gods always yearn for a sight of it.”",
                 "ne": "कृष्णले भन्नुभयो: “तिमीले देखेको यो रूप हेर्न अत्यन्त कठिन छ — देवताहरू पनि यसको दर्शनका निम्ति सधैँ लालायित रहन्छन्।”",
-                "hi": "कृष्ण ने कहा: “जो तूने अभी देखा, वह किसी को कभी-कभार ही दिखता है। देवता तक इस झलक के लिए तरसते रह जाते हैं।”"
+                "hi": "कृष्ण ने कहा: “तूने मेरा जो यह रूप देखा है, उसका दर्शन अत्यंत दुर्लभ है — देवता भी इस रूप की झलक पाने को सदा लालायित रहते हैं।”"
               },
               "anvaya": "श्रीभगवानुवाच — मम यत् इदं सुदुर्दर्शं रूपं दृष्टवान् असि, देवाः अपि अस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः।",
               "anvaya_iast": "śrībhagavānuvāca — mama yat idaṃ sudurdarśaṃ rūpaṃ dṛṣṭavān asi, devāḥ api asya rūpasya nityaṃ darśanakāṅkṣiṇaḥ."
@@ -9595,9 +9595,9 @@
             "hi": "वेद, तप या दान से नहीं"
           },
           "descs": {
-            "en": "It cannot be seen in this way through the Vedas, austerity, gifts or worship.",
-            "ne": "वेद, तप, दान वा पूजाद्वारा यस प्रकारले उहाँलाई देख्न सकिँदैन।",
-            "hi": "वेद, तप, दान या पूजा से इस प्रकार उन्हें नहीं देखा जा सकता।"
+            "en": "Neither by the Vedas, nor by austerity, charity, or sacrifice can I be seen in such a form as you have seen me.",
+            "ne": "तिमीले मलाई जसरी देख्यौ, वेद, तप, दान वा यज्ञले मलाई यस प्रकारको रूपमा देख्न सकिँदैन।",
+            "hi": "तुमने मुझे जिस प्रकार देखा है, वेद, तप, दान या यज्ञ से मैं इस प्रकार देखा नहीं जा सकता।"
           },
           "sutras": [
             {
@@ -9765,7 +9765,7 @@
               "paras": {
                 "en": "“This vision is not won by Vedic study, austerity, charity, or ritual — I cannot be seen in the way you have seen me through these means.”",
                 "ne": "“वेदको अध्ययन, तप, दान वा यज्ञ गरेर तिमीले देखेको मेरो यो रूप देख्न सकिँदैन।”",
-                "hi": "“यह दर्शन न वेद-अध्ययन से, न तप से, न दान से, न अनुष्ठान से मिलता है — मैं वैसे ही दिखता हूँ, जैसे तूने मुझे देखा।”"
+                "hi": "“न वेद-अध्ययन से, न तप से, न दान से और न यज्ञ-अनुष्ठान से ही मुझे उस रूप में देखा जा सकता है, जैसा तूने मुझे देखा है।”"
               },
               "anvaya": "यथा मां दृष्टवान् असि, अहं न वेदैः, न तपसा, न दानेन, न च इज्यया एवंविधः द्रष्टुं शक्यः।",
               "anvaya_iast": "yathā māṃ dṛṣṭavān asi, ahaṃ na vedaiḥ, na tapasā, na dānena, na ca ijyayā evaṃvidhaḥ draṣṭuṃ śakyaḥ."
@@ -9780,9 +9780,9 @@
             "hi": "अनन्य भक्ति से मुझे जानना, देखना और प्रवेश संभव है"
           },
           "descs": {
-            "en": "Only by single-pointed devotion can he be known, seen and entered in truth, in this very form.",
-            "ne": "अनन्य भक्तिले मात्र उहाँलाई यसै रूपमा जान्न, देख्न र प्रवेश गर्न सकिन्छ।",
-            "hi": "अनन्य भक्ति से ही उन्हें इसी रूप में जाना, देखा और प्रवेश किया जा सकता है।"
+            "en": "Only through undivided devotion, Arjuna, can I in this form be known, seen in truth, and entered into, O Parantapa.",
+            "ne": "तर हे अर्जुन, अनन्य भक्तिद्वारा मात्र मलाई यस रूपमा तत्त्वतः जान्न, देख्न र ममा प्रवेश गर्न सकिन्छ, हे परन्तप।",
+            "hi": "किन्तु हे अर्जुन, अनन्य भक्ति द्वारा ही मुझे इस रूप में तत्त्व से जाना, देखा और मुझमें प्रवेश किया जा सकता है, हे परंतप।"
           },
           "sutras": [
             {
@@ -9929,7 +9929,7 @@
               "paras": {
                 "en": "“Yet by undivided devotion I may be truly known, seen, and entered, Arjuna — in this very form.”",
                 "ne": "“तर अविभाजित भक्तिले, अर्जुन, मानिसले मलाई साँच्चै चिन्न सक्छ, मेरो यो रूप देख्न सक्छ र ममा प्रवेश गर्न सक्छ।”",
-                "hi": "पर अर्जुन, अनन्य भक्ति से कोई मुझे इस रूप में सचमुच जान पाता है, देख पाता है, और मुझ में समा जाता है।"
+                "hi": "“पर अर्जुन, अनन्य भक्ति से ही कोई मुझे इस रूप में सचमुच जान पाता है, देख पाता है, और मुझ में समा जाता है।”"
               },
               "anvaya": "परन्तप! अर्जुन! अनन्यया भक्त्या तु अहम् एवंविधः तत्त्वेन ज्ञातुं द्रष्टुं च प्रवेष्टुं च शक्यः।",
               "anvaya_iast": "parantapa! arjuna! ananyayā bhaktyā tu aham evaṃvidhaḥ tattvena jñātuṃ draṣṭuṃ ca praveṣṭuṃ ca śakyaḥ."
@@ -9944,9 +9944,9 @@
             "hi": "अनासक्त, निर्वैर मेरा भक्त मुझे प्राप्त होता है"
           },
           "descs": {
-            "en": "The chapter closes on its summary: one who does his work, holds him supreme, is devoted, free of attachment and without enmity, comes to him.",
-            "ne": "अध्यायको निचोड: उहाँकै कर्म गर्ने, उहाँलाई नै परम मान्ने, भक्त, अनासक्त र निर्वैर व्यक्ति उहाँकहाँ आउँछ।",
-            "hi": "अध्याय का सार: उन्हीं के लिए कर्म करने वाला, उन्हें परम मानने वाला, भक्त, अनासक्त और निर्वैर व्यक्ति उन्हें प्राप्त होता है।"
+            "en": "One who does my work, holds me as the supreme goal, is devoted to me, free from attachment, and without enmity toward any being reaches me, O Pāṇḍava.",
+            "ne": "हे पाण्डव, जो मेरो कर्म गर्छ, मलाई परम आश्रय मान्छ, मेरो भक्त छ, आसक्तिरहित र सर्वभूतमा निर्वैर छ — ऊ मकहाँ नै आउँछ।",
+            "hi": "हे पांडव, जो मेरे लिए कर्म करता है, मुझे परम आश्रय मानता है, मेरा भक्त है, आसक्तिरहित और सर्वभूतों में निर्वैर है — वह मुझे ही प्राप्त होता है।"
           },
           "sutras": [
             {
