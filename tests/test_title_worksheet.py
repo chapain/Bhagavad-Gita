@@ -93,7 +93,7 @@ class TitleWorksheetTests(unittest.TestCase):
     def test_advisories_include_contextual_201_and_nothing_blocking(self):
         blocking = [x for x in self.findings if x["kind"] in audit_titles.STRICT]
         self.assertEqual(blocking, [])
-        self.assertEqual(len(self.findings), 32)
+        self.assertEqual(len(self.findings), 29)
         self.assertTrue(any(x["ref"] == "2.01" and "Arjuna" in x.get("message", str(x)) for x in self.findings))
         # The pronoun in 1.12 refers to Duryodhana, the speaker in 1.03–1.11.
         self.assertTrue(any(x["ref"] == "1.12" and x["kind"] == "name-not-in-verse" for x in self.findings))

@@ -872,7 +872,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (23)
+### name-not-in-verse — first person: the verse is spoken by this person (20)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -880,9 +880,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 9.t2 | Like wide wind resting in space, all beings abide in Kṛṣṇa yet cannot contain him. At each age’s end they enter his nature, and again and again he sends the cosmos forth. | 9.04–9.08 | ☐ | ☐ | ☐ |
-|  | 9.t8 | For steadfast devotees who meditate solely on him, Kṛṣṇa supplies what devotees lack and protects what they have. Even worshippers of other gods unknowingly honour him—yet each reaches the object they worship. | 9.22–9.25 | ☐ | ☐ | ☐ |
-|  | 9.t10 | Even a grave wrongdoer who turns in undivided devotion soon grows righteous and never perishes; birth bars no one. Kṛṣṇa closes with the same four instructions found in 18.65: fix your mind, be devoted, worship, and bow. | 9.30–9.34 | ☐ | ☐ | ☐ |
 |  | 10.t2 | Every human state—wisdom, truth, calm, joy, sorrow, fear, and forgiveness—as well as the seven great seers and ancient Manus spring from Kṛṣṇa. Knowing this glory firmly brings unwavering yoga. | 10.04–10.07 | ☐ | ☐ | ☐ |
 |  | 10.t3 | Knowing Kṛṣṇa as the origin of all, the wise worship in love, delighting as they share his story. Out of compassion he gives discerning yoga and dispels inner darkness with the shining lamp of knowledge. | 10.08–10.11 | ☐ | ☐ | ☐ |
 |  | 10.t5 | Arjuna asks to hear the divine glories that pervade every world and the forms in which to meditate on him—never growing tired of drinking these nectar-like words. | 10.16–10.18 | ☐ | ☐ | ☐ |
