@@ -34,9 +34,9 @@
             "hi": "संन्यास और त्याग के अर्थ तथा भेद पर अर्जुन का प्रश्न"
           },
           "descs": {
-            "en": "Arjuna opens the chapter by asking for the true meaning of sannyāsa and tyāga, and how the two differ.",
-            "ne": "अर्जुन अध्यायको सुरुमै संन्यास र त्यागको वास्तविक अर्थ र तिनबीचको भेद सोध्छन्।",
-            "hi": "अध्याय के आरंभ में अर्जुन संन्यास और त्याग का वास्तविक अर्थ तथा दोनों का भेद पूछते हैं।"
+            "en": "I wish to know the true nature of renunciation (sannyāsa) and relinquishment (tyāga), O mighty-armed Hṛṣīkeśa, and how the two differ from each other.",
+            "ne": "हे महाबाहु हृषीकेश, म संन्यास र त्यागको वास्तविक तत्त्व र ती दुईबीचको भिन्नता अलग-अलग जान्न चाहन्छु।",
+            "hi": "हे महाबाहु हृषीकेश, मैं संन्यास और त्याग का वास्तविक तत्त्व तथा उन दोनों का पारस्परिक भेद अलग-अलग जानना चाहता हूँ।"
           },
           "sutras": [
             {
@@ -191,9 +191,9 @@
             "hi": "संन्यास: कामना-पूर्ण कर्मों का त्याग; त्याग: सभी कर्म-फलों का त्याग"
           },
           "descs": {
-            "en": "Kṛṣṇa’s first answer: sannyāsa is setting aside desire-driven acts; tyāga is giving up the fruit of every act.",
-            "ne": "कृष्णको पहिलो उत्तर: कामनाले गरिने कर्म छोड्नु संन्यास हो, सबै कर्मको फल छोड्नु त्याग हो।",
-            "hi": "कृष्ण का पहला उत्तर: कामना से किए जाने वाले कर्मों का छोड़ना संन्यास है, सब कर्मों के फल का छोड़ना त्याग है।"
+            "en": "The wise know giving up desire-driven actions as renunciation (sannyāsa), and the discerning call giving up the fruit of all actions relinquishment (tyāga).",
+            "ne": "पण्डितहरू कामना प्रेरित कर्मको त्यागलाई संन्यास र विचारशीलहरू सबै कर्मफलको त्यागलाई त्याग भन्छन्।",
+            "hi": "पंडित कामना-प्रेरित कर्मों के त्याग को संन्यास कहते हैं और विचारशील पुरुष सब कर्मफलों के त्याग को त्याग कहते हैं।"
           },
           "sutras": [
             {
@@ -348,9 +348,9 @@
             "hi": "कुछ कर्म त्याज्य कहते हैं, कुछ यज्ञ आदि नहीं"
           },
           "descs": {
-            "en": "He sets out the debate: one school would drop all action as a fault, another insists that sacrifice, giving and austerity must stay.",
-            "ne": "उहाँ मतभेद राख्नुहुन्छ: कतिपय कर्मलाई दोषजस्तै ठानेर छोड्नुपर्छ भन्छन्, कतिपय यज्ञ, दान र तप राख्नैपर्छ भन्छन्।",
-            "hi": "वे मतभेद रखते हैं: कुछ कर्म को दोषयुक्त मानकर छोड़ने को कहते हैं, कुछ कहते हैं कि यज्ञ, दान और तप नहीं छोड़ने चाहिए।"
+            "en": "Some thinkers say all action should be abandoned as flawed, while others declare that acts of sacrifice, gift, and austerity should never be given up.",
+            "ne": "केही मनीषीहरू कर्मलाई दोषपूर्ण ठानेर त्याग्नुपर्छ भन्छन् भने अरूहरू यज्ञ, दान र तपरूपी कर्म कहिल्यै त्याग्नु हुँदैन भन्छन्।",
+            "hi": "कुछ मनीषी कर्म को दोषयुक्त मानकर त्यागने को कहते हैं, जबकि अन्य कहते हैं कि यज्ञ, दान और तपरूपी कर्म कभी नहीं त्यागने चाहिए।"
           },
           "sutras": [
             {
@@ -489,7 +489,7 @@
               },
               "paras": {
                 "en": "“Some thinkers call action itself evil and to be renounced; others say sacrifice, charity, and penance should never be abandoned.”",
-                "ne": "कतिपय विद्वान् भन्छन्, कर्म आफैँ दोष हो, छोडिहाल्नुपर्छ। अरू भन्छन्, यज्ञ, दान र तप चाहिँ कहिल्यै छोड्नु हुँदैन।",
+                "ne": "“कतिपय विद्वान् भन्छन्, कर्म आफैँ दोषपूर्ण छ, त्यसैले छोड्नुपर्छ; अरू भन्छन्, यज्ञ, दान र तपका कर्म कहिल्यै छोड्नु हुँदैन।”",
                 "hi": "“कुछ विचारक कर्म को ही दोषयुक्त और त्याज्य कहते हैं; अन्य कहते हैं यज्ञ, दान और तप कभी नहीं त्यागने चाहिए।”"
               },
               "anvaya": "एके मनीषिणः कर्म दोषवत् त्याज्यम् इति प्राहुः; अपरे च यज्ञदानतपःकर्म न त्याज्यम् इति।",
@@ -505,9 +505,9 @@
             "hi": "त्याग तीन प्रकार का"
           },
           "descs": {
-            "en": "Kṛṣṇa promises his own firm verdict on tyāga and says it comes in three kinds.",
-            "ne": "कृष्ण त्यागबारे आफ्नो निश्चित निर्णय सुनाउने कुरा गर्नुहुन्छ र त्याग तीन प्रकारको हुन्छ भन्नुहुन्छ।",
-            "hi": "कृष्ण त्याग पर अपना निश्चित निर्णय सुनाने को कहते हैं और बताते हैं कि त्याग तीन प्रकार का है।"
+            "en": "Hear my settled conclusion on relinquishment, O best of the Bhāratas; relinquishment (tyāga) has been declared to be of three kinds.",
+            "ne": "हे भरतश्रेष्ठ, त्यागका विषयमा मेरो निश्चित निश्चय सुन; हे पुरुषव्याघ्र, त्याग तीन प्रकारको भनिएको छ।",
+            "hi": "हे भरतश्रेष्ठ, त्याग के विषय में मेरा निश्चित निर्णय सुन; हे पुरुषश्रेष्ठ, त्याग तीन प्रकार का कहा गया है।"
           },
           "sutras": [
             {
@@ -533,7 +533,7 @@
                       "śṛṇu",
                       "hear",
                       "सुन",
-                      "सुनो"
+                      "सुन"
                     ],
                     [
                       "मे",
@@ -648,9 +648,9 @@
             "hi": "यज्ञ, दान और तप नहीं छोड़ने चाहिए"
           },
           "descs": {
-            "en": "His verdict begins: sacrifice, giving and austerity are never to be dropped, because they purify even the wise.",
-            "ne": "उहाँको निर्णय सुरु हुन्छ: यज्ञ, दान र तप कहिल्यै छोड्नु हुँदैन, किनकि ती ज्ञानीलाई समेत शुद्ध पार्छन्।",
-            "hi": "उनका निर्णय आरंभ होता है: यज्ञ, दान और तप कभी न छोड़े जाएँ, क्योंकि वे ज्ञानियों को भी शुद्ध करते हैं।"
+            "en": "Acts of sacrifice, gift, and austerity must never be given up; they should indeed be performed, for they purify even the wise.",
+            "ne": "यज्ञ, दान र तपरूपी कर्म कहिल्यै त्याग्नु हुँदैन, तिनलाई अवश्य गर्नुपर्छ; ती कर्मले मनीषीहरूलाई पनि पवित्र पार्छन्।",
+            "hi": "यज्ञ, दान और तपरूपी कर्म कभी नहीं त्यागने चाहिए, उन्हें अवश्य करना चाहिए; वे मनीषियों को भी पवित्र करते हैं।"
           },
           "sutras": [
             {
@@ -805,9 +805,9 @@
             "hi": "ये कर्म भी आसक्ति और फल त्यागकर करने चाहिए"
           },
           "descs": {
-            "en": "Even these duties are to be done without attachment and without claiming their fruit — this is Kṛṣṇa’s settled view.",
-            "ne": "यी कर्म पनि आसक्ति र फलको दाबी छोडेर गर्नुपर्छ — यही कृष्णको स्थिर मत हो।",
-            "hi": "ये कर्म भी आसक्ति और फल की दावेदारी छोड़कर करने चाहिए — यही कृष्ण का स्थिर मत है।"
+            "en": "Even these actions must be performed after giving up attachment and desire for fruit—this is my certain and highest judgment.",
+            "ne": "यी कर्महरू पनि आसक्ति र फलको इच्छा त्यागेरै गर्नुपर्छ—यो मेरो निश्चित र परम उत्तम मत हो।",
+            "hi": "ये कर्म भी आसक्ति और फल की इच्छा त्यागकर ही करने चाहिए—यह मेरा निश्चित और परम उत्तम मत है।"
           },
           "sutras": [
             {
@@ -991,9 +991,9 @@
             "hi": "मोह से कर्तव्य छोड़ना तामस"
           },
           "descs": {
-            "en": "First kind: giving up prescribed duty out of delusion is tāmasic.",
-            "ne": "पहिलो प्रकार: मोहले विहित कर्तव्य छोड्नु तामस त्याग हो।",
-            "hi": "पहला प्रकार: मोह से नियत कर्तव्य छोड़ देना तामस त्याग है।"
+            "en": "Renouncing prescribed duty is not right; abandoning it out of delusion is declared tāmasic relinquishment.",
+            "ne": "निर्धारित कर्तव्यको त्याग उचित होइन; मोहवश त्यसलाई परित्याग गर्नु तामस त्याग भनिएको छ।",
+            "hi": "नियत कर्तव्य का त्याग उचित नहीं है; मोहवश उसका परित्याग करना तामस त्याग कहा गया है।"
           },
           "sutras": [
             {
@@ -1134,9 +1134,9 @@
             "hi": "दुःख के भय से छोड़ना राजस"
           },
           "descs": {
-            "en": "Second kind: giving up duty only because it is painful or tiring is rājasic, and it earns nothing.",
-            "ne": "दोस्रो प्रकार: कर्म दुःखदायी वा थकाउने ठानेर मात्र छोड्नु राजस हो, र त्यसले केही फल दिँदैन।",
-            "hi": "दूसरा प्रकार: कर्म को दुःखदायी या थकाने वाला मानकर ही छोड़ देना राजस है, और उससे कोई फल नहीं मिलता।"
+            "en": "Giving up action as painful out of fear of bodily trouble is rājasic relinquishment, and it never brings the fruit of true renunciation.",
+            "ne": "शारीरिक कष्टको डरले कर्मलाई दुःखदायी ठानेर छोड्नु राजस त्याग हो; त्यस्तो त्यागले त्यागको फल पाउँदैन।",
+            "hi": "शारीरिक कष्ट के भय से कर्म को दुःखदायी मानकर छोड़ना राजस त्याग है; ऐसे त्याग से त्याग का फल नहीं मिलता।"
           },
           "sutras": [
             {
@@ -1305,9 +1305,9 @@
             "hi": "करना चाहिए इसलिए करना — सात्त्विक"
           },
           "descs": {
-            "en": "Third kind: doing duty simply because it must be done, free of attachment and fruit, is sāttvic.",
-            "ne": "तेस्रो प्रकार: कर्तव्य हो भनेर मात्र, आसक्ति र फल छोडेर गर्नु सात्त्विक त्याग हो।",
-            "hi": "तीसरा प्रकार: कर्तव्य है, इसलिए आसक्ति और फल छोड़कर करना सात्त्विक त्याग है।"
+            "en": "Performing prescribed duty simply because it ought to be done, while letting go of attachment and fruit, is esteemed as sāttvic relinquishment.",
+            "ne": "कर्तव्य हो भनी आसक्ति र फल त्यागेर नियत कर्म गर्नु सात्त्विक त्याग मानिन्छ।",
+            "hi": "कर्तव्य मानकर आसक्ति और फल त्यागते हुए नियत कर्म करना सात्त्विक त्याग माना जाता है।"
           },
           "sutras": [
             {
@@ -1633,9 +1633,9 @@
             "hi": "देहधारी कर्म नहीं छोड़ सकता; फलत्यागी ही त्यागी"
           },
           "descs": {
-            "en": "Total inaction is impossible for an embodied being; the true renouncer is the one who gives up the fruit.",
-            "ne": "देहधारीले सबै कर्म पूर्ण रूपमा छोड्न सक्दैन; साँचो त्यागी त्यो हो जसले कर्मफल छोड्छ।",
-            "hi": "देहधारी सब कर्म पूरी तरह नहीं छोड़ सकता; सच्चा त्यागी वह है जो कर्मफल छोड़ता है।"
+            "en": "An embodied being cannot abandon actions altogether, so the one who gives up the fruit of action is called a true renouncer.",
+            "ne": "देहधारीले सबै कर्म पूर्णतः त्याग्न सक्दैन; त्यसैले जसले कर्मफल त्याग्दछ, उही सच्चा त्यागी कहलिन्छ।",
+            "hi": "देहधारी सब कर्मों का पूर्ण त्याग नहीं कर सकता; इसलिए जो कर्मफल का त्याग करता है, वही सच्चा त्यागी कहलाता है।"
           },
           "sutras": [
             {
@@ -1782,7 +1782,7 @@
               "paras": {
                 "en": "“No embodied being can abandon action altogether; but one who renounces the fruits of action is a true renouncer.”",
                 "ne": "“कुनै पनि देहधारीले सबै कर्म छोड्न सक्दैन; तर जसले कर्मको फल त्याग्छ, ऊ साँचो त्यागी हो।”",
-                "hi": "देह है तो काम पूरा छूटेगा नहीं। छूट सकता है तो बस नतीजे का मोह — जिसने वह छोड़ा, असली त्यागी वही।"
+                "hi": "“देहधारी के लिए सब कर्म पूरी तरह छोड़ना सम्भव नहीं; पर जो कर्म-फल का त्याग करता है, वही सच्चा त्यागी कहलाता है।”"
               },
               "anvaya": "देहभृता हि अशेषतः कर्माणि त्यक्तुं न शक्यम्; यः तु कर्मफलत्यागी, सः त्यागी इति अभिधीयते।",
               "anvaya_iast": "dehabhṛtā hi aśeṣataḥ karmāṇi tyaktuṃ na śakyam; yaḥ tu karmaphalatyāgī, saḥ tyāgī iti abhidhīyate."
@@ -1792,14 +1792,14 @@
         {
           "range": "18.12–18.12",
           "titles": {
-            "en": "Three fruits follow non-renouncers, not renouncers",
+            "en": "Threefold fruit follows non-renouncers, not renouncers",
             "ne": "प्रिय, अप्रिय, मिश्र फल अत्यागीलाई, त्यागीलाई होइन",
             "hi": "प्रिय, अप्रिय, मिश्र फल अत्यागी को, त्यागी को नहीं"
           },
           "descs": {
-            "en": "The three kinds of fruit — pleasant, painful and mixed — follow those who do not renounce, never the one who does.",
-            "ne": "सुखद, दुःखद र मिश्रित — तीन प्रकारका फल त्याग नगर्नेलाई पछ्याउँछन्, त्यागीलाई कहिल्यै होइन।",
-            "hi": "सुखद, दुःखद और मिश्रित — तीनों प्रकार के फल त्याग न करने वाले के पीछे आते हैं, त्यागी के नहीं।"
+            "en": "Unpleasant, pleasant, and mixed—this threefold fruit of action accrues after death to those who do not renounce, but never to true renouncers.",
+            "ne": "अनिष्ट, इष्ट र मिश्रित—कर्मको यो त्रिविध फल मृत्युपछि फलाकाङ्क्षीलाई मिल्छ, तर संन्यासीलाई कहिल्यै मिल्दैन।",
+            "hi": "अनिष्ट, इष्ट और मिश्रित—कर्म का यह त्रिविध फल मरणोपरांत अत्यागियों को मिलता है, किंतु संन्यासियों को कभी नहीं।"
           },
           "sutras": [
             {
@@ -1976,9 +1976,9 @@
             "hi": "पाँच कारण जानो"
           },
           "descs": {
-            "en": "A new question: what brings action about? Kṛṣṇa begins to name the five causes behind every deed.",
-            "ne": "नयाँ प्रश्न उठ्छ: कर्म कसबाट हुन्छ? कृष्ण हरेक कर्मका पाँच कारण भन्न थाल्नुहुन्छ।",
-            "hi": "नया प्रश्न उठता है: कर्म किससे होता है? कृष्ण हर कर्म के पाँच कारण बताना आरंभ करते हैं।"
+            "en": "Learn from me, O mighty-armed one, the five causes declared in Sāṅkhya wisdom for the accomplishment of all actions.",
+            "ne": "हे महाबाहु, सबै कर्मको सिद्धिका लागि सांख्य सिद्धान्तमा भनिएका यी पाँच कारण मबाट जान।",
+            "hi": "हे महाबाहु, सब कर्मों की सिद्धि के लिए सांख्य सिद्धांत में कहे गए ये पाँच कारण मुझसे जान।"
           },
           "sutras": [
             {
@@ -2033,7 +2033,7 @@
                       "nibodha",
                       "know",
                       "जान",
-                      "जानो"
+                      "जान"
                     ],
                     [
                       "मे",
@@ -2119,9 +2119,9 @@
             "hi": "आधार, कर्ता, करण, चेष्टा और पाँचवाँ दैव"
           },
           "descs": {
-            "en": "The list: the body as the seat, the doer, the instruments, the many kinds of effort, and destiny as the fifth.",
-            "ne": "ती कारण: आधार (शरीर), कर्ता, साधन, नाना प्रकारका चेष्टा, र पाँचौँ दैव।",
-            "hi": "वे कारण हैं: आधार (अधिष्ठान), कर्ता, साधन, अनेक प्रकार की चेष्टाएँ और पाँचवाँ दैव।"
+            "en": "Those five causes are the seat of action (the body), the agent, the various instruments, the many distinct efforts, and providence as the fifth.",
+            "ne": "ती पाँच कारण हुन्—अधिष्ठान (शरीर), कर्ता, विभिन्न करणहरू, नाना प्रकारका चेष्टाहरू र पाँचौँ दैव।",
+            "hi": "वे पाँच कारण हैं—अधिष्ठान (शरीर), कर्ता, विविध करण, नाना प्रकार की चेष्टाएँ और पाँचवाँ दैव।"
           },
           "sutras": [
             {
@@ -2283,9 +2283,9 @@
             "hi": "शरीर, वाणी और मन के कर्मों के पाँच कारण"
           },
           "descs": {
-            "en": "Every deed of body, speech or mind, right or wrong, has these same five causes.",
-            "ne": "शरीर, वाणी वा मनले गरिने सही वा गलत जुनसुकै कर्मका कारण यिनै पाँच हुन्।",
-            "hi": "शरीर, वाणी या मन से किए गए सही या गलत हर कर्म के कारण यही पाँच हैं।"
+            "en": "Whatever action a person undertakes by body, speech, or mind—whether right or wrong—these five are its causes.",
+            "ne": "मानिसले शरीर, वाणी वा मनले न्यायपूर्ण वा विपरीत जस्तोसुकै कर्म आरम्भ गर्छ, तिनका कारण यिनै पाँच हुन्।",
+            "hi": "मनुष्य शरीर, वाणी या मन से न्यायसंगत अथवा विपरीत जो भी कर्म आरंभ करता है, उसके कारण ये पाँच ही हैं।"
           },
           "sutras": [
             {
@@ -2424,8 +2424,8 @@
               },
               "paras": {
                 "en": "“Anything you do — with your body, your words or your thoughts, well or badly — has these five behind it.”",
-                "ne": "शरीरले होस्, बोलीले होस्, या मनले — जे गरे पनि, राम्रो या नराम्रो, पछाडि यिनै पाँच हुन्छन्।",
-                "hi": "शरीर से, ज़बान से, या मन से — आदमी जो भी करे, भला या बुरा, पीछे यही पाँच काम कर रहे होते हैं।"
+                "ne": "“शरीरले होस्, बोलीले होस् वा मनले — मानिसले उचित वा अनुचित जे कर्म गरे पनि त्यसका कारण यिनै पाँच हुन्।”",
+                "hi": "“शरीर से, वाणी से या मन से — मनुष्य उचित या अनुचित जो भी कर्म करता है, उसके कारण ये पाँच ही हैं।”"
               },
               "anvaya": "नरः शरीरवाङ्मनोभिः न्याय्यं वा विपरीतं वा यत् कर्म प्रारभते, एते पञ्च तस्य हेतवः।",
               "anvaya_iast": "naraḥ śarīravāṅmanobhiḥ nyāyyaṃ vā viparītaṃ vā yat karma prārabhate, ete pañca tasya hetavaḥ."
@@ -2440,9 +2440,9 @@
             "hi": "केवल आत्मा को कर्ता मानना गलत है"
           },
           "descs": {
-            "en": "So whoever, with an unrefined mind, sees the Self alone as the doer does not see truly.",
-            "ne": "त्यसैले अपरिपक्व बुद्धिले आत्मालाई मात्र कर्ता देख्नेले साँचो रूपमा देख्दैन।",
-            "hi": "इसलिए जो अपरिपक्व बुद्धि से केवल आत्मा को कर्ता देखता है, वह यथार्थ नहीं देखता।"
+            "en": "This being so, the person of untrained intellect who looks upon the Self alone as the agent does not truly see.",
+            "ne": "यस्तो हुँदाहुँदै पनि अशुद्ध बुद्धिका कारण जसले केवल आत्मालाई नै कर्ता देख्छ, त्यस कुबुद्धिले यथार्थ देख्दैन।",
+            "hi": "ऐसा होने पर भी अशुद्ध बुद्धि के कारण जो केवल आत्मा को ही कर्ता देखता है, वह मन्दबुद्धि यथार्थ नहीं देखता।"
           },
           "sutras": [
             {
@@ -2791,9 +2791,9 @@
         "hi": "तीन गुणों के अनुसार ज्ञान"
       },
       "descs": {
-        "en": "After naming the three impulses and bases of action, Kṛṣṇa distinguishes threefold knowledge: seeing one undivided reality in all beings, seeing only separate fragments, or clinging irrationally to a part as the whole.",
-        "ne": "कर्मको प्रेरणा र आधार बताएपछि कृष्ण तीन प्रकारको ज्ञान छुट्याउनुहुन्छ—सबैमा एक अविभक्त तत्त्व देख्नु, केवल पृथक् प्राणी देख्नु, वा अंशलाई नै पूर्ण मान्नु।",
-        "hi": "कर्म की प्रेरणा और आधार बताकर कृष्ण तीन प्रकार का ज्ञान अलग करते हैं—सबमें एक अविभक्त तत्त्व देखना, केवल पृथक प्राणी देखना, या अंश को ही पूर्ण मान बैठना।"
+        "en": "Knowledge, the knowable, and the knower impel action; instrument, act, and agent are its threefold basis. Sāttvic knowledge sees one imperishable reality in all beings; rājasic sees separate multiplicities; tāmasic clings blindly to a single fragment as the whole.",
+        "ne": "ज्ञान, ज्ञेय र ज्ञाता कर्मका त्रिविध प्रेरक हुन्; करण, कर्म र कर्ता कर्मका त्रिविध आधार हुन्। सात्त्विक ज्ञानले सबै प्राणीमा एउटै अविनाशी भाव देख्छ, राजसले छुट्टाछुट्टै नानात्व देख्छ र तामसले बिना कारण एउटै अंशलाई पूर्ण ठान्छ।",
+        "hi": "ज्ञान, ज्ञेय और ज्ञाता कर्म के त्रिविध प्रेरक हैं; करण, कर्म और कर्ता कर्म के त्रिविध आधार हैं। सात्त्विक ज्ञान सब प्राणियों में एक ही अविनाशी भाव देखता है, राजस पृथक्-पृथक् नानात्व देखता है और तामस बिना युक्ति एक ही अंश को सब कुछ मान बैठता है।"
       },
       "parts": [
         {
@@ -2804,9 +2804,9 @@
             "hi": "ज्ञान, कर्म, कर्ता"
           },
           "descs": {
-            "en": "The impulse to act is knowledge, the known and the knower; the basis of action is instrument, act and agent.",
-            "ne": "कर्मको प्रेरणा ज्ञान, ज्ञेय र ज्ञाता हो; कर्मको आधार साधन, कर्म र कर्ता हो।",
-            "hi": "कर्म की प्रेरणा ज्ञान, ज्ञेय और ज्ञाता है; कर्म का आधार साधन, कर्म और कर्ता है।"
+            "en": "Knowledge, the object of knowledge, and the knower are the threefold impulse to action; instrument, act, and agent are the threefold basis of action.",
+            "ne": "ज्ञान, ज्ञेय र ज्ञाता कर्मका त्रिविध प्रेरक हुन्; करण, कर्म र कर्ता कर्मका त्रिविध संग्रह (आधार) हुन्।",
+            "hi": "ज्ञान, ज्ञेय और ज्ञाता कर्म की त्रिविध प्रेरणा हैं; करण, कर्म और कर्ता कर्म के त्रिविध संग्रह (आधार) हैं।"
           },
           "sutras": [
             {
@@ -2931,8 +2931,8 @@
               },
               "paras": {
                 "en": "“Knowledge, the object, and the knower form the threefold spur to action; the instrument, the deed, and the doer are its threefold basis.”",
-                "ne": "काम गर्न लगाउने तीन: थाहा, थाहा पाइने कुरा, र थाहा पाउने। काम अडिने तीन: साधन, काम आफैँ, र गर्ने मान्छे।",
-                "hi": "काम शुरू कराने वाले तीन: जानकारी, जिसे जानना है, और जानने वाला। काम टिकने के तीन: औज़ार, काम खुद, और करने वाला।"
+                "ne": "“कर्मका तीन प्रेरक हुन्: ज्ञान, ज्ञेय र ज्ञाता। कर्मका तीन आधार हुन्: करण, कर्म र कर्ता।”",
+                "hi": "“कर्म की तीन प्रेरणाएँ हैं: ज्ञान, ज्ञेय और ज्ञाता। कर्म के तीन आधार हैं: करण, कर्म और कर्ता।”"
               },
               "anvaya": "ज्ञानं, ज्ञेयं, परिज्ञाता — त्रिविधा कर्मचोदना; करणं, कर्म, कर्ता इति त्रिविधः कर्मसङ्ग्रहः।",
               "anvaya_iast": "jñānaṃ, jñeyaṃ, parijñātā — trividhā karmacodanā; karaṇaṃ, karma, kartā iti trividhaḥ karmasaṅgrahaḥ."
@@ -2947,9 +2947,9 @@
             "hi": "गुणों के अनुसार ज्ञान, कर्म और कर्ता तीन प्रकार के हैं"
           },
           "descs": {
-            "en": "Knowledge, action and agent each divide into three by the guṇas, and Kṛṣṇa takes them in turn.",
-            "ne": "ज्ञान, कर्म र कर्ता प्रत्येक गुणअनुसार तीन-तीन प्रकारका हुन्छन्; कृष्ण क्रमशः बताउनुहुन्छ।",
-            "hi": "ज्ञान, कर्म और कर्ता — प्रत्येक गुणों के अनुसार तीन-तीन प्रकार का है; कृष्ण क्रम से बताते हैं।"
+            "en": "In the teaching on the guṇas, knowledge, action, and the agent are each declared to be of three kinds according to the distinction of the guṇas; hear them too as they are.",
+            "ne": "गुणको संख्यानमा ज्ञान, कर्म र कर्ता गुणभेदअनुसार तीन-तीन प्रकारका भनिएका छन्; तिनलाई पनि यथार्थ रूपमा सुन।",
+            "hi": "गुणों के संख्यान में ज्ञान, कर्म और कर्ता गुण-भेद से तीन-तीन प्रकार के कहे गए हैं; उन्हें भी यथार्थ रूप से सुन।"
           },
           "sutras": [
             {
@@ -3069,7 +3069,7 @@
                       "śṛṇu",
                       "hear",
                       "सुन",
-                      "सुनो"
+                      "सुन"
                     ],
                     [
                       "तानि",
@@ -3111,9 +3111,9 @@
             "hi": "सात्त्विक ज्ञान सबमें अविभाजित एक तत्त्व देखता है"
           },
           "descs": {
-            "en": "Sāttvic knowledge sees one undivided reality in all beings.",
-            "ne": "सात्त्विक ज्ञानले सबै प्राणीमा विभक्तभित्र पनि एउटै अविभक्त अविनाशी तत्त्व देख्छ।",
-            "hi": "सात्त्विक ज्ञान सब प्राणियों में विभक्त के भीतर भी एक अविभक्त अविनाशी तत्त्व को देखता है।"
+            "en": "Know that knowledge to be sāttvic by which one sees a single imperishable reality in all beings, undivided in the divided.",
+            "ne": "जुन ज्ञानले विभाजित सबै प्राणीमा एउटै अविभाजित र अविनाशी भाव देख्छ, त्यस ज्ञानलाई सात्त्विक जान।",
+            "hi": "जिस ज्ञान से विभक्त सब प्राणियों में एक ही अविभक्त और अविनाशी भाव देखा जाता है, उस ज्ञान को सात्त्विक जान।"
           },
           "sutras": [
             {
@@ -3226,7 +3226,7 @@
                       "viddhi",
                       "know",
                       "जान",
-                      "जानो"
+                      "जान"
                     ],
                     [
                       "सात्त्विकम्",
@@ -3245,8 +3245,8 @@
               },
               "paras": {
                 "en": "“See one undying life in every living thing, whole in each though the forms differ: that seeing is sāttvic.”",
-                "ne": "विभाजित रूपहरूमा पनि हरेक प्राणीभित्र एउटै अविभाजित, ननासिने तत्त्व देख्ने — त्यही देखाइ सात्त्विक हो।",
-                "hi": "रूप अलग-अलग हैं, पर हर जीव में वही एक अविभाजित, न मिटने वाला तत्त्व है — यह दिख जाए, तो वह समझ सात्त्विक है।"
+                "ne": "“विभाजित प्राणीहरूमा पनि एउटै अविभाजित र अविनाशी तत्त्व देख्ने ज्ञान — त्यसलाई सात्त्विक जान।”",
+                "hi": "“विभक्त प्राणियों में भी एक ही अविभक्त और अविनाशी तत्त्व को देखने वाला ज्ञान — उसे सात्त्विक जान।”"
               },
               "anvaya": "येन सर्वभूतेषु विभक्तेषु अविभक्तम् एकम् अव्ययं भावम् ईक्षते, तत् ज्ञानं सात्त्विकं विद्धि।",
               "anvaya_iast": "yena sarvabhūteṣu vibhakteṣu avibhaktam ekam avyayaṃ bhāvam īkṣate, tat jñānaṃ sāttvikaṃ viddhi."
@@ -3261,9 +3261,9 @@
             "hi": "राजस ज्ञान: पृथक् प्राणी"
           },
           "descs": {
-            "en": "Rājasic knowledge sees only separate and varied beings.",
-            "ne": "राजस ज्ञानले प्राणीहरूलाई अलग-अलग र नानाथरी मात्र देख्छ।",
-            "hi": "राजस ज्ञान प्राणियों को अलग-अलग और अनेक रूपों में ही देखता है।"
+            "en": "Know that knowledge to be rājasic which sees in all beings distinct entities of various kinds as separate from one another.",
+            "ne": "जुन ज्ञानले सबै प्राणीमा नाना प्रकारका भावहरूलाई छुट्टाछुट्टै देख्छ, त्यस ज्ञानलाई राजस जान।",
+            "hi": "जो ज्ञान सब प्राणियों में नाना प्रकार के भावों को अलग-अलग देखता है, उस ज्ञान को राजस जान।"
           },
           "sutras": [
             {
@@ -3383,7 +3383,7 @@
                       "viddhi",
                       "know",
                       "जान",
-                      "जानो"
+                      "जान"
                     ],
                     [
                       "राजसम्",
@@ -3418,9 +3418,9 @@
             "hi": "अविवेकी, अंश में अटका"
           },
           "descs": {
-            "en": "Tāmasic knowledge clings to one small thing as if it were everything, without reason or truth.",
-            "ne": "तामस ज्ञान कारण र सत्यविना एउटै सानो कुरालाई सबथोक ठानेर टाँसिन्छ।",
-            "hi": "तामस ज्ञान बिना कारण और सत्य के एक छोटी-सी बात को ही सब कुछ मानकर उससे चिपका रहता है।"
+            "en": "Knowledge that clings to a single effect as if it were the whole—without reason, without truth, and narrow—is declared tāmasic.",
+            "ne": "एउटै कार्यमा मात्र यो नै सबै हो भनी बिना युक्ति टाँसिने, अतत्त्वार्थ र तुच्छ ज्ञान तामस भनिएको छ।",
+            "hi": "एक ही कार्य में मानो वही सब कुछ हो इस तरह बिना युक्ति चिपकने वाला, अतत्त्वार्थ और तुच्छ ज्ञान तामस कहा गया है।"
           },
           "sutras": [
             {
@@ -3590,9 +3590,9 @@
             "hi": "सात्त्विक कर्म फल नहीं चाहता"
           },
           "descs": {
-            "en": "Sāttvic action: prescribed duty, done without attachment, liking or dislike, and with no eye on the fruit.",
-            "ne": "सात्त्विक कर्म: आसक्ति, रुचि र द्वेषविना, फलको इच्छा नगरी गरिने विहित कर्तव्य।",
-            "hi": "सात्त्विक कर्म: आसक्ति, राग और द्वेष के बिना, फल की इच्छा छोड़कर किया गया नियत कर्तव्य।"
+            "en": "An obligatory action performed without attachment, without attraction or aversion, by one who seeks no fruit, is declared sāttvic.",
+            "ne": "फल नचाहने व्यक्तिद्वारा आसक्ति र राग-द्वेष बिना गरिएको नियत कर्म सात्त्विक भनिएको छ।",
+            "hi": "फल न चाहने वाले पुरुष द्वारा आसक्ति और राग-द्वेष के बिना किया गया नियत कर्म सात्त्विक कहा गया है।"
           },
           "sutras": [
             {
@@ -3726,9 +3726,9 @@
             "hi": "राजस कर्म: इच्छा के लिए"
           },
           "descs": {
-            "en": "Rājasic action: driven by desire and ego, and done with great strain.",
-            "ne": "राजस कर्म: कामना र अहङ्कारले प्रेरित भएर ठूलो प्रयासमा गरिने कर्म।",
-            "hi": "राजस कर्म: कामना और अहंकार से प्रेरित होकर बड़े परिश्रम से किया गया कर्म।"
+            "en": "Action performed with great strain by one who seeks to gratify desires or is driven by egoism is declared rājasic.",
+            "ne": "भोगको कामना गर्ने वा अहङ्कारयुक्त व्यक्तिले अत्यन्त परिश्रमसाथ गर्ने कर्म राजस भनिएको छ।",
+            "hi": "भोग की कामना वाले या अहंकारयुक्त पुरुष द्वारा अत्यंत परिश्रम से किया गया कर्म राजस कहा गया है।"
           },
           "sutras": [
             {
@@ -3876,9 +3876,9 @@
             "hi": "परिणाम, हानि और हिंसा न देख मोह से कर्म तामस"
           },
           "descs": {
-            "en": "Tāmasic action: begun in delusion, ignoring consequences, harm and one’s own ability.",
-            "ne": "तामस कर्म: मोहले सुरु गरिएको, परिणाम, हानि, हिंसा र आफ्नो सामर्थ्यको ख्याल नगरिएको कर्म।",
-            "hi": "तामस कर्म: मोह से आरंभ किया गया, परिणाम, हानि और अपनी सामर्थ्य का विचार न करने वाला कर्म।"
+            "en": "Action undertaken out of delusion, without regard for consequence, loss, injury to others, or one’s own capacity, is declared tāmasic.",
+            "ne": "परिणाम, हानि, हिंसा र आफ्नो सामर्थ्यको विचार नगरी मोहवश आरम्भ गरिएको कर्म तामस भनिएको छ।",
+            "hi": "परिणाम, हानि, हिंसा और अपनी सामर्थ्य का विचार किए बिना मोहवश आरंभ किया गया कर्म तामस कहा गया है।"
           },
           "sutras": [
             {
@@ -4048,9 +4048,9 @@
             "hi": "अनासक्त, सिद्धि-असिद्धि में अचल कर्ता सात्त्विक"
           },
           "descs": {
-            "en": "The sāttvic doer is free of attachment and ego, steady, eager, and unshaken by success or failure.",
-            "ne": "सात्त्विक कर्ता: आसक्ति र अहङ्कारविना, धैर्य र उत्साहका साथ, सफलता-असफलतामा अडिग रहने।",
-            "hi": "सात्त्विक कर्ता: आसक्ति और अहंकार से रहित, धैर्य और उत्साह वाला, सफलता-असफलता में अडिग।"
+            "en": "An agent free from attachment and ego-speech, endowed with steadiness and zeal, and unswayed by success or failure is called sāttvic.",
+            "ne": "आसक्तिरहित, अहङ्कारको वचन नबोल्ने, धैर्य र उत्साहले युक्त तथा सिद्धि-असिद्धिमा निर्विकार रहने कर्ता सात्त्विक कहलिन्छ।",
+            "hi": "आसक्तिरहित, अहंकार के वचन न बोलने वाला, धैर्य और उत्साह से युक्त तथा सिद्धि-असिद्धि में निर्विकार रहने वाला कर्ता सात्त्विक कहलाता है।"
           },
           "sutras": [
             {
@@ -4170,9 +4170,9 @@
             "hi": "राजसिक कर्ता: लोभी, आसक्त और हर्ष-शोक से विचलित"
           },
           "descs": {
-            "en": "The rājasic doer is passionate, greedy for results, and swung between joy and sorrow.",
-            "ne": "राजस कर्ता: रागले भरिएको, फल चाहने, लोभी, र हर्ष-शोकले हल्लिने।",
-            "hi": "राजस कर्ता: राग से भरा, फल चाहने वाला, लोभी, और हर्ष-शोक से डगमगाने वाला।"
+            "en": "An agent full of passion, eager for the fruit of action, greedy, harmful, impure, and swayed by joy and grief is declared rājasic.",
+            "ne": "रागी, कर्मफलको इच्छुक, लोभी, हिंसालु, अशुचि र हर्ष-शोकले लिप्त हुने कर्ता राजस भनिएको छ।",
+            "hi": "रागी, कर्मफल का इच्छुक, लोभी, हिंसालु, अशुद्ध और हर्ष-शोक से लिप्त रहने वाला कर्ता राजस कहा गया है।"
           },
           "sutras": [
             {
@@ -4299,9 +4299,9 @@
             "hi": "तामसिक कर्ता: अस्थिर, कपटी, हठी और आलसी"
           },
           "descs": {
-            "en": "The tāmasic doer is undisciplined, deceitful, lazy, and always putting things off.",
-            "ne": "तामस कर्ता: अनुशासनहीन, छली, अल्छी र काम सधैँ पर सार्ने।",
-            "hi": "तामस कर्ता: अनुशासनहीन, छली, आलसी और काम को सदा टालने वाला।"
+            "en": "An agent who is undisciplined, crude, stubborn, deceitful, malicious, lazy, despondent, and procrastinating is called tāmasic.",
+            "ne": "अयुक्त, प्राकृत, स्तब्ध, शठ, नैष्कृतिक, आलसी, विषादी र दीर्घसूत्री कर्ता तामस भनिएको छ।",
+            "hi": "अयुक्त, असंस्कृत, हठी, कपटी, पर-अपकारी, आलसी, विषादी और दीर्घसूत्री कर्ता तामस कहा गया है।"
           },
           "sutras": [
             {
@@ -4459,14 +4459,14 @@
         {
           "range": "18.29–18.29",
           "titles": {
-            "en": "Three kinds of intellect and fortitude",
+            "en": "Threefold distinction of intellect and fortitude",
             "ne": "बुद्धि र धृतिका त्रिविध भेद",
             "hi": "बुद्धि और धृति के तीन प्रकार"
           },
           "descs": {
-            "en": "Next the guṇas divide the intellect and resolve; Kṛṣṇa promises to explain each fully.",
-            "ne": "अब गुणले बुद्धि र धृति (धैर्य) लाई पनि बाँड्छन्; कृष्ण प्रत्येक पूर्ण रूपमा बताउने भन्नुहुन्छ।",
-            "hi": "अब गुण बुद्धि और धृति (धैर्य) को भी बाँटते हैं; कृष्ण प्रत्येक को पूरी तरह बताने को कहते हैं।"
+            "en": "Hear the threefold distinction of intellect (buddhi) and fortitude (dhṛti) according to the guṇas, O Dhanañjaya, set forth fully and separately.",
+            "ne": "हे धनञ्जय, गुणअनुसार बुद्धि र धृतिको त्रिविध भेद पूर्ण र अलग-अलग भनिएको सुन।",
+            "hi": "हे धनंजय, गुणों के अनुसार बुद्धि और धृति का त्रिविध भेद पूर्ण और पृथक् रूप से कहा जाने वाला सुन।"
           },
           "sutras": [
             {
@@ -4542,7 +4542,7 @@
                       "śṛṇu",
                       "hear",
                       "सुन",
-                      "सुनो"
+                      "सुन"
                     ]
                   ]
                 },
@@ -4614,9 +4614,9 @@
             "hi": "कर्तव्य, भय, बंधन और मुक्ति जानने वाली बुद्धि सात्त्विक"
           },
           "descs": {
-            "en": "The sāttvic intellect discerns what to do and avoid, what to fear, what binds and what frees.",
-            "ne": "सात्त्विक बुद्धिले के गर्ने र नगर्ने, के डराउने, के बाँध्छ र के मुक्त गर्छ — छुट्याउँछ।",
-            "hi": "सात्त्विक बुद्धि जानती है कि क्या करें और क्या न करें, किससे डरें, क्या बाँधता और क्या मुक्त करता है।"
+            "en": "The intellect that knows the paths of action and renunciation, what ought and ought not to be done, fear and fearlessness, and bondage and liberation is sāttvic, O Pārtha.",
+            "ne": "हे पार्थ, प्रवृत्ति र निवृत्ति, कर्तव्य र अकर्तव्य, भय र अभय तथा बन्धन र मोक्षलाई जान्ने बुद्धि सात्त्विकी हो।",
+            "hi": "हे पार्थ, प्रवृत्ति और निवृत्ति, कर्तव्य और अकर्तव्य, भय और अभय तथा बंधन और मोक्ष को जानने वाली बुद्धि सात्त्विकी है।"
           },
           "sutras": [
             {
@@ -4785,9 +4785,9 @@
             "hi": "धर्म-अधर्म और कर्तव्य ठीक न जानने वाली बुद्धि राजस"
           },
           "descs": {
-            "en": "The rājasic intellect mixes up right and wrong.",
-            "ne": "राजस बुद्धिले धर्म र अधर्मलाई गडबड पार्छ।",
-            "hi": "राजस बुद्धि धर्म और अधर्म को उलझा देती है।"
+            "en": "The intellect by which one fails to discern dharma and adharma, and what ought and ought not to be done as they truly are, is rājasic, O Pārtha.",
+            "ne": "हे पार्थ, जुन बुद्धिले धर्म र अधर्म तथा कर्तव्य र अकर्तव्यलाई यथार्थ रूपले छुट्याउन सक्दैन, त्यो बुद्धि राजसी हो।",
+            "hi": "हे पार्थ, जिस बुद्धि से धर्म और अधर्म तथा कर्तव्य और अकर्तव्य को यथार्थ रूप से नहीं जाना जाता, वह बुद्धि राजसी है।"
           },
           "sutras": [
             {
@@ -4956,9 +4956,9 @@
             "hi": "तामसिक बुद्धि अधर्म को धर्म और सब उल्टा देखती है"
           },
           "descs": {
-            "en": "The tāmasic intellect, wrapped in darkness, takes wrong for right and sees everything upside down.",
-            "ne": "अन्धकारले ढाकिएको तामस बुद्धिले अधर्मलाई धर्म ठान्छ र सबै कुरा उल्टो देख्छ।",
-            "hi": "अंधकार से ढकी तामस बुद्धि अधर्म को धर्म मानती है और सब कुछ उलटा देखती है।"
+            "en": "The intellect shrouded in darkness that regards adharma as dharma and sees all things upside down is tāmasic, O Pārtha.",
+            "ne": "हे पार्थ, तमोगुणले ढाकिएर अधर्मलाई धर्म मान्ने र सबै कुरालाई उल्टो देख्ने बुद्धि तामसी हो।",
+            "hi": "हे पार्थ, तमोगुण से आवृत होकर अधर्म को धर्म मानने वाली और सब विषयों को विपरीत देखने वाली बुद्धि तामसी है।"
           },
           "sutras": [
             {
@@ -5097,7 +5097,7 @@
               },
               "paras": {
                 "en": "“The understanding that, wrapped in darkness, mistakes wrong for right and turns everything upside-down — that is tāmasic.”",
-                "ne": "अँध्यारोले बेरिएको बुद्धिले अधर्मलाई धर्म ठान्छ, र हरेक कुरा उल्टै देख्छ — त्यो तामसी।",
+                "ne": "“अन्धकारले ढाकिएको जुन बुद्धिले अधर्मलाई धर्म ठान्छ र सबै कुरा उल्टो देख्छ — हे पार्थ, त्यो बुद्धि तामसी हो।”",
                 "hi": "“अन्धकार में लिपटी, बुरे को अच्छा मानने वाली और सब कुछ उल्टा देखने वाली समझ — वह तामस है।”"
               },
               "anvaya": "पार्थ! या तमसा आवृता अधर्मं धर्मम् इति मन्यते, सर्वार्थान् च विपरीतान्, सा बुद्धिः तामसी।",
@@ -5128,9 +5128,9 @@
             "hi": "मन, प्राण और इंद्रिय संभालने वाली अचल धृति सात्त्विक"
           },
           "descs": {
-            "en": "Sāttvic resolve is the unbroken firmness that holds mind, breath and senses steady through yoga.",
-            "ne": "सात्त्विक धृति: योगद्वारा मन, प्राण र इन्द्रियका क्रियालाई थामिराख्ने अटल दृढता।",
-            "hi": "सात्त्विक धृति: योग द्वारा मन, प्राण और इंद्रियों की क्रियाओं को थामे रखने वाली अटल दृढ़ता।"
+            "en": "The unwavering fortitude by which one holds the activities of mind, breath, and senses steady through yoga is sāttvic, O Pārtha.",
+            "ne": "हे पार्थ, जुन अव्यभिचारिणी धृतिले योगद्वारा मन, प्राण र इन्द्रियका क्रियाहरूलाई धारण गरिन्छ, त्यो धृति सात्त्विकी हो।",
+            "hi": "हे पार्थ, जिस अव्यभिचारिणी धृति से योग द्वारा मन, प्राण और इंद्रियों की क्रियाओं को धारण किया जाता है, वह धृति सात्त्विकी है।"
           },
           "sutras": [
             {
@@ -5264,9 +5264,9 @@
             "hi": "फलाकांक्षा से धर्म, काम, अर्थ पकड़ने वाली धृति राजस"
           },
           "descs": {
-            "en": "Rājasic resolve holds on to duty, pleasure and wealth, always for the sake of the fruit.",
-            "ne": "राजस धृति: कर्तव्य, सुख र धनलाई फलको इच्छाले सधैँ अँगालिराख्ने।",
-            "hi": "राजस धृति: फल की इच्छा से कर्तव्य, सुख और धन को सदा पकड़े रखना।"
+            "en": "The fortitude by which one clings to duty, pleasure, and wealth out of attachment and desire for fruit is rājasic, O Pārtha.",
+            "ne": "हे पार्थ, फलको आकाङ्क्षाले आसक्तिपूर्वक धर्म, काम र अर्थलाई समातिराख्ने धृति राजसी हो।",
+            "hi": "हे पार्थ, फल की आकांक्षा से आसक्तिपूर्वक धर्म, काम और अर्थ को पकड़े रखने वाली धृति राजसी है।"
           },
           "sutras": [
             {
@@ -5414,9 +5414,9 @@
             "hi": "निद्रा और भय पकड़े रहने वाली"
           },
           "descs": {
-            "en": "Tāmasic resolve will not let go of sleep, fear, grief, despair and pride.",
-            "ne": "तामस धृति: निद्रा, भय, शोक, निराशा र अहङ्कार छोड्न नचाहने।",
-            "hi": "तामस धृति: नींद, भय, शोक, निराशा और अहंकार को न छोड़ना।"
+            "en": "The fortitude by which the dull-minded do not let go of sleep, fear, grief, despair, and conceit is tāmasic, O Pārtha.",
+            "ne": "हे पार्थ, जुन धृतिले दुर्बुद्धि मानिस निद्रा, भय, शोक, विषाद र मदलाई छोड्दैन, त्यो धृति तामसी हो।",
+            "hi": "हे पार्थ, जिस धृति से मन्दबुद्धि मनुष्य निद्रा, भय, शोक, विषाद और मद को नहीं छोड़ता, वह धृति तामसी है।"
           },
           "sutras": [
             {
@@ -5569,7 +5569,7 @@
               },
               "paras": {
                 "en": "“And the resolve by which a foolish person cannot let go of sleep, fear, sorrow, gloom, and vanity — that, O Pārtha, is tāmasic.”",
-                "ne": "हे पार्थ, जो मान्छे निद्रा, डर, शोक, हतासा र घमण्डसँग टाँसिएर बस्छ र ती छोड्नै सक्दैन, उसको त्यो अडान तामसी हो।",
+                "ne": "“हे पार्थ, जुन धृतिले मन्दबुद्धि मानिस निद्रा, डर, शोक, विषाद र मद छोड्नै सक्दैन — त्यो धृति तामसी हो।”",
                 "hi": "“और जिस संकल्प से मूर्ख मनुष्य नींद, भय, शोक, निराशा और घमण्ड को नहीं छोड़ पाता — हे पार्थ, वह तामस है।”"
               },
               "anvaya": "पार्थ! दुर्मेधाः यया स्वप्नं, भयं, शोकं, विषादं, मदम् एव च न विमुञ्चति, सा धृतिः तामसी।",
@@ -5600,9 +5600,9 @@
             "hi": "त्रिविध सुख"
           },
           "descs": {
-            "en": "Kṛṣṇa now turns to three kinds of happiness, one of which ends sorrow.",
-            "ne": "कृष्ण अब तीन प्रकारका सुख बताउनुहुन्छ, जसमध्ये एकले दुःखको अन्त गर्छ।",
-            "hi": "कृष्ण अब तीन प्रकार के सुख बताते हैं, जिनमें एक दुःख का अंत करता है।"
+            "en": "Now hear from me, O best of the Bhāratas, the threefold happiness in which one comes to rejoice through practice and reaches the end of sorrow.",
+            "ne": "हे भरतश्रेष्ठ, अब मबाट तीन प्रकारको सुख सुन, जसमा अभ्यासद्वारा रमाइन्छ र दुःखको अन्त्यमा पुगिन्छ।",
+            "hi": "हे भरतश्रेष्ठ, अब मुझसे तीन प्रकार का सुख सुन, जिसमें अभ्यास से रमा जाता है और दुःख के अंत तक पहुँचा जाता है।"
           },
           "sutras": [
             {
@@ -5657,7 +5657,7 @@
                       "śṛṇu",
                       "hear",
                       "सुन",
-                      "सुनो"
+                      "सुन"
                     ],
                     [
                       "मे",
@@ -5907,9 +5907,9 @@
             "hi": "आरम्भ में मीठा, अन्त में विष"
           },
           "descs": {
-            "en": "Rājasic happiness is the reverse: sweet from the senses at first, poison in the end.",
-            "ne": "राजस सुख यसको उल्टो हो: इन्द्रियबाट सुरुमा अमृतजस्तो, अन्त्यमा विषजस्तो।",
-            "hi": "राजस सुख इसके उलट है: इंद्रियों से आरंभ में अमृत-सा, अंत में विष-सा।"
+            "en": "Happiness born of the contact of senses with their objects, which is like nectar at first and like poison in the end, is declared rājasic.",
+            "ne": "विषय र इन्द्रियको संयोगबाट उत्पन्न हुने, सुरुमा अमृतजस्तो र परिणाममा विषजस्तो हुने सुख राजस मानिएको छ।",
+            "hi": "विषय और इंद्रियों के संयोग से उत्पन्न होने वाला, आरंभ में अमृत-सा और परिणाम में विष-सा सुख राजस माना गया है।"
           },
           "sutras": [
             {
@@ -6057,9 +6057,9 @@
             "hi": "आरम्भ और अन्त दोनों में मोहित"
           },
           "descs": {
-            "en": "Tāmasic happiness is delusion from start to finish, rooted in sleep, laziness and heedlessness.",
-            "ne": "तामस सुख सुरुदेखि अन्त्यसम्म मोह हो, निद्रा, आलस्य र प्रमादबाट जन्मेको।",
-            "hi": "तामस सुख आदि से अंत तक मोह है, जो नींद, आलस्य और प्रमाद से जन्मता है।"
+            "en": "Happiness that deludes the self both at first and in the end, arising from sleep, sloth, and heedlessness, is declared tāmasic.",
+            "ne": "सुरु र परिणाम दुवैमा आत्मालाई मोहित पार्ने, निद्रा, आलस्य र प्रमादबाट उठ्ने सुख तामस भनिएको छ।",
+            "hi": "आरंभ और परिणाम दोनों में आत्मा को मोहित करने वाला, निद्रा, आलस्य और प्रमाद से उत्पन्न सुख तामस कहा गया है।"
           },
           "sutras": [
             {
@@ -6529,9 +6529,9 @@
             "hi": "ब्राह्मण का स्वभावजन्य कर्म"
           },
           "descs": {
-            "en": "The brāhmaṇa’s work, born of his nature: calm, self-control, austerity, purity, patience, honesty, knowledge and faith.",
-            "ne": "ब्राह्मणको स्वभावजन्य कर्म: शान्ति, आत्मसंयम, तप, शुद्धता, क्षमा, सरलता, ज्ञान, विज्ञान र आस्तिकता।",
-            "hi": "ब्राह्मण के स्वभावजन्य कर्म: शम, दम, तप, शुद्धता, क्षमा, सरलता, ज्ञान, विज्ञान और आस्तिकता।"
+            "en": "Serenity, self-control, austerity, purity, patience, uprightness, knowledge, realized wisdom, and faith in spiritual truth are the natural duties of a brāhmaṇa.",
+            "ne": "शम, दम, तप, पवित्रता, क्षमा, सरलता, ज्ञान, विज्ञान र आस्तिकता ब्राह्मणका स्वभावजन्य कर्म हुन्।",
+            "hi": "शम, दम, तप, पवित्रता, क्षमा, सरलता, ज्ञान, विज्ञान और आस्तिकता ब्राह्मण के स्वभावजन्य कर्म हैं।"
           },
           "sutras": [
             {
@@ -6686,9 +6686,9 @@
             "hi": "क्षत्रिय का स्वभावजन्य कर्म"
           },
           "descs": {
-            "en": "The kṣatriya’s: courage, brilliance, steadiness, skill, not fleeing battle, generosity and leadership.",
-            "ne": "क्षत्रियको: वीरता, तेज, धैर्य, दक्षता, युद्धबाट नभाग्नु, दान र शासन-भाव।",
-            "hi": "क्षत्रिय के: शूरता, तेज, धैर्य, दक्षता, युद्ध से न भागना, दान और शासन-भाव।"
+            "en": "Valor, splendor, firmness, skill, not fleeing in battle, generosity, and leadership are the natural duties of a kṣatriya.",
+            "ne": "शौर्य, तेज, धैर्य, दक्षता, युद्धमा नभाग्नु, दान र ईश्वरभाव क्षत्रियका स्वभावजन्य कर्म हुन्।",
+            "hi": "शौर्य, तेज, धैर्य, दक्षता, युद्ध में न भागना, दान और ईश्वरभाव क्षत्रिय के स्वभावजन्य कर्म हैं।"
           },
           "sutras": [
             {
@@ -6850,9 +6850,9 @@
             "hi": "वैश्य और शूद्र का कर्म"
           },
           "descs": {
-            "en": "The vaiśya’s: farming, herding and trade; the śūdra’s: service.",
-            "ne": "वैश्यको: खेती, गोपालन र व्यापार; शूद्रको: सेवा।",
-            "hi": "वैश्य के: खेती, गोपालन और व्यापार; शूद्र का: सेवा।"
+            "en": "Agriculture, cattle-rearing, and trade are the natural duties of a vaiśya, while work of the nature of service is the natural duty of a śūdra.",
+            "ne": "कृषि, गोपालन र वाणिज्य वैश्यका स्वभावजन्य कर्म हुन् भने सेवात्मक कर्म शूद्रको स्वभावजन्य कर्म हो।",
+            "hi": "कृषि, गोपालन और वाणिज्य वैश्य के स्वभावजन्य कर्म हैं, तथा सेवात्मक कर्म शूद्र का स्वभावजन्य कर्म है।"
           },
           "sutras": [
             {
@@ -6987,9 +6987,9 @@
             "hi": "कर्तव्य से सिद्धि"
           },
           "descs": {
-            "en": "Devotion to one’s own duty brings perfection; Kṛṣṇa promises to show how.",
-            "ne": "आफ्नो कर्तव्यमा लागेर मानिसले सिद्धि पाउँछ; कृष्ण त्यो कसरी हुन्छ भनी देखाउनुहुन्छ।",
-            "hi": "अपने कर्तव्य में लगा मनुष्य सिद्धि पाता है; कृष्ण दिखाते हैं कि यह कैसे होता है।"
+            "en": "Devoted to his own natural duty, a person attains perfection; hear how one intent on his own work reaches that perfection.",
+            "ne": "आफ्नै कर्ममा तत्पर रहेर मानिसले परम सिद्धि पाउँछ; स्वकर्ममा निरत व्यक्तिले कसरी सिद्धि पाउँछ, त्यो सुन।",
+            "hi": "अपने-अपने कर्म में तत्पर रहकर मनुष्य परम सिद्धि पाता है; स्वकर्म में निरत व्यक्ति कैसे सिद्धि पाता है, वह सुन।"
           },
           "sutras": [
             {
@@ -7116,7 +7116,7 @@
                       "śṛṇu",
                       "hear",
                       "सुन",
-                      "सुनो"
+                      "सुन"
                     ]
                   ]
                 }
@@ -7128,8 +7128,8 @@
               },
               "paras": {
                 "en": "“By doing one's own duty one reaches perfection — hear how the one who rejoices in his own work succeeds.”",
-                "ne": "आफ्नै कर्तव्य-कर्ममा लागिरह्यो भने मान्छे सिद्धिमा पुग्छ। कसरी पुग्छ, त्यो अब सुन।",
-                "hi": "अपने कर्तव्य-कर्म में लगे रहने से आदमी सिद्धि तक पहुँचता है। कैसे पहुँचता है, अब सुन।"
+                "ne": "“आफ्नै कर्तव्य-कर्ममा लागिरह्यो भने मान्छे पूर्णतामा पुग्छ; स्वकर्ममा रमाउनेले कसरी सफलता पाउँछ, त्यो अब भन्छु, ध्यान दिएर सुन।”",
+                "hi": "“अपने-अपने कर्तव्य-कर्म में तत्पर मनुष्य सिद्धि पाता है; अपने कर्म में लगा व्यक्ति कैसे सिद्धि पाता है, वह सुन।”"
               },
               "anvaya": "स्वे स्वे कर्मणि अभिरतः नरः संसिद्धिं लभते; स्वकर्मनिरतः यथा सिद्धिं विन्दति तत् शृणु।",
               "anvaya_iast": "sve sve karmaṇi abhirataḥ naraḥ saṃsiddhiṃ labhate; svakarmanirataḥ yathā siddhiṃ vindati tat śṛṇu."
@@ -7144,9 +7144,9 @@
             "hi": "अपने कर्म द्वारा स्रोत की पूजा"
           },
           "descs": {
-            "en": "The way: worship, through one’s own duty, the Source of all beings who pervades everything.",
-            "ne": "उपाय: सबै प्राणीको स्रोत र सर्वव्यापी परमेश्वरलाई आफ्नै कर्तव्यद्वारा पूजा गर्नु।",
-            "hi": "उपाय: सब प्राणियों के स्रोत और सर्वव्यापी परमेश्वर की पूजा अपने ही कर्तव्य द्वारा करना।"
+            "en": "By worshipping through one’s own duty Him from whom all beings arise and by whom all this is pervaded, a person attains perfection.",
+            "ne": "जसबाट सबै प्राणीको उत्पत्ति हुन्छ र जसद्वारा यो सम्पूर्ण जगत् व्याप्त छ, ती परमेश्वरलाई आफ्नै कर्मद्वारा पूजा गरेर मानिसले सिद्धि पाउँछ।",
+            "hi": "जिनसे सब प्राणियों की उत्पत्ति है और जिनसे यह संपूर्ण जगत् व्याप्त है, उन परमेश्वर को अपने कर्म द्वारा पूजकर मनुष्य सिद्धि पाता है।"
           },
           "sutras": [
             {
@@ -7593,7 +7593,7 @@
               "paras": {
                 "en": "“Never abandon the work born of your nature, even with its defects — all ventures are tinged with fault, as fire is veiled by smoke.”",
                 "ne": "“आफ्नो प्रकृतिबाट जन्मेको काम, त्रुटि भए पनि, कहिल्यै नछोड — हरेक कर्ममा दोष गाँसिएको हुन्छ, जसरी आगो धुवाँले।”",
-                "hi": "“अपनी प्रकृति से जन्मा काम, त्रुटि होते हुए भी, कभी मत छोड़ो — सब परियोजनाएँ दोष से रँगी हैं, जैसे अग्नि धुएँ से।”"
+                "hi": "“अपनी प्रकृति से जन्मा काम, त्रुटि होते हुए भी, कभी मत छोड़ — सब आरम्भ दोष से ढके हैं, जैसे अग्नि धुएँ से।”"
               },
               "anvaya": "कौन्तेय! सदोषम् अपि सहजं कर्म न त्यजेत्; सर्वारम्भाः हि धूमेन अग्निः इव दोषेण आवृताः।",
               "anvaya_iast": "kaunteya! sadoṣam api sahajaṃ karma na tyajet; sarvārambhāḥ hi dhūmena agniḥ iva doṣeṇa āvṛtāḥ."
@@ -7745,9 +7745,9 @@
             "hi": "ब्रह्म कैसे प्राप्त होता है"
           },
           "descs": {
-            "en": "Kṛṣṇa now turns to how someone perfected in this way reaches Brahman, the highest state of knowledge.",
-            "ne": "अब कृष्ण भन्नुहुन्छ, यस्तो सिद्धि पाएको व्यक्ति ज्ञानको परम अवस्था ब्रह्मसम्म कसरी पुग्छ।",
-            "hi": "अब कृष्ण बताते हैं कि ऐसी सिद्धि पाया व्यक्ति ज्ञान की परम अवस्था ब्रह्म तक कैसे पहुँचता है।"
+            "en": "Learn from me in brief, O son of Kuntī, how one who has reached this perfection attains Brahman, the supreme consummation of knowledge.",
+            "ne": "हे कुन्तीपुत्र, यो सिद्धि प्राप्त गरेको व्यक्तिले ज्ञानको परा निष्ठा ब्रह्मलाई कसरी पाउँछ, त्यो मबाट संक्षेपमा जान।",
+            "hi": "हे कुन्तीपुत्र, यह सिद्धि प्राप्त किया व्यक्ति ज्ञान की परा निष्ठा ब्रह्म को कैसे पाता है, वह मुझसे संक्षेप में जान।"
           },
           "sutras": [
             {
@@ -7816,7 +7816,7 @@
                       "nibodha",
                       "know",
                       "जान",
-                      "जानो"
+                      "जान"
                     ],
                     [
                       "मे",
@@ -7916,9 +7916,9 @@
             "hi": "इन्द्रिय-विषय और राग-द्वेष त्यागकर"
           },
           "descs": {
-            "en": "First part of the path: a purified intellect, firm self-control, letting go of sense-objects, desire and hatred.",
-            "ne": "मार्गको पहिलो भाग: शुद्ध बुद्धि, धैर्यले आत्मसंयम, इन्द्रिय-विषयको त्याग, राग र द्वेषको त्याग।",
-            "hi": "मार्ग का पहला भाग: शुद्ध बुद्धि, धैर्य से आत्मसंयम, विषयों का त्याग, राग और द्वेष का त्याग।"
+            "en": "Endowed with a purified intellect, restraining the self with firm resolve, relinquishing sound and other sense-objects, and casting aside attraction and aversion—",
+            "ne": "विशुद्ध बुद्धिले युक्त भई, धैर्यद्वारा आत्मालाई संयममा राखेर, शब्द आदि विषय त्यागेर र राग-द्वेष हटाएर—",
+            "hi": "विशुद्ध बुद्धि से युक्त होकर, धैर्य से आत्मा को संयमित कर, शब्द आदि विषयों को त्यागकर और राग-द्वेष को हटाकर—"
           },
           "sutras": [
             {
@@ -8073,9 +8073,9 @@
             "hi": "एकान्त, अल्पाहार, संयत वाणी"
           },
           "descs": {
-            "en": "It continues: a quiet place, simple food, restrained speech, body and mind, and constant meditation.",
-            "ne": "निरन्तर: एकान्त वास, थोरै भोजन, वाणी, शरीर र मनको संयम, सधैँ ध्यान र वैराग्यको आश्रय।",
-            "hi": "आगे: एकांत वास, अल्प भोजन, वाणी, शरीर और मन का संयम, और निरंतर ध्यान।"
+            "en": "dwelling in solitude, eating lightly, controlling speech, body, and mind, ever intent on the yoga of meditation, and taking refuge in dispassion—",
+            "ne": "एकान्त सेवी भई, मिताहारी रहेर, वाणी, शरीर र मनलाई वशमा राखी, सधैँ ध्यानयोगमा तत्पर भई वैराग्यको आश्रय लिएर—",
+            "hi": "एकांत-सेवी होकर, मिताहारी रहकर, वाणी, शरीर और मन को वश में रखकर, सदा ध्यानयोग में तत्पर हो वैराग्य का आश्रय लेकर—"
           },
           "sutras": [
             {
@@ -8188,9 +8188,9 @@
             "hi": "अहंकार, बल और ममता से मुक्त"
           },
           "descs": {
-            "en": "Free of ego, force, pride, desire, anger and possessiveness, and at peace, one becomes fit to become Brahman.",
-            "ne": "अहङ्कार, बल, दर्प, कामना, क्रोध र परिग्रह छोडेर शान्त भएको व्यक्ति ब्रह्म हुन योग्य हुन्छ।",
-            "hi": "अहंकार, बल, दर्प, कामना, क्रोध और परिग्रह छोड़कर शांत हुआ व्यक्ति ब्रह्म होने योग्य बनता है।"
+            "en": "forsaking egoism, force, arrogance, desire, anger, and possessiveness, free from 'mine' and at peace—such a person becomes fit for realizing Brahman.",
+            "ne": "अहङ्कार, बल, दर्प, काम, क्रोध र परिग्रह त्यागेर, ममत्वरहित र शान्त भएको व्यक्ति ब्रह्मभावका लागि योग्य बन्छ।",
+            "hi": "अहंकार, बल, दर्प, काम, क्रोध और परिग्रह को त्यागकर, ममत्वरहित और शांत हुआ पुरुष ब्रह्मभाव के योग्य बन जाता है।"
           },
           "sutras": [
             {
@@ -8333,9 +8333,9 @@
         "hi": "ब्रह्मप्रसन्नता से परा भक्ति की ओर"
       },
       "descs": {
-        "en": "Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once.",
-        "ne": "ब्रह्मभूत, प्रसन्नचित्त, शोक-आकाङ्क्षारहित र सबैमा समभाव भएको व्यक्तिले कृष्णको परा भक्ति पाउँछ। त्यही भक्तिले उहाँलाई यथार्थ जानेर उहाँमै प्रवेश गर्छ।",
-        "hi": "ब्रह्मभूत, प्रसन्नचित्त, शोक-आकांक्षा से रहित और सबमें समभाव वाला व्यक्ति कृष्ण की परा भक्ति पाता है। उसी भक्ति से उन्हें यथार्थ जानकर उन्हीं में प्रवेश करता है।"
+        "en": "Having become Brahman, serene within, neither grieving nor craving, and equal toward all beings, one attains supreme devotion to me. By that devotion one knows me in truth—how great and who I am—and enters into me at once.",
+        "ne": "ब्रह्मभूत र प्रसन्नचित्त भई शोक र आकाङ्क्षारहित तथा सबै प्राणीमा समदर्शी बनेको व्यक्तिले मप्रति पराभक्ति पाउँछ। त्यही भक्तिद्वारा म को हुँ र कति महान् छु भनी तत्त्वतः जानेर ऊ तत्काल ममा प्रवेश गर्छ।",
+        "hi": "ब्रह्मभूत और प्रसन्नचित्त होकर शोक व आकांक्षा से रहित तथा सब प्राणियों में समदर्शी बना पुरुष मेरी पराभक्ति पाता है। उसी भक्ति से मैं कौन और कितना महान हूँ यह तत्त्वतः जानकर वह तत्काल मुझमें प्रवेश करता है।"
       },
       "parts": [
         {
@@ -8346,9 +8346,9 @@
             "hi": "ब्रह्मभूत समदर्शी को परम भक्ति प्राप्त होती है"
           },
           "descs": {
-            "en": "One who has become Brahman is serene, neither grieves nor craves, sees all beings alike, and gains supreme devotion to Kṛṣṇa.",
-            "ne": "ब्रह्म भएको प्रसन्नचित्त व्यक्तिले न शोक गर्छ न इच्छा; सबैमा समभाव राखेर कृष्णप्रति परम भक्ति पाउँछ।",
-            "hi": "ब्रह्म हुआ प्रसन्नचित्त व्यक्ति न शोक करता है, न इच्छा; सबमें समभाव रखकर कृष्ण की परम भक्ति पाता है।"
+            "en": "Having become Brahman and serene in self, one neither grieves nor craves; equal toward all beings, one attains supreme devotion to me.",
+            "ne": "ब्रह्मभूत र प्रसन्नचित्त भएको व्यक्ति न शोक गर्छ न आकाङ्क्षा; सबै प्राणीमा समभाव राख्दै उसले मप्रति पराभक्ति प्राप्त गर्छ।",
+            "hi": "ब्रह्मभूत और प्रसन्नचित्त हुआ पुरुष न शोक करता है न आकांक्षा; सब प्राणियों में समभाव रखते हुए वह मेरी पराभक्ति प्राप्त करता है।"
           },
           "sutras": [
             {
@@ -8496,9 +8496,9 @@
             "hi": "भक्ति से मुझे जानता; जानकर मुझमें प्रवेश करता है"
           },
           "descs": {
-            "en": "Through devotion he knows Kṛṣṇa as he truly is, and having known him, enters him at once.",
-            "ne": "भक्तिले ऊ कृष्णलाई उहाँ जस्ता हुनुहुन्छ त्यस्तै जान्छ, र जानेपछि तुरुन्तै उहाँमा प्रवेश गर्छ।",
-            "hi": "भक्ति से वह कृष्ण को वैसे ही जानता है जैसे वे हैं, और जानकर तुरंत उनमें प्रवेश करता है।"
+            "en": "Through devotion one comes to know me in truth—how great and who I am; then, knowing me in truth, one enters into me immediately after.",
+            "ne": "भक्तिद्वारा उसले म कति र को हुँ भनी मलाई तत्त्वतः जान्दछ; अनि मलाई यथार्थमा जानेर तुरुन्तै ममा प्रवेश गर्छ।",
+            "hi": "भक्ति के द्वारा वह मैं कितना और कौन हूँ यह तत्त्वतः जानता है; और मुझे यथार्थ रूप से जानकर तत्काल मुझमें प्रवेश कर जाता है।"
           },
           "sutras": [
             {
@@ -8651,8 +8651,8 @@
               },
               "paras": {
                 "en": "“Through that devotion he truly knows me — what and who I am; and knowing me truly, he enters me at once.”",
-                "ne": "त्यही भक्तिले उसले मलाई साँच्चिकै चिन्छ — म को हुँ, कस्तो छु। चिनेपछि सोझै ममा समाहित हुन्छ।",
-                "hi": "इसी प्रेम से वह मुझे सचमुच पहचान लेता है — कि मैं कौन हूँ, कैसा हूँ। और पहचानते ही सीधे मुझ में घुल जाता है।"
+                "ne": "“त्यही भक्तिद्वारा उसले मलाई यथार्थमा चिन्छ — म कति र को हुँ; अनि मलाई तत्त्वतः जानेर ऊ तुरुन्तै ममा प्रवेश गर्छ।”",
+                "hi": "“इसी प्रेम-भक्ति के बल पर वह मुझे भीतर से पहचान लेता है — कि मेरा स्वरूप क्या है और मैं कौन हूँ; और यह रहस्य खुलते ही वह सीधा मुझमें समा जाता है।”"
               },
               "anvaya": "भक्त्या माम् अभिजानाति — यावान् यः च अस्मि तत्त्वतः; ततः मां तत्त्वतः ज्ञात्वा तदनन्तरं विशते।",
               "anvaya_iast": "bhaktyā mām abhijānāti — yāvān yaḥ ca asmi tattvataḥ; tataḥ māṃ tattvataḥ jñātvā tadanantaraṃ viśate."
@@ -8669,9 +8669,9 @@
         "hi": "सब कर्म सौंपो और कृपा से कठिनाई पार करो"
       },
       "descs": {
-        "en": "Taking refuge in Kṛṣṇa, mentally dedicate every action to him and attain the eternal state by grace. Keep your mind fixed on him to cross every obstacle; refusing to listen out of ego leads to ruin.",
-        "ne": "कृष्णको आश्रय लिएर सबै कर्म मनले अर्पण गर र कृपाले शाश्वत पद पाऊ। उहाँमा चित्त राखे सबै कठिनाइ पार हुन्छन्; अहङ्कारले नसुने विनाश हुन्छ।",
-        "hi": "कृष्ण का आश्रय लेकर सब कर्म मन से अर्पित करो और कृपा से शाश्वत पद पाओ। उनमें चित्त रखने से सब कठिनाई पार होती है; अहंकार से न सुनने पर विनाश होता है।"
+        "en": "Taking refuge in me while performing all actions, one reaches the eternal imperishable state by my grace. Surrender every action to me in thought and keep your mind on me to cross all difficulties; if out of ego you refuse to listen, you will perish.",
+        "ne": "मेरो शरण लिई सदा सबै कर्म परायण रहँदा पनि मेरो कृपाले शाश्वत अविनाशी पद पाइन्छ। मनले सबै कर्म ममा अर्पण गरी ममा चित्त राखे मेरो कृपाले सबै सङ्कट तरिन्छ; अहङ्कारले नसुन्यौ भने विनाश हुनेछ।",
+        "hi": "मेरी शरण लेकर सदा सब कर्म करते हुए भी मेरी कृपा से शाश्वत अविनाशी पद मिलता है। मन से सब कर्म मुझमें समर्पित कर मुझमें चित्त रखने से मेरी कृपा द्वारा सब संकट पार होते हैं; अहंकारवश न सुनने पर विनाश होगा।"
       },
       "parts": [
         {
@@ -8682,9 +8682,9 @@
             "hi": "मेरी कृपा से नित्य अवस्था"
           },
           "descs": {
-            "en": "Even while doing every action, one who takes refuge in Kṛṣṇa reaches the eternal state by his grace.",
-            "ne": "सबै कर्म गरिरहँदा पनि कृष्णको शरण लिनेले उहाँको कृपाले शाश्वत अविनाशी पद पाउँछ।",
-            "hi": "सब कर्म करते हुए भी कृष्ण की शरण लेने वाला उनकी कृपा से शाश्वत अविनाशी पद पाता है।"
+            "en": "Even while performing all actions at all times, one who takes refuge in me reaches the eternal, imperishable state by my grace.",
+            "ne": "सदा सबै कर्म गरिरहँदा पनि मेरो आश्रय लिने व्यक्तिले मेरो कृपाले शाश्वत अविनाशी पद पाउँछ।",
+            "hi": "सदा सब कर्म करते हुए भी मेरा आश्रय लेने वाला पुरुष मेरी कृपा से शाश्वत अविनाशी पद पाता है।"
           },
           "sutras": [
             {
@@ -8818,9 +8818,9 @@
             "hi": "सब कर्म मुझमें समर्पण"
           },
           "descs": {
-            "en": "Arjuna is told to offer all actions to Kṛṣṇa in thought, hold him as the highest aim, and keep his mind fixed on him through discernment.",
-            "ne": "अर्जुनलाई सबै कर्म मनले कृष्णमा अर्पण गर्न, उहाँलाई नै परम लक्ष्य मान्न र विवेकयोगद्वारा चित्त उहाँमै स्थिर राख्न भनिन्छ।",
-            "hi": "अर्जुन से कहा जाता है कि मन से सब कर्म कृष्ण को अर्पित करे, उन्हें परम लक्ष्य माने और विवेकयोग से चित्त उनमें टिकाए।"
+            "en": "Surrendering all actions to me in thought, holding me as the supreme goal, and relying on the yoga of discernment, keep your mind ever fixed on me.",
+            "ne": "मनले सबै कर्म ममा अर्पण गरेर, मलाई नै परम लक्ष्य मानी बुद्धियोगको आश्रय लिएर सदा ममा चित्त लगाऊ।",
+            "hi": "मन से सब कर्म मुझमें समर्पित करके, मुझे ही परम लक्ष्य मान बुद्धियोग का आश्रय लेकर सदा मुझमें चित्त रख।"
           },
           "sutras": [
             {
@@ -8926,7 +8926,7 @@
                       "bhava",
                       "be",
                       "होऊ",
-                      "बनो"
+                      "बन"
                     ]
                   ]
                 }
@@ -8954,9 +8954,9 @@
             "hi": "मुझमें मन से संकट पार; अहंकार से न सुनने पर विनाश"
           },
           "descs": {
-            "en": "With his mind on Kṛṣṇa, Arjuna will cross every difficulty by grace; if ego makes him refuse to listen, he will be lost.",
-            "ne": "कृष्णमा चित्त राखे अर्जुन उहाँको कृपाले सबै कठिनाइ पार गर्छन्; अहङ्कारले नसुने भने नष्ट हुन्छन्।",
-            "hi": "कृष्ण में चित्त रखने पर अर्जुन उनकी कृपा से सब कठिनाइयाँ पार करेगा; अहंकार से न सुनने पर नष्ट हो जाएगा।"
+            "en": "With your mind fixed on me, you shall cross all difficulties by my grace; but if out of ego you will not listen, you shall perish.",
+            "ne": "ममा चित्त राख्यौ भने तिमी मेरो कृपाले सबै सङ्कट पार गर्नेछौ; तर अहङ्कारवश मेरो कुरा सुनिनौ भने नष्ट हुनेछौ।",
+            "hi": "मुझमें चित्त रखेगा तो तू मेरी कृपा से सब संकट पार कर जाएगा; किंतु यदि अहंकारवश नहीं सुनेगा तो नष्ट हो जाएगा।"
           },
           "sutras": [
             {
@@ -9004,7 +9004,7 @@
                       "tariṣyasi",
                       "you will cross",
                       "पार गर्नेछौ",
-                      "पार करोगे"
+                      "पार करेगा"
                     ]
                   ]
                 },
@@ -9033,7 +9033,7 @@
                       "tvam",
                       "you",
                       "तिमी",
-                      "तुम"
+                      "तू"
                     ],
                     [
                       "अहंकारात्",
@@ -9062,7 +9062,7 @@
                       "śroṣyasi",
                       "will listen",
                       "सुन्नेछौ",
-                      "सुनोगे"
+                      "सुनेगा"
                     ],
                     [
                       "विनङ्क्ष्यसि",
@@ -9082,7 +9082,7 @@
               "paras": {
                 "en": "“With your mind fixed on me, you will cross all obstacles by my grace. But if, in ego, you refuse — you will be lost.”",
                 "ne": "“हृदय मतिर लगायौ भने मेरै अनुग्रहले हरेक सङ्कट तर्नेछौ; तर घमण्डमा परेर मेरो कुरा टार्‍यौ भने तिम्रो पतन निश्चित छ।”",
-                "hi": "मन मुझ पर टिका रहा तो मेरी कृपा से हर अड़चन पार हो जाएगी। पर अकड़ में आकर अनसुना किया, तो तू कहीं का न रहेगा।"
+                "hi": "“मन मुझ पर टिका रहा तो मेरी कृपा से तू सब संकट पार कर जाएगा; पर यदि अहंकार से मेरी बात न सुनेगा, तो नष्ट हो जाएगा।”"
               },
               "anvaya": "मच्चित्तः मत्प्रसादात् सर्वदुर्गाणि तरिष्यसि; अथ चेत् त्वम् अहङ्कारात् न श्रोष्यसि, विनङ्क्ष्यसि।",
               "anvaya_iast": "maccittaḥ matprasādāt sarvadurgāṇi tariṣyasi; atha cet tvam ahaṅkārāt na śroṣyasi, vinaṅkṣyasi."
@@ -9112,9 +9112,9 @@
             "hi": "स्वभाव ही चलाएगा"
           },
           "descs": {
-            "en": "His resolve “I will not fight” is empty: it comes from ego, and his own nature will compel him anyway.",
-            "ne": "अर्जुनको “म लड्दिनँ” भन्ने निश्चय अहङ्कारबाट आएको र व्यर्थ छ; उनको स्वभावले उनलाई बाध्य पार्नेछ।",
-            "hi": "अर्जुन का “मैं नहीं लड़ूँगा” का निश्चय अहंकार से आया है और व्यर्थ है; उसका स्वभाव उसे बाध्य करेगा।"
+            "en": "If out of ego you think, “I will not fight,” your resolve is in vain; your own nature will compel you.",
+            "ne": "यदि अहङ्कारको आश्रय लिएर “म युद्ध गर्दिनँ” भनी सोच्छौ भने तिम्रो त्यो निश्चय व्यर्थ छ; तिम्रो प्रकृतिले नै तिमीलाई बाध्य पार्नेछ।",
+            "hi": "यदि अहंकार का आश्रय लेकर तू सोचता है कि “मैं युद्ध नहीं करूँगा”, तो तेरा यह निश्चय व्यर्थ है; तेरी प्रकृति ही तुझे विवश करेगी।"
           },
           "sutras": [
             {
@@ -9219,7 +9219,7 @@
                       "te",
                       "your",
                       "तिम्रो",
-                      "तुम्हारा"
+                      "तेरा"
                     ]
                   ]
                 },
@@ -9241,7 +9241,7 @@
                       "tvām",
                       "you",
                       "तिमीलाई",
-                      "तुम्हें"
+                      "तुझे"
                     ],
                     [
                       "नियोक्ष्यति",
@@ -9260,7 +9260,7 @@
               },
               "paras": {
                 "en": "“If, full of ego, you think, 'I will not fight' — that resolve is futile; your own nature will force you.”",
-                "ne": "‘म लड्दिनँ’ भनी अहंकारले अड्डी कस्यौ भने त्यो निर्णय टिक्दैन — तिम्रै स्वभावले तिमीलाई घिसारेर लैजान्छ।",
+                "ne": "“‘म लड्दिनँ’ भनी अहङ्कारको आडमा सोच्छौ भने तिम्रो त्यो निश्चय व्यर्थ छ — तिम्रै प्रकृतिले तिमीलाई कर्ममा बाध्य पार्नेछ।”",
                 "hi": "“यदि अहंकार से ‘मैं नहीं लड़ूँगा’ सोचता है, तो वह संकल्प निरर्थक है; तेरी अपनी प्रकृति ही तुझे ज़बरदस्ती कराएगी।”"
               },
               "anvaya": "यत् अहङ्कारम् आश्रित्य न योत्स्ये इति मन्यसे, एषः ते व्यवसायः मिथ्या; प्रकृतिः त्वां नियोक्ष्यति।",
@@ -9276,9 +9276,9 @@
             "hi": "तुम्हारा अपना स्वभाव तुम्हें विवश करेगा"
           },
           "descs": {
-            "en": "Bound by action born of his own nature, he will helplessly do what he now refuses to do.",
-            "ne": "आफ्नै स्वभावले जन्माएको कर्मले बाँधिएर, अहिले गर्न नचाहेको काम पनि उनी विवश भएर गर्नेछन्।",
-            "hi": "अपने स्वभाव से जन्मे कर्म से बँधा वह विवश होकर वही करेगा जो अभी करना नहीं चाहता।"
+            "en": "Bound by your own duty born of your nature, O son of Kuntī, even what out of delusion you do not wish to do, you will do helplessly.",
+            "ne": "हे कुन्तीपुत्र, आफ्नै स्वभावजन्य कर्मले बाँधिएर मोहवश जे तिमी गर्न चाहँदैनौ, त्यो पनि विवश भई गर्नेछौ।",
+            "hi": "हे कुन्तीपुत्र, अपने स्वभावजन्य कर्म से बँधकर मोहवश जो तू करना नहीं चाहता, उसे भी विवश होकर करेगा।"
           },
           "sutras": [
             {
@@ -9391,7 +9391,7 @@
                       "kariṣyasi",
                       "you will do",
                       "गर्नेछौ",
-                      "करोगे"
+                      "करेगा"
                     ],
                     [
                       "अवशः",
@@ -9568,7 +9568,7 @@
               },
               "paras": {
                 "en": "“The Lord resides in the heart of every being, spinning all creatures on the wheel of his power, like puppets on a machine.”",
-                "ne": "हरेक प्राणीको मुटुभित्र ईश्वर बस्नुभएको छ, अर्जुन; यन्त्रमा राखिएका पुतली घुमेझैँ, उहाँकै मायाले सबैलाई घुमाइरहन्छ।",
+                "ne": "“हे अर्जुन, ईश्वर सबै प्राणीको हृदयमा वास गर्नुहुन्छ र यन्त्रमा चढाएका पुतलीझैँ आफ्नो मायाले सबै प्राणीलाई घुमाउनुहुन्छ।”",
                 "hi": "“भगवान् हर प्राणी के हृदय में रहते हैं, अपनी शक्ति के चक्र पर सब प्राणियों को, यन्त्र पर चढ़ी पुतलियों की तरह, घुमाते हैं।”"
               },
               "anvaya": "अर्जुन! ईश्वरः सर्वभूतानां हृद्देशे तिष्ठति, मायया यन्त्रारूढानि सर्वभूतानि भ्रामयन्।",
@@ -9584,9 +9584,9 @@
             "hi": "सर्वभाव से उसकी शरण ले"
           },
           "descs": {
-            "en": "The answer is to take refuge in him with one’s whole being, and so reach supreme peace and the eternal abode.",
-            "ne": "उपाय: सम्पूर्ण भावले उहाँकै शरण लिनू; त्यसबाट परम शान्ति र शाश्वत धाम प्राप्त हुन्छ।",
-            "hi": "उपाय: पूरे भाव से उन्हीं की शरण लेना; उससे परम शांति और शाश्वत धाम मिलता है।"
+            "en": "Take refuge in Him alone with all your being, O Bhārata; by His grace you shall attain supreme peace and the eternal abode.",
+            "ne": "हे भारत, सर्वभावले केवल उनै ईश्वरको शरण जाऊ; उनको कृपाले तिमीले परम शान्ति र शाश्वत स्थान पाउनेछौ।",
+            "hi": "हे भारत, सर्वभाव से केवल उन्हीं ईश्वर की शरण जा; उनकी कृपा से तू परम शांति और शाश्वत स्थान प्राप्त करेगा।"
           },
           "sutras": [
             {
@@ -9734,9 +9734,9 @@
             "hi": "भली-भाँति विचार कर जो चाहो करो"
           },
           "descs": {
-            "en": "Kṛṣṇa has now given the secret of secrets, and invites Arjuna to think it over fully and then choose freely.",
-            "ne": "कृष्णले गोप्यभन्दा पनि गोप्य ज्ञान दिइसक्नुभयो; अब अर्जुनलाई राम्ररी विचार गरी स्वतन्त्र रूपमा निर्णय गर्न भन्नुहुन्छ।",
-            "hi": "कृष्ण रहस्य से भी गुह्य ज्ञान दे चुके; अब अर्जुन से पूरी तरह विचार करके स्वतंत्र निर्णय लेने को कहते हैं।"
+            "en": "Thus I have declared to you knowledge more secret than any secret; reflect on it fully without reserve, and then act as you wish.",
+            "ne": "यसरी मैले तिमीलाई गोप्यभन्दा पनि गोप्य ज्ञान बताएँ; यसमा पूर्ण रूपले विचार गर र जस्तो चाहन्छौ त्यस्तै गर।",
+            "hi": "इस प्रकार मैंने तुझसे गुह्य से भी गुह्यतर ज्ञान कहा; इस पर पूरी तरह विचार कर और जैसा चाहता है वैसा कर।"
           },
           "sutras": [
             {
@@ -9870,7 +9870,7 @@
                       "kuru",
                       "do",
                       "गर",
-                      "करो"
+                      "कर"
                     ]
                   ]
                 }
@@ -9900,9 +9900,9 @@
         "hi": "अंतिम प्रतिज्ञा: शरण लो, शोक मत करो"
       },
       "descs": {
-        "en": "Out of deep love, Kṛṣṇa shares his supreme word: fix your mind on him, be devoted, worship, and bow. Abandon all dharmas and take refuge in him alone—he promises freedom from all sin; do not grieve.",
-        "ne": "अत्यन्त प्रिय भएकाले कृष्ण परमगुह्य वचन दिनुहुन्छ—मन लगाऊ, भक्त बन, पूजा र नमन गर। सबै धर्म छोडी केवल उहाँको शरण आऊ—सबै पापबाट मुक्तिको प्रतिज्ञा छ, शोक नगर।",
-        "hi": "अत्यंत प्रिय होने से कृष्ण परमगुह्य वचन देते हैं—मन लगाओ, भक्त बनो, पूजा और नमन करो। सब धर्म छोड़कर केवल उनकी शरण जाओ—सब पापों से मुक्ति की प्रतिज्ञा है, शोक मत करो।"
+        "en": "Hear again my supreme and most secret word, for you are dearly loved by me: fix your mind on me, be my devotee, worship me, and bow to me. Abandon all dharmas and take refuge in me alone—I will free you from all sins; do not grieve.",
+        "ne": "तिमी मलाई अत्यन्त प्रिय छौ, त्यसैले मेरो सर्वगुह्यतम परम वचन फेरि सुन—ममा मन लगाऊ, मेरो भक्त बन, मेरो पूजा गर र मलाई प्रणाम गर। सबै धर्म त्यागेर केवल मेरो शरण आऊ—म तिमीलाई सबै पापबाट मुक्त गर्नेछु, शोक नगर।",
+        "hi": "तू मुझे अत्यंत प्रिय है, इसलिए मेरा सर्वगुह्यतम परम वचन फिर सुन—मुझमें मन लगा, मेरा भक्त बन, मेरा पूजन कर और मुझे प्रणाम कर। सब धर्मों को त्यागकर केवल मेरी शरण आ—मैं तुझे सब पापों से मुक्त करूँगा, शोक मत कर।"
       },
       "parts": [
         {
@@ -9913,9 +9913,9 @@
             "hi": "मेरा परमगुह्य वचन फिर सुनो—तुम मुझे अति प्रिय हो"
           },
           "descs": {
-            "en": "A closing movement begins: out of love for Arjuna, Kṛṣṇa speaks the most secret word once more, for his good.",
-            "ne": "अन्तिम खण्ड सुरु: प्रेमवश कृष्ण अर्जुनको हितका लागि परम रहस्यको वचन फेरि भन्नुहुन्छ।",
-            "hi": "अंतिम खंड आरंभ: प्रेमवश कृष्ण अर्जुन के हित के लिए परम रहस्य का वचन फिर कहते हैं।"
+            "en": "Hear again my supreme word, the most secret of all; because you are deeply dear to me, I shall speak what is for your good.",
+            "ne": "सबैभन्दा गोप्य मेरो परम वचन फेरि सुन; तिमी मलाई अत्यन्त प्रिय छौ, त्यसैले म तिम्रो हितका लागि भन्दैछु।",
+            "hi": "सबसे गुह्य मेरा परम वचन फिर सुन; तू मुझे अत्यंत प्रिय है, इसलिए मैं तेरे हित की बात कहूँगा।"
           },
           "sutras": [
             {
@@ -9956,7 +9956,7 @@
                       "śṛṇu",
                       "hear",
                       "सुन",
-                      "सुनो"
+                      "सुन"
                     ],
                     [
                       "मे",
@@ -9999,7 +9999,7 @@
                       "asi",
                       "you are",
                       "छौ",
-                      "हो"
+                      "है"
                     ],
                     [
                       "मे",
@@ -10049,7 +10049,7 @@
                       "te",
                       "for your",
                       "तिम्रो",
-                      "तुम्हारा"
+                      "तेरे"
                     ],
                     [
                       "हितम्",
@@ -10084,9 +10084,9 @@
             "hi": "मन मुझमें रखो, भक्त बनो"
           },
           "descs": {
-            "en": "He asks for a mind fixed on him, devotion, worship and bowing, and promises that Arjuna will reach him.",
-            "ne": "मन उहाँमै लगाउने, भक्त हुने, पूजा गर्ने र नमस्कार गर्नेले उहाँलाई पाउँछ भन्ने वचन दिनुहुन्छ।",
-            "hi": "मन उनमें लगाने, भक्त बनने, पूजा और नमस्कार करने वाला उन्हें पाता है — ऐसा वे वचन देते हैं।"
+            "en": "Fix your mind on me, be my devotee, worship me, and bow to me; you shall surely come to me—I promise you truly, for you are dear to me.",
+            "ne": "ममा मन लगाऊ, मेरो भक्त बन, मेरो पूजा गर र मलाई नमस्कार गर; तिमी निश्चय नै मकहाँ आउनेछौ—म तिमीलाई सत्य प्रतिज्ञा गर्छु, किनकि तिमी मलाई प्रिय छौ।",
+            "hi": "मुझमें मन लगा, मेरा भक्त बन, मेरा पूजन कर और मुझे प्रणाम कर; तू निश्चय ही मुझे प्राप्त होगा—मैं तुझसे सत्य प्रतिज्ञा करता हूँ, क्योंकि तू मुझे प्रिय है।"
           },
           "sutras": [
             {
@@ -10112,7 +10112,7 @@
                       "bhava",
                       "be",
                       "होऊ",
-                      "बनो"
+                      "बन"
                     ],
                     [
                       "मद्भक्तः",
@@ -10177,7 +10177,7 @@
                       "eṣyasi",
                       "you will come",
                       "आउनेछौ",
-                      "आओगे"
+                      "आएगा"
                     ],
                     [
                       "सत्यम्",
@@ -10220,7 +10220,7 @@
                       "asi",
                       "you are",
                       "छौ",
-                      "हो"
+                      "है"
                     ],
                     [
                       "मे",
@@ -10240,7 +10240,7 @@
               "paras": {
                 "en": "“Set your heart on me, worship me, sacrifice to me, bow to me — you will surely reach me. This I promise, for you are dear to me.”",
                 "ne": "“हृदय ममै टिकाऊ, मेरो भक्त होऊ, यज्ञ-अर्पण गर र प्रणाम गर — तिमी पक्कै मसम्म पुग्नेछौ। मेरो यो साँचो वाचा हो, तिमी मलाई अति प्रिय छौ।”",
-                "hi": "मन मुझ पर टिका, प्रेम मुझसे, अर्पण मुझे, सिर मेरे आगे — तू मुझ तक पहुँचेगा ही। यह मेरा वादा है, क्योंकि तू मुझे प्यारा है।"
+                "hi": "“मन मुझ पर टिका, मेरा भक्त बन, मेरा पूजन कर और मुझे प्रणाम कर — तू निश्चय ही मुझ तक पहुँचेगा। यह मेरी सच्ची प्रतिज्ञा है, क्योंकि तू मुझे प्रिय है।”"
               },
               "anvaya": "मन्मनाः भव, मद्भक्तः, मद्याजी, मां नमस्कुरु; माम् एव एष्यसि, सत्यं ते प्रतिजाने — प्रियः मे असि।",
               "anvaya_iast": "manmanāḥ bhava, madbhaktaḥ, madyājī, māṃ namaskuru; mām eva eṣyasi, satyaṃ te pratijāne — priyaḥ me asi."
@@ -10255,9 +10255,9 @@
             "hi": "सब धर्म छोड़ मेरी शरण आओ; मैं पापों से मुक्त करूँगा"
           },
           "descs": {
-            "en": "The climax: give up all dharma and adharma — even the sense of being the doer — take refuge in Kṛṣṇa alone, and be freed from sin.",
-            "ne": "चरम बिन्दु: सबै धर्म र अधर्म — कर्ता हुँ भन्ने भाव समेत — छोडेर कृष्णकै शरण लिए सबै पापबाट मुक्ति मिल्छ।",
-            "hi": "चरम बिंदु: सब धर्म और अधर्म — कर्ता होने का भाव भी — छोड़कर केवल कृष्ण की शरण लेने से सब पापों से मुक्ति मिलती है।"
+            "en": "Abandoning all dharmas, take refuge in me alone; I will free you from all sins—do not grieve.",
+            "ne": "सबै धर्महरू परित्याग गरेर केवल म एकको शरणमा आऊ; म तिमीलाई सबै पापहरूबाट मुक्त गर्नेछु—शोक नगर।",
+            "hi": "सब धर्मों को परित्याग कर केवल मुझ एक की शरण में आ; मैं तुझे सब पापों से मुक्त करूँगा—शोक मत कर।"
           },
           "sutras": [
             {
@@ -10407,9 +10407,9 @@
         "hi": "यह संवाद कौन पाए, सिखाए और सुने"
       },
       "descs": {
-        "en": "Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Teaching devotees brings supreme love, studying is knowledge-worship, and even the faithful listener is freed.",
-        "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा कृष्णमा दोष देख्नेलाई यो उपदेश नदेऊ। भक्तलाई सिकाउने सबैभन्दा प्रिय हुन्छन्, अध्ययन ज्ञानयज्ञ हो, र श्रद्धावान् श्रोता पनि मुक्त हुन्छ।",
-        "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या कृष्ण में दोष देखने वाले को यह उपदेश न दो। भक्तों को सिखाने वाले सबसे प्रिय हैं, अध्ययन ज्ञानयज्ञ है, और श्रद्धावान श्रोता भी मुक्त होता है।"
+        "en": "Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with me. Teaching my devotees brings my highest love, studying this dialogue worships me through knowledge, and even the faithful listener is freed.",
+        "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा ममा दोष देख्नेलाई यो उपदेश कहिल्यै नदेऊ। मेरा भक्तलाई यो परमगुह्य सिकाउने मलाई सबैभन्दा प्रिय हुन्छ, अध्ययन ज्ञानयज्ञ हो र श्रद्धावान् श्रोता पनि मुक्त हुन्छ।",
+        "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या मुझ कृष्ण में दोष देखने वाले को यह उपदेश कभी न दो। मेरे भक्तों को सिखाने वाला मुझे सबसे प्रिय है, अध्ययन ज्ञानयज्ञ से मेरी पूजा है, और श्रद्धावान श्रोता भी मुक्त होता है।"
       },
       "parts": [
         {
@@ -10420,9 +10420,9 @@
             "hi": "यह उपदेश किसे नहीं देना चाहिए"
           },
           "descs": {
-            "en": "This teaching is not for one without austerity or devotion, who will not listen, or who speaks against Kṛṣṇa.",
-            "ne": "यो उपदेश तपस्या र भक्ति नभएको, सुन्न नचाहने वा कृष्णको निन्दा गर्नेलाई दिनु हुँदैन।",
-            "hi": "यह उपदेश तप और भक्ति से रहित, सुनना न चाहने वाले या कृष्ण की निंदा करने वाले को नहीं देना चाहिए।"
+            "en": "This teaching must never be spoken by you to one without austerity or devotion, to one unwilling to listen and serve, or to one who finds fault with me.",
+            "ne": "तपस्या नभएको, भक्ति नभएको, सुन्न र सेवा गर्न नचाहने वा ममा दोष देख्ने व्यक्तिलाई तिमीले यो उपदेश कहिल्यै भन्नु हुँदैन।",
+            "hi": "तप और भक्ति से रहित, सुनने-सेवा करने से अनिच्छुक या मुझमें दोष देखने वाले को तुझे यह उपदेश कभी नहीं कहना चाहिए।"
           },
           "sutras": [
             {
@@ -10448,7 +10448,7 @@
                       "te",
                       "by you",
                       "तिमीद्वारा",
-                      "तुम्हारे द्वारा"
+                      "तेरे द्वारा"
                     ],
                     [
                       "न",
@@ -10583,7 +10583,7 @@
               "paras": {
                 "en": "“Do not teach this to one who lacks discipline, to the faithless, to the unwilling, or to one who despises me.”",
                 "ne": "“यो शिक्षा अनुशासनहीनलाई, श्रद्धारहितलाई, इच्छुक नभएकालाई वा मलाई घृणा गर्नेलाई नदेऊ।”",
-                "hi": "“यह शिक्षा अनुशासन-रहित को, भक्ति-रहित को, इच्छुक न होने वाले को या मुझसे घृणा करने वाले को मत दो।”"
+                "hi": "“यह शिक्षा अनुशासन-रहित को, भक्ति-रहित को, सुनने को अनिच्छुक को या मुझमें दोष देखने वाले को कभी मत दे।”"
               },
               "anvaya": "इदं ते कदाचन न अतपस्काय, न अभक्ताय, न च अशुश्रूषवे वाच्यं, न च यः माम् अभ्यसूयति।",
               "anvaya_iast": "idaṃ te kadācana na atapaskāya, na abhaktāya, na ca aśuśrūṣave vācyaṃ, na ca yaḥ mām abhyasūyati."
@@ -10598,9 +10598,9 @@
             "hi": "मेरे भक्तों को यह परमगुह्य सिखाने वाला मुझे पाता है"
           },
           "descs": {
-            "en": "Whoever shares it with Kṛṣṇa’s devotees, out of supreme devotion, will surely come to him.",
-            "ne": "कृष्णका भक्तहरूलाई परम भक्तिले यो सुनाउनेले निश्चय उहाँलाई पाउँछ।",
-            "hi": "कृष्ण के भक्तों को परम भक्ति से यह सुनाने वाला निश्चय ही उन्हें पाता है।"
+            "en": "Whoever teaches this supreme secret among my devotees, offering supreme devotion to me, shall without doubt come to me alone.",
+            "ne": "जसले ममा पराभक्ति राखेर मेरा भक्तहरूमाझ यो परम रहस्य सुनाउँछ, ऊ निस्सन्देह मकहाँ नै आउनेछ।",
+            "hi": "जो मुझमें पराभक्ति रखकर मेरे भक्तों में यह परम रहस्य कहेगा, वह निःसंदेह मुझे ही प्राप्त होगा।"
           },
           "sutras": [
             {
@@ -10762,9 +10762,9 @@
             "hi": "पृथ्वी पर उससे प्रिय और हितकारी मेरा और कोई नहीं"
           },
           "descs": {
-            "en": "No one serves Kṛṣṇa better than such a teacher, and none will be dearer to him.",
-            "ne": "त्यस्तो उपदेशकभन्दा बढी कृष्णको सेवा कसैले गर्दैन, र उहाँलाई त्योभन्दा प्रिय कोही हुँदैन।",
-            "hi": "ऐसे उपदेशक से बढ़कर कृष्ण की सेवा कोई नहीं करता, और उन्हें उससे प्रिय कोई नहीं होगा।"
+            "en": "No one among human beings does me dearer service than that teacher, nor shall anyone on earth ever be dearer to me.",
+            "ne": "मानिसहरूमा उसले भन्दा प्रिय सेवा मेरो अरू कसैले गर्दैन, र पृथ्वीमा मलाई उसभन्दा प्रिय अरू कोही हुनेछैन।",
+            "hi": "मनुष्यों में उससे बढ़कर मेरा प्रिय कार्य करने वाला कोई नहीं है, और पृथ्वी पर मुझे उससे अधिक प्रिय दूसरा कोई नहीं होगा।"
           },
           "sutras": [
             {
@@ -10933,9 +10933,9 @@
             "hi": "यह संवाद पढ़ने वाला ज्ञानयज्ञ से मेरी पूजा करता है"
           },
           "descs": {
-            "en": "Even studying this dialogue is worship of Kṛṣṇa by the sacrifice of knowledge.",
-            "ne": "यो पवित्र संवादको अध्ययन गर्नु पनि ज्ञानयज्ञद्वारा कृष्णको पूजा गर्नु हो।",
-            "hi": "इस पवित्र संवाद का अध्ययन करना भी ज्ञानयज्ञ से कृष्ण की पूजा करना है।"
+            "en": "Whoever studies this sacred dialogue of ours—by that person I hold myself worshipped through the sacrifice of knowledge.",
+            "ne": "जसले हाम्रो यो धर्ममय संवादको अध्ययन गर्नेछ, उसद्वारा म ज्ञानयज्ञले पूजित हुनेछु भन्ने मेरो मत छ।",
+            "hi": "जो हमारे इस धर्ममय संवाद का अध्ययन करेगा, उसके द्वारा मैं ज्ञानयज्ञ से पूजित होऊँगा—ऐसा मेरा मत है।"
           },
           "sutras": [
             {
@@ -11283,9 +11283,9 @@
             "hi": "एकाग्र होकर सुना? तुम्हारा मोह मिटा?"
           },
           "descs": {
-            "en": "Kṛṣṇa turns to Arjuna: was this heard with a focused mind, and has the delusion of ignorance gone?",
-            "ne": "कृष्ण अर्जुनतिर फर्कनुहुन्छ: के यो एकाग्र मनले सुनियो, र अज्ञानको मोह नष्ट भयो?",
-            "hi": "कृष्ण अर्जुन की ओर मुड़ते हैं: क्या यह एकाग्र मन से सुना गया, और क्या अज्ञान का मोह नष्ट हुआ?"
+            "en": "Have you heard this with a one-pointed mind, O Pārtha, and has your delusion born of ignorance been destroyed, O Dhanañjaya?",
+            "ne": "हे पार्थ, के तिमीले एकाग्र चित्तले यो सुन्यौ? हे धनञ्जय, के तिम्रो अज्ञानजन्य मोह नष्ट भयो?",
+            "hi": "हे पार्थ, क्या तूने एकाग्र चित्त से यह सुना? हे धनंजय, क्या तेरा अज्ञान-जनित मोह नष्ट हो गया?"
           },
           "sutras": [
             {
@@ -11340,7 +11340,7 @@
                       "tvayā",
                       "by you",
                       "तिमीद्वारा",
-                      "तुमसे"
+                      "तुझसे"
                     ],
                     [
                       "एकाग्रेण",
@@ -11398,7 +11398,7 @@
                       "te",
                       "your",
                       "तिम्रो",
-                      "तुम्हारा"
+                      "तेरा"
                     ],
                     [
                       "धनंजय",
@@ -11433,9 +11433,9 @@
             "hi": "मेरा मोह मिटा, स्मृति लौटी; आपका वचन मानूँगा"
           },
           "descs": {
-            "en": "Arjuna replies: delusion gone, memory regained, doubt dispelled — he will act on Kṛṣṇa’s word.",
-            "ne": "अर्जुन उत्तर दिन्छन्: मोह गयो, स्मृति फर्कियो, शङ्का मेटियो — अब कृष्णको वचन पालन गर्छु।",
-            "hi": "अर्जुन उत्तर देते हैं: मोह नष्ट हुआ, स्मृति लौटी, संदेह मिटा — अब वे कृष्ण का वचन मानेंगे।"
+            "en": "My delusion is destroyed and I have regained memory by your grace, O Acyuta; I stand firm with doubt dispelled, and I shall act according to your word.",
+            "ne": "हे अच्युत, मेरो मोह नष्ट भयो र तपाईंको कृपाले मैले स्मृति पाएँ; अब म संशयरहित भई स्थिर छु र तपाईंको वचन पालन गर्नेछु।",
+            "hi": "हे अच्युत, मेरा मोह नष्ट हो गया और आपकी कृपा से मैंने स्मृति प्राप्त कर ली; अब मैं संशयरहित होकर स्थित हूँ और आपके वचन का पालन करूँगा।"
           },
           "sutras": [
             {
@@ -11626,9 +11626,9 @@
             "hi": "इस प्रकार मैंने यह अद्भुत संवाद सुना"
           },
           "descs": {
-            "en": "Closing the narrative, Sañjaya tells Dhṛtarāṣṭra he has heard this thrilling dialogue between Kṛṣṇa and Arjuna.",
-            "ne": "कथा टुङ्ग्याउँदै सञ्जय धृतराष्ट्रलाई कृष्ण र अर्जुनको यो रोमाञ्चक संवाद आफूले सुनेको बताउँछन्।",
-            "hi": "कथा समेटते हुए संजय धृतराष्ट्र से कहते हैं कि उन्होंने कृष्ण और अर्जुन का यह रोमांचक संवाद सुना।"
+            "en": "Thus I have heard this wondrous, thrilling dialogue between Vāsudeva and the great-souled Pārtha.",
+            "ne": "यसरी मैले वासुदेव र महात्मा पार्थबीचको यो अद्भुत र रोमाञ्चक संवाद सुनेँ।",
+            "hi": "इस प्रकार मैंने वासुदेव और महात्मा पार्थ के बीच का यह अद्भुत और रोमांचक संवाद सुना।"
           },
           "sutras": [
             {
@@ -11790,9 +11790,9 @@
             "hi": "व्यास की कृपा"
           },
           "descs": {
-            "en": "By Vyāsa’s grace he heard the supreme secret of yoga directly from Kṛṣṇa himself.",
-            "ne": "व्यासको कृपाले उनले योगको परम रहस्य कृष्णकै मुखबाट सीधै सुने।",
-            "hi": "व्यास की कृपा से उन्होंने योग का परम रहस्य स्वयं कृष्ण के मुख से सीधे सुना।"
+            "en": "By the grace of Vyāsa I heard this supreme secret of yoga directly from Kṛṣṇa, the Lord of yoga, as He Himself spoke it.",
+            "ne": "व्यासको कृपाले मैले योगेश्वर कृष्ण आफैँले प्रत्यक्ष भन्नुभएको यो परम गोप्य योग सुनेँ।",
+            "hi": "व्यास की कृपा से मैंने योगेश्वर कृष्ण द्वारा स्वयं प्रत्यक्ष कहा गया यह परम गुह्य योग सुना।"
           },
           "sutras": [
             {
@@ -11940,9 +11940,9 @@
             "hi": "स्मरण का आनन्द"
           },
           "descs": {
-            "en": "He rejoices again and again as he recalls the holy conversation.",
-            "ne": "त्यो पवित्र संवाद सम्झँदै उनी बारम्बार आनन्दित हुन्छन्।",
-            "hi": "उस पवित्र संवाद को याद करके वे बार-बार आनंदित होते हैं।"
+            "en": "O king, remembering again and again this wondrous and sacred dialogue of Keśava and Arjuna, I rejoice over and over.",
+            "ne": "हे राजन्, केशव र अर्जुनको यो अद्भुत र पवित्र संवाद बारम्बार सम्झँदै म घरीघरी हर्षित हुन्छु।",
+            "hi": "हे राजन्, केशव और अर्जुन के इस अद्भुत और पुण्य संवाद को बार-बार स्मरण कर मैं बार-बार हर्षित होता हूँ।"
           },
           "sutras": [
             {
@@ -12074,8 +12074,8 @@
               },
               "paras": {
                 "en": "“Recalling again and again this wonderful and sacred dialogue between Keśava and Arjuna, O king, I thrill with joy.”",
-                "ne": "हे राजा, केशव र अर्जुनको यो अचम्मको पवित्र कुराकानी सम्झिँदा-सम्झिँदै मेरो मन पटक-पटक पुलकित हुन्छ।",
-                "hi": "हे राजन्, कृष्ण और अर्जुन की वह अनोखी पावन बातचीत जब-जब याद आती है, मेरा मन फिर-फिर खिल उठता है।"
+                "ne": "“हे राजा, केशव र अर्जुनको यो अद्भुत र पवित्र संवाद बारम्बार सम्झिँदा मेरो मन पटक-पटक पुलकित हुन्छ।”",
+                "hi": "“हे राजन्, केशव और अर्जुन का यह अद्भुत और पावन संवाद बार-बार याद कर मेरा मन फिर-फिर हर्षित हो उठता है।”"
               },
               "anvaya": "राजन्! केशवार्जुनयोः इमम् अद्भुतं पुण्यं संवादं संस्मृत्य संस्मृत्य मुहुः मुहुः हृष्यामि च।",
               "anvaya_iast": "rājan! keśavārjunayoḥ imam adbhutaṃ puṇyaṃ saṃvādaṃ saṃsmṛtya saṃsmṛtya muhuḥ muhuḥ hṛṣyāmi ca."
@@ -12090,9 +12090,9 @@
             "hi": "वह रूप स्मरण कर मैं फिर हर्षित होता हूँ"
           },
           "descs": {
-            "en": "And he is thrilled again and again by remembering Kṛṣṇa’s wondrous form.",
-            "ne": "कृष्णको अद्भुत रूप सम्झँदा पनि उनी फेरि फेरि रोमाञ्चित हुन्छन्।",
-            "hi": "कृष्ण के अद्भुत रूप को याद करके भी वे बार-बार रोमांचित होते हैं।"
+            "en": "And remembering again and again that most wondrous form of Hari, great is my amazement, O king, and I rejoice again and again.",
+            "ne": "र हे राजन्, हरिको त्यो अत्यन्त अद्भुत रूप बारम्बार सम्झेर मलाई महान् विस्मय हुन्छ र म बारम्बार हर्षित हुन्छु।",
+            "hi": "और हे राजन्, हरि के उस अत्यंत अद्भुत रूप को बार-बार स्मरण कर मुझे महान विस्मय होता है और मैं बार-बार हर्षित होता हूँ।"
           },
           "sutras": [
             {
@@ -12261,9 +12261,9 @@
             "hi": "जहाँ कृष्ण और अर्जुन, वहाँ श्री, विजय और ध्रुव नीति"
           },
           "descs": {
-            "en": "The conclusion: where Kṛṣṇa and Arjuna are, there are fortune, victory, prosperity and steady righteousness.",
-            "ne": "निष्कर्ष: जहाँ कृष्ण र अर्जुन हुनुहुन्छ, त्यहाँ श्री, विजय, समृद्धि र स्थिर नीति छन्।",
-            "hi": "निष्कर्ष: जहाँ कृष्ण और अर्जुन हैं, वहीं श्री, विजय, समृद्धि और स्थिर नीति है।"
+            "en": "Wherever Kṛṣṇa, the Lord of yoga, and Pārtha, the wielder of the bow, are present, there abide fortune, victory, prosperity, and unfailing righteousness—such is my conviction.",
+            "ne": "जहाँ योगेश्वर कृष्ण र धनुर्धारी पार्थ हुनुहुन्छ, त्यहाँ श्री, विजय, वैभव र अटल नीति रहन्छन्—यस्तो मेरो निश्चित मत छ।",
+            "hi": "जहाँ योगेश्वर कृष्ण और धनुर्धारी पार्थ हैं, वहीं श्री, विजय, विभूति और अटल नीति हैं—ऐसा मेरा निश्चित मत है।"
           },
           "sutras": [
             {

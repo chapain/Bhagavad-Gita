@@ -774,7 +774,7 @@ want them to survive a regeneration.
 |  | 17.28 | Faithless acts are Asat | Whatever is offered or given without faith, whatever austerity is practised and whatever action is done without faith — is called Asat, O Pārtha; it is naught here or hereafter. | ☐ | ☐ | ☐ |
 
 
-### Chapter 18 — Mokṣa-Sannyāsa Yoga · verses 18.01–18.78 · 78 titles, 2 flagged
+### Chapter 18 — Mokṣa-Sannyāsa Yoga · verses 18.01–18.78 · 78 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
@@ -789,7 +789,7 @@ want them to survive a regeneration.
 |  | 18.09 | Doing it because it ought to be done | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
 |  | 18.10 | Unpleasant acts not hated, pleasant ones not clung to | The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unpleasant action nor clings to pleasant. | ☐ | ☐ | ☐ |
 |  | 18.11 | The embodied cannot abandon action; renounce its fruit | Indeed, the embodied one cannot give up all actions entirely; but he who gives up the fruit of action is called a true renouncer. | ☐ | ☐ | ☐ |
-| ⚑ | 18.12 | Three fruits follow non-renouncers, not renouncers | The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer. | ☐ | ☐ | ☐ |
+|  | 18.12 | Threefold fruit follows non-renouncers, not renouncers | The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer. | ☐ | ☐ | ☐ |
 |  | 18.13 | Learn the five causes | Learn from me, O mighty-armed one, these five causes for the accomplishment of all actions, declared in the philosophy of the end of action: | ☐ | ☐ | ☐ |
 |  | 18.14 | Ground, agent, instruments, efforts and providence | — the seat, the agent, the instruments of various kinds, the various separate efforts, and destiny, the fifth. | ☐ | ☐ | ☐ |
 |  | 18.15 | Five causes underlie action of body, speech and mind | Whatever action a man undertakes with body, speech or mind — rightly or wrongly — these five are its causes. | ☐ | ☐ | ☐ |
@@ -806,7 +806,7 @@ want them to survive a regeneration.
 |  | 18.26 | Sāttvic agent: detached, steady in success or failure | The agent free from attachment, free from ego, firm and zealous, unmoved by success and failure — is declared sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.27 | Rājasic agent: greedy, swayed by joy and grief | The agent full of passion, longing for the fruit of action, greedy, cruel, impure, moved by joy and sorrow — is declared rājasic. | ☐ | ☐ | ☐ |
 |  | 18.28 | Tāmasic agent: unruly, deceitful, stubborn, lazy | The agent undisciplined, vulgar, obstinate, deceitful, malicious, lazy, despondent and procrastinating — is declared tāmasic. | ☐ | ☐ | ☐ |
-| ⚑ | 18.29 | Three kinds of intellect and fortitude | Hear the threefold distinction of intellect and fortitude, declared fully and separately, by the guṇas, O Dhanañjaya. | ☐ | ☐ | ☐ |
+|  | 18.29 | Threefold distinction of intellect and fortitude | Hear the threefold distinction of intellect and fortitude, declared fully and separately, by the guṇas, O Dhanañjaya. | ☐ | ☐ | ☐ |
 |  | 18.30 | Sāttvic intellect knows duty, fear, bondage, freedom | O Pārtha, the intellect that knows action and inaction, what ought and ought not to be done, fear and fearlessness, bondage and liberation — is sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.31 | Rājasic intellect misjudges duty and its opposite | The intellect by which one understands dharma and adharma, and what ought and ought not to be done, incorrectly — that, O Pārtha, is rājasic. | ☐ | ☐ | ☐ |
 |  | 18.32 | Tāmasic intellect takes wrong for right | O Pārtha, the intellect that, enveloped in darkness, takes wrong for right and sees all things perversely — is tāmasic. | ☐ | ☐ | ☐ |
@@ -857,9 +857,6 @@ want them to survive a regeneration.
 |  | 18.77 | Remembering that form, I rejoice again | And remembering again and again that most wondrous form of Hari, my wonder is great, O king — and I rejoice again and again. | ☐ | ☐ | ☐ |
 |  | 18.78 | Where Kṛṣṇa and Arjuna are: prosperity and victory | Wherever Kṛṣṇa, the Lord of yoga, and Pārtha, the archer, are — there are prosperity, victory, glory and unfailing prudence; so I deem. | ☐ | ☐ | ☐ |
 
-* ⚑ **18.12** — number unsupported. Advisory text: “Three fruits follow non-renouncers, not renouncers”
-* ⚑ **18.29** — number unsupported. Advisory text: “Three kinds of intellect and fortitude”
-
 
 ## Theme titles and descriptions (not in the table above)
 
@@ -868,7 +865,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (8)
+### name-not-in-verse — first person: the verse is spoken by this person (4)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -876,22 +873,12 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 18.t13 | Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once. | 18.54–18.55 | ☐ | ☐ | ☐ |
-|  | 18.t14 | Taking refuge in Kṛṣṇa, mentally dedicate every action to him and attain the eternal state by grace. Keep your mind fixed on him to cross every obstacle; refusing to listen out of ego leads to ruin. | 18.56–18.58 | ☐ | ☐ | ☐ |
-|  | 18.t17 | Out of deep love, Kṛṣṇa shares his supreme word: fix your mind on him, be devoted, worship, and bow. Abandon all dharmas and take refuge in him alone—he promises freedom from all sin; do not grieve. | 18.64–18.66 | ☐ | ☐ | ☐ |
-|  | 18.t18 | Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with Kṛṣṇa. Teaching devotees brings supreme love, studying is knowledge-worship, and even the faithful listener is freed. | 18.67–18.71 | ☐ | ☐ | ☐ |
 
 ### name-not-in-verse — theme summary across 2 verses: check the scene (1)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t4 | Bhīṣma’s roar and conch hearten Duryodhana; the Kaurava instruments sound together. | 1.12–1.13 | ☐ | ☐ | ☐ |
-
-### name-not-in-verse — theme summary across 5 verses: check the scene (1)
-
-| ☐ | Ref | Title or description | Verses | keep | revise | fix |
-|---|---|---|:-:|:-:|:-:|
-|  | 18.t4 | After naming the three impulses and bases of action, Kṛṣṇa distinguishes threefold knowledge: seeing one undivided reality in all beings, seeing only separate fragments, or clinging irrationally to a part as the whole. | 18.18–18.22 | ☐ | ☐ | ☐ |
 
 ---
 
@@ -920,29 +907,13 @@ evidence for each verdict.
 ☐ keep   ☐ revise   ☐ fix
 
 
-## number-unsupported — the verse lists the things but never says the number (3)
+## number-unsupported — the verse lists the things but never says the number (1)
 
 ### 1.15 · title says 'three' but the verse does not
 
 > Three conches: Pāñcajanya, Devadatta, Pauṇḍra
 
 *the verse says:* Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra.
-
-☐ keep   ☐ revise   ☐ fix
-
-### 18.12 · title says 'three' but the verse does not
-
-> Three fruits follow non-renouncers, not renouncers
-
-*the verse says:* The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer.
-
-☐ keep   ☐ revise   ☐ fix
-
-### 18.29 · title says 'three' but the verse does not
-
-> Three kinds of intellect and fortitude
-
-*the verse says:* Hear the threefold distinction of intellect and fortitude, declared fully and separately, by the guṇas, O Dhanañjaya.
 
 ☐ keep   ☐ revise   ☐ fix
 
