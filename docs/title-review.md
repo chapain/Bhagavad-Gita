@@ -402,40 +402,38 @@ want them to survive a regeneration.
 |  | 7.30 | Knowing me in beings, gods and sacrifice even at death | Those who know me together with adhibhūta, adhidaiva and adhiyajña — even at the time of death, with minds established, they know me. | ☐ | ☐ | ☐ |
 
 
-### Chapter 8 — Akṣara-Brahma Yoga · verses 8.01–8.28 · 28 titles, 1 flagged
+### Chapter 8 — Akṣara-Brahma Yoga · verses 8.01–8.28 · 28 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 8.01 | Brahman, adhyātma, action, adhibhūta, adhidaiva? | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
-|  | 8.02 | Who is adhiyajña? How is Kṛṣṇa known at death? | Who and how is adhiyajña here in this body, O Madhusūdana? And how are you to be known at the time of death by the self-controlled? | ☐ | ☐ | ☐ |
+|  | 8.02 | Who is adhiyajña? How are you known at death? | Who and how is adhiyajña here in this body, O Madhusūdana? And how are you to be known at the time of death by the self-controlled? | ☐ | ☐ | ☐ |
 |  | 8.03 | Brahman, inner nature, and creative action | The Blessed Lord said: The imperishable is the supreme Brahman; one's own nature is called adhyātma; the creative impulse that brings forth beings is called karma. | ☐ | ☐ | ☐ |
-|  | 8.04 | Elements, cosmic Person, and Lord of sacrifice | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
+|  | 8.04 | Adhibhūta, adhidaivata, and I as adhiyajña | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
 |  | 8.05 | Remembering me at death, one reaches my being | Whoever, at the end, leaves the body remembering me alone — he attains my being; there is no doubt of this. | ☐ | ☐ | ☐ |
 |  | 8.06 | Whatever one remembers at death, that one reaches | Whatever state one remembers at the end while leaving the body — to that state one goes, O son of Kuntī, ever pervaded by that thought. | ☐ | ☐ | ☐ |
-|  | 8.07 | Therefore remember me and fight | Therefore remember me at all times and fight; with mind and intellect offered to me, you will surely come to me, without doubt. | ☐ | ☐ | ☐ |
+|  | 8.07 | Therefore remember me and fight | Therefore, at all times remember me and fight; with mind and intellect offered to me, you will come to me without doubt. | ☐ | ☐ | ☐ |
 |  | 8.08 | With a focused mind, one reaches the supreme Person | United with the yoga of practice, with a mind that goes nowhere else, O Pārtha — one reaches the supreme divine Person, contemplating him. | ☐ | ☐ | ☐ |
 |  | 8.09 | The ancient seer, subtler than the atom | He who meditates on the ancient seer, the ruler, subtler than the subtle, the support of all, of inconceivable form, radiant as the sun, beyond darkness — | ☐ | ☐ | ☐ |
 |  | 8.10 | At death, with the breath between the brows | — at the time of death, with an unwavering mind, united with devotion and the power of yoga, breath properly fixed between the brows — he reaches that supreme divine Person. | ☐ | ☐ | ☐ |
-|  | 8.11 | What knowers of the Vedas call imperishable | That which the knowers of the Vedas call the imperishable, which the desireless ascetics enter, desiring which they practise celibacy — that goal I shall declare to you briefly. | ☐ | ☐ | ☐ |
+|  | 8.11 | I will declare the imperishable goal of the Vedas | That which the knowers of the Vedas call the imperishable, which the desireless ascetics enter, desiring which they practise celibacy — that goal I shall declare to you briefly. | ☐ | ☐ | ☐ |
 |  | 8.12 | Restrain the gates, fix mind and breath in yoga | Restraining all the gates of the body, confining the mind in the heart, fixing the life-breath in the head, established in yogic concentration — | ☐ | ☐ | ☐ |
 |  | 8.13 | Uttering Om and remembering me, one reaches the goal | — uttering the single syllable Om, the Brahman, and remembering me — he who departs, giving up the body, reaches the supreme goal. | ☐ | ☐ | ☐ |
 |  | 8.14 | Easily reached by one who remembers me always | He who always remembers me, with a single mind, ever — for that ever-yoked yogi I am easy to reach, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 8.15 | Having reached me, the great souls are not reborn | Having reached me, the great souls do not return to birth — the abode of sorrow, impermanent — they have attained the highest perfection. | ☐ | ☐ | ☐ |
-|  | 8.16 | Even Brahmā’s world returns | From the world of Brahmā down, all worlds return again, O Arjuna; but reaching me, O Kaunteya, there is no rebirth. | ☐ | ☐ | ☐ |
+|  | 8.16 | Even Brahmā’s world returns | All worlds up to the world of Brahmā return again, O Arjuna; but having reached me, O Kaunteya, there is no rebirth. | ☐ | ☐ | ☐ |
 |  | 8.17 | Brahmā’s day and night each last a thousand ages | Those who know Brahmā's day to end in a thousand yugas, and the night to end in a thousand — they know day and night. | ☐ | ☐ | ☐ |
 |  | 8.18 | At daybreak all emerge, at nightfall dissolve | From the unmanifest all manifest things arise at the coming of day; at the coming of night they dissolve into the unmanifest. | ☐ | ☐ | ☐ |
 |  | 8.19 | At Brahmā’s dawn, beings rise; at night, they dissolve | This same host of beings, arising again and again, dissolves helpless at the coming of night, O Pārtha, and arises at the coming of day. | ☐ | ☐ | ☐ |
 |  | 8.20 | Beyond the unmanifest is another, imperishable | But beyond this unmanifest is another unmanifest, eternal — which, when all beings perish, does not perish. | ☐ | ☐ | ☐ |
 |  | 8.21 | Reaching it, they do not return | That unmanifest is called the imperishable; they call it the supreme goal; reaching which they do not return — that is my supreme abode. | ☐ | ☐ | ☐ |
 |  | 8.22 | The supreme Person is reached by undivided devotion | That supreme Person, O Pārtha, is attainable by devotion to him alone; in him all beings dwell, and by him all this is pervaded. | ☐ | ☐ | ☐ |
-| ⚑ | 8.23 | The two times of departure | Now I shall declare, O bull of the Bhāratas, the time in which yogis, departing, do not return, and the time in which they return. | ☐ | ☐ | ☐ |
+|  | 8.23 | I will declare the time of non-return and return | Now I shall declare, O bull of the Bhāratas, the time in which yogis, departing, do not return, and the time in which they return. | ☐ | ☐ | ☐ |
 |  | 8.24 | Fire and light: the knowers of Brahman reach Brahman | Fire, light, day, the bright fortnight, the six months of the northern course — departing by that path, the knowers of Brahman go to Brahman. | ☐ | ☐ | ☐ |
 |  | 8.25 | Smoke and night: the yogi reaches the moon and returns | Smoke, night, the dark fortnight, the six months of the southern course — attaining the lunar light by that path, the yogi returns. | ☐ | ☐ | ☐ |
 |  | 8.26 | The two eternal paths | These two paths, bright and dark, are held to be the eternal paths of the world; by one, one goes without return, by the other one returns again. | ☐ | ☐ | ☐ |
 |  | 8.27 | Knowing both, no yogi is deluded | Knowing these two paths, O Pārtha, the yogi is never deluded; therefore, at all times be united in yoga, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 8.28 | Beyond fruits of Vedas, sacrifice, austerity and gifts | Whatever fruit of merit is declared in the Vedas, sacrifices, austerities and gifts — the yogi, knowing all this, transcends it all and reaches the supreme primeval abode. | ☐ | ☐ | ☐ |
-
-* ⚑ **8.23** — number unsupported. Advisory text: “The two times of departure”
 
 
 ### Chapter 9 — Rāja-Vidyā-Rāja-Guhya Yoga · verses 9.01–9.34 · 34 titles, 0 flagged
@@ -874,7 +872,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (26)
+### name-not-in-verse — first person: the verse is spoken by this person (23)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -882,9 +880,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t3 | Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 1.t8 | Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy. | 1.31–1.37 | ☐ | ☐ | ☐ |
 |  | 1.t9 | Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings. | 1.38–1.44 | ☐ | ☐ | ☐ |
-|  | 8.t2 | Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him. | 8.05–8.07 | ☐ | ☐ | ☐ |
-|  | 8.t5 | Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth. | 8.14–8.15 | ☐ | ☐ | ☐ |
-|  | 8.t7 | Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return. | 8.20–8.22 | ☐ | ☐ | ☐ |
 |  | 9.t2 | Like wide wind resting in space, all beings abide in Kṛṣṇa yet cannot contain him. At each age’s end they enter his nature, and again and again he sends the cosmos forth. | 9.04–9.08 | ☐ | ☐ | ☐ |
 |  | 9.t8 | For steadfast devotees who meditate solely on him, Kṛṣṇa supplies what devotees lack and protects what they have. Even worshippers of other gods unknowingly honour him—yet each reaches the object they worship. | 9.22–9.25 | ☐ | ☐ | ☐ |
 |  | 9.t10 | Even a grave wrongdoer who turns in undivided devotion soon grows righteous and never perishes; birth bars no one. Kṛṣṇa closes with the same four instructions found in 18.65: fix your mind, be devoted, worship, and bow. | 9.30–9.34 | ☐ | ☐ | ☐ |
@@ -944,21 +939,13 @@ evidence for each verdict.
 ☐ keep   ☐ revise   ☐ fix
 
 
-## number-unsupported — the verse lists the things but never says the number (6)
+## number-unsupported — the verse lists the things but never says the number (5)
 
 ### 1.15 · title says 'three' but the verse does not
 
 > Three conches: Pāñcajanya, Devadatta, Pauṇḍra
 
 *the verse says:* Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra.
-
-☐ keep   ☐ revise   ☐ fix
-
-### 8.23 · title says 'two' but the verse does not
-
-> The two times of departure
-
-*the verse says:* Now I shall declare, O bull of the Bhāratas, the time in which yogis, departing, do not return, and the time in which they return.
 
 ☐ keep   ☐ revise   ☐ fix
 

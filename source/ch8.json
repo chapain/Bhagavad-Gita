@@ -54,14 +54,14 @@
                       "arjunaḥ",
                       "Arjuna",
                       "अर्जुनले",
-                      "अर्जुन"
+                      "अर्जुन ने"
                     ],
                     [
                       "उवाच",
                       "uvāca",
                       "said",
                       "भने",
-                      "बोले"
+                      "कहा"
                     ]
                   ]
                 },
@@ -209,9 +209,9 @@
                 "hi": "अर्जुन ने कहा: वह ब्रह्म क्या है, अध्यात्म क्या है, कर्म क्या है, हे पुरुषोत्तम? अधिभूत किसे कहा गया है, और अधिदैव किसे कहा जाता है?"
               },
               "paras": {
-                "en": "Arjuna asks: “What is Brahman? What is the Self? What is action, Kṛṣṇa? What are adhibhūta and adhidaiva?”",
-                "ne": "अर्जुन सोध्छन्: “ब्रह्म के हो? आत्मा के हो? कर्म के हो, कृष्ण? अधिभूत र अधिदैव के हुन्?”",
-                "hi": "अर्जुन पूछते हैं: “ब्रह्म क्या है? आत्मा क्या है? कर्म क्या है, कृष्ण? अधिभूत और अधिदैव क्या हैं?”"
+                "en": "Arjuna asks: “What is Brahman? What is adhyātma, the inner nature? What is action, Kṛṣṇa? What are adhibhūta and adhidaiva?”",
+                "ne": "अर्जुन सोध्छन्: “ब्रह्म के हो? अध्यात्म अर्थात् अन्तरंग स्वभाव के हो? कर्म के हो, कृष्ण? अधिभूत र अधिदैव के हुन्?”",
+                "hi": "अर्जुन पूछते हैं: “ब्रह्म क्या है? अध्यात्म अर्थात् आंतरिक स्वभाव क्या है? कर्म क्या है, कृष्ण? अधिभूत और अधिदैव क्या हैं?”"
               },
               "anvaya": "अर्जुन उवाच — पुरुषोत्तम! तत् ब्रह्म किम्, अध्यात्मं किम्, कर्म किम्? अधिभूतं च किं प्रोक्तम्, अधिदैवं किम् उच्यते?",
               "anvaya_iast": "arjuna uvāca — puruṣottama! tat brahma kim, adhyātmaṃ kim, karma kim? adhibhūtaṃ ca kiṃ proktam, adhidaivaṃ kim ucyate?"
@@ -221,14 +221,14 @@
         {
           "range": "8.02–8.02",
           "titles": {
-            "en": "Who is adhiyajña? How is Kṛṣṇa known at death?",
+            "en": "Who is adhiyajña? How are you known at death?",
             "ne": "शरीरमा अधियज्ञ को हो, मृत्युमा तपाईंलाई कसरी चिन्ने?",
             "hi": "देह में अधियज्ञ कौन है, मृत्यु के समय आपको कैसे जानें?"
           },
           "descs": {
-            "en": "He also asks who the adhiyajña is and how the self-controlled know Kṛṣṇa at the hour of death.",
-            "ne": "उनी अधियज्ञ को हो, र संयमीले मृत्युकालमा कृष्णलाई कसरी जान्छन् भनेर पनि सोध्छन्।",
-            "hi": "वे यह भी पूछते हैं कि अधियज्ञ कौन है, और संयमी अंत समय में कृष्ण को कैसे जानते हैं।"
+            "en": "And who is the adhiyajña in this body, and how are you known at the hour of death by the self-controlled?",
+            "ne": "यस शरीरमा अधियज्ञ को हो र कसरी, अनि आत्मसंयमीहरूले मृत्युकालमा तपाईंलाई कसरी चिन्न सक्छन्?",
+            "hi": "इस देह में अधियज्ञ कौन है और कैसे, तथा आत्मसंयमी अंत समय में आपको कैसे जान सकते हैं?"
           },
           "sutras": [
             {
@@ -355,7 +355,7 @@
                       "niyatātmabhiḥ",
                       "by the self-controlled",
                       "आत्मसंयमीहरूद्वारा",
-                      "आत्म-संयमियों से"
+                      "आत्मसंयमियों द्वारा"
                     ]
                   ]
                 }
@@ -403,14 +403,14 @@
                       "śrībhagavān",
                       "the Blessed Lord",
                       "श्रीभगवान्ले",
-                      "श्रीभगवान्"
+                      "श्रीभगवान् ने"
                     ],
                     [
                       "उवाच",
                       "uvāca",
                       "said",
                       "भन्नुभयो",
-                      "बोले"
+                      "कहा"
                     ]
                   ]
                 },
@@ -482,8 +482,8 @@
                       "भूतभावोद्भवकरः",
                       "bhūtabhāvodbhavakaraḥ",
                       "the cause of the arising of beings",
-                      "प्राणीहरूको उत्पत्तिको कारण",
-                      "प्राणियों की उत्पत्ति का कारण"
+                      "प्राणीहरूको सत्ता र उत्पत्तिको कारण",
+                      "प्राणियों की सत्ता और उत्पत्ति का कारण"
                     ]
                   ]
                 },
@@ -528,14 +528,14 @@
         {
           "range": "8.04–8.04",
           "titles": {
-            "en": "Elements, cosmic Person, and Lord of sacrifice",
+            "en": "Adhibhūta, adhidaivata, and I as adhiyajña",
             "ne": "अधिभूत प्रकृति, अधिदैव पुरुष र अधियज्ञ म",
             "hi": "अधिभूत प्रकृति, अधिदैव पुरुष और अधियज्ञ मैं"
           },
           "descs": {
-            "en": "Adhibhūta is perishable nature, the Puruṣa is adhidaivata, and Kṛṣṇa himself is the adhiyajña in the body.",
-            "ne": "अधिभूत नश्वर भाव हो, पुरुष अधिदैवत हो, र शरीरमा रहनुभएका कृष्ण स्वयं अधियज्ञ हुनुहुन्छ।",
-            "hi": "अधिभूत नश्वर भाव है, पुरुष अधिदैवत है, और देह में स्थित कृष्ण स्वयं अधियज्ञ हैं।"
+            "en": "Adhibhūta is perishable nature, the Puruṣa is adhidaivata, and I myself am the adhiyajña here in the body.",
+            "ne": "अधिभूत नश्वर भाव हो, पुरुष अधिदैवत हो, र यस शरीरमा म स्वयं अधियज्ञ हुँ।",
+            "hi": "अधिभूत नश्वर भाव है, पुरुष अधिदैवत है, और इस देह में मैं स्वयं अधियज्ञ हूँ।"
           },
           "sutras": [
             {
@@ -654,8 +654,8 @@
                       "देहभृताम्",
                       "dehabhṛtām",
                       "of the embodied",
-                      "देहधारीहरूका",
-                      "देहधारियों का"
+                      "देहधारीहरूमा",
+                      "देहधारियों में"
                     ],
                     [
                       "वर",
@@ -692,9 +692,9 @@
         "hi": "अंतिम चिंतन गति तय करता है: मुझे सदा स्मरण करो"
       },
       "descs": {
-        "en": "Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him.",
-        "ne": "शरीर छोड्दा जुन भावको स्मरण हुन्छ, प्राणीले त्यही गति पाउँछ। त्यसैले मन र बुद्धि कृष्णमा लगाएर सधैँ उहाँलाई सम्झँदै युद्ध गर।",
-        "hi": "शरीर त्यागते समय जिस भाव का स्मरण रहता है, प्राणी उसी को प्राप्त होता है। इसलिए मन और बुद्धि कृष्ण में लगाकर सदा उनका स्मरण करते हुए युद्ध करो।"
+        "en": "Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember me at all times and fight, with mind and intellect offered to me.",
+        "ne": "शरीर छोड्दा जुन भावको स्मरण हुन्छ, प्राणीले त्यही गति पाउँछ। त्यसैले मन र बुद्धि ममा अर्पण गरी सधैँ मलाई सम्झ र युद्ध गर।",
+        "hi": "शरीर त्यागते समय जिस भाव का स्मरण रहता है, प्राणी उसी को प्राप्त होता है। इसलिए मन और बुद्धि मुझमें अर्पित कर सदा मेरा स्मरण करो और युद्ध करो।"
       },
       "parts": [
         {
@@ -705,9 +705,9 @@
             "hi": "अंत में मुझे स्मरण कर देह त्यागने वाला मेरा भाव पाता है"
           },
           "descs": {
-            "en": "Whoever leaves the body remembering him alone attains his being, without doubt.",
-            "ne": "अन्तकालमा उहाँलाई नै सम्झँदै देह त्याग्नेले उहाँको भाव पाउँछ, यसमा शङ्का छैन।",
-            "hi": "अंत समय में उन्हीं का स्मरण करते हुए देह त्यागने वाला उनके भाव को पाता है, इसमें संदेह नहीं।"
+            "en": "Whoever leaves the body at the end remembering me alone attains my being, without doubt.",
+            "ne": "अन्तकालमा मलाई नै सम्झँदै देह त्याग्नेले मेरो भाव पाउँछ, यसमा सन्देह छैन।",
+            "hi": "अंत समय में मेरा ही स्मरण करते हुए देह त्यागने वाला मेरे भाव को पाता है, इसमें संदेह नहीं।"
           },
           "sutras": [
             {
@@ -797,8 +797,8 @@
                       "प्रयाति",
                       "prayāti",
                       "departs",
-                      "जान्छ",
-                      "जाता है"
+                      "प्रयाण गर्छ (जान्छ)",
+                      "प्रयाण करता है (जाता है)"
                     ],
                     [
                       "सः",
@@ -811,8 +811,8 @@
                       "मद्भावम्",
                       "madbhāvam",
                       "my being",
-                      "मेरो भाव",
-                      "मेरा भाव"
+                      "मेरो भावलाई",
+                      "मेरे भाव को"
                     ]
                   ]
                 },
@@ -826,8 +826,8 @@
                       "याति",
                       "yāti",
                       "attains",
-                      "जान्छ",
-                      "जाता है"
+                      "प्राप्त गर्छ",
+                      "प्राप्त होता है"
                     ],
                     [
                       "न",
@@ -982,15 +982,15 @@
                       "तम्",
                       "tam",
                       "to that",
-                      "उसलाई",
-                      "उसे"
+                      "त्यसलाई",
+                      "उसी को"
                     ],
                     [
                       "तम्",
                       "tam",
                       "to that",
-                      "उसलाई",
-                      "उसे"
+                      "त्यसैलाई",
+                      "उसी को"
                     ],
                     [
                       "एव",
@@ -1003,8 +1003,8 @@
                       "एति",
                       "eti",
                       "goes",
-                      "जान्छ",
-                      "जाता है"
+                      "प्राप्त गर्छ (पुग्छ)",
+                      "प्राप्त होता है"
                     ],
                     [
                       "कौन्तेय",
@@ -1046,7 +1046,7 @@
               "paras": {
                 "en": "“Whatever you think of at the final hour — that is what you become, ever absorbed in that state.”",
                 "ne": "“अन्तिम घडीमा तिमी जे सोच्छौ, त्यही बन्छौ — सधैँ त्यही भावमा डुबेको हुँदा।”",
-                "hi": "“अन्तिम घड़ी में तू जो सोचता है, वही बन जाता है — सदा उसी भाव में डूबे रहने के कारण।”"
+                "hi": "“अन्तिम घड़ी में तुम जिस भाव का चिन्तन करते हो, वही प्राप्त करते हो — सदा उसी भाव में डूबे रहने के कारण।”"
               },
               "anvaya": "कौन्तेय! अन्ते यं यं वा अपि भावं स्मरन् कलेवरं त्यजति, सदा तद्भावभावितः तं तम् एव एति।",
               "anvaya_iast": "kaunteya! ante yaṃ yaṃ vā api bhāvaṃ smaran kalevaraṃ tyajati, sadā tadbhāvabhāvitaḥ taṃ tam eva eti."
@@ -1061,9 +1061,9 @@
             "hi": "इसलिए सदा मुझे स्मरण करो और युद्ध करो"
           },
           "descs": {
-            "en": "So Arjuna should remember Kṛṣṇa at all times and fight, with mind and intellect given to him.",
-            "ne": "त्यसैले अर्जुनले सधैँ कृष्णलाई सम्झँदै मन-बुद्धि उहाँमा अर्पण गरी लड्नुपर्छ।",
-            "hi": "इसलिए अर्जुन को सदा कृष्ण का स्मरण करते हुए मन-बुद्धि उन्हें अर्पित करके युद्ध करना चाहिए।"
+            "en": "Therefore remember me at all times and fight; with mind and intellect offered to me, you will surely come to me.",
+            "ne": "त्यसैले सधैँ मलाई सम्झ र युद्ध गर; मन र बुद्धि ममा अर्पण गरेपछि तिमी निस्सन्देह मकहाँ आउनेछौ।",
+            "hi": "इसलिए सब समय मेरा स्मरण करो और युद्ध करो; मन और बुद्धि मुझमें अर्पित कर तुम निःसन्देह मुझ तक आओगे।"
           },
           "sutras": [
             {
@@ -1117,15 +1117,15 @@
                       "अनुस्मर",
                       "anusmara",
                       "remember",
-                      "सम्झ",
-                      "स्मरण कर"
+                      "सम्झ (स्मरण गर)",
+                      "स्मरण करो"
                     ],
                     [
                       "युध्य",
                       "yudhya",
                       "fight",
-                      "लड",
-                      "लड़"
+                      "युद्ध गर",
+                      "युद्ध करो"
                     ],
                     [
                       "च",
@@ -1203,14 +1203,14 @@
                 }
               ],
               "lits": {
-                "en": "Therefore remember me at all times and fight; with mind and intellect offered to me, you will surely come to me, without doubt.",
-                "ne": "त्यसैले सबै समय मलाई सम्झेर लड; मन र बुद्धि ममा अर्पण गरेर, तिमी निश्चय नै मकहाँ आउनेछौ।",
-                "hi": "इसलिए सब समय मुझे स्मरण करके युद्ध कर; मन और बुद्धि को मुझ में अर्पण करके, तू निश्चय ही मुझे प्राप्त होगा।"
+                "en": "Therefore, at all times remember me and fight; with mind and intellect offered to me, you will come to me without doubt.",
+                "ne": "त्यसैले सबै समयमा मलाई सम्झ र युद्ध गर; मन र बुद्धि ममा अर्पण गरेर तिमी निस्सन्देह मकहाँ आउनेछौ।",
+                "hi": "इसलिए सब समय मुझे स्मरण करो और युद्ध करो; मन और बुद्धि मुझमें अर्पित करके तुम निःसन्देह मुझको ही प्राप्त होगे।"
               },
               "paras": {
-                "en": "“So remember me always and fight! With mind and heart given to me, you will surely reach me.”",
-                "ne": "“युद्ध गरिरह, तर मलाई कहिल्यै नबिर्स। आफ्नो मन र बुद्धि दुवै मलाई सुम्प्यौ भने तिमी मकहाँ नै पुग्छौ।”",
-                "hi": "“इसलिए सदा मुझे स्मरण करके युद्ध कर! मन और हृदय मुझे देकर, तू निश्चय मुझ तक पहुँचेगा।”"
+                "en": "“So remember me at all times and fight. With mind and intellect given to me, you will surely come to me.”",
+                "ne": "“त्यसर्थ हरबखत मेरो स्मरण गर्दै युद्ध गर। मन र बुद्धि मलाई सुम्पिएपछि तिमी निश्चय नै ममा आइपुग्नेछौ।”",
+                "hi": "“इसलिए सदा मेरा स्मरण करो और युद्ध करो। मन और बुद्धि मुझे सौंपकर तुम निश्चय ही मुझ तक आओगे।”"
               },
               "anvaya": "तस्मात् सर्वेषु कालेषु माम् अनुस्मर युध्य च; मयि अर्पितमनोबुद्धिः असंशयः माम् एव एष्यसि।",
               "anvaya_iast": "tasmāt sarveṣu kāleṣu mām anusmara yudhya ca; mayi arpitamanobuddhiḥ asaṃśayaḥ mām eva eṣyasi."
@@ -1289,8 +1289,8 @@
                       "अन्यगामिना",
                       "anyagāminā",
                       "going elsewhere",
-                      "अर्कोतिर जाने",
-                      "दूसरी ओर जाने वाली"
+                      "अन्यत्र जाने",
+                      "दूसरी ओर जाने वाले"
                     ]
                   ]
                 },
@@ -1333,8 +1333,8 @@
                       "याति",
                       "yāti",
                       "reaches",
-                      "जान्छ",
-                      "जाता है"
+                      "पुग्छ (प्राप्त गर्छ)",
+                      "प्राप्त होता है"
                     ],
                     [
                       "पार्थ",
@@ -1376,9 +1376,9 @@
             "hi": "अणु से सूक्ष्म प्राचीन द्रष्टा"
           },
           "descs": {
-            "en": "He is the ancient seer, ruler, subtler than an atom, support of all, radiant beyond darkness.",
-            "ne": "उहाँ पुरातन कवि, शासक, अणुभन्दा सूक्ष्म, सबैका आधार र अन्धकारभन्दा पर तेजस्वी हुनुहुन्छ।",
-            "hi": "वे पुरातन कवि, शासक, अणु से सूक्ष्म, सबके आधार और अंधकार से परे तेजस्वी हैं।"
+            "en": "Whoever meditates on the ancient seer and ruler, subtler than the subtle, support of all, radiant like the sun beyond darkness…",
+            "ne": "जो पुरातन द्रष्टा, शासक, अणुभन्दा सूक्ष्म, सबैका धाता र अन्धकारभन्दा पर सूर्यझैँ तेजस्वी पुरुषको चिन्तन गर्छ…",
+            "hi": "जो पुरातन द्रष्टा, शासक, अणु से भी सूक्ष्म, सबके धाता और अंधकार से परे सूर्य के समान तेजस्वी पुरुष का ध्यान करता है…"
           },
           "sutras": [
             {
@@ -1439,8 +1439,8 @@
                       "अनुस्मरेत्",
                       "anusmaret",
                       "should meditate on",
-                      "सम्झनुपर्छ",
-                      "स्मरण करे"
+                      "स्मरण गर्छ (ध्यान गर्छ)",
+                      "स्मरण करे (ध्यान करे)"
                     ],
                     [
                       "यः",
@@ -1497,15 +1497,15 @@
                       "तमसः",
                       "tamasaḥ",
                       "of darkness",
-                      "तमको",
-                      "तम का"
+                      "अन्धकारभन्दा",
+                      "अन्धकार से"
                     ],
                     [
                       "परस्तात्",
                       "parastāt",
                       "beyond",
-                      "पार",
-                      "पार"
+                      "पर",
+                      "परे"
                     ]
                   ]
                 }
@@ -1533,9 +1533,9 @@
             "hi": "मृत्यु में भ्रूमध्य में प्राण रखकर"
           },
           "descs": {
-            "en": "At death, with an unwavering mind, devotion and yoga-power, with the breath fixed between the brows, one reaches him.",
-            "ne": "अन्तकालमा अचल मन, भक्ति र योगबलसहित भृकुटीबीच प्राण स्थिर गर्ने उहाँकहाँ पुग्छ।",
-            "hi": "अंत समय अचल मन, भक्ति और योगबल से भौंहों के बीच प्राण स्थिर करने वाला उन्हें पाता है।"
+            "en": "…at death, with an unwavering mind, devotion, and yogic power, holding the breath between the brows, reaches that supreme divine Person.",
+            "ne": "…अन्तकालमा अचल मन, भक्ति र योगबलले युक्त भई आँखीभौँका बीचमा प्राण स्थिर गरेर उसले त्यो परम दिव्य पुरुष पाउँछ।",
+            "hi": "…अंत समय में अचल मन, भक्ति और योगबल से युक्त होकर भौंहों के मध्य प्राण स्थिर कर वह उस परम दिव्य पुरुष को पाता है।"
           },
           "sutras": [
             {
@@ -1625,8 +1625,8 @@
                       "भ्रुवोः",
                       "bhruvoḥ",
                       "of the eyebrows",
-                      "भौँको",
-                      "भौंहों का"
+                      "दुवै आँखीभौँको",
+                      "दोनों भौंहों के"
                     ],
                     [
                       "मध्ये",
@@ -1742,14 +1742,14 @@
         {
           "range": "8.11–8.11",
           "titles": {
-            "en": "What knowers of the Vedas call imperishable",
-            "ne": "वेदविद्हरूले अक्षर भन्ने",
-            "hi": "वेदविद् जिसे अक्षर कहते हैं"
+            "en": "I will declare the imperishable goal of the Vedas",
+            "ne": "वेदविद्हरूले अक्षर भन्ने पद म संक्षेपमा भन्छु",
+            "hi": "वेदविद् जिसे अक्षर कहते हैं, वह पद मैं संक्षेप में कहूँगा"
           },
           "descs": {
-            "en": "Kṛṣṇa will now state the goal the Vedic knowers call imperishable, which ascetics enter and seekers practise discipline for.",
-            "ne": "वेदज्ञले अक्षर भन्ने, यतिहरू प्रवेश गर्ने र ब्रह्मचारीहरू चाहने गति कृष्ण अब बताउनुहुन्छ।",
-            "hi": "वेदज्ञ जिसे अक्षर कहते हैं, यति जिसमें प्रवेश करते हैं और ब्रह्मचारी जिसे चाहते हैं, वह गति कृष्ण अब बताते हैं।"
+            "en": "I will now briefly declare to you the goal that Vedic knowers call imperishable, which desireless ascetics enter and seekers practise celibacy for.",
+            "ne": "वेदज्ञले अक्षर भन्ने, वीतराग यतिहरू प्रवेश गर्ने र जसको कामनाले ब्रह्मचर्य पालना गरिन्छ, त्यो पद म तिमीलाई संक्षेपमा बताउँछु।",
+            "hi": "वेदज्ञ जिसे अक्षर कहते हैं, वीतराग यति जिसमें प्रवेश करते हैं और जिसकी इच्छा से ब्रह्मचर्य का आचरण करते हैं, वह पद मैं तुम्हें संक्षेप में बताता हूँ।"
           },
           "sutras": [
             {
@@ -1810,8 +1810,8 @@
                       "यत्",
                       "yat",
                       "which",
-                      "जुन",
-                      "जो"
+                      "जसमा",
+                      "जिसमें"
                     ],
                     [
                       "यतयः",
@@ -1883,7 +1883,7 @@
                       "te",
                       "to you",
                       "तिमीलाई",
-                      "तुझे"
+                      "तुम्हें"
                     ],
                     [
                       "पदम्",
@@ -1912,12 +1912,12 @@
               "lits": {
                 "en": "That which the knowers of the Vedas call the imperishable, which the desireless ascetics enter, desiring which they practise celibacy — that goal I shall declare to you briefly.",
                 "ne": "वेदज्ञहरूले अविनाशी भन्ने, इच्छारहित तपस्वीहरू प्रवेश गर्ने, जसका निम्ति तिनीहरू ब्रह्मचर्य गर्छन् — त्यो लक्ष्य म तिमीलाई संक्षेपमा भन्नेछु।",
-                "hi": "वेदों के ज्ञाता जिसे अविनाशी कहते हैं, जिसमें इच्छा-रहित तपस्वी प्रवेश करते हैं, जिसकी इच्छा से वे ब्रह्मचर्य का पालन करते हैं — उस लक्ष्य को मैं तुझे संक्षेप में कहूँगा।"
+                "hi": "वेदों के ज्ञाता जिसे अविनाशी कहते हैं, जिसमें इच्छा-रहित तपस्वी प्रवेश करते हैं, जिसकी इच्छा से वे ब्रह्मचर्य का पालन करते हैं — उस लक्ष्य को मैं तुम्हें संक्षेप में कहूँगा।"
               },
               "paras": {
                 "en": "“The imperishable that the Vedic sages declare, which desireless ascetics enter and for which seekers practise celibacy — that goal I will now tell you briefly.”",
                 "ne": "“वेदका ज्ञानीहरूले घोषणा गरेको अविनाशी, इच्छारहित तपस्वीहरू प्रवेश गर्ने र जसको चाहनाले ब्रह्मचर्य पालन गरिन्छ — त्यो लक्ष्य अब म तिमीलाई छोटकरीमा भन्छु।”",
-                "hi": "“वेदों के ज्ञानी जिसे घोषित करते हैं, विरक्त साधक जिसमें प्रवेश करते हैं और जिसकी चाह में ब्रह्मचर्य का पालन करते हैं — उस लक्ष्य को अब मैं तुझे संक्षेप में बताता हूँ।”"
+                "hi": "“वेदज्ञ जिस अक्षर पद का गान करते हैं, वीतराग साधक जिसमें लीन होते हैं और जिसे पाने की चाह में ब्रह्मचर्य साधते हैं — उस परम पद का मर्म अब मैं तुम्हें संक्षेप में सुनाता हूँ।”"
               },
               "anvaya": "वेदविदः यत् अक्षरं वदन्ति, वीतरागाः यतयः यत् विशन्ति, यत् इच्छन्तः ब्रह्मचर्यं चरन्ति, तत् पदं ते सङ्ग्रहेण प्रवक्ष्ये।",
               "anvaya_iast": "vedavidaḥ yat akṣaraṃ vadanti, vītarāgāḥ yatayaḥ yat viśanti, yat icchantaḥ brahmacaryaṃ caranti, tat padaṃ te saṅgraheṇa pravakṣye."
@@ -2024,8 +2024,8 @@
                       "आत्मनः",
                       "ātmanaḥ",
                       "of the self",
-                      "आत्माको",
-                      "आत्मा का"
+                      "आफ्नो",
+                      "अपने"
                     ],
                     [
                       "प्राणम्",
@@ -2082,9 +2082,9 @@
             "hi": "ॐ उच्चारण और मेरा स्मरण कर प्रस्थान से परम गति"
           },
           "descs": {
-            "en": "…uttering the single syllable Om and remembering Kṛṣṇa, one who departs reaches the supreme goal.",
-            "ne": "…एकाक्षर ओम् उच्चारण गर्दै कृष्णलाई सम्झँदै देह त्याग्नेले परम गति पाउँछ।",
-            "hi": "…एकाक्षर ओम् का उच्चारण करते हुए कृष्ण का स्मरण करके देह त्यागने वाला परम गति पाता है।"
+            "en": "…uttering the single syllable Om, which is Brahman, and remembering me, whoever departs leaving the body reaches the supreme goal.",
+            "ne": "…एकाक्षर ब्रह्म ‘ओम्’ उच्चारण गर्दै र मलाई सम्झँदै जसले देह त्यागेर प्रस्थान गर्छ, उसले परम गति पाउँछ।",
+            "hi": "…एकाक्षर ब्रह्म ‘ओम्’ का उच्चारण करते हुए और मेरा स्मरण करते हुए जो देह त्यागकर प्रस्थान करता है, वह परम गति पाता है।"
           },
           "sutras": [
             {
@@ -2255,9 +2255,9 @@
         "hi": "निरंतर स्मरण पुनर्जन्म से मुक्त करता है"
       },
       "descs": {
-        "en": "Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth.",
-        "ne": "अनन्य मनले नित्य स्मरण गर्ने योगीलाई कृष्ण सहजै प्राप्य हुनुहुन्छ। उहाँलाई पाएपछि महात्माहरूले परम सिद्धि पाउँछन् र दुःखमय पुनर्जन्ममा फर्किँदैनन्।",
-        "hi": "अनन्य चित्त से नित्य स्मरण करने वाले योगी को कृष्ण सहज ही प्राप्त होते हैं। उन्हें पाकर महात्मा परम सिद्धि पाते हैं और दुःखमय पुनर्जन्म में नहीं लौटते।"
+        "en": "I am easily reached by the steadfast yogi who remembers me constantly with an undivided mind. Having reached me, great souls attain supreme perfection and never return to this fleeting abode of sorrow.",
+        "ne": "अनन्य चित्तले नित्य मेरो स्मरण गर्ने योगीका लागि म सहजै प्राप्य छु। मलाई पाएपछि परम सिद्धिमा पुगेका महात्माहरू यो अशाश्वत दुःखालयमा फेरि जन्मँदैनन्।",
+        "hi": "अनन्य चित्त से नित्य मेरा स्मरण करने वाले योगी के लिए मैं सहज ही सुलभ हूँ। मुझे पाकर परम सिद्धि को प्राप्त महात्मा इस अशाश्वत दुःखालय में फिर जन्म नहीं लेते।"
       },
       "parts": [
         {
@@ -2268,9 +2268,9 @@
             "hi": "जो सदा मेरा स्मरण करता है, उसे मैं सहज ही मिल जाता हूँ"
           },
           "descs": {
-            "en": "For the yogi who remembers him constantly with a single mind, he is easy to reach.",
-            "ne": "एकचित्त भई सधैँ उहाँलाई सम्झने नित्ययुक्त योगीका लागि उहाँ सुलभ हुनुहुन्छ।",
-            "hi": "एकचित्त होकर सदा उनका स्मरण करने वाले नित्ययुक्त योगी के लिए वे सुलभ हैं।"
+            "en": "For the ever-yoked yogi who remembers me constantly with an undivided mind, I am easy to reach.",
+            "ne": "एकचित्त भई सधैँ मलाई निरन्तर सम्झने नित्ययुक्त योगीका लागि म सुलभ छु।",
+            "hi": "एकचित्त होकर सदा मेरा निरन्तर स्मरण करने वाले नित्ययुक्त योगी के लिए मैं सुलभ हूँ।"
           },
           "sutras": [
             {
@@ -2346,8 +2346,8 @@
                       "तस्य",
                       "tasya",
                       "for him",
-                      "त्यसको",
-                      "उसका"
+                      "त्यसका निम्ति",
+                      "उसके लिए"
                     ],
                     [
                       "अहम्",
@@ -2403,7 +2403,7 @@
               "paras": {
                 "en": "“One who remembers me always, with undivided mind — I am easy to reach for that ever-yoked yogi.”",
                 "ne": "“जो सधैँ, अविभाजित मनले, मलाई सम्झिरहन्छ — त्यो सदा-युक्त योगीका निम्ति म सजिलै पाइन्छु।”",
-                "hi": "जो मन बाँटे बिना दिन-रात मुझे याद रखता है, उस सधे हुए योगी को मैं सहज ही मिल जाता हूँ।"
+                "hi": "“जो मन बाँटे बिना सदा मेरा स्मरण करता है — उस नित्ययुक्त योगी के लिए मैं सहज ही सुलभ हूँ।”"
               },
               "anvaya": "पार्थ! यः अनन्यचेताः सततं नित्यशः मां स्मरति, तस्य नित्ययुक्तस्य योगिनः अहं सुलभः।",
               "anvaya_iast": "pārtha! yaḥ ananyacetāḥ satataṃ nityaśaḥ māṃ smarati, tasya nityayuktasya yoginaḥ ahaṃ sulabhaḥ."
@@ -2418,9 +2418,9 @@
             "hi": "मुझे पाकर महात्माओं का पुनर्जन्म नहीं होता"
           },
           "descs": {
-            "en": "Having reached him, great souls are not reborn into this impermanent home of sorrow.",
-            "ne": "उहाँलाई पाएपछि महात्माहरू यो अनित्य, दुःखालय संसारमा फेरि जन्मँदैनन्।",
-            "hi": "उन्हें पाकर महात्मा इस अनित्य, दुःखालय संसार में फिर जन्म नहीं लेते।"
+            "en": "Having reached me, great souls who have attained the highest perfection are never reborn into this impermanent abode of sorrow.",
+            "ne": "मलाई पाएर परम सिद्धिमा पुगेका महात्माहरू यो अनित्य र दुःखालय संसारमा फेरि जन्मँदैनन्।",
+            "hi": "मुझे पाकर परम सिद्धि को प्राप्त महात्मा इस अनित्य और दुःखालय संसार में फिर जन्म नहीं लेते।"
           },
           "sutras": [
             {
@@ -2539,8 +2539,8 @@
                       "गताः",
                       "gatāḥ",
                       "having reached",
-                      "गएका",
-                      "गये हुए"
+                      "प्राप्त भएका",
+                      "प्राप्त हुए"
                     ]
                   ]
                 }
@@ -2570,9 +2570,9 @@
         "hi": "ब्रह्मा का दिन और रात: सृष्टि उदय और लय होती है"
       },
       "descs": {
-        "en": "Even Brahmā’s world is subject to return. Across his vast thousand-age days and nights, all beings repeatedly emerge from the unmanifest at dawn and dissolve into it at nightfall.",
-        "ne": "ब्रह्माको लोकसम्म सबै फर्किनुपर्ने नियममा छन्। उनका हजार युगका दिन र रातमा सबै प्राणी बिहान अव्यक्तबाट प्रकट हुन्छन् र रातमा विलीन हुन्छन्।",
-        "hi": "ब्रह्मा के लोक तक सब पुनरागमन के अधीन हैं। उनके सहस्र युगों के दिन और रात में सब प्राणी प्रातः अव्यक्त से प्रकट होते हैं और रात्रि में विलीन हो जाते हैं।"
+        "en": "Even Brahmā’s world is subject to return, but on reaching me there is no rebirth. Across Brahmā’s thousand-age days and nights, all beings emerge from the unmanifest at dawn and dissolve into it at nightfall.",
+        "ne": "ब्रह्मलोकसम्मका सबै लोक पुनरावर्ती छन्, तर मकहाँ पुगेपछि पुनर्जन्म हुँदैन। ब्रह्माका हजार युगका दिन र रातमा सबै प्राणी दिन आउँदा अव्यक्तबाट प्रकट हुन्छन् र रात आउँदा त्यसैमा विलीन हुन्छन्।",
+        "hi": "ब्रह्मलोक तक के सब लोक पुनरावर्ती हैं, किन्तु मुझ तक पहुँचने पर पुनर्जन्म नहीं होता। ब्रह्मा के सहस्र युगों के दिन और रात में सब प्राणी दिन के आगमन पर अव्यक्त से प्रकट होते हैं और रात्रि में उसी में विलीन हो जाते हैं।"
       },
       "parts": [
         {
@@ -2583,9 +2583,9 @@
             "hi": "ब्रह्मलोक तक भी लौटते हैं"
           },
           "descs": {
-            "en": "All worlds up to Brahmā’s return again; reaching Kṛṣṇa, there is no rebirth.",
-            "ne": "ब्रह्मलोकसम्मका सबै लोक फर्कन्छन्; कृष्णलाई पाएपछि पुनर्जन्म हुँदैन।",
-            "hi": "ब्रह्मलोक तक के सब लोक लौटते हैं; कृष्ण को पाने पर पुनर्जन्म नहीं होता।"
+            "en": "All worlds up to Brahmā’s realm are subject to return; but on reaching me, there is no rebirth.",
+            "ne": "ब्रह्मलोकसम्मका सबै लोक फर्कने स्वभावका छन्; तर मकहाँ पुगेपछि पुनर्जन्म हुँदैन।",
+            "hi": "ब्रह्मलोक तक के सब लोक लौटने वाले हैं; किन्तु मुझ तक पहुँचने पर पुनर्जन्म नहीं होता।"
           },
           "sutras": [
             {
@@ -2610,8 +2610,8 @@
                       "ब्रह्मभुवनात्",
                       "brahmabhuvanāt",
                       "from the world of Brahmā",
-                      "ब्रह्मलोकबाट",
-                      "ब्रह्म-लोक से"
+                      "ब्रह्मलोक (आ सहित: ब्रह्मलोकसम्म)",
+                      "ब्रह्म-लोक (आ सहित: ब्रह्मलोक तक)"
                     ],
                     [
                       "लोकाः",
@@ -2718,9 +2718,9 @@
                 }
               ],
               "lits": {
-                "en": "From the world of Brahmā down, all worlds return again, O Arjuna; but reaching me, O Kaunteya, there is no rebirth.",
-                "ne": "हे अर्जुन, ब्रह्मलोकदेखि तलका सबै लोकहरू फेरि फर्कन्छन्; तर हे कुन्तीपुत्र, मकहाँ पुगेपछि पुनर्जन्म हुँदैन।",
-                "hi": "हे अर्जुन, ब्रह्म-लोक से नीचे के सब लोक फिर लौटते हैं; किन्तु हे कुन्तीपुत्र, मुझे प्राप्त करके पुनर्जन्म नहीं होता।"
+                "en": "All worlds up to the world of Brahmā return again, O Arjuna; but having reached me, O Kaunteya, there is no rebirth.",
+                "ne": "हे अर्जुन, ब्रह्मलोकसम्मका सबै लोकहरू फेरि फर्कने स्वभावका छन्; तर हे कुन्तीपुत्र, मकहाँ पुगेपछि पुनर्जन्म हुँदैन।",
+                "hi": "हे अर्जुन, ब्रह्म-लोक तक के सब लोक फिर लौटने वाले हैं; किन्तु हे कुन्तीपुत्र, मुझे प्राप्त करने पर पुनर्जन्म नहीं होता।"
               },
               "paras": {
                 "en": "“All worlds, even up to Brahmā's, revolve and return; but one who reaches me is never reborn.”",
@@ -2789,8 +2789,8 @@
                       "ब्रह्मणः",
                       "brahmaṇaḥ",
                       "of Brahmā",
-                      "ब्रह्मको",
-                      "ब्रह्म का"
+                      "ब्रह्माको",
+                      "ब्रह्मा का"
                     ],
                     [
                       "विदुः",
@@ -2819,7 +2819,7 @@
                       "yugasahasrāntām",
                       "ending in a thousand yugas",
                       "हजार युगमा समाप्त हुने",
-                      "हज़ार युगों में समाप्त होने वाला"
+                      "हज़ार युगों में समाप्त होने वाली"
                     ]
                   ]
                 },
@@ -3039,7 +3039,7 @@
                       "सः",
                       "saḥ",
                       "this",
-                      "ऊ",
+                      "त्यो",
                       "वह"
                     ],
                     [
@@ -3068,15 +3068,15 @@
                       "भूत्वा",
                       "bhūtvā",
                       "having arisen",
-                      "भएर",
-                      "बनकर"
+                      "उत्पन्न भएर",
+                      "उत्पन्न होकर"
                     ],
                     [
                       "भूत्वा",
                       "bhūtvā",
                       "again and again",
-                      "भएर",
-                      "बनकर"
+                      "बारम्बार उत्पन्न भएर",
+                      "बार-बार उत्पन्न होकर"
                     ],
                     [
                       "प्रलीयते",
@@ -3145,9 +3145,9 @@
                 "hi": "हे पार्थ, प्राणियों का यही समूह, बार-बार उत्पन्न होकर, रात के आगमन पर विवश हो विलीन होता है, और दिन के आगमन पर फिर उत्पन्न होता है।"
               },
               "paras": {
-                "en": "“This multitude of beings, born again and again, melts away at night and reappears at daybreak.”",
-                "ne": "“यो प्राणी-समूह बारम्बार जन्मेर रातमा विलीन हुन्छ र दिनको उदयमा फेरि देखा पर्छ।”",
-                "hi": "“यह प्राणी-समूह बार-बार जन्मकर रात में पिघल जाता है और दिन के उदय पर फिर प्रकट होता है।”"
+                "en": "“This same multitude of beings, born again and again, helplessly dissolves at the coming of night and comes forth again at daybreak.”",
+                "ne": "“प्राणीहरूको यही समूह बारम्बार जन्मेर रात पर्दा विवश भई विलीन हुन्छ र दिन उदाउँदा फेरि प्रकट हुन्छ।”",
+                "hi": "“प्राणियों का यही समूह बार-बार जन्म लेकर रात आने पर विवश होकर विलीन हो जाता है और दिन के उदय पर फिर प्रकट होता है।”"
               },
               "anvaya": "पार्थ! सः एव अयं भूतग्रामः भूत्वा भूत्वा रात्र्यागमे अवशः प्रलीयते, अहरागमे प्रभवति।",
               "anvaya_iast": "pārtha! saḥ eva ayaṃ bhūtagrāmaḥ bhūtvā bhūtvā rātryāgame avaśaḥ pralīyate, aharāgame prabhavati."
@@ -3164,9 +3164,9 @@
         "hi": "सृष्टिचक्र से परे अविनाशी धाम"
       },
       "descs": {
-        "en": "Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return.",
-        "ne": "विलीन हुने अव्यक्तभन्दा पर सनातन अव्यक्त तत्त्व छ, जो कहिल्यै नष्ट हुँदैन। यही कृष्णको परमधाम हो—अनन्य भक्तिले त्यहाँ पुगेपछि फर्किनु पर्दैन।",
-        "hi": "विलीन होने वाले अव्यक्त से परे सनातन अव्यक्त तत्त्व है, जो कभी नष्ट नहीं होता। यही कृष्ण का परमधाम है—अनन्य भक्ति से वहाँ पहुँचकर फिर लौटना नहीं पड़ता।"
+        "en": "Higher than that unmanifest stands another, eternal Unmanifest that never perishes when all beings perish. Known as the Imperishable, it is my supreme abode — reached by undivided devotion, from which none return.",
+        "ne": "त्यस अव्यक्तभन्दा पर अर्को सनातन अव्यक्त भाव छ, जो सबै प्राणी नष्ट हुँदा पनि नष्ट हुँदैन। अक्षर भनिने त्यही मेरो परम धाम हो — अनन्य भक्तिले त्यहाँ पुगेपछि कोही फर्कँदैन।",
+        "hi": "उस अव्यक्त से परे एक अन्य सनातन अव्यक्त भाव है, जो सब प्राणियों के नष्ट होने पर भी नष्ट नहीं होता। अक्षर कहलाने वाला वही मेरा परम धाम है — अनन्य भक्ति से वहाँ पहुँचकर कोई नहीं लौटता।"
       },
       "parts": [
         {
@@ -3212,7 +3212,7 @@
                       "tu",
                       "but",
                       "तर",
-                      "पर"
+                      "किन्तु"
                     ],
                     [
                       "भावः",
@@ -3276,7 +3276,7 @@
                       "सः",
                       "saḥ",
                       "that",
-                      "ऊ",
+                      "त्यो",
                       "वह"
                     ],
                     [
@@ -3306,7 +3306,7 @@
                       "naśyatsu",
                       "when they perish",
                       "नष्ट हुँदा",
-                      "नष्ट होते में"
+                      "नष्ट होने पर"
                     ],
                     [
                       "न",
@@ -3333,7 +3333,7 @@
               "paras": {
                 "en": "“Yet beyond this unmanifest is another, eternal unmanifest — which remains when all beings pass away.”",
                 "ne": "“तर यस अव्यक्तभन्दा पर अर्को, नित्य अव्यक्त छ — जो सबै प्राणी बिते पनि रहिरहन्छ।”",
-                "hi": "इस अनदेखे से भी परे एक और है, सदा रहने वाला — सब कुछ मिट जाए तब भी जो नहीं मिटता।"
+                "hi": "“परन्तु इस अव्यक्त से भी ऊँची एक अन्य सनातन अव्यक्त सत्ता है — समस्त भूतों के मिट जाने पर भी जिसका कभी नाश नहीं होता।”"
               },
               "anvaya": "तस्मात् अव्यक्तात् परः तु अन्यः सनातनः अव्यक्तः भावः, यः सः सर्वेषु भूतेषु नश्यत्सु न विनश्यति।",
               "anvaya_iast": "tasmāt avyaktāt paraḥ tu anyaḥ sanātanaḥ avyaktaḥ bhāvaḥ, yaḥ saḥ sarveṣu bhūteṣu naśyatsu na vinaśyati."
@@ -3348,9 +3348,9 @@
             "hi": "वहाँ पहुँचकर लौटते नहीं"
           },
           "descs": {
-            "en": "That unmanifest is called the Imperishable, the supreme goal; reaching it, none return — it is Kṛṣṇa’s highest abode.",
-            "ne": "त्यो अव्यक्त अक्षर, परम गति भनिन्छ; त्यो पाएपछि कोही फर्कँदैन — त्यो कृष्णको परम धाम हो।",
-            "hi": "वह अव्यक्त अक्षर, परम गति कहा जाता है; उसे पाकर कोई नहीं लौटता — वह कृष्ण का परम धाम है।"
+            "en": "That unmanifest is called the Imperishable and the supreme goal; reaching it, none return — that is my supreme abode.",
+            "ne": "त्यो अव्यक्तलाई अक्षर र परम गति भनिन्छ; त्यहाँ पुगेपछि कोही फर्कँदैन — त्यही मेरो परम धाम हो।",
+            "hi": "उस अव्यक्त को अक्षर और परम गति कहा जाता है; उसे पाकर कोई नहीं लौटता — वही मेरा परम धाम है।"
           },
           "sutras": [
             {
@@ -3404,7 +3404,7 @@
                       "तम्",
                       "tam",
                       "it",
-                      "उसलाई",
+                      "त्यसलाई",
                       "उसे"
                     ],
                     [
@@ -3596,8 +3596,8 @@
                       "तु",
                       "tu",
                       "but",
-                      "तर",
-                      "पर"
+                      "मात्र (तर)",
+                      "केवल (परन्तु)"
                     ],
                     [
                       "अनन्यया",
@@ -3707,14 +3707,14 @@
         {
           "range": "8.23–8.23",
           "titles": {
-            "en": "The two times of departure",
-            "ne": "प्रस्थानका दुई काल",
-            "hi": "प्रस्थान के दो काल"
+            "en": "I will declare the time of non-return and return",
+            "ne": "योगीहरूको अनावृत्ति र आवृत्तिको काल म बताउँछु",
+            "hi": "योगियों की अनावृत्ति और आवृत्ति का काल मैं बताऊँगा"
           },
           "descs": {
-            "en": "Kṛṣṇa now speaks of the times of departure at which yogis do not return, and those at which they do.",
-            "ne": "कृष्ण अब योगीहरू फर्कने र नफर्कने कालको कुरा गर्नुहुन्छ।",
-            "hi": "कृष्ण अब योगियों के न लौटने और लौटने के कालों की बात करते हैं।"
+            "en": "I shall now declare the times at which departing yogis go forth never to return, or to return again.",
+            "ne": "जुन कालमा प्रस्थान गर्दा योगीहरू फर्कँदैनन् वा फेरि फर्कन्छन्, त्यो काल म तिमीलाई बताउँछु।",
+            "hi": "जिस काल में प्रस्थान करने पर योगी लौटते नहीं या फिर लौटते हैं, वह काल मैं तुम्हें बताता हूँ।"
           },
           "sutras": [
             {
@@ -3732,8 +3732,8 @@
                       "यत्र",
                       "yatra",
                       "in which",
-                      "जहाँ",
-                      "जहाँ"
+                      "जुन",
+                      "जिस"
                     ],
                     [
                       "काले",
@@ -3753,8 +3753,8 @@
                       "अनावृत्तिम्",
                       "anāvṛttim",
                       "non-return",
-                      "नफर्कने गति",
-                      "बिना लौटे"
+                      "अनावृत्ति (नफर्कने गति)",
+                      "अनावृत्ति (न लौटने की गति)"
                     ]
                   ]
                 },
@@ -3768,8 +3768,8 @@
                       "आवृत्तिम्",
                       "āvṛttim",
                       "return",
-                      "फिर्ती",
-                      "लौटना"
+                      "आवृत्ति (फर्कने गति)",
+                      "आवृत्ति (लौटने की गति)"
                     ],
                     [
                       "च",
@@ -3855,13 +3855,13 @@
               ],
               "lits": {
                 "en": "Now I shall declare, O bull of the Bhāratas, the time in which yogis, departing, do not return, and the time in which they return.",
-                "ne": "हे भरतश्रेष्ठ, अब म त्यो समय बताउँछु जसमा योगीहरू मरेर फर्कदैनन्, र जुन समयमा फर्कन्छन्।",
+                "ne": "हे भरतश्रेष्ठ, जुन कालमा शरीर छोडेर गएका योगीहरू फर्कँदैनन् र जुन कालमा फर्कन्छन्, त्यो काल म बताउनेछु।",
                 "hi": "हे भरतश्रेष्ठ, अब मैं उस समय को बताता हूँ जिसमें योगी, प्रस्थान करके, नहीं लौटते; और जिस समय लौटते हैं।"
               },
               "paras": {
                 "en": "“Now I will tell you, Arjuna, the times of departing — the path of no-return and the path of return.”",
                 "ne": "“अब म तिमीलाई, अर्जुन, प्रस्थानका समय बताउँछु — नफर्कने बाटो र फर्कने बाटो।”",
-                "hi": "“अब मैं तुझे, अर्जुन, प्रस्थान के समय बताता हूँ — न लौटने का मार्ग और लौटने का मार्ग।”"
+                "hi": "“अब मैं तुम्हें, अर्जुन, प्रस्थान के वे काल बताता हूँ — न लौटने का मार्ग और लौटने का मार्ग।”"
               },
               "anvaya": "भरतर्षभ! यत्र काले तु प्रयाताः योगिनः अनावृत्तिम् आवृत्तिं च एव यान्ति, तं कालं वक्ष्यामि।",
               "anvaya_iast": "bharatarṣabha! yatra kāle tu prayātāḥ yoginaḥ anāvṛttim āvṛttiṃ ca eva yānti, taṃ kālaṃ vakṣyāmi."
@@ -4246,8 +4246,8 @@
                       "मते",
                       "mate",
                       "considered",
-                      "विचारमा",
-                      "मत में"
+                      "मानिएका (छन्)",
+                      "मानी गयी (हैं)"
                     ]
                   ]
                 },
@@ -4331,7 +4331,7 @@
       "range": "8.27–8.28",
       "titles": {
         "en": "Remain in yoga beyond ritual rewards",
-        "ne": "कर्मकाण्डको फलभन्दा पर योगमा रह",
+        "ne": "कर्मकाण्डको फलभन्दा पर योगमा युक्त होऊ",
         "hi": "कर्मकांड के फल से परे योग में रहो"
       },
       "descs": {
@@ -4348,9 +4348,9 @@
             "hi": "दोनों जानकर योगी मोहित नहीं होता"
           },
           "descs": {
-            "en": "Knowing both paths, the yogi is never deluded, so Arjuna is told to be steady in yoga at all times.",
-            "ne": "दुवै मार्ग जान्ने योगी मोहित हुँदैन, त्यसैले अर्जुनलाई सधैँ योगमा स्थिर हुन भनिन्छ।",
-            "hi": "दोनों मार्ग जानने वाला योगी मोहित नहीं होता, इसलिए अर्जुन से सदा योग में स्थिर रहने को कहा जाता है।"
+            "en": "Knowing these two paths, no yogi is ever deluded; therefore be steadfast in yoga at all times, Arjuna.",
+            "ne": "यी दुवै मार्ग जान्ने कुनै योगी मोहित हुँदैन; त्यसैले हे अर्जुन, सधैँ योगयुक्त होऊ।",
+            "hi": "इन दोनों मार्गों को जानने वाला कोई योगी मोहित नहीं होता; इसलिए हे अर्जुन, सब समय योगयुक्त रहो।"
           },
           "sutras": [
             {
@@ -4477,7 +4477,7 @@
                       "bhava",
                       "be",
                       "होऊ",
-                      "बनो"
+                      "होओ (रहो)"
                     ],
                     [
                       "अर्जुन",
@@ -4491,13 +4491,13 @@
               ],
               "lits": {
                 "en": "Knowing these two paths, O Pārtha, the yogi is never deluded; therefore, at all times be united in yoga, O Arjuna.",
-                "ne": "हे पार्थ, यी दुई बाटो जानेर योगी कहिल्यै भ्रमित हुँदैन; त्यसैले, हे अर्जुन, सबै समय योगमा युक्त रह।",
-                "hi": "हे पार्थ, इन दोनों मार्गों को जानकर योगी कभी मोहित नहीं होता; इसलिए, हे अर्जुन, सब समय योग में युक्त रह।"
+                "ne": "हे पार्थ, यी दुई मार्ग जानेर कुनै योगी कहिल्यै मोहित हुँदैन; त्यसैले, हे अर्जुन, सबै समयमा योगयुक्त होऊ।",
+                "hi": "हे पार्थ, इन दोनों मार्गों को जानकर कोई योगी कभी मोहित नहीं होता; इसलिए, हे अर्जुन, सब समय योग में युक्त रहो।"
               },
               "paras": {
                 "en": "“Knowing both paths, the yogi is never confused — so remain steadfast in yoga at all times, Arjuna.”",
-                "ne": "“दुवै बाटो जानेर योगी कहिल्यै भ्रमित हुँदैन — त्यसैले, अर्जुन, सधैँ योगमा स्थिर रह।”",
-                "hi": "“दोनों मार्गों को जानकर योगी कभी भ्रमित नहीं होता — इसलिए, अर्जुन, सदा योग में स्थिर रह।”"
+                "ne": "“यी दुवै मार्ग जानेर योगी कहिल्यै भ्रमित हुँदैन — त्यसैले, अर्जुन, सधैँ योगमा स्थिर होऊ।”",
+                "hi": "“इन दोनों पथों का रहस्य जानने वाला योगी कभी भ्रम में नहीं पड़ता — अतः अर्जुन, हर घड़ी योग में स्थित रहो।”"
               },
               "anvaya": "पार्थ! एते सृती जानन् कश्चन योगी न मुह्यति; तस्मात् अर्जुन! सर्वेषु कालेषु योगयुक्तः भव।",
               "anvaya_iast": "pārtha! ete sṛtī jānan kaścana yogī na muhyati; tasmāt arjuna! sarveṣu kāleṣu yogayuktaḥ bhava."
@@ -4675,8 +4675,8 @@
                       "उपैति",
                       "upaiti",
                       "reaches",
-                      "प्राप्त हुन्छ",
-                      "प्राप्त होता है"
+                      "प्राप्त गर्छ",
+                      "प्राप्त करता है"
                     ],
                     [
                       "च",
