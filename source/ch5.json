@@ -34,9 +34,9 @@
             "hi": "अर्जुन पूछते हैं: कर्मसंन्यास या कर्मयोग?"
           },
           "descs": {
-            "en": "Arjuna asks: Kṛṣṇa praises both renouncing action and doing it — which is better, for certain?",
-            "ne": "अर्जुन सोध्छन्: कृष्ण कर्मसंन्यास र कर्मयोग दुवैको प्रशंसा गर्नुहुन्छ — निश्चित रूपमा कुन श्रेष्ठ?",
-            "hi": "अर्जुन पूछते हैं: कृष्ण कर्मसंन्यास और कर्मयोग दोनों की प्रशंसा करते हैं — निश्चित रूप से कौन-सा श्रेष्ठ है?"
+            "en": "You praise the renunciation of actions, O Kṛṣṇa, and then again yoga; tell me for certain which one of these two is better.",
+            "ne": "हे कृष्ण, तपाईं कर्महरूको संन्यासको र फेरि कर्मयोगको पनि प्रशंसा गर्नुहुन्छ; यी दुईमध्ये जुन एक निश्चित श्रेयस्कर छ, त्यो मलाई भन्नुहोस्।",
+            "hi": "हे कृष्ण, आप कर्मों के संन्यास की और फिर कर्मयोग की भी प्रशंसा करते हैं; इन दोनों में जो एक निश्चित कल्याणकारक हो, वह मुझसे कहिए।"
           },
           "sutras": [
             {
@@ -226,9 +226,9 @@
             "hi": "दोनों कल्याणकारी; कर्मसंन्यास से कर्मयोग श्रेष्ठ"
           },
           "descs": {
-            "en": "Kṛṣṇa: both lead to the highest good, but karma-yoga is better than renouncing action.",
-            "ne": "कृष्ण: दुवैले परम कल्याण दिन्छन्, तर कर्मसंन्यासभन्दा कर्मयोग श्रेष्ठ हो।",
-            "hi": "कृष्ण: दोनों परम कल्याण देते हैं, पर कर्मसंन्यास से कर्मयोग श्रेष्ठ है।"
+            "en": "Both the renunciation of action and karma-yoga lead to the highest good; yet of the two, karma-yoga excels the renunciation of action.",
+            "ne": "संन्यास र कर्मयोग दुवैले परम कल्याण दिन्छन्; तर ती दुईमध्ये कर्मसंन्यासभन्दा कर्मयोग विशिष्ट छ।",
+            "hi": "संन्यास और कर्मयोग दोनों ही परम कल्याण करने वाले हैं; परंतु उन दोनों में कर्मसंन्यास से कर्मयोग श्रेष्ठ है।"
           },
           "sutras": [
             {
@@ -4257,9 +4257,9 @@
         "hi": "इंद्रियाँ शांत करो, मुझे मित्र जानो और शांति पाओ"
       },
       "descs": {
-        "en": "Shutting out external objects, fixing the gaze, balancing the breaths, and freeing the mind of craving, fear, and anger, the sage knows Kṛṣṇa as Lord of sacrifices and friend of all beings—and attains peace.",
-        "ne": "बाहिरी विषय छोडेर दृष्टि र प्राण स्थिर राख्ने, इच्छा, भय र क्रोधरहित मुनिले कृष्णलाई यज्ञका भोक्ता र सबै प्राणीका मित्र भनेर जान्छ—र परम शान्ति पाउँछ।",
-        "hi": "बाहरी विषय छोड़कर दृष्टि और प्राण स्थिर रखने वाला, इच्छा, भय और क्रोध से मुक्त मुनि कृष्ण को यज्ञों का भोक्ता और सब प्राणियों का मित्र जानकर परम शांति पाता है।"
+        "en": "Shutting out external objects, fixing the gaze, balancing the breaths, and freeing the mind of craving, fear, and anger, the sage knows me as enjoyer of sacrifices and friend of all beings—and attains peace.",
+        "ne": "बाहिरी विषय छोडेर दृष्टि र प्राण स्थिर राख्ने, इच्छा, भय र क्रोधरहित मुनिले मलाई यज्ञ-तपका भोक्ता र सबै प्राणीका सुहृद् भनेर जान्दछ—र शान्ति पाउँछ।",
+        "hi": "बाहरी विषय छोड़कर दृष्टि और प्राण स्थिर रखने वाला, इच्छा, भय और क्रोध से मुक्त मुनि मुझे यज्ञ-तप का भोक्ता और सब प्राणियों का सुहृद् जानकर शांति पाता है।"
       },
       "parts": [
         {
@@ -4619,9 +4619,9 @@
             "hi": "मुझे सबका सुहृद् जानकर शान्ति पाता है"
           },
           "descs": {
-            "en": "Knowing Kṛṣṇa as enjoyer of sacrifice and austerity, Lord of all worlds and friend of all beings, one finds peace.",
-            "ne": "कृष्णलाई यज्ञ-तपका भोक्ता, सबै लोकका ईश्वर र सबै प्राणीका मित्र जान्नेले शान्ति पाउँछ।",
-            "hi": "कृष्ण को यज्ञ और तप का भोक्ता, सब लोकों का ईश्वर और सब प्राणियों का मित्र जानने वाला शांति पाता है।"
+            "en": "Knowing me as the enjoyer of sacrifice and austerity, the great Lord of all worlds, and the friend of all beings, one attains peace.",
+            "ne": "मलाई यज्ञ र तपको भोक्ता, सर्वलोकका महेश्वर र सबै भूतहरूका सुहृद् जानेर शान्ति प्राप्त गरिन्छ।",
+            "hi": "मुझे यज्ञ और तपों का भोक्ता, संपूर्ण लोकों का महेश्वर और सब भूतों का सुहृद् जानकर शांति प्राप्त होती है।"
           },
           "sutras": [
             {

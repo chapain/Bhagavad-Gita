@@ -21,9 +21,9 @@
         "hi": "अर्जुन पूछते हैं: ज्ञान श्रेष्ठ है तो कर्म क्यों करूँ?"
       },
       "descs": {
-        "en": "Puzzled by what seems mixed advice, Arjuna asks why Kṛṣṇa urges him into dreadful war if wisdom excels action, and asks for one decisive path to the good.",
-        "ne": "ज्ञान कर्मभन्दा श्रेष्ठ भए यस्तो घोर युद्धमा किन लगाउनुहुन्छ भनी अर्जुन प्रश्न गर्छन्, र कल्याणको एउटै निश्चित मार्ग बताउन आग्रह गर्छन्।",
-        "hi": "यदि ज्ञान कर्म से श्रेष्ठ है तो मुझे इस घोर कर्म में क्यों लगाते हैं—अर्जुन संशय जताकर कल्याण का एक निश्चित मार्ग बताने का आग्रह करते हैं।"
+        "en": "If knowledge is superior to action, why do you engage me in this dreadful work? With seemingly mixed words my intellect is bewildered—tell me one sure way to the highest good.",
+        "ne": "यदि कर्मभन्दा ज्ञान श्रेष्ठ हो भने मलाई यो घोर कर्ममा किन लगाउनुहुन्छ? मिसावटपूर्ण जस्ता वचनले मेरो बुद्धि मोहित भइरहेछ—मेरो कल्याण हुने एउटै निश्चित मार्ग भन्नुहोस्।",
+        "hi": "यदि कर्म से ज्ञान श्रेष्ठ है तो मुझे इस घोर कर्म में क्यों लगाते हैं? मिले-जुले से वचनों से मेरी बुद्धि मोहित हो रही है—मेरे कल्याण का एक निश्चित मार्ग कहिए।"
       },
       "parts": [
         {
@@ -34,9 +34,9 @@
             "hi": "ज्ञान श्रेष्ठ है तो मुझे घोर कर्म में क्यों लगाते हैं?"
           },
           "descs": {
-            "en": "Arjuna objects: if wisdom is better than action, why does Kṛṣṇa urge him into this dreadful act?",
-            "ne": "अर्जुन आपत्ति गर्छन्: ज्ञान कर्मभन्दा श्रेष्ठ हो भने कृष्ण किन यो भयानक कर्ममा लगाउँदै हुनुहुन्छ?",
-            "hi": "अर्जुन आपत्ति करते हैं: यदि ज्ञान कर्म से श्रेष्ठ है तो कृष्ण उन्हें इस भयानक कर्म में क्यों लगा रहे हैं?"
+            "en": "If you hold understanding to be superior to action, O Janārdana, why then do you engage me in this dreadful action, O Keśava?",
+            "ne": "हे जनार्दन, यदि तपाईं कर्मभन्दा बुद्धिलाई श्रेष्ठ मान्नुहुन्छ भने, हे केशव, मलाई यो घोर कर्ममा किन लगाउनुहुन्छ?",
+            "hi": "हे जनार्दन, यदि आप कर्म से बुद्धि को श्रेष्ठ मानते हैं, तो हे केशव, मुझे इस घोर कर्म में क्यों लगाते हैं?"
           },
           "sutras": [
             {
@@ -219,9 +219,9 @@
             "hi": "एक बात निश्चित कहिए"
           },
           "descs": {
-            "en": "He feels Kṛṣṇa’s words confuse his mind and asks for one clear answer on what is best.",
-            "ne": "कृष्णका वचनले आफ्नो बुद्धि अलमल भएको भन्दै उनी श्रेयका लागि एउटै स्पष्ट उत्तर माग्छन्।",
-            "hi": "वे कहते हैं कि कृष्ण के वचन उनकी बुद्धि को उलझा रहे हैं, और श्रेय के लिए एक स्पष्ट उत्तर माँगते हैं।"
+            "en": "With seemingly mixed words you bewilder my intellect; therefore tell me one thing for certain by which I may attain the highest good.",
+            "ne": "मिसावटपूर्ण जस्ता वचनले तपाईंले मेरो बुद्धिलाई मोहित बनाइरहनुभएको छ; त्यसैले निश्चित गरेर एउटै कुरा भन्नुहोस् जसले म परम श्रेय पाऊँ।",
+            "hi": "मिले-जुले से वचनों से आप मेरी बुद्धि को मानो मोहित कर रहे हैं; इसलिए निश्चित करके एक बात कहिए जिससे मैं कल्याण को प्राप्त होऊँ।"
           },
           "sutras": [
             {
@@ -392,9 +392,9 @@
         "hi": "दो मार्ग हैं, पर प्रकृति निष्क्रिय नहीं रहने देती"
       },
       "descs": {
-        "en": "Kṛṣṇa declares the twofold path—knowledge for the contemplative and action for yogis. Mere abstention brings no freedom; nature’s guṇas compel every being to act.",
-        "ne": "कृष्ण ज्ञानयोग र कर्मयोग गरी दुई निष्ठा बताउनुहुन्छ। केवल कर्म त्यागेर सिद्धि मिल्दैन; प्रकृतिका गुणले कसैलाई एक क्षण पनि निष्क्रिय रहन दिँदैनन्।",
-        "hi": "कृष्ण ज्ञानयोग और कर्मयोग—दो निष्ठाएँ बताते हैं। केवल कर्म छोड़ने से सिद्धि नहीं मिलती; प्रकृति के गुण किसी को एक क्षण भी निष्क्रिय नहीं रहने देते।"
+        "en": "In this world a twofold path was declared by me of old—knowledge for the contemplative and action for yogis. Mere abstention brings no freedom; nature’s guṇas compel every being to act.",
+        "ne": "यस लोकमा मैले उहिल्यै ज्ञानयोग र कर्मयोग गरी दुई निष्ठा बताएको छु। केवल कर्म त्यागेर सिद्धि मिल्दैन; प्रकृतिका गुणले कसैलाई एक क्षण पनि निष्क्रिय रहन दिँदैनन्।",
+        "hi": "इस लोक में मैंने पहले ही ज्ञानयोग और कर्मयोग—दो निष्ठाएँ कही हैं। केवल कर्म छोड़ने से सिद्धि नहीं मिलती; प्रकृति के गुण किसी को एक क्षण भी निष्क्रिय नहीं रहने देते।"
       },
       "parts": [
         {
@@ -405,9 +405,9 @@
             "hi": "किसी को ज्ञान, किसी को कर्म"
           },
           "descs": {
-            "en": "Kṛṣṇa answers: there are two paths — knowledge for the contemplatives, action for the active.",
-            "ne": "कृष्ण भन्नुहुन्छ: दुई मार्ग छन् — चिन्तनशीलका लागि ज्ञान, कर्मशीलका लागि कर्म।",
-            "hi": "कृष्ण कहते हैं: दो मार्ग हैं — चिंतनशील के लिए ज्ञान, कर्मशील के लिए कर्म।"
+            "en": "In this world a twofold steadfastness was spoken of by me of old, O sinless one: by the yoga of knowledge for the followers of Sāṅkhya, and by the yoga of action for yogis.",
+            "ne": "हे अनघ, यस लोकमा साङ्ख्ययोगीका लागि ज्ञानयोगद्वारा र योगीका लागि कर्मयोगद्वारा दुई प्रकारको निष्ठा मैले पहिले नै बताएको छु।",
+            "hi": "हे अनघ, इस लोक में सांख्ययोगियों के लिए ज्ञानयोग से और योगियों के लिए कर्मयोग से दो प्रकार की निष्ठा मेरे द्वारा पहले कही गई है।"
           },
           "sutras": [
             {
@@ -1418,9 +1418,9 @@
             "hi": "यज्ञ के लिए ही कर्म"
           },
           "descs": {
-            "en": "Action binds the world unless done as sacrifice, so Arjuna should act free of attachment.",
-            "ne": "यज्ञका लागि गरिने कर्मबाहेक अरू कर्मले संसारलाई बाँध्छ, त्यसैले आसक्ति छोडेर कर्म गर्नुपर्छ।",
-            "hi": "यज्ञ के लिए किए कर्म के सिवा अन्य कर्म संसार को बाँधते हैं, इसलिए आसक्ति छोड़कर कर्म करो।"
+            "en": "This world is bound by actions other than those done for sacrifice; therefore, O Kaunteya, perform action for that purpose, free from attachment.",
+            "ne": "यज्ञका निम्ति गरिने कर्मबाहेक अन्य कर्मले यो लोक बाँधिएको छ; त्यसैले हे कौन्तेय, आसक्तिमुक्त भई यज्ञका निम्ति भलीभाँती कर्म आचरण गर।",
+            "hi": "यज्ञ के निमित्त किए जाने वाले कर्म से अतिरिक्त कर्म से यह लोक कर्मबंधन में बँधा है; इसलिए हे कौंतेय, आसक्ति से मुक्त होकर उस यज्ञ के निमित्त ही भली-भाँति कर्म का आचरण करो।"
           },
           "sutras": [
             {
@@ -3180,9 +3180,9 @@
             "hi": "इसलिए अनासक्त कर्म करो"
           },
           "descs": {
-            "en": "So Arjuna should keep doing his duty unattached, for that is how one reaches the Supreme.",
-            "ne": "त्यसैले अर्जुनले अनासक्त भई कर्तव्य गरिरहनुपर्छ, यसरी नै परम प्राप्त हुन्छ।",
-            "hi": "इसलिए अर्जुन को अनासक्त होकर कर्तव्य करते रहना चाहिए; इसी से परम की प्राप्ति होती है।"
+            "en": "Therefore, ever unattached, perform the action that ought to be done; for by performing action without attachment, a person attains the Supreme.",
+            "ne": "त्यसैले सधैँ आसक्तिरहित भई गर्नुपर्ने कर्तव्य कर्म राम्ररी आचरण गर; किनकि अनासक्त भई कर्म गर्ने पुरुषले परम प्राप्त गर्छ।",
+            "hi": "इसलिए सदा अनासक्त रहकर करने योग्य कर्तव्य कर्म का भली-भाँति आचरण करो; क्योंकि अनासक्त होकर कर्म करता हुआ पुरुष परम को प्राप्त होता है।"
           },
           "sutras": [
             {
@@ -3674,9 +3674,9 @@
         "hi": "मैं भी कर्म करता हूँ; दूसरों को विचलित मत करो"
       },
       "descs": {
-        "en": "Kṛṣṇa has nothing unattained in the three worlds, yet keeps acting lest the worlds fall into chaos. Likewise, the wise act unattached for the world’s good without unsettling attached minds.",
-        "ne": "कृष्णलाई तीनै लोकमा केही पाउनु बाँकी छैन, तर लोक नष्ट नहोस् भनेर कर्म गरिरहनुहुन्छ। ज्ञानीले पनि आसक्तिरहित कर्म गरेर लोक धान्नुपर्छ, अरूको बुद्धि विचलित पार्नु हुँदैन।",
-        "hi": "कृष्ण को तीनों लोकों में कुछ पाना शेष नहीं, फिर भी लोक नष्ट न हों इसलिए कर्म करते हैं। ज्ञानी भी अनासक्त कर्म से लोक को धारण करें और कर्मरत लोगों की बुद्धि विचलित न करें।"
+        "en": "I have nothing unattained or left to do in the three worlds, yet I keep acting lest people follow inaction and the worlds perish. Likewise, the wise should act unattached for the maintenance of the world without unsettling attached minds.",
+        "ne": "मलाई तीनै लोकमा केही कर्तव्य वा पाउनुपर्ने कुरा बाँकी छैन, तैपनि लोक नष्ट नहोस् भनेर म कर्ममै रहन्छु। त्यसरी नै ज्ञानीले आसक्तिरहित भई लोकसंग्रहका लागि कर्म गरोस् र अज्ञानीको बुद्धि विचलित नपारोस्।",
+        "hi": "मुझे तीनों लोकों में कुछ भी कर्तव्य या पाना शेष नहीं है, फिर भी लोक नष्ट न हों इसलिए मैं कर्म में ही बरतता हूँ। वैसे ही ज्ञानी भी अनासक्त रहकर लोकसंग्रह के लिए कर्म करे और अज्ञानियों की बुद्धि विचलित न करे।"
       },
       "parts": [
         {
@@ -3687,9 +3687,9 @@
             "hi": "मुझे कुछ नहीं चाहिए, फिर भी मैं कर्म करता हूँ"
           },
           "descs": {
-            "en": "Kṛṣṇa himself has nothing to gain in the three worlds, yet he keeps acting.",
-            "ne": "कृष्णलाई तीन लोकमा पाउनुपर्ने केही छैन, तैपनि उहाँ कर्म गरिरहनुहुन्छ।",
-            "hi": "कृष्ण को तीनों लोकों में कुछ पाना शेष नहीं, फिर भी वे कर्म करते रहते हैं।"
+            "en": "For me, O Pārtha, there is nothing whatever that must be done in the three worlds, nor anything unattained to be attained—yet I continue in action.",
+            "ne": "हे पार्थ, तीनै लोकमा मेरो कुनै कर्तव्य छैन र नपाएको पाउनुपर्ने पनि केही छैन—तैपनि म कर्ममै रहन्छु।",
+            "hi": "हे पार्थ, तीनों लोकों में न तो मेरा कोई कर्तव्य है और न कोई अप्राप्त वस्तु ही प्राप्त करने योग्य है—फिर भी मैं कर्म में ही बरतता हूँ।"
           },
           "sutras": [
             {
@@ -3858,9 +3858,9 @@
             "hi": "सब मेरे उदाहरण का अनुसरण करते"
           },
           "descs": {
-            "en": "If he did not act tirelessly, all people would follow his example.",
-            "ne": "कृष्ण कर्ममा तत्पर नभए मानिसहरूले पनि उहाँकै उदाहरण पछ्याउनेछन्।",
-            "hi": "यदि वे अथक कर्म न करें तो सब मनुष्य उन्हीं का उदाहरण अपनाएँगे।"
+            "en": "For if ever I did not engage tirelessly in action, O Pārtha, people would follow my path in every way.",
+            "ne": "किनकि हे पार्थ, यदि म आलस्यरहित भई कर्ममा नलागेको भए मनुष्यहरूले सब प्रकारले मेरै मार्ग अनुसरण गर्ने थिए।",
+            "hi": "क्योंकि हे पार्थ, यदि कदाचित् मैं सावधान होकर कर्म में न बरतूँ, तो मनुष्य सब प्रकार से मेरे ही मार्ग का अनुसरण करेंगे।"
           },
           "sutras": [
             {
@@ -4022,9 +4022,9 @@
             "hi": "ये लोक नष्ट हो जाते"
           },
           "descs": {
-            "en": "The worlds would fall into ruin if he stopped, and he would be the cause of confusion.",
-            "ne": "उहाँले कर्म छोडे लोक नष्ट हुनेछन् र उहाँ अव्यवस्थाको कारण बन्नुहुनेछ।",
-            "hi": "वे कर्म छोड़ दें तो लोक नष्ट हो जाएँगे और वे अव्यवस्था के कारण बनेंगे।"
+            "en": "These worlds would perish if I did not perform action, and I would be the cause of confusion and would ruin these beings.",
+            "ne": "यदि मैले कर्म नगरे यी सबै लोक भ्रष्ट हुने थिए, अनि म वर्णसङ्करको कर्ता बन्ने थिएँ र यी समस्त प्रजाको नाश गर्ने थिएँ।",
+            "hi": "यदि मैं कर्म न करूँ तो ये सब लोक नष्ट-भ्रष्ट हो जाएँ, और मैं संकरता का कर्ता बनूँ तथा इन समस्त प्रजाओं को नष्ट करने वाला बनूँ।"
           },
           "sutras": [
             {
@@ -4509,9 +4509,9 @@
         "hi": "गुण कर्म करते हैं, अहंकार नहीं; सब कर्म मुझे सौंपो"
       },
       "descs": {
-        "en": "Deluded ego claims “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every act to Kṛṣṇa and fight without fever.",
-        "ne": "मोहित अहङ्कारले “म कर्ता हुँ” ठान्छ, तर ज्ञानीले गुणहरू नै गुणमा चलिरहेको देख्छ। अल्पज्ञलाई विचलित नपार; सबै कर्म कृष्णमा अर्पण गरी सन्तापविना युद्ध गर।",
-        "hi": "मोहित अहंकार स्वयं को कर्ता मानता है, जबकि ज्ञानी गुणों की गुणों में क्रिया देखकर अनासक्त रहता है। अल्पज्ञों को विचलित मत करो; सब कर्म कृष्ण को अर्पित कर संतापरहित युद्ध करो।"
+        "en": "Deluded ego thinks “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every action to me and fight free of fever.",
+        "ne": "मोहित अहङ्कारले “म कर्ता हुँ” ठान्छ, तर तत्त्वज्ञले गुणहरू नै गुणमा चलिरहेको देखेर आसक्त हुँदैन। अल्पज्ञलाई विचलित नपार; सबै कर्म ममा संन्यास गरी सन्तापविना युद्ध गर।",
+        "hi": "मोहित अहंकार स्वयं को कर्ता मानता है, जबकि तत्त्वज्ञ गुणों की गुणों में क्रिया देखकर अनासक्त रहता है। अल्पज्ञों को विचलित मत करो; सब कर्म मुझमें संन्यास कर संतापरहित युद्ध करो।"
       },
       "parts": [
         {
@@ -4993,9 +4993,9 @@
             "hi": "सब कर्म मुझमें अर्पित कर लड़ो"
           },
           "descs": {
-            "en": "Kṛṣṇa’s instruction: offer all actions to him with the mind on the Self, free of desire and ‘mine’, and fight without fever.",
-            "ne": "कृष्णको निर्देशन: आत्मामा चित्त लगाई, कामना र ममत्व छोडी, सबै कर्म उहाँमा अर्पण गरेर सन्तापविना लड।",
-            "hi": "कृष्ण का निर्देश: आत्मा में चित्त लगाकर, कामना और ममता छोड़कर, सब कर्म उन्हें अर्पित करके निर्विकार भाव से युद्ध करो।"
+            "en": "Surrendering all actions to me with a mind centered on the Self, free of expectation and possessiveness, fight with your fever gone.",
+            "ne": "आध्यात्मिक चित्तले सबै कर्म ममा संन्यास गरी आशारहित र ममत्वरहित भएर सन्ताप त्यागी युद्ध गर।",
+            "hi": "अध्यात्मनिष्ठ चित्त से संपूर्ण कर्म मुझमें संन्यास करके, आशारहित और ममतारहित होकर संताप त्यागकर युद्ध करो।"
           },
           "sutras": [
             {
@@ -5158,9 +5158,9 @@
             "hi": "इसका पालन करने वाले मुक्त होते हैं"
           },
           "descs": {
-            "en": "Those who follow this teaching with faith and without fault-finding are freed even from karma’s bondage.",
-            "ne": "श्रद्धा राखी दोष नहेरी यो उपदेश पालन गर्नेहरू कर्मबन्धनबाट पनि मुक्त हुन्छन्।",
-            "hi": "श्रद्धा से और दोष न निकालते हुए इस उपदेश का पालन करने वाले कर्मबंधन से भी मुक्त होते हैं।"
+            "en": "Those human beings who ever practise this teaching of mine with faith and without cavilling are freed even from actions.",
+            "ne": "श्रद्धावान् र दोषदृष्टिरहित भई मेरो यो मतको नित्य अनुष्ठान गर्ने मानवहरू पनि कर्मबन्धनबाट मुक्त हुन्छन्।",
+            "hi": "जो मनुष्य श्रद्धावान और दोषदृष्टि से रहित होकर मेरे इस मत का सदा अनुसरण करते हैं, वे भी कर्मों के बंधन से मुक्त हो जाते हैं।"
           },
           "sutras": [
             {
@@ -5315,9 +5315,9 @@
             "hi": "दोष निकालकर न मानने वाले नष्ट होते हैं"
           },
           "descs": {
-            "en": "Those who carp and do not follow it are ruined and lose all wisdom.",
-            "ne": "दोष देखाएर यो पालन नगर्नेहरू सबै ज्ञानबाट वञ्चित भई नष्ट हुन्छन्।",
-            "hi": "दोष निकालकर इसका पालन न करने वाले ज्ञान से वंचित होकर नष्ट होते हैं।"
+            "en": "But those who find fault with this teaching of mine and do not follow it—know them to be deluded in all knowledge, mindless, and lost.",
+            "ne": "तर जसले दोष देखाउँदै मेरो यो मत पालना गर्दैनन्, सम्पूर्ण ज्ञानमा विमूढ र अचेत ती मानिसहरूलाई नष्ट भएका जान।",
+            "hi": "परंतु जो लोग दोषदृष्टि रखते हुए मेरे इस मत का अनुसरण नहीं करते, संपूर्ण ज्ञानों में मोहित और अचेत उन पुरुषों को नष्ट हुए ही जानो।"
           },
           "sutras": [
             {
@@ -6001,9 +6001,9 @@
             "hi": "अर्जुन पूछते हैं: पाप कौन कराता है?"
           },
           "descs": {
-            "en": "Arjuna asks what drives a person to sin, as if by force and against his will.",
-            "ne": "अर्जुन सोध्छन्: नचाहँदा पनि मानिसलाई केले जबरजस्ती गरेझैँ पाप गर्न लगाउँछ?",
-            "hi": "अर्जुन पूछते हैं: मनुष्य जैसे बलपूर्वक लगाया हुआ, न चाहते हुए भी पाप क्यों करता है?"
+            "en": "Impelled by what does a person commit sin even unwillingly, O Vārṣṇeya, as though driven by force?",
+            "ne": "हे वार्ष्णेय, नचाहँदा-नचाहँदै पनि बलपूर्वक लगाइएझैँ मानिस कसबाट प्रेरित भएर पाप आचरण गर्छ?",
+            "hi": "हे वार्ष्णेय, पुरुष न चाहता हुआ भी बलात् लगाए हुए की भाँति किससे प्रेरित होकर पाप का आचरण करता है?"
           },
           "sutras": [
             {
@@ -6179,9 +6179,9 @@
             "hi": "काम और क्रोध, सब कुछ निगलने वाले शत्रु"
           },
           "descs": {
-            "en": "Kṛṣṇa answers: desire and anger, born of rajas — all-devouring and sinful — are the enemy.",
-            "ne": "कृष्ण उत्तर दिनुहुन्छ: रजोगुणबाट जन्मेको काम र क्रोध — सबै खाने र पापी — शत्रु हो।",
-            "hi": "कृष्ण उत्तर देते हैं: रजोगुण से उत्पन्न काम और क्रोध — सब कुछ खाने वाले और पापी — शत्रु हैं।"
+            "en": "It is desire, it is anger, born of the guṇa of rajas—all-devouring and greatly sinful; know this here as the enemy.",
+            "ne": "रजोगुणबाट उत्पन्न हुने यो काम नै हो, यो क्रोध नै हो—महाशन र महापाप्मा; यस लोकमा यसैलाई वैरी जान।",
+            "hi": "रजोगुण से उत्पन्न होने वाला यह काम ही है, यह क्रोध ही है—जो बहुत खाने वाला और महापापी है; इस विषय में इसी को वैरी जानो।"
           },
           "sutras": [
             {
@@ -6864,9 +6864,9 @@
             "hi": "पहले इन्द्रियों को वश करो"
           },
           "descs": {
-            "en": "So Arjuna is told first to control the senses and cast off this destroyer of knowledge.",
-            "ne": "त्यसैले अर्जुनलाई पहिले इन्द्रिय वशमा राखी ज्ञान नाश गर्ने यस पापीलाई त्याग्न भनिन्छ।",
-            "hi": "इसलिए अर्जुन से कहा जाता है कि पहले इंद्रियों को वश में करके ज्ञान का नाश करने वाले इस पापी को त्यागो।"
+            "en": "Therefore, O best of the Bharatas, first restraining the senses, cast off this sinful destroyer of knowledge and realization.",
+            "ne": "त्यसैले हे भरतर्षभ, सबभन्दा पहिले इन्द्रियहरूलाई वशमा राखेर ज्ञान र विज्ञानको नाश गर्ने यस पापी कामलाई अवश्य मार।",
+            "hi": "इसलिए हे भरतर्षभ, सबसे पहले इंद्रियों को वश में करके ज्ञान और विज्ञान का नाश करने वाले इस पापी काम को अवश्य ही मार डालो।"
           },
           "sutras": [
             {

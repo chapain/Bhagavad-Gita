@@ -34,9 +34,9 @@
             "hi": "कुरुक्षेत्र में मेरे पक्ष और पांडवों ने क्या किया?"
           },
           "descs": {
-            "en": "The blind king Dhṛtarāṣṭra asks Sañjaya what his sons and the Pāṇḍavas did on the field of Kurukṣetra.",
-            "ne": "दृष्टिविहीन राजा धृतराष्ट्र सञ्जयसँग कुरुक्षेत्रमा आफ्ना छोराहरू र पाण्डवहरूले के गरे भनी सोध्छन्।",
-            "hi": "अंधे राजा धृतराष्ट्र संजय से पूछते हैं कि कुरुक्षेत्र में उनके पुत्रों और पांडवों ने क्या किया।"
+            "en": "Gathered on the field of dharma at Kurukṣetra eager for battle, what did my people and the Pāṇḍavas do, O Sañjaya?",
+            "ne": "धर्मक्षेत्र कुरुक्षेत्रमा युद्धको इच्छाले जम्मा भएका मेरा पक्षका र पाण्डवहरूले के गरे, हे सञ्जय?",
+            "hi": "धर्मक्षेत्र कुरुक्षेत्र में युद्ध की इच्छा से एकत्र हुए मेरे पक्ष के लोगों और पांडवों ने क्या किया, हे संजय?"
           },
           "sutras": [
             {
@@ -383,9 +383,9 @@
             "hi": "अपने शिष्य द्वारा सजाई पांडव सेना देखिए"
           },
           "descs": {
-            "en": "He points out the Pāṇḍava host, arrayed by Droṇa’s own former pupil, the son of Drupada.",
-            "ne": "उनी द्रोणका आफ्नै पूर्व शिष्य, द्रुपदका छोराले सजाएको पाण्डवको सेना देखाउँछन्।",
-            "hi": "वे द्रोण के अपने ही पूर्व शिष्य, द्रुपद के पुत्र द्वारा सजाई गई पांडव सेना दिखाते हैं।"
+            "en": "Behold, O Ācārya, this mighty army of the sons of Pāṇḍu, marshalled by your wise pupil, the son of Drupada.",
+            "ne": "हे आचार्य, तपाईंको बुद्धिमान् शिष्य द्रुपदपुत्रले व्यूहरचना गरेको पाण्डुपुत्रहरूको यो विशाल सेना हेर्नुहोस्।",
+            "hi": "हे आचार्य, आपके बुद्धिमान शिष्य द्रुपदपुत्र द्वारा व्यूहरचित पांडुपुत्रों की इस विशाल सेना को देखिए।"
           },
           "sutras": [
             {
@@ -542,9 +542,9 @@
         "hi": "दुर्योधन दोनों पक्षों के वीरों के नाम गिनाते हैं"
       },
       "descs": {
-        "en": "He first names the Pāṇḍava champions, then his own commanders and fighters.",
-        "ne": "पहिले पाण्डव पक्षका वीरहरू, त्यसपछि आफ्ना सेनापति र योद्धाहरूको नाम सुनाउँछन्।",
-        "hi": "पहले पांडव पक्ष के वीरों, फिर अपनी सेना के सेनापतियों और योद्धाओं के नाम बताते हैं।"
+        "en": "First come the mighty Pāṇḍava archers equal to Bhīma and Arjuna, then the distinguished leaders of my own army ready to lay down their lives for me.",
+        "ne": "पहिले भीम र अर्जुनसमान पाण्डव पक्षका महारथी धनुर्धरहरू छन्, अनि मेरा लागि प्राण त्याग्न तयार मेरो सेनाका विशिष्ट नायकहरू छन्।",
+        "hi": "पहले भीम और अर्जुन के समान पांडव पक्ष के महारथी धनुर्धर हैं, और फिर मेरे लिए प्राण त्यागने को तत्पर मेरी सेना के विशिष्ट नायक हैं।"
       },
       "parts": [
         {
@@ -555,9 +555,9 @@
             "hi": "भीम और अर्जुन के समान वीर धनुर्धर"
           },
           "descs": {
-            "en": "He begins to name the Pāṇḍava heroes, archers equal to Bhīma and Arjuna in war.",
-            "ne": "उनी भीम र अर्जुनजस्तै युद्धमा समर्थ धनुर्धर पाण्डव वीरहरूको नाम लिन थाल्छन्।",
-            "hi": "वे भीम और अर्जुन के समान युद्ध में समर्थ पांडव वीर धनुर्धरों के नाम गिनाने लगते हैं।"
+            "en": "Here are heroic mighty archers equal to Bhīma and Arjuna in battle: Yuyudhāna, Virāṭa, and the great-chariot warrior Drupada.",
+            "ne": "यहाँ युद्धमा भीम र अर्जुनसमान ठूला धनुर्धर शूरवीरहरू छन्—युयुधान, विराट र महारथी द्रुपद।",
+            "hi": "यहाँ युद्ध में भीम और अर्जुन के समान बड़े धनुर्धर शूरवीर हैं—युयुधान, विराट और महारथी द्रुपद।"
           },
           "sutras": [
             {
@@ -1014,14 +1014,14 @@
         {
           "range": "1.07–1.07",
           "titles": {
-            "en": "Duryodhana prepares to name his leading warriors",
-            "ne": "दुर्योधन आफ्ना सेनाका प्रमुख योद्धाहरूको नाम बताउन लाग्छन्",
-            "hi": "दुर्योधन अपनी सेना के प्रमुख योद्धाओं के नाम बताने वाले हैं"
+            "en": "Know the distinguished leaders of my army",
+            "ne": "मेरो सेनाका विशिष्ट नायकहरूलाई जान्नुहोस्",
+            "hi": "मेरी सेना के विशिष्ट नायकों को जानिए"
           },
           "descs": {
-            "en": "Duryodhana now turns to his own side and offers to name its leading commanders.",
-            "ne": "अब दुर्योधन आफ्नो पक्षतिर फर्किन्छन् र आफ्ना प्रमुख सेनापतिहरूको नाम बताउन तयार हुन्छन्।",
-            "hi": "अब दुर्योधन अपने पक्ष की ओर मुड़ते हैं और अपने प्रमुख सेनापतियों के नाम बताने को तैयार होते हैं।"
+            "en": "Know also the distinguished ones among us, O best of the twice-born; for your awareness I name to you the leaders of my army.",
+            "ne": "हे द्विजोत्तम, हामीमध्ये जो विशिष्ट छन् तिनलाई पनि जान्नुहोस्; तपाईंको जानकारीका लागि मेरो सेनाका नायकहरू म बताउँछु।",
+            "hi": "हे द्विजोत्तम, हमारे पक्ष में जो विशिष्ट हैं उन्हें भी जानिए; आपकी जानकारी के लिए मेरी सेना के नायकों के नाम मैं आपको बताता हूँ।"
           },
           "sutras": [
             {
@@ -1197,9 +1197,9 @@
             "hi": "भीष्म, कर्ण, कृप, अश्वत्थामा और अन्य"
           },
           "descs": {
-            "en": "He names Droṇa himself, Bhīṣma, Karṇa, Kṛpa, Aśvatthāmā and others.",
-            "ne": "उनी द्रोण स्वयं, भीष्म, कर्ण, कृप, अश्वत्थामा र अरूको नाम लिन्छन्।",
-            "hi": "वे स्वयं द्रोण, भीष्म, कर्ण, कृप, अश्वत्थामा और अन्य के नाम लेते हैं।"
+            "en": "Yourself, Bhīṣma, Karṇa, and Kṛpa ever-victorious in battle, along with Aśvatthāmā, Vikarṇa, and the son of Somadatta.",
+            "ne": "तपाईं स्वयं, भीष्म, कर्ण र युद्धजयी कृप, अनि अश्वत्थामा, विकर्ण र सोमदत्तका पुत्र भूरिश्रवा।",
+            "hi": "आप स्वयं, भीष्म, कर्ण और युद्धजयी कृप, तथा अश्वत्थामा, विकर्ण और सोमदत्त के पुत्र भूरिश्रवा।"
           },
           "sutras": [
             {
@@ -1363,14 +1363,14 @@
         {
           "range": "1.09–1.09",
           "titles": {
-            "en": "Warriors ready to die for Duryodhana",
-            "ne": "दुर्योधनका लागि मर्न तयार योद्धाहरू",
-            "hi": "दुर्योधन के लिए प्राण देने को तैयार योद्धा"
+            "en": "Many other skilled heroes ready to die for me",
+            "ne": "मेरा लागि प्राण त्याग्न तयार अरू अनेक शूरवीर",
+            "hi": "मेरे लिए प्राण त्यागने को तैयार अन्य अनेक शूरवीर"
           },
           "descs": {
-            "en": "He adds many more heroes, armed and skilled, ready to give their lives for him.",
-            "ne": "उनी थप धेरै अस्त्रधारी, युद्धकुशल वीर थप्छन्, जो उनका लागि प्राण दिन तयार छन्।",
-            "hi": "वे और भी अनेक शस्त्रधारी, युद्धकुशल वीर जोड़ते हैं, जो उनके लिए प्राण देने को तैयार हैं।"
+            "en": "And many other heroes as well, armed with varied weapons and all skilled in war, have staked their lives for my sake.",
+            "ne": "अनि नाना प्रकारका शस्त्रअस्त्र लिएका र युद्धमा निपुण अरू धेरै शूरवीरहरूले मेरा निम्ति जीवन नै दाउमा राखेका छन्।",
+            "hi": "और नाना शस्त्र-अस्त्रों से युक्त तथा युद्ध में कुशल अन्य अनेक शूरवीर भी मेरे लिए प्राणों का मोह त्याग चुके हैं।"
           },
           "sutras": [
             {
@@ -1527,9 +1527,9 @@
         "hi": "दोनों सेनाएँ तौली गईं; भीष्म की रक्षा हो"
       },
       "descs": {
-        "en": "Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma.",
-        "ne": "दुवै सेनाको बल तुलना गरेपछि दुर्योधनले सबैलाई आ-आफ्नो मोर्चामा रहन र भीष्मको रक्षा गर्न भन्छन्।",
-        "hi": "दोनों सेनाओं का बल तौलने के बाद वे सबको अपने-अपने मोर्चे पर डटे रहने और भीष्म की रक्षा करने को कहते हैं।"
+        "en": "Comparing both armies guarded by Bhīṣma and Bhīma, stand firm at every strategic post in your assigned divisions and guard Bhīṣma above all.",
+        "ne": "भीष्म र भीमद्वारा रक्षित दुवै सेनाको बल हेरी आ-आफ्नो मोर्चामा डटेर सबैले भीष्मकै रक्षा गर्नुहोस्।",
+        "hi": "भीष्म और भीम से रक्षित दोनों सेनाओं का बल देखकर अपने-अपने मोर्चे पर डटे रहकर आप सब भीष्म की ही रक्षा करें।"
       },
       "parts": [
         {
@@ -1540,9 +1540,9 @@
             "hi": "भीष्म और भीम अपनी-अपनी सेनाओं के रक्षक"
           },
           "descs": {
-            "en": "His anxious assessment: his army, though guarded by Bhīṣma, looks weaker than theirs, guarded by Bhīma.",
-            "ne": "उनको चिन्तित अनुमान: भीष्मले रक्षा गरेको आफ्नो सेना भीमले रक्षा गरेको उनीहरूको सेनाभन्दा कमजोर देखिन्छ।",
-            "hi": "उनका चिंतित आकलन: भीष्म से रक्षित उनकी सेना, भीम से रक्षित उनकी सेना से कमज़ोर दिखती है।"
+            "en": "Our force guarded by Bhīṣma is differently matched beside their force guarded by Bhīma.",
+            "ne": "भीष्मद्वारा रक्षित हाम्रो यो सैन्यबल र भीमद्वारा रक्षित तिनको यो सैन्यबल आ-आफ्नो सामर्थ्यमा उभिएको छ।",
+            "hi": "भीष्म द्वारा रक्षित हमारा यह सैन्यबल और भीम द्वारा रक्षित उनका यह सैन्यबल आमने-सामने खड़ा है।"
           },
           "sutras": [
             {
@@ -1697,9 +1697,9 @@
             "hi": "सब मिलकर भीष्म की रक्षा करो"
           },
           "descs": {
-            "en": "He orders every commander to hold his post and, above all, to protect Bhīṣma.",
-            "ne": "उनी सबै सेनापतिलाई आफ्नो मोर्चा नछोड्न र सबैभन्दा पहिले भीष्मको रक्षा गर्न आदेश दिन्छन्।",
-            "hi": "वे सब सेनापतियों को अपने मोर्चे पर डटे रहने और सबसे पहले भीष्म की रक्षा करने का आदेश देते हैं।"
+            "en": "Standing in your appointed divisions across every strategic approach, all of you must guard Bhīṣma above all.",
+            "ne": "सबै मोर्चाहरूमा आ-आफ्नो भागअनुसार रहेर तपाईंहरू सबैले सबभन्दा पहिले भीष्मकै रक्षा गर्नुहोस्।",
+            "hi": "सभी मोर्चों पर अपने-अपने स्थान पर स्थित रहकर आप सब लोग सब ओर से भीष्म की ही रक्षा करें।"
           },
           "sutras": [
             {
@@ -3291,9 +3291,9 @@
             "hi": "मेरा रथ दोनों सेनाओं के बीच रखें"
           },
           "descs": {
-            "en": "He asks Kṛṣṇa to halt the chariot between the two armies.",
-            "ne": "उनी कृष्णलाई दुवै सेनाको बीचमा रथ रोक्न भन्छन्।",
-            "hi": "वे कृष्ण से दोनों सेनाओं के बीच रथ खड़ा करने को कहते हैं।"
+            "en": "Arjuna speaks to Hṛṣīkeśa: O Acyuta, station my chariot between the two armies.",
+            "ne": "अर्जुन हृषीकेशसँग भन्छन्: हे अच्युत, दुवै सेनाको बीचमा मेरो रथ उभ्याउनुहोस्।",
+            "hi": "अर्जुन हृषीकेश से कहते हैं: हे अच्युत, दोनों सेनाओं के बीच मेरा रथ खड़ा कीजिए।"
           },
           "sutras": [
             {
@@ -3469,9 +3469,9 @@
             "hi": "मैं देखना चाहता हूँ कि मुझे किससे लड़ना है"
           },
           "descs": {
-            "en": "He wants to see those he must fight in this great war.",
-            "ne": "यो ठूलो युद्धमा आफूले कोसँग लड्नुपर्छ भनी हेर्न उनी चाहन्छन्।",
-            "hi": "वे देखना चाहते हैं कि इस महायुद्ध में उन्हें किनसे लड़ना है।"
+            "en": "Hold it there while I survey those standing eager for battle and see with whom I must fight in this enterprise of war.",
+            "ne": "युद्धका लागि तत्पर भई उभिएका यिनलाई मैले नियालेर नहेरेसम्म र यस रणोद्यममा मैले को-कोसँग लड्नुपर्छ भनी नदेखेसम्म रथ त्यहीँ राख्नुहोस्।",
+            "hi": "जब तक मैं युद्ध की इच्छा से खड़े इन योद्धाओं को देख न लूँ कि इस रण-उद्यम में मुझे किन-किन के साथ लड़ना है, तब तक रथ वहीं रखिए।"
           },
           "sutras": [
             {
@@ -3633,9 +3633,9 @@
             "hi": "दुर्योधन को प्रसन्न करने आए"
           },
           "descs": {
-            "en": "He wants to look over those who have gathered to please the wicked Duryodhana.",
-            "ne": "दुष्ट दुर्योधनलाई खुसी पार्न जम्मा भएकाहरूलाई उनी नजिकबाट हेर्न चाहन्छन्।",
-            "hi": "दुष्ट दुर्योधन को प्रसन्न करने आए योद्धाओं को वे पास से देखना चाहते हैं।"
+            "en": "I wish to look upon those gathered here ready to fight, wishing in battle to please the evil-minded son of Dhṛtarāṣṭra.",
+            "ne": "दुष्ट बुद्धिका धृतराष्ट्रपुत्र दुर्योधनको युद्धमा प्रिय गर्न चाहेर यहाँ लड्न जम्मा भएकाहरूलाई म हेर्न चाहन्छु।",
+            "hi": "दुर्बुद्धि धृतराष्ट्रपुत्र दुर्योधन का युद्ध में प्रिय करने की इच्छा से जो यहाँ लड़ने को एकत्र हुए हैं, उन सबको मैं देखना चाहता हूँ।"
           },
           "sutras": [
             {
@@ -4461,9 +4461,9 @@
             "hi": "स्वजनों को देखकर अर्जुन करुणा और शोक से भरते हैं"
           },
           "descs": {
-            "en": "Overcome by deep compassion and sorrow, he begins to speak to Kṛṣṇa.",
-            "ne": "गहिरो करुणा र शोकले भरिएर उनी कृष्णसँग बोल्न थाल्छन्।",
-            "hi": "गहरी करुणा और शोक से भरकर वे कृष्ण से बोलने लगते हैं।"
+            "en": "Overcome by deep compassion and sorrowing, Arjuna says: O Kṛṣṇa, seeing my own kinsmen gathered here eager to fight—",
+            "ne": "परम करुणाले आविष्ट र विषादग्रस्त भई अर्जुन भन्छन्: हे कृष्ण, युद्धका लागि सामुन्ने उभिएका आफ्नै स्वजनहरूलाई देखेर—",
+            "hi": "परम करुणा से आविष्ट और विषादग्रस्त होकर अर्जुन कहते हैं: हे कृष्ण, युद्ध की इच्छा से सामने खड़े अपने ही स्वजनों को देखकर—"
           },
           "sutras": [
             {
@@ -4639,9 +4639,9 @@
             "hi": "मेरे अंग शिथिल हैं"
           },
           "descs": {
-            "en": "The first signs of collapse: weak limbs, a dry mouth, a trembling body and hair standing on end.",
-            "ne": "विचलनका पहिलो चिह्न: हातखुट्टा शिथिल, मुख सुक्खा, शरीर काँप्ने र रौँ ठाडा हुने।",
-            "hi": "बिखरने के पहले लक्षण: अंग शिथिल, मुँह सूखा, शरीर काँपता हुआ और रोंगटे खड़े।"
+            "en": "—my limbs sink down, my mouth dries up, my body trembles, and my hair stands on end.",
+            "ne": "—मेरा अङ्गहरू शिथिल हुन्छन्, मुख सुक्छ, मेरो शरीरमा कम्पन आउँछ र रौँ ठाडा हुन्छन्।",
+            "hi": "—मेरे अंग शिथिल हो रहे हैं, मुख सूख रहा है, मेरे शरीर में कंपन हो रहा है और रोंगटे खड़े हो रहे हैं।"
           },
           "sutras": [
             {
@@ -4803,9 +4803,9 @@
             "hi": "हाथ से गाण्डीव सरकता है"
           },
           "descs": {
-            "en": "His bow slips from his hand, his skin burns, he cannot stand, and his mind reels.",
-            "ne": "धनुष हातबाट खस्छ, छाला पोल्छ, उनी उभिन सक्दैनन् र मन भ्रमित हुन्छ।",
-            "hi": "धनुष हाथ से छूटता है, त्वचा जलती है, वे खड़े नहीं रह पाते और मन घूमने लगता है।"
+            "en": "Gāṇḍīva slips from my hand, my skin burns all over, I cannot remain standing, and my mind seems to whirl.",
+            "ne": "हातबाट गाण्डीव धनुष खस्दैछ, छाला बेसरी पोल्दैछ, म उभिरहन पनि सक्दिनँ र मेरो मन भँवरिएझैँ हुँदैछ।",
+            "hi": "हाथ से गांडीव धनुष छूट रहा है, त्वचा जल रही है, मैं खड़ा भी नहीं रह पा रहा हूँ और मेरा मन मानो घूम रहा है।"
           },
           "sutras": [
             {
@@ -4978,14 +4978,14 @@
     {
       "range": "1.31–1.37",
       "titles": {
-        "en": "No victory is worth killing his kin",
+        "en": "No victory is worth killing our own kin",
         "ne": "आफन्त मारेर विजयको अर्थ छैन",
         "hi": "अपनों को मारकर मिली जीत व्यर्थ"
       },
       "descs": {
-        "en": "Ill omens lead him to reject victory and kingdom; he argues that killing kin brings sin, not joy—not even dominion over the three worlds is worth it.",
-        "ne": "अशुभ शकुनपछि अर्जुन विजय र राज्य चाहँदैनन्; आफन्त मारेर त्रिलोकको अधिकार पाए पनि उनलाई पाप मात्र देखिन्छ, सुख देखिँदैन।",
-        "hi": "अशुभ शकुन देखकर अर्जुन विजय और राज्य ठुकराते हैं; स्वजनों को मारकर तीनों लोकों का अधिकार भी व्यर्थ है; उससे पाप ही मिलता है, सुख नहीं।"
+        "en": "Seeing adverse omens, I desire neither victory, kingdom, nor pleasures; even for sovereignty over the three worlds we should not slay our own kin, for only sin would fall on us.",
+        "ne": "विपरीत लक्षण देख्दा म न विजय चाहन्छु, न राज्य, न सुख; तीनै लोकको राज्यका लागि पनि आफ्ना बन्धुबान्धवलाई मार्नु उचित छैन, त्यसबाट हामीलाई पाप मात्र लाग्नेछ।",
+        "hi": "विपरीत लक्षण देखकर मैं न विजय चाहता हूँ, न राज्य, न सुख; तीनों लोकों के राज्य के लिए भी अपने स्वजनों को मारना उचित नहीं, उससे हमें पाप ही लगेगा।"
       },
       "parts": [
         {
@@ -4996,9 +4996,9 @@
             "hi": "अपने बंधुओं को मारकर कोई भलाई नहीं देखता"
           },
           "descs": {
-            "en": "He sees ill omens, and no good in killing his own people.",
-            "ne": "उनी अशुभ लक्षण देख्छन्, र आफ्नै मानिसलाई मार्दा कुनै भलो देख्दैनन्।",
-            "hi": "वे अपशकुन देखते हैं, और अपने ही लोगों को मारने में कोई भलाई नहीं देखते।"
+            "en": "I see adverse omens, O Keśava, and I foresee no good from killing our own kinsmen in battle.",
+            "ne": "हे केशव, म विपरीत लक्षणहरू देखिरहेछु र युद्धमा आफ्नै स्वजनलाई मारेर कुनै कल्याण पनि देख्दिनँ।",
+            "hi": "हे केशव, मैं विपरीत लक्षण देख रहा हूँ और युद्ध में अपने ही स्वजनों को मारकर कोई कल्याण नहीं देखता।"
           },
           "sutras": [
             {
@@ -5153,9 +5153,9 @@
             "hi": "राज्य किस काम का?"
           },
           "descs": {
-            "en": "He wants no victory, kingdom or pleasure; what use are they, or even life?",
-            "ne": "उनलाई विजय, राज्य वा सुख चाहिँदैन; ती वा जीवन नै के काम?",
-            "hi": "उन्हें विजय, राज्य या सुख नहीं चाहिए; ये या जीवन ही किस काम का?"
+            "en": "I do not desire victory, O Kṛṣṇa, nor kingdom, nor pleasures; of what use to us is sovereignty, enjoyment, or even life itself, O Govinda?",
+            "ne": "हे कृष्ण, म न विजय चाहन्छु, न राज्य, न सुखहरू नै; हे गोविन्द, हामीलाई राज्यले, भोगहरूले वा जीवनले नै के प्रयोजन?",
+            "hi": "हे कृष्ण, मैं न विजय चाहता हूँ, न राज्य और न सुख; हे गोविंद, हमें राज्य से, भोगों से अथवा जीवन से भी क्या प्रयोजन?"
           },
           "sutras": [
             {
@@ -5333,14 +5333,14 @@
         {
           "range": "1.33–1.33",
           "titles": {
-            "en": "Those he sought a kingdom for stand in battle",
+            "en": "Those for whom we sought a kingdom stand in battle",
             "ne": "जसका लागि राज्य चाह्यौँ, उनीहरू युद्धमा छन्",
             "hi": "जिनके लिए राज्य चाहा, वे युद्ध में खड़े हैं"
           },
           "descs": {
-            "en": "Those for whose sake kingdom and pleasures were wanted are standing here, ready to lose life and wealth.",
-            "ne": "जसका लागि राज्य र सुख चाहिएको थियो, तिनीहरू नै प्राण र धन त्यागेर यहाँ युद्धमा उभिएका छन्।",
-            "hi": "जिनके लिए राज्य और सुख चाहिए थे, वही प्राण और धन का मोह छोड़कर यहाँ युद्ध में खड़े हैं।"
+            "en": "Those very people for whose sake we desire kingdom, enjoyments, and pleasures stand arrayed here for battle, giving up life and wealth.",
+            "ne": "जसका निम्ति हामीलाई राज्य, भोग र सुखहरू चाहिन्छन्, तिनै प्राण र धनको आशा त्यागेर यस युद्धमा उभिएका छन्।",
+            "hi": "जिनके लिए हम राज्य, भोग और सुख चाहते हैं, वे ही प्राण और धन की आशा त्यागकर इस युद्ध में खड़े हैं।"
           },
           "sutras": [
             {
@@ -5516,9 +5516,9 @@
             "hi": "गुरु, पिता, पुत्र और अन्य संबंधी"
           },
           "descs": {
-            "en": "He lists them: teachers, fathers, sons, grandfathers, uncles, in-laws, grandsons and other relatives.",
-            "ne": "उनी तिनको नाम लिन्छन्: गुरु, बाबु, छोरा, हजुरबुबा, मामा, ससुरा, नाति र अन्य आफन्त।",
-            "hi": "वे उनकी गिनती करते हैं: गुरु, पिता, पुत्र, पितामह, मामा, ससुर, पौत्र और अन्य संबंधी।"
+            "en": "Teachers, fathers, sons, and grandfathers as well; maternal uncles, fathers-in-law, grandsons, brothers-in-law, and other kinsmen.",
+            "ne": "आचार्य, बाबु, छोरा र हजुरबुबाहरू; मामा, ससुरा, नाति, साला तथा अरू नातेदारहरू।",
+            "hi": "आचार्य, पिता, पुत्र और पितामह; मामा, ससुर, पौत्र, साले तथा अन्य संबंधी।"
           },
           "sutras": [
             {
@@ -5673,9 +5673,9 @@
             "hi": "तीनों लोकों के लिए भी इन्हें मारना नहीं चाहता"
           },
           "descs": {
-            "en": "He would not kill them even for the three worlds, let alone for the earth — even if they kill him.",
-            "ne": "तिनले मारे पनि उनी तिनलाई तीन लोकको राज्यका लागि पनि मार्न चाहँदैनन्, पृथ्वीको त के कुरा।",
-            "hi": "वे मारें तब भी अर्जुन उन्हें तीनों लोकों के राज्य के लिए भी नहीं मारना चाहते, पृथ्वी की तो बात ही क्या।"
+            "en": "Even if they strike at me, O Madhusūdana, I do not wish to kill them—not even for sovereignty over the three worlds, how much less for this earth!",
+            "ne": "हे मधुसूदन, यिनले मलाई मारे पनि म यिनलाई मार्न चाहन्नँ—तीन लोकको राज्यका निम्ति त चाहन्नँ भने पृथ्वीका लागि के कुरा!",
+            "hi": "हे मधुसूदन, ये मुझे मारें तब भी मैं इन्हें मारना नहीं चाहता—तीनों लोकों के राज्य के लिए भी नहीं, फिर पृथ्वी के लिए तो कहना ही क्या!"
           },
           "sutras": [
             {
@@ -5844,9 +5844,9 @@
             "hi": "पाप ही लगेगा"
           },
           "descs": {
-            "en": "Killing even these aggressors would bring only sin, not joy.",
-            "ne": "यी आततायीलाई मारे पनि पाप मात्र लाग्छ, आनन्द होइन।",
-            "hi": "इन आततायियों को मारने से भी पाप ही लगेगा, आनंद नहीं।"
+            "en": "What joy could be ours by slaying the sons of Dhṛtarāṣṭra, O Janārdana? Only sin would attach to us by killing these aggressors.",
+            "ne": "हे जनार्दन, धृतराष्ट्रका छोराहरूलाई मारेर हामीलाई के प्रीत मिल्ला र? यी आततायीहरूलाई मारेर हामीलाई पाप मात्र लाग्नेछ।",
+            "hi": "हे जनार्दन, धृतराष्ट्र के पुत्रों को मारकर हमें क्या प्रसन्नता होगी? इन आततायियों को मारकर तो हमें पाप ही लगेगा।"
           },
           "sutras": [
             {
@@ -6008,9 +6008,9 @@
             "hi": "अपने कुटुंबियों को नहीं मारना चाहिए"
           },
           "descs": {
-            "en": "So these kinsmen should not be killed; how could he be happy after slaying his own people?",
-            "ne": "त्यसैले यी आफन्तलाई मार्नु हुँदैन; आफ्नै मानिसलाई मारेर कसरी सुखी हुने?",
-            "hi": "इसलिए इन स्वजनों को मारना उचित नहीं; अपनों को मारकर सुखी कैसे होंगे?"
+            "en": "Therefore we ought not to kill the sons of Dhṛtarāṣṭra, our own kinsmen; for how could we be happy after slaying our own people, O Mādhava?",
+            "ne": "त्यसैले आफ्नै बन्धु धृतराष्ट्रका छोराहरूलाई हामीले मार्नु उचित छैन; हे माधव, आफ्नै स्वजनलाई मारेर हामी कसरी सुखी होऔँला?",
+            "hi": "इसलिए अपने ही बांधव धृतराष्ट्र के पुत्रों को मारना हमारे लिए उचित नहीं है; हे माधव, अपने ही स्वजनों को मारकर हम कैसे सुखी होंगे?"
           },
           "sutras": [
             {
@@ -6365,9 +6365,9 @@
             "hi": "कुल-विनाश देखकर पाप से लौटें"
           },
           "descs": {
-            "en": "But Arjuna, who does see the fault, argues that he must turn back from this sin.",
-            "ne": "तर दोष देख्ने अर्जुन भन्छन्: यो पापबाट आफू पछि हट्नुपर्छ।",
-            "hi": "पर दोष देखने वाले अर्जुन कहते हैं: इस पाप से उन्हें पीछे हटना चाहिए।"
+            "en": "Why should we, who clearly perceive the wrong in destroying a family, not know enough to turn back from this sin, O Janārdana?",
+            "ne": "हे जनार्दन, कुलनाशबाट हुने दोष स्पष्ट देख्ने हामीले यस पापबाट निवृत्त हुनुपर्ने कुरा किन नबुझ्ने?",
+            "hi": "हे जनार्दन, कुल के नाश से होने वाले दोष को स्पष्ट देखने वाले हम लोग इस पाप से हटने का विचार क्यों न करें?"
           },
           "sutras": [
             {
@@ -7150,9 +7150,9 @@
             "hi": "कुलधर्म नष्ट होने पर नरक में वास होता है"
           },
           "descs": {
-            "en": "Those whose family duties are destroyed dwell in hell, as tradition has told him.",
-            "ne": "कुलधर्म नष्ट भएकाहरू नरकमा बस्छन् भनी उनले परम्परादेखि सुनेका छन्।",
-            "hi": "जिनके कुलधर्म नष्ट हो जाते हैं, वे नरक में रहते हैं — ऐसा उन्होंने परंपरा से सुना है।"
+            "en": "For those whose family dharma is destroyed, O Janārdana, dwelling in hell becomes certain—so we have heard from tradition.",
+            "ne": "हे जनार्दन, कुलधर्म नष्ट भएका मनुष्यहरूको बास निश्चय नै नरकमा हुन्छ—यस्तो हामीले परम्पराबाट सुनेका छौँ।",
+            "hi": "हे जनार्दन, जिनका कुलधर्म नष्ट हो गया है उन मनुष्यों का नरक में वास निश्चित होता है—ऐसा हमने परंपरा से सुना है।"
           },
           "sutras": [
             {
@@ -7308,9 +7308,9 @@
             "hi": "राज्य के लोभ से स्वजनों की हत्या का महापाप"
           },
           "descs": {
-            "en": "He cries out at the great sin they are ready to commit for the sake of kingdom and pleasure.",
-            "ne": "राज्य र सुखको लोभमा आफन्तलाई मार्न तयार भएर महान् पाप गर्न लागेकोमा उनी विलाप गर्छन्।",
-            "hi": "राज्य और सुख के लोभ में स्वजनों को मारने को तैयार होकर महान पाप करने चले, इस पर वे विलाप करते हैं।"
+            "en": "Alas! We have resolved to commit a great sin, since out of greed for the pleasures of kingdom we stand ready to slay our own kin.",
+            "ne": "अहो! राज्य र सुखको लोभले आफ्नै स्वजनलाई मार्न तम्सिएर हामी कस्तो महान् पाप गर्न उद्यत भएछौँ!",
+            "hi": "अहो! राज्य और सुख के लोभ से अपने ही स्वजनों को मारने को उद्यत होकर हम कैसा महान पाप करने को तैयार हो गए हैं!"
           },
           "sutras": [
             {
@@ -7479,9 +7479,9 @@
             "hi": "निहत्थे और बिना प्रतिरोध के मारा जाना बेहतर"
           },
           "descs": {
-            "en": "He would rather be killed, unarmed and unresisting, by the Kauravas.",
-            "ne": "शस्त्रहीन र प्रतिरोध नगरेको आफूलाई कौरवहरूले मारे त्यो बरु राम्रो भन्छन्।",
-            "hi": "वे कहते हैं कि शस्त्रहीन और प्रतिरोध न करते हुए उन्हें कौरव मार दें, यही उनके लिए अच्छा है।"
+            "en": "If the armed sons of Dhṛtarāṣṭra were to slay me in battle while I remained unresisting and unarmed, that would be better for me.",
+            "ne": "प्रतिकाररहित र शस्त्रहीन रहेको मलाई शस्त्रधारी धृतराष्ट्रका छोराहरूले युद्धमा मारे भने त्यो मेरा लागि अझ कल्याणकारी हुनेछ।",
+            "hi": "यदि प्रतिकाररहित और शस्त्रहीन मुझे शस्त्रधारी धृतराष्ट्र के पुत्र रण में मार डालें, तो वह मेरे लिए अधिक कल्याणकारी होगा।"
           },
           "sutras": [
             {
