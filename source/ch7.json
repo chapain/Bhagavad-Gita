@@ -29,9 +29,9 @@
         {
           "range": "7.01–7.01",
           "titles": {
-            "en": "Hear how to know me fully",
-            "ne": "मलाई पूर्ण रूपमा चिन्ने उपाय सुन",
-            "hi": "मुझे पूर्ण रूप से जानने का उपाय सुनो"
+            "en": "With mind and refuge in me, hear how to know me fully",
+            "ne": "ममा मन र आश्रय राखी मलाई पूर्ण रूपले जान्ने उपाय सुन",
+            "hi": "मुझमें मन और आश्रय रखकर मुझे पूर्णतः जानने का उपाय सुनो"
           },
           "descs": {
             "en": "Kṛṣṇa opens by promising how Arjuna can know him fully, with mind attached and refuge taken in him.",
@@ -88,9 +88,9 @@
                     [
                       "मनाः",
                       "manāḥ",
-                      "whose mind",
-                      "जसको मन",
-                      "जिसका मन"
+                      "with mind",
+                      "मन भएको",
+                      "मन वाला"
                     ],
                     [
                       "पार्थ",
@@ -214,9 +214,9 @@
         {
           "range": "7.02–7.02",
           "titles": {
-            "en": "Knowledge together with realization",
-            "ne": "ज्ञानसहित अनुभव",
-            "hi": "ज्ञान सहित अनुभव"
+            "en": "Knowledge with realization leaves nothing else to know",
+            "ne": "विज्ञानसहित पूर्ण ज्ञान, जसपछि जान्न बाँकी केही रहँदैन",
+            "hi": "विज्ञान सहित पूर्ण ज्ञान, जिसके बाद कुछ जानना शेष नहीं"
           },
           "descs": {
             "en": "He will give this knowledge together with realisation, so that nothing further remains to be known.",
@@ -409,7 +409,7 @@
                     [
                       "मनुष्याणाम्",
                       "manuṣyāṇām",
-                      "among men",
+                      "of men",
                       "मानिसहरूका",
                       "मनुष्यों के"
                     ],
@@ -461,8 +461,8 @@
                       "यतताम्",
                       "yatatām",
                       "of those who strive",
-                      "प्रयत्न गर्नेहरूका",
-                      "प्रयत्न करने वालों का"
+                      "प्रयत्न गर्नेहरूमध्ये",
+                      "प्रयत्न करने वालों में"
                     ],
                     [
                       "अपि",
@@ -475,8 +475,8 @@
                       "सिद्धानाम्",
                       "siddhānām",
                       "of the perfected",
-                      "सिद्धहरूका",
-                      "सिद्धों के"
+                      "सिद्धहरूमध्ये",
+                      "सिद्धों में"
                     ]
                   ]
                 },
@@ -537,9 +537,9 @@
     {
       "range": "7.04–7.07",
       "titles": {
-        "en": "Two natures, one thread holding everything",
-        "ne": "दुई प्रकृति, सबैलाई उन्ने एउटै धागो",
-        "hi": "दो प्रकृतियाँ, सबको पिरोने वाला एक धागा"
+        "en": "Lower and higher nature; all strung on me like gems",
+        "ne": "अपरा र परा प्रकृति; धागोमा मणिझैँ सबै ममा उनिएको",
+        "hi": "अपरा और परा प्रकृति; धागे में मणियों-सा सब मुझमें पिरोया"
       },
       "descs": {
         "en": "Lower nature unfolds in eight elements; higher nature sustains life. All beings arise from both, and the whole universe is strung on Kṛṣṇa like pearls on a single thread.",
@@ -550,9 +550,9 @@
         {
           "range": "7.04–7.04",
           "titles": {
-            "en": "My nature divided eightfold",
-            "ne": "मेरो प्रकृति आठ भागमा",
-            "hi": "मेरी प्रकृति आठ भागों में"
+            "en": "Earth to ego: my lower nature divided eightfold",
+            "ne": "पृथ्वीदेखि अहङ्कारसम्म: आठ प्रकारमा विभक्त मेरो प्रकृति",
+            "hi": "पृथ्वी से अहंकार तक: आठ प्रकार में विभक्त मेरी प्रकृति"
           },
           "descs": {
             "en": "His lower nature is eightfold: earth, water, fire, air, ether, mind, intellect and ego.",
@@ -717,8 +717,8 @@
               },
               "paras": {
                 "en": "“Earth, water, fire, air, ether, mind, intellect, and ego — these eight make up my lower nature.”",
-                "ne": "माटो, पानी, आगो, हावा, आकाश; अनि मन, बुद्धि र ‘म’ भन्ने भाव। यी आठ मेरो तल्लो प्रकृति हुन्।",
-                "hi": "मिट्टी, पानी, आग, हवा, आकाश; और मन, बुद्धि तथा ‘मैं’ का भाव — ये आठ मेरी निचली प्रकृति हैं।"
+                "ne": "“भूमि, पानी, आगो, हावा, आकाश; अनि मन, बुद्धि र ‘म’ भन्ने भाव — यी आठ मिलेर मेरो अपर प्रकृति बनेको छ।”",
+                "hi": "“भूमि, पानी, आग, हवा, आकाश; और मन, बुद्धि तथा ‘मैं’ का भाव — इन आठों से मेरी अपर प्रकृति बनी है।”"
               },
               "anvaya": "भूमिः, आपः, अनलः, वायुः, खम्, मनः, बुद्धिः एव च, अहङ्कारः इति इयं मे अष्टधा भिन्ना प्रकृतिः।",
               "anvaya_iast": "bhūmiḥ, āpaḥ, analaḥ, vāyuḥ, kham, manaḥ, buddhiḥ eva ca, ahaṅkāraḥ iti iyaṃ me aṣṭadhā bhinnā prakṛtiḥ."
@@ -728,9 +728,9 @@
         {
           "range": "7.05–7.05",
           "titles": {
-            "en": "The higher nature that sustains the world",
-            "ne": "जगत् धारण गर्ने परा प्रकृति",
-            "hi": "जगत् धारण करने वाली परा प्रकृति"
+            "en": "My higher nature: the life-force sustaining the world",
+            "ne": "जगत् धारण गर्ने जीवरूप मेरो परा प्रकृति",
+            "hi": "जगत् को धारण करने वाली जीवरूपा मेरी परा प्रकृति"
           },
           "descs": {
             "en": "Beyond it is his higher nature, the life-principle that upholds the world.",
@@ -817,8 +817,8 @@
                       "पराम्",
                       "parām",
                       "higher",
-                      "परम",
-                      "परम"
+                      "परा (उच्च)",
+                      "परा (उच्च)"
                     ]
                   ]
                 },
@@ -840,7 +840,7 @@
                       "mahābāho",
                       "O mighty-armed one",
                       "हे महाबाहो",
-                      "हे महाबाहु"
+                      "हे महाबाहो"
                     ]
                   ]
                 },
@@ -1034,7 +1034,7 @@
               "lits": {
                 "en": "Know that these two natures are the womb of all beings; I am the origin and also the dissolution of the whole world.",
                 "ne": "यी दुई प्रकृतिहरू नै सबै प्राणीका गर्भ हुन् भनी जान; म नै सम्पूर्ण संसारको उत्पत्ति र विनाश पनि हुँ।",
-                "hi": "इन दोनों प्रकृतियों को ही सब प्राणियों का गर्भ जान; मैं ही सम्पूर्ण जगत् का उत्पत्ति और विनाश हूँ।"
+                "hi": "इन दोनों प्रकृतियों को ही सब प्राणियों का गर्भ जान; मैं ही सम्पूर्ण जगत् की उत्पत्ति और विनाश हूँ।"
               },
               "paras": {
                 "en": "“Everything is born from these two natures of mine. I am the source and the end of the entire universe.”",
@@ -1049,9 +1049,9 @@
         {
           "range": "7.07–7.07",
           "titles": {
-            "en": "Nothing is higher than me; all are strung on me",
-            "ne": "मभन्दा पर केही छैन; सबै ममा धागोका मणिझैँ",
-            "hi": "मुझसे परे कुछ नहीं; सब मुझमें धागे के मणियों जैसे"
+            "en": "Nothing higher than me; all is strung on me like gems",
+            "ne": "मभन्दा पर केही छैन; धागोमा मणिझैँ सबै ममा उनिएको छ",
+            "hi": "मुझसे परे कुछ नहीं; धागे में मणियों-सा सब मुझमें पिरोया है"
           },
           "descs": {
             "en": "Nothing is higher than him; everything is strung on him like pearls on a thread.",
@@ -1074,7 +1074,7 @@
                       "मत्तः",
                       "mattaḥ",
                       "than me",
-                      "मबाट",
+                      "मभन्दा",
                       "मुझसे"
                     ],
                     [
@@ -1145,7 +1145,7 @@
                     [
                       "सर्वम्",
                       "sarvam",
-                      "all this",
+                      "all",
                       "सबै",
                       "सब"
                     ],
@@ -1215,9 +1215,9 @@
     {
       "range": "7.08–7.11",
       "titles": {
-        "en": "Recognise me in the world’s living essence",
-        "ne": "जगत्को जीवन्त सारमा मलाई चिन",
-        "hi": "जगत के जीवंत सार में मुझे पहचानो"
+        "en": "Taste in water, light in sun, seed of all, dharmic desire",
+        "ne": "जलमा रस, सूर्य-चन्द्रमा प्रभा, सनातन बीज र धर्माविरुद्ध काम",
+        "hi": "जल में रस, सूर्य-चन्द्र में प्रभा, सनातन बीज और धर्माविरुद्ध काम"
       },
       "descs": {
         "en": "Taste in water, light in sun and moon, fragrance of earth, seed of life, wisdom, and strength all reveal Kṛṣṇa—including desire unopposed to dharma.",
@@ -1228,14 +1228,14 @@
         {
           "range": "7.08–7.08",
           "titles": {
-            "en": "The taste in water, the light in sun and moon",
-            "ne": "जलमा रस, चन्द्र-सूर्यमा प्रभा",
-            "hi": "जल में रस, चन्द्र-सूर्य में प्रभा"
+            "en": "Taste in water, light in sun and moon, Om in the Vedas",
+            "ne": "जलमा रस, चन्द्र-सूर्यमा प्रभा, वेदमा ॐ र पुरुषमा पौरुष",
+            "hi": "जल में रस, चन्द्र-सूर्य में प्रभा, वेदों में ॐ और पौरुष"
           },
           "descs": {
-            "en": "He is the taste in water, the light of moon and sun, the Om in the Vedas and the sound in ether.",
+            "en": "He is the taste in water, the light of moon and sun, the Om in the Vedas, the sound in ether and the manliness in men.",
             "ne": "उहाँ जलको रस, चन्द्र-सूर्यको प्रकाश, वेदको ओङ्कार, आकाशको शब्द र पुरुषको पौरुष हुनुहुन्छ।",
-            "hi": "वे जल का रस, चंद्र-सूर्य का प्रकाश, वेदों का ओंकार और आकाश का शब्द हैं।"
+            "hi": "वे जल का रस, चंद्र-सूर्य का प्रकाश, वेदों का ओंकार, आकाश का शब्द और पुरुषों का पौरुष हैं।"
           },
           "sutras": [
             {
@@ -1385,9 +1385,9 @@
         {
           "range": "7.09–7.09",
           "titles": {
-            "en": "The fragrance of earth, the heat in fire",
-            "ne": "पृथ्वीको गन्ध, अग्निको तेज",
-            "hi": "पृथ्वी की गन्ध, अग्नि का तेज"
+            "en": "Earth’s fragrance, fire’s heat, life and austerity",
+            "ne": "पृथ्वीमा पवित्र गन्ध, अग्निमा तेज, प्राणीमा जीवन र तप",
+            "hi": "पृथ्वी में पवित्र गन्ध, अग्नि में तेज, जीवन और तप"
           },
           "descs": {
             "en": "He is the pure fragrance of earth, the heat of fire, the life of all beings and the austerity of ascetics.",
@@ -1549,9 +1549,9 @@
         {
           "range": "7.10–7.10",
           "titles": {
-            "en": "The eternal seed of all beings",
-            "ne": "सबै प्राणीको सनातन बीज",
-            "hi": "सब प्राणियों का सनातन बीज"
+            "en": "Eternal seed of all, intelligence and brilliance",
+            "ne": "सबै प्राणीको सनातन बीज, बुद्धिमान्को बुद्धि र तेज",
+            "hi": "सब प्राणियों का सनातन बीज, बुद्धिमानों की बुद्धि और तेज"
           },
           "descs": {
             "en": "He is the eternal seed of all beings, the intelligence of the intelligent and the splendour of the splendid.",
@@ -1639,8 +1639,8 @@
                       "बुद्धिमताम्",
                       "buddhimatām",
                       "of the intelligent",
-                      "बुद्धिमान्हरूका",
-                      "बुद्धिमानों का"
+                      "बुद्धिमान्हरूको",
+                      "बुद्धिमानों की"
                     ],
                     [
                       "अस्मि",
@@ -1668,8 +1668,8 @@
                       "तेजस्विनाम्",
                       "tejasvinām",
                       "of the splendid",
-                      "तेजस्वीहरूका",
-                      "तेजस्वियों के"
+                      "तेजस्वीहरूको",
+                      "तेजस्वियों का"
                     ],
                     [
                       "अहम्",
@@ -1699,9 +1699,9 @@
         {
           "range": "7.11–7.11",
           "titles": {
-            "en": "Desire not opposed to dharma",
-            "ne": "धर्माविरुद्ध काम",
-            "hi": "धर्म से अविरुद्ध काम"
+            "en": "Strength free of passion; desire unopposed to dharma",
+            "ne": "काम-रागरहित बल र धर्मअविरोधी काम म नै हुँ",
+            "hi": "काम-रागरहित बल और धर्म से अविरुद्ध काम मैं ही हूँ"
           },
           "descs": {
             "en": "He is the strength of the strong, free of desire, and the desire in beings that does not oppose dharma.",
@@ -1731,7 +1731,7 @@
                       "बलवताम्",
                       "balavatām",
                       "of the strong",
-                      "बलवान्हरूका",
+                      "बलवान्हरूको",
                       "बलवानों का"
                     ],
                     [
@@ -1837,9 +1837,9 @@
     {
       "range": "7.12–7.15",
       "titles": {
-        "en": "Cross the guṇas’ māyā through refuge",
-        "ne": "शरणले गुणजन्य माया पार गर",
-        "hi": "शरण से गुणजन्य माया पार करो"
+        "en": "Beyond the three guṇas; refuge in me crosses my māyā",
+        "ne": "तीन गुणभन्दा पर म; मेरो शरणले मात्र गुणमयी माया पार हुन्छ",
+        "hi": "तीनों गुणों से परे मैं; मेरी शरण से ही गुणमयी माया पार होती है"
       },
       "descs": {
         "en": "The three guṇas spring from Kṛṣṇa yet delude the world from seeing him beyond them. His divine māyā is hard to cross: those who take refuge cross it, while the deluded and evildoers turn away.",
@@ -1850,14 +1850,14 @@
         {
           "range": "7.12–7.12",
           "titles": {
-            "en": "They are in me, I am not in them",
-            "ne": "तिनीहरू ममा छन्, म तिनमा छैन",
-            "hi": "वे मुझमें हैं, मैं उनमें नहीं"
+            "en": "Guṇa-states arise from me: they in me, I not in them",
+            "ne": "सात्त्विक-राजस-तामस भाव मबाटै हुन्; ती ममा छन्, म तिनमा छैन",
+            "hi": "सात्त्विक-राजस-तामस भाव मुझसे ही हैं; वे मुझमें हैं, मैं उनमें नहीं"
           },
           "descs": {
             "en": "All states — sāttvic, rājasic, tāmasic — come from him alone; he is not in them, they are in him.",
             "ne": "सात्त्विक, राजस, तामस सबै भाव उहाँबाटै हुन्; उहाँ तिनमा हुनुहुन्न, तिनी उहाँमा छन्।",
-            "hi": "सात्त्विक, राजस, तामस सब भाव उन्हीं से हैं; वे उनमें नहीं हैं, वे उनमें हैं।"
+            "hi": "सात्त्विक, राजस और तामस सब भाव उन्हीं से हैं; कृष्ण उनमें नहीं हैं, वे सब उन्हीं में हैं।"
           },
           "sutras": [
             {
@@ -2056,9 +2056,9 @@
         {
           "range": "7.13–7.13",
           "titles": {
-            "en": "The world does not know me",
-            "ne": "जगत्ले मलाई चिन्दैन",
-            "hi": "जगत् मुझे नहीं पहचानता"
+            "en": "Deluded by the three guṇas, the world knows me not",
+            "ne": "तीन गुणका भावले मोहित जगत्ले अविनाशी मलाई चिन्दैन",
+            "hi": "तीनों गुणों के भावों से मोहित जगत् अविनाशी मुझे नहीं जानता"
           },
           "descs": {
             "en": "Deluded by these guṇa-states, the whole world fails to know him, who is beyond them and imperishable.",
@@ -2116,9 +2116,9 @@
                     [
                       "सर्वम्",
                       "sarvam",
-                      "this entire",
-                      "सबै",
-                      "सब"
+                      "entire",
+                      "सम्पूर्ण",
+                      "सम्पूर्ण"
                     ],
                     [
                       "इदम्",
@@ -2481,8 +2481,8 @@
                       "अपहृतज्ञानाः",
                       "apahṛtajñānāḥ",
                       "robbed of knowledge",
-                      "ज्ञान लुटिएका",
-                      "ज्ञान से लुटे"
+                      "ज्ञान हरिएका",
+                      "ज्ञान हर लिए गए"
                     ]
                   ]
                 },
@@ -2536,9 +2536,9 @@
     {
       "range": "7.16–7.19",
       "titles": {
-        "en": "Four devotees; the wise know Vāsudeva as all",
-        "ne": "चार भक्त; ज्ञानीका लागि वासुदेव नै सबै",
-        "hi": "चार भक्त; ज्ञानी के लिए वासुदेव ही सब"
+        "en": "Four kinds of devotees; the wise know Vāsudeva as all",
+        "ne": "चार प्रकारका भक्त; प्रियतम ज्ञानीका लागि वासुदेव नै सबै",
+        "hi": "चार प्रकार के भक्त; प्रियतम ज्ञानी के लिए वासुदेव ही सब"
       },
       "descs": {
         "en": "Four virtuous types worship: the distressed, the seeker of knowledge, the seeker of gain, and the wise. All are noble, yet dearest is the wise one who after many births knows Vāsudeva as all.",
@@ -2724,8 +2724,8 @@
                       "तेषाम्",
                       "teṣām",
                       "of them",
-                      "तिनीहरूको",
-                      "उनका"
+                      "तिनीहरूमध्ये",
+                      "उनमें"
                     ],
                     [
                       "ज्ञानी",
@@ -2753,8 +2753,8 @@
                       "एकभक्तिः",
                       "ekabhaktiḥ",
                       "of single devotion",
-                      "एकनिष्ठ भक्ति",
-                      "एकनिष्ठ भक्ति"
+                      "एकनिष्ठ भक्त",
+                      "एकनिष्ठ भक्त"
                     ],
                     [
                       "विशिष्यते",
@@ -2832,8 +2832,8 @@
                       "मम",
                       "mama",
                       "to me",
-                      "मेरो",
-                      "मेरा"
+                      "मलाई (मेरो)",
+                      "मुझे (मेरा)"
                     ],
                     [
                       "प्रियः",
@@ -2870,7 +2870,7 @@
           "descs": {
             "en": "All four are noble, but the wise one is his very Self, firm in him as the highest goal.",
             "ne": "चारै उदार छन्, तर ज्ञानी उहाँको आत्मा नै हो, उहाँकै परम गतिमा स्थित।",
-            "hi": "चारों उदार हैं, पर ज्ञानी उनका आत्मा ही है, उन्हीं परम गति में स्थित।"
+            "hi": "चारों उदार हैं, पर ज्ञानी उनकी आत्मा ही है, परम गति रूप उन्हीं में स्थित।"
           },
           "sutras": [
             {
@@ -3087,8 +3087,8 @@
                       "जन्मनाम्",
                       "janmanām",
                       "births",
-                      "जन्महरूका",
-                      "जन्मों का"
+                      "जन्महरूको",
+                      "जन्मों के"
                     ],
                     [
                       "अन्ते",
@@ -3152,8 +3152,8 @@
                       "इति",
                       "iti",
                       "thus",
-                      "यसरी",
-                      "इस प्रकार"
+                      "भनी",
+                      "ऐसा"
                     ]
                   ]
                 },
@@ -3167,7 +3167,7 @@
                       "सः",
                       "saḥ",
                       "that",
-                      "ऊ",
+                      "त्यो",
                       "वह"
                     ],
                     [
@@ -3207,9 +3207,9 @@
     {
       "range": "7.20–7.23",
       "titles": {
-        "en": "Limited desires bring limited rewards",
-        "ne": "सीमित कामनाले सीमित फल दिन्छ",
-        "hi": "सीमित कामना सीमित फल देती है"
+        "en": "Worship of other gods brings finite fruit; mine reach me",
+        "ne": "अन्य देवताको उपासनाको फल सीमित; मेरा भक्त ममै पुग्छन्",
+        "hi": "अन्य देवताओं की उपासना का फल सीमित; मेरे भक्त मुझको ही पाते हैं"
       },
       "descs": {
         "en": "Desire pulls people toward other deities. Kṛṣṇa steadies their faith and grants what they seek, yet those fruits perish—while his own devotees come to him.",
@@ -3266,8 +3266,8 @@
                       "हृतज्ञानाः",
                       "hṛtajñānāḥ",
                       "robbed of knowledge",
-                      "ज्ञान लुटिएका",
-                      "ज्ञान से लुटे"
+                      "ज्ञान हरिएका",
+                      "ज्ञान हर लिए गए"
                     ]
                   ]
                 },
@@ -3377,9 +3377,9 @@
         {
           "range": "7.21–7.21",
           "titles": {
-            "en": "I make a devotee’s faith unshakeable",
-            "ne": "भक्तको श्रद्धा म अटल बनाउँछु",
-            "hi": "भक्त की श्रद्धा मैं अटल करता हूँ"
+            "en": "Whatever form a devotee worships, I steady that faith",
+            "ne": "भक्तले जुन रूप पूज्न चाहन्छ, म उसैमा श्रद्धा अटल पार्छु",
+            "hi": "भक्त जिस रूप को पूजना चाहे, मैं उसी में श्रद्धा अटल करता हूँ"
           },
           "descs": {
             "en": "Whatever form a devotee wishes to worship in faith, he makes that faith steady.",
@@ -3531,8 +3531,8 @@
                       "विदधामि",
                       "vidadhāmi",
                       "I make",
-                      "गर्छु",
-                      "करता हूँ"
+                      "बनाउँछु",
+                      "बनाता हूँ"
                     ],
                     [
                       "अहम्",
@@ -3552,7 +3552,7 @@
               "paras": {
                 "en": "“Whatever form a devotee wants to honour with faith, I make that faith firm and steady.”",
                 "ne": "“भक्तले जुन पनि रूपलाई श्रद्धाले पूज्न चाहन्छ, म त्यही श्रद्धालाई दृढ र स्थिर बनाउँछु।”",
-                "hi": "जो जिस रूप को श्रद्धा से पूजना चाहे, उसी श्रद्धा को मैं मज़बूत कर देता हूँ।"
+                "hi": "“भक्त जिस भी रूप को आस्था से पूजना चाहे, मैं उसकी उसी श्रद्धा को अटल और दृढ़ बना देता हूँ।”"
               },
               "anvaya": "यः यः भक्तः यां यां तनुं श्रद्धया अर्चितुम् इच्छति, तस्य तस्य अहं ताम् एव अचलां श्रद्धां विदधामि।",
               "anvaya_iast": "yaḥ yaḥ bhaktaḥ yāṃ yāṃ tanuṃ śraddhayā arcitum icchati, tasya tasya ahaṃ tām eva acalāṃ śraddhāṃ vidadhāmi."
@@ -3636,9 +3636,9 @@
                     [
                       "ईहते",
                       "īhate",
-                      "he seeks",
-                      "खोज्छ",
-                      "खोजता है"
+                      "he engages in",
+                      "गर्दछ (लाग्छ)",
+                      "करता है"
                     ]
                   ]
                 },
@@ -3740,7 +3740,7 @@
         {
           "range": "7.23–7.23",
           "titles": {
-            "en": "Their fruit ends; worshippers reach their chosen deity",
+            "en": "Finite fruit: god-worshippers go to gods, mine to me",
             "ne": "तिनको फल नश्वर; देवपूजक देवमा, मेरा भक्त ममा",
             "hi": "उनका फल नश्वर; देवपूजक देव में, मेरे भक्त मुझमें"
           },
@@ -3815,7 +3815,7 @@
                       "अल्पमेधसाम्",
                       "alpamedhasām",
                       "of the small-minded",
-                      "अल्पबुद्धिहरूका",
+                      "अल्पबुद्धिहरूको",
                       "अल्प-बुद्धियों का"
                     ]
                   ]
@@ -3906,9 +3906,9 @@
     {
       "range": "7.24–7.27",
       "titles": {
-        "en": "Veiled by yoga-māyā: why the world misses me",
-        "ne": "योगमायाले ढाकिएको: संसारले अजन्मा प्रभुलाई चिन्दैन",
-        "hi": "योगमाया से ढका: संसार अजन्मा प्रभु को नहीं पहचानता"
+        "en": "Veiled by yoga-māyā and duality, the world knows me not",
+        "ne": "योगमाया र राग-द्वेषको मोहले संसारले अजन्मा मलाई चिन्दैन",
+        "hi": "योगमाया और राग-द्वेष के मोह से संसार अजन्मा मुझे नहीं जानता"
       },
       "descs": {
         "en": "The unwise imagine the unmanifest has taken a limited human origin. Veiled by yoga-māyā, he is not obvious to all; the pairs of desire and aversion delude beings from birth.",
@@ -4233,9 +4233,9 @@
         {
           "range": "7.26–7.26",
           "titles": {
-            "en": "I know all beings; none knows me",
-            "ne": "म सबै जान्दछु; मलाई कसैले जान्दैन",
-            "hi": "मैं सबको जानता हूँ; मुझे कोई नहीं जानता"
+            "en": "I know all beings past, present, future; none knows me",
+            "ne": "म भूत, वर्तमान र भविष्यका प्राणी जान्दछु; मलाई कसैले जान्दैन",
+            "hi": "मैं भूत, वर्तमान और भविष्य के प्राणी जानता हूँ; मुझे कोई नहीं जानता"
           },
           "descs": {
             "en": "He knows all beings past, present and future; no one knows him.",
@@ -4535,9 +4535,9 @@
     {
       "range": "7.28–7.30",
       "titles": {
-        "en": "Beyond delusion, know me even at death",
-        "ne": "मोहबाट पार भएर मृत्युकालमा पनि मलाई जान",
-        "hi": "मोह से पार होकर मृत्यु में भी मुझे जानो"
+        "en": "Freed from delusion, the steadfast know me even at death",
+        "ne": "द्वन्द्वमोहबाट मुक्त साधकले मृत्युकालमा पनि मलाई जान्दछन्",
+        "hi": "द्वन्द्वमोह से मुक्त साधक मृत्युकाल में भी मुझे जानते हैं"
       },
       "descs": {
         "en": "Freed from sin and duality, the steadfast worship Kṛṣṇa. Seeking release from ageing and death, they know Brahman, all of adhyātma and action, and know him even at death.",
@@ -4548,9 +4548,9 @@
         {
           "range": "7.28–7.28",
           "titles": {
-            "en": "Whose sin has ended, freed from the pairs",
-            "ne": "पाप अन्त्य भएका, द्वन्द्वमुक्त",
-            "hi": "जिनके पाप मिट गए, द्वन्द्वमुक्त"
+            "en": "Freed from sin and duality, the steadfast worship me",
+            "ne": "पाप नष्ट भई द्वन्द्वमोहबाट मुक्त दृढव्रतीले मलाई भज्छन्",
+            "hi": "पाप नष्ट हो द्वन्द्वमोह से मुक्त दृढ़व्रती मुझे भजते हैं"
           },
           "descs": {
             "en": "But those of good deeds whose sins have ended, freed from that delusion, worship him with firm vows.",
@@ -4869,7 +4869,7 @@
         {
           "range": "7.30–7.30",
           "titles": {
-            "en": "Knowing me with adhibhūta and more, even at death",
+            "en": "Knowing me in beings, gods and sacrifice even at death",
             "ne": "अधिभूत, अधिदैव, अधियज्ञसहित मलाई अन्त्यमा पनि जान्छन्",
             "hi": "अधिभूत, अधिदैव, अधियज्ञ सहित मुझे अंत में भी जानते हैं"
           },

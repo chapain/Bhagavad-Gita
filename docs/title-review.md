@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-05, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-07, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -372,19 +372,19 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 7.01 | Hear how to know me fully | The Blessed Lord said: With the mind attached to me, O Pārtha, practising yoga and taking refuge in me — how, without doubt, you will know me in full, that listen. | ☐ | ☐ | ☐ |
-|  | 7.02 | Knowledge together with realization | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
+|  | 7.01 | With mind and refuge in me, hear how to know me fully | The Blessed Lord said: With the mind attached to me, O Pārtha, practising yoga and taking refuge in me — how, without doubt, you will know me in full, that listen. | ☐ | ☐ | ☐ |
+|  | 7.02 | Knowledge with realization leaves nothing else to know | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
 |  | 7.03 | Among thousands, few know me in truth | Among thousands of men, one perchance strives for perfection; even among the perfected who strive, one perchance knows me in truth. | ☐ | ☐ | ☐ |
-|  | 7.04 | My nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
-|  | 7.05 | The higher nature that sustains the world | This is the lower nature; but know my other nature, higher than this, O mighty-armed one — the life-element, by which the world is upheld. | ☐ | ☐ | ☐ |
+|  | 7.04 | Earth to ego: my lower nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
+|  | 7.05 | My higher nature: the life-force sustaining the world | This is the lower nature; but know my other nature, higher than this, O mighty-armed one — the life-element, by which the world is upheld. | ☐ | ☐ | ☐ |
 |  | 7.06 | Beings arise from both; I am source and dissolution | Know that these two natures are the womb of all beings; I am the origin and also the dissolution of the whole world. | ☐ | ☐ | ☐ |
-|  | 7.07 | Nothing is higher than me; all are strung on me | There is nothing whatever higher than me, O Dhanañjaya; all this is strung on me, like a row of gems on a thread. | ☐ | ☐ | ☐ |
-|  | 7.08 | The taste in water, the light in sun and moon | I am the taste in waters, O son of Kuntī; I am the radiance of the moon and the sun; the sacred syllable Om in all the Vedas; the sound in ether; the manliness in men. | ☐ | ☐ | ☐ |
-|  | 7.09 | The fragrance of earth, the heat in fire | I am the pure fragrance of the earth and the heat of fire; the life of all beings and the austerity of the ascetics. | ☐ | ☐ | ☐ |
-|  | 7.10 | The eternal seed of all beings | Know me, O Pārtha, as the eternal seed of all beings; I am the intelligence of the intelligent, the splendour of the splendid. | ☐ | ☐ | ☐ |
-|  | 7.11 | Desire not opposed to dharma | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
-|  | 7.12 | They are in me, I am not in them | And whatever states there are, of sattva, rajas or tamas — know them all as from me alone; yet I am not in them, they are in me. | ☐ | ☐ | ☐ |
-|  | 7.13 | The world does not know me | Deluded by these states made of the three guṇas, this entire world does not know me, who am beyond them, imperishable. | ☐ | ☐ | ☐ |
+|  | 7.07 | Nothing higher than me; all is strung on me like gems | There is nothing whatever higher than me, O Dhanañjaya; all this is strung on me, like a row of gems on a thread. | ☐ | ☐ | ☐ |
+|  | 7.08 | Taste in water, light in sun and moon, Om in the Vedas | I am the taste in waters, O son of Kuntī; I am the radiance of the moon and the sun; the sacred syllable Om in all the Vedas; the sound in ether; the manliness in men. | ☐ | ☐ | ☐ |
+|  | 7.09 | Earth’s fragrance, fire’s heat, life and austerity | I am the pure fragrance of the earth and the heat of fire; the life of all beings and the austerity of the ascetics. | ☐ | ☐ | ☐ |
+|  | 7.10 | Eternal seed of all, intelligence and brilliance | Know me, O Pārtha, as the eternal seed of all beings; I am the intelligence of the intelligent, the splendour of the splendid. | ☐ | ☐ | ☐ |
+|  | 7.11 | Strength free of passion; desire unopposed to dharma | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
+|  | 7.12 | Guṇa-states arise from me: they in me, I not in them | And whatever states there are, of sattva, rajas or tamas — know them all as from me alone; yet I am not in them, they are in me. | ☐ | ☐ | ☐ |
+|  | 7.13 | Deluded by the three guṇas, the world knows me not | Deluded by these states made of the three guṇas, this entire world does not know me, who am beyond them, imperishable. | ☐ | ☐ | ☐ |
 |  | 7.14 | Take refuge in me to cross my difficult māyā | This divine māyā of mine, consisting of the guṇas, is hard to overcome; but those who take refuge in me alone cross beyond this māyā. | ☐ | ☐ | ☐ |
 |  | 7.15 | The evildoers do not come to me | The wrong-doers, the deluded, the lowest of men do not resort to me; robbed of knowledge by māyā, they cling to a demoniac nature. | ☐ | ☐ | ☐ |
 |  | 7.16 | Four kinds worship me | Four kinds of men of good deeds worship me, O Arjuna: the afflicted, the seeker of knowledge, the seeker of wealth, and the wise, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
@@ -392,16 +392,16 @@ want them to survive a regeneration.
 |  | 7.18 | The wise one is my very Self | Noble are all these; but the wise one is my very self, in my opinion; for he, self-possessed, is established in me, the supreme goal. | ☐ | ☐ | ☐ |
 |  | 7.19 | After many births: Vāsudeva is all | At the end of many births, the man of wisdom resorts to me, thinking 'Vāsudeva is all'; that great soul is very rare. | ☐ | ☐ | ☐ |
 |  | 7.20 | Desire steals discernment; people seek other gods | Those whose knowledge is stolen by desires resort to other deities, following this or that rite, constrained by their own nature. | ☐ | ☐ | ☐ |
-|  | 7.21 | I make a devotee’s faith unshakeable | Whatever form a devotee desires to worship with faith, I render that very faith of his steady. | ☐ | ☐ | ☐ |
+|  | 7.21 | Whatever form a devotee worships, I steady that faith | Whatever form a devotee desires to worship with faith, I render that very faith of his steady. | ☐ | ☐ | ☐ |
 |  | 7.22 | Through that worship, desires granted by me | United with that faith, he engages in the worship of that deity, and from it obtains his desires — which are verily ordained by me. | ☐ | ☐ | ☐ |
-|  | 7.23 | Their fruit ends; worshippers reach their chosen deity | But the fruit of those of little understanding comes to an end; the worshippers of the gods go to the gods, and my devotees indeed come to me. | ☐ | ☐ | ☐ |
+|  | 7.23 | Finite fruit: god-worshippers go to gods, mine to me | But the fruit of those of little understanding comes to an end; the worshippers of the gods go to the gods, and my devotees indeed come to me. | ☐ | ☐ | ☐ |
 |  | 7.24 | The unwise think the unmanifest became manifest | The unintelligent, not knowing my higher nature — imperishable and unsurpassed — think of me, the unmanifest, as one who has taken on manifestation. | ☐ | ☐ | ☐ |
 |  | 7.25 | Veiled by yoga-māyā, I am not known to all | I am not manifest to all, being enveloped by yoga-māyā; this deluded world does not know me, the unborn, the imperishable. | ☐ | ☐ | ☐ |
-|  | 7.26 | I know all beings; none knows me | I know, O Arjuna, the beings that have passed, that exist now, and that are to come; but no one knows me. | ☐ | ☐ | ☐ |
+|  | 7.26 | I know all beings past, present, future; none knows me | I know, O Arjuna, the beings that have passed, that exist now, and that are to come; but no one knows me. | ☐ | ☐ | ☐ |
 |  | 7.27 | Desire and aversion delude beings at birth | By the delusion of the pairs of opposites, arising from desire and aversion, O Bhārata, all beings go to delusion at birth, O scorcher of foes. | ☐ | ☐ | ☐ |
-|  | 7.28 | Whose sin has ended, freed from the pairs | But those men of good deeds whose sins have come to an end — freed from the delusion of the pairs of opposites — worship me with firm vows. | ☐ | ☐ | ☐ |
+|  | 7.28 | Freed from sin and duality, the steadfast worship me | But those men of good deeds whose sins have come to an end — freed from the delusion of the pairs of opposites — worship me with firm vows. | ☐ | ☐ | ☐ |
 |  | 7.29 | Seeking freedom from age and death, they know Brahman | Those who, striving for freedom from old age and death, take refuge in me — they know Brahman, the entire adhyātma, and all action. | ☐ | ☐ | ☐ |
-|  | 7.30 | Knowing me with adhibhūta and more, even at death | Those who know me together with adhibhūta, adhidaiva and adhiyajña — even at the time of death, with minds established, they know me. | ☐ | ☐ | ☐ |
+|  | 7.30 | Knowing me in beings, gods and sacrifice even at death | Those who know me together with adhibhūta, adhidaiva and adhiyajña — even at the time of death, with minds established, they know me. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 8 — Akṣara-Brahma Yoga · verses 8.01–8.28 · 28 titles, 1 flagged

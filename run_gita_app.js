@@ -361,7 +361,7 @@ ok(ch6Meditation.titles.en === 'Meditation: solitude, posture, focus and peace'
    && ch6FormerLife.titles.en.length <= 54 && reviewedPage(6).includes(ch6Meditation.titles.en),
    'chapter 6 meditation, resolve and former-life insight retain their correct verses');
 const ch7Closing = reviewedTheme(7,'7.29');
-ok(ch7Closing.range === '7.28–7.30' && ch7Closing.titles.en === 'Beyond delusion, know me even at death'
+ok(ch7Closing.range === '7.28–7.30' && ch7Closing.titles.en === 'Freed from delusion, the steadfast know me even at death'
    && ch7Closing.descs.en.includes('all of adhyātma and action')
    && ch7Closing.descs.ne.includes('सम्पूर्ण अध्यात्म र कर्म')
    && ch7Closing.descs.hi.includes('सम्पूर्ण अध्यात्म और कर्म')
