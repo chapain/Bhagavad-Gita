@@ -378,7 +378,7 @@ ok(ch8Always.titles.en === 'Easily reached by one who remembers me always'
 const ch9Soma = reviewedPart(9,'9.20'), ch9Heaven = reviewedTheme(9,'9.20'), ch9Care = reviewedTheme(9,'9.22');
 ok(ch9Heaven.range === '9.20–9.21' && ch9Care.range === '9.22–9.25' && ch9Soma.titles.en === 'Soma drinkers seek heaven'
    && ch9Soma.titles.ne.includes('स्वर्ग खोज्छन्') && ch9Soma.titles.hi.includes('स्वर्ग चाहते हैं')
-   && ch9Care.descs.en.includes('supplies what devotees lack and protects what they have')
+   && ch9Care.descs.en.includes('supply what devotees lack and protect what they have')
    && ch9Heaven.descs.en.includes('Heaven’s pleasures end')
    && reviewedPage(9).includes(ch9Care.titles.en),
    'chapter 9 distinguishes finite heavenly reward from sustained devotion, preserving the approved pearl');

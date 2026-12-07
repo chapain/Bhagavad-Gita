@@ -16,27 +16,27 @@
     {
       "range": "9.01–9.03",
       "titles": {
-        "en": "The royal secret calls for faith",
-        "ne": "राजविद्याको रहस्यमा श्रद्धा चाहिन्छ",
-        "hi": "राजविद्या के रहस्य में श्रद्धा चाहिए"
+        "en": "I teach the royal secret; faith opens the way",
+        "ne": "म राजविद्याको रहस्य बताउँछु; यसमा श्रद्धा चाहिन्छ",
+        "hi": "मैं राजविद्या का रहस्य कहता हूँ; इसमें श्रद्धा चाहिए"
       },
       "descs": {
-        "en": "This royal knowledge and royal secret joins wisdom with direct realization—pure, joyful, and imperishable. Faith opens it; without faith, souls return along the round of death and rebirth.",
-        "ne": "अनुभूतिसहितको यो राजविद्या र राजगुह्य पवित्र, सुखद र अविनाशी छ। श्रद्धाले यो मार्ग खोल्छ; श्रद्धाविना प्राणी मृत्यु-संसारमा फर्किरहन्छन्।",
-        "hi": "अनुभूति सहित यह राजविद्या और राजगुह्य पवित्र, सुखद और अविनाशी है। श्रद्धा यह मार्ग खोलती है; श्रद्धा के बिना प्राणी मृत्यु-संसार में लौटते रहते हैं।"
+        "en": "To you who do not find fault, I declare this royal knowledge and royal secret—wisdom joined with direct realization, pure, joyful, and imperishable. Those without faith fail to reach me and return along the path of death and rebirth.",
+        "ne": "दोष नदेख्ने तिमीलाई म अनुभूतिसहितको यो पवित्र, सुखद र अविनाशी राजविद्या तथा राजगुह्य बताउँछु। यस धर्ममा श्रद्धा नराख्नेहरू मकहाँ नपुगी मृत्यु-संसारको बाटोमा फर्किरहन्छन्।",
+        "hi": "दोष न देखने वाले तुमसे मैं अनुभूति सहित यह पवित्र, सुखद और अविनाशी राजविद्या तथा राजगुह्य कहता हूँ। इस धर्म में श्रद्धा न रखने वाले मुझ तक न पहुँचकर मृत्यु-संसार के मार्ग में लौटते रहते हैं।"
       },
       "parts": [
         {
           "range": "9.01–9.01",
           "titles": {
             "en": "I teach secret knowledge that frees from evil",
-            "ne": "गोप्य ज्ञान-विज्ञान जानेर अशुभबाट मुक्त हुन्छौ",
-            "hi": "गुह्य ज्ञान-विज्ञान जानकर अशुभ से मुक्त होगे"
+            "ne": "यो गोप्य ज्ञान-विज्ञान जानेर अशुभबाट मुक्त हुनेछौ",
+            "hi": "यह गुह्य ज्ञान-विज्ञान जानकर अशुभ से मुक्त होगे"
           },
           "descs": {
-            "en": "Kṛṣṇa promises Arjuna, who does not find fault, the profoundest secret: knowledge with realisation that frees from evil.",
-            "ne": "कृष्ण दोष नहेर्ने अर्जुनलाई अशुभबाट मुक्त गर्ने विज्ञानसहितको परम गुह्य ज्ञान बताउने वचन दिनुहुन्छ।",
-            "hi": "कृष्ण दोष न देखने वाले अर्जुन को अशुभ से मुक्त करने वाला, विज्ञान सहित परम गुह्य ज्ञान बताने का वचन देते हैं।"
+            "en": "To you who do not find fault, I will declare this profoundest secret — knowledge with realization, knowing which you will be freed from evil.",
+            "ne": "दोष नदेख्ने तिमीलाई म अशुभबाट मुक्त गर्ने विज्ञानसहितको यो परम गोप्य ज्ञान बताउनेछु।",
+            "hi": "दोष न देखने वाले तुमसे मैं अशुभ से मुक्त करने वाला, विज्ञान सहित यह परम गुह्य ज्ञान कहूँगा।"
           },
           "sutras": [
             {
@@ -155,8 +155,8 @@
                       "यत्",
                       "yat",
                       "which",
-                      "जुन",
-                      "जो"
+                      "जसलाई",
+                      "जिसे"
                     ],
                     [
                       "ज्ञात्वा",
@@ -283,8 +283,8 @@
                       "धर्म्यम्",
                       "dharmyam",
                       "righteous",
-                      "धार्मिक",
-                      "धार्मिक"
+                      "धर्मयुक्त",
+                      "धर्मयुक्त (धर्ममय)"
                     ]
                   ]
                 },
@@ -341,9 +341,9 @@
             "hi": "श्रद्धाहीन जन्म-मृत्यु में लौटते हैं"
           },
           "descs": {
-            "en": "Those without faith in this dharma do not reach him and return to the path of death and rebirth.",
-            "ne": "यस धर्ममा श्रद्धा नभएकाले उहाँलाई पाउँदैनन् र मृत्युसंसारको मार्गमा फर्कन्छन्।",
-            "hi": "इस धर्म में श्रद्धा न रखने वाले उन्हें नहीं पाते और मृत्यु-संसार के मार्ग में लौट आते हैं।"
+            "en": "Those without faith in this dharma do not reach me and return along the path of death and rebirth.",
+            "ne": "यस धर्ममा श्रद्धा नराख्नेहरूले मलाई नपाएर मृत्यु-संसारको मार्गमा फर्कन्छन्।",
+            "hi": "इस धर्म में श्रद्धा न रखने वाले मुझे न पाकर मृत्यु-संसार के मार्ग में लौट जाते हैं।"
           },
           "sutras": [
             {
@@ -472,9 +472,9 @@
         "hi": "सब प्राणी मुझमें स्थित; जगत उदय और लय होता है"
       },
       "descs": {
-        "en": "Like wide wind resting in space, all beings abide in Kṛṣṇa yet cannot contain him. At each age’s end they enter his nature, and again and again he sends the cosmos forth.",
-        "ne": "आकाशमा फैलिएको हावाझैँ सबै प्राणी कृष्णमा आश्रित छन्, तर उहाँ तिनमा सीमित हुनुहुन्न। कल्पान्तमा ती प्रकृतिमा लीन हुन्छन् र उहाँ बारम्बार सृष्टि रच्नुहुन्छ।",
-        "hi": "आकाश में फैली वायु की तरह सब प्राणी कृष्ण में स्थित हैं, पर वे उनमें सीमित नहीं होते। कल्पांत में वे प्रकृति में लीन होते हैं और वे बार-बार सृष्टि रचते हैं।"
+        "en": "Like vast wind resting in space, all beings abide in me yet do not contain me. At the end of each cosmic age they return into my nature, and at its dawn I send the whole multitude forth again and again.",
+        "ne": "आकाशमा फैलिएको महान् वायुझैँ सबै प्राणी ममा रहन्छन्, तर म तिनमा सीमित छैन। कल्पको अन्त्यमा ती मेरो प्रकृतिमा लीन हुन्छन् र कल्पको सुरुमा म तिनलाई बारम्बार सृजना गर्छु।",
+        "hi": "आकाश में फैली महान वायु की तरह सब प्राणी मुझमें स्थित हैं, पर मैं उनमें सीमित नहीं हूँ। कल्प के अंत में वे मेरी प्रकृति में लीन होते हैं और कल्प के आदि में मैं उन्हें बार-बार रचता हूँ।"
       },
       "parts": [
         {
@@ -485,9 +485,9 @@
             "hi": "मेरे अव्यक्त रूप से जगत व्याप्त; प्राणी मुझमें, मैं उनमें नहीं"
           },
           "descs": {
-            "en": "He pervades the whole world in his unmanifest form; all beings rest in him, yet he is not contained in them.",
-            "ne": "उहाँले अव्यक्त रूपले सारा जगत् व्याप्त गर्नुभएको छ; सबै प्राणी उहाँमा छन्, तर उहाँ तिनमा सीमित हुनुहुन्न।",
-            "hi": "उन्होंने अव्यक्त रूप से सारा जगत् व्याप्त किया है; सब प्राणी उनमें हैं, पर वे उनमें सीमित नहीं।"
+            "en": "I pervade the whole world in my unmanifest form; all beings rest in me, yet I am not contained in them.",
+            "ne": "मेरो अव्यक्त रूपले सारा जगत् व्याप्त छ; सबै प्राणी ममा छन्, तर म तिनमा सीमित छैन।",
+            "hi": "मेरे अव्यक्त रूप से सारा जगत् व्याप्त है; सब प्राणी मुझमें हैं, पर मैं उनमें सीमित नहीं हूँ।"
           },
           "sutras": [
             {
@@ -626,7 +626,7 @@
               },
               "paras": {
                 "en": "“I pervade this entire world in my unmanifest form. All beings dwell in me, yet I do not dwell in them.”",
-                "ne": "देखिँदैन, तर सारा जगत् मैले नै ढाकेको छु। सबै प्राणी ममा अडेका छन्; म भने तिनमा अडेको छैन।",
+                "ne": "“मेरो अव्यक्त रूपले यो सारा जगत् ढाकिएको छ। सबै प्राणी ममा अडेका छन्, तर म तिनमा अडेको छैन।”",
                 "hi": "“मैं अपने अव्यक्त रूप से इस सम्पूर्ण संसार को व्याप्त करता हूँ। सब प्राणी मुझ में रहते हैं, फिर भी मैं उनमें नहीं रहता।”"
               },
               "anvaya": "अव्यक्तमूर्तिना मया इदं सर्वं जगत् ततम्; सर्वभूतानि मत्स्थानि, अहं च तेषु न अवस्थितः।",
@@ -642,9 +642,9 @@
             "hi": "प्राणी मुझमें नहीं; मेरा दिव्य योग देखो"
           },
           "descs": {
-            "en": "And yet beings do not truly rest in him — this is his divine yoga: he sustains all beings, yet stands apart.",
-            "ne": "तर प्राणी साँच्चै उहाँमा बसेका छैनन् — यो उहाँको दिव्य योग हो: उहाँ सबै धारण गर्नुहुन्छ, तैपनि अलग रहनुहुन्छ।",
-            "hi": "फिर भी प्राणी वास्तव में उनमें नहीं टिके — यह उनका दिव्य योग है: वे सबको धारण करते हैं, फिर भी अलग रहते हैं।"
+            "en": "And yet beings do not rest in me — behold my divine yoga! I sustain all beings yet do not dwell in them.",
+            "ne": "तर प्राणी ममा रहेर पनि म तिनमा लिप्त छैन — मेरो यो ऐश्वर्यमय योग हेर! म सबै प्राणीलाई धान्छु तर तिनमा रहन्नँ।",
+            "hi": "फिर भी प्राणी मुझमें नहीं रहते — मेरा यह ऐश्वर्यमय योग देखो! मैं सब प्राणियों को धारण करता हूँ, फिर भी उनमें स्थित नहीं रहता।"
           },
           "sutras": [
             {
@@ -719,8 +719,8 @@
                       "ऐश्वरम्",
                       "aiśvaram",
                       "divine",
-                      "दिव्य",
-                      "दिव्य"
+                      "ईश्वरीय (दिव्य)",
+                      "ईश्वरीय (दिव्य)"
                     ]
                   ]
                 },
@@ -797,7 +797,7 @@
               },
               "paras": {
                 "en": "“Beings do not truly rest in me — see my divine power! I support all beings, yet remain separate; I am their source.”",
-                "ne": "तर हेर, ती ममा अडेका पनि छैनन् — यही मेरो योगको अचम्म हो। धान्ने म, छुट्टिएर बस्ने पनि म, अनि तिनको मूल पनि म नै।",
+                "ne": "“साँच्चै भन्नुपर्दा प्राणीहरू ममा अडेका पनि छैनन् — मेरो दिव्य योगशक्ति हेर! म सबै प्राणीलाई धारण गर्छु तर अलग रहन्छु; म नै तिनको मूल स्रोत हुँ।”",
                 "hi": "“प्राणी सचमुच मुझ में नहीं रहते — मेरी दिव्य शक्ति देख! मैं सब प्राणियों को धारण करता हूँ, फिर भी अलग रहता हूँ; मैं ही उनका स्रोत हूँ।”"
               },
               "anvaya": "भूतानि च मत्स्थानि न; ऐश्वरं मे योगं पश्य — मम आत्मा भूतभृत्, भूतस्थः च न, भूतभावनः।",
@@ -813,9 +813,9 @@
             "hi": "जैसे आकाश में वायु"
           },
           "descs": {
-            "en": "As the mighty wind always moves yet stays in space, all beings abide in him.",
-            "ne": "सदा चल्ने महान् वायु आकाशमै रहेझैँ सबै प्राणी उहाँमा रहन्छन्।",
-            "hi": "जैसे सदा चलने वाली महान वायु आकाश में ही रहती है, वैसे सब प्राणी उनमें रहते हैं।"
+            "en": "As the mighty wind moves everywhere yet always rests in space, know that all beings likewise abide in me.",
+            "ne": "सर्वत्र चल्ने महान् वायु सधैँ आकाशमै रहेझैँ सबै प्राणी ममा रहन्छन् भनी जान।",
+            "hi": "जैसे सर्वत्र चलने वाली महान वायु सदा आकाश में ही रहती है, वैसे ही सब प्राणी मुझमें स्थित हैं — ऐसा जानो।"
           },
           "sutras": [
             {
@@ -963,9 +963,9 @@
             "hi": "कल्पांत में प्राणी प्रकृति में; कल्पादि में मैं फिर रचता हूँ"
           },
           "descs": {
-            "en": "At the end of a cycle all beings return to his nature, and at its start he sends them forth again.",
-            "ne": "कल्पको अन्त्यमा सबै प्राणी उहाँको प्रकृतिमा फर्कन्छन्, र कल्पको आदिमा उहाँ फेरि रच्नुहुन्छ।",
-            "hi": "कल्प के अंत में सब प्राणी उनकी प्रकृति में लौट जाते हैं, और कल्प के आदि में वे उन्हें फिर रचते हैं।"
+            "en": "At the end of a cosmic age all beings return into my nature, and at the dawn of the next I send them forth again.",
+            "ne": "कल्पको अन्त्यमा सबै प्राणी मेरो प्रकृतिमा फर्कन्छन्, र कल्पको आदिमा म तिनलाई फेरि सृजना गर्छु।",
+            "hi": "कल्प के अंत में सब प्राणी मेरी प्रकृति में लौट जाते हैं, और कल्प के आदि में मैं उन्हें फिर से उत्पन्न करता हूँ।"
           },
           "sutras": [
             {
@@ -1070,8 +1070,8 @@
                       "विसृजामि",
                       "visṛjāmi",
                       "I send forth",
-                      "पठाउँछु",
-                      "भेजता हूँ"
+                      "सृजना गर्छु (प्रकट गर्छु)",
+                      "उत्पन्न करता हूँ (रचता हूँ)"
                     ],
                     [
                       "अहम्",
@@ -1106,9 +1106,9 @@
             "hi": "बार-बार सृष्टि करता हूँ"
           },
           "descs": {
-            "en": "Taking hold of his own nature he sends forth the whole host of beings again and again, helpless under nature’s power.",
-            "ne": "आफ्नै प्रकृति अँगालेर उहाँ प्रकृतिको वशमा परेका प्राणीसमूहलाई बारम्बार रच्नुहुन्छ।",
-            "hi": "अपनी प्रकृति को अपनाकर वे प्रकृति के वश में पड़े प्राणिसमूह को बार-बार रचते हैं।"
+            "en": "Relying on my own nature, I send forth this whole multitude of beings again and again, helpless under nature’s sway.",
+            "ne": "आफ्नै प्रकृतिको आश्रय लिएर म प्रकृतिको वशमा विवश यो सारा प्राणीसमूहलाई बारम्बार सृजना गर्छु।",
+            "hi": "अपनी प्रकृति को अपनाकर मैं प्रकृति के वश में विवश इस सम्पूर्ण प्राणिसमूह को बार-बार रचता हूँ।"
           },
           "sutras": [
             {
@@ -1134,7 +1134,7 @@
                       "svām",
                       "own",
                       "आफ्नो",
-                      "अपना"
+                      "अपनी"
                     ],
                     [
                       "अवष्टभ्य",
@@ -1155,8 +1155,8 @@
                       "विसृजामि",
                       "visṛjāmi",
                       "I send forth",
-                      "पठाउँछु",
-                      "भेजता हूँ"
+                      "सृजना गर्छु (प्रकट गर्छु)",
+                      "उत्पन्न करता हूँ (रचता हूँ)"
                     ],
                     [
                       "पुनः",
@@ -1258,9 +1258,9 @@
         "hi": "सृष्टिकर्म से अलिप्त मैं प्रकृति का अध्यक्ष हूँ"
       },
       "descs": {
-        "en": "Those vast acts of creation never bind him, seated unattached as a neutral witness. Under his supervision, prakṛti brings forth moving and unmoving beings and keeps the world turning.",
-        "ne": "ती विशाल सृष्टिकर्मले उदासीनझैँ अनासक्त रहनुभएका उहाँलाई बाँध्दैनन्। उहाँकै अध्यक्षतामा प्रकृतिले चराचर जगत् जन्माउँछ र सृष्टिचक्र चलाउँछ।",
-        "hi": "सृष्टि के वे विशाल कर्म उदासीनवत् अनासक्त रहने वाले उन्हें नहीं बाँधते। उन्हीं की अध्यक्षता में प्रकृति चराचर जगत उत्पन्न करती है और संसार-चक्र चलता है।"
+        "en": "Those vast acts of creation never bind me, seated unattached like a neutral witness. Under my supervision, nature brings forth moving and unmoving beings and keeps the world revolving.",
+        "ne": "ती विशाल सृष्टिकर्मले उदासीनझैँ अनासक्त रहेको मलाई बाँध्दैनन्। मेरै अध्यक्षतामा प्रकृतिले चराचर जगत् जन्माउँछ र संसारचक्र घुमिरहन्छ।",
+        "hi": "सृष्टि के वे विशाल कर्म उदासीन की तरह अनासक्त रहने वाले मुझे नहीं बाँधते। मेरी ही अध्यक्षता में प्रकृति चराचर जगत को जन्म देती है और संसार-चक्र घूमता है।"
       },
       "parts": [
         {
@@ -1271,9 +1271,9 @@
             "hi": "अनासक्त होने से ये कर्म मुझे नहीं बाँधते"
           },
           "descs": {
-            "en": "These actions do not bind him, for he sits as one indifferent and unattached.",
-            "ne": "यी कर्मले उहाँलाई बाँध्दैनन्, किनकि उहाँ उदासीनझैँ अनासक्त भई बस्नुहुन्छ।",
-            "hi": "ये कर्म उन्हें नहीं बाँधते, क्योंकि वे उदासीन की तरह अनासक्त बैठे रहते हैं।"
+            "en": "These actions do not bind me, for I remain unattached to them like one indifferent.",
+            "ne": "यी कर्मले मलाई बाँध्दैनन्, किनकि म तिनमा अनासक्त र उदासीनझैँ रहन्छु।",
+            "hi": "ये कर्म मुझे नहीं बाँधते, क्योंकि मैं उनमें अनासक्त और उदासीन की तरह रहता हूँ।"
           },
           "sutras": [
             {
@@ -1421,9 +1421,9 @@
             "hi": "मेरी अध्यक्षता में प्रकृति चराचर रचती है"
           },
           "descs": {
-            "en": "Under his supervision nature brings forth the moving and unmoving, and so the world turns.",
-            "ne": "उहाँको अध्यक्षतामा प्रकृतिले चर-अचर रच्छ, र यसै कारण जगत् चलिरहन्छ।",
-            "hi": "उनकी अध्यक्षता में प्रकृति चर-अचर को रचती है, और इसी कारण जगत् चलता रहता है।"
+            "en": "Under my supervision nature brings forth the moving and the unmoving, and by this cause the world revolves.",
+            "ne": "मेरो अध्यक्षतामा प्रकृतिले चर-अचर जगत् उत्पन्न गर्छ, र यसै कारण संसार चलिरहन्छ।",
+            "hi": "मेरी अध्यक्षता में प्रकृति चर-अचर जगत को रचती है, और इसी कारण संसार घूमता रहता है।"
           },
           "sutras": [
             {
@@ -1448,7 +1448,7 @@
                       "अध्यक्षेण",
                       "adhyakṣeṇa",
                       "by supervision",
-                      "निरीक्षणद्वारा",
+                      "अध्यक्षताद्वारा (निरीक्षणद्वारा)",
                       "अध्यक्षता से"
                     ],
                     [
@@ -1559,9 +1559,9 @@
         "hi": "मूढ़ मेरे मानवरूप का तिरस्कार करते हैं"
       },
       "descs": {
-        "en": "Fools disregard him when he assumes human form, blind to his higher nature as great Lord of beings. Drawn to deluding traits, their hopes, works, and knowledge come to nothing.",
-        "ne": "मानवरूप धारण गर्दा मूढहरूले उहाँको परम भाव नचिनेर उपहास गर्छन्। मोहिनी प्रकृतिमा फसेका तिनका आशा, कर्म र ज्ञान सबै व्यर्थ हुन्छन्।",
-        "hi": "मानवरूप धारण करने पर मूढ़ उनका परम भाव न जानकर तिरस्कार करते हैं। मोहिनी प्रकृति में फँसे उन लोगों की आशा, कर्म और ज्ञान सब व्यर्थ होते हैं।"
+        "en": "Fools disregard me when I assume a human form, blind to my higher nature as the great Lord of all beings. Clinging to a deluding, demonic nature, their hopes, works, and knowledge all prove vain.",
+        "ne": "मानवरूप धारण गर्दा मूढहरूले सबै प्राणीका महेश्वर मेरो परम भाव नचिनेर मलाई हेला गर्छन्। मोहिनी आसुरी प्रकृतिमा फसेका तिनका आशा, कर्म र ज्ञान सबै व्यर्थ हुन्छन्।",
+        "hi": "मानवरूप धारण करने पर मूढ़ सब भूतों के महेश्वर मेरे परम भाव को न जानकर मेरा अनादर करते हैं। मोहिनी आसुरी प्रकृति में फँसे उन लोगों की आशा, कर्म और ज्ञान सब व्यर्थ होते हैं।"
       },
       "parts": [
         {
@@ -1572,9 +1572,9 @@
             "hi": "मोहित मुझे तुच्छ समझते हैं"
           },
           "descs": {
-            "en": "The deluded despise him when he wears a human form, not knowing his supreme nature.",
-            "ne": "उहाँको परम भाव नजान्ने मूढले मानव शरीर धारण गर्नुभएका उहाँको अवहेलना गर्छन्।",
-            "hi": "उनके परम भाव को न जानने वाले मूढ़ मानव शरीर धारण किए उनका अनादर करते हैं।"
+            "en": "The deluded despise me when I take a human form, not knowing my supreme nature as the great Lord of beings.",
+            "ne": "प्राणीहरूका महेश्वर मेरो परम भाव नजान्ने मूढहरूले मानवरूप धारण गरेको मलाई अवहेलना गर्छन्।",
+            "hi": "प्राणियों के महेश्वर मेरे परम भाव को न जानने वाले मूढ़ मानवरूप धारण किए हुए मेरा अनादर करते हैं।"
           },
           "sutras": [
             {
@@ -1635,8 +1635,8 @@
                       "आश्रितम्",
                       "āśritam",
                       "wearing",
-                      "लगाएको",
-                      "पहना हुआ"
+                      "धारण गरेको (आश्रित)",
+                      "धारण किये हुए (आश्रित)"
                     ]
                   ]
                 },
@@ -1860,9 +1860,9 @@
         "hi": "महात्मा दृढ़ प्रेम से मेरा भजन करते हैं"
       },
       "descs": {
-        "en": "Great souls shelter in divine nature, know him as the imperishable origin, and worship single-mindedly—glorifying him in praise, firm vows, bows, and the sacrifice of knowledge.",
-        "ne": "दैवी प्रकृतिको आश्रय लिएका महात्माहरू उहाँलाई अविनाशी मूल जानेर अनन्य भजन गर्छन्—कीर्तन, दृढ व्रत, नमस्कार र ज्ञानयज्ञद्वारा।",
-        "hi": "दैवी प्रकृति का आश्रय लेने वाले महात्मा उन्हें अविनाशी मूल जानकर अनन्य भजन करते हैं—कीर्तन, दृढ़ व्रत, प्रणाम और ज्ञानयज्ञ के द्वारा।"
+        "en": "Great souls shelter in the divine nature, know me as the imperishable source of beings, and worship me single-mindedly—glorifying me in constant praise, firm vows, reverent bows, and the sacrifice of knowledge.",
+        "ne": "दैवी प्रकृतिको आश्रय लिएका महात्माहरू मलाई प्राणीहरूको अविनाशी मूल जानेर अनन्य मनले भज्छन्—निरन्तर कीर्तन, दृढ व्रत, नमस्कार र ज्ञानयज्ञद्वारा मेरो उपासना गर्छन्।",
+        "hi": "दैवी प्रकृति का आश्रय लेने वाले महात्मा मुझे प्राणियों का अविनाशी मूल जानकर अनन्य मन से भजते हैं—निरंतर कीर्तन, दृढ़ व्रत, प्रणाम और ज्ञानयज्ञ द्वारा मेरी उपासना करते हैं।"
       },
       "parts": [
         {
@@ -1873,9 +1873,9 @@
             "hi": "महात्मा मुझे अक्षर जानते हैं"
           },
           "descs": {
-            "en": "But the great souls, taking refuge in the divine nature, worship him with undivided mind, knowing him as the imperishable source of beings.",
-            "ne": "तर महात्माहरू दैवी प्रकृतिको आश्रय लिई उहाँलाई अविनाशी प्राणीस्रोत जानेर अनन्य मनले भज्छन्।",
-            "hi": "पर महात्मा दैवी प्रकृति का आश्रय लेकर उन्हें अविनाशी भूत-कारण जानकर अनन्य मन से भजते हैं।"
+            "en": "But the great souls, abiding in the divine nature, worship me with an undivided mind, knowing me as the imperishable origin of beings.",
+            "ne": "तर महात्माहरू दैवी प्रकृतिको आश्रय लिई मलाई प्राणीहरूको अविनाशी मूल जानेर अनन्य मनले भज्छन्।",
+            "hi": "पर महात्मा दैवी प्रकृति का आश्रय लेकर मुझे प्राणियों का अविनाशी कारण जानकर अनन्य मन से भजते हैं।"
           },
           "sutras": [
             {
@@ -1965,7 +1965,7 @@
                       "अनन्यमनसः",
                       "ananyamanasaḥ",
                       "with undivided mind",
-                      "अनन्य मन भएको",
+                      "अनन्य मन भएका",
                       "अनन्य मन वाले"
                     ]
                   ]
@@ -2023,9 +2023,9 @@
             "hi": "सदा कीर्तन करते हुए, दृढ़व्रत"
           },
           "descs": {
-            "en": "They worship him by always glorifying him, striving with firm vows and bowing in devotion.",
-            "ne": "सधैँ कीर्तन गर्दै, दृढ व्रतले यत्न गर्दै र भक्तिले नमस्कार गर्दै उहाँको उपासना गर्छन्।",
-            "hi": "सदा कीर्तन करते, दृढ़ व्रत से यत्न करते और भक्ति से नमस्कार करते हुए वे उनकी उपासना करते हैं।"
+            "en": "Always glorifying me, striving with firm vows, and bowing to me in devotion, they worship me ever united.",
+            "ne": "सधैँ मेरो कीर्तन गर्दै, दृढ व्रतले यत्न गर्दै र भक्तिले मलाई नमस्कार गर्दै तिनीहरू नित्ययुक्त भई मेरो उपासना गर्छन्।",
+            "hi": "सदा मेरा कीर्तन करते, दृढ़ व्रत से यत्न करते और भक्ति से मुझे प्रणाम करते हुए वे नित्ययुक्त होकर मेरी उपासना करते हैं।"
           },
           "sutras": [
             {
@@ -2173,9 +2173,9 @@
             "hi": "अन्य ज्ञानयज्ञ से एक या अनेक रूप में मेरी उपासना करते हैं"
           },
           "descs": {
-            "en": "Others worship him through the sacrifice of knowledge — as one, as distinct, and as manifold, facing every way.",
-            "ne": "अरूले ज्ञानयज्ञद्वारा उहाँलाई एक, पृथक् र सर्वतोमुख बहुरूपमा उपासना गर्छन्।",
-            "hi": "अन्य ज्ञान-यज्ञ से उन्हें एक, पृथक् और सर्वतोमुख बहुरूप में उपासते हैं।"
+            "en": "Others worship me through the sacrifice of knowledge — as one, as distinct, and in manifold forms facing everywhere.",
+            "ne": "अरूले ज्ञानयज्ञद्वारा एकत्व, पृथक्त्व र विश्वतोमुख बहुरूपमा मेरो उपासना गर्छन्।",
+            "hi": "अन्य ज्ञान-यज्ञ के द्वारा एकत्व, पृथक्त्व और विश्वतोमुख बहुरूप में मेरी उपासना करते हैं।"
           },
           "sutras": [
             {
@@ -2288,7 +2288,7 @@
                       "viśvatomukham",
                       "facing everywhere",
                       "सर्वत्र मुख भएको",
-                      "सर्वत्र मुख वाला"
+                      "सर्वत्र मुख वाले"
                     ]
                   ]
                 }
@@ -2318,9 +2318,9 @@
         "hi": "अर्पण, लक्ष्य और जीवन भी मैं ही हूँ"
       },
       "descs": {
-        "en": "He is the ritual and oblation, father and mother, witness, refuge, friend, and seed; he gives heat, sends or withholds rain, and is both immortality and death.",
-        "ne": "उहाँ नै यज्ञ र हवि, माता-पिता, साक्षी, शरण, मित्र र बीज हुनुहुन्छ; ताप, वर्षा, अमृत र मृत्युसमेत उहाँकै रूप हुन्।",
-        "hi": "वे ही यज्ञ और हवि, माता-पिता, साक्षी, शरण, मित्र और बीज हैं; ताप, वर्षा, अमृत और मृत्यु भी उन्हीं के रूप हैं।"
+        "en": "I am the ritual and the oblation, father and mother, witness, refuge, friend, and imperishable seed; I give heat, send and withhold the rain, and am both immortality and death, being and non-being.",
+        "ne": "म नै यज्ञ र हवि, माता-पिता, साक्षी, शरण, मित्र र अविनाशी बीज हुँ; म नै ताप दिन्छु, वर्षा रोक्छु र बर्साउँछु, तथा अमृत, मृत्यु, सत् र असत् पनि म नै हुँ।",
+        "hi": "मैं ही यज्ञ और हवि, माता-पिता, साक्षी, शरण, मित्र और अविनाशी बीज हूँ; मैं ही ताप देता हूँ, वर्षा रोकता और बरसाता हूँ, तथा अमृत, मृत्यु, सत् और असत् भी मैं ही हूँ।"
       },
       "parts": [
         {
@@ -2331,9 +2331,9 @@
             "hi": "मैं यज्ञ हूँ"
           },
           "descs": {
-            "en": "Kṛṣṇa is the rite, the sacrifice, the offering, the herb, the mantra, the butter, the fire and the oblation.",
-            "ne": "कृष्ण नै क्रतु, यज्ञ, स्वधा, औषधि, मन्त्र, घिउ, अग्नि र हवन हुनुहुन्छ।",
-            "hi": "कृष्ण ही क्रतु, यज्ञ, स्वधा, औषधि, मंत्र, घृत, अग्नि और हवन हैं।"
+            "en": "I am the rite, the sacrifice, the ancestral oblation, the healing herb, the mantra, the clarified butter, the fire, and the offering.",
+            "ne": "म नै क्रतु, यज्ञ, स्वधा, औषधि, मन्त्र, घिउ, अग्नि र हवन गरिएको आहुति हुँ।",
+            "hi": "मैं ही क्रतु, यज्ञ, स्वधा, औषधि, मंत्र, घृत, अग्नि और हवन की गयी आहुति हूँ।"
           },
           "sutras": [
             {
@@ -2516,9 +2516,9 @@
             "hi": "मैं पिता और माता"
           },
           "descs": {
-            "en": "He is the father, mother and grandsire of the world, the one to be known, the purifier, Om and the Vedas.",
-            "ne": "उहाँ जगत्का पिता, माता, धाता र पितामह, जान्नुपर्ने वस्तु, पवित्र, ओङ्कार र वेद हुनुहुन्छ।",
-            "hi": "वे जगत् के पिता, माता, धाता और पितामह, जानने योग्य, पवित्र, ओंकार और वेद हैं।"
+            "en": "I am the father, mother, supporter, and grandsire of this world, the object of knowledge, the purifier, the syllable Om, and the three Vedas.",
+            "ne": "म यस जगत्को पिता, माता, धाता र पितामह, जान्नुपर्ने वस्तु, पवित्रकर्ता, ओङ्कार र तीनै वेद हुँ।",
+            "hi": "मैं इस जगत् का पिता, माता, धाता और पितामह, जानने योग्य तत्व, पवित्रकर्ता, ओंकार और तीनों वेद हूँ।"
           },
           "sutras": [
             {
@@ -2687,9 +2687,9 @@
             "hi": "मैं गति, भर्ता, साक्षी, शरण और अविनाशी बीज हूँ"
           },
           "descs": {
-            "en": "He is the goal, sustainer, lord, witness, abode, refuge and friend, and the origin, dissolution and eternal seed.",
-            "ne": "उहाँ गति, भर्ता, प्रभु, साक्षी, निवास, शरण र सुहृद्, तथा उत्पत्ति, प्रलय र अक्षय बीज हुनुहुन्छ।",
-            "hi": "वे गति, भर्ता, प्रभु, साक्षी, निवास, शरण और सुहृद, तथा उत्पत्ति, प्रलय और अक्षय बीज हैं।"
+            "en": "I am the goal, sustainer, lord, witness, abode, refuge, and friend, and the origin, dissolution, ground, treasure-house, and imperishable seed.",
+            "ne": "म गति, भर्ता, प्रभु, साक्षी, निवास, शरण र सुहृद्, तथा उत्पत्ति, प्रलय, आधार, निधान र अविनाशी बीज हुँ।",
+            "hi": "मैं गति, भर्ता, प्रभु, साक्षी, निवास, शरण और सुहृद, तथा उत्पत्ति, प्रलय, आधार, निधान और अविनाशी बीज हूँ।"
           },
           "sutras": [
             {
@@ -2844,9 +2844,9 @@
             "hi": "वर्षा रोकता, बरसाता हूँ"
           },
           "descs": {
-            "en": "He gives heat, sends and withholds rain; he is immortality and death, being and non-being.",
-            "ne": "उहाँ ताप दिनुहुन्छ, वर्षा गराउनुहुन्छ र रोक्नुहुन्छ; उहाँ अमृत र मृत्यु, सत् र असत् हुनुहुन्छ।",
-            "hi": "वे ताप देते हैं, वर्षा करते और रोकते हैं; वे अमृत और मृत्यु, सत् और असत् हैं।"
+            "en": "I give heat, I withhold and send forth the rain; I am immortality and death, and both being and non-being, Arjuna.",
+            "ne": "म ताप दिन्छु, वर्षा रोक्छु र बर्साउँछु; हे अर्जुन, म अमृत र मृत्यु तथा सत् र असत् दुवै हुँ।",
+            "hi": "मैं ताप देता हूँ, वर्षा रोकता और बरसाता हूँ; हे अर्जुन, मैं अमृत और मृत्यु तथा सत् और असत् दोनों हूँ।"
           },
           "sutras": [
             {
@@ -2907,8 +2907,8 @@
                       "उत्सृजामि",
                       "utsṛjāmi",
                       "I release",
-                      "छोड्छु",
-                      "छोड़ता हूँ"
+                      "बर्साउँछु (छोड्छु)",
+                      "बरसाता हूँ (छोड़ता हूँ)"
                     ],
                     [
                       "च",
@@ -3044,9 +3044,9 @@
             "hi": "सोमपान करने वाले स्वर्ग चाहते हैं"
           },
           "descs": {
-            "en": "Vedic ritualists who drink soma and pray for heaven attain Indra’s world and its divine pleasures.",
-            "ne": "सोमपान गर्ने वेदविद् कर्मकाण्डीले स्वर्ग माग्दै इन्द्रलोक पाई दिव्य भोग भोग्छन्।",
-            "hi": "सोमपान करने वाले वेदज्ञ कर्मकांडी स्वर्ग माँगते हुए इंद्रलोक पाकर दिव्य भोग भोगते हैं।"
+            "en": "Knowers of the three Vedas who drink soma and worship me through sacrifices pray for heaven, reach Indra’s world, and enjoy celestial pleasures.",
+            "ne": "सोमपान गर्ने तीन वेदका ज्ञाताहरू यज्ञद्वारा मेरो पूजा गरी स्वर्ग माग्छन् र इन्द्रलोक पुगेर दिव्य देवभोग भोग्छन्।",
+            "hi": "सोमपान करने वाले तीनों वेदों के ज्ञाता यज्ञों द्वारा मेरी पूजा कर स्वर्ग माँगते हैं और इंद्रलोक पाकर दिव्य देवभोग भोगते हैं।"
           },
           "sutras": [
             {
@@ -3292,8 +3292,8 @@
                       "पुण्ये",
                       "puṇye",
                       "merit",
-                      "पुण्यमा",
-                      "पुण्य में"
+                      "पुण्य",
+                      "पुण्य"
                     ],
                     [
                       "मर्त्यलोकम्",
@@ -3395,9 +3395,9 @@
         "hi": "भक्त का योगक्षेम मैं वहन करता हूँ; उपासना से गति"
       },
       "descs": {
-        "en": "For steadfast devotees who meditate solely on him, Kṛṣṇa supplies what devotees lack and protects what they have. Even worshippers of other gods unknowingly honour him—yet each reaches the object they worship.",
-        "ne": "अनन्य चिन्तन गर्ने भक्तलाई कृष्ण नपाएको पुर्‍याउनुहुन्छ र पाएकोको रक्षा गर्नुहुन्छ। अन्य देवता पुज्नेले पनि अप्रत्यक्ष रूपमा उहाँकै पूजा गर्छन्—तर जसलाई पुज्यो, त्यही गति पाउँछन्।",
-        "hi": "अनन्य चिंतन करने वाले भक्तों का अभाव कृष्ण पूरा करते और प्राप्त की रक्षा करते हैं। अन्य देवों के पूजक भी अप्रत्यक्ष रूप से उन्हीं को पूजते हैं—पर हर कोई अपने उपास्य को ही प्राप्त होता है।"
+        "en": "For steadfast devotees who meditate on me alone, I personally supply what devotees lack and protect what they have. Even worshippers of other gods honour me unknowingly—yet each reaches the object they worship.",
+        "ne": "मलाई मात्र चिन्तन गर्ने अनन्य भक्तहरूका लागि नपाएको म आफैँ पुर्‍याउँछु र पाएकोको रक्षा गर्छु। अन्य देवता पुज्नेले पनि अजानमै मेरै पूजा गर्छन्—तर जसलाई पुज्यो, त्यही गति पाउँछन्।",
+        "hi": "केवल मेरा चिंतन करने वाले अनन्य भक्तों का अभाव मैं स्वयं पूरा करता हूँ और प्राप्त की रक्षा करता हूँ। अन्य देवों के पूजक भी अनजाने में मुझे ही पूजते हैं—पर हर कोई अपने उपास्य को ही प्राप्त होता है।"
       },
       "parts": [
         {
@@ -3408,9 +3408,9 @@
             "hi": "मैं अपने भक्तों का योगक्षेम वहन करता हूँ"
           },
           "descs": {
-            "en": "To those who worship him alone, ever steady, he himself brings what they lack and keeps what they have.",
-            "ne": "अनन्य भई उहाँलाई भज्नेहरूको अभाव उहाँ आफैँ पूरा गर्नुहुन्छ र भएको रक्षा गर्नुहुन्छ।",
-            "hi": "अनन्य होकर उन्हें भजने वालों का अभाव वे स्वयं पूरा करते हैं और जो है उसकी रक्षा करते हैं।"
+            "en": "For those who meditate on me alone and worship me ever united, I myself supply what they lack and preserve what they have.",
+            "ne": "अनन्य भई मेरो चिन्तन र उपासना गर्ने नित्ययुक्त भक्तहरूको अभाव म आफैँ पूरा गर्छु र प्राप्त वस्तुको रक्षा गर्छु।",
+            "hi": "अनन्य भाव से मेरा चिंतन और उपासना करने वाले नित्ययुक्त भक्तों का अभाव मैं स्वयं पूरा करता हूँ और प्राप्त की रक्षा करता हूँ।"
           },
           "sutras": [
             {
@@ -3515,8 +3515,8 @@
                       "वहामि",
                       "vahāmi",
                       "I carry",
-                      "बोक्छु",
-                      "ढोता हूँ"
+                      "वहन गर्छु (पुर्‍याउँछु)",
+                      "वहन करता हूँ (पूरा करता हूँ)"
                     ],
                     [
                       "अहम्",
@@ -3551,9 +3551,9 @@
             "hi": "अन्य देवताओं को पूजने वाले भी मुझे ही पूजते हैं"
           },
           "descs": {
-            "en": "Even devotees of other gods who worship in faith really worship him, though not by the proper path.",
-            "ne": "श्रद्धासाथ अन्य देवता पूजा गर्ने भक्तले पनि वास्तवमा उहाँलाई नै पूजा गर्छन्, तर विधिपूर्वक होइन।",
-            "hi": "श्रद्धा से अन्य देवताओं को पूजने वाले भक्त भी वस्तुतः उन्हीं को पूजते हैं, पर विधिपूर्वक नहीं।"
+            "en": "Even devotees of other gods who worship in faith are really worshipping me alone, though not in the prescribed way.",
+            "ne": "श्रद्धासाथ अन्य देवताको पूजा गर्ने भक्तहरूले पनि वास्तवमा मलाई नै पूजिरहेका हुन्छन्, तर विधिपूर्वक होइन।",
+            "hi": "श्रद्धा से अन्य देवताओं को पूजने वाले भक्त भी वस्तुतः मुझे ही पूजते हैं, किन्तु विधिपूर्वक नहीं।"
           },
           "sutras": [
             {
@@ -3708,9 +3708,9 @@
             "hi": "मैं ही सब यज्ञों का भोक्ता"
           },
           "descs": {
-            "en": "He alone is the enjoyer and lord of all sacrifices; not knowing him truly, they fall.",
-            "ne": "सबै यज्ञका भोक्ता र प्रभु उहाँ नै हुनुहुन्छ; तत्त्वतः नजान्नाले तिनी गिर्छन्।",
-            "hi": "सब यज्ञों के भोक्ता और प्रभु वे ही हैं; तत्त्व से न जानने के कारण वे गिरते हैं।"
+            "en": "For I alone am the enjoyer and lord of all sacrifices; not knowing me in truth, they fall back.",
+            "ne": "किनभने सबै यज्ञको भोक्ता र प्रभु म नै हुँ; मलाई तत्त्वतः नजान्नाले तिनीहरू पतन हुन्छन्।",
+            "hi": "क्योंकि सब यज्ञों का भोक्ता और प्रभु मैं ही हूँ; मुझे तत्त्व से न जानने के कारण वे गिरते हैं।"
           },
           "sutras": [
             {
@@ -3836,8 +3836,8 @@
                       "तत्त्वेन",
                       "tattvena",
                       "in truth",
-                      "साँच्चै",
-                      "सचमुच"
+                      "तत्त्वतः (साँच्चै)",
+                      "तत्त्व से (यथार्थ में)"
                     ],
                     [
                       "अतः",
@@ -3871,7 +3871,7 @@
               "paras": {
                 "en": "“I alone am the receiver and lord of every offering. But they do not truly know me, and so they fall away.”",
                 "ne": "“म नै हरेक अर्पणको ग्रहणकर्ता र स्वामी हुँ। तर तिनीहरू मलाई साँच्चै चिन्दैनन्, र त्यसैले पतन हुन्छन्।”",
-                "hi": "हर आहुति का भोक्ता और स्वामी मैं ही हूँ। पर वे यह पहचानते नहीं, इसीलिए फिसल जाते हैं।"
+                "hi": "“हर यज्ञ का एकमात्र भोक्ता और स्वामी मैं ही हूँ; पर वे मुझे यथार्थ रूप में नहीं पहचानते, इसीलिए गिर जाते हैं।”"
               },
               "anvaya": "अहं हि सर्वयज्ञानां भोक्ता च प्रभुः एव च; ते तु मां तत्त्वेन न अभिजानन्ति, अतः च्यवन्ति।",
               "anvaya_iast": "ahaṃ hi sarvayajñānāṃ bhoktā ca prabhuḥ eva ca; te tu māṃ tattvena na abhijānanti, ataḥ cyavanti."
@@ -3886,9 +3886,9 @@
             "hi": "जिसे पूजे, उसी को पाता है"
           },
           "descs": {
-            "en": "Worshippers go to what they worship — gods, ancestors or spirits — but his worshippers come to him.",
-            "ne": "उपासक जसलाई पूजा गर्छ त्यसैलाई पुग्छ — देवता, पितृ वा भूत — तर उहाँका भक्त उहाँकहाँ पुग्छन्।",
-            "hi": "उपासक जिसे पूजता है उसी को पाता है — देवता, पितर या भूत — पर उनके भक्त उन्हें पाते हैं।"
+            "en": "Worshippers of the gods go to the gods, ancestor-worshippers to the ancestors, spirit-worshippers to the spirits — and my worshippers come to me.",
+            "ne": "देवव्रती देवताकहाँ, पितृव्रती पितृकहाँ र भूतपूजक भूतकहाँ जान्छन् — र मेरा भक्तहरू मकहाँ आउँछन्।",
+            "hi": "देवव्रती देवताओं को, पितृव्रती पितरों को और भूतपूजक भूतों को प्राप्त होते हैं — तथा मेरे भक्त मुझ तक आते हैं।"
           },
           "sutras": [
             {
@@ -3964,8 +3964,8 @@
                       "भूतानि",
                       "bhūtāni",
                       "the spirits",
-                      "भूतहरू",
-                      "भूत"
+                      "भूतहरूलाई",
+                      "भूतों को"
                     ],
                     [
                       "यान्ति",
@@ -4045,9 +4045,9 @@
         "hi": "भक्ति से अर्पित पत्ता भी मुक्त करता है"
       },
       "descs": {
-        "en": "A simple leaf, flower, fruit, or drop of water offered with devotion is gladly accepted. Offer every act, meal, and vow; freed from karma’s bonds, live in the impartial Lord who dwells in his devotees.",
-        "ne": "भक्तिसहित अर्पण गरिएको पात, फूल, फल वा पानी उहाँले स्वीकार्नुहुन्छ। हरेक कर्म, भोजन र तप अर्पण गर; कर्मबन्धनबाट मुक्त भई सबैप्रति समान प्रभुमा निवास गर।",
-        "hi": "भक्ति से अर्पित पत्ता, फूल, फल या जल वे स्वीकार करते हैं। हर कर्म, भोजन और तप अर्पित करो; कर्मबंधन से मुक्त होकर सबके प्रति समान प्रभु में निवास करो।"
+        "en": "Even a leaf, flower, fruit, or water offered with devotion I gladly accept from a pure heart. Offer whatever you do, eat, sacrifice, give, or practise to me; freed from karma’s bonds, you will come to me, who dwell in my devotees.",
+        "ne": "शुद्ध हृदयले भक्तिसाथ चढाएको पात, फूल, फल वा जल म सहर्ष स्वीकार गर्छु। जे गर्छौ, खान्छौ, हवन गर्छौ, दान दिन्छौ वा तप गर्छौ, मलाई अर्पण गर; कर्मबन्धनबाट मुक्त भई तिमी मकहाँ आउनेछौ।",
+        "hi": "शुद्ध हृदय से भक्तिपूर्वक अर्पित पत्ता, फूल, फल या जल मैं प्रेम से स्वीकार करता हूँ। जो कुछ करो, खाओ, हवन करो, दान दो या तप करो, मुझे अर्पित करो; कर्मबंधन से मुक्त होकर तुम मुझ तक आओगे।"
       },
       "parts": [
         {
@@ -4058,9 +4058,9 @@
             "hi": "भक्ति से चढ़ाया पत्ता, फूल, फल या जल मैं स्वीकार करता हूँ"
           },
           "descs": {
-            "en": "A leaf, a flower, a fruit or water offered with devotion by a pure heart, he accepts.",
-            "ne": "शुद्ध हृदयले भक्तिपूर्वक अर्पित पात, फूल, फल वा जल उहाँ स्वीकार गर्नुहुन्छ।",
-            "hi": "शुद्ध हृदय से भक्तिपूर्वक अर्पित पत्र, पुष्प, फल या जल को वे स्वीकार करते हैं।"
+            "en": "Whoever offers me with devotion a leaf, a flower, a fruit, or water — I accept that loving offering of the pure-hearted.",
+            "ne": "शुद्ध हृदयले भक्तिपूर्वक मलाई चढाएको पात, फूल, फल वा जल म प्रेमपूर्वक स्वीकार गर्छु।",
+            "hi": "शुद्ध हृदय से भक्तिपूर्वक मुझे अर्पित पत्र, पुष्प, फल या जल को मैं प्रेम से स्वीकार करता हूँ।"
           },
           "sutras": [
             {
@@ -4215,9 +4215,9 @@
             "hi": "जो करो, मुझे अर्पण करो"
           },
           "descs": {
-            "en": "Whatever one does, eats, offers, gives or practises should be done as an offering to him.",
-            "ne": "जे गर्छौ, खान्छौ, चढाउँछौ, दिन्छौ वा तप गर्छौ — सबै उहाँलाई अर्पण गर्नू।",
-            "hi": "जो करो, खाओ, चढ़ाओ, दो या तप करो — सब उन्हें अर्पण करो।"
+            "en": "Whatever you do, eat, offer in sacrifice, give away, or practise as austerity — do it as an offering to me.",
+            "ne": "जे गर्छौ, खान्छौ, हवन गर्छौ, दान दिन्छौ वा तप गर्छौ — ती सबै मलाई अर्पण गर।",
+            "hi": "जो करो, खाओ, हवन करो, दान दो या तप करो — वह सब मुझे अर्पण करो।"
           },
           "sutras": [
             {
@@ -4379,9 +4379,9 @@
             "hi": "कर्मबंधन से मुक्त होकर मेरे पास आओगे"
           },
           "descs": {
-            "en": "So one is freed from the bonds of good and bad results, and, liberated by renunciation, comes to him.",
-            "ne": "यसरी शुभ-अशुभ फलदायी कर्मबन्धनबाट मुक्त भई संन्यासयोगले ऊ उहाँकहाँ आउँछ।",
-            "hi": "इस प्रकार शुभ-अशुभ फल देने वाले कर्मबंधन से मुक्त होकर संन्यासयोग से वह उनके पास आता है।"
+            "en": "Thus you will be freed from the bonds of action bearing good and evil fruit; with your self yoked in renunciation and liberated, you will come to me.",
+            "ne": "यसरी शुभ-अशुभ फल दिने कर्मबन्धनबाट मुक्त भई संन्यासयोगले युक्त र विमुक्त भएर तिमी मकहाँ आउनेछौ।",
+            "hi": "इस प्रकार शुभ-अशुभ फल देने वाले कर्मबंधन से मुक्त होकर, संन्यासयोग से युक्त और विमुक्त होकर तुम मेरे पास आओगे।"
           },
           "sutras": [
             {
@@ -4501,9 +4501,9 @@
             "hi": "सबके प्रति समान; भक्त मुझमें और मैं भक्त में हूँ"
           },
           "descs": {
-            "en": "He is the same to all beings, none dear or hated; but those who worship him with devotion are in him and he in them.",
-            "ne": "उहाँ सबै प्राणीमा सम हुनुहुन्छ, कोही प्रिय वा अप्रिय छैन; भक्तिले भज्नेहरू उहाँमा छन् र उहाँ तिनमा हुनुहुन्छ।",
-            "hi": "वे सब प्राणियों में सम हैं, कोई प्रिय या अप्रिय नहीं; भक्ति से भजने वाले उनमें हैं और वे उनमें।"
+            "en": "I am equal toward all beings, with none hated or dear; yet those who worship me with devotion abide in me, and I in them.",
+            "ne": "म सबै प्राणीमा सम छु, मेरो कोही अप्रिय वा प्रिय छैन; तर जो भक्तिले मलाई भज्छन्, तिनीहरू ममा छन् र म तिनमा छु।",
+            "hi": "मैं सब प्राणियों में सम हूँ, मेरा कोई अप्रिय या प्रिय नहीं; पर जो भक्ति से मुझे भजते हैं, वे मुझमें हैं और मैं उनमें हूँ।"
           },
           "sutras": [
             {
@@ -4690,9 +4690,9 @@
                 "hi": "मैं सब प्राणियों में समान हूँ; मेरे लिए कोई घृणित या प्रिय नहीं है; किन्तु जो भक्ति से मेरी पूजा करते हैं — वे मुझ में हैं, और मैं उनमें हूँ।"
               },
               "paras": {
-                "en": "“I play no favourites. Nobody is dearer to me than anyone else. But love me, and you will find you are living in me, and I in you.”",
-                "ne": "मेरो कोही मन पर्ने वा नपर्ने छैन; सबै बराबर। तर जसले प्रेम र भक्तिले पुकार्छ, ऊ ममा हुन्छ र म उसमा।",
-                "hi": "मेरा कोई चहेता या पराया नहीं; सब बराबर। पर जो प्रेम से पुकारता है, वह मुझ में बसता है और मैं उसमें।"
+                "en": "“I am equal toward all beings; no one is hateful or dear to me. Yet those who worship me in loving devotion live in me, and I in them.”",
+                "ne": "“म सबै प्राणीप्रति समभाव राख्छु; मेरो कोही शत्रु वा प्यारो छैन। तर जो प्रेम र भक्तिले मलाई भज्छन्, तिनीहरू ममा बसोबास गर्छन् र म तिनमा।”",
+                "hi": "“मैं सब प्राणियों के प्रति समभाव रखता हूँ; मेरा कोई शत्रु या प्यारा नहीं है। पर जो प्रेम और भक्ति से मुझे भजते हैं, वे मुझ में बसते हैं और मैं उनमें।”"
               },
               "anvaya": "अहं सर्वभूतेषु समः, द्वेष्यः मे न अस्ति, प्रियः न; ये तु मां भक्त्या भजन्ति ते मयि, तेषु च अपि अहम्।",
               "anvaya_iast": "ahaṃ sarvabhūteṣu samaḥ, dveṣyaḥ me na asti, priyaḥ na; ye tu māṃ bhaktyā bhajanti te mayi, teṣu ca api aham."
@@ -4709,9 +4709,9 @@
         "hi": "कोई वंचित नहीं: मन मुझमें लगाओ"
       },
       "descs": {
-        "en": "Even a grave wrongdoer who turns in undivided devotion soon grows righteous and never perishes; birth bars no one. Kṛṣṇa closes with the same four instructions found in 18.65: fix your mind, be devoted, worship, and bow.",
-        "ne": "अति दुराचारीले पनि अनन्य भक्ति गरे शीघ्र धर्मात्मा बन्छ र कहिल्यै नाश हुँदैन; जन्मले कसैलाई रोक्दैन। अन्त्यमा कृष्ण चार आदेश दिनुहुन्छ—मन लगाऊ, भक्त बन, पूजा गर र नमन गर; यिनै चार आदेश १८.६५ मा पनि आउँछन्।",
-        "hi": "अति दुराचारी भी अनन्य भक्ति करे तो शीघ्र धर्मात्मा बनता है और उसका नाश नहीं होता; जन्म किसी को नहीं रोकता। अंत में कृष्ण चार निर्देश देते हैं—मन लगाओ, भक्त बनो, पूजा करो और नमन करो; यही निर्देश १८.६५ में आते हैं।"
+        "en": "Even a grave wrongdoer who worships me with undivided devotion soon grows righteous and never perishes; birth bars no one. I close with the same four instructions found in 18.65: fix your mind on me, be my devotee, worship me, and bow to me.",
+        "ne": "अति दुराचारीले पनि अनन्य भक्तिले मलाई भजे शीघ्र धर्मात्मा बन्छ र मेरो भक्त कहिल्यै नाश हुँदैन; जन्मले कसैलाई रोक्दैन। अन्त्यमा म चार आदेश दिन्छु—मन ममा लगाऊ, मेरो भक्त बन, मेरो पूजा गर र मलाई नमन गर; यिनै चार आदेश १८.६५ मा पनि आउँछन्।",
+        "hi": "अति दुराचारी भी अनन्य भक्ति से मुझे भजे तो शीघ्र धर्मात्मा बनता है और मेरा भक्त कभी नष्ट नहीं होता; जन्म किसी को नहीं रोकता। अंत में मैं चार निर्देश देता हूँ—मन मुझमें लगाओ, मेरे भक्त बनो, मेरी पूजा करो और मुझे नमन करो; यही चार निर्देश १८.६५ में भी आते हैं।"
       },
       "parts": [
         {
@@ -4722,9 +4722,9 @@
             "hi": "अनन्य भक्त हो तो अति दुराचारी भी साधु माना जाए"
           },
           "descs": {
-            "en": "Even a person of very evil conduct who worships him with single-minded devotion is to be regarded as good, being rightly resolved.",
-            "ne": "अति दुराचारी भए पनि अनन्य भक्तिले भज्नेलाई साधु मान्नुपर्छ, किनकि उसले ठीक निश्चय गरेको छ।",
-            "hi": "अति दुराचारी भी अनन्य भक्ति से भजे तो उसे साधु ही मानना चाहिए, क्योंकि उसका निश्चय ठीक है।"
+            "en": "Even if a person of very evil conduct worships me with single-minded devotion, he is to be counted righteous, for his resolve is right.",
+            "ne": "अति दुराचारी भए पनि अनन्य भक्तिले मलाई भज्नेलाई साधु नै मान्नुपर्छ, किनकि उसको निश्चय ठीक छ।",
+            "hi": "अति दुराचारी भी अनन्य भक्ति से मुझे भजे तो उसे साधु ही मानना चाहिए, क्योंकि उसका निश्चय ठीक है।"
           },
           "sutras": [
             {
@@ -4886,9 +4886,9 @@
             "hi": "मेरा भक्त नष्ट नहीं"
           },
           "descs": {
-            "en": "Quickly such a person becomes righteous and finds lasting peace: his devotee never perishes.",
-            "ne": "ऊ चाँडै धर्मात्मा भई स्थायी शान्ति पाउँछ: उहाँको भक्त कहिल्यै नष्ट हुँदैन।",
-            "hi": "वह शीघ्र धर्मात्मा होकर स्थायी शांति पाता है: उनका भक्त कभी नष्ट नहीं होता।"
+            "en": "Quickly he becomes righteous and attains lasting peace; know for certain, Kaunteya, that my devotee never perishes.",
+            "ne": "ऊ चाँडै धर्मात्मा भई स्थायी शान्ति पाउँछ; हे कुन्तीपुत्र, निश्चय जान — मेरो भक्त कहिल्यै नष्ट हुँदैन।",
+            "hi": "वह शीघ्र धर्मात्मा होकर स्थायी शांति पाता है; हे कुन्तीपुत्र, निश्चय जानो — मेरा भक्त कभी नष्ट नहीं होता।"
           },
           "sutras": [
             {
@@ -5036,9 +5036,9 @@
             "hi": "मेरी शरण लेने वाले सब परम गति पाते हैं"
           },
           "descs": {
-            "en": "Even those of sinful birth, women, traders and labourers who take refuge in him reach the supreme goal.",
-            "ne": "पापयोनि, स्त्री, वैश्य र शूद्र पनि उहाँको शरण लिएर परम गति पाउँछन्।",
-            "hi": "पापयोनि, स्त्रियाँ, वैश्य और शूद्र भी उनकी शरण लेकर परम गति पाते हैं।"
+            "en": "All who take refuge in me — whatever their birth or station — reach the supreme goal.",
+            "ne": "पापयोनि, स्त्री, वैश्य वा शूद्र — जोसुकै भए पनि मेरो शरण लिनेहरू परम गतिमा पुग्छन्।",
+            "hi": "पापयोनि, स्त्रियाँ, वैश्य या शूद्र — कोई भी हों, मेरी शरण लेने वाले सब परम गति पाते हैं।"
           },
           "sutras": [
             {
@@ -5218,12 +5218,12 @@
           "titles": {
             "en": "Having come to this fleeting world, worship me",
             "ne": "यो अनित्य लोकमा आएर मेरो पूजा गर",
-            "hi": "इस अनित्य लोक में आकर मुझे पूज"
+            "hi": "इस अनित्य लोक में आकर मेरा भजन करो"
           },
           "descs": {
-            "en": "How much more the holy and the devoted royal sages — so, in this fleeting, joyless world, worship him.",
-            "ne": "पुण्यात्मा ब्राह्मण र भक्त राजर्षिको त के कुरा — यो अनित्य, दुःखमय लोकमा आएर उहाँलाई भज।",
-            "hi": "पुण्यात्मा ब्राह्मण और भक्त राजर्षि की तो बात ही क्या — इस अनित्य, दुःखमय लोक में आकर उन्हें भजो।"
+            "en": "How much more then the holy brāhmaṇas and devoted royal sages! Having come into this fleeting, joyless world, worship me.",
+            "ne": "पुण्यात्मा ब्राह्मण र भक्त राजर्षिहरूको त कुरै के! यो अनित्य र सुखरहित लोकमा आएर मलाई भज।",
+            "hi": "पुण्यात्मा ब्राह्मणों और भक्त राजर्षियों की तो बात ही क्या! इस अनित्य और सुखरहित लोक में आकर मेरा भजन करो।"
           },
           "sutras": [
             {
@@ -5385,9 +5385,9 @@
             "hi": "मुझमें मन रखो, भक्त बनो, पूजा और प्रणाम करो; मुझे पाओगे"
           },
           "descs": {
-            "en": "The chapter ends with the heart of the teaching: fix your mind on him, be his devotee, offer to him, bow to him, and you will come to him.",
-            "ne": "अध्यायको सार: मन उहाँमै लगाऊ, भक्त बन, पूजा गर, नमस्कार गर — तिमी उहाँकहाँ पुग्नेछौ।",
-            "hi": "अध्याय का सार: मन उन्हीं में लगाओ, भक्त बनो, पूजा करो, नमस्कार करो — तुम उन्हीं को प्राप्त होगे।"
+            "en": "Fix your mind on me, be my devotee, sacrifice to me, and bow to me; thus yoking yourself and intent on me, you will surely come to me.",
+            "ne": "मन ममा लगाऊ, मेरो भक्त बन, मेरो पूजा गर र मलाई नमस्कार गर; यसरी ममै परायण भई तिमी निश्चय मकहाँ आउनेछौ।",
+            "hi": "मन मुझमें लगाओ, मेरे भक्त बनो, मेरी पूजा करो और मुझे प्रणाम करो; इस प्रकार मुझमें परायण होकर तुम निश्चय ही मुझ तक आओगे।"
           },
           "sutras": [
             {
