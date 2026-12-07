@@ -876,7 +876,7 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (38)
+### name-not-in-verse — first person: the verse is spoken by this person (33)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
@@ -889,11 +889,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 6.t4 | Prepare a clean, steady seat in solitude, hold body, neck, and head upright, and calm the senses. Serene, fearless, vowed to restraint, and focused on Kṛṣṇa, the yogi reaches supreme peace. | 6.10–6.15 | ☐ | ☐ | ☐ |
 |  | 6.t8 | The yogi sees the Self in all beings and all beings in the Self, and beholds Kṛṣṇa everywhere. Living in unity and feeling every being’s joy and sorrow as one’s own is the highest yoga. | 6.29–6.32 | ☐ | ☐ | ☐ |
 |  | 6.t13 | Striving across many births purifies and perfects the yogi, who surpasses ascetics, scholars, and ritualists. Therefore be a yogi—and highest of all is the one who worships Kṛṣṇa with faith and an absorbed heart. | 6.45–6.47 | ☐ | ☐ | ☐ |
-|  | 7.t2 | Lower nature unfolds in eight elements; higher nature sustains life. All beings arise from both, and the whole universe is strung on Kṛṣṇa like pearls on a single thread. | 7.04–7.07 | ☐ | ☐ | ☐ |
-|  | 7.t3 | Taste in water, light in sun and moon, fragrance of earth, seed of life, wisdom, and strength all reveal Kṛṣṇa—including desire unopposed to dharma. | 7.08–7.11 | ☐ | ☐ | ☐ |
-|  | 7.t4 | The three guṇas spring from Kṛṣṇa yet delude the world from seeing him beyond them. His divine māyā is hard to cross: those who take refuge cross it, while the deluded and evildoers turn away. | 7.12–7.15 | ☐ | ☐ | ☐ |
-|  | 7.t6 | Desire pulls people toward other deities. Kṛṣṇa steadies their faith and grants what they seek, yet those fruits perish—while his own devotees come to him. | 7.20–7.23 | ☐ | ☐ | ☐ |
-|  | 7.t8 | Freed from sin and duality, the steadfast worship Kṛṣṇa. Seeking release from ageing and death, they know Brahman, all of adhyātma and action, and know him even at death. | 7.28–7.30 | ☐ | ☐ | ☐ |
 |  | 8.t2 | Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him. | 8.05–8.07 | ☐ | ☐ | ☐ |
 |  | 8.t5 | Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth. | 8.14–8.15 | ☐ | ☐ | ☐ |
 |  | 8.t7 | Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return. | 8.20–8.22 | ☐ | ☐ | ☐ |
