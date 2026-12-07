@@ -45,7 +45,7 @@ again on the next run. Ticks are working notes, not a change to a title, and
 nothing here writes to `source/ch*.json`. Keep the boxes in a copy if you
 want them to survive a regeneration.
 
-### Chapter 1 — Arjuna Viṣāda Yoga · verses 1.01–1.47 · 47 titles, 4 flagged
+### Chapter 1 — Arjuna Viṣāda Yoga · verses 1.01–1.47 · 47 titles, 2 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
@@ -55,9 +55,9 @@ want them to survive a regeneration.
 |  | 1.04 | Bowmen equal in battle to Bhīma and Arjuna | Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior. | ☐ | ☐ | ☐ |
 |  | 1.05 | More Pāṇḍava kings and champions named | And Dhṛṣṭaketu, Cekitāna, the valiant king of Kāśī, Purujit, Kuntibhoja, and Śaibya, the bull among men. | ☐ | ☐ | ☐ |
 |  | 1.06 | Abhimanyu and the warriors | The mighty Yudhāmanyu and the valiant Uttamaujas, the son of Subhadrā, and the sons of Draupadī — all great chariot-warriors. | ☐ | ☐ | ☐ |
-| ⚑ | 1.07 | Duryodhana prepares to name his leading warriors | But know, O best of the twice-born, those who are distinguished among us — the leaders of my army; I name them to you for your information. | ☐ | ☐ | ☐ |
+|  | 1.07 | Know the distinguished leaders of my army | But know, O best of the twice-born, those who are distinguished among us — the leaders of my army; I name them to you for your information. | ☐ | ☐ | ☐ |
 |  | 1.08 | Bhīṣma, Karṇa, Kṛpa, Aśvatthāmā and others | You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well. | ☐ | ☐ | ☐ |
-| ⚑ | 1.09 | Warriors ready to die for Duryodhana | And many other heroes, ready to give up their lives for my sake, armed with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
+|  | 1.09 | Many other skilled heroes ready to die for me | And many other heroes, ready to give up their lives for my sake, armed with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
 |  | 1.10 | Bhīṣma guards our army; Bhīma guards theirs | Insufficient is that strength of ours, guarded by Bhīṣma; sufficient is this strength of theirs, guarded by Bhīma. | ☐ | ☐ | ☐ |
 |  | 1.11 | Protect Bhīṣma above all | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
 | ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
@@ -81,7 +81,7 @@ want them to survive a regeneration.
 |  | 1.30 | The Gāṇḍīva slips from my hand | “The Gāṇḍīva slips from my hand, my skin burns; I cannot stand still, and my mind seems to reel.” | ☐ | ☐ | ☐ |
 |  | 1.31 | I see no good in killing my kin | “And I see inauspicious omens, O Keśava; nor do I see any good in killing my own kinsmen in battle.” | ☐ | ☐ | ☐ |
 |  | 1.32 | Of what use is a kingdom? | “I do not desire victory, O Kṛṣṇa, nor kingdom nor pleasures. Of what use is a kingdom to us, O Govinda — what use are enjoyments, or even life?” | ☐ | ☐ | ☐ |
-|  | 1.33 | Those he sought a kingdom for stand in battle | “Those for whose sake we desired kingdom, enjoyments and pleasures — they stand here in battle, having given up their lives and wealth.” | ☐ | ☐ | ☐ |
+|  | 1.33 | Those for whom we sought a kingdom stand in battle | “Those for whose sake we desired kingdom, enjoyments and pleasures — they stand here in battle, having given up their lives and wealth.” | ☐ | ☐ | ☐ |
 |  | 1.34 | Teachers, fathers, sons and other kin | “Teachers, fathers, sons, and likewise grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law and other relatives.” | ☐ | ☐ | ☐ |
 |  | 1.35 | I wish not to kill them, even for the three worlds | “I do not wish to kill them, even if they kill me, O Madhusūdana — not even for the sovereignty of the three worlds, let alone for the sake of this earth.” | ☐ | ☐ | ☐ |
 |  | 1.36 | Only sin would follow | “What pleasure would be ours in slaying the sons of Dhṛtarāṣṭra, O Janārdana? Sin alone would take hold of us for killing these aggressors.” | ☐ | ☐ | ☐ |
@@ -97,8 +97,6 @@ want them to survive a regeneration.
 |  | 1.46 | Better to be killed unarmed and unresisting | “If the sons of Dhṛtarāṣṭra, weapons in hand, should kill me in battle — me unarmed and unresisting — that would be better for me.” | ☐ | ☐ | ☐ |
 |  | 1.47 | Grief-stricken, Arjuna lays down his bow and sits | Sañjaya said: Having spoken thus on the battlefield, Arjuna sat down on the seat of the chariot, casting aside his bow and arrows, his mind overwhelmed with grief. | ☐ | ☐ | ☐ |
 
-* ⚑ **1.07** — name not in verse. Advisory text: “Duryodhana prepares to name his leading warriors”
-* ⚑ **1.09** — name not in verse. Advisory text: “Warriors ready to die for Duryodhana”
 * ⚑ **1.12** — name not in verse. Advisory text: “To cheer Duryodhana, Bhīṣma roars and blows his conch”
 * ⚑ **1.15** — number unsupported. Advisory text: “Three conches: Pāñcajanya, Devadatta, Pauṇḍra”
 
@@ -876,19 +874,11 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (33)
+### name-not-in-verse — first person: the verse is spoken by this person (23)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t2 | Duryodhana names the warriors of both armies | 1.04–1.09 | ☐ | ☐ | ☐ |
-|  | 1.t3 | Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma. | 1.10–1.11 | ☐ | ☐ | ☐ |
-|  | 3.t7 | Kṛṣṇa has nothing unattained in the three worlds, yet keeps acting lest the worlds fall into chaos. Likewise, the wise act unattached for the world’s good without unsettling attached minds. | 3.22–3.26 | ☐ | ☐ | ☐ |
-|  | 3.t8 | Deluded ego claims “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every act to Kṛṣṇa and fight without fever. | 3.27–3.30 | ☐ | ☐ | ☐ |
-|  | 4.t4 | In whatever way people seek refuge, Kṛṣṇa responds in kind; all walk his path. Those seeking quick success in worldly work worship the gods, where fruit comes swiftly. | 4.11–4.12 | ☐ | ☐ | ☐ |
-|  | 5.t8 | Shutting out external objects, fixing the gaze, balancing the breaths, and freeing the mind of craving, fear, and anger, the sage knows Kṛṣṇa as Lord of sacrifices and friend of all beings—and attains peace. | 5.27–5.29 | ☐ | ☐ | ☐ |
-|  | 6.t4 | Prepare a clean, steady seat in solitude, hold body, neck, and head upright, and calm the senses. Serene, fearless, vowed to restraint, and focused on Kṛṣṇa, the yogi reaches supreme peace. | 6.10–6.15 | ☐ | ☐ | ☐ |
-|  | 6.t8 | The yogi sees the Self in all beings and all beings in the Self, and beholds Kṛṣṇa everywhere. Living in unity and feeling every being’s joy and sorrow as one’s own is the highest yoga. | 6.29–6.32 | ☐ | ☐ | ☐ |
-|  | 6.t13 | Striving across many births purifies and perfects the yogi, who surpasses ascetics, scholars, and ritualists. Therefore be a yogi—and highest of all is the one who worships Kṛṣṇa with faith and an absorbed heart. | 6.45–6.47 | ☐ | ☐ | ☐ |
 |  | 8.t2 | Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember Kṛṣṇa at all times while fighting—mind and intellect fixed on him. | 8.05–8.07 | ☐ | ☐ | ☐ |
 |  | 8.t5 | Kṛṣṇa is easily reached by the steadfast yogi who remembers him daily with an undivided mind. Reaching him, great souls attain supreme perfection and never return to fleeting sorrowful birth. | 8.14–8.15 | ☐ | ☐ | ☐ |
 |  | 8.t7 | Higher than the dissolving unmanifest stands the eternal Unmanifest that never perishes when beings vanish. That is Kṛṣṇa’s supreme abode, gained by undivided devotion, with no return. | 8.20–8.22 | ☐ | ☐ | ☐ |
@@ -907,8 +897,6 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 13.t3 | Beginningless Brahman pervades all—beyond senses yet sustaining every being, undivided yet appearing divided. It is the light of lights in every heart; knowing field, knowledge, and knowable leads to Kṛṣṇa’s being. | 13.12–13.18 | ☐ | ☐ | ☐ |
 |  | 14.t5 | Seeing no agent other than the guṇas and knowing what stands beyond them, the seer enters Kṛṣṇa’s being. Crossing these three body-born guṇas frees one from birth, death, age, and sorrow into immortality. | 14.19–14.20 | ☐ | ☐ | ☐ |
 |  | 14.t7 | Unwavering devotion to Kṛṣṇa carries a seeker past the three guṇas and makes one fit for Brahman. He is the very foundation of immortal Brahman, eternal dharma, and endless bliss. | 14.26–14.27 | ☐ | ☐ | ☐ |
-|  | 15.t4 | The radiance of sun, moon, and fire, earth’s nourishment, digestive fire, and memory, knowledge, and forgetfulness all flow from Kṛṣṇa—seated in every heart as the one to be known through the Vedas. | 15.12–15.15 | ☐ | ☐ | ☐ |
-|  | 15.t5 | Beyond both the perishable and imperishable stands the sustaining Supreme Person, Puruṣottama. Knowing Kṛṣṇa thus brings wholehearted worship, full wisdom, and completion of this most secret teaching. | 15.16–15.20 | ☐ | ☐ | ☐ |
 |  | 18.t13 | Become Brahman, serene in heart, neither grieving nor craving, and equal to all beings, one gains supreme devotion to Kṛṣṇa. By that devotion one knows him in truth and enters him at once. | 18.54–18.55 | ☐ | ☐ | ☐ |
 |  | 18.t14 | Taking refuge in Kṛṣṇa, mentally dedicate every action to him and attain the eternal state by grace. Keep your mind fixed on him to cross every obstacle; refusing to listen out of ego leads to ruin. | 18.56–18.58 | ☐ | ☐ | ☐ |
 |  | 18.t17 | Out of deep love, Kṛṣṇa shares his supreme word: fix your mind on him, be devoted, worship, and bow. Abandon all dharmas and take refuge in him alone—he promises freedom from all sin; do not grieve. | 18.64–18.66 | ☐ | ☐ | ☐ |
@@ -919,12 +907,6 @@ once, with the verse range, rather than repeated in the prose below.
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t4 | Bhīṣma’s roar and conch hearten Duryodhana; the Kaurava instruments sound together. | 1.12–1.13 | ☐ | ☐ | ☐ |
-
-### name-not-in-verse — the verse addresses its listener (“O …”): the named speaker is the one talking (1)
-
-| ☐ | Ref | Title or description | Verses | keep | revise | fix |
-|---|---|---|:-:|:-:|:-:|
-|  | 4.t12 | The faithless doubter loses this world, the next, and all happiness. Actions cannot bind one whose doubt is cut by wisdom; Kṛṣṇa urges Arjuna to slash heart-born doubt with the sword of knowledge and stand up. | 4.40–4.42 | ☐ | ☐ | ☐ |
 
 ### name-not-in-verse — theme summary across 5 verses: check the scene (1)
 
@@ -939,25 +921,6 @@ once, with the verse range, rather than repeated in the prose below.
 The 10 verse-level advisories with the verse's own words, grouped by triage
 label. Their rows are already flagged in the table above; this section is the
 evidence for each verdict.
-
-## name-not-in-verse — first person: the verse is spoken by this person (2)
-
-### 1.07 · title names Duryodhana, absent from the verse
-
-> Duryodhana prepares to name his leading warriors
-
-*the verse says:* But know, O best of the twice-born, those who are distinguished among us — the leaders of my army; I name them to you for your information.
-
-☐ keep   ☐ revise   ☐ fix
-
-### 1.09 · title names Duryodhana, absent from the verse
-
-> Warriors ready to die for Duryodhana
-
-*the verse says:* And many other heroes, ready to give up their lives for my sake, armed with various weapons, all skilled in war.
-
-☐ keep   ☐ revise   ☐ fix
-
 
 ## name-not-in-verse — no first person in the verse: read by hand (2)
 

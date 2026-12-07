@@ -59,9 +59,9 @@ CORRECTED_TITLES = {
         "hi": "दोष निकालकर न मानने वाले नष्ट होते हैं",
     },
     "4.06–4.10": {
-        "en": "The Lord’s birth and deeds: knowing them frees",
-        "ne": "प्रभुको जन्म र कर्म जान्दा मुक्ति",
-        "hi": "प्रभु के जन्म और कर्म जानने से मुक्ति",
+        "en": "My divine birth and action: knowing them frees",
+        "ne": "मेरो दिव्य जन्म र कर्म जान्दा मुक्ति",
+        "hi": "मेरे दिव्य जन्म और कर्म जानने से मुक्ति",
     },
     "5.17": {
         "en": "Intellect, self and refuge all in that",

@@ -205,9 +205,9 @@
             "hi": "यह कमज़ोरी कहाँ से आई?"
           },
           "descs": {
-            "en": "He asks where this unworthy dejection has come from in an hour of peril.",
-            "ne": "संकटको घडीमा यो अयोग्य निराशा कहाँबाट आयो भनी उहाँ सोध्नुहुन्छ।",
-            "hi": "वे पूछते हैं कि संकट की घड़ी में यह अनुचित निराशा कहाँ से आई।"
+            "en": "Whence has this ignoble dejection—barring heaven and bringing disgrace—come upon you in this hour of peril, O Arjuna?",
+            "ne": "हे अर्जुन, विषम सङ्कटको घडीमा अनार्यले सेवने, स्वर्ग नदिने र अपकीर्तिकर यो मोह तिमीमा कहाँबाट आयो?",
+            "hi": "हे अर्जुन, विषम संकट की घड़ी में अनार्यों द्वारा सेवित, अस्वर्ग्य और अपकीर्तिकर यह मोह तुझमें कहाँ से आ गया?"
           },
           "sutras": [
             {
@@ -369,9 +369,9 @@
             "hi": "यह कायरता त्यागकर उठो"
           },
           "descs": {
-            "en": "He tells Arjuna to cast off this faintness of heart and rise.",
-            "ne": "उहाँ अर्जुनलाई यो हृदयको कमजोरी त्यागेर उठ्न भन्नुहुन्छ।",
-            "hi": "वे अर्जुन से हृदय की यह दुर्बलता त्यागकर उठने को कहते हैं।"
+            "en": "Do not yield to unmanliness, O Pārtha—it does not befit you; cast off petty weakness of heart and rise, O scorcher of foes.",
+            "ne": "हे पार्थ, कायरतामा नपस, यो तिमीलाई सुहाउँदैन; हृदयको तुच्छ दुर्बलता त्यागेर उठ, हे परन्तप।",
+            "hi": "हे पार्थ, कायरता को प्राप्त मत हो, यह तुझे शोभा नहीं देती; हृदय की तुच्छ दुर्बलता को त्यागकर उठो, हे परंतप।"
           },
           "sutras": [
             {
@@ -542,9 +542,9 @@
         "hi": "अर्जुन युद्ध नहीं कर पाते"
       },
       "descs": {
-        "en": "Arjuna cannot bring himself to raise his bow against revered teachers; he would rather beg and cannot see whether victory or defeat is better.",
-        "ne": "अर्जुन भीष्म र द्रोणजस्ता पूजनीय गुरुहरूविरुद्ध कसरी लड्ने भनी प्रश्न गर्छन्। उनी भिक्षा मागेर बाँच्नु राम्रो ठान्छन् र जित वा हार कुन राम्रो हो छुट्याउन सक्दैनन्।",
-        "hi": "अर्जुन पूछते हैं कि भीष्म और द्रोण जैसे पूजनीय गुरुओं पर शस्त्र कैसे उठाएँ। वे भिक्षा माँगकर जीना बेहतर मानते हैं और नहीं समझ पाते कि विजय या पराजय में क्या बेहतर है।"
+        "en": "How can I shoot arrows at Bhīṣma and Droṇa, who are worthy of worship? Better to live by begging than slay revered elders; we do not even know whether conquering or being conquered is better.",
+        "ne": "पूजनीय भीष्म र द्रोणमाथि म कसरी बाण चलाऊँ? महानुभाव गुरुहरूलाई मारेर भोग गर्नुभन्दा भिक्षा मागेर बाँच्नु बेस; हामीले जित्नु वा तिनले हामीलाई जित्नु—कुन उत्तम हो, त्यो पनि हामी जान्दैनौँ।",
+        "hi": "पूजनीय भीष्म और द्रोण पर मैं युद्ध में बाण कैसे चलाऊँ? महानुभाव गुरुओं को मारकर भोगने से भिक्षा माँगकर जीना श्रेष्ठ है; हम यह भी नहीं जानते कि हमारा जीतना श्रेष्ठ है या उनका हम पर जीतना।"
       },
       "parts": [
         {
@@ -555,9 +555,9 @@
             "hi": "भीष्म और द्रोण पर कैसे बाण चलाऊँ?"
           },
           "descs": {
-            "en": "Arjuna answers: how can he strike Bhīṣma and Droṇa, who deserve reverence?",
-            "ne": "अर्जुन उत्तर दिन्छन्: पूजनीय भीष्म र द्रोणलाई कसरी प्रहार गर्ने?",
-            "hi": "अर्जुन उत्तर देते हैं: पूजनीय भीष्म और द्रोण पर प्रहार कैसे करूँ?"
+            "en": "How shall I fight back with arrows in battle against Bhīṣma and Droṇa, O Madhusūdana, who are both worthy of reverence, O slayer of foes?",
+            "ne": "हे मधुसूदन, हे अरिसूदन, पूजनीय भीष्म र द्रोणका विरुद्ध म युद्धमा बाणले कसरी प्रहार गरूँ?",
+            "hi": "हे मधुसूदन, हे अरिसूदन, पूजनीय भीष्म और द्रोण के विरुद्ध मैं युद्ध में बाणों से कैसे प्रतियुद्ध करूँ?"
           },
           "sutras": [
             {
@@ -719,9 +719,9 @@
             "hi": "पूज्य गुरुओं को मारने से भिक्षा माँगना अच्छा"
           },
           "descs": {
-            "en": "He says it is better to live by begging than to kill his revered teachers for worldly gain.",
-            "ne": "सांसारिक लाभका लागि पूजनीय गुरुहरूलाई मार्नुभन्दा भिक्षा मागेर बाँच्नु उत्तम भन्छन्।",
-            "hi": "वे कहते हैं कि सांसारिक लाभ के लिए पूज्य गुरुओं को मारने से भिक्षा माँगकर जीना श्रेष्ठ है।"
+            "en": "Rather than slay these noble teachers, it is better in this world even to eat begged food; killing teachers out of desire for worldly gain would stain every enjoyment with blood.",
+            "ne": "ती महानुभाव गुरुहरूलाई नमारेर यस लोकमा भिक्षाको अन्न खानु पनि उत्तम छ; अर्थकामी गुरुहरूलाई मारेर त रगतले लतपतिएका भोग मात्र भोगिनेछन्।",
+            "hi": "उन महानुभाव गुरुजनों को न मारकर इस लोक में भिक्षा का अन्न खाना भी श्रेष्ठ है; क्योंकि गुरुजनों को मारकर तो यहाँ रक्त से सने अर्थ और कामरूप भोग ही भोगने पड़ेंगे।"
           },
           "sutras": [
             {
@@ -932,9 +932,9 @@
             "hi": "विजय या पराजय—क्या बेहतर है?"
           },
           "descs": {
-            "en": "He cannot tell whether winning or losing is better, since victory would cost the lives of those he cannot live without.",
-            "ne": "जित्नु ठीक कि हार्नु, उनले छुट्याउन सक्दैनन्; किनकि जित्दा जसविना बाँच्न नसकिने मानिस मारिन्छन्।",
-            "hi": "वे तय नहीं कर पाते कि जीतना ठीक है या हारना; क्योंकि जीत में वही मारे जाएँगे जिनके बिना जीना संभव नहीं।"
+            "en": "Nor do we know which of the two weighs heavier for us—whether we should conquer them or they should conquer us; the very sons of Dhṛtarāṣṭra after slaying whom we would not wish to live stand before us.",
+            "ne": "हामीले तिनलाई जित्नु वा तिनले हामीलाई जित्नु—हाम्रा लागि कुन उत्तम हो, त्यो पनि हामी जान्दैनौँ; जसलाई मारेर हामी बाँच्न पनि चाहँदैनौँ, तिनै धृतराष्ट्रका छोराहरू प्रमुख भई उभिएका छन्।",
+            "hi": "हम यह भी नहीं जानते कि हमारे लिए दोनों में क्या श्रेष्ठ है—हम उन्हें जीतें या वे हमें जीतें; जिन्हें मारकर हम जीना भी नहीं चाहते, वे ही धृतराष्ट्र के पुत्र सामने खड़े हैं।"
           },
           "sutras": [
             {
@@ -1174,9 +1174,9 @@
             "hi": "मैं आपका शिष्य हूँ, सिखाइए"
           },
           "descs": {
-            "en": "Confused about duty, Arjuna asks Kṛṣṇa to teach him as a disciple who has taken refuge.",
-            "ne": "कर्तव्यबारे अलमलिएका अर्जुन कृष्णको शरण लिन्छन् र शिष्यका रूपमा उपदेश माग्छन्।",
-            "hi": "कर्तव्य के विषय में भ्रमित अर्जुन शिष्य और शरणागत के रूप में कृष्ण से उपदेश माँगते हैं।"
+            "en": "With my nature overwhelmed by weak pity and my mind confused as to dharma, I ask you: tell me for certain what is truly good—I am your disciple; instruct me, who have taken refuge in you.",
+            "ne": "कायरतारूपी दोषले स्वभाव दबिएको र धर्मबारे चित्त मोहित भएको म तिम्रो शरणमा आएको शिष्य हुँ; मेरा लागि जुन निश्चित श्रेय हो त्यो भन र मलाई शिक्षा देऊ।",
+            "hi": "कायरता-रूपी दोष से दबे स्वभाव वाला और धर्म के विषय में मोहित चित्त हुआ मैं आपसे पूछता हूँ—जो निश्चित कल्याणकारक हो वह मुझसे कहिए; मैं आपका शिष्य हूँ, आपकी शरण में आए मुझे शिक्षा दीजिए।"
           },
           "sutras": [
             {
@@ -1401,9 +1401,9 @@
             "hi": "यह शोक कोई राज्य नहीं हटाएगा"
           },
           "descs": {
-            "en": "No kingdom on earth or lordship in heaven could drive away the grief that dries up his senses.",
-            "ne": "पृथ्वीको राज्य वा स्वर्गको आधिपत्यले पनि इन्द्रियलाई सुकाउने यो शोक हटाउन सक्दैन।",
-            "hi": "पृथ्वी का राज्य या स्वर्ग का आधिपत्य भी इंद्रियों को सुखा देने वाले इस शोक को दूर नहीं कर सकता।"
+            "en": "Even if I obtained prosperous, unrivalled dominion over the earth or lordship over the gods, I see nothing that could drive away this grief drying up my senses.",
+            "ne": "पृथ्वीमा निष्कण्टक समृद्ध राज्य र देवताहरूमाथि आधिपत्य पाए पनि मेरा इन्द्रियहरूलाई सुकाउने यो शोक हटाउन सक्ने म केही देख्दिनँ।",
+            "hi": "पृथ्वी पर निष्कंटक समृद्ध राज्य और देवताओं का आधिपत्य पाकर भी मैं ऐसा कुछ नहीं देखता जो मेरी इंद्रियों को सुखाने वाले इस शोक को दूर कर सके।"
           },
           "sutras": [
             {
@@ -1936,9 +1936,9 @@
             "hi": "ज्ञानी जीवित या मृत किसी का शोक नहीं करते"
           },
           "descs": {
-            "en": "His first teaching: Arjuna grieves for those not to be grieved for; the wise mourn neither the living nor the dead.",
-            "ne": "उहाँको पहिलो उपदेश: अर्जुन शोक नगर्नुपर्नेहरूका लागि शोक गर्छन्; ज्ञानीले जीवित वा मृत कसैको शोक गर्दैनन्।",
-            "hi": "उनका पहला उपदेश: अर्जुन उनके लिए शोक करते हैं जिनके लिए शोक नहीं करना चाहिए; ज्ञानी न जीवितों का शोक करते हैं, न मृतों का।"
+            "en": "You grieve for those who should not be grieved for, yet speak words of wisdom; the wise mourn neither for the living nor for the dead.",
+            "ne": "तिमी शोक नगर्नुपर्नेहरूका लागि शोक गर्छौ र प्रज्ञाका कुरा पनि गर्छौ; पण्डितजन न मृतका लागि शोक गर्छन्, न जीवितका लागि।",
+            "hi": "तुम उनके लिए शोक करते हो जो शोक करने योग्य नहीं हैं, और प्रज्ञा की बातें भी कहते हो; पंडितजन न गतप्राणों के लिए शोक करते हैं, न अगतप्राणों के लिए।"
           },
           "sutras": [
             {
@@ -2107,9 +2107,9 @@
             "hi": "न हम न ये राजा कभी अस्तित्व खोते हैं"
           },
           "descs": {
-            "en": "Neither Kṛṣṇa, Arjuna nor these kings ever did not exist, and none will cease to be.",
-            "ne": "कृष्ण, अर्जुन र यी राजाहरू कहिल्यै थिएनन् भन्ने होइन, र कोही पनि कहिल्यै नरहने होइन।",
-            "hi": "न कृष्ण, न अर्जुन, न ये राजा कभी नहीं थे, और न कोई कभी नहीं रहेगा।"
+            "en": "Never was there a time when I did not exist, nor you, nor these rulers of men; and never shall all of us cease to be hereafter.",
+            "ne": "म कुनै कालमा थिइनँ भन्ने होइन, तिमी पनि थिएनौ भन्ने होइन, र यी राजाहरू पनि थिएनन् भन्ने होइन; अनि यसपछि हामी सबै नरहने पनि होइनौँ।",
+            "hi": "ऐसा कभी नहीं था कि मैं न रहा होऊँ, या तुम न रहे हो, या ये राजा न रहे हों; और न ऐसा ही होगा कि आगे हम सब नहीं रहेंगे।"
           },
           "sutras": [
             {
@@ -3191,9 +3191,9 @@
             "hi": "शरीर का अंत, आत्मा का नहीं"
           },
           "descs": {
-            "en": "These bodies have an end; the embodied Self has none — so Arjuna is told to fight.",
-            "ne": "यी देहको अन्त हुन्छ, देहीको हुँदैन — त्यसैले अर्जुनलाई लड्न भनिन्छ।",
-            "hi": "इन देहों का अंत होता है, देही का नहीं — इसलिए अर्जुन से युद्ध करने को कहा जाता है।"
+            "en": "These bodies belonging to the eternal, indestructible, immeasurable embodied Self are said to have an end; therefore fight, O Bhārata.",
+            "ne": "अविनाशी, अप्रमेय र नित्य शरीरी आत्माका यी देहहरू नाशवान् भनिएका छन्; त्यसैले हे भारत, युद्ध गर।",
+            "hi": "अविनाशी, अप्रमेय और नित्य शरीरी आत्मा के ये सब देह अंतवाले कहे गए हैं; इसलिए हे भारत, युद्ध करो।"
           },
           "sutras": [
             {
@@ -5373,9 +5373,9 @@
             "hi": "किसी प्राणी के लिए शोक मत करो"
           },
           "descs": {
-            "en": "The Self in every body is beyond harm, so Arjuna should grieve for no being.",
-            "ne": "सबैको देहमा रहने आत्मा अवध्य छ, त्यसैले अर्जुनले कुनै प्राणीको शोक गर्नु हुँदैन।",
-            "hi": "सबके देह में रहने वाला आत्मा अवध्य है, इसलिए अर्जुन को किसी प्राणी के लिए शोक नहीं करना चाहिए।"
+            "en": "This embodied Self in the body of everyone is ever beyond slaying, O Bhārata; therefore you ought not to mourn for any being.",
+            "ne": "हे भारत, सबैको देहमा रहने यो देही आत्मा नित्य अवध्य छ; त्यसैले तिमीले सम्पूर्ण प्राणीहरूका निम्ति शोक गर्नु उचित छैन।",
+            "hi": "हे भारत, सबके देह में रहने वाला यह देही आत्मा सदा अवध्य है; इसलिए तुम्हें संपूर्ण प्राणियों के लिए शोक करना उचित नहीं है।"
           },
           "sutras": [
             {
@@ -5552,9 +5552,9 @@
             "hi": "क्षत्रिय के लिए धर्मयुद्ध से श्रेष्ठ कुछ नहीं"
           },
           "descs": {
-            "en": "Kṛṣṇa turns to duty: for a kṣatriya nothing is better than a righteous war.",
-            "ne": "अब कृष्ण अर्जुनलाई उनको कर्तव्य सम्झाउनुहुन्छ: क्षत्रियका लागि धर्मयुद्धभन्दा उत्तम केही छैन।",
-            "hi": "कृष्ण कर्तव्य की ओर आते हैं: क्षत्रिय के लिए धर्मयुद्ध से श्रेष्ठ कुछ नहीं।"
+            "en": "Looking also to your own dharma, you ought not to waver; for a kṣatriya nothing is more auspicious than a righteous battle.",
+            "ne": "आफ्नो स्वधर्मलाई हेरेर पनि तिमी डग्मगाउनु उचित छैन; क्षत्रियका निम्ति धर्मयुद्धभन्दा बढ़ी कल्याणकारी अरू केही छैन।",
+            "hi": "अपने स्वधर्म को देखकर भी तुम्हें कंपित होना उचित नहीं है; क्योंकि क्षत्रिय के लिए धर्मयुक्त युद्ध से बढ़कर कल्याणकारी और कुछ नहीं है।"
           },
           "sutras": [
             {
@@ -5866,9 +5866,9 @@
             "hi": "धर्म छोड़कर पाप लगेगा"
           },
           "descs": {
-            "en": "Refusing it, he would abandon his own dharma and glory and incur sin.",
-            "ne": "यो युद्ध नगरे उनले आफ्नो धर्म र कीर्ति त्यागेर पाप पाउँछन्।",
-            "hi": "यह युद्ध न करने पर वह अपने धर्म और कीर्ति को छोड़कर पाप का भागी होगा।"
+            "en": "Now if you will not wage this righteous battle, then abandoning your own dharma and renown, you will incur sin.",
+            "ne": "अनि यदि तिमीले यो धर्मयुक्त संग्राम गरेनौ भने स्वधर्म र कीर्ति गुमाएर पाप पाउनेछौ।",
+            "hi": "और यदि तुम इस धर्मयुक्त संग्राम को नहीं करोगे, तो स्वधर्म और कीर्ति को खोकर पाप को प्राप्त होगे।"
           },
           "sutras": [
             {
@@ -6039,9 +6039,9 @@
         "hi": "युद्ध से पीछे हटने की अपकीर्ति"
       },
       "descs": {
-        "en": "People will speak of everlasting shame, worse than death for one held in honour. Great warriors will think he fled from fear, and enemies will mock his strength.",
-        "ne": "सम्मानित व्यक्तिका लागि अपकीर्ति मृत्युभन्दा कठोर हुन्छ। महारथीहरूले डरले भागेको ठान्नेछन्, र शत्रुहरूले पराक्रमको निन्दा गर्नेछन्।",
-        "hi": "सम्मानित व्यक्ति के लिए अपकीर्ति मृत्यु से भी कठोर होती है। महारथी इसे भय से भागना समझेंगे, और शत्रु पराक्रम की निंदा करेंगे।"
+        "en": "People will speak of your everlasting dishonour—and for one held in honour, disgrace is worse than death. Great warriors will think you fled out of fear, and your enemies will mock your strength.",
+        "ne": "मानिसहरूले तिम्रो नित्य अपकीर्तिको कथा गर्नेछन्—सम्मानित व्यक्तिका लागि अपकीर्ति मृत्युभन्दा पनि कठोर हुन्छ। महारथीहरूले तिमी डरले भागेको ठान्नेछन् र शत्रुहरूले तिम्रो सामर्थ्यको निन्दा गर्नेछन्।",
+        "hi": "लोग तुम्हारी सदा रहने वाली अपकीर्ति कहेंगे—और सम्मानित व्यक्ति के लिए अपकीर्ति मृत्यु से भी बढ़कर है। महारथी मानेंगे कि तुम भय से रण छोड़कर हट गए, और शत्रु तुम्हारे सामर्थ्य की निंदा करेंगे।"
       },
       "parts": [
         {
@@ -6052,9 +6052,9 @@
             "hi": "सम्मानित के लिए अपकीर्ति मृत्यु से भी कठोर"
           },
           "descs": {
-            "en": "People will speak of his lasting disgrace, which for a man of honour is worse than death.",
-            "ne": "मानिसहरूले अर्जुनको अपयशको कुरा सधैँ गरिरहनेछन्। सम्मानित व्यक्तिका लागि यस्तो अपयश मृत्युभन्दा पनि नराम्रो हुन्छ।",
-            "hi": "लोग उसकी सदा की अपकीर्ति कहेंगे, जो सम्मानित व्यक्ति के लिए मृत्यु से भी बुरी है।"
+            "en": "Beings will recount your undying disgrace; and for one who has been held in honour, dishonour is worse than death.",
+            "ne": "मानिसहरूले तिम्रो कहिल्यै नमेटिने अपकीर्ति सुनाउनेछन्; र सम्मानित पुरुषका लागि अपकीर्ति मरणभन्दा पनि बढ़ी दुःखदायी हुन्छ।",
+            "hi": "सब लोग तुम्हारी बहुत काल तक रहने वाली अपकीर्ति कहेंगे; और सम्मानित पुरुष के लिए अपकीर्ति मरण से भी बढ़कर है।"
           },
           "sutras": [
             {
@@ -6202,9 +6202,9 @@
             "hi": "योद्धा पीछे हटने का कारण भय मानेंगे"
           },
           "descs": {
-            "en": "The great warriors will think he fled in fear and will think less of him.",
-            "ne": "महारथीहरूले उनी डरले भागेको ठान्नेछन् र उनलाई तुच्छ ठान्नेछन्।",
-            "hi": "महारथी सोचेंगे कि वह भय से भागा, और उसे तुच्छ समझेंगे।"
+            "en": "The great chariot-warriors will think you withdrew from battle out of fear; having been held in high esteem by them, you will fall into lightness.",
+            "ne": "महारथीहरूले तिमी डरले युद्धबाट हटेको ठान्नेछन्; जसका नजरमा तिमी बहुमानित थियौ, तिनैका नजरमा तुच्छ बन्नेछौ।",
+            "hi": "महारथी मानेंगे कि तुम भय से रण से हट गए; और जिनकी दृष्टि में तुम बहुमानित रहे हो, उन्हीं की दृष्टि में लघुता को प्राप्त होगे।"
           },
           "sutras": [
             {
@@ -6359,9 +6359,9 @@
             "hi": "शत्रु तुम्हारे पराक्रम की निंदा करेंगे"
           },
           "descs": {
-            "en": "His enemies will slander his strength — and nothing is more painful.",
-            "ne": "शत्रुहरूले उनको सामर्थ्यको निन्दा गर्नेछन् — यसभन्दा दुःखद के हुन्छ?",
-            "hi": "शत्रु उसके सामर्थ्य की निंदा करेंगे — इससे दुःखद और क्या होगा?"
+            "en": "Your enemies will speak many unutterable words, disparaging your strength—what could be more painful than that?",
+            "ne": "तिम्रा शत्रुहरूले तिम्रो सामर्थ्यको निन्दा गर्दै अनेक भन्न नहुने वचन बोल्नेछन्—त्यसभन्दा बढ़ी दुःखद के होला?",
+            "hi": "तुम्हारे शत्रु तुम्हारे सामर्थ्य की निंदा करते हुए बहुत-से अकथनीय वचन कहेंगे—उससे अधिक दुःखद और क्या होगा?"
           },
           "sutras": [
             {
@@ -6525,9 +6525,9 @@
         "hi": "मरे तो स्वर्ग, जीते तो पृथ्वी का राज; समभाव से लड़ो"
       },
       "descs": {
-        "en": "Slain, Arjuna wins heaven; victorious, he enjoys the earth. Holding pleasure and pain, gain and loss, victory and defeat alike, he incurs no sin.",
-        "ne": "मारिए स्वर्ग र विजयी भए पृथ्वीको सुख मिल्छ। सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान मानेर लड्दा पाप लाग्दैन।",
-        "hi": "मारे जाने पर स्वर्ग और विजयी होने पर पृथ्वी का सुख मिलता है। सुख-दुःख, लाभ-हानि और जय-पराजय को समान मानकर लड़ने से पाप नहीं लगता।"
+        "en": "Slain, you will gain heaven; victorious, you will enjoy the earth—therefore rise resolved to fight. Treating pleasure and pain, gain and loss, victory and defeat alike, engage in battle and you will incur no sin.",
+        "ne": "मारिए स्वर्ग पाउनेछौ र जिते पृथ्वी भोग्नेछौ—त्यसैले युद्धको निश्चय गरेर उठ। सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान ठानेर युद्धमा लाग्दा तिमीलाई पाप लाग्नेछैन।",
+        "hi": "मारे गए तो स्वर्ग पाओगे और जीते तो पृथ्वी का भोग करोगे—इसलिए युद्ध का निश्चय करके उठो। सुख-दुःख, लाभ-हानि और जय-पराजय को समान समझकर युद्ध में लगो; इस प्रकार तुम्हें पाप नहीं लगेगा।"
       },
       "parts": [
         {
@@ -6538,9 +6538,9 @@
             "hi": "मारे गए तो स्वर्ग, जीते तो पृथ्वी"
           },
           "descs": {
-            "en": "If slain he wins heaven, if victorious he enjoys the earth; so he should rise resolved to fight.",
-            "ne": "मारिए स्वर्ग पाइन्छ, जित्दा पृथ्वी भोग्न पाइन्छ; त्यसैले युद्धको निश्चय गरेर उठ्नुपर्छ।",
-            "hi": "मारे गए तो स्वर्ग, जीते तो पृथ्वी का भोग; इसलिए युद्ध का निश्चय करके उठना चाहिए।"
+            "en": "Either slain you will gain heaven, or victorious you will enjoy the earth; therefore arise, O Kaunteya, resolved upon battle.",
+            "ne": "कि मारिएर स्वर्ग पाउनेछौ, कि जितेर पृथ्वी भोग्नेछौ; त्यसैले हे कौन्तेय, युद्धको निश्चय गरेर उठ।",
+            "hi": "या तो मारे जाकर स्वर्ग प्राप्त करोगे, अथवा जीतकर पृथ्वी का राज्य भोगोगे; इसलिए हे कौंतेय, युद्ध का निश्चय करके खड़े हो जाओ।"
           },
           "sutras": [
             {
@@ -6695,9 +6695,9 @@
             "hi": "सुख-दुःख, लाभ-हानि, जय-पराजय सम कर लड़ो"
           },
           "descs": {
-            "en": "Treating pleasure and pain, gain and loss, victory and defeat alike, he fights without incurring sin.",
-            "ne": "सुख-दुःख, लाभ-हानि र जय-पराजयलाई समान ठानेर लड्दा पाप लाग्दैन।",
-            "hi": "सुख-दुःख, लाभ-हानि और जय-पराजय को समान मानकर लड़ने से पाप नहीं लगता।"
+            "en": "Holding pleasure and pain, gain and loss, victory and defeat alike, gird yourself for battle; thus you will incur no sin.",
+            "ne": "सुख-दुःख, लाभ-अलाभ र जय-पराजयलाई समान बनाएर युद्धका लागि तयार होऊ; यसरी लड्दा तिमीलाई पाप लाग्नेछैन।",
+            "hi": "सुख-दुःख, लाभ-हानि और जय-पराजय को समान समझकर युद्ध के लिए तैयार हो जाओ; इस प्रकार युद्ध करने से तुम्हें पाप नहीं लगेगा।"
           },
           "sutras": [
             {
@@ -6868,9 +6868,9 @@
         "hi": "योग की ओर: एकाग्र बुद्धि"
       },
       "descs": {
-        "en": "The teaching turns from Sāṅkhya to yoga: no sincere effort is lost, and the resolute intellect holds to one aim rather than branching without end.",
-        "ne": "साङ्ख्यबुद्धि सुनाइसकेपछि कृष्ण योगबुद्धि बताउनुहुन्छ। यस मार्गमा कुनै प्रयास खेर जाँदैन; निश्चयी बुद्धि एउटै लक्ष्यमा टिक्छ।",
-        "hi": "सांख्य की बुद्धि के बाद कृष्ण योग की बुद्धि बताते हैं। इस मार्ग में कोई प्रयास व्यर्थ नहीं जाता; दृढ़ निश्चय की बुद्धि एक लक्ष्य पर टिकती है।"
+        "en": "Having heard this wisdom in Sāṅkhya, hear it now in yoga: on this path no effort is lost, and the resolute intellect holds to one aim rather than branching without end.",
+        "ne": "साङ्ख्यविषयक यो बुद्धि तिमीलाई भनियो, अब योगविषयक बुद्धि सुन: यस मार्गमा कुनै प्रयास खेर जाँदैन र निश्चयात्मिका बुद्धि एउटै लक्ष्यमा अडिन्छ।",
+        "hi": "सांख्य के विषय में यह बुद्धि तुम्हें बताई गई, अब योग के विषय में सुनो: इस मार्ग में कोई प्रयास व्यर्थ नहीं जाता और निश्चयात्मिका बुद्धि एक ही लक्ष्य पर टिकती है।"
       },
       "parts": [
         {
@@ -6881,9 +6881,9 @@
             "hi": "अब योग की बुद्धि सुनो"
           },
           "descs": {
-            "en": "Kṛṣṇa moves from the Sāṅkhya wisdom just given to the wisdom of yoga, which loosens the bondage of karma.",
-            "ne": "कृष्ण अहिले दिइएको साङ्ख्यको ज्ञानबाट योगको बुद्धितिर आउनुहुन्छ, जसले कर्मबन्धन खोल्छ।",
-            "hi": "कृष्ण अब तक दिए सांख्य-ज्ञान से योग की बुद्धि की ओर आते हैं, जो कर्मबंधन को खोलती है।"
+            "en": "This wisdom has been declared to you in Sāṅkhya; hear it now with regard to yoga, O Pārtha, yoked with which you will cast off the bond of action.",
+            "ne": "हे पार्थ, यो बुद्धि तिमीलाई साङ्ख्यका सन्दर्भमा भनियो; अब योगका सन्दर्भमा सुन, जुन बुद्धिसँग युक्त हुँदा तिमीले कर्मबन्धन त्याग्नेछौ।",
+            "hi": "हे पार्थ, यह बुद्धि तुम्हें सांख्य के विषय में कही गई; अब इसे योग के विषय में सुनो, जिस बुद्धि से युक्त होकर तुम कर्मबंधन को भली-भाँति त्याग दोगे।"
           },
           "sutras": [
             {
@@ -7838,9 +7838,9 @@
             "hi": "तीनों गुणों से ऊपर उठो"
           },
           "descs": {
-            "en": "The Veda deals with the three guṇas; Arjuna is told to rise above them, free of opposites, steady and self-possessed.",
-            "ne": "वेदले तीन गुणको कुरा गर्छ; अर्जुनलाई तिनभन्दा माथि उठ्न, द्वन्द्वरहित, स्थिर र आत्मवान् हुन भनिन्छ।",
-            "hi": "वेद तीन गुणों की बात करते हैं; अर्जुन से उनसे ऊपर उठने, द्वंद्वरहित, स्थिर और आत्मवान होने को कहा जाता है।"
+            "en": "The Vedas have the three guṇas as their sphere; become free of the three guṇas, O Arjuna—beyond dualities, ever established in sattva, free from acquisition and preservation, and self-possessed.",
+            "ne": "वेदहरू तीन गुणका विषय बताउने खालका छन्; हे अर्जुन, तिमी निस्त्रैगुण्य, निर्द्वन्द्व, नित्य सत्त्वस्थ, योगक्षेमरहित र आत्मवान् बन।",
+            "hi": "वेद तीनों गुणों के कार्यरूप विषयों को कहने वाले हैं; हे अर्जुन, तुम निस्त्रैगुण्य, निर्द्वंद्व, नित्य सत्त्वस्थ, योगक्षेम से रहित और आत्मवान हो जाओ।"
           },
           "sutras": [
             {
@@ -8125,9 +8125,9 @@
             "hi": "कर्म में अधिकार, फल में नहीं; अकर्म में आसक्त मत होओ"
           },
           "descs": {
-            "en": "The best-known line of the Gītā: his right is to action alone, never to its fruits — neither fruit as motive nor inaction.",
-            "ne": "गीताको सबैभन्दा चर्चित वचन: अधिकार कर्ममा मात्र, फलमा कहिल्यै होइन — न फल प्रेरणा बनोस्, न अकर्ममा आसक्ति।",
-            "hi": "गीता की सबसे प्रसिद्ध पंक्ति: अधिकार कर्म पर ही है, फल पर कभी नहीं — न फल प्रेरणा बने, न अकर्म में आसक्ति।"
+            "en": "Your right is to action alone, never at any time to its fruits; let not the fruit of action be your motive, nor let your attachment be to inaction.",
+            "ne": "तिम्रो अधिकार कर्ममा मात्र छ, फलहरूमा कहिल्यै छैन; कर्मफलको हेतु नबन र अकर्ममा पनि तिम्रो आसक्ति नहोस्।",
+            "hi": "तुम्हारा अधिकार केवल कर्म करने में ही है, फलों में कभी नहीं; इसलिए तुम कर्मफल के हेतु मत बनो और कर्म न करने में भी तुम्हारी आसक्ति न हो।"
           },
           "sutras": [
             {
@@ -8904,9 +8904,9 @@
             "hi": "मोह के दलदल के पार"
           },
           "descs": {
-            "en": "When his intellect crosses the mire of delusion, he grows indifferent to all that has been and will be heard.",
-            "ne": "बुद्धिले मोहको दलदल पार गरेपछि सुनिएको र सुन्नुपर्ने सबैप्रति उदासीनता आउँछ।",
-            "hi": "जब बुद्धि मोह के दलदल को पार कर लेती है, तब सुने और सुनने योग्य सब के प्रति उदासीनता आ जाती है।"
+            "en": "When your intellect crosses beyond the dense mire of delusion, then you will attain dispassion toward all that is to be heard and all that has been heard.",
+            "ne": "जब तिम्रो बुद्धिले मोहको घना दलदल पार गर्नेछ, तब सुनिनुपर्ने र सुनिएका सबै कुराप्रति तिमीमा वैराग्य आउनेछ।",
+            "hi": "जिस काल में तुम्हारी बुद्धि मोहरूप दलदल को भली-भाँति पार कर जाएगी, उस काल में तुम सुने हुए और सुनने में आने वाले सब भोगों से वैराग्य को प्राप्त हो जाओगे।"
           },
           "sutras": [
             {
@@ -9047,9 +9047,9 @@
             "hi": "बुद्धि समाधि में ठहरती है"
           },
           "descs": {
-            "en": "When the intellect, bewildered by teachings, stands firm in samādhi, he reaches yoga.",
-            "ne": "उपदेशले भ्रमित बुद्धि समाधिमा अटल भएर बस्दा योग प्राप्त हुन्छ।",
-            "hi": "उपदेशों से भ्रमित बुद्धि जब समाधि में अचल होकर टिकती है, तब योग प्राप्त होता है।"
+            "en": "When your intellect, once perplexed by varied scriptural hearings, stands firm and unshaken in samādhi, then you will attain yoga.",
+            "ne": "नाना प्रकारका श्रुतिवचनले विचलित भएको तिम्रो बुद्धि जब समाधिमा निश्चल र अचल भई स्थिर हुनेछ, तब तिमीले योग प्राप्त गर्नेछौ।",
+            "hi": "नाना प्रकार के वचनों के सुनने से विचलित हुई तुम्हारी बुद्धि जब समाधि में निश्चल और अचल होकर ठहर जाएगी, तब तुम योग को प्राप्त हो जाओगे।"
           },
           "sutras": [
             {
@@ -9212,9 +9212,9 @@
             "hi": "अर्जुन स्थितप्रज्ञ के लक्षण पूछते हैं"
           },
           "descs": {
-            "en": "Arjuna asks how one of steady wisdom speaks, sits and moves.",
-            "ne": "अर्जुन सोध्छन्: स्थितप्रज्ञ कसरी बोल्छ, बस्छ र हिँड्छ?",
-            "hi": "अर्जुन पूछते हैं: स्थितप्रज्ञ कैसे बोलता, बैठता और चलता है?"
+            "en": "What is the description of one of steady wisdom, established in samādhi, O Keśava? How does the person of steady insight speak, how sit, and how walk?",
+            "ne": "हे केशव, समाधिमा स्थित स्थिरप्रज्ञको लक्षण के हो? स्थिर बुद्धिको पुरुष कसरी बोल्छ, कसरी बस्छ र कसरी हिँड्छ?",
+            "hi": "हे केशव, समाधि में स्थित स्थिरप्रज्ञ का क्या लक्षण है? स्थिर बुद्धि वाला पुरुष कैसे बोलता है, कैसे बैठता है और कैसे चलता है?"
           },
           "sutras": [
             {
@@ -10340,9 +10340,9 @@
             "hi": "इन्द्रियाँ वशीभूत"
           },
           "descs": {
-            "en": "So hold them all in check and sit intent on Kṛṣṇa; wisdom steadies as the senses come under control.",
-            "ne": "त्यसैले सबैलाई वशमा राखेर कृष्णमा तत्पर भई बस; इन्द्रिय वशमा हुँदा प्रज्ञा स्थिर हुन्छ।",
-            "hi": "इसलिए सबको वश में करके कृष्ण में तत्पर होकर बैठो; इंद्रियाँ वश में होने पर प्रज्ञा स्थिर होती है।"
+            "en": "Restraining all the senses, one should sit yoked and intent on me as the Supreme; for whose senses are mastered, that person’s wisdom stands steady.",
+            "ne": "ती सबै इन्द्रियलाई संयत राखेर योगयुक्त भई मलाई नै परम आश्रय मानेर बसोस्; किनकि जसका इन्द्रिय वशमा छन्, उसैको प्रज्ञा प्रतिष्ठित हुन्छ।",
+            "hi": "उन सब इंद्रियों को वश में करके योगी युक्त होकर मेरे परायण बैठे; क्योंकि जिसकी इंद्रियाँ वश में होती हैं, उसी की प्रज्ञा प्रतिष्ठित होती है।"
           },
           "sutras": [
             {
