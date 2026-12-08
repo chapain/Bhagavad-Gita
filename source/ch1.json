@@ -1527,9 +1527,9 @@
         "hi": "दोनों सेनाएँ तौली गईं; भीष्म की रक्षा हो"
       },
       "descs": {
-        "en": "Duryodhana compares the forces guarded by Bhīṣma and Bhīma, then orders every division to hold position and protect Bhīṣma.",
-        "ne": "दुवै सेनाको बल तुलना गरेपछि दुर्योधनले सबैलाई आ-आफ्नो मोर्चामा रहन र भीष्मको रक्षा गर्न भन्छन्।",
-        "hi": "दोनों सेनाओं का बल तौलने के बाद दुर्योधन सबको अपने-अपने मोर्चे पर डटे रहने और भीष्म की रक्षा करने को कहते हैं।"
+        "en": "Our force guarded by Bhīṣma is differently matched beside their force guarded by Bhīma; stand firm in your divisions across every approach and guard Bhīṣma above all.",
+        "ne": "भीष्मद्वारा रक्षित हाम्रो सैन्यबल र भीमद्वारा रक्षित तिनको सैन्यबल आ-आफ्नो सामर्थ्यमा उभिएका छन्; सबै मोर्चामा आ-आफ्नो स्थानमा रहेर तपाईंहरू सबैले सबभन्दा पहिले भीष्मकै रक्षा गर्नुहोस्।",
+        "hi": "भीष्म द्वारा रक्षित हमारा सैन्यबल और भीम द्वारा रक्षित उनका सैन्यबल आमने-सामने खड़े हैं; सभी मोर्चों पर अपने-अपने स्थान पर डटे रहकर आप सब लोग सब ओर से भीष्म की ही रक्षा करें।"
       },
       "parts": [
         {
@@ -4968,7 +4968,7 @@
               "paras": {
                 "en": "“Gāṇḍīva falls from my hand, my skin burns; I can hardly stand, and my mind is spinning out of control.”",
                 "ne": "“हातबाट गाण्डीव खस्न थाल्यो, शरीर पोल्दै छ; अब त उभिनै मुस्किल भयो, मन पनि चकराइरहेछ।”",
-                "hi": "धनुष हाथ से फिसल रहा है, त्वचा जल रही है। पैर जमते ही नहीं, और मन जगह पर टिकता ही नहीं।"
+                "hi": "“धनुष हाथ से फिसल रहा है, त्वचा जल रही है। पैर जमते ही नहीं, और मन जगह पर टिकता ही नहीं।”"
               }
             }
           ]
@@ -4983,9 +4983,9 @@
         "hi": "अपनों को मारकर मिली जीत व्यर्थ"
       },
       "descs": {
-        "en": "Seeing ill omens, Arjuna rejects victory, kingdom, and pleasure; even dominion over the three worlds is not worth killing kin, which brings only sin, not joy.",
-        "ne": "अशुभ शकुनपछि अर्जुन विजय र राज्य चाहँदैनन्; आफन्त मारेर त्रिलोकको अधिकार पाए पनि उनलाई पाप मात्र देखिन्छ, सुख देखिँदैन।",
-        "hi": "अशुभ शकुन देखकर अर्जुन विजय और राज्य ठुकराते हैं; स्वजनों को मारकर तीनों लोकों का अधिकार भी व्यर्थ है; उससे पाप ही मिलता है, सुख नहीं।"
+        "en": "Seeing adverse omens, I desire neither victory, kingdom, nor pleasure; even sovereignty over the three worlds is not worth slaying our own kinsmen, which brings only sin, not joy.",
+        "ne": "विपरीत लक्षणहरू देखेर म न विजय चाहन्छु, न राज्य, न सुख नै; आफ्नै स्वजनलाई मारेर तीन लोकको राज्य पाए पनि हामीलाई पाप मात्र लाग्नेछ, सुख होइन।",
+        "hi": "विपरीत लक्षण देखकर मैं न विजय चाहता हूँ, न राज्य और न सुख; अपने ही स्वजनों को मारकर तीनों लोकों का राज्य मिले तो भी हमें पाप ही लगेगा, सुख नहीं।"
       },
       "parts": [
         {
@@ -6188,9 +6188,9 @@
         "hi": "कुल के नष्ट होने पर आने वाला विनाश"
       },
       "descs": {
-        "en": "Arjuna links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.",
-        "ne": "अर्जुनको तर्कमा कुलविनाशले अधर्म र वर्णसङ्कर ल्याउँछ, कुलधर्म र जातिधर्म नष्ट गर्छ, र पितृहरूलाई पिण्ड-पानीबाट वञ्चित गर्छ।",
-        "hi": "अर्जुन के अनुसार कुल-विनाश से अधर्म और वर्णसंकर फैलेंगे, कुलधर्म और जातिधर्म लुप्त होंगे, और पितरों को पिंड और जल के अर्पण नहीं मिलेंगे।"
+        "en": "Even if greed blinds them, we who see the crime of destroying a family must turn back from sin: when a family perishes, its eternal dharma is lost, adharma and varṇa-mixing arise, and ancestors fall deprived of offerings.",
+        "ne": "लोभले तिनले दोष नदेखे पनि कुलनाशको दोष देख्ने हामी यस पापबाट फर्कनैपर्छ—कुल नष्ट हुँदा कुलधर्म लोप हुन्छ, अधर्म र वर्णसङ्कर फैलिन्छ र पिण्ड-पानी रोकिएर पितृहरूको पतन हुन्छ।",
+        "hi": "लोभ से वे दोष न देखें तो भी कुल-नाश का दोष देखने वाले हमें इस पाप से हटना ही चाहिए—कुल के नष्ट होने पर कुलधर्म लुप्त होता है, अधर्म और वर्णसंकर फैलते हैं तथा पिंड-जल रुकने से पितर गिरते हैं।"
       },
       "parts": [
         {
@@ -6201,9 +6201,9 @@
             "hi": "लोभ उन्हें पाप नहीं दिखने देता"
           },
           "descs": {
-            "en": "The Kauravas, blinded by greed, see no wrong in destroying a family or betraying friends.",
-            "ne": "लोभले अन्धा भएका कौरवहरू कुलनाश वा मित्रद्रोहमा कुनै दोष देख्दैनन्।",
-            "hi": "लोभ से अंधे कौरव कुल के नाश या मित्रद्रोह में कोई दोष नहीं देखते।"
+            "en": "Even if these men, with minds blinded by greed, see no wrong in destroying a family or betraying friends—",
+            "ne": "लोभले चित्त भ्रष्ट भएका यी मानिसहरूले कुलनाशबाट हुने दोष र मित्रद्रोहमा पाप नदेखे तापनि—",
+            "hi": "लोभ से भ्रष्टचित्त हुए ये लोग कुल-नाश से होने वाले दोष और मित्रद्रोह में पाप न देखें तो भी—"
           },
           "sutras": [
             {
