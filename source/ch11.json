@@ -221,9 +221,9 @@
         {
           "range": "11.02–11.02",
           "titles": {
-            "en": "I have heard how beings arise and pass",
-            "ne": "प्राणीको उत्पत्ति र प्रलय सुनेँ",
-            "hi": "प्राणियों की उत्पत्ति और प्रलय सुना"
+            "en": "I have heard from you how beings arise and pass",
+            "ne": "मैले तपाईंबाट प्राणीको उत्पत्ति र प्रलय सुनेँ",
+            "hi": "मैंने आपसे प्राणियों की उत्पत्ति और प्रलय सुना है"
           },
           "descs": {
             "en": "I have heard from you in detail the origin and dissolution of beings, O lotus-eyed one, as well as your imperishable greatness.",
@@ -535,9 +535,9 @@
         {
           "range": "11.04–11.04",
           "titles": {
-            "en": "If you think I can see it, show me",
-            "ne": "देख्न सक्छु भन्ने लागे देखाउनुहोस्",
-            "hi": "देख सकूँ ऐसा लगे तो दिखाइए"
+            "en": "If you think I can see your form, show it to me",
+            "ne": "म देख्न सक्छु भन्ने लागे आफ्नो रूप देखाउनुहोस्",
+            "hi": "यदि आपको लगे कि मैं देख सकता हूँ तो अपना रूप दिखाइए"
           },
           "descs": {
             "en": "If you think it can be seen by me, O Lord, then O Lord of yoga, reveal to me your imperishable Self.",
@@ -723,7 +723,7 @@
           "titles": {
             "en": "Behold my hundreds and thousands of forms",
             "ne": "मेरा सयौँ-हजारौँ रूप हेर",
-            "hi": "मेरे सैकड़ों-हज़ारों रूप देखो"
+            "hi": "मेरे सैकड़ों-हज़ारों रूप देख"
           },
           "descs": {
             "en": "Behold, Pārtha, my divine forms by the hundred and by the thousand, of manifold kinds, colours, and shapes.",
@@ -885,9 +885,9 @@
         {
           "range": "11.06–11.06",
           "titles": {
-            "en": "Behold the Ādityas, Vasus, Rudras, Aśvins",
+            "en": "Behold the Ādityas, Vasus, Rudras and Aśvins",
             "ne": "आदित्य, वसु, रुद्र र अश्विनीकुमार हेर",
-            "hi": "आदित्य, वसु, रुद्र और अश्विनीकुमार देखो"
+            "hi": "आदित्य, वसु, रुद्र और अश्विनीकुमार देख"
           },
           "descs": {
             "en": "Behold the Ādityas, Vasus, Rudras, twin Aśvins, and Maruts, and many wonders never seen before, Bhārata.",
@@ -1037,7 +1037,7 @@
           "titles": {
             "en": "See the whole world in my body",
             "ne": "मेरो शरीरमा सारा जगत् हेर",
-            "hi": "मेरे शरीर में सारा जगत् देखो"
+            "hi": "मेरे शरीर में सारा जगत् देख"
           },
           "descs": {
             "en": "Behold today in my body the entire universe, moving and unmoving, gathered in one place, and whatever else you wish to see.",
@@ -1207,8 +1207,8 @@
           "range": "11.08–11.08",
           "titles": {
             "en": "Your eyes cannot see me; I give you divine sight",
-            "ne": "आफ्नै आँखाले देख्दैनौ; म दिव्य दृष्टि दिन्छु",
-            "hi": "अपने नेत्रों से नहीं देख सकते; मैं दिव्य दृष्टि देता हूँ"
+            "ne": "आफ्नै आँखाले मलाई देख्न सक्दैनौ; म दिव्य दृष्टि दिन्छु",
+            "hi": "अपने नेत्रों से मुझे नहीं देख सकता; मैं दिव्य दृष्टि देता हूँ"
           },
           "descs": {
             "en": "You cannot see me with this mortal eye of yours; I give you the divine eye — behold my sovereign yoga!",
@@ -1563,9 +1563,9 @@
         {
           "range": "11.10–11.10",
           "titles": {
-            "en": "Marvels beyond count",
-            "ne": "अगण्य आश्चर्य",
-            "hi": "अगण्य आश्चर्य"
+            "en": "The divine form has countless faces and eyes",
+            "ne": "दिव्य रूपका असङ्ख्य मुख र आँखा छन्",
+            "hi": "दिव्य रूप के असंख्य मुख और नेत्र हैं"
           },
           "descs": {
             "en": "The form has countless faces and eyes, countless wonders, ornaments and raised weapons.",
@@ -1657,9 +1657,9 @@
         {
           "range": "11.11–11.11",
           "titles": {
-            "en": "Infinite, facing everywhere, full of wonders",
-            "ne": "अनन्त, सबैतिर मुख, चमत्कारले पूर्ण",
-            "hi": "अनन्त, सब ओर मुख, चमत्कारों से पूर्ण"
+            "en": "The infinite Lord faces every direction",
+            "ne": "अनन्त प्रभुका मुख सबैतिर छन्",
+            "hi": "अनंत प्रभु के मुख सब ओर हैं"
           },
           "descs": {
             "en": "It wears divine garlands and robes and perfumes, full of wonder, infinite and facing every way.",
@@ -1765,9 +1765,9 @@
         {
           "range": "11.12–11.12",
           "titles": {
-            "en": "Like the splendour of a thousand suns",
-            "ne": "हजार सूर्यको तेजजस्तै",
-            "hi": "हज़ार सूर्यों के तेज के समान"
+            "en": "His radiance is like a thousand suns rising at once",
+            "ne": "उहाँको तेज एकैसाथ उदाएका हजार सूर्यझैँ छ",
+            "hi": "उनका तेज एक साथ उदित हजार सूर्यों जैसा है"
           },
           "descs": {
             "en": "The splendour of a thousand suns rising together in the sky might resemble that of the great being.",
@@ -1922,9 +1922,9 @@
         {
           "range": "11.13–11.13",
           "titles": {
-            "en": "The whole universe in one place",
-            "ne": "एकै ठाउँमा सारा ब्रह्माण्ड",
-            "hi": "एक स्थान पर सारा ब्रह्माण्ड"
+            "en": "Arjuna saw the whole universe in the divine body",
+            "ne": "अर्जुनले दिव्य देहमा सारा ब्रह्माण्ड देखे",
+            "hi": "अर्जुन ने दिव्य देह में सारा ब्रह्माण्ड देखा"
           },
           "descs": {
             "en": "In the body of the God of gods, Arjuna sees the entire universe, one yet divided in many ways.",
@@ -2065,9 +2065,9 @@
         {
           "range": "11.14–11.14",
           "titles": {
-            "en": "Hair on end, bowing with folded hands",
-            "ne": "रोमाञ्चित भई हात जोडेर",
-            "hi": "रोमांचित होकर हाथ जोड़कर"
+            "en": "Astonished, Arjuna bowed with folded hands",
+            "ne": "रोमाञ्चित अर्जुनले हात जोडेर शिर झुकाए",
+            "hi": "रोमांचित अर्जुन ने हाथ जोड़कर सिर झुकाया"
           },
           "descs": {
             "en": "Filled with wonder and hair standing on end, he bows his head and speaks with folded hands.",
@@ -2422,9 +2422,9 @@
         {
           "range": "11.16–11.16",
           "titles": {
-            "en": "Infinite arms, no beginning, middle or end",
-            "ne": "अनन्त हात, आदि-मध्य-अन्त छैन",
-            "hi": "अनन्त भुजाएँ, आदि-मध्य-अन्त नहीं"
+            "en": "I see your endless form, without beginning or end",
+            "ne": "म तपाईंको अनन्त रूप देख्छु, जसको आदि-अन्त छैन",
+            "hi": "मैं आपका अनंत रूप देखता हूँ, जिसका आदि-अंत नहीं"
           },
           "descs": {
             "en": "I see you of boundless form on every side with countless arms, bellies, mouths, and eyes — I see in you no end, no middle, and no beginning.",
@@ -2600,9 +2600,9 @@
         {
           "range": "11.17–11.17",
           "titles": {
-            "en": "A blazing mass of radiance",
-            "ne": "तेजको प्रज्वलित राशि",
-            "hi": "तेज की प्रज्वलित राशि"
+            "en": "I see you blazing like fire and sun",
+            "ne": "म तपाईंलाई अग्नि र सूर्यझैँ चम्किएको देख्छु",
+            "hi": "मैं आपको अग्नि और सूर्य की तरह चमकते देखता हूँ"
           },
           "descs": {
             "en": "I see you crowned, bearing mace and discus, an immeasurable mass of light blazing everywhere like fire and sun, dazzling to behold.",
@@ -2942,9 +2942,9 @@
         {
           "range": "11.19–11.19",
           "titles": {
-            "en": "Sun and moon for eyes",
-            "ne": "सूर्य र चन्द्र आँखा",
-            "hi": "सूर्य और चन्द्र नेत्र"
+            "en": "I see you with sun and moon for eyes",
+            "ne": "म सूर्य र चन्द्र नेत्र भएका तपाईंलाई देख्छु",
+            "hi": "मैं सूर्य और चंद्र को नेत्र बनाए आपको देखता हूँ"
           },
           "descs": {
             "en": "Without beginning, middle, or end, of infinite power, with sun and moon for eyes and blazing fire for mouths, I see you heating this universe with your radiance.",
@@ -3484,9 +3484,9 @@
         {
           "range": "11.22–11.22",
           "titles": {
-            "en": "Rudras, Ādityas, Vasus gaze in wonder",
-            "ne": "रुद्र, आदित्य, वसु विस्मित",
-            "hi": "रुद्र, आदित्य, वसु विस्मित"
+            "en": "Gods and celestial hosts gaze at you in wonder",
+            "ne": "देवता र दिव्य समूह तपाईंलाई विस्मयले हेर्छन्",
+            "hi": "देवता और दिव्य समूह आपको विस्मय से देखते हैं"
           },
           "descs": {
             "en": "The Rudras, Ādityas, Vasus, Sādhyas, Viśve-devas, Aśvins, Maruts, ancestors, and hosts of gandharvas, yakṣas, asuras, and siddhas all gaze upon you in amazement.",
@@ -3833,9 +3833,9 @@
         {
           "range": "11.24–11.24",
           "titles": {
-            "en": "Touching the sky, blazing with many colours",
-            "ne": "आकाश छोएको, नानावर्णले प्रदीप्त",
-            "hi": "आकाश छूते, नाना वर्णों से जलते"
+            "en": "Seeing your blazing form, I find no peace",
+            "ne": "तपाईंको प्रदीप्त रूप देखेर म शान्ति पाउँदिनँ",
+            "hi": "आपका प्रदीप्त रूप देखकर मुझे शांति नहीं मिलती"
           },
           "descs": {
             "en": "Seeing you touching the sky, blazing in many colours with gaping mouths and fiery eyes, my inmost heart trembles and I find neither steadiness nor peace, O Viṣṇu.",
@@ -4004,9 +4004,9 @@
         {
           "range": "11.25–11.25",
           "titles": {
-            "en": "Like the fire at the end of time",
-            "ne": "प्रलयकालको आगोजस्तै",
-            "hi": "प्रलयकाल की अग्नि जैसे"
+            "en": "Your fearsome mouths leave me lost and without peace",
+            "ne": "तपाईंका भयङ्कर मुख देखेर म दिशा र शान्ति पाउँदिनँ",
+            "hi": "आपके भयानक मुख देखकर मुझे दिशा और शांति नहीं मिलती"
           },
           "descs": {
             "en": "Seeing your mouths terrible with fangs and blazing like the fire at time’s end, I lose my bearings and find no peace; be gracious, O Lord of gods!",
@@ -4204,9 +4204,9 @@
         {
           "range": "11.26–11.26",
           "titles": {
-            "en": "Dhṛtarāṣṭra’s sons and the leading warriors",
-            "ne": "धृतराष्ट्रका छोराहरू र प्रमुख योद्धाहरू",
-            "hi": "धृतराष्ट्र के पुत्र और प्रमुख योद्धा"
+            "en": "I see Dhṛtarāṣṭra’s sons and the leading warriors",
+            "ne": "म धृतराष्ट्रका छोराहरू र प्रमुख योद्धाहरू देख्छु",
+            "hi": "मैं धृतराष्ट्र के पुत्र और प्रमुख योद्धाओं को देखता हूँ"
           },
           "descs": {
             "en": "All these sons of Dhṛtarāṣṭra with hosts of kings, Bhīṣma, Droṇa, Karṇa, and our own chief warriors too… (the sentence continues in the next verse).",
@@ -4396,9 +4396,9 @@
         {
           "range": "11.27–11.27",
           "titles": {
-            "en": "They enter the mouths; some are crushed in the teeth",
-            "ne": "मुखमा पस्छन्; कतिका शिर दाँतबीच पिसिन्छन्",
-            "hi": "मुखों में प्रवेश; कुछ के सिर दाँतों में पिसते हैं"
+            "en": "Warriors enter your mouths; some are crushed in teeth",
+            "ne": "योद्धा तपाईंका मुखमा पस्छन्; कतिका शिर दाँतमा पिसिन्छन्",
+            "hi": "योद्धा आपके मुखों में जाते हैं; कुछ के सिर दाँतों में पिसते हैं"
           },
           "descs": {
             "en": "…rush into your fearful fanged mouths; some are seen caught between your teeth with their heads crushed.",
@@ -4717,9 +4717,9 @@
         {
           "range": "11.29–11.29",
           "titles": {
-            "en": "Like moths into fire, beings enter to perish",
-            "ne": "पतङ्ग आगोमा पसेझैँ लोक विनाशका लागि मुखमा पस्छन्",
-            "hi": "पतंगे अग्नि में जैसे लोक विनाश हेतु मुखों में जाते हैं"
+            "en": "Like moths in fire, beings enter your mouths to perish",
+            "ne": "पतङ्ग आगोमा पसेझैँ लोक विनाशका लागि तपाईंका मुखमा पस्छन्",
+            "hi": "पतंगों की तरह लोक विनाश के लिए आपके मुखों में जाते हैं"
           },
           "descs": {
             "en": "As moths rush at full speed into a blazing fire to perish, so all these peoples rush at full speed into your mouths to perish.",
@@ -4895,9 +4895,9 @@
         {
           "range": "11.30–11.30",
           "titles": {
-            "en": "You lick up all the worlds",
+            "en": "You lick up and devour all the worlds",
             "ne": "तपाईं सबै लोक चाट्दै निल्नुहुन्छ",
-            "hi": "आप सब लोकों को चाटते हैं"
+            "hi": "आप सब लोकों को चाटकर निगलते हैं"
           },
           "descs": {
             "en": "Devouring on every side, you lick up all the worlds with flaming mouths, and your fierce rays fill and scorch the entire universe, O Viṣṇu.",
@@ -5088,9 +5088,9 @@
         {
           "range": "11.31–11.31",
           "titles": {
-            "en": "Tell me who you are",
-            "ne": "तपाईं को हुनुहुन्छ भन्नुहोस्",
-            "hi": "आप कौन हैं, कहिए"
+            "en": "Tell me who you are; I bow to you",
+            "ne": "तपाईं को हुनुहुन्छ भन्नुहोस्; म नमन गर्छु",
+            "hi": "आप कौन हैं, कहिए; मैं आपको नमन करता हूँ"
           },
           "descs": {
             "en": "I bow to you, O supreme God; tell me who you are in this fierce form, for I wish to know you, the primal Being, and do not understand your workings.",
@@ -5287,9 +5287,9 @@
         {
           "range": "11.32–11.32",
           "titles": {
-            "en": "I am time, destroyer of worlds",
-            "ne": "म काल हुँ, लोकनाशक",
-            "hi": "मैं काल हूँ, लोकनाशक"
+            "en": "I am time, the destroyer of worlds",
+            "ne": "म काल हुँ, लोकहरूको नाश गर्नेवाला",
+            "hi": "मैं काल हूँ, लोकों का नाश करने वाला"
           },
           "descs": {
             "en": "I am world-destroying Time, grown mighty and engaged here in annihilating the worlds; even without you, none of the warriors arrayed in the opposing ranks shall survive.",
@@ -5502,7 +5502,7 @@
           "titles": {
             "en": "Rise: they are slain already; be my instrument",
             "ne": "उठ, यी पहिल्यै मारिएका छन्; निमित्तमात्र बन",
-            "hi": "उठो, ये पहले ही मारे गए हैं; निमित्तमात्र बनो"
+            "hi": "उठ, ये पहले ही मारे गए हैं; निमित्तमात्र बन"
           },
           "descs": {
             "en": "Therefore rise, win glory, conquer your foes, and enjoy a thriving kingdom; they have already been slain by me — be merely the instrument, O Savyasācin.",
@@ -5701,7 +5701,7 @@
           "titles": {
             "en": "They are already slain by me",
             "ne": "तिनीहरूलाई मैले पहिल्यै मारिसकेको छु",
-            "hi": "वे मेरे द्वारा पहले ही मारे जा चुके"
+            "hi": "वे मेरे द्वारा पहले ही मारे जा चुके हैं"
           },
           "descs": {
             "en": "Slay Droṇa, Bhīṣma, Jayadratha, Karṇa, and the other warrior-heroes already killed by me; do not be distressed — fight, and you shall conquer your rivals in battle.",
@@ -5927,9 +5927,9 @@
         {
           "range": "11.35–11.35",
           "titles": {
-            "en": "Trembling, with faltering voice",
-            "ne": "काँप्दै, गद्गद वाणीले",
-            "hi": "काँपते हुए, गद्गद वाणी से"
+            "en": "Trembling, Arjuna bows and speaks in a faltering voice",
+            "ne": "काँप्दै अर्जुन गद्गद वाणीले बोल्छन्",
+            "hi": "काँपते हुए अर्जुन गद्गद वाणी से बोलते हैं"
           },
           "descs": {
             "en": "Hearing this, Arjuna trembles, folds his hands, bows again and speaks to Kṛṣṇa in a faltering voice.",
@@ -6319,7 +6319,7 @@
           "range": "11.37–11.37",
           "titles": {
             "en": "Why should they not bow to you?",
-            "ne": "तिनले किन नमन नगरून्?",
+            "ne": "तिनले तपाईंलाई किन नमन नगरून्?",
             "hi": "वे आपको नमन क्यों न करें?"
           },
           "descs": {
@@ -6525,8 +6525,8 @@
           "range": "11.38–11.38",
           "titles": {
             "en": "You are the primal God, the ancient person",
-            "ne": "तपाईं आदिदेव, पुराण पुरुष",
-            "hi": "आप आदिदेव, पुराण पुरुष"
+            "ne": "तपाईं आदिदेव र पुराण पुरुष हुनुहुन्छ",
+            "hi": "आप आदिदेव और पुराण पुरुष हैं"
           },
           "descs": {
             "en": "You are the primal God, the ancient Person, the supreme refuge of this universe, the knower, the known, and the highest abode; by you the universe is pervaded.",
@@ -6730,9 +6730,9 @@
         {
           "range": "11.39–11.39",
           "titles": {
-            "en": "You are Vāyu, Yama, Agni, the moon",
-            "ne": "तपाईं वायु, यम, अग्नि, चन्द्र",
-            "hi": "आप वायु, यम, अग्नि, चन्द्र"
+            "en": "You are Vāyu, Yama, Agni and the moon",
+            "ne": "तपाईं वायु, यम, अग्नि र चन्द्र हुनुहुन्छ",
+            "hi": "आप वायु, यम, अग्नि और चंद्र हैं"
           },
           "descs": {
             "en": "You are Vāyu, Yama, Agni, Varuṇa, the moon, Prajāpati, and the great-grandsire; salutations to you a thousand times, and again and yet again salutations to you!",
@@ -6943,9 +6943,9 @@
         {
           "range": "11.40–11.40",
           "titles": {
-            "en": "Salutation on every side",
-            "ne": "सबैतिरबाट नमस्कार",
-            "hi": "सब ओर से नमस्कार"
+            "en": "I bow to you from every side",
+            "ne": "म तपाईंलाई सबैतिरबाट नमस्कार गर्छु",
+            "hi": "मैं आपको सब ओर से नमस्कार करता हूँ"
           },
           "descs": {
             "en": "Salutations to you from before, from behind, and from every side, O All! Of infinite power and boundless might, you pervade all and therefore you are all.",
@@ -7157,9 +7157,9 @@
         {
           "range": "11.41–11.41",
           "titles": {
-            "en": "Whatever I said, calling you “friend”",
-            "ne": "‘सखा’ भनी जे भनेँ",
-            "hi": "‘सखा’ कहकर जो कहा"
+            "en": "I called you “friend” without knowing your majesty",
+            "ne": "तपाईंको महिमा नजानी मैले “सखा” भनेर सम्बोधन गरेँ",
+            "hi": "आपकी महिमा न जान मैंने आपको “सखा” कहकर पुकारा"
           },
           "descs": {
             "en": "Not knowing this greatness of yours, whatever I rashly said out of carelessness or affection, thinking of you merely as a friend — “O Kṛṣṇa, O Yādava, O friend”…",
@@ -7377,9 +7377,9 @@
         {
           "range": "11.42–11.42",
           "titles": {
-            "en": "Whatever disrespect I showed in sport",
-            "ne": "हाँसोमा जे अपमान गरेँ",
-            "hi": "हँसी में जो अपमान किया"
+            "en": "Please forgive the disrespect I showed in jest",
+            "ne": "ठट्टामा गरेको मेरो अपमान क्षमा गर्नुहोस्",
+            "hi": "हँसी में किए मेरे अपमान को क्षमा कीजिए"
           },
           "descs": {
             "en": "…and whatever disrespect I showed you in jest while at play, resting, sitting, or eating, alone or before others — all that I beg you, the immeasurable Acyuta, to forgive.",
@@ -7576,9 +7576,9 @@
         {
           "range": "11.43–11.43",
           "titles": {
-            "en": "Father of the world, teacher beyond compare",
-            "ne": "जगत्का पिता, अतुल्य गुरु",
-            "hi": "जगत् के पिता, अतुल्य गुरु"
+            "en": "You are the father of the world, the peerless teacher",
+            "ne": "तपाईं जगत्का पिता र अतुल्य गुरु हुनुहुन्छ",
+            "hi": "आप जगत के पिता और अतुलनीय गुरु हैं"
           },
           "descs": {
             "en": "You are the father of this moving and unmoving world, its supreme object of worship and greatest teacher; none equals you in the three worlds — how could any surpass you?",
@@ -7775,9 +7775,9 @@
         {
           "range": "11.44–11.44",
           "titles": {
-            "en": "Forgive as a father forgives his son",
-            "ne": "बाबुले छोरालाई क्षमा गरेझैँ",
-            "hi": "जैसे पिता पुत्र को क्षमा करता है"
+            "en": "Forgive me as a father forgives his son",
+            "ne": "बाबुले छोरालाई क्षमा गरेझैँ मलाई क्षमा गर्नुहोस्",
+            "hi": "जैसे पिता पुत्र को क्षमा करता है, मुझे क्षमा कीजिए"
           },
           "descs": {
             "en": "Therefore, bowing and prostrating my body, I implore your grace, O adorable Lord: bear with me as a father with a son, a friend with a friend, or a lover with a beloved.",
@@ -8381,9 +8381,9 @@
         {
           "range": "11.47–11.47",
           "titles": {
-            "en": "By my grace you have seen it",
-            "ne": "मेरो कृपाले तिमीले देख्यौ",
-            "hi": "मेरी कृपा से तूने देखा"
+            "en": "By my grace I have shown you my supreme form",
+            "ne": "मेरो कृपाले मैले तिमीलाई परम रूप देखाएको छु",
+            "hi": "मेरी कृपा से मैंने तुझे परम रूप दिखाया है"
           },
           "descs": {
             "en": "By my grace and through my own yoga power, Arjuna, I have shown you this supreme, radiant, universal, infinite, primal form, never seen before by anyone other than you.",
@@ -8601,9 +8601,9 @@
         {
           "range": "11.48–11.48",
           "titles": {
-            "en": "Not by Vedas or austerities can it be seen",
-            "ne": "वेद वा तपले देख्न सकिँदैन",
-            "hi": "वेद या तप से नहीं देखा जा सकता"
+            "en": "Not by Vedas or austerities can my form be seen",
+            "ne": "वेद वा तपले मेरो यो रूप देख्न सकिँदैन",
+            "hi": "वेद या तप से मेरा यह रूप नहीं देखा जा सकता"
           },
           "descs": {
             "en": "Neither by study of the Vedas and sacrifices, nor by gifts, rituals, or fierce austerities can I be seen in this form in the world of men by anyone other than you.",
@@ -8793,9 +8793,9 @@
         {
           "range": "11.49–11.49",
           "titles": {
-            "en": "Be not afraid or bewildered",
-            "ne": "नडराऊ, विमूढ नहोऊ",
-            "hi": "मत डरो, विमूढ़ मत होओ"
+            "en": "Do not fear; behold my form again",
+            "ne": "नडराऊ; फेरि मेरो रूप हेर",
+            "hi": "मत डर; फिर मेरा रूप देख"
           },
           "descs": {
             "en": "Do not be afraid or bewildered on seeing this terrible form of mine; free from fear and glad at heart, behold once more this familiar form of mine.",
@@ -9590,9 +9590,9 @@
         {
           "range": "11.53–11.53",
           "titles": {
-            "en": "Not by Vedas, austerity or gifts",
-            "ne": "वेद, तप वा दानले होइन",
-            "hi": "वेद, तप या दान से नहीं"
+            "en": "Not by Vedas, austerity or gifts can I be seen thus",
+            "ne": "वेद, तप वा दानले मलाई यसरी देख्न सकिँदैन",
+            "hi": "वेद, तप या दान से मुझे ऐसे नहीं देखा जा सकता"
           },
           "descs": {
             "en": "Neither by the Vedas, nor by austerity, charity, or sacrifice can I be seen in such a form as you have seen me.",

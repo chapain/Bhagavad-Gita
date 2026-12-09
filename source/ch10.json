@@ -31,7 +31,7 @@
           "titles": {
             "en": "Hear again my supreme word",
             "ne": "फेरि मेरो परम वचन सुन",
-            "hi": "फिर मेरा परम वचन सुनो"
+            "hi": "फिर मेरा परम वचन सुन"
           },
           "descs": {
             "en": "Hear again my supreme word, which I speak to you who are dear to me, wishing your welfare.",
@@ -536,9 +536,9 @@
         {
           "range": "10.04–10.04",
           "titles": {
-            "en": "Intellect, knowledge, non-delusion",
-            "ne": "बुद्धि, ज्ञान, असम्मोह",
-            "hi": "बुद्धि, ज्ञान, असम्मोह"
+            "en": "Intellect, knowledge and freedom from delusion",
+            "ne": "बुद्धि, ज्ञान र मोहबाट मुक्ति मबाट उत्पन्न हुन्छन्",
+            "hi": "बुद्धि, ज्ञान और मोह से मुक्ति मुझसे उत्पन्न होते हैं"
           },
           "descs": {
             "en": "Intellect, knowledge, truth, self-control, pleasure and pain, birth and death, fear and fearlessness…",
@@ -715,8 +715,8 @@
           "range": "10.05–10.05",
           "titles": {
             "en": "All these states arise from me",
-            "ne": "यी सबै भाव मबाटै",
-            "hi": "ये सब भाव मुझसे ही"
+            "ne": "यी सबै भाव मबाटै उत्पन्न हुन्छन्",
+            "hi": "ये सब भाव मुझसे ही उत्पन्न होते हैं"
           },
           "descs": {
             "en": "…non-violence, equanimity, contentment, austerity, charity, fame, and infamy — all these diverse states of beings arise from me alone.",
@@ -871,9 +871,9 @@
         {
           "range": "10.06–10.06",
           "titles": {
-            "en": "The seven seers and Manus born of my mind",
-            "ne": "मेरो मनबाट जन्मेका सात ऋषि र मनुहरू",
-            "hi": "मेरे मन से जन्मे सात ऋषि और मनु"
+            "en": "The seers and Manus were born of my mind",
+            "ne": "ऋषि र मनुहरू मेरो मनबाट जन्मेका हुन्",
+            "hi": "ऋषि और मनु मेरे मन से जन्मे हैं"
           },
           "descs": {
             "en": "The seven great seers and the four ancient Manus, sharing my nature, were born of my mind, and from them come all creatures in the world.",
@@ -1215,8 +1215,8 @@
           "range": "10.08–10.08",
           "titles": {
             "en": "I am the origin of all; the wise worship me",
-            "ne": "म सबैको उद्गम; ज्ञानी मलाई भज्छन्",
-            "hi": "मैं सबका उद्गम; ज्ञानी मुझे भजते हैं"
+            "ne": "म सबैको उद्गम हुँ; ज्ञानी मलाई भज्छन्",
+            "hi": "मैं सबका उद्गम हूँ; ज्ञानी मुझे भजते हैं"
           },
           "descs": {
             "en": "I am the origin of all, and from me everything proceeds; knowing this, the wise worship me filled with loving devotion.",
@@ -1986,9 +1986,9 @@
         {
           "range": "10.13–10.13",
           "titles": {
-            "en": "All the sages say so",
-            "ne": "सबै ऋषिहरू भन्छन्",
-            "hi": "सब ऋषि कहते हैं"
+            "en": "The sages and you yourself declare this of you",
+            "ne": "ऋषिहरू र स्वयं तपाईंले पनि यसो भन्नुहुन्छ",
+            "hi": "ऋषि और स्वयं आप भी अपने विषय में ऐसा कहते हैं"
           },
           "descs": {
             "en": "All the seers — Nārada, Asita, Devala, and Vyāsa — declare this of you, and you yourself tell me so.",
@@ -2658,8 +2658,8 @@
           "range": "10.17–10.17",
           "titles": {
             "en": "In what forms shall I meditate on you?",
-            "ne": "कुन-कुन रूपमा ध्यान गरूँ?",
-            "hi": "किन-किन रूपों में ध्यान करूँ?"
+            "ne": "कुन-कुन रूपमा तपाईंको ध्यान गरूँ?",
+            "hi": "किन-किन रूपों में आपका ध्यान करूँ?"
           },
           "descs": {
             "en": "How shall I know you, O yogi, ever meditating on you, and in what various forms are you to be contemplated by me?",
@@ -3349,9 +3349,9 @@
         {
           "range": "10.21–10.21",
           "titles": {
-            "en": "Viṣṇu, the sun, the moon",
-            "ne": "विष्णु, सूर्य, चन्द्र",
-            "hi": "विष्णु, सूर्य, चन्द्र"
+            "en": "I am Viṣṇu, the sun and the moon",
+            "ne": "म आदित्यमा विष्णु, ज्योतिमा सूर्य र नक्षत्रमा चन्द्र हुँ",
+            "hi": "मैं आदित्यों में विष्णु, ज्योतियों में सूर्य और नक्षत्रों में चंद्र हूँ"
           },
           "descs": {
             "en": "Among the Ādityas I am Viṣṇu, among lights the radiant sun, among the Maruts Marīci, and among the stars the moon.",
@@ -3656,9 +3656,9 @@
         {
           "range": "10.23–10.23",
           "titles": {
-            "en": "Śaṅkara, Kubera, fire, Meru",
-            "ne": "शङ्कर, कुबेर, अग्नि, मेरु",
-            "hi": "शंकर, कुबेर, अग्नि, मेरु"
+            "en": "I am Śaṅkara, Kubera, fire and Meru",
+            "ne": "म रुद्रमा शङ्कर, यक्षमा कुबेर, वसुमा अग्नि र शिखरमा मेरु हुँ",
+            "hi": "मैं रुद्रों में शंकर, यक्षों में कुबेर, वसुओं में अग्नि और शिखरों में मेरु हूँ"
           },
           "descs": {
             "en": "Among the Rudras I am Śaṅkara, among yakṣas and rākṣasas Kubera, among the Vasus fire, and among peaked mountains Meru.",
@@ -3828,9 +3828,9 @@
         {
           "range": "10.24–10.24",
           "titles": {
-            "en": "Bṛhaspati, Skanda, the ocean",
-            "ne": "बृहस्पति, स्कन्द, समुद्र",
-            "hi": "बृहस्पति, स्कन्द, समुद्र"
+            "en": "I am Bṛhaspati, Skanda and the ocean",
+            "ne": "म पुरोहितमा बृहस्पति, सेनापतिमा स्कन्द र जलमा समुद्र हुँ",
+            "hi": "मैं पुरोहितों में बृहस्पति, सेनापतियों में स्कन्द और जल में समुद्र हूँ"
           },
           "descs": {
             "en": "Know me as the chief priest Bṛhaspati, as Skanda among commanders, and as the ocean among bodies of water.",
@@ -3985,9 +3985,9 @@
         {
           "range": "10.25–10.25",
           "titles": {
-            "en": "Among words, the syllable Om",
-            "ne": "शब्दहरूमा ओंकार",
-            "hi": "शब्दों में ओंकार"
+            "en": "Among words I am the syllable Om",
+            "ne": "शब्दहरूमा म ओंकार हुँ",
+            "hi": "शब्दों में मैं ओंकार हूँ"
           },
           "descs": {
             "en": "Among great seers I am Bhṛgu, among words the single syllable Om, among sacrifices japa, and among immovable things the Himālaya.",
@@ -4135,9 +4135,9 @@
         {
           "range": "10.26–10.26",
           "titles": {
-            "en": "The aśvattha, Nārada, Kapila",
-            "ne": "अश्वत्थ, नारद, कपिल",
-            "hi": "अश्वत्थ, नारद, कपिल"
+            "en": "I am the aśvattha, Nārada and Kapila",
+            "ne": "म वृक्षमा अश्वत्थ, देवर्षिमा नारद र सिद्धमा कपिल हुँ",
+            "hi": "मैं वृक्षों में अश्वत्थ, देवर्षियों में नारद और सिद्धों में कपिल हूँ"
           },
           "descs": {
             "en": "Among all trees I am the sacred aśvattha, among divine sages Nārada, among gandharvas Citraratha, and among the perfected the sage Kapila.",
@@ -4286,9 +4286,9 @@
         {
           "range": "10.27–10.27",
           "titles": {
-            "en": "Uccaiḥśravas, Airāvata, the king",
-            "ne": "उच्चैःश्रवा, ऐरावत, राजा",
-            "hi": "उच्चैःश्रवा, ऐरावत, राजा"
+            "en": "I am Uccaiḥśravas, Airāvata and the king",
+            "ne": "म घोडामा उच्चैःश्रवा, हात्तीमा ऐरावत र मानिसमा राजा हुँ",
+            "hi": "मैं घोड़ों में उच्चैःश्रवा, हाथियों में ऐरावत और मनुष्यों में राजा हूँ"
           },
           "descs": {
             "en": "Know me as nectar-born Uccaiḥśravas among horses, Airāvata among lordly elephants, and the monarch among men.",
@@ -4422,9 +4422,9 @@
         {
           "range": "10.28–10.28",
           "titles": {
-            "en": "The thunderbolt, Kāmadhuk, Vāsuki",
-            "ne": "वज्र, कामधेनु, वासुकि",
-            "hi": "वज्र, कामधेनु, वासुकि"
+            "en": "I am the thunderbolt, Kāmadhuk and Vāsuki",
+            "ne": "म शस्त्रमा वज्र, गाईमा कामधेनु र सर्पमा वासुकि हुँ",
+            "hi": "मैं शस्त्रों में वज्र, गायों में कामधेनु और सर्पों में वासुकि हूँ"
           },
           "descs": {
             "en": "Among weapons I am the thunderbolt, among cows Kāmadhuk, I am Kandarpa the cause of offspring, and among serpents Vāsuki.",
@@ -4579,9 +4579,9 @@
         {
           "range": "10.29–10.29",
           "titles": {
-            "en": "Ananta, Varuṇa, Aryaman, Yama",
-            "ne": "अनन्त, वरुण, अर्यमा, यम",
-            "hi": "अनन्त, वरुण, अर्यमा, यम"
+            "en": "I am Ananta, Varuṇa, Aryaman and Yama",
+            "ne": "म नागमा अनन्त, जलचरमा वरुण, पितृमा अर्यमा र संयमीमा यम हुँ",
+            "hi": "मैं नागों में अनन्त, जलचरों में वरुण, पितरों में अर्यमा और संयमियों में यम हूँ"
           },
           "descs": {
             "en": "Among nāgas I am Ananta, among aquatic beings Varuṇa, among ancestors Aryaman, and among subduers Yama.",
@@ -4743,9 +4743,9 @@
         {
           "range": "10.30–10.30",
           "titles": {
-            "en": "Prahlāda, time, the lion, Garuḍa",
-            "ne": "प्रह्लाद, काल, सिंह, गरुड",
-            "hi": "प्रह्लाद, काल, सिंह, गरुड़"
+            "en": "I am Prahlāda, time, the lion and Garuḍa",
+            "ne": "म दैत्यमा प्रह्लाद, गणना गर्नेमा काल, पशुमा सिंह र पक्षीमा गरुड हुँ",
+            "hi": "मैं दैत्यों में प्रह्लाद, गणना करने वालों में काल, पशुओं में सिंह और पक्षियों में गरुड़ हूँ"
           },
           "descs": {
             "en": "Among Daityas I am Prahlāda, among reckoners time, among beasts the lion, and among birds Garuḍa.",
@@ -4907,9 +4907,9 @@
         {
           "range": "10.31–10.31",
           "titles": {
-            "en": "The wind, Rāma, the Ganges",
-            "ne": "पवन, राम, गङ्गा",
-            "hi": "पवन, राम, गंगा"
+            "en": "I am the wind, Rāma and the Ganges",
+            "ne": "म पवित्र गर्नेमा पवन, शस्त्रधारीमा राम र नदीमा गङ्गा हुँ",
+            "hi": "मैं पवित्र करने वालों में पवन, शस्त्रधारियों में राम और नदियों में गंगा हूँ"
           },
           "descs": {
             "en": "Among purifiers I am the wind, among wielders of weapons Rāma, among sea-creatures the makara, and among rivers the Ganges.",
@@ -5079,9 +5079,9 @@
         {
           "range": "10.32–10.32",
           "titles": {
-            "en": "The beginning, middle and end of all",
-            "ne": "सबैको आदि, मध्य र अन्त",
-            "hi": "सबका आदि, मध्य और अन्त"
+            "en": "I am the beginning, middle and end of creation",
+            "ne": "म सृष्टिहरूको आदि, मध्य र अन्त हुँ",
+            "hi": "मैं सृष्टियों का आदि, मध्य और अंत हूँ"
           },
           "descs": {
             "en": "Of creations I am the beginning, the end, and the middle, Arjuna; among sciences the science of the Self, and among debaters truth-seeking dialogue.",
@@ -5243,9 +5243,9 @@
         {
           "range": "10.33–10.33",
           "titles": {
-            "en": "Among letters, the letter a",
-            "ne": "अक्षरहरूमा अकार",
-            "hi": "अक्षरों में अकार"
+            "en": "Among letters I am the letter A",
+            "ne": "अक्षरहरूमा म अकार हुँ",
+            "hi": "अक्षरों में मैं अकार हूँ"
           },
           "descs": {
             "en": "Among letters I am the letter A, among compounds the dvandva; I alone am inexhaustible time and the all-facing Ordainer.",
@@ -5593,9 +5593,9 @@
         {
           "range": "10.35–10.35",
           "titles": {
-            "en": "The Bṛhat-sāma, the Gāyatrī, the spring",
-            "ne": "बृहत्साम, गायत्री, वसन्त",
-            "hi": "बृहत्साम, गायत्री, वसन्त"
+            "en": "I am Bṛhat-sāma, Gāyatrī and spring",
+            "ne": "म साममा बृहत्साम, छन्दमा गायत्री र ऋतुमा वसन्त हुँ",
+            "hi": "मैं सामों में बृहत्साम, छंदों में गायत्री और ऋतुओं में वसंत हूँ"
           },
           "descs": {
             "en": "Among Sāma hymns I am the Bṛhat-sāma, among metres the Gāyatrī, among months Mārgaśīrṣa, and among seasons flower-bearing spring.",
@@ -5736,9 +5736,9 @@
         {
           "range": "10.36–10.36",
           "titles": {
-            "en": "The gambling of cheats, the splendour of the splendid",
-            "ne": "छल गर्नेहरूको द्यूत, तेजस्वीको तेज",
-            "hi": "छल करने वालों का द्यूत, तेजस्वियों का तेज"
+            "en": "I am gambling of cheats and splendour of the splendid",
+            "ne": "म छल गर्नेहरूको द्यूत र तेजस्वीहरूको तेज हुँ",
+            "hi": "मैं छल करने वालों का द्यूत और तेजस्वियों का तेज हूँ"
           },
           "descs": {
             "en": "I am the gambling of the deceitful, the splendour of the splendid; I am victory, resolute effort, and the goodness of the good.",
@@ -5893,9 +5893,9 @@
         {
           "range": "10.37–10.37",
           "titles": {
-            "en": "Among the Pāṇḍavas, Arjuna",
-            "ne": "पाण्डवहरूमा अर्जुन",
-            "hi": "पाण्डवों में अर्जुन"
+            "en": "Among the Pāṇḍavas I am Arjuna",
+            "ne": "पाण्डवहरूमा म अर्जुन हुँ",
+            "hi": "पाण्डवों में मैं अर्जुन हूँ"
           },
           "descs": {
             "en": "Among the Vṛṣṇis I am Vāsudeva, among the Pāṇḍavas Dhanañjaya, among sages Vyāsa, and among seer-poets Uśanā.",
@@ -6043,9 +6043,9 @@
         {
           "range": "10.38–10.38",
           "titles": {
-            "en": "The silence of secrets",
-            "ne": "गुह्यको मौनता",
-            "hi": "गुह्य का मौन"
+            "en": "I am the silence of secrets",
+            "ne": "म गुह्य कुराहरूको मौनता हुँ",
+            "hi": "मैं गुह्य बातों का मौन हूँ"
           },
           "descs": {
             "en": "I am the rod of those who govern, the statesmanship of those who seek victory, the silence of secrets, and the wisdom of the wise.",
@@ -6222,9 +6222,9 @@
         {
           "range": "10.39–10.39",
           "titles": {
-            "en": "Whatever is the seed of all beings",
-            "ne": "सबै प्राणीको बीज जे हो",
-            "hi": "सब प्राणियों का बीज जो है"
+            "en": "I am the seed of all beings",
+            "ne": "म सबै प्राणीको बीज हुँ",
+            "hi": "मैं सब प्राणियों का बीज हूँ"
           },
           "descs": {
             "en": "Whatever is the seed of all beings, that I am, Arjuna; no being, moving or unmoving, can exist without me.",
@@ -6572,8 +6572,8 @@
           "range": "10.41–10.41",
           "titles": {
             "en": "Whatever is glorious is a spark of my splendour",
-            "ne": "जे विभूतिमान् छ त्यो मेरै तेजको अंश",
-            "hi": "जो विभूतिमान् है वह मेरे तेज का अंश"
+            "ne": "जे विभूतिमान् छ त्यो मेरै तेजको अंश हो",
+            "hi": "जो विभूतिमान् है वह मेरे तेज का अंश है"
           },
           "descs": {
             "en": "Whatever being is glorious, radiant, or mighty, know that to be born from a spark of my splendour.",
