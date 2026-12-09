@@ -529,11 +529,11 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 11.01 | Your teaching dispelled my delusion | Arjuna said: By your compassionate words about the supreme secret of the Self, my delusion is gone. | ☐ | ☐ | ☐ |
-|  | 11.02 | I have heard from you how beings arise and pass | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
+|  | 11.02 | I heard of beings’ rise and fall, and your glory | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
 |  | 11.03 | I want to see your form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
 |  | 11.04 | If you think I can see your form, show it to me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
 |  | 11.05 | Behold my hundreds and thousands of forms | The Blessed Lord said: Behold, O Pārtha, my divine forms by the hundred and thousand, of various kinds, colours and shapes. | ☐ | ☐ | ☐ |
-|  | 11.06 | Behold the Ādityas, Vasus, Rudras and Aśvins | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 11.06 | Behold Ādityas, Vasus, Rudras, Aśvins and Maruts | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 11.07 | See the whole world in my body | Behold now the whole universe, moving and unmoving, gathered in one body here in mine, O Guḍākeśa — and whatever else you wish to see. | ☐ | ☐ | ☐ |
 |  | 11.08 | Your eyes cannot see me; I give you divine sight | But you cannot see me with your own eye; I give you the divine eye — behold my divine sovereignty. | ☐ | ☐ | ☐ |
 |  | 11.09 | The great Lord of yoga showed his form | Sañjaya said: Having spoken thus, O king, the great Lord of yoga, Hari, showed Pārtha his supreme divine form. | ☐ | ☐ | ☐ |
@@ -571,7 +571,7 @@ want them to survive a regeneration.
 |  | 11.41 | I called you “friend” without knowing your majesty | Whatever I said in rash familiarity — 'O Kṛṣṇa, O Yādava, O friend' — not knowing your majesty, whether in carelessness or in love, | ☐ | ☐ | ☐ |
 |  | 11.42 | Please forgive the disrespect I showed in jest | and whatever disrespect I showed you for the sake of jest in sport, rest, sitting or at meals, alone or before others, O Acyuta — that I beg you to forgive, O immeasurable one. | ☐ | ☐ | ☐ |
 |  | 11.43 | You are the father of the world, the peerless teacher | You are the father of this world, moving and unmoving; you are its supreme object of worship and the most venerable teacher; none equals you in the three worlds, how then could any surpass you, O … | ☐ | ☐ | ☐ |
-|  | 11.44 | Forgive me as a father forgives his son | Therefore, bowing and prostrating my body, I implore you, the adorable Lord, to forgive me as a father forgives his son, a friend his friend, and a lover his beloved, O God. | ☐ | ☐ | ☐ |
+|  | 11.44 | Forgive me as father, friend and lover forgive | Therefore, bowing and prostrating my body, I implore you, the adorable Lord, to forgive me as a father forgives his son, a friend his friend, and a lover his beloved, O God. | ☐ | ☐ | ☐ |
 |  | 11.45 | Glad yet afraid, I ask to see your former form | Having seen what I never saw before, I am delighted, yet my mind trembles with fear; show me, O God, that very form — be merciful, O Lord of gods, O abode of the universe. | ☐ | ☐ | ☐ |
 |  | 11.46 | Show your four-armed form with crown, mace and discus | I long to see you as before — crowned, with mace and discus in hand; appear in that four-armed form, O thousand-armed, universal form. | ☐ | ☐ | ☐ |
 |  | 11.47 | By my grace I have shown you my supreme form | The Blessed Lord said: By my grace, Arjuna, I have shown you this supreme form by my own power — the luminous, universal, infinite, primeval form that none but you has ever seen. | ☐ | ☐ | ☐ |
@@ -590,7 +590,7 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 12.01 | Who excels: your devotees or the unmanifest’s seekers? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the best knowers of yoga? | ☐ | ☐ | ☐ |
-|  | 12.02 | I deem those who worship me with faith most united | The Blessed Lord said: Those who, fixing their minds on me, ever united, worship me with supreme faith — them I deem the most yoked. | ☐ | ☐ | ☐ |
+|  | 12.02 | I deem devotees of supreme faith most united | The Blessed Lord said: Those who, fixing their minds on me, ever united, worship me with supreme faith — them I deem the most yoked. | ☐ | ☐ | ☐ |
 |  | 12.03 | Some worship the imperishable unmanifest | But those who worship the imperishable, the indefinable, the unmanifest — the all-pervading, unthinkable, unchanging, immovable, eternal — | ☐ | ☐ | ☐ |
 |  | 12.04 | Self-controlled, equal, caring for all, they reach me | — controlling all the senses, of equal mind everywhere, rejoicing in the welfare of all beings — they too reach me. | ☐ | ☐ | ☐ |
 |  | 12.05 | The unmanifest is harder for embodied beings to reach | Greater is the toil of those whose minds are attached to the unmanifest; the unmanifest goal is hard to attain by embodied beings. | ☐ | ☐ | ☐ |
