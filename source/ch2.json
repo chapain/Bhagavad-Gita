@@ -2315,9 +2315,9 @@
         {
           "range": "2.13–2.13",
           "titles": {
-            "en": "The embodied passes from childhood to another body",
-            "ne": "देही बाल्यावस्थादेखि अन्त्यमा अर्को शरीरमा पुग्छ",
-            "hi": "देही बाल्यावस्था से अंत में दूसरा शरीर पाता है"
+            "en": "Childhood, youth, old age—then another body",
+            "ne": "बाल्य, यौवन, वृद्धावस्थापछि देही अर्को शरीरमा पुग्छ",
+            "hi": "बचपन, जवानी, बुढ़ापे के बाद देही दूसरा शरीर पाता है"
           },
           "descs": {
             "en": "As the embodied one passes through childhood, youth and old age, so it passes to another body; the wise are not deluded.",
@@ -3935,9 +3935,9 @@
         {
           "range": "2.22–2.22",
           "titles": {
-            "en": "The embodied leaves old bodies and takes new ones",
-            "ne": "देहीले जीर्ण शरीर त्यागेर नयाँ शरीर लिन्छ",
-            "hi": "देही जीर्ण शरीर त्यागकर नए शरीर धारण करता है"
+            "en": "The Self takes new bodies like new clothes",
+            "ne": "जीर्ण वस्त्र बदलेझैँ देही पुरानो शरीर छाडी नयाँ लिन्छ",
+            "hi": "पुराने वस्त्र बदलने जैसा देही नया शरीर धारण करता है"
           },
           "descs": {
             "en": "As one changes worn clothes for new, the Self leaves worn bodies and takes new ones.",
@@ -6690,9 +6690,9 @@
         {
           "range": "2.38–2.38",
           "titles": {
-            "en": "Fight with equal mind in pleasure, pain, gain and loss",
-            "ne": "सुख-दुःख र लाभ-हानिमा सम रही लड",
-            "hi": "सुख-दुःख और लाभ-हानि में सम रहकर लड़"
+            "en": "Fight alike in joy, pain, gain, loss, victory, defeat",
+            "ne": "सुख-दुःख, लाभ-हानि, जय-पराजय समान गरी लड",
+            "hi": "सुख-दुःख, लाभ-हानि, जय-पराजय सम कर लड़"
           },
           "descs": {
             "en": "Holding pleasure and pain, gain and loss, victory and defeat alike, gird yourself for battle; thus you will incur no sin.",
@@ -11580,9 +11580,9 @@
         "hi": "सागर-सा अचल: ब्राह्मी स्थिति"
       },
       "descs": {
-        "en": "What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter without disturbing one free of longing and ego—this is the Brāhmī state.",
-        "ne": "सबै प्राणीका लागि रात हुने कुरा संयमीका लागि जागरण हुन्छ, र संसारका लागि दिन हुने कुरा ज्ञानीका लागि रात हुन्छ। पानी समुद्रमा समाएझैँ कामनाहरू समाहित भए पनि ज्ञानी अचल रहन्छ। स्पृहा र अहङ्कार त्यागेको यही ब्राह्मी स्थिति हो।",
-        "hi": "जो सबके लिए रात है, वह संयमी के लिए जागरण है; जो सबके लिए दिन है, वह ज्ञानी के लिए रात है। जल की तरह कामनाएँ उसमें समाती हैं, फिर भी वह सागर-सा अचल रहता है। स्पृहा और अहंकार से मुक्त यही ब्राह्मी स्थिति है।"
+        "en": "What is night to all beings is waking to the sage; what the world sees as day is night to the seer. As waters enter the unmoved ocean, desires enter without disturbing one free of longing and ego—this is the Brāhmī state. Established in it even at life’s end, one attains Brahman-nirvāṇa.",
+        "ne": "सबै प्राणीका लागि रात हुने कुरा संयमीका लागि जागरण हुन्छ, र संसारका लागि दिन हुने कुरा ज्ञानीका लागि रात हुन्छ। पानी समुद्रमा समाएझैँ कामनाहरू समाहित भए पनि ज्ञानी अचल रहन्छ। स्पृहा र अहङ्कार त्यागेको यही ब्राह्मी स्थिति हो। अन्त्यकालमा समेत यसमा स्थित भएर ब्रह्मनिर्वाण प्राप्त हुन्छ।",
+        "hi": "जो सबके लिए रात है, वह संयमी के लिए जागरण है; जो सबके लिए दिन है, वह ज्ञानी के लिए रात है। जल की तरह कामनाएँ उसमें समाती हैं, फिर भी वह सागर-सा अचल रहता है। स्पृहा और अहंकार से मुक्त यही ब्राह्मी स्थिति है। अंत समय में भी इसमें स्थित होकर ब्रह्मनिर्वाण प्राप्त होता है।"
       },
       "parts": [
         {
@@ -12080,9 +12080,9 @@
         {
           "range": "2.72–2.72",
           "titles": {
-            "en": "In the Brāhmī state, one is free from delusion",
-            "ne": "ब्राह्मी स्थिति पाएपछि मोह हुँदैन",
-            "hi": "ब्राह्मी स्थिति पाकर मोह नहीं होता"
+            "en": "Brāhmī state: no delusion; Brahman-nirvāṇa at death",
+            "ne": "ब्राह्मी स्थितिमा मोह हुँदैन; अन्त्यमा ब्रह्मनिर्वाण",
+            "hi": "ब्राह्मी स्थिति में मोह नहीं; अंत में ब्रह्मनिर्वाण"
           },
           "descs": {
             "en": "This is the Brāhmī state: reaching it, one is no longer deluded, and even at the end one attains Brahman-nirvāṇa.",

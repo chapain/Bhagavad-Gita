@@ -117,7 +117,7 @@ want them to survive a regeneration.
 |  | 2.10 | Kṛṣṇa speaks as if smiling | To him, as he grieved between the two armies, Hṛṣīkeśa, as if smiling, spoke these words, O descendant of Bharata. | ☐ | ☐ | ☐ |
 |  | 2.11 | The wise grieve neither for living nor dead | The Blessed Lord said: You grieve for those who should not be grieved for, yet speak words of wisdom. The wise grieve neither for the living nor for the dead. | ☐ | ☐ | ☐ |
 |  | 2.12 | Neither we nor these kings cease to exist | Never was there a time I did not exist, nor you, nor these rulers of men; nor will any of us ever cease to be hereafter. | ☐ | ☐ | ☐ |
-|  | 2.13 | The embodied passes from childhood to another body | As the embodied soul passes in this body through childhood, youth and old age, so it passes into another body; the wise are not deluded by this. | ☐ | ☐ | ☐ |
+|  | 2.13 | Childhood, youth, old age—then another body | As the embodied soul passes in this body through childhood, youth and old age, so it passes into another body; the wise are not deluded by this. | ☐ | ☐ | ☐ |
 |  | 2.14 | Endure passing heat and cold, pleasure and pain | The contacts of the senses with their objects, O son of Kuntī, give cold and heat, pleasure and pain; they come and go, impermanent — endure them, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 2.15 | The steady one is fit for immortality | The man whom these cannot disturb, O bull among men — the wise one who is equal in pleasure and pain — he is fit for immortality. | ☐ | ☐ | ☐ |
 |  | 2.16 | The unreal has no being; the real never ceases | The unreal has no being; the real never ceases to be. The truth of both is seen by the seers of the essence. | ☐ | ☐ | ☐ |
@@ -126,7 +126,7 @@ want them to survive a regeneration.
 |  | 2.19 | The Self neither kills nor is killed | Whoever regards this as the killer, and whoever thinks it is killed — both of them do not know: it does not kill, nor is it killed. | ☐ | ☐ | ☐ |
 |  | 2.20 | The Self is never born and never dies | It is never born, never dies; having been, it will never again cease to be. Unborn, eternal, everlasting and ancient — it is not slain when the body is slain. | ☐ | ☐ | ☐ |
 |  | 2.21 | How can one who knows the eternal Self kill? | Knowing this Self to be imperishable, eternal, unborn and inexhaustible — how, O Pārtha, can any man cause another to be killed, or kill? | ☐ | ☐ | ☐ |
-|  | 2.22 | The embodied leaves old bodies and takes new ones | As a man casts off worn-out clothes and puts on new ones, so the embodied Self casts off worn-out bodies and enters new ones. | ☐ | ☐ | ☐ |
+|  | 2.22 | The Self takes new bodies like new clothes | As a man casts off worn-out clothes and puts on new ones, so the embodied Self casts off worn-out bodies and enters new ones. | ☐ | ☐ | ☐ |
 |  | 2.23 | Weapons, fire, water and wind cannot harm the Self | Weapons do not cut it, fire does not burn it, water does not wet it, wind does not dry it. | ☐ | ☐ | ☐ |
 |  | 2.24 | The Self is eternal and unmoving | It cannot be cut, burned, wetted, or dried. Eternal, all-pervading, fixed, immovable, and everlasting is it. | ☐ | ☐ | ☐ |
 |  | 2.25 | The Self is unmanifest and unchanging | It is said to be unmanifest, unthinkable, and unchanging. Knowing it thus, you have no cause to grieve. | ☐ | ☐ | ☐ |
@@ -142,7 +142,7 @@ want them to survive a regeneration.
 |  | 2.35 | Warriors will mistake retreat for fear | The great warriors will think you fled the battle out of fear; and those who held you in high regard will think little of you. | ☐ | ☐ | ☐ |
 |  | 2.36 | Enemies will mock your strength | Your enemies will speak many unutterable words, slandering your strength. What could be more painful than that? | ☐ | ☐ | ☐ |
 |  | 2.37 | Slain, you gain heaven; victorious, you enjoy earth | Slain, you will win heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntī, resolved to fight. | ☐ | ☐ | ☐ |
-|  | 2.38 | Fight with equal mind in pleasure, pain, gain and loss | Making pleasure and pain, gain and loss, victory and defeat the same, then fight — and you will incur no sin. | ☐ | ☐ | ☐ |
+|  | 2.38 | Fight alike in joy, pain, gain, loss, victory, defeat | Making pleasure and pain, gain and loss, victory and defeat the same, then fight — and you will incur no sin. | ☐ | ☐ | ☐ |
 |  | 2.39 | Hear the wisdom of yoga that frees from karma’s bonds | This wisdom of sāṅkhya has been declared to you, O Pārtha. Now hear the wisdom of yoga; joined with it, you will cast off the bondage of karma. | ☐ | ☐ | ☐ |
 |  | 2.40 | On this path no effort is lost | Here there is no loss of effort, nor any contrary result. Even a little of this dharma protects one from great fear. | ☐ | ☐ | ☐ |
 |  | 2.41 | A resolute intellect has one aim | The intellect of the resolute is single and one-pointed here, O joy of the Kurus; but the intellects of the irresolute branch out endlessly. | ☐ | ☐ | ☐ |
@@ -176,7 +176,7 @@ want them to survive a regeneration.
 |  | 2.69 | The disciplined wake where beings see night | In what is night for all beings, the disciplined one is awake; what is waking for beings is night for the sage who sees. | ☐ | ☐ | ☐ |
 |  | 2.70 | Desires enter the steadfast like waters the ocean | As the waters enter the ocean, which remains unmoved though filled from every side, so the sage whom all desires enter remains at peace — not the one who lusts for desires. | ☐ | ☐ | ☐ |
 |  | 2.71 | Free of longing and ego, one attains peace | The man who casts off all desires and moves without longing, without possessiveness, without ego — that one attains peace. | ☐ | ☐ | ☐ |
-|  | 2.72 | In the Brāhmī state, one is free from delusion | This is the Brāhmī state, O Pārtha; attaining it, one is no longer deluded. Resting in it even at the end, one reaches Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
+|  | 2.72 | Brāhmī state: no delusion; Brahman-nirvāṇa at death | This is the Brāhmī state, O Pārtha; attaining it, one is no longer deluded. Resting in it even at the end, one reaches Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
 
 * ⚑ **2.01** — name not in verse. Advisory text: “Kṛṣṇa addresses the grieving Arjuna”
 
@@ -195,7 +195,7 @@ want them to survive a regeneration.
 |  | 3.08 | Perform your prescribed duty | Perform your prescribed action, for action is superior to inaction; even the maintenance of the body would not be accomplished by inaction. | ☐ | ☐ | ☐ |
 |  | 3.09 | Act without attachment for the sake of sacrifice | The world is bound by action, except action performed for the sake of sacrifice; for that purpose, O son of Kuntī, perform action free from attachment. | ☐ | ☐ | ☐ |
 |  | 3.10 | Prajāpati made beings with sacrifice | Having created creatures together with sacrifice from the beginning, Prajāpati declared: “By this shall you prosper; may this be to you the cow of desires.” | ☐ | ☐ | ☐ |
-|  | 3.11 | Nourish the gods and be nourished by them | With this nourish the gods, and may the gods nourish you; nourishing one another, you shall attain the highest good. | ☐ | ☐ | ☐ |
+|  | 3.11 | Gods and humans nourish each other for highest good | With this nourish the gods, and may the gods nourish you; nourishing one another, you shall attain the highest good. | ☐ | ☐ | ☐ |
 |  | 3.12 | Enjoying gods’ gifts without giving back is theft | Nourished by sacrifice, the gods will give you the joys you desire; he who enjoys what they have given without offering back to them is verily a thief. | ☐ | ☐ | ☐ |
 |  | 3.13 | Those eating sacrificial remnants are freed from sin | The good who eat the remnants of sacrifice are released from all sins; but the wicked who cook for their own sake verily eat sin. | ☐ | ☐ | ☐ |
 |  | 3.14 | From action come sacrifice, rain, food and beings | Beings arise from food; food arises from rain; rain arises from sacrifice; sacrifice arises from action. | ☐ | ☐ | ☐ |
