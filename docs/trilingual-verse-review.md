@@ -117,3 +117,40 @@ Chapters 4–6 (4.01–4.42, 5.01–5.29 and 6.01–6.47) were read against the 
 - **6.07:** Retained the existing interpretation of परमात्मा after consulting
   the prior review, which records the alternative reading as the yogi’s own
   higher Self. This is not proof that one interpretation is exclusive.
+
+## 6.41: Śaṅkara recheck
+
+Swami Gambhirananda's translation of Śaṅkara's commentary at the [Gita
+Supersite](https://gitasupersite.iitk.ac.in/srimad?etassa=1&etradi=1&field_chapter_value=6&field_nsutra_value=41&language=as&setgb=1)
+glosses śāśvatīḥ as “eternal”, yet describes rebirth after the period of
+heavenly enjoyment ends. An indexed Sanskrit text of the commentary glosses it
+नित्याः ([source](https://gita-grammar.blogspot.com/2019/11/6th-chapter-41st-sloka.html)).
+Thus Śaṅkara should not be cited as explicitly glossing the word “long”.
+“Long years” remains a contextual rendering of a finite stay followed by
+rebirth, also found in other translations; it is not the only possible gloss.
+The earlier wording “denotes long years” should be read with this qualification.
+
+## Chapters 7–9: Sanskrit-first pass
+
+Read 7.01–7.30, 8.01–8.28 and 9.01–9.34 in Sanskrit and all six
+renderings. This is a review, not a guarantee that no errors remain.
+
+- **7.11, 7.24:** Restored attachment alongside craving, and the unwise
+  attribution of manifestation together with the unsurpassed nature, rather
+  than adding “merely” to the former.
+- **8.03, 8.10, 8.16:** Restored nature and creation of beings; clarified that
+  prāṇa is fixed between the brows rather than literally holding breath there;
+  and corrected the idea that worlds themselves return to rebirth.
+- **9.01:** Nepali and Hindi now retain अशुभ (evil/inauspiciousness), not
+  only sin; the English no longer adds “all”.
+- **9.09, 9.16, 9.29:** Replaced “careless” with a neutral onlooker; distinguished
+  sacrifice from what is offered in the fire; and corrected “enemy” to one
+  who is hated. The 9.16 reference fixture was updated to reflect the correction.
+- **9.32:** Replaced “low-born” with a closer rendering of पापयोनयः and
+  retained vaiśya and śūdra rather than restricting them to occupations.
+  How the listed categories relate grammatically and doctrinally is disputed;
+  the rendering does not settle the question.
+- **9.31:** प्रतिजानीहि can mean “declare” or “know for certain.” Śaṅkara,
+  in Gambhirananda's translation, reads “proclaim boldly” ([source](https://shlokam.org/gita/gita-9-31.htm));
+  the existing “know for certain” is retained as the earlier review's defensible
+  editorial choice, not presented as the only reading.

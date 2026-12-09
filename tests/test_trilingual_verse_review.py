@@ -27,3 +27,20 @@ class TrilingualVerseReview(unittest.TestCase):
         self.assertIn('बहुत वर्षों', v['lits']['hi'])
         self.assertIn('लामो समय', v['paras']['ne'])
         self.assertIn('लंबे समय', v['paras']['hi'])
+
+    def test_901_evil_not_just_sin(self):
+        v = verse(9, '9.01')
+        for lang, phrase in [('en', 'free from evil'), ('ne', 'अशुभबाट'), ('hi', 'अशुभ से')]:
+            self.assertIn(phrase, v['paras'][lang])
+
+    def test_810_vital_force_fixed_between_brows(self):
+        v = verse(8, '8.10')
+        for lang, phrase in [('en', 'vital breath between the brows'), ('ne', 'प्राण भौँको बीचमा'), ('hi', 'भौंहों के बीच प्राण')]:
+            self.assertIn(phrase, v['paras'][lang])
+
+    def test_916_sacrifice_and_fire_offering(self):
+        v = verse(9, '9.16')
+        self.assertIn('sacrifice', v['paras']['en'])
+        self.assertIn('offered into it', v['paras']['en'])
+        self.assertIn('यज्ञ', v['paras']['hi'])
+        self.assertIn('आहुति', v['paras']['hi'])

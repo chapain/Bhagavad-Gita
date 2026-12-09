@@ -188,9 +188,9 @@
                 "hi": "श्री भगवान् ने कहा: दोष न देखने वाले तुझसे मैं यह सबसे गुह्य रहस्य कहूँगा — ज्ञान साक्षात्कार सहित; इसे जानकर तू अशुभ से मुक्त हो जाएगा।"
               },
               "paras": {
-                "en": "Kṛṣṇa said: “Because you do not find fault, Arjuna, I will teach you the deepest secret — wisdom with its direct realization. Knowing it, you will be free of all evil.”",
-                "ne": "कृष्णले भन्नुभयो: “किनकि तिमी दोष देख्दैनौ, अर्जुन, म तिमीलाई सबैभन्दा गहिरो रहस्य सिकाउनेछु — ज्ञान यसको प्रत्यक्ष अनुभवसहित। यो जानेर तिमी सबै पापबाट मुक्त हुनेछौ।”",
-                "hi": "कृष्ण ने कहा: “क्योंकि तू दोष नहीं निकालता, अर्जुन, मैं तुझे सबसे गहरा रहस्य सिखाऊँगा — ज्ञान अपने प्रत्यक्ष अनुभव के साथ। इसे जानकर तू सब पाप से मुक्त हो जाएगा।”"
+                "en": "Kṛṣṇa said: “Because you do not find fault, Arjuna, I will teach you the deepest secret — knowledge with its realization. Knowing it, you will be free from evil.”",
+                "ne": "कृष्णले भन्नुभयो: “तिमी दोष नखोज्ने भएकाले, अर्जुन, म तिमीलाई सबैभन्दा गोप्य ज्ञान र यसको अनुभूति सिकाउनेछु। यो जानेर तिमी अशुभबाट मुक्त हुनेछौ।”",
+                "hi": "कृष्ण ने कहा: “दोष न निकालने वाले तुझे, अर्जुन, मैं सबसे गुह्य ज्ञान उसके अनुभव सहित बताऊँगा। इसे जानकर तू अशुभ से मुक्त होगा।”"
               },
               "anvaya": "श्रीभगवानुवाच — अनसूयवे ते इदं गुह्यतमं विज्ञानसहितं ज्ञानं तु प्रवक्ष्यामि, यत् ज्ञात्वा अशुभात् मोक्ष्यसे।",
               "anvaya_iast": "śrībhagavānuvāca — anasūyave te idaṃ guhyatamaṃ vijñānasahitaṃ jñānaṃ tu pravakṣyāmi, yat jñātvā aśubhāt mokṣyase."
@@ -1406,7 +1406,7 @@
               "paras": {
                 "en": "“None of this binds me, Arjuna — I remain detached and indifferent, like an unconcerned onlooker.”",
                 "ne": "“यी सबैले मलाई बाँध्दैनन्, अर्जुन — म आसक्तिरहित, तटस्थ दर्शकझैँ अलग बस्छु।”",
-                "hi": "“ये सब मुझे नहीं बाँधते, अर्जुन — मैं आसक्ति-रहित, बेपरवाह दर्शक की तरह अलग बैठा हूँ।”"
+                "hi": "“ये सब मुझे नहीं बाँधते, अर्जुन — मैं आसक्ति-रहित, तटस्थ दर्शक की तरह अलग बैठा हूँ।”"
               },
               "anvaya": "धनञ्जय! तानि कर्माणि च मां न निबध्नन्ति — तेषु कर्मसु उदासीनवत् आसीनम् असक्तम्।",
               "anvaya_iast": "dhanañjaya! tāni karmāṇi ca māṃ na nibadhnanti — teṣu karmasu udāsīnavat āsīnam asaktam."
@@ -2499,9 +2499,9 @@
                 "hi": "मैं क्रिया हूँ, मैं यज्ञ हूँ, मैं पितरों को दी जाने वाली स्वधा हूँ, मैं औषधि हूँ; मैं मन्त्र हूँ, मैं घी हूँ, मैं अग्नि हूँ, मैं आहुति हूँ।"
               },
               "paras": {
-                "en": "“I am the ritual, the offering, the ancestral oblation, the healing herb, the chant, the ghee, the fire, and the gift.”",
+                "en": "“I am the ritual, the sacrifice, the ancestral oblation, the herb, the mantra, the ghee, the fire, and what is offered into it.”",
                 "ne": "“म अनुष्ठान, अर्पण, पितृ-तर्पण, औषधि, मन्त्र, घिउ, आगो र आहुति — सबै हुँ।”",
-                "hi": "“मैं अनुष्ठान, अर्पण, पितृ-तर्पण, औषधि, मन्त्र, घी, अग्नि और दान — सब कुछ हूँ।”"
+                "hi": "“मैं अनुष्ठान, यज्ञ, पितृ-तर्पण, औषधि, मन्त्र, घी, अग्नि और उसमें चढ़ाई आहुति — सब हूँ।”"
               },
               "anvaya": "अहं क्रतुः, अहं यज्ञः, अहं स्वधा, अहम् औषधम्, अहं मन्त्रः, अहम् एव आज्यम्, अहम् अग्निः, अहं हुतम्।",
               "anvaya_iast": "ahaṃ kratuḥ, ahaṃ yajñaḥ, ahaṃ svadhā, aham auṣadham, ahaṃ mantraḥ, aham eva ājyam, aham agniḥ, ahaṃ hutam."
@@ -4691,8 +4691,8 @@
               },
               "paras": {
                 "en": "“I am equal toward all beings; no one is hateful or dear to me. Yet those who worship me in loving devotion live in me, and I in them.”",
-                "ne": "“म सबै प्राणीप्रति समभाव राख्छु; मेरो कोही शत्रु वा प्यारो छैन। तर जो प्रेम र भक्तिले मलाई भज्छन्, तिनीहरू ममा बसोबास गर्छन् र म तिनमा।”",
-                "hi": "“मैं सब प्राणियों के प्रति समभाव रखता हूँ; मेरा कोई शत्रु या प्यारा नहीं है। पर जो प्रेम और भक्ति से मुझे भजते हैं, वे मुझ में बसते हैं और मैं उनमें।”"
+                "ne": "“सबै प्राणीलाई म समान ठान्छु; कसैलाई घृणा गर्दिनँ, न कसैलाई विशेष प्रिय मान्छु। तैपनि भक्तिपूर्वक मलाई भज्ने ममा रहन्छन् र म तिनमा।”",
+                "hi": "“मैं सब प्राणियों के प्रति समभाव रखता हूँ; मुझे कोई घृणित या प्यारा नहीं है। पर जो प्रेम और भक्ति से मुझे भजते हैं, वे मुझ में बसते हैं और मैं उनमें।”"
               },
               "anvaya": "अहं सर्वभूतेषु समः, द्वेष्यः मे न अस्ति, प्रियः न; ये तु मां भक्त्या भजन्ति ते मयि, तेषु च अपि अहम्।",
               "anvaya_iast": "ahaṃ sarvabhūteṣu samaḥ, dveṣyaḥ me na asti, priyaḥ na; ye tu māṃ bhaktyā bhajanti te mayi, teṣu ca api aham."
@@ -5204,9 +5204,9 @@
                 "hi": "हे पार्थ, मेरी शरण लेने वाले — पाप-जन्म वाले, स्त्रियाँ, वैश्य और शूद्र भी — वे भी परम लक्ष्य को प्राप्त होते हैं।"
               },
               "paras": {
-                "en": "“All who come to me for refuge — even the low-born, women, merchants, and workers — reach the highest goal.”",
-                "ne": "“मेरो शरणमा आउने सबै — नीच जन्मका, स्त्री, वैश्य र शूद्र पनि — सर्वोच्च लक्ष्यमा पुग्छन्।”",
-                "hi": "“मेरी शरण में आने वाले सब — नीच जन्म वाले, स्त्रियाँ, वैश्य और शूद्र भी — सर्वोच्च लक्ष्य तक पहुँचते हैं।”"
+                "en": "“Taking shelter in me, even those of sinful birth, women, vaiśyas and śūdras attain the supreme destination.”",
+                "ne": "“मेरो शरणमा आउनेहरू — पापयोनिमा जन्मिएका, स्त्री, वैश्य र शूद्र पनि — सर्वोच्च लक्ष्यमा पुग्छन्।”",
+                "hi": "“मेरी शरण में आने वाले — पापयोनि में जन्मे, स्त्रियाँ, वैश्य और शूद्र भी — सर्वोच्च लक्ष्य तक पहुँचते हैं।”"
               },
               "anvaya": "पार्थ! ये अपि पापयोनयः स्त्रियः वैश्याः तथा शूद्राः स्युः, ते अपि मां हि व्यपाश्रित्य परां गतिं यान्ति।",
               "anvaya_iast": "pārtha! ye api pāpayonayaḥ striyaḥ vaiśyāḥ tathā śūdrāḥ syuḥ, te api māṃ hi vyapāśritya parāṃ gatiṃ yānti."
