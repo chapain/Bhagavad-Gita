@@ -29,9 +29,9 @@
         {
           "range": "16.01–16.01",
           "titles": {
-            "en": "Fearlessness and purity",
-            "ne": "अभय र शुद्धि",
-            "hi": "अभय और शुद्धि"
+            "en": "Fearlessness and purity are divine qualities",
+            "ne": "अभय र अन्तःकरणको शुद्धि दैवी गुण हुन्",
+            "hi": "अभय और अंतःकरण की शुद्धि दैवी गुण हैं"
           },
           "descs": {
             "en": "Fearlessness, purity of heart, steadiness in knowledge and yoga, charity, self-control, sacrifice, scriptural study, austerity, and uprightness…",
@@ -193,9 +193,9 @@
         {
           "range": "16.02–16.02",
           "titles": {
-            "en": "Non-violence and truth",
-            "ne": "अहिंसा र सत्य",
-            "hi": "अहिंसा और सत्य"
+            "en": "Non-violence, truth and compassion are divine",
+            "ne": "अहिंसा, सत्य र दया दैवी गुण हुन्",
+            "hi": "अहिंसा, सत्य और दया दैवी गुण हैं"
           },
           "descs": {
             "en": "…non-violence, truth, freedom from anger, renunciation, peace, compassion and gentleness…",
@@ -343,9 +343,9 @@
         {
           "range": "16.03–16.03",
           "titles": {
-            "en": "Vigour and forgiveness",
-            "ne": "तेज र क्षमा",
-            "hi": "तेज और क्षमा"
+            "en": "Vigour, forgiveness and purity are divine qualities",
+            "ne": "तेज, क्षमा र शुद्धि दैवी सम्पदाका गुण हुन्",
+            "hi": "तेज, क्षमा और शुद्धि दैवी संपदा के गुण हैं"
           },
           "descs": {
             "en": "…vigour, forgiveness, fortitude, purity, and freedom from malice and pride — these belong to one born to the divine endowment.",
@@ -658,8 +658,8 @@
           "range": "16.05–16.05",
           "titles": {
             "en": "Divine nature frees, demonic binds; do not grieve",
-            "ne": "दैवीले मुक्ति, आसुरीले बन्धन; तिमी शोक नगर",
-            "hi": "दैवी से मुक्ति, आसुरी से बंधन; तुम शोक न करो"
+            "ne": "दैवीले मुक्ति र आसुरीले बन्धन दिन्छ; शोक नगर",
+            "hi": "दैवी से मुक्ति और आसुरी से बंधन है; शोक मत कर"
           },
           "descs": {
             "en": "The divine nature brings freedom while the demoniac brings bondage — do not grieve, O Pāṇḍava, for you are born to the divine endowment.",
@@ -829,9 +829,9 @@
         {
           "range": "16.06–16.06",
           "titles": {
-            "en": "Two natures: divine explained; now hear demonic",
-            "ne": "दैवी र आसुरी दुई; दैवी भनियो, अब आसुरी सुन",
-            "hi": "दैवी और आसुरी दो; दैवी कही, अब आसुरी सुनो"
+            "en": "Hear from me of the demonic, after the divine",
+            "ne": "दैवीपछि अब मबाट आसुरी स्वभाव सुन",
+            "hi": "दैवी के बाद अब मुझसे आसुरी स्वभाव सुन"
           },
           "descs": {
             "en": "There are two creations of beings in the world, the divine and the demoniac; the divine has been told, now hear the demoniac.",
@@ -1000,9 +1000,9 @@
         {
           "range": "16.07–16.07",
           "titles": {
-            "en": "Without truth or purity",
-            "ne": "सत्य वा शुद्धताविना",
-            "hi": "सत्य या शुद्धि के बिना"
+            "en": "The demonic know neither right conduct nor truth",
+            "ne": "आसुरीले कर्तव्य जान्दैनन्; उनीहरूमा सत्य र शुद्धि छैन",
+            "hi": "आसुरी कर्तव्य नहीं जानते; उनमें सत्य और शुद्धि नहीं"
           },
           "descs": {
             "en": "The demoniac know neither right action nor renunciation; they have no purity, conduct or truth.",
@@ -1464,9 +1464,9 @@
         {
           "range": "16.10–16.10",
           "titles": {
-            "en": "Insatiable desire, hypocrisy and pride",
-            "ne": "अतृप्त काम, दम्भ र अहङ्कार",
-            "hi": "अतृप्त काम, दम्भ और अहंकार"
+            "en": "Driven by insatiable desire, they hold impure resolves",
+            "ne": "अतृप्त काम र दम्भले उनीहरू अशुद्ध सङ्कल्प गर्छन्",
+            "hi": "अतृप्त काम और दम्भ से वे अशुद्ध संकल्प करते हैं"
           },
           "descs": {
             "en": "Given to insatiable desire, hypocrisy, pride and arrogance, they cling to false views and impure vows.",
@@ -1629,9 +1629,9 @@
         {
           "range": "16.11–16.11",
           "titles": {
-            "en": "Cares that end only in death",
-            "ne": "मृत्युसम्म नसकिने चिन्ता",
-            "hi": "मृत्यु तक न मिटने वाली चिन्ता"
+            "en": "Boundless cares and pleasure consume them until death",
+            "ne": "मृत्युसम्मको चिन्ता र भोगमा उनीहरू डुब्छन्",
+            "hi": "मृत्यु तक चिंता और भोग में वे डूबे रहते हैं"
           },
           "descs": {
             "en": "They are consumed by boundless cares until death, intent on enjoyment, convinced that this is all.",
@@ -1873,9 +1873,9 @@
         {
           "range": "16.13–16.13",
           "titles": {
-            "en": "This I gained; more shall be mine",
-            "ne": "यो पाएँ; अझै मेरो हुनेछ",
-            "hi": "यह पाया; और भी मेरा होगा"
+            "en": "“I gained this today; still more wealth shall be mine”",
+            "ne": "“आज यो पाएँ; अझ धेरै धन मेरो हुनेछ”",
+            "hi": "“आज यह पाया; और भी धन मेरा होगा”"
           },
           "descs": {
             "en": "They think: “I gained this today, I shall fulfil this wish, this wealth is mine and more shall be.”",
@@ -2044,9 +2044,9 @@
         {
           "range": "16.14–16.14",
           "titles": {
-            "en": "I am the lord",
-            "ne": "म नै स्वामी हुँ",
-            "hi": "मैं ही स्वामी हूँ"
+            "en": "“I slew this enemy; I am powerful and happy”",
+            "ne": "“यो शत्रु मारेँ; म शक्तिशाली र सुखी छु”",
+            "hi": "“यह शत्रु मारा; मैं शक्तिशाली और सुखी हूँ”"
           },
           "descs": {
             "en": "“I have slain this enemy and shall slay others; I am the lord, the enjoyer, accomplished, powerful, happy.”",
@@ -2222,9 +2222,9 @@
         {
           "range": "16.15–16.15",
           "titles": {
-            "en": "Who else is like me?",
-            "ne": "मजस्तो को छ?",
-            "hi": "मुझ जैसा कौन है?"
+            "en": "“I am wealthy and noble; who else is like me?”",
+            "ne": "“म धनी र कुलीन छु; मजस्तो अरू को छ?”",
+            "hi": "“मैं धनी और कुलीन हूँ; मुझ जैसा और कौन है?”"
           },
           "descs": {
             "en": "“I am rich and well-born; who is like me? I will sacrifice, give and rejoice” — deluded by ignorance.",
@@ -2509,9 +2509,9 @@
         {
           "range": "16.17–16.17",
           "titles": {
-            "en": "Sacrifice in name only",
-            "ne": "नाममात्रको यज्ञ",
-            "hi": "नाममात्र का यज्ञ"
+            "en": "Proud of wealth, they sacrifice in name only",
+            "ne": "धनको घमण्डले उनीहरू नाममात्रको यज्ञ गर्छन्",
+            "hi": "धन के घमंड में वे नाममात्र का यज्ञ करते हैं"
           },
           "descs": {
             "en": "Self-conceited, stubborn and proud of wealth, they perform sacrifices in name only, ignoring the rules.",
@@ -2631,9 +2631,9 @@
         {
           "range": "16.18–16.18",
           "titles": {
-            "en": "Hating me in their own and others’ bodies",
-            "ne": "आफ्ना र अरूका देहमा बसेको मप्रति द्वेष",
-            "hi": "अपने और दूसरों के देह में स्थित मुझसे द्वेष"
+            "en": "They hate me dwelling in themselves and others",
+            "ne": "उनीहरू आफ्ना र अरूका देहमा रहेको मलाई द्वेष गर्छन्",
+            "hi": "वे अपने और दूसरों के शरीर में स्थित मुझसे द्वेष करते हैं"
           },
           "descs": {
             "en": "Filled with ego, power, pride, desire, and anger, these malicious ones hate me within their own and others’ bodies…",
@@ -2924,9 +2924,9 @@
         {
           "range": "16.20–16.20",
           "titles": {
-            "en": "The lowest state",
-            "ne": "अधम गति",
-            "hi": "अधम गति"
+            "en": "Born demonic again, they sink to the lowest state",
+            "ne": "बारम्बार आसुरी जन्म लिई उनीहरू अधम गतिमा पुग्छन्",
+            "hi": "बार-बार आसुरी जन्म लेकर वे अधम गति को पाते हैं"
           },
           "descs": {
             "en": "Entering demoniac wombs and deluded birth after birth, never reaching me, they sink to the lowest state.",
@@ -3103,9 +3103,9 @@
         {
           "range": "16.21–16.21",
           "titles": {
-            "en": "Desire, anger and greed: three gates of hell",
-            "ne": "काम, क्रोध र लोभ: नरकका तीन ढोका",
-            "hi": "काम, क्रोध और लोभ: नरक के तीन द्वार"
+            "en": "Abandon desire, anger and greed: the gates of hell",
+            "ne": "काम, क्रोध र लोभ त्याग; यी नरकका द्वार हुन्",
+            "hi": "काम, क्रोध और लोभ छोड़; ये नरक के द्वार हैं"
           },
           "descs": {
             "en": "The gate of hell, destroyer of the self, is threefold: desire, anger and greed — so one should abandon them.",
@@ -3268,8 +3268,8 @@
           "range": "16.22–16.22",
           "titles": {
             "en": "Freed from the three gates, one reaches the highest",
-            "ne": "तीन नरकद्वारबाट मुक्त भई हित गर्दै परम गति",
-            "hi": "तीन नरकद्वार से मुक्त हित कर परम गति"
+            "ne": "तीन नरकद्वारबाट मुक्त भई हित गर्दै परम गति पाइन्छ",
+            "hi": "तीन नरकद्वारों से मुक्त होकर हित करता हुआ परम गति पाता है"
           },
           "descs": {
             "en": "Freed from these three gates of darkness, a person works for his own good and reaches the highest goal.",
@@ -3588,9 +3588,9 @@
         {
           "range": "16.24–16.24",
           "titles": {
-            "en": "Let scripture be your guide",
-            "ne": "शास्त्र नै प्रमाण",
-            "hi": "शास्त्र ही प्रमाण"
+            "en": "Let scripture guide what you should and should not do",
+            "ne": "के गर्ने र नगर्ने भन्नेमा शास्त्रलाई प्रमाण मान",
+            "hi": "क्या करना और न करना है, इसमें शास्त्र को प्रमाण मान"
           },
           "descs": {
             "en": "So let scripture be your authority in deciding what should and should not be done; knowing its ordinance, act here accordingly.",

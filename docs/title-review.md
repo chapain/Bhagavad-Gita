@@ -688,24 +688,24 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 15.01 | The aśvattha: roots above, branches below | The Blessed Lord said: They speak of the imperishable aśvattha with its root above and branches below; the Vedas are its leaves — he who knows it is a knower of the Vedas. | ☐ | ☐ | ☐ |
-|  | 15.02 | Branches spread above and below | Its branches spread above and below, nourished by the guṇas, with sense-objects as their shoots; and below its roots stretch down, binding to action in the world of men. | ☐ | ☐ | ☐ |
+|  | 15.01 | The aśvattha has roots above and branches below | The Blessed Lord said: They speak of the imperishable aśvattha with its root above and branches below; the Vedas are its leaves — he who knows it is a knower of the Vedas. | ☐ | ☐ | ☐ |
+|  | 15.02 | Its branches spread, and its roots bind to action | Its branches spread above and below, nourished by the guṇas, with sense-objects as their shoots; and below its roots stretch down, binding to action in the world of men. | ☐ | ☐ | ☐ |
 |  | 15.03 | Cut this rooted tree with detachment | Its true form is not perceived here, nor its end, nor its beginning, nor its support; having cut this firmly-rooted aśvattha with the strong axe of detachment, | ☐ | ☐ | ☐ |
 |  | 15.04 | Seek the goal of no return; take refuge in the source | — then that state must be sought, going to which none returns again; saying, ‘I take refuge in that primal Person from whom flows the ancient course.’ | ☐ | ☐ | ☐ |
 |  | 15.05 | Free of pride and delusion, the wise reach that state | Free from pride and delusion, having conquered the fault of attachment, ever established in the Self, desires turned away — freed from the pairs known as pleasure and pain, the undeluded reach … | ☐ | ☐ | ☐ |
 |  | 15.06 | My supreme abode needs no light; none return from it | Neither the sun nor the moon nor fire illumines that abode of mine; having gone there, none returns — that is my supreme abode. | ☐ | ☐ | ☐ |
 |  | 15.07 | My own eternal part, the soul, draws mind and senses | An eternal portion of myself, become a living soul in the world of life, draws around itself the senses, of which the mind is the sixth, which abide in prakṛti. | ☐ | ☐ | ☐ |
 |  | 15.08 | The soul carries senses as wind carries fragrance | When the lord of the body takes up a body, and when he departs from it, he goes taking these with him, as the wind carries fragrance from its seat. | ☐ | ☐ | ☐ |
-|  | 15.09 | Enjoying through the senses | Presiding over hearing, sight, touch, taste and smell, and the mind, he enjoys the sense-objects. | ☐ | ☐ | ☐ |
-|  | 15.10 | Who sees the soul, and who does not? | The deluded do not see him as he departs, dwells, or enjoys, joined with the guṇas; but those with the eye of knowledge see him. | ☐ | ☐ | ☐ |
-|  | 15.11 | Striving yogis see the Self; the unrefined do not | The striving yogis see him established in the Self; but the undisciplined, though striving, do not see him, lacking true understanding. | ☐ | ☐ | ☐ |
+|  | 15.09 | The embodied soul enjoys through mind and senses | Presiding over hearing, sight, touch, taste and smell, and the mind, he enjoys the sense-objects. | ☐ | ☐ | ☐ |
+|  | 15.10 | The wise see the embodied soul; the deluded do not | The deluded do not see him as he departs, dwells, or enjoys, joined with the guṇas; but those with the eye of knowledge see him. | ☐ | ☐ | ☐ |
+|  | 15.11 | Striving yogis see the Self; the undisciplined do not | The striving yogis see him established in the Self; but the undisciplined, though striving, do not see him, lacking true understanding. | ☐ | ☐ | ☐ |
 |  | 15.12 | The light of sun, moon and fire is mine | The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine. | ☐ | ☐ | ☐ |
 |  | 15.13 | I sustain earth’s beings and nourish plants | Entering the earth I sustain all beings with my energy; becoming the sap-laden moon I nourish all herbs. | ☐ | ☐ | ☐ |
 |  | 15.14 | As digestive fire I digest the four kinds of food | Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I digest the four kinds of food. | ☐ | ☐ | ☐ |
-|  | 15.15 | I dwell in hearts; memory and knowledge come from me | I am seated in the heart of all; from me come memory, knowledge and their removal; by all the Vedas I alone am to be known — I am the author of Vedānta and the knower of the Vedas. | ☐ | ☐ | ☐ |
-|  | 15.16 | The perishable and the imperishable | There are two persons in this world: the perishable and the imperishable. The perishable is all beings; the unchanging is called the imperishable. | ☐ | ☐ | ☐ |
-|  | 15.17 | Beyond both stands the eternal Supreme Person | But there is another, the supreme Person, called the supreme Self — the eternal Lord who, entering the three worlds, sustains them. | ☐ | ☐ | ☐ |
-|  | 15.18 | Why I am Puruṣottama | Since I transcend the perishable and am higher than the imperishable, I am known in the world and in the Veda as the highest Person. | ☐ | ☐ | ☐ |
+|  | 15.15 | I dwell in all hearts; memory and knowledge are mine | I am seated in the heart of all; from me come memory, knowledge and their removal; by all the Vedas I alone am to be known — I am the author of Vedānta and the knower of the Vedas. | ☐ | ☐ | ☐ |
+|  | 15.16 | Beings are perishable; the unchanging is imperishable | There are two persons in this world: the perishable and the imperishable. The perishable is all beings; the unchanging is called the imperishable. | ☐ | ☐ | ☐ |
+|  | 15.17 | The supreme Person sustains the three worlds | But there is another, the supreme Person, called the supreme Self — the eternal Lord who, entering the three worlds, sustains them. | ☐ | ☐ | ☐ |
+|  | 15.18 | Beyond both, I am known as Puruṣottama | Since I transcend the perishable and am higher than the imperishable, I am known in the world and in the Veda as the highest Person. | ☐ | ☐ | ☐ |
 |  | 15.19 | The knower of Puruṣottama knows all and worships me | He who, undeluded, knows me as the highest Person — knowing all, he worships me with all his being, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 15.20 | Knowing this secret teaching brings fulfilment | Thus this most secret teaching has been declared by me, O sinless one; understanding this, one becomes wise and has accomplished all, O Bhārata. | ☐ | ☐ | ☐ |
 
@@ -714,42 +714,42 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 16.01 | Fearlessness and purity | The Blessed Lord said: Fearlessness, purity of heart, steadfastness in knowledge and yoga, charity, self-control, sacrifice, study of scripture, austerity and uprightness, | ☐ | ☐ | ☐ |
-|  | 16.02 | Non-violence and truth | — non-violence, truth, freedom from anger, renunciation, peace, absence of slander, compassion toward beings, non-covetousness, gentleness, modesty and steadiness — | ☐ | ☐ | ☐ |
-|  | 16.03 | Vigour and forgiveness | — vigour, forgiveness, fortitude, purity, freedom from malice and from excessive pride — these belong to one born to the divine destiny, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 16.01 | Fearlessness and purity are divine qualities | The Blessed Lord said: Fearlessness, purity of heart, steadfastness in knowledge and yoga, charity, self-control, sacrifice, study of scripture, austerity and uprightness, | ☐ | ☐ | ☐ |
+|  | 16.02 | Non-violence, truth and compassion are divine | — non-violence, truth, freedom from anger, renunciation, peace, absence of slander, compassion toward beings, non-covetousness, gentleness, modesty and steadiness — | ☐ | ☐ | ☐ |
+|  | 16.03 | Vigour, forgiveness and purity are divine qualities | — vigour, forgiveness, fortitude, purity, freedom from malice and from excessive pride — these belong to one born to the divine destiny, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 16.04 | Hypocrisy, arrogance and anger mark the demoniac | Hypocrisy, arrogance, self-conceit, anger, harshness and ignorance belong to one born to the demoniac destiny, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 16.05 | Divine nature frees, demonic binds; do not grieve | The divine endowment leads to liberation, the demoniac to bondage — grieve not, O Pāṇḍava, for you are born to the divine destiny. | ☐ | ☐ | ☐ |
-|  | 16.06 | Two natures: divine explained; now hear demonic | There are two creations of beings in this world — the divine and the demoniac; the divine has been described at length — now hear from me of the demoniac, O Pārtha. | ☐ | ☐ | ☐ |
-|  | 16.07 | Without truth or purity | The demoniac do not know right action or renunciation; there is no purity, no conduct, no truth in them. | ☐ | ☐ | ☐ |
+|  | 16.06 | Hear from me of the demonic, after the divine | There are two creations of beings in this world — the divine and the demoniac; the divine has been described at length — now hear from me of the demoniac, O Pārtha. | ☐ | ☐ | ☐ |
+|  | 16.07 | The demonic know neither right conduct nor truth | The demoniac do not know right action or renunciation; there is no purity, no conduct, no truth in them. | ☐ | ☐ | ☐ |
 |  | 16.08 | They call the world unreal, godless, born of lust | They say the world is unreal, without foundation, without a Lord — produced by mutual union, born of lust — what else? | ☐ | ☐ | ☐ |
 |  | 16.09 | Holding this view, they rise to ruin the world | Holding this view, these ruined souls of little understanding arise as enemies of the world, performing cruel deeds for its destruction. | ☐ | ☐ | ☐ |
-|  | 16.10 | Insatiable desire, hypocrisy and pride | Given to insatiable desire, full of hypocrisy, pride and arrogance, holding false views through delusion, they act with impure resolves. | ☐ | ☐ | ☐ |
-|  | 16.11 | Cares that end only in death | Given to boundless cares ending only in death, intent on the enjoyment of desires, thinking 'this is all' — | ☐ | ☐ | ☐ |
+|  | 16.10 | Driven by insatiable desire, they hold impure resolves | Given to insatiable desire, full of hypocrisy, pride and arrogance, holding false views through delusion, they act with impure resolves. | ☐ | ☐ | ☐ |
+|  | 16.11 | Boundless cares and pleasure consume them until death | Given to boundless cares ending only in death, intent on the enjoyment of desires, thinking 'this is all' — | ☐ | ☐ | ☐ |
 |  | 16.12 | Bound by hope, they seek wealth unjustly for pleasure | — bound by hundreds of fetters of hope, given to desire and anger, they strive to amass wealth by unjust means for the gratification of lust. | ☐ | ☐ | ☐ |
-|  | 16.13 | This I gained; more shall be mine | 'This I gained today; this wish I shall fulfil; this wealth is mine — and more shall be mine,' they think — | ☐ | ☐ | ☐ |
-|  | 16.14 | I am the lord | 'I have slain this enemy, and I will slay others too; I am the lord, I am the enjoyer, I am accomplished, powerful and happy,' | ☐ | ☐ | ☐ |
-|  | 16.15 | Who else is like me? | 'I am rich and well-born; who else is like me? I will sacrifice, I will give, I will rejoice' — thus deluded by ignorance. | ☐ | ☐ | ☐ |
+|  | 16.13 | “I gained this today; still more wealth shall be mine” | 'This I gained today; this wish I shall fulfil; this wealth is mine — and more shall be mine,' they think — | ☐ | ☐ | ☐ |
+|  | 16.14 | “I slew this enemy; I am powerful and happy” | 'I have slain this enemy, and I will slay others too; I am the lord, I am the enjoyer, I am accomplished, powerful and happy,' | ☐ | ☐ | ☐ |
+|  | 16.15 | “I am wealthy and noble; who else is like me?” | 'I am rich and well-born; who else is like me? I will sacrifice, I will give, I will rejoice' — thus deluded by ignorance. | ☐ | ☐ | ☐ |
 |  | 16.16 | Ensnared by delusion and pleasure, they fall to hell | Bewildered by many thoughts, wrapped in the net of delusion, devoted to sensual pleasures, they fall into a foul hell. | ☐ | ☐ | ☐ |
-|  | 16.17 | Sacrifice in name only | Self-conceited, stubborn, filled with the pride of wealth, they perform sacrifices in name only, with hypocrisy, not according to the rule. | ☐ | ☐ | ☐ |
-|  | 16.18 | Hating me in their own and others’ bodies | Filled with ego, power, pride, desire and anger, hating me in their own and in others' bodies, these malicious beings — | ☐ | ☐ | ☐ |
+|  | 16.17 | Proud of wealth, they sacrifice in name only | Self-conceited, stubborn, filled with the pride of wealth, they perform sacrifices in name only, with hypocrisy, not according to the rule. | ☐ | ☐ | ☐ |
+|  | 16.18 | They hate me dwelling in themselves and others | Filled with ego, power, pride, desire and anger, hating me in their own and in others' bodies, these malicious beings — | ☐ | ☐ | ☐ |
 |  | 16.19 | I cast the cruel again and again into demonic births | — these evil, cruel haters, the vilest of men, I cast again and again into demoniac wombs in the rounds of rebirth. | ☐ | ☐ | ☐ |
-|  | 16.20 | The lowest state | Entering a demoniac womb, deluded birth after birth, never reaching me, they sink to the lowest state, O son of Kuntī. | ☐ | ☐ | ☐ |
-|  | 16.21 | Desire, anger and greed: three gates of hell | Threefold is this gate of hell, the destroyer of the self: desire, anger and greed — therefore abandon these three. | ☐ | ☐ | ☐ |
+|  | 16.20 | Born demonic again, they sink to the lowest state | Entering a demoniac womb, deluded birth after birth, never reaching me, they sink to the lowest state, O son of Kuntī. | ☐ | ☐ | ☐ |
+|  | 16.21 | Abandon desire, anger and greed: the gates of hell | Threefold is this gate of hell, the destroyer of the self: desire, anger and greed — therefore abandon these three. | ☐ | ☐ | ☐ |
 |  | 16.22 | Freed from the three gates, one reaches the highest | Freed from these three gates of darkness, O son of Kuntī, a man works for his own good and attains the supreme goal. | ☐ | ☐ | ☐ |
 |  | 16.23 | Ignoring scripture for desire brings no perfection | He who, casting aside the ordinance of scripture, acts by the impulse of desire — he attains neither perfection, nor happiness, nor the supreme goal. | ☐ | ☐ | ☐ |
-|  | 16.24 | Let scripture be your guide | Therefore let the scripture be your authority in determining what is to be done and not done; knowing what is ordained by the scripture, act here accordingly. | ☐ | ☐ | ☐ |
+|  | 16.24 | Let scripture guide what you should and should not do | Therefore let the scripture be your authority in determining what is to be done and not done; knowing what is ordained by the scripture, act here accordingly. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 17 — Śraddhā-Traya-Vibhāga Yoga · verses 17.01–17.28 · 28 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 17.01 | Faithful worship while setting aside scripture’s rule | Arjuna said: Those who, casting aside the ordinance of scripture, worship with faith — what is their state, O Kṛṣṇa? Is it sattva, rajas or tamas? | ☐ | ☐ | ☐ |
-|  | 17.02 | The threefold faith | The Blessed Lord said: The faith of embodied beings is threefold, born of their own nature — sāttvic, rājasic and tāmasic; hear of it. | ☐ | ☐ | ☐ |
-|  | 17.03 | Faith shapes the person | The faith of each is in accord with his own being, O Bhārata; a man is made of his faith — as is his faith, so is he. | ☐ | ☐ | ☐ |
-|  | 17.04 | Sāttvic: gods; rājasic: yakṣas; tāmasic: spirits | The sāttvic worship the gods; the rājasic the yakṣas and rākṣasas; and others — the tāmasic — worship ghosts and the hosts of spirits. | ☐ | ☐ | ☐ |
-|  | 17.05 | Austerity not prescribed by scripture | The men who practise terrible austerities not ordained by scripture, full of hypocrisy and ego, impelled by the force of desire and attachment, | ☐ | ☐ | ☐ |
-|  | 17.06 | Torturing me within | — foolishly tormenting the elements of the body and also me dwelling within the body — know them as of demoniac resolves. | ☐ | ☐ | ☐ |
+|  | 17.01 | What is the faith of those who worship without rule? | Arjuna said: Those who, casting aside the ordinance of scripture, worship with faith — what is their state, O Kṛṣṇa? Is it sattva, rajas or tamas? | ☐ | ☐ | ☐ |
+|  | 17.02 | Hear of faith’s threefold nature | The Blessed Lord said: The faith of embodied beings is threefold, born of their own nature — sāttvic, rājasic and tāmasic; hear of it. | ☐ | ☐ | ☐ |
+|  | 17.03 | As a person’s faith is, so is the person | The faith of each is in accord with his own being, O Bhārata; a man is made of his faith — as is his faith, so is he. | ☐ | ☐ | ☐ |
+|  | 17.04 | Each worships gods, yakṣas or spirits by their nature | The sāttvic worship the gods; the rājasic the yakṣas and rākṣasas; and others — the tāmasic — worship ghosts and the hosts of spirits. | ☐ | ☐ | ☐ |
+|  | 17.05 | Some practise harsh austerity not taught in scripture | The men who practise terrible austerities not ordained by scripture, full of hypocrisy and ego, impelled by the force of desire and attachment, | ☐ | ☐ | ☐ |
+|  | 17.06 | They torment the body and me dwelling within it | — foolishly tormenting the elements of the body and also me dwelling within the body — know them as of demoniac resolves. | ☐ | ☐ | ☐ |
 |  | 17.07 | Food, sacrifice, austerity and giving are threefold | Food, too, dear to each, is threefold; and sacrifice, austerity and gifts — hear their distinction. | ☐ | ☐ | ☐ |
 |  | 17.08 | Sāttvic people favour food that nourishes health | Foods that increase life, purity, strength, health, joy and cheer — savoury, smooth, firm and agreeable — are dear to the sāttvic. | ☐ | ☐ | ☐ |
 |  | 17.09 | Rājasic people favour pungent, painful foods | Foods that are bitter, sour, salty, very hot, pungent, dry and burning — causing pain, grief and disease — are dear to the rājasic. | ☐ | ☐ | ☐ |
@@ -757,21 +757,21 @@ want them to survive a regeneration.
 |  | 17.11 | Sāttvic sacrifice: duty without fruit, as prescribed | The sacrifice ordained by scripture, offered without desire for fruit by those who think 'this must be performed' — that is sāttvic. | ☐ | ☐ | ☐ |
 |  | 17.12 | Rājasic sacrifice seeks fruit and display | But the sacrifice offered seeking fruit and for the sake of display, O best of the Bhāratas — know that as rājasic. | ☐ | ☐ | ☐ |
 |  | 17.13 | Tāmasic sacrifice lacks rule, gifts, mantra and faith | The sacrifice without rule, without food-gifts, without mantra, without fees, devoid of faith — is declared tāmasic. | ☐ | ☐ | ☐ |
-|  | 17.14 | Austerity of the body | Worship of the gods, the twice-born, teachers and the wise; purity, uprightness, chastity and non-violence — this is the austerity of the body. | ☐ | ☐ | ☐ |
-|  | 17.15 | Austerity of speech | Speech that causes no distress, that is truthful, pleasant and beneficial, and the regular study of scripture — this is the austerity of speech. | ☐ | ☐ | ☐ |
-|  | 17.16 | Austerity of the mind | Serenity of mind, gentleness, silence, self-control, and purity of heart — this is called the austerity of the mind. | ☐ | ☐ | ☐ |
+|  | 17.14 | Worship, purity and non-violence are bodily austerity | Worship of the gods, the twice-born, teachers and the wise; purity, uprightness, chastity and non-violence — this is the austerity of the body. | ☐ | ☐ | ☐ |
+|  | 17.15 | Truthful and beneficial speech is austerity of speech | Speech that causes no distress, that is truthful, pleasant and beneficial, and the regular study of scripture — this is the austerity of speech. | ☐ | ☐ | ☐ |
+|  | 17.16 | Serenity and self-control are austerity of mind | Serenity of mind, gentleness, silence, self-control, and purity of heart — this is called the austerity of the mind. | ☐ | ☐ | ☐ |
 |  | 17.17 | Faithful threefold austerity without fruit is sāttvic | This threefold austerity, performed with supreme faith by the steadfast, without desire for fruit — is declared sāttvic. | ☐ | ☐ | ☐ |
 |  | 17.18 | Austerity for honour and display is rājasic | Austerity performed for honour, reverence and worship, and with hypocrisy — is here declared rājasic, unstable and transitory. | ☐ | ☐ | ☐ |
 |  | 17.19 | Austerity that harms self or others is tāmasic | Austerity performed with foolish obstinacy, with self-torture, or to ruin another — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 17.20 | A gift without return to a worthy person is sāttvic | The gift given because it ought to be given, to one who can do nothing in return, at the right place and time, to a worthy person — is deemed sāttvic. | ☐ | ☐ | ☐ |
 |  | 17.21 | A gift seeking return or given grudgingly is rājasic | But the gift given expecting a return, or seeking fruit again, or reluctantly — is deemed rājasic. | ☐ | ☐ | ☐ |
 |  | 17.22 | A disrespectful gift at wrong time or place is tāmasic | The gift given at the wrong place and time, to unworthy persons, without respect and with contempt — is declared tāmasic. | ☐ | ☐ | ☐ |
-|  | 17.23 | Om Tat Sat: Brahman’s threefold designation | Om Tat Sat — this is the threefold designation of Brahman; by it were ordained of old the brāhmaṇas, the Vedas and the sacrifices. | ☐ | ☐ | ☐ |
-|  | 17.24 | Om: beginning prescribed sacred acts | Therefore, uttering Om, the acts of sacrifice, gift and austerity ordained by rule are begun, ever, by the knowers of Brahman. | ☐ | ☐ | ☐ |
-|  | 17.25 | Tat: without desire for fruit | Uttering Tat, without desiring fruit, are the acts of sacrifice, austerity and the various acts of giving performed by seekers of liberation. | ☐ | ☐ | ☐ |
-|  | 17.26 | Sat: reality and goodness | Sat is used in the sense of reality and goodness, and also in auspicious works, O Pārtha. | ☐ | ☐ | ☐ |
-|  | 17.27 | Firmness is also Sat | Steadfastness in sacrifice, austerity and giving is also called Sat; and action for the sake of that is called Sat. | ☐ | ☐ | ☐ |
-|  | 17.28 | Faithless acts are Asat | Whatever is offered or given without faith, whatever austerity is practised and whatever action is done without faith — is called Asat, O Pārtha; it is naught here or hereafter. | ☐ | ☐ | ☐ |
+|  | 17.23 | Om Tat Sat is the threefold name of Brahman | Om Tat Sat — this is the threefold designation of Brahman; by it were ordained of old the brāhmaṇas, the Vedas and the sacrifices. | ☐ | ☐ | ☐ |
+|  | 17.24 | Sacred acts begin with the utterance of Om | Therefore, uttering Om, the acts of sacrifice, gift and austerity ordained by rule are begun, ever, by the knowers of Brahman. | ☐ | ☐ | ☐ |
+|  | 17.25 | Seekers of liberation act without reward, saying Tat | Uttering Tat, without desiring fruit, are the acts of sacrifice, austerity and the various acts of giving performed by seekers of liberation. | ☐ | ☐ | ☐ |
+|  | 17.26 | Sat signifies reality, goodness and auspicious acts | Sat is used in the sense of reality and goodness, and also in auspicious works, O Pārtha. | ☐ | ☐ | ☐ |
+|  | 17.27 | Steadfastness in sacrifice, austerity and gifts is Sat | Steadfastness in sacrifice, austerity and giving is also called Sat; and action for the sake of that is called Sat. | ☐ | ☐ | ☐ |
+|  | 17.28 | Acts done without faith are called Asat | Whatever is offered or given without faith, whatever austerity is practised and whatever action is done without faith — is called Asat, O Pārtha; it is naught here or hereafter. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 18 — Mokṣa-Sannyāsa Yoga · verses 18.01–18.78 · 78 titles, 0 flagged

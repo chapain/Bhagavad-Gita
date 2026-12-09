@@ -428,7 +428,7 @@ const ch16Scripture = reviewedPart(16,'16.23'), ch16Destiny = reviewedPart(16,'1
 ok(ch16Scripture.descs.ne.includes('शास्त्रविधि छोडेर')
    && !ch16Scripture.descs.ne.includes('थाती राखेर')
    && ch16Scripture.descs.hi.includes('शास्त्रविधि छोड़कर')
-   && ch16Destiny.titles.ne === 'अधम गति' && ch16Destiny.descs.ne.includes('अधम गतिमा')
+   && ch16Destiny.titles.ne === 'बारम्बार आसुरी जन्म लिई उनीहरू अधम गतिमा पुग्छन्' && ch16Destiny.descs.ne.includes('अधम गतिमा')
    && reviewedPage(16).includes('Close hell’s gates and let scripture guide action'),
    'chapter 16 preserves the corrected scripture/destiny pearls while joining the practical exit');
 const ch18Teaching = reviewedTheme(18,'18.67'), ch18Listener = reviewedPart(18,'18.71');
