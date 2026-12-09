@@ -304,9 +304,9 @@ ok(ch2Intellect.titles.en === 'The intellect stands firm in samādhi'
    && reviewedPage(2).includes(ch2Intellect.titles.en),
    '2.53 identifies buddhi as intellect in all three titles');
 const ch3Hypocrite = reviewedPart(3,'3.06');
-ok(ch3Hypocrite.titles.en === 'Organs of action restrained, mind on sense-objects'
-   && ch3Hypocrite.titles.ne === 'कर्मेन्द्रियहरू रोकेर, मनमा विषयको चिन्तन'
-   && ch3Hypocrite.titles.hi === 'कर्मेन्द्रियाँ रोककर, मन में विषयों का चिंतन'
+ok(ch3Hypocrite.titles.en === 'He restrains action-organs but recalls sense-objects'
+   && ch3Hypocrite.titles.ne === 'ऊ कर्मेन्द्रिय रोक्छ तर मनमा विषय सम्झन्छ'
+   && ch3Hypocrite.titles.hi === 'वह कर्मेन्द्रियाँ रोकता है पर मन में विषय सोचता है'
    && ch3Hypocrite.descs.en.includes('restrains the organs of action')
    && ch3Hypocrite.descs.ne.includes('कर्मेन्द्रियहरूलाई रोकेर')
    && ch3Hypocrite.descs.hi.includes('कर्मेन्द्रियों को रोककर')
