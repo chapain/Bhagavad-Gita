@@ -3577,9 +3577,9 @@
         "hi": "तीन गुणों के अनुसार कर्म"
       },
       "descs": {
-        "en": "Sāttvic action is prescribed duty without attachment, liking, or hatred; rājasic action is strenuous and driven by desire or ego; tāmasic action begins in delusion, heedless of consequence, loss, or harm.",
-        "ne": "सात्त्विक कर्म राग-द्वेष र आसक्तिविना गरिने नियत कर्म हो; राजस कर्म कामना वा अहङ्कारले धेरै परिश्रमसाथ गरिन्छ; तामस कर्म परिणाम, हानि र हिंसा नहेरी मोहमा सुरु हुन्छ।",
-        "hi": "सात्त्विक कर्म राग-द्वेष और आसक्ति बिना किया नियत कर्म है; राजस कर्म कामना या अहंकार से बहुत परिश्रमपूर्वक होता है; तामस कर्म परिणाम, हानि और हिंसा न देखकर मोह में आरम्भ होता है।"
+        "en": "Sāttvic action is prescribed duty without attachment, liking, or hatred; rājasic action is strenuous and driven by desire or ego; tāmasic action begins in delusion, heedless of consequence, loss, harm, or one’s capacity.",
+        "ne": "सात्त्विक कर्म राग-द्वेष र आसक्तिविना गरिने नियत कर्म हो; राजस कर्म कामना वा अहङ्कारले धेरै परिश्रमसाथ गरिन्छ; तामस कर्म परिणाम, हानि, हिंसा र आफ्नो सामर्थ्य नहेरी मोहमा सुरु हुन्छ।",
+        "hi": "सात्त्विक कर्म राग-द्वेष और आसक्ति बिना किया नियत कर्म है; राजस कर्म कामना या अहंकार से बहुत परिश्रमपूर्वक होता है; तामस कर्म परिणाम, हानि, हिंसा और अपना सामर्थ्य न देखकर मोह में आरम्भ होता है।"
       },
       "parts": [
         {
@@ -6845,9 +6845,9 @@
         {
           "range": "18.44–18.44",
           "titles": {
-            "en": "The natural duties of the vaiśya and the śūdra",
-            "ne": "वैश्य र शूद्रका स्वभावजन्य कर्म",
-            "hi": "वैश्य और शूद्र के स्वभावजन्य कर्म"
+            "en": "Vaiśya: farming, cattle, trade; śūdra: service",
+            "ne": "वैश्यको कर्म खेती, गाईपालन र व्यापार; शूद्रको सेवा",
+            "hi": "वैश्य का कर्म खेती, गोपालन और व्यापार; शूद्र का सेवा"
           },
           "descs": {
             "en": "Agriculture, cattle-rearing, and trade are the natural duties of a vaiśya, while work of the nature of service is the natural duty of a śūdra.",
@@ -9579,7 +9579,7 @@
         {
           "range": "18.62–18.62",
           "titles": {
-            "en": "Take refuge in Him alone for supreme peace and abode",
+            "en": "Seek Him wholeheartedly for peace and eternal abode",
             "ne": "सर्वभावले उनैको शरण जाऊ; परम शान्ति र शाश्वत धाम पाऊ",
             "hi": "सर्वभाव से उन्हीं की शरण जा; परम शांति व शाश्वत धाम पा"
           },

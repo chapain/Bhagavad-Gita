@@ -29,9 +29,9 @@
         {
           "range": "17.01–17.01",
           "titles": {
-            "en": "What is the faith of those who worship without rule?",
-            "ne": "शास्त्रविधान छोडी श्रद्धाले पूज्नेहरूको निष्ठा के हो?",
-            "hi": "शास्त्र-विधान छोड़ श्रद्धा से पूजने वालों की निष्ठा क्या है?"
+            "en": "Faithful worship ignoring scripture: which guṇa?",
+            "ne": "शास्त्रविधान छोडी श्रद्धाले पूज्नेहरू कुन गुणमा छन्?",
+            "hi": "शास्त्र-विधान छोड़ श्रद्धा से पूजने वाले किस गुण में हैं?"
           },
           "descs": {
             "en": "Arjuna asks: those who set scripture aside yet worship with faith — what is their state: sattva, rajas or tamas?",
@@ -749,9 +749,9 @@
         "hi": "स्वयं को कष्ट देने वाला तप आसुरी है"
       },
       "descs": {
-        "en": "Driven by hypocrisy, ego, and desire, those who perform harsh, unscriptural austerities that torment the body’s elements and me dwelling within the body have a demoniac resolve.",
-        "ne": "दम्भ, अहङ्कार र कामनाले प्रेरित भई शास्त्रबाहिरको कठोर तपद्वारा शरीरका तत्त्व र शरीरभित्र बसेको मलाई पीडा दिनेहरूको निश्चय आसुरी जान।",
-        "hi": "दंभ, अहंकार और कामना से प्रेरित होकर शास्त्रविरुद्ध कठोर तप से शरीर के तत्त्वों और भीतर स्थित मुझे कष्ट देने वालों का संकल्प आसुरी जानो।"
+        "en": "Driven by hypocrisy, ego, and desire, those who perform harsh austerities not prescribed by scripture that torment the body’s elements and me dwelling within the body have a demoniac resolve.",
+        "ne": "दम्भ, अहङ्कार र कामनाले प्रेरित भई शास्त्रमा नबताइएको कठोर तपद्वारा शरीरका तत्त्व र शरीरभित्र बसेको मलाई पीडा दिनेहरूको निश्चय आसुरी जान।",
+        "hi": "दंभ, अहंकार और कामना से प्रेरित होकर शास्त्र में न बताए गए कठोर तप से शरीर के तत्त्वों और भीतर स्थित मुझे कष्ट देने वालों का संकल्प आसुरी जानो।"
       },
       "parts": [
         {
@@ -2152,9 +2152,9 @@
         "hi": "शरीर, वाणी और मन का तप"
       },
       "descs": {
-        "en": "Bodily austerity joins reverence, purity, and non-violence; speech is truthful, pleasant, and beneficial; mental austerity cultivates serenity, gentleness, self-control, and purity of heart.",
-        "ne": "शरीरको तपमा आदर, शुद्धता र अहिंसा पर्छन्; वाणी सत्य, प्रिय र हितकारी हुन्छ; मनको तपमा प्रसन्नता, सौम्यता, आत्मसंयम र भावशुद्धि पर्छन्।",
-        "hi": "शरीर के तप में आदर, शुद्धता और अहिंसा हैं; वाणी सत्य, प्रिय और हितकारी है; मन के तप में प्रसन्नता, सौम्यता, आत्मसंयम और भावशुद्धि हैं।"
+        "en": "Bodily austerity joins reverence, purity, and non-violence; speech causes no distress, is truthful, pleasant, and beneficial, and includes regular scriptural study; mental austerity cultivates serenity, gentleness, self-control, and purity of heart.",
+        "ne": "शरीरको तपमा आदर, शुद्धता र अहिंसा पर्छन्; वाणी अनुद्वेगकारी, सत्य, प्रिय र हितकारी हुन्छ र स्वाध्याय पनि वाणीको तप हो; मनको तपमा प्रसन्नता, सौम्यता, आत्मसंयम र भावशुद्धि पर्छन्।",
+        "hi": "शरीर के तप में आदर, शुद्धता और अहिंसा हैं; वाणी अनुद्वेगकारी, सत्य, प्रिय और हितकारी है और स्वाध्याय भी वाणी का तप है; मन के तप में प्रसन्नता, सौम्यता, आत्मसंयम और भावशुद्धि हैं।"
       },
       "parts": [
         {
@@ -2317,9 +2317,9 @@
         {
           "range": "17.15–17.15",
           "titles": {
-            "en": "Truthful and beneficial speech is austerity of speech",
-            "ne": "सत्य र हितकारी वचन वाणीको तप हो",
-            "hi": "सत्य और हितकारी वचन वाणी का तप है"
+            "en": "Truthful, pleasant and helpful speech is austerity",
+            "ne": "सत्य, प्रिय र हितकारी वचन वाणीको तप हो",
+            "hi": "सत्य, प्रिय और हितकारी वचन वाणी का तप है"
           },
           "descs": {
             "en": "Austerity of speech: speech that causes no distress, is truthful, pleasant and beneficial, with regular scriptural study.",
