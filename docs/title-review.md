@@ -589,98 +589,98 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 12.01 | Devotees or worshippers of the unmanifest: who excels? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the best knowers of yoga? | ☐ | ☐ | ☐ |
-|  | 12.02 | Those who worship with supreme faith are most united | The Blessed Lord said: Those who, fixing their minds on me, ever united, worship me with supreme faith — them I deem the most yoked. | ☐ | ☐ | ☐ |
+|  | 12.01 | Who excels: your devotees or the unmanifest’s seekers? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the best knowers of yoga? | ☐ | ☐ | ☐ |
+|  | 12.02 | I deem those who worship me with faith most united | The Blessed Lord said: Those who, fixing their minds on me, ever united, worship me with supreme faith — them I deem the most yoked. | ☐ | ☐ | ☐ |
 |  | 12.03 | Some worship the imperishable unmanifest | But those who worship the imperishable, the indefinable, the unmanifest — the all-pervading, unthinkable, unchanging, immovable, eternal — | ☐ | ☐ | ☐ |
 |  | 12.04 | Self-controlled, equal, caring for all, they reach me | — controlling all the senses, of equal mind everywhere, rejoicing in the welfare of all beings — they too reach me. | ☐ | ☐ | ☐ |
-|  | 12.05 | Greater is the toil of those set on the unmanifest | Greater is the toil of those whose minds are attached to the unmanifest; the unmanifest goal is hard to attain by embodied beings. | ☐ | ☐ | ☐ |
-|  | 12.06 | Those who surrender all actions to me | But those who surrender all actions to me, intent on me, worshipping me with undivided yoga and meditating on me, | ☐ | ☐ | ☐ |
+|  | 12.05 | The unmanifest is harder for embodied beings to reach | Greater is the toil of those whose minds are attached to the unmanifest; the unmanifest goal is hard to attain by embodied beings. | ☐ | ☐ | ☐ |
+|  | 12.06 | Some offer me all actions and meditate on me | But those who surrender all actions to me, intent on me, worshipping me with undivided yoga and meditating on me, | ☐ | ☐ | ☐ |
 |  | 12.07 | I soon deliver them from the ocean of death | — for them, whose minds are fixed on me, O Pārtha, I swiftly become the deliverer from the ocean of death and rebirth. | ☐ | ☐ | ☐ |
 |  | 12.08 | Fix mind and intellect in me; you will live in me | Fix your mind on me alone; establish your intellect in me; then you shall live in me alone — of this there is no doubt. | ☐ | ☐ | ☐ |
-|  | 12.09 | Then seek me by repeated practice | If you cannot fix your mind steadily on me, then by the yoga of practice seek to reach me, O Dhanañjaya. | ☐ | ☐ | ☐ |
-|  | 12.10 | If not, work for my sake | If you are unable to practise even that, be devoted to working for me; even performing actions for my sake, you shall attain perfection. | ☐ | ☐ | ☐ |
-|  | 12.11 | If not even that, renounce the fruit | If you cannot do even this, then, taking refuge in my yoga, renounce the fruit of all actions — with the self controlled. | ☐ | ☐ | ☐ |
+|  | 12.09 | If your mind cannot stay on me, practise to reach me | If you cannot fix your mind steadily on me, then by the yoga of practice seek to reach me, O Dhanañjaya. | ☐ | ☐ | ☐ |
+|  | 12.10 | If practice is too hard, work for my sake | If you are unable to practise even that, be devoted to working for me; even performing actions for my sake, you shall attain perfection. | ☐ | ☐ | ☐ |
+|  | 12.11 | If unable to work for me, renounce all action’s fruit | If you cannot do even this, then, taking refuge in my yoga, renounce the fruit of all actions — with the self controlled. | ☐ | ☐ | ☐ |
 |  | 12.12 | Fruit-renunciation beats meditation; peace follows | Better indeed is knowledge than practice; better than knowledge is meditation; better than meditation is renunciation of the fruit of action — for from renunciation comes peace, immediately. | ☐ | ☐ | ☐ |
-|  | 12.13 | Hating no being, friendly and compassionate | He who hates no being, is friendly and compassionate, free from possessiveness and ego, equal in pleasure and pain, forgiving — | ☐ | ☐ | ☐ |
-|  | 12.14 | Ever content, resolved, given to me | — ever content, a yogi, self-controlled, of firm resolve, mind and intellect offered to me — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.15 | Neither disturbs the world nor is disturbed by it | He by whom the world is not disturbed, and who is not disturbed by the world — freed from joy, anger, fear and anxiety — he is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.16 | Unattached, pure, capable, untroubled | He who is free from expectation, pure, capable, indifferent, free from anxiety, renouncing all undertakings — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.17 | Neither joy, hate, grief nor desire: my dear devotee | He who neither rejoices nor hates, neither grieves nor desires, renouncing good and evil — that devoted one is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.18 | Equal to friend and foe, honour and dishonour | Equal to friend and foe, to honour and dishonour, to cold and heat, pleasure and pain, free from attachment — | ☐ | ☐ | ☐ |
-|  | 12.19 | Silent, satisfied with anything | — equal in blame and praise, silent, content with anything, homeless, of steady mind, full of devotion — that man is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.20 | They who follow this immortal dharma are dearest | But those who follow this immortal dharma, as declared, with faith, making me the supreme goal — those devotees are exceedingly dear to me. | ☐ | ☐ | ☐ |
+|  | 12.13 | The devotee is kind, compassionate and free of hate | He who hates no being, is friendly and compassionate, free from possessiveness and ego, equal in pleasure and pain, forgiving — | ☐ | ☐ | ☐ |
+|  | 12.14 | My content and steadfast devotee is dear to me | — ever content, a yogi, self-controlled, of firm resolve, mind and intellect offered to me — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.15 | One untroubled by and not troubling the world is dear | He by whom the world is not disturbed, and who is not disturbed by the world — freed from joy, anger, fear and anxiety — he is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.16 | My pure, capable and untroubled devotee is dear to me | He who is free from expectation, pure, capable, indifferent, free from anxiety, renouncing all undertakings — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.17 | My devotee free of joy, hate and grief is dear to me | He who neither rejoices nor hates, neither grieves nor desires, renouncing good and evil — that devoted one is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.18 | A devotee sees friend, foe, honour and shame alike | Equal to friend and foe, to honour and dishonour, to cold and heat, pleasure and pain, free from attachment — | ☐ | ☐ | ☐ |
+|  | 12.19 | My silent, content and steadfast devotee is dear to me | — equal in blame and praise, silent, content with anything, homeless, of steady mind, full of devotion — that man is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.20 | Those following this immortal dharma are dearest to me | But those who follow this immortal dharma, as declared, with faith, making me the supreme goal — those devotees are exceedingly dear to me. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 13 — Kṣetra-Kṣetrajña-Vibhāga Yoga · verses 13.01–13.34 · 34 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 13.01 | The body is the field; its knower is field-knower | The Blessed Lord said: This body, O son of Kuntī, is called the field; he who knows it, the wise call the knower of the field. | ☐ | ☐ | ☐ |
+|  | 13.01 | The body is the field; its knower is the field-knower | The Blessed Lord said: This body, O son of Kuntī, is called the field; he who knows it, the wise call the knower of the field. | ☐ | ☐ | ☐ |
 |  | 13.02 | Know me as knower in all fields; this is knowledge | Know me also as the knower of the field in all fields, O Bhārata; the knowledge of the field and its knower is deemed by me true knowledge. | ☐ | ☐ | ☐ |
-|  | 13.03 | Hear in brief what the field is | What the field is, what it is like, what its modifications, from what it arises, and who he is and what his powers — hear all this from me in brief. | ☐ | ☐ | ☐ |
-|  | 13.04 | Sung by the seers | Sung by the seers in many ways, in diverse meters, and in the aphorisms of Brahman, with reasons, well-decided — | ☐ | ☐ | ☐ |
-|  | 13.05 | The elements of the field | — the great elements, ego, intellect, the unmanifest, the ten senses and the one, the five objects of the senses, | ☐ | ☐ | ☐ |
-|  | 13.06 | Desire and aversion | — desire, aversion, pleasure, pain, the body, consciousness and constancy: this field, with its modifications, has been declared in brief. | ☐ | ☐ | ☐ |
-|  | 13.07 | Humility, non-violence, service to the teacher | Humility, modesty, non-violence, forbearance, uprightness, service to the teacher, purity, steadfastness, self-control, | ☐ | ☐ | ☐ |
-|  | 13.08 | Dispassion; see pain in birth, death, age, illness | — dispassion toward the objects of the senses, absence of ego, and the perception of the evil of suffering in birth, death, old age and disease, | ☐ | ☐ | ☐ |
-|  | 13.09 | Non-attachment and evenness | — non-attachment, non-clinging to son, wife, home and the like, constant even-mindedness toward the pleasant and unpleasant, | ☐ | ☐ | ☐ |
-|  | 13.10 | Unwavering devotion, delight in solitude | — unwavering devotion to me through undivided yoga, delight in solitude, distaste for the company of men, | ☐ | ☐ | ☐ |
-|  | 13.11 | The aim of truth-knowledge | — constant commitment to Self-knowledge, and insight into the purpose of the knowledge of truth: this is declared knowledge; what is other than this is ignorance. | ☐ | ☐ | ☐ |
-|  | 13.12 | Know the beginningless Brahman and attain immortality | I shall declare the object of knowledge, knowing which one tastes immortality — the beginningless supreme Brahman, which is called neither being nor non-being. | ☐ | ☐ | ☐ |
-|  | 13.13 | All hands, all feet | With hands and feet everywhere, with eyes, heads and faces everywhere, with ears everywhere — it stands, pervading all in the world. | ☐ | ☐ | ☐ |
-|  | 13.14 | Without senses, yet the enjoyer | Appearing with all the attributes of the senses, yet devoid of all senses; unattached, yet upholding all; without guṇas, yet enjoying the guṇas. | ☐ | ☐ | ☐ |
-|  | 13.15 | Within and without, far and near | It is within and without all beings; it is unmoving and moving; being subtle, it is unknowable — it is far away, and yet near. | ☐ | ☐ | ☐ |
-|  | 13.16 | Undivided, yet appearing divided among beings | It is undivided, yet appears as if divided among beings; that is to be known as the supporter of beings, the devourer and the creator. | ☐ | ☐ | ☐ |
-|  | 13.17 | The light of lights | It is the light of lights, declared beyond darkness — knowledge, the object of knowledge, and the goal of knowledge, seated in the heart of all. | ☐ | ☐ | ☐ |
+|  | 13.03 | Hear from me briefly of the field and its knower | What the field is, what it is like, what its modifications, from what it arises, and who he is and what his powers — hear all this from me in brief. | ☐ | ☐ | ☐ |
+|  | 13.04 | Sages have sung this teaching in many ways | Sung by the seers in many ways, in diverse meters, and in the aphorisms of Brahman, with reasons, well-decided — | ☐ | ☐ | ☐ |
+|  | 13.05 | Elements, senses and mind belong to the field | — the great elements, ego, intellect, the unmanifest, the ten senses and the one, the five objects of the senses, | ☐ | ☐ | ☐ |
+|  | 13.06 | Desire, aversion and feeling are the field’s changes | — desire, aversion, pleasure, pain, the body, consciousness and constancy: this field, with its modifications, has been declared in brief. | ☐ | ☐ | ☐ |
+|  | 13.07 | Humility, non-violence and service are knowledge | Humility, modesty, non-violence, forbearance, uprightness, service to the teacher, purity, steadfastness, self-control, | ☐ | ☐ | ☐ |
+|  | 13.08 | Dispassion and seeing life’s suffering are knowledge | — dispassion toward the objects of the senses, absence of ego, and the perception of the evil of suffering in birth, death, old age and disease, | ☐ | ☐ | ☐ |
+|  | 13.09 | Non-attachment and evenness are part of knowledge | — non-attachment, non-clinging to son, wife, home and the like, constant even-mindedness toward the pleasant and unpleasant, | ☐ | ☐ | ☐ |
+|  | 13.10 | Steadfast devotion to me and solitude are knowledge | — unwavering devotion to me through undivided yoga, delight in solitude, distaste for the company of men, | ☐ | ☐ | ☐ |
+|  | 13.11 | Self-knowledge and insight into truth are knowledge | — constant commitment to Self-knowledge, and insight into the purpose of the knowledge of truth: this is declared knowledge; what is other than this is ignorance. | ☐ | ☐ | ☐ |
+|  | 13.12 | Knowing beginningless Brahman, one tastes immortality | I shall declare the object of knowledge, knowing which one tastes immortality — the beginningless supreme Brahman, which is called neither being nor non-being. | ☐ | ☐ | ☐ |
+|  | 13.13 | Brahman pervades all, with hands and feet everywhere | With hands and feet everywhere, with eyes, heads and faces everywhere, with ears everywhere — it stands, pervading all in the world. | ☐ | ☐ | ☐ |
+|  | 13.14 | Brahman sustains all, yet is without senses or guṇas | Appearing with all the attributes of the senses, yet devoid of all senses; unattached, yet upholding all; without guṇas, yet enjoying the guṇas. | ☐ | ☐ | ☐ |
+|  | 13.15 | Brahman is within and without, far and near | It is within and without all beings; it is unmoving and moving; being subtle, it is unknowable — it is far away, and yet near. | ☐ | ☐ | ☐ |
+|  | 13.16 | Brahman is undivided, yet appears divided in beings | It is undivided, yet appears as if divided among beings; that is to be known as the supporter of beings, the devourer and the creator. | ☐ | ☐ | ☐ |
+|  | 13.17 | The light of lights dwells in the hearts of all | It is the light of lights, declared beyond darkness — knowledge, the object of knowledge, and the goal of knowledge, seated in the heart of all. | ☐ | ☐ | ☐ |
 |  | 13.18 | Field, knowledge and knowable: my devotee knows | Thus the field, knowledge and the knowable have been declared in brief; my devotee, knowing this, attains my being. | ☐ | ☐ | ☐ |
-|  | 13.19 | Both prakṛti and puruṣa are beginningless | Know prakṛti and puruṣa both as beginningless; and know the modifications and the guṇas as born of prakṛti. | ☐ | ☐ | ☐ |
+|  | 13.19 | Know prakṛti and puruṣa as beginningless | Know prakṛti and puruṣa both as beginningless; and know the modifications and the guṇas as born of prakṛti. | ☐ | ☐ | ☐ |
 |  | 13.20 | Nature acts; puruṣa experiences pleasure and pain | Prakṛti is declared the cause in the agency of effect and cause; puruṣa is declared the cause of the enjoyment of pleasure and pain. | ☐ | ☐ | ☐ |
-|  | 13.21 | Attachment to the guṇas causes birth | Puruṣa, seated in prakṛti, enjoys the guṇas born of prakṛti; attachment to the guṇas is the cause of birth in good and evil wombs. | ☐ | ☐ | ☐ |
-|  | 13.22 | The witness and Lord | The witness, the approver, the sustainer, the enjoyer, the great Lord — and called the supreme Self: this supreme puruṣa in the body. | ☐ | ☐ | ☐ |
+|  | 13.21 | Attachment to guṇas causes birth in different wombs | Puruṣa, seated in prakṛti, enjoys the guṇas born of prakṛti; attachment to the guṇas is the cause of birth in good and evil wombs. | ☐ | ☐ | ☐ |
+|  | 13.22 | The supreme Self in the body is witness and Lord | The witness, the approver, the sustainer, the enjoyer, the great Lord — and called the supreme Self: this supreme puruṣa in the body. | ☐ | ☐ | ☐ |
 |  | 13.23 | Knowing puruṣa and prakṛti, one is not reborn | He who thus knows puruṣa and prakṛti with its guṇas — whatever his way of life, he is not born again. | ☐ | ☐ | ☐ |
-|  | 13.24 | Beholding the Self by meditation, knowledge, or action | Some see the Self within the self by the self through meditation; others by the yoga of knowledge; still others by the yoga of action. | ☐ | ☐ | ☐ |
-|  | 13.25 | Crossing beyond death by hearing with faith | Others, not knowing thus, worship after hearing from others; and they too cross beyond death, devoted to what they have heard. | ☐ | ☐ | ☐ |
+|  | 13.24 | Some see the Self by meditation, knowledge or action | Some see the Self within the self by the self through meditation; others by the yoga of knowledge; still others by the yoga of action. | ☐ | ☐ | ☐ |
+|  | 13.25 | Those who worship after hearing also cross death | Others, not knowing thus, worship after hearing from others; and they too cross beyond death, devoted to what they have heard. | ☐ | ☐ | ☐ |
 |  | 13.26 | All beings arise from union of field and its knower | Whatever being is born, moving or unmoving — know it, O bull of the Bhāratas, to be from the union of the field and its knower. | ☐ | ☐ | ☐ |
 |  | 13.27 | Seeing the Lord alike in all, he truly sees | He who sees the supreme Lord standing equally in all beings, not perishing as they perish — he truly sees. | ☐ | ☐ | ☐ |
 |  | 13.28 | Seeing the Lord equally, one does not harm the Self | For seeing the Lord equally established everywhere, he does not harm the Self by the self; therefore he attains the supreme goal. | ☐ | ☐ | ☐ |
-|  | 13.29 | Prakṛti acts, the Self does nothing | He who sees that all actions are performed by prakṛti, and the Self as the non-doer — he truly sees. | ☐ | ☐ | ☐ |
+|  | 13.29 | Prakṛti acts; the Self is the non-doer | He who sees that all actions are performed by prakṛti, and the Self as the non-doer — he truly sees. | ☐ | ☐ | ☐ |
 |  | 13.30 | Seeing the many in one, one becomes Brahman | When he sees the manifold states of beings resting in the One and spread out from it alone — then he attains Brahman. | ☐ | ☐ | ☐ |
-|  | 13.31 | Without beginning or guṇas, it does not act | O son of Kuntī, because it is beginningless and without guṇas, this supreme Self is imperishable — though dwelling in the body, it neither acts nor is stained. | ☐ | ☐ | ☐ |
-|  | 13.32 | As space is unstained, so the Self in the body | As the all-pervading space is not stained, being subtle, so the Self, present in every body, is not stained. | ☐ | ☐ | ☐ |
+|  | 13.31 | The beginningless Self neither acts nor is stained | O son of Kuntī, because it is beginningless and without guṇas, this supreme Self is imperishable — though dwelling in the body, it neither acts nor is stained. | ☐ | ☐ | ☐ |
+|  | 13.32 | Like space, the Self in every body remains unstained | As the all-pervading space is not stained, being subtle, so the Self, present in every body, is not stained. | ☐ | ☐ | ☐ |
 |  | 13.33 | The knower lights the field as the sun the world | As the one sun illumines this whole world, so the knower of the field illumines the whole field, O Bhārata. | ☐ | ☐ | ☐ |
-|  | 13.34 | Know field, knower and freedom from nature | Those who thus know, with the eye of knowledge, the distinction between the field and its knower, and the liberation of beings from prakṛti — they reach the supreme. | ☐ | ☐ | ☐ |
+|  | 13.34 | Knowing field and knower, one reaches the supreme | Those who thus know, with the eye of knowledge, the distinction between the field and its knower, and the liberation of beings from prakṛti — they reach the supreme. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 14 — Guṇa-Traya-Vibhāga Yoga · verses 14.01–14.27 · 27 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 14.01 | Hear again the supreme knowledge that frees | The Blessed Lord said: I will again declare the supreme knowledge, the best of all knowledges — knowing which all the sages have gone from here to the highest perfection. | ☐ | ☐ | ☐ |
-|  | 14.02 | Not born at creation, undisturbed at dissolution | Taking refuge in this knowledge, they attain unity with my being; they are not born at creation, nor are they troubled at dissolution. | ☐ | ☐ | ☐ |
-|  | 14.03 | Brahman is my womb; I place the seed | My womb is the great Brahman; in it I place the seed — from that comes the birth of all beings, O Bhārata. | ☐ | ☐ | ☐ |
-|  | 14.04 | All wombs, my seed | Whatever forms arise in any womb, O son of Kuntī — the great Brahman is their womb, and I am the father who gives the seed. | ☐ | ☐ | ☐ |
+|  | 14.01 | I will again teach the supreme knowledge of the sages | The Blessed Lord said: I will again declare the supreme knowledge, the best of all knowledges — knowing which all the sages have gone from here to the highest perfection. | ☐ | ☐ | ☐ |
+|  | 14.02 | No birth at creation, no distress at dissolution | Taking refuge in this knowledge, they attain unity with my being; they are not born at creation, nor are they troubled at dissolution. | ☐ | ☐ | ☐ |
+|  | 14.03 | Brahman is my womb; I place the seed of all beings | My womb is the great Brahman; in it I place the seed — from that comes the birth of all beings, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 14.04 | Brahman is the womb; I am the seed-giving father | Whatever forms arise in any womb, O son of Kuntī — the great Brahman is their womb, and I am the father who gives the seed. | ☐ | ☐ | ☐ |
 |  | 14.05 | Sattva, rajas and tamas bind the embodied Self | Sattva, rajas and tamas — the qualities born of prakṛti — bind the imperishable embodied one in the body, O mighty-armed one. | ☐ | ☐ | ☐ |
 |  | 14.06 | Sattva binds by happiness and knowledge | Of these, sattva, being pure, illumines and is free from disease; it binds by attachment to happiness and to knowledge, O sinless one. | ☐ | ☐ | ☐ |
 |  | 14.07 | Rajas binds by attachment to action | Know rajas as of the nature of passion, born of thirst and attachment; it binds the embodied one by attachment to action, O son of Kuntī. | ☐ | ☐ | ☐ |
 |  | 14.08 | Tamas binds by sloth and sleep | Know tamas as born of ignorance, deluding all embodied beings; it binds by heedlessness, sloth and sleep, O Bhārata. | ☐ | ☐ | ☐ |
-|  | 14.09 | Sattva: joy; rajas: action; tamas: heedlessness | Sattva attaches to happiness, rajas to action, O Bhārata; tamas, covering knowledge, attaches to heedlessness. | ☐ | ☐ | ☐ |
+|  | 14.09 | Sattva binds to joy, rajas to work, tamas to neglect | Sattva attaches to happiness, rajas to action, O Bhārata; tamas, covering knowledge, attaches to heedlessness. | ☐ | ☐ | ☐ |
 |  | 14.10 | The guṇas overpower one another | O Bhārata, sattva arises by overpowering rajas and tamas; so rajas arises by overpowering sattva and tamas; and so tamas, overpowering both. | ☐ | ☐ | ☐ |
 |  | 14.11 | The light of knowledge signals rising sattva | When the light of knowledge shines through all the gates of this body, then know that sattva has grown. | ☐ | ☐ | ☐ |
 |  | 14.12 | Greed, activity and craving arise with rajas | Greed, activity, the undertaking of works, restlessness and longing arise when rajas has grown, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
 |  | 14.13 | Darkness, heedlessness and delusion grow with tamas | Darkness, inertia, heedlessness and delusion arise when tamas has grown, O joy of the Kurus. | ☐ | ☐ | ☐ |
 |  | 14.14 | Dying in sattva, one reaches the pure worlds | If the embodied one meets death when sattva prevails, he attains the pure worlds of the knowers of the highest. | ☐ | ☐ | ☐ |
-|  | 14.15 | Dying in rajas or tamas brings corresponding births | Dying in rajas, one is born among those attached to action; dying in tamas, one is born in the wombs of the deluded. | ☐ | ☐ | ☐ |
-|  | 14.16 | The fruits: purity, sorrow, ignorance | They say the fruit of good action is pure and sāttvic; the fruit of rajas is sorrow; the fruit of tamas is ignorance. | ☐ | ☐ | ☐ |
-|  | 14.17 | Knowledge, greed and delusion, each in turn | From sattva arises knowledge; from rajas, greed; from tamas arise heedlessness and delusion, and also ignorance. | ☐ | ☐ | ☐ |
+|  | 14.15 | Death in rajas or tamas brings corresponding births | Dying in rajas, one is born among those attached to action; dying in tamas, one is born in the wombs of the deluded. | ☐ | ☐ | ☐ |
+|  | 14.16 | Good acts yield purity; rajas sorrow, tamas ignorance | They say the fruit of good action is pure and sāttvic; the fruit of rajas is sorrow; the fruit of tamas is ignorance. | ☐ | ☐ | ☐ |
+|  | 14.17 | Sattva gives knowledge, rajas greed, tamas delusion | From sattva arises knowledge; from rajas, greed; from tamas arise heedlessness and delusion, and also ignorance. | ☐ | ☐ | ☐ |
 |  | 14.18 | Sattva rises, rajas stays midway, tamas descends | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, sunk in the lowest qualities, go downward. | ☐ | ☐ | ☐ |
 |  | 14.19 | Seeing guṇas act, knowing beyond, one reaches me | When the seer perceives no agent other than the guṇas, and knows what is beyond them, he attains my being. | ☐ | ☐ | ☐ |
-|  | 14.20 | Beyond the guṇas, freed from birth and death | Transcending these three guṇas that give rise to the body, freed from birth, death, old age and sorrow, the embodied one tastes immortality. | ☐ | ☐ | ☐ |
-|  | 14.21 | What are the signs and way beyond the guṇas? | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
-|  | 14.22 | Light, activity, delusion: neither hate nor crave | The Blessed Lord said: He who neither hates illumination, activity and delusion when they arise, nor longs for them when they cease, O Pāṇḍava, | ☐ | ☐ | ☐ |
-|  | 14.23 | Seated like a witness | — seated as one indifferent, unshaken by the guṇas, thinking 'the guṇas act' and abiding unmoved — | ☐ | ☐ | ☐ |
+|  | 14.20 | Beyond the guṇas, one is freed and tastes immortality | Transcending these three guṇas that give rise to the body, freed from birth, death, old age and sorrow, the embodied one tastes immortality. | ☐ | ☐ | ☐ |
+|  | 14.21 | What marks the guṇa-free; how do they act and cross? | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
+|  | 14.22 | He neither hates nor craves light, action or delusion | The Blessed Lord said: He who neither hates illumination, activity and delusion when they arise, nor longs for them when they cease, O Pāṇḍava, | ☐ | ☐ | ☐ |
+|  | 14.23 | Unmoved, he knows that the guṇas alone are acting | — seated as one indifferent, unshaken by the guṇas, thinking 'the guṇas act' and abiding unmoved — | ☐ | ☐ | ☐ |
 |  | 14.24 | Even in pleasure and pain; clod, stone and gold alike | — equal in pleasure and pain, self-abiding, to whom a clod, stone and gold are alike, equal to the pleasant and unpleasant, firm, equal in blame and praise of oneself — | ☐ | ☐ | ☐ |
-|  | 14.25 | Equal in honour and dishonour | — equal in honour and dishonour, equal to the sides of friend and foe, renouncing all undertakings — he is said to have transcended the guṇas. | ☐ | ☐ | ☐ |
-|  | 14.26 | Undivided devotion transcends guṇas toward Brahman | He who serves me with the unwavering yoga of devotion — transcending these guṇas, he becomes fit to become Brahman. | ☐ | ☐ | ☐ |
+|  | 14.25 | Equal in honour and dishonour, he transcends guṇas | — equal in honour and dishonour, equal to the sides of friend and foe, renouncing all undertakings — he is said to have transcended the guṇas. | ☐ | ☐ | ☐ |
+|  | 14.26 | Serving me with devotion, one transcends the guṇas | He who serves me with the unwavering yoga of devotion — transcending these guṇas, he becomes fit to become Brahman. | ☐ | ☐ | ☐ |
 |  | 14.27 | I am the foundation of Brahman and eternal bliss | For I am the support of Brahman, of immortality and the imperishable, of eternal dharma and of absolute bliss. | ☐ | ☐ | ☐ |
 
 
