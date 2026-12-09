@@ -133,7 +133,7 @@ want them to survive a regeneration.
 |  | 2.26 | Even if the Self is born and dies, do not grieve | But even if you think the Self is perpetually born and perpetually dies, O mighty-armed one, even then you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.27 | Death is certain for the born; birth for the dead | For death is certain for the born, and birth is certain for the dead. Therefore, in an unavoidable matter, you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.28 | Beings are unmanifest at the beginning and end | All beings are unmanifest in their beginning, manifest in their middle, and unmanifest again in their end. What is there to lament, O Bhārata? | ☐ | ☐ | ☐ |
-|  | 2.29 | The Self is wondrous, yet hard to know | One sees the Self as a wonder, another speaks of it as a wonder, another hears of it as a wonder — and even having heard, no one truly knows it. | ☐ | ☐ | ☐ |
+|  | 2.29 | The Self is wondrous, yet hard to know | One sees the Self as a wonder, another speaks of it as a wonder, and another hears of it as a wonder; yet someone does not know it even after hearing. | ☐ | ☐ | ☐ |
 |  | 2.30 | Grieve for no being | The embodied Self in the body of everyone is eternally inviolable, O Bhārata. Therefore you should not grieve for any being. | ☐ | ☐ | ☐ |
 |  | 2.31 | For a kṣatriya, nothing is better than a righteous war | Considering also your own dharma, you should not waver; for a kṣatriya, nothing is better than a righteous war. | ☐ | ☐ | ☐ |
 |  | 2.32 | A righteous war is an open gate to heaven | Happy are the kṣatriyas, O Pārtha, who obtain such a war — come of its own accord, an open door to heaven. | ☐ | ☐ | ☐ |
