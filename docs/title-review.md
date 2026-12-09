@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-08, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-09, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -786,7 +786,7 @@ want them to survive a regeneration.
 |  | 18.06 | Perform these acts unattached; renounce their fruits | But even these actions should be performed, giving up attachment and the fruits, O Pārtha — this is my certain and best conviction. | ☐ | ☐ | ☐ |
 |  | 18.07 | Giving up duty through delusion is tāmasic | The renunciation of prescribed action is not proper; abandoning it through delusion is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.08 | Giving it up from fear of pain is rājasic | He who gives up action because it brings pain, from fear of bodily suffering — performing the rājasic abandonment, he does not gain the fruit of renunciation. | ☐ | ☐ | ☐ |
-|  | 18.09 | Doing it because it ought to be done | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
+|  | 18.09 | Doing duty without attachment or fruit is sāttvic | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
 |  | 18.10 | Unpleasant acts not hated, pleasant ones not clung to | The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unpleasant action nor clings to pleasant. | ☐ | ☐ | ☐ |
 |  | 18.11 | The embodied cannot abandon action; renounce its fruit | Indeed, the embodied one cannot give up all actions entirely; but he who gives up the fruit of action is called a true renouncer. | ☐ | ☐ | ☐ |
 |  | 18.12 | Threefold fruit follows non-renouncers, not renouncers | The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer. | ☐ | ☐ | ☐ |
@@ -795,13 +795,13 @@ want them to survive a regeneration.
 |  | 18.15 | Five causes underlie action of body, speech and mind | Whatever action a man undertakes with body, speech or mind — rightly or wrongly — these five are its causes. | ☐ | ☐ | ☐ |
 |  | 18.16 | Seeing the Self alone as the doer is mistaken | That being so, he who — wrong-minded and with imperfect understanding — sees the Self alone as the agent, does not truly see. | ☐ | ☐ | ☐ |
 |  | 18.17 | Ego-free, he neither kills nor is bound | He whose mind is free from ego, whose intellect is not stained — though he slays these worlds, he slays not, nor is bound. | ☐ | ☐ | ☐ |
-|  | 18.18 | Knowledge, action, agent | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action. | ☐ | ☐ | ☐ |
+|  | 18.18 | The threefold impulse and threefold basis of action | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action. | ☐ | ☐ | ☐ |
 |  | 18.19 | Knowledge, action, agent: threefold by the guṇas | Knowledge, action and agent are declared threefold by the distinction of the guṇas — hear them as they are in the enumeration of the guṇas. | ☐ | ☐ | ☐ |
 |  | 18.20 | Sāttvic knowledge sees the undivided in all beings | That knowledge by which one sees one imperishable being in all beings, undivided in the divided — know that as sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.21 | Rājasic knowledge sees beings as separate | But the knowledge that sees manifold and distinct states of being in all beings — know that as rājasic. | ☐ | ☐ | ☐ |
-|  | 18.22 | Irrational, clinging to a part | And the knowledge that clings to one single effect as if it were the whole, without reason, without truth, trivial — is declared tāmasic. | ☐ | ☐ | ☐ |
+|  | 18.22 | Tāmasic knowledge clings blindly to a single part | And the knowledge that clings to one single effect as if it were the whole, without reason, without truth, trivial — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.23 | Sāttvic action seeks no fruit | Action done as prescribed, without attachment, without desire or aversion, by one who seeks no fruit — is declared sāttvic. | ☐ | ☐ | ☐ |
-|  | 18.24 | Rājasic action serves desire | But action done with great effort, by one seeking the fulfilment of desires or full of ego — is declared rājasic. | ☐ | ☐ | ☐ |
+|  | 18.24 | Rājasic action is done with strain for desire or ego | But action done with great effort, by one seeking the fulfilment of desires or full of ego — is declared rājasic. | ☐ | ☐ | ☐ |
 |  | 18.25 | Tāmasic action ignores consequences, loss and harm | Action begun through delusion, heedless of consequence, of ruin and injury, and of one's own capacity — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.26 | Sāttvic agent: detached, steady in success or failure | The agent free from attachment, free from ego, firm and zealous, unmoved by success and failure — is declared sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.27 | Rājasic agent: greedy, swayed by joy and grief | The agent full of passion, longing for the fruit of action, greedy, cruel, impure, moved by joy and sorrow — is declared rājasic. | ☐ | ☐ | ☐ |
@@ -812,11 +812,11 @@ want them to survive a regeneration.
 |  | 18.32 | Tāmasic intellect takes wrong for right | O Pārtha, the intellect that, enveloped in darkness, takes wrong for right and sees all things perversely — is tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.33 | Sāttvic resolve steadies mind, breath and senses | The unwavering fortitude by which one holds, through yoga, the activities of the mind, breath and senses — that, O Pārtha, is sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.34 | Rājasic resolve clings to duty, desire and wealth | But the fortitude by which one holds to duty, pleasure and wealth, attached and desiring fruit — that, O Arjuna, is rājasic, O Pārtha. | ☐ | ☐ | ☐ |
-|  | 18.35 | Holds on to sleep and fear | The fortitude by which a dull man does not give up sleep, fear, grief, despair and arrogance — that, O Pārtha, is tāmasic. | ☐ | ☐ | ☐ |
+|  | 18.35 | Tāmasic resolve clings to sleep, fear, grief and pride | The fortitude by which a dull man does not give up sleep, fear, grief, despair and arrogance — that, O Pārtha, is tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.36 | The threefold happiness | Hear now from me, O bull of the Bhāratas, the threefold happiness — that in which one rejoices by practice and reaches the end of suffering. | ☐ | ☐ | ☐ |
 |  | 18.37 | Poison at first, nectar at the end | That which is like poison at first and nectar at the end — born of the clarity of the intellect concerning the Self — is declared sāttvic happiness. | ☐ | ☐ | ☐ |
 |  | 18.38 | Sweet at first, poison at last | The happiness from the contact of the senses with their objects, like nectar at first and like poison at the end — is declared rājasic. | ☐ | ☐ | ☐ |
-|  | 18.39 | Delusive from beginning to end | The happiness that deludes the soul at first and at the end, born of sleep, sloth and heedlessness — is declared tāmasic. | ☐ | ☐ | ☐ |
+|  | 18.39 | Tāmasic happiness deludes from beginning to end | The happiness that deludes the soul at first and at the end, born of sleep, sloth and heedlessness — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.40 | No being on earth or among gods is free of guṇas | There is no being on earth, nor among the gods in heaven, free from these three guṇas born of prakṛti. | ☐ | ☐ | ☐ |
 |  | 18.41 | The fourfold duties | The duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are divided according to the qualities born of their own nature, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 18.42 | The brāhmaṇa’s duty, born of his nature | Tranquillity, self-control, austerity, purity, patience, uprightness, knowledge, wisdom and faith — the duty of the brāhmaṇa, born of his nature. | ☐ | ☐ | ☐ |
@@ -833,8 +833,8 @@ want them to survive a regeneration.
 |  | 18.53 | Freed from ego, power and possessiveness | — free from ego, power, pride, desire, anger and possessiveness, tranquil, no longer claiming 'mine' — such a one becomes fit to become Brahman. | ☐ | ☐ | ☐ |
 |  | 18.54 | Serene in Brahman, equal to all, one gains devotion | Become Brahman, serene of soul, he neither grieves nor desires; equal to all beings, he attains supreme devotion to me. | ☐ | ☐ | ☐ |
 |  | 18.55 | Through devotion know me; knowing me, enter me | By that devotion he knows me in truth, who and what I am; then, knowing me in truth, he enters me immediately. | ☐ | ☐ | ☐ |
-|  | 18.56 | By my grace, the eternal state | Performing all actions ever, taking refuge in me, he attains the eternal, imperishable state by my grace. | ☐ | ☐ | ☐ |
-|  | 18.57 | Surrender all actions to me | Surrendering all actions to me in thought, making me supreme, resorting to the yoga of discernment, always fix your mind on me. | ☐ | ☐ | ☐ |
+|  | 18.56 | Acting in my refuge brings the eternal state | Performing all actions ever, taking refuge in me, he attains the eternal, imperishable state by my grace. | ☐ | ☐ | ☐ |
+|  | 18.57 | Surrender all actions to me and keep your mind on me | Surrendering all actions to me in thought, making me supreme, resorting to the yoga of discernment, always fix your mind on me. | ☐ | ☐ | ☐ |
 |  | 18.58 | Mind on me crosses hardship; ego’s refusal perishes | With your mind on me, you shall cross all difficulties by my grace; but if from ego you will not listen, you shall be destroyed. | ☐ | ☐ | ☐ |
 |  | 18.59 | Your nature will drive you | If, relying on ego, you think 'I will not fight' — vain is your resolve; your nature will compel you. | ☐ | ☐ | ☐ |
 |  | 18.60 | Your own nature will compel you | Bound, O son of Kuntī, by your own action born of your nature, what through delusion you do not wish to do — that you will do helplessly. | ☐ | ☐ | ☐ |
