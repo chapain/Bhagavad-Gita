@@ -49,56 +49,56 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 1.01 | What did my people and the Pāṇḍavas do? | Dhṛtarāṣṭra said: On the field of dharma, the field of the Kurus, assembled and eager for battle — my people and the sons of Pāṇḍu — what did they do, O Sañjaya? | ☐ | ☐ | ☐ |
+|  | 1.01 | What did my people and Pāṇḍavas do at Kurukṣetra? | Dhṛtarāṣṭra said: On the field of dharma, the field of the Kurus, assembled and eager for battle — my people and the sons of Pāṇḍu — what did they do, O Sañjaya? | ☐ | ☐ | ☐ |
 |  | 1.02 | Seeing the Pāṇḍava formation, Duryodhana nears Droṇa | Sañjaya said: Seeing the Pāṇḍava army drawn up in battle-array, Duryodhana then approached his teacher, and the king spoke these words. | ☐ | ☐ | ☐ |
 |  | 1.03 | Behold the Pāṇḍava army formed by your pupil | Behold, O teacher, this great army of the sons of Pāṇḍu, arrayed for battle by the son of Drupada, your wise disciple. | ☐ | ☐ | ☐ |
-|  | 1.04 | Bowmen equal in battle to Bhīma and Arjuna | Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior. | ☐ | ☐ | ☐ |
-|  | 1.05 | More Pāṇḍava kings and champions named | And Dhṛṣṭaketu, Cekitāna, the valiant king of Kāśī, Purujit, Kuntibhoja, and Śaibya, the bull among men. | ☐ | ☐ | ☐ |
-|  | 1.06 | Abhimanyu and the warriors | The mighty Yudhāmanyu and the valiant Uttamaujas, the son of Subhadrā, and the sons of Draupadī — all great chariot-warriors. | ☐ | ☐ | ☐ |
+|  | 1.04 | Here are archers equal in battle to Bhīma and Arjuna | Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior. | ☐ | ☐ | ☐ |
+|  | 1.05 | Here are Dhṛṣṭaketu, Cekitāna and other warriors | And Dhṛṣṭaketu, Cekitāna, the valiant king of Kāśī, Purujit, Kuntibhoja, and Śaibya, the bull among men. | ☐ | ☐ | ☐ |
+|  | 1.06 | Here are Subhadrā’s son and Draupadī’s sons | The mighty Yudhāmanyu and the valiant Uttamaujas, the son of Subhadrā, and the sons of Draupadī — all great chariot-warriors. | ☐ | ☐ | ☐ |
 |  | 1.07 | Know the distinguished leaders of my army | But know, O best of the twice-born, those who are distinguished among us — the leaders of my army; I name them to you for your information. | ☐ | ☐ | ☐ |
-|  | 1.08 | Bhīṣma, Karṇa, Kṛpa, Aśvatthāmā and others | You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well. | ☐ | ☐ | ☐ |
-|  | 1.09 | Many other skilled heroes ready to die for me | And many other heroes, ready to give up their lives for my sake, armed with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
+|  | 1.08 | You, Bhīṣma and Karṇa are among my warriors | You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well. | ☐ | ☐ | ☐ |
+|  | 1.09 | Many heroes are ready to give their lives for me | And many other heroes, ready to give up their lives for my sake, armed with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
 |  | 1.10 | Bhīṣma guards our army; Bhīma guards theirs | Insufficient is that strength of ours, guarded by Bhīṣma; sufficient is this strength of theirs, guarded by Bhīma. | ☐ | ☐ | ☐ |
-|  | 1.11 | Protect Bhīṣma above all | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
+|  | 1.11 | All of you protect Bhīṣma | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
 | ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
-|  | 1.13 | Conches, drums and horns together | Then conches, drums, kettledrums, tabors and horns were suddenly struck together — that sound became tumultuous. | ☐ | ☐ | ☐ |
+|  | 1.13 | Conches, drums and horns sound together | Then conches, drums, kettledrums, tabors and horns were suddenly struck together — that sound became tumultuous. | ☐ | ☐ | ☐ |
 |  | 1.14 | Kṛṣṇa and Arjuna sound their conches | Then, standing in a great chariot yoked with white horses, Mādhava and the son of Pāṇḍu blew their divine conches. | ☐ | ☐ | ☐ |
-| ⚑ | 1.15 | Three conches: Pāñcajanya, Devadatta, Pauṇḍra | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
+|  | 1.15 | Pāñcajanya, Devadatta and Pauṇḍra sound | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
 |  | 1.16 | Yudhiṣṭhira, Nakula and Sahadeva sound their conches | King Yudhiṣṭhira, son of Kuntī, blew Anantavijaya; Nakula and Sahadeva blew Sughoṣa and Maṇipuṣpaka. | ☐ | ☐ | ☐ |
-|  | 1.17 | Kāśī’s king, Śikhaṇḍī and other heroes | And the king of Kāśī, the supreme archer, Śikhaṇḍī the great chariot-warrior, Dhṛṣṭadyumna, Virāṭa, and the unconquered Sātyaki. | ☐ | ☐ | ☐ |
+|  | 1.17 | Kāśī’s king and Śikhaṇḍī are among the warriors | And the king of Kāśī, the supreme archer, Śikhaṇḍī the great chariot-warrior, Dhṛṣṭadyumna, Virāṭa, and the unconquered Sātyaki. | ☐ | ☐ | ☐ |
 |  | 1.18 | Drupada, Draupadī’s sons, and Abhimanyu sound theirs | Drupada and the sons of Draupadī, O lord of the earth, and the mighty-armed son of Subhadrā — all blew their conches, each his own. | ☐ | ☐ | ☐ |
 |  | 1.19 | The uproar shatters Kaurava hearts | That uproar shattered the hearts of the sons of Dhṛtarāṣṭra, resounding tumultuously through the sky and the earth. | ☐ | ☐ | ☐ |
 |  | 1.20 | Arjuna raises his bow as battle nears | Then the Pāṇḍava, whose banner bore the ape, seeing the Dhārtarāṣṭras stationed in array as the clash of weapons was about to begin, and raising his bow — | ☐ | ☐ | ☐ |
 |  | 1.21 | Place my chariot between the armies | O lord of the earth, he then spoke this word to Hṛṣīkeśa: “Place my chariot between the two armies, O Acyuta.” | ☐ | ☐ | ☐ |
 |  | 1.22 | Let me see whom I must fight | “So that I may see those standing here eager for battle — with whom I must contend in this great enterprise of war.” | ☐ | ☐ | ☐ |
-|  | 1.23 | Those who came to please Duryodhana | “I wish to see those who are to fight, who have gathered here — desiring to please the evil-minded son of Dhṛtarāṣṭra in battle.” | ☐ | ☐ | ☐ |
+|  | 1.23 | I wish to see those gathered to please Duryodhana | “I wish to see those who are to fight, who have gathered here — desiring to please the evil-minded son of Dhṛtarāṣṭra in battle.” | ☐ | ☐ | ☐ |
 |  | 1.24 | Kṛṣṇa places the chariot between the armies | Sañjaya said: Thus addressed by Guḍākeśa, O descendant of Bharata, Hṛṣīkeśa, having placed that best of chariots between the two armies — | ☐ | ☐ | ☐ |
-|  | 1.25 | Before Bhīṣma and Droṇa: behold the Kurus | Before Bhīṣma, Droṇa, and all the rulers of the earth, he said: “O Pārtha, behold these Kurus assembled here.” | ☐ | ☐ | ☐ |
+| ⚑ | 1.25 | Before Bhīṣma and Droṇa, Kṛṣṇa says: behold the Kurus | Before Bhīṣma, Droṇa, and all the rulers of the earth, he said: “O Pārtha, behold these Kurus assembled here.” | ☐ | ☐ | ☐ |
 |  | 1.26 | Arjuna sees teachers and relatives | There Arjuna saw stationed: fathers, grandfathers, teachers, maternal uncles, brothers, sons, grandsons, and friends as well. | ☐ | ☐ | ☐ |
-|  | 1.27 | Kinsmen and friends stand on both sides | Fathers-in-law and well-wishers in both armies — seeing all these kinsmen stationed there, the son of Kuntī… | ☐ | ☐ | ☐ |
+|  | 1.27 | He sees kinsmen and well-wishers on both sides | Fathers-in-law and well-wishers in both armies — seeing all these kinsmen stationed there, the son of Kuntī… | ☐ | ☐ | ☐ |
 |  | 1.28 | Seeing his kin, Arjuna is moved by compassion | Overwhelmed with profound compassion and grieving, he spoke — Arjuna said: “Seeing these my own people, O Kṛṣṇa, standing here eager for battle…” | ☐ | ☐ | ☐ |
-|  | 1.29 | My limbs fail | “My limbs fail, my mouth dries up, trembling runs through my body, and my hair stands on end.” | ☐ | ☐ | ☐ |
-|  | 1.30 | The Gāṇḍīva slips from my hand | “The Gāṇḍīva slips from my hand, my skin burns; I cannot stand still, and my mind seems to reel.” | ☐ | ☐ | ☐ |
+|  | 1.29 | My limbs fail and my mouth dries | “My limbs fail, my mouth dries up, trembling runs through my body, and my hair stands on end.” | ☐ | ☐ | ☐ |
+|  | 1.30 | My Gāṇḍīva slips; my mind reels | “The Gāṇḍīva slips from my hand, my skin burns; I cannot stand still, and my mind seems to reel.” | ☐ | ☐ | ☐ |
 |  | 1.31 | I see no good in killing my kin | “And I see inauspicious omens, O Keśava; nor do I see any good in killing my own kinsmen in battle.” | ☐ | ☐ | ☐ |
-|  | 1.32 | Of what use is a kingdom? | “I do not desire victory, O Kṛṣṇa, nor kingdom nor pleasures. Of what use is a kingdom to us, O Govinda — what use are enjoyments, or even life?” | ☐ | ☐ | ☐ |
+|  | 1.32 | I want no victory; of what use is a kingdom? | “I do not desire victory, O Kṛṣṇa, nor kingdom nor pleasures. Of what use is a kingdom to us, O Govinda — what use are enjoyments, or even life?” | ☐ | ☐ | ☐ |
 |  | 1.33 | Those for whom we sought a kingdom stand in battle | “Those for whose sake we desired kingdom, enjoyments and pleasures — they stand here in battle, having given up their lives and wealth.” | ☐ | ☐ | ☐ |
-|  | 1.34 | Teachers, fathers, sons and other kin | “Teachers, fathers, sons, and likewise grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law and other relatives.” | ☐ | ☐ | ☐ |
+|  | 1.34 | Among them are teachers, fathers, sons and other kin | “Teachers, fathers, sons, and likewise grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law and other relatives.” | ☐ | ☐ | ☐ |
 |  | 1.35 | I wish not to kill them, even for the three worlds | “I do not wish to kill them, even if they kill me, O Madhusūdana — not even for the sovereignty of the three worlds, let alone for the sake of this earth.” | ☐ | ☐ | ☐ |
-|  | 1.36 | Only sin would follow | “What pleasure would be ours in slaying the sons of Dhṛtarāṣṭra, O Janārdana? Sin alone would take hold of us for killing these aggressors.” | ☐ | ☐ | ☐ |
+|  | 1.36 | Killing Dhṛtarāṣṭra’s sons would bring us sin | “What pleasure would be ours in slaying the sons of Dhṛtarāṣṭra, O Janārdana? Sin alone would take hold of us for killing these aggressors.” | ☐ | ☐ | ☐ |
 |  | 1.37 | We should not kill our own kin | “Therefore we should not kill our kinsmen, the sons of Dhṛtarāṣṭra; for how, having slain our own people, could we be happy, O Mādhava?” | ☐ | ☐ | ☐ |
-|  | 1.38 | Greed blinds them to the crime | “Though these men, their minds overcome by greed, see no fault in destroying the family and no crime in treachery toward friends…” | ☐ | ☐ | ☐ |
+|  | 1.38 | Greed blinds them to the fault of destroying family | “Though these men, their minds overcome by greed, see no fault in destroying the family and no crime in treachery toward friends…” | ☐ | ☐ | ☐ |
 |  | 1.39 | Seeing family ruin, turn away from sin | “How can we not know — we who see the fault of family-destruction — that we must turn back from this sin, O Janārdana?” | ☐ | ☐ | ☐ |
 |  | 1.40 | Family dharma perishes; adharma overwhelms the family | “With the destruction of the family, the eternal family-duties are lost; and when dharma is lost, adharma overwhelms the whole family.” | ☐ | ☐ | ☐ |
 |  | 1.41 | Adharma leads to varṇa mixing | “From the rise of adharma, O Kṛṣṇa, the women of the family become corrupted; and from corrupted women, O Vārṣṇeya, arises the mixing of classes.” | ☐ | ☐ | ☐ |
-|  | 1.42 | Hell for the family; the ancestors fall | “This mixing leads to hell for the destroyers of the family and for the family itself; their ancestors fall, deprived of the offerings of rice and water.” | ☐ | ☐ | ☐ |
+|  | 1.42 | Varṇa mixing leads to hell; ancestors fall | “This mixing leads to hell for the destroyers of the family and for the family itself; their ancestors fall, deprived of the offerings of rice and water.” | ☐ | ☐ | ☐ |
 |  | 1.43 | Family and social duties are destroyed | “By these faults of the family-destroyers, which cause the mixing of classes, the eternal duties of the community and the family are destroyed.” | ☐ | ☐ | ☐ |
 |  | 1.44 | Lost family dharma leads to hell | “For men whose family-duties are destroyed, O Janārdana, there is said to be a certain abode in hell — thus have we heard.” | ☐ | ☐ | ☐ |
-|  | 1.45 | For a kingdom, we are ready to kill our kin | “Alas! What a great sin we have resolved to commit — driven by greed for kingdom and pleasure, we are ready to kill our own kin.” | ☐ | ☐ | ☐ |
+|  | 1.45 | For kingdom and joy, we are ready to kill our kin | “Alas! What a great sin we have resolved to commit — driven by greed for kingdom and pleasure, we are ready to kill our own kin.” | ☐ | ☐ | ☐ |
 |  | 1.46 | Better to be killed unarmed and unresisting | “If the sons of Dhṛtarāṣṭra, weapons in hand, should kill me in battle — me unarmed and unresisting — that would be better for me.” | ☐ | ☐ | ☐ |
 |  | 1.47 | Grief-stricken, Arjuna lays down his bow and sits | Sañjaya said: Having spoken thus on the battlefield, Arjuna sat down on the seat of the chariot, casting aside his bow and arrows, his mind overwhelmed with grief. | ☐ | ☐ | ☐ |
 
 * ⚑ **1.12** — name not in verse. Advisory text: “To cheer Duryodhana, Bhīṣma roars and blows his conch”
-* ⚑ **1.15** — number unsupported. Advisory text: “Three conches: Pāñcajanya, Devadatta, Pauṇḍra”
+* ⚑ **1.25** — name not in verse. Advisory text: “Before Bhīṣma and Droṇa, Kṛṣṇa says: behold the Kurus”
 
 
 ### Chapter 2 — Sāṅkhya Yoga · verses 2.01–2.72 · 72 titles, 1 flagged
@@ -107,76 +107,76 @@ want them to survive a regeneration.
 |---|---|---|---|:-:|:-:|:-:|
 | ⚑ | 2.01 | Kṛṣṇa addresses the grieving Arjuna | Sañjaya said: To him, thus overcome with compassion, his eyes filled with tears and agitated, and grieving, Madhusūdana spoke these words. | ☐ | ☐ | ☐ |
 |  | 2.02 | Where has this weakness come from? | The Blessed Lord said: Whence has this dejection come upon you in this peril, O Arjuna — unworthy of an Āryan, not leading to heaven, and bringing disgrace? | ☐ | ☐ | ☐ |
-|  | 2.03 | Cast off this faintness and arise | Yield not to unmanliness, O Pārtha — it does not become you. Cast off this petty faintness of heart and arise, O scorcher of foes! | ☐ | ☐ | ☐ |
+|  | 2.03 | Cast off this faintness of heart and arise | Yield not to unmanliness, O Pārtha — it does not become you. Cast off this petty faintness of heart and arise, O scorcher of foes! | ☐ | ☐ | ☐ |
 |  | 2.04 | How can I strike Bhīṣma and Droṇa? | Arjuna said: How shall I strike Bhīṣma and Droṇa in battle with my arrows, O Madhusūdana — they who are worthy of worship, O slayer of foes? | ☐ | ☐ | ☐ |
 |  | 2.05 | Better to beg than kill revered teachers | Better to eat alms-food even here in this world than to slay these noble, great-souled teachers. Killing these very teachers — even for the sake of wealth and desires — I would taste pleasures … | ☐ | ☐ | ☐ |
 |  | 2.06 | Victory or defeat—which is better? | Nor do we know which is better for us — to conquer them or be conquered. The very sons of Dhṛtarāṣṭra stand before us; killing them, we should not care to live. | ☐ | ☐ | ☐ |
 |  | 2.07 | Teach me, I am your disciple | My nature is overcome by the defect of weakness; my mind is confused about duty. I ask you: tell me for certain what is good. I am your disciple; teach me, who have taken refuge in you. | ☐ | ☐ | ☐ |
 |  | 2.08 | This grief no kingdom could drive away | I do not see what could drive away this grief that dries up my senses, even if I obtained a prosperous, unrivalled kingdom on earth and sovereignty even over the gods. | ☐ | ☐ | ☐ |
-|  | 2.09 | I will not fight, he said | Sañjaya said: O scorcher of foes, having spoken thus to Hṛṣīkeśa, Arjuna said to Govinda, 'I will not fight' — and fell silent. | ☐ | ☐ | ☐ |
+|  | 2.09 | “I will not fight,” said Arjuna, and fell silent | Sañjaya said: O scorcher of foes, having spoken thus to Hṛṣīkeśa, Arjuna said to Govinda, 'I will not fight' — and fell silent. | ☐ | ☐ | ☐ |
 |  | 2.10 | Kṛṣṇa speaks as if smiling | To him, as he grieved between the two armies, Hṛṣīkeśa, as if smiling, spoke these words, O descendant of Bharata. | ☐ | ☐ | ☐ |
 |  | 2.11 | The wise grieve neither for living nor dead | The Blessed Lord said: You grieve for those who should not be grieved for, yet speak words of wisdom. The wise grieve neither for the living nor for the dead. | ☐ | ☐ | ☐ |
 |  | 2.12 | Neither we nor these kings cease to exist | Never was there a time I did not exist, nor you, nor these rulers of men; nor will any of us ever cease to be hereafter. | ☐ | ☐ | ☐ |
-|  | 2.13 | From childhood to old age, then another body | As the embodied soul passes in this body through childhood, youth and old age, so it passes into another body; the wise are not deluded by this. | ☐ | ☐ | ☐ |
+|  | 2.13 | The embodied passes from childhood to another body | As the embodied soul passes in this body through childhood, youth and old age, so it passes into another body; the wise are not deluded by this. | ☐ | ☐ | ☐ |
 |  | 2.14 | Endure passing heat and cold, pleasure and pain | The contacts of the senses with their objects, O son of Kuntī, give cold and heat, pleasure and pain; they come and go, impermanent — endure them, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 2.15 | The steady one is fit for immortality | The man whom these cannot disturb, O bull among men — the wise one who is equal in pleasure and pain — he is fit for immortality. | ☐ | ☐ | ☐ |
 |  | 2.16 | The unreal has no being; the real never ceases | The unreal has no being; the real never ceases to be. The truth of both is seen by the seers of the essence. | ☐ | ☐ | ☐ |
 |  | 2.17 | The imperishable pervades all | Know that to be imperishable by which all this is pervaded. No one can bring about the destruction of that inexhaustible one. | ☐ | ☐ | ☐ |
-|  | 2.18 | The bodies end, the Self does not | These bodies of the eternal, indestructible, immeasurable embodied Self are said to have an end; therefore fight, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 2.18 | Bodies perish, but the embodied Self is eternal | These bodies of the eternal, indestructible, immeasurable embodied Self are said to have an end; therefore fight, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 2.19 | The Self neither kills nor is killed | Whoever regards this as the killer, and whoever thinks it is killed — both of them do not know: it does not kill, nor is it killed. | ☐ | ☐ | ☐ |
 |  | 2.20 | The Self is never born and never dies | It is never born, never dies; having been, it will never again cease to be. Unborn, eternal, everlasting and ancient — it is not slain when the body is slain. | ☐ | ☐ | ☐ |
 |  | 2.21 | How can one who knows the eternal Self kill? | Knowing this Self to be imperishable, eternal, unborn and inexhaustible — how, O Pārtha, can any man cause another to be killed, or kill? | ☐ | ☐ | ☐ |
-|  | 2.22 | The embodied leaves old bodies like worn clothes | As a man casts off worn-out clothes and puts on new ones, so the embodied Self casts off worn-out bodies and enters new ones. | ☐ | ☐ | ☐ |
+|  | 2.22 | The embodied leaves old bodies and takes new ones | As a man casts off worn-out clothes and puts on new ones, so the embodied Self casts off worn-out bodies and enters new ones. | ☐ | ☐ | ☐ |
 |  | 2.23 | Weapons, fire, water and wind cannot harm the Self | Weapons do not cut it, fire does not burn it, water does not wet it, wind does not dry it. | ☐ | ☐ | ☐ |
 |  | 2.24 | The Self is eternal and unmoving | It cannot be cut, burned, wetted, or dried. Eternal, all-pervading, fixed, immovable, and everlasting is it. | ☐ | ☐ | ☐ |
 |  | 2.25 | The Self is unmanifest and unchanging | It is said to be unmanifest, unthinkable, and unchanging. Knowing it thus, you have no cause to grieve. | ☐ | ☐ | ☐ |
-|  | 2.26 | Even with birth and death, do not grieve | But even if you think the Self is perpetually born and perpetually dies, O mighty-armed one, even then you should not grieve. | ☐ | ☐ | ☐ |
-|  | 2.27 | Birth and death are certain | For death is certain for the born, and birth is certain for the dead. Therefore, in an unavoidable matter, you should not grieve. | ☐ | ☐ | ☐ |
-|  | 2.28 | Unmanifest beginning and end | All beings are unmanifest in their beginning, manifest in their middle, and unmanifest again in their end. What is there to lament, O Bhārata? | ☐ | ☐ | ☐ |
+|  | 2.26 | Even if the Self is born and dies, do not grieve | But even if you think the Self is perpetually born and perpetually dies, O mighty-armed one, even then you should not grieve. | ☐ | ☐ | ☐ |
+|  | 2.27 | Death is certain for the born; birth for the dead | For death is certain for the born, and birth is certain for the dead. Therefore, in an unavoidable matter, you should not grieve. | ☐ | ☐ | ☐ |
+|  | 2.28 | Beings are unmanifest at the beginning and end | All beings are unmanifest in their beginning, manifest in their middle, and unmanifest again in their end. What is there to lament, O Bhārata? | ☐ | ☐ | ☐ |
 |  | 2.29 | The Self is wondrous, yet hard to know | One sees the Self as a wonder, another speaks of it as a wonder, another hears of it as a wonder — and even having heard, no one truly knows it. | ☐ | ☐ | ☐ |
 |  | 2.30 | Grieve for no being | The embodied Self in the body of everyone is eternally inviolable, O Bhārata. Therefore you should not grieve for any being. | ☐ | ☐ | ☐ |
 |  | 2.31 | For a kṣatriya, nothing is better than a righteous war | Considering also your own dharma, you should not waver; for a kṣatriya, nothing is better than a righteous war. | ☐ | ☐ | ☐ |
-|  | 2.32 | An open gate to heaven | Happy are the kṣatriyas, O Pārtha, who obtain such a war — come of its own accord, an open door to heaven. | ☐ | ☐ | ☐ |
-|  | 2.33 | Abandoning dharma you incur sin | But if you do not wage this righteous war, then, abandoning your own dharma and your glory, you will incur sin. | ☐ | ☐ | ☐ |
+|  | 2.32 | A righteous war is an open gate to heaven | Happy are the kṣatriyas, O Pārtha, who obtain such a war — come of its own accord, an open door to heaven. | ☐ | ☐ | ☐ |
+|  | 2.33 | Abandoning your duty in battle, you incur sin | But if you do not wage this righteous war, then, abandoning your own dharma and your glory, you will incur sin. | ☐ | ☐ | ☐ |
 |  | 2.34 | For the honoured, disgrace is worse than death | People will speak of your everlasting disgrace; and for one held in honour, disgrace is worse than death. | ☐ | ☐ | ☐ |
 |  | 2.35 | Warriors will mistake retreat for fear | The great warriors will think you fled the battle out of fear; and those who held you in high regard will think little of you. | ☐ | ☐ | ☐ |
 |  | 2.36 | Enemies will mock your strength | Your enemies will speak many unutterable words, slandering your strength. What could be more painful than that? | ☐ | ☐ | ☐ |
-|  | 2.37 | Slain, heaven; victorious, the earth | Slain, you will win heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntī, resolved to fight. | ☐ | ☐ | ☐ |
-|  | 2.38 | Fight alike in joy, pain, gain, loss, victory, defeat | Making pleasure and pain, gain and loss, victory and defeat the same, then fight — and you will incur no sin. | ☐ | ☐ | ☐ |
-|  | 2.39 | Now hear the wisdom of yoga | This wisdom of sāṅkhya has been declared to you, O Pārtha. Now hear the wisdom of yoga; joined with it, you will cast off the bondage of karma. | ☐ | ☐ | ☐ |
+|  | 2.37 | Slain, you gain heaven; victorious, you enjoy earth | Slain, you will win heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntī, resolved to fight. | ☐ | ☐ | ☐ |
+|  | 2.38 | Fight with equal mind in pleasure, pain, gain and loss | Making pleasure and pain, gain and loss, victory and defeat the same, then fight — and you will incur no sin. | ☐ | ☐ | ☐ |
+|  | 2.39 | Hear the wisdom of yoga that frees from karma’s bonds | This wisdom of sāṅkhya has been declared to you, O Pārtha. Now hear the wisdom of yoga; joined with it, you will cast off the bondage of karma. | ☐ | ☐ | ☐ |
 |  | 2.40 | On this path no effort is lost | Here there is no loss of effort, nor any contrary result. Even a little of this dharma protects one from great fear. | ☐ | ☐ | ☐ |
 |  | 2.41 | A resolute intellect has one aim | The intellect of the resolute is single and one-pointed here, O joy of the Kurus; but the intellects of the irresolute branch out endlessly. | ☐ | ☐ | ☐ |
-|  | 2.42 | The flowery words of the Vedas | The unwise, delighting in Vedic pronouncements, O Pārtha, saying “there is nothing else,” speak this flowery speech — | ☐ | ☐ | ☐ |
-|  | 2.43 | Full of craving, longing for heaven | — desire-filled and seeking heaven, they speak of what gives birth as the fruit of action and abounds in special rites directed toward enjoyment and power. | ☐ | ☐ | ☐ |
+|  | 2.42 | The unwise speak flowery words and say “nothing else” | The unwise, delighting in Vedic pronouncements, O Pārtha, saying “there is nothing else,” speak this flowery speech — | ☐ | ☐ | ☐ |
+|  | 2.43 | Seeking heaven, they praise rites for joy and power | — desire-filled and seeking heaven, they speak of what gives birth as the fruit of action and abounds in special rites directed toward enjoyment and power. | ☐ | ☐ | ☐ |
 |  | 2.44 | No samādhi for the scattered | For those attached to pleasure and power, whose minds are carried away by such words, the one-pointed intellect of samādhi is not established. | ☐ | ☐ | ☐ |
 |  | 2.45 | Rise above the three guṇas | The Vedas deal with the three guṇas; rise above the three guṇas, O Arjuna — free from the pairs of opposites, ever established in sattva, beyond gain and keeping, self-possessed. | ☐ | ☐ | ☐ |
-|  | 2.46 | The well and the flood | As much use as a well is when water floods everywhere, so much is all the Veda for a brāhmaṇa of understanding. | ☐ | ☐ | ☐ |
+|  | 2.46 | To the knower, Vedas are like a well amid a flood | As much use as a well is when water floods everywhere, so much is all the Veda for a brāhmaṇa of understanding. | ☐ | ☐ | ☐ |
 |  | 2.47 | Your right: action, not fruit; don’t cling to inaction | Your right is to action alone, never to its fruits. Let not the fruits of action be your motive, nor let your attachment be to inaction. | ☐ | ☐ | ☐ |
-|  | 2.48 | Evenness is called yoga | Established in yoga, perform your actions, casting off attachment, O Dhanañjaya; equal in success and failure — this evenness is called yoga. | ☐ | ☐ | ☐ |
-|  | 2.49 | Action is far inferior to buddhi-yoga | Action is far inferior to the yoga of discernment, O Dhanañjaya. Seek refuge in the intellect; pitiful are those who act for results. | ☐ | ☐ | ☐ |
+|  | 2.48 | Evenness in success and failure is yoga | Established in yoga, perform your actions, casting off attachment, O Dhanañjaya; equal in success and failure — this evenness is called yoga. | ☐ | ☐ | ☐ |
+|  | 2.49 | Action is inferior to buddhi-yoga; seek its refuge | Action is far inferior to the yoga of discernment, O Dhanañjaya. Seek refuge in the intellect; pitiful are those who act for results. | ☐ | ☐ | ☐ |
 |  | 2.50 | Yoga is skill in action | One joined to the intellect leaves behind here both good deeds and bad. Therefore devote yourself to yoga — yoga is skill in action. | ☐ | ☐ | ☐ |
 |  | 2.51 | Giving up the fruits of action, the wise are freed | The wise, united with the intellect and renouncing the fruits of their actions, are freed from the bonds of birth and reach the place beyond all ill. | ☐ | ☐ | ☐ |
-|  | 2.52 | Beyond the mire of delusion | When your intellect crosses beyond the mire of delusion, you will grow indifferent to what has been heard and what is yet to be heard. | ☐ | ☐ | ☐ |
+|  | 2.52 | Beyond delusion, grow indifferent to what is heard | When your intellect crosses beyond the mire of delusion, you will grow indifferent to what has been heard and what is yet to be heard. | ☐ | ☐ | ☐ |
 |  | 2.53 | The intellect stands firm in samādhi | When your intellect, bewildered by the scriptures, stands firm and unmoved in samādhi, then you will attain yoga. | ☐ | ☐ | ☐ |
 |  | 2.54 | Arjuna asks the marks of steady wisdom | Arjuna said: What is the description of the man of steady wisdom, established in samādhi, O Keśava? How does the steady-minded one speak, how sit, how move? | ☐ | ☐ | ☐ |
-|  | 2.55 | Abandon desire and be content in the Self | The Blessed Lord said: When one casts off all desires of the mind, O Pārtha, and is content in the Self alone through the Self — then one is called steady in wisdom. | ☐ | ☐ | ☐ |
-|  | 2.56 | The muni of steady wisdom | One whose mind is untroubled in sorrow and free from longing in joy, from whom passion, fear and anger have departed — that one is the steady-minded sage. | ☐ | ☐ | ☐ |
-|  | 2.57 | Neither rejoicing nor recoiling | One who is everywhere free from attachment, who neither rejoices nor hates on meeting good or evil — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
-|  | 2.58 | Withdraw the senses as a tortoise its limbs | When, like a tortoise drawing in its limbs from all sides, one withdraws the senses from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
-|  | 2.59 | Craving ends when the Supreme is seen | Sense objects fall away from the embodied one who abstains, except for the taste; when one has seen the Supreme, even that taste departs. | ☐ | ☐ | ☐ |
+|  | 2.55 | Free of desires, content in the Self: steady wisdom | The Blessed Lord said: When one casts off all desires of the mind, O Pārtha, and is content in the Self alone through the Self — then one is called steady in wisdom. | ☐ | ☐ | ☐ |
+|  | 2.56 | The steady sage is untroubled in sorrow | One whose mind is untroubled in sorrow and free from longing in joy, from whom passion, fear and anger have departed — that one is the steady-minded sage. | ☐ | ☐ | ☐ |
+|  | 2.57 | Unattached, he neither rejoices nor hates | One who is everywhere free from attachment, who neither rejoices nor hates on meeting good or evil — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
+|  | 2.58 | As a tortoise draws its limbs, he withdraws senses | When, like a tortoise drawing in its limbs from all sides, one withdraws the senses from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
+|  | 2.59 | The taste for objects ends on seeing the Supreme | Sense objects fall away from the embodied one who abstains, except for the taste; when one has seen the Supreme, even that taste departs. | ☐ | ☐ | ☐ |
 |  | 2.60 | Turbulent senses carry away even the striving mind | Even for the striving sage, O son of Kuntī, the turbulent senses forcibly carry away the mind. | ☐ | ☐ | ☐ |
-|  | 2.61 | Reining in the senses | Having restrained them all, the disciplined one should sit intent on Me; for one whose senses are under control, wisdom is firmly set. | ☐ | ☐ | ☐ |
+|  | 2.61 | Control the senses and sit intent on me | Having restrained them all, the disciplined one should sit intent on Me; for one whose senses are under control, wisdom is firmly set. | ☐ | ☐ | ☐ |
 |  | 2.62 | Contemplation breeds attachment, desire and anger | Brooding on sense objects breeds attachment to them; from attachment arises desire; from desire arises anger. | ☐ | ☐ | ☐ |
-|  | 2.63 | Anger brings delusion and ruin | From anger comes delusion; from delusion, confusion of memory; from broken memory, the ruin of understanding; and from that ruin, one is destroyed. | ☐ | ☐ | ☐ |
+|  | 2.63 | Anger brings delusion, loss of understanding and ruin | From anger comes delusion; from delusion, confusion of memory; from broken memory, the ruin of understanding; and from that ruin, one is destroyed. | ☐ | ☐ | ☐ |
 |  | 2.64 | The self-controlled attain serenity | But one who moves among objects with the senses mastered, free from attraction and aversion, self-controlled — that one attains serenity. | ☐ | ☐ | ☐ |
-|  | 2.65 | In peace, all suffering ends | In serenity, all sorrows cease for that one; for the intellect of one whose mind is serene quickly becomes steady. | ☐ | ☐ | ☐ |
-|  | 2.66 | No peace, no happiness | There is no wisdom for the undisciplined, no meditation for the unsteady; and without meditation there is no peace — how can there be happiness without peace? | ☐ | ☐ | ☐ |
+|  | 2.65 | In serenity all sorrows cease | In serenity, all sorrows cease for that one; for the intellect of one whose mind is serene quickly becomes steady. | ☐ | ☐ | ☐ |
+|  | 2.66 | Without peace, how can there be happiness? | There is no wisdom for the undisciplined, no meditation for the unsteady; and without meditation there is no peace — how can there be happiness without peace? | ☐ | ☐ | ☐ |
 |  | 2.67 | The mind carries off wisdom like wind a boat | For the mind that follows the wandering senses carries away the understanding, as the wind carries a boat on the waters. | ☐ | ☐ | ☐ |
-|  | 2.68 | The senses fully drawn back | Therefore, O mighty-armed one, one whose senses are wholly withdrawn from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
-|  | 2.69 | The disciplined wake where others see night | In what is night for all beings, the disciplined one is awake; what is waking for beings is night for the sage who sees. | ☐ | ☐ | ☐ |
+|  | 2.68 | With senses restrained, wisdom is firmly set | Therefore, O mighty-armed one, one whose senses are wholly withdrawn from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
+|  | 2.69 | The disciplined wake where beings see night | In what is night for all beings, the disciplined one is awake; what is waking for beings is night for the sage who sees. | ☐ | ☐ | ☐ |
 |  | 2.70 | Desires enter the steadfast like waters the ocean | As the waters enter the ocean, which remains unmoved though filled from every side, so the sage whom all desires enter remains at peace — not the one who lusts for desires. | ☐ | ☐ | ☐ |
-|  | 2.71 | Without longing, without ego | The man who casts off all desires and moves without longing, without possessiveness, without ego — that one attains peace. | ☐ | ☐ | ☐ |
-|  | 2.72 | In the Brāhmī state: no delusion, Brahman-nirvāṇa | This is the Brāhmī state, O Pārtha; attaining it, one is no longer deluded. Resting in it even at the end, one reaches Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
+|  | 2.71 | Free of longing and ego, one attains peace | The man who casts off all desires and moves without longing, without possessiveness, without ego — that one attains peace. | ☐ | ☐ | ☐ |
+|  | 2.72 | In the Brāhmī state, one is free from delusion | This is the Brāhmī state, O Pārtha; attaining it, one is no longer deluded. Resting in it even at the end, one reaches Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
 
 * ⚑ **2.01** — name not in verse. Advisory text: “Kṛṣṇa addresses the grieving Arjuna”
 
@@ -904,13 +904,13 @@ evidence for each verdict.
 ☐ keep   ☐ revise   ☐ fix
 
 
-## number-unsupported — the verse lists the things but never says the number (1)
+## name-not-in-verse — the verse addresses its listener (“O …”): the named speaker is the one talking (1)
 
-### 1.15 · title says 'three' but the verse does not
+### 1.25 · title names Kṛṣṇa, absent from the verse
 
-> Three conches: Pāñcajanya, Devadatta, Pauṇḍra
+> Before Bhīṣma and Droṇa, Kṛṣṇa says: behold the Kurus
 
-*the verse says:* Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra.
+*the verse says:* Before Bhīṣma, Droṇa, and all the rulers of the earth, he said: “O Pārtha, behold these Kurus assembled here.”
 
 ☐ keep   ☐ revise   ☐ fix
 

@@ -364,9 +364,9 @@
         {
           "range": "2.03–2.03",
           "titles": {
-            "en": "Cast off this faintness and arise",
-            "ne": "यो कायरता त्यागेर उठ",
-            "hi": "यह कायरता त्यागकर उठो"
+            "en": "Cast off this faintness of heart and arise",
+            "ne": "हृदयको यो दुर्बलता त्यागेर उठ",
+            "hi": "हृदय की यह दुर्बलता त्यागकर उठ"
           },
           "descs": {
             "en": "Do not yield to unmanliness, O Pārtha—it does not befit you; cast off petty weakness of heart and rise, O scorcher of foes.",
@@ -1588,9 +1588,9 @@
         {
           "range": "2.09–2.09",
           "titles": {
-            "en": "I will not fight, he said",
-            "ne": "म लड्दिनँ भनी मौन",
-            "hi": "मैं नहीं लड़ूँगा, कहकर मौन"
+            "en": "“I will not fight,” said Arjuna, and fell silent",
+            "ne": "“म लड्दिनँ” भनी अर्जुन मौन भए",
+            "hi": "“मैं नहीं लड़ूँगा” कहकर अर्जुन मौन हो गए"
           },
           "descs": {
             "en": "He says he will not fight, and falls silent.",
@@ -2315,9 +2315,9 @@
         {
           "range": "2.13–2.13",
           "titles": {
-            "en": "From childhood to old age, then another body",
-            "ne": "बाल्यदेखि वृद्धावस्था, अनि अर्को शरीर",
-            "hi": "बाल्य से वृद्धावस्था, फिर दूसरा शरीर"
+            "en": "The embodied passes from childhood to another body",
+            "ne": "देही बाल्यावस्थादेखि अन्त्यमा अर्को शरीरमा पुग्छ",
+            "hi": "देही बाल्यावस्था से अंत में दूसरा शरीर पाता है"
           },
           "descs": {
             "en": "As the embodied one passes through childhood, youth and old age, so it passes to another body; the wise are not deluded.",
@@ -2836,9 +2836,9 @@
         "hi": "सत् का नाश नहीं; शरीर नश्वर हैं"
       },
       "descs": {
-        "en": "The unreal has no lasting being; the real never ceases. Bodies come to an end, but the imperishable Self that pervades all does not—therefore fight.",
-        "ne": "असत्को अस्तित्व टिक्दैन, सत्को नाश हुँदैन। शरीरको अन्त्य हुन्छ, तर तिनलाई व्याप्त गर्ने अविनाशी आत्माको अन्त्य हुँदैन—त्यसैले युद्ध गर।",
-        "hi": "असत् का स्थायी अस्तित्व नहीं, सत् का कभी नाश नहीं होता। शरीर नष्ट होते हैं, पर उन्हें व्याप्त करने वाली अविनाशी आत्मा का नाश नहीं होता—इसलिए युद्ध करो।"
+        "en": "The unreal has no being; the real never ceases. Bodies come to an end, but the imperishable Self that pervades all does not—therefore fight.",
+        "ne": "असत्को अस्तित्व छैन, सत्को अभाव छैन। शरीरको अन्त्य हुन्छ, तर सबैलाई व्याप्त गर्ने अविनाशी आत्माको अन्त्य हुँदैन—त्यसैले युद्ध गर।",
+        "hi": "असत् का अस्तित्व नहीं, सत् का अभाव नहीं। शरीर नष्ट होते हैं, पर सबको व्याप्त करने वाली अविनाशी आत्मा का नाश नहीं होता—इसलिए युद्ध कर।"
       },
       "parts": [
         {
@@ -3016,8 +3016,8 @@
           "range": "2.17–2.17",
           "titles": {
             "en": "The imperishable pervades all",
-            "ne": "अविनाशीले सबै व्याप्त",
-            "hi": "अविनाशी सबमें व्याप्त"
+            "ne": "अविनाशीले सबै व्याप्त गरेको छ",
+            "hi": "अविनाशी सबमें व्याप्त है"
           },
           "descs": {
             "en": "That by which all this is pervaded is imperishable, and no one can destroy it.",
@@ -3186,9 +3186,9 @@
         {
           "range": "2.18–2.18",
           "titles": {
-            "en": "The bodies end, the Self does not",
-            "ne": "शरीरको अन्त्य, आत्माको होइन",
-            "hi": "शरीर का अंत, आत्मा का नहीं"
+            "en": "Bodies perish, but the embodied Self is eternal",
+            "ne": "शरीर नाशवान् छन्, देही आत्मा नित्य छ",
+            "hi": "शरीर नश्वर हैं, देही आत्मा नित्य है"
           },
           "descs": {
             "en": "These bodies belonging to the eternal, indestructible, immeasurable embodied Self are said to have an end; therefore fight, O Bhārata.",
@@ -3935,9 +3935,9 @@
         {
           "range": "2.22–2.22",
           "titles": {
-            "en": "The embodied leaves old bodies like worn clothes",
-            "ne": "देहीले जीर्ण वस्त्रझैँ पुरानो शरीर त्याग्छ",
-            "hi": "देही जीर्ण वस्त्रों की तरह पुराना शरीर त्यागता है"
+            "en": "The embodied leaves old bodies and takes new ones",
+            "ne": "देहीले जीर्ण शरीर त्यागेर नयाँ शरीर लिन्छ",
+            "hi": "देही जीर्ण शरीर त्यागकर नए शरीर धारण करता है"
           },
           "descs": {
             "en": "As one changes worn clothes for new, the Self leaves worn bodies and takes new ones.",
@@ -4114,8 +4114,8 @@
           "range": "2.23–2.23",
           "titles": {
             "en": "Weapons, fire, water and wind cannot harm the Self",
-            "ne": "शस्त्र, अग्नि, जल र वायुबाट आत्मा अप्रभावित",
-            "hi": "शस्त्र, अग्नि, जल और वायु से आत्मा अप्रभावित"
+            "ne": "शस्त्र, अग्नि, जल र वायुले आत्मालाई असर गर्न सक्दैनन्",
+            "hi": "शस्त्र, अग्नि, जल और वायु आत्मा को प्रभावित नहीं कर सकते"
           },
           "descs": {
             "en": "No weapon cuts it, no fire burns it, no water wets it, no wind dries it.",
@@ -4634,9 +4634,9 @@
         {
           "range": "2.26–2.26",
           "titles": {
-            "en": "Even with birth and death, do not grieve",
-            "ne": "जन्म-मृत्यु मान्दा पनि शोक नगर",
-            "hi": "जन्म-मृत्यु मानने पर भी शोक न करो"
+            "en": "Even if the Self is born and dies, do not grieve",
+            "ne": "आत्मा जन्मन्छ र मर्छ भन्ने माने पनि शोक नगर",
+            "hi": "आत्मा जन्मती और मरती है मानकर भी शोक मत कर"
           },
           "descs": {
             "en": "Even if the Self were thought to be constantly born and dying, grief would still be unwarranted.",
@@ -4805,9 +4805,9 @@
         {
           "range": "2.27–2.27",
           "titles": {
-            "en": "Birth and death are certain",
-            "ne": "जन्म र मृत्यु निश्चित",
-            "hi": "जन्म और मृत्यु निश्चित"
+            "en": "Death is certain for the born; birth for the dead",
+            "ne": "जन्मेकाको मृत्यु र मरेकाको जन्म निश्चित छ",
+            "hi": "जन्मे की मृत्यु और मरे का जन्म निश्चित है"
           },
           "descs": {
             "en": "Death is certain for the born and birth for the dead, so one should not grieve over the unavoidable.",
@@ -4976,9 +4976,9 @@
         {
           "range": "2.28–2.28",
           "titles": {
-            "en": "Unmanifest beginning and end",
-            "ne": "आदि र अन्त अव्यक्त",
-            "hi": "आदि और अन्त अव्यक्त"
+            "en": "Beings are unmanifest at the beginning and end",
+            "ne": "प्राणीहरूको आदि र अन्त अव्यक्त छन्",
+            "hi": "प्राणियों का आदि और अंत अव्यक्त हैं"
           },
           "descs": {
             "en": "Beings are unmanifest at the start, manifest in the middle and unmanifest again — what is there to lament?",
@@ -5133,9 +5133,9 @@
         "hi": "आश्चर्यमय और अवध्य आत्मा; किसी के लिए शोक न करो"
       },
       "descs": {
-        "en": "Some see the Self as a wonder, some speak or hear of it as a wonder, yet none truly knows it. In every body this Self is eternally inviolable—therefore grieve for no being.",
-        "ne": "कोही आत्मालाई आश्चर्यझैँ देख्छन्, कोही आश्चर्यझैँ भन्छन् वा सुन्छन्, तैपनि कसैले यथार्थ जान्दैन। सबै देहमा यो आत्मा सदा अवध्य छ—त्यसैले कसैका लागि शोक नगर।",
-        "hi": "कोई आत्मा को आश्चर्य की तरह देखता है, कोई वैसे ही कहता या सुनता है, फिर भी कोई उसे ठीक से नहीं जानता। सब देहों में यह आत्मा सदा अवध्य है—इसलिए किसी के लिए शोक न करो।"
+        "en": "Some see, speak of, or hear of the Self as a wonder; even after hearing, some do not know it. The embodied Self is eternally inviolable in every body—therefore grieve for no being.",
+        "ne": "कोही आत्मालाई आश्चर्यझैँ देख्छन्, भन्छन् वा सुन्छन्; सुनेर पनि कतिले बुझ्दैनन्। सबै देहमा देही सदा अवध्य छ—त्यसैले कुनै प्राणीका लागि शोक नगर।",
+        "hi": "कोई आत्मा को आश्चर्य की तरह देखता, कहता या सुनता है; सुनकर भी कुछ लोग उसे नहीं जानते। हर देह में देही सदा अवध्य है—इसलिए किसी प्राणी के लिए शोक मत कर।"
       },
       "parts": [
         {
@@ -5718,9 +5718,9 @@
         {
           "range": "2.32–2.32",
           "titles": {
-            "en": "An open gate to heaven",
-            "ne": "स्वर्गको खुला ढोका",
-            "hi": "स्वर्ग का खुला द्वार"
+            "en": "A righteous war is an open gate to heaven",
+            "ne": "धर्मयुद्ध स्वर्गको खुला ढोका हो",
+            "hi": "धर्मयुद्ध स्वर्ग का खुला द्वार है"
           },
           "descs": {
             "en": "Fortunate are those to whom such a war comes unsought — an open door to heaven.",
@@ -5861,9 +5861,9 @@
         {
           "range": "2.33–2.33",
           "titles": {
-            "en": "Abandoning dharma you incur sin",
-            "ne": "धर्म छाड्दा पाप लाग्छ",
-            "hi": "धर्म छोड़कर पाप लगेगा"
+            "en": "Abandoning your duty in battle, you incur sin",
+            "ne": "धर्मयुद्धमा कर्तव्य छोडे तिमीलाई पाप लाग्छ",
+            "hi": "धर्मयुद्ध में कर्तव्य छोड़ने पर तुझे पाप लगेगा"
           },
           "descs": {
             "en": "Now if you will not wage this righteous battle, then abandoning your own dharma and renown, you will incur sin.",
@@ -6048,8 +6048,8 @@
           "range": "2.34–2.34",
           "titles": {
             "en": "For the honoured, disgrace is worse than death",
-            "ne": "सम्मानितका लागि अपकीर्ति मृत्युभन्दा कठोर",
-            "hi": "सम्मानित के लिए अपकीर्ति मृत्यु से भी कठोर"
+            "ne": "सम्मानितका लागि अपकीर्ति मृत्युभन्दा कठोर हुन्छ",
+            "hi": "सम्मानित के लिए अपकीर्ति मृत्यु से भी कठोर है"
           },
           "descs": {
             "en": "Beings will recount your undying disgrace; and for one who has been held in honour, dishonour is worse than death.",
@@ -6533,9 +6533,9 @@
         {
           "range": "2.37–2.37",
           "titles": {
-            "en": "Slain, heaven; victorious, the earth",
-            "ne": "मरे स्वर्ग, जिते पृथ्वी",
-            "hi": "मारे गए तो स्वर्ग, जीते तो पृथ्वी"
+            "en": "Slain, you gain heaven; victorious, you enjoy earth",
+            "ne": "मारिए स्वर्ग पाउनेछौ; जिते पृथ्वी भोग्नेछौ",
+            "hi": "मारा गया तो स्वर्ग पाएगा; जीता तो पृथ्वी भोगेगा"
           },
           "descs": {
             "en": "Either slain you will gain heaven, or victorious you will enjoy the earth; therefore arise, O Kaunteya, resolved upon battle.",
@@ -6690,9 +6690,9 @@
         {
           "range": "2.38–2.38",
           "titles": {
-            "en": "Fight alike in joy, pain, gain, loss, victory, defeat",
-            "ne": "सुख-दुःख, लाभ-हानि, जय-पराजय समान गरी लड",
-            "hi": "सुख-दुःख, लाभ-हानि, जय-पराजय सम कर लड़ो"
+            "en": "Fight with equal mind in pleasure, pain, gain and loss",
+            "ne": "सुख-दुःख र लाभ-हानिमा सम रही लड",
+            "hi": "सुख-दुःख और लाभ-हानि में सम रहकर लड़"
           },
           "descs": {
             "en": "Holding pleasure and pain, gain and loss, victory and defeat alike, gird yourself for battle; thus you will incur no sin.",
@@ -6876,9 +6876,9 @@
         {
           "range": "2.39–2.39",
           "titles": {
-            "en": "Now hear the wisdom of yoga",
-            "ne": "अब योगको बुद्धि सुन",
-            "hi": "अब योग की बुद्धि सुनो"
+            "en": "Hear the wisdom of yoga that frees from karma’s bonds",
+            "ne": "कर्मबन्धनबाट मुक्त गर्ने योगबुद्धि अब सुन",
+            "hi": "कर्मबंधन से मुक्त करने वाली योगबुद्धि अब सुन"
           },
           "descs": {
             "en": "This wisdom has been declared to you in Sāṅkhya; hear it now with regard to yoga, O Pārtha, yoked with which you will cast off the bond of action.",
@@ -7368,17 +7368,17 @@
         "hi": "वेदों में बताए गए कर्मफलों के लोभ से ऊपर उठो"
       },
       "descs": {
-        "en": "Those drawn to ritual rewards mistake them for the whole of the Veda. Rise beyond the three guṇas; to one who knows, the Vedas are like a well when water is everywhere.",
-        "ne": "भोग र स्वर्गीय फलका लागि कर्मकाण्डलाई नै वेदको सार ठान्नेहरू एकनिष्ठ बुद्धिबाट टाढा हुन्छन्। तीन गुणभन्दा माथि उठ; तत्त्वज्ञका लागि सबैतिर पानी हुँदा इनार जति उपयोगी हुन्छ, वेद पनि त्यति नै उपयोगी हुन्छ।",
-        "hi": "जो लोग कर्मकाण्ड और स्वर्गीय फलों को ही वेदों का सार मानते हैं, उनकी बुद्धि एकाग्र नहीं रहती। तीनों गुणों से ऊपर उठो; तत्त्वज्ञ के लिए चारों ओर जल होने पर कुएँ का जितना उपयोग होता है, वेदों का भी उतना ही होता है।"
+        "en": "The unwise delight in flowery Vedic words, declare “nothing else,” and seek pleasure, power and heaven through rites; their intellect is not steady. Rise beyond the guṇas; to a knower, the Vedas are like a well when water is everywhere.",
+        "ne": "अज्ञानी वेदका पुष्पित वचनमा रमी “अरू केही छैन” भन्छन् र कर्मबाट भोग, ऐश्वर्य र स्वर्ग चाहन्छन्; तिनको बुद्धि स्थिर हुँदैन। गुणभन्दा माथि उठ; ज्ञानीलाई सबैतिर पानी हुँदा इनारझैँ वेद उपयोगी हुन्छ।",
+        "hi": "अज्ञानी वेदों के पुष्पित वचनों में रत होकर “और कुछ नहीं” कहते हैं और कर्म से भोग, ऐश्वर्य और स्वर्ग चाहते हैं; उनकी बुद्धि स्थिर नहीं होती। गुणों से ऊपर उठ; ज्ञानी को चारों ओर जल होने पर कुएँ जैसा वेद का उपयोग है।"
       },
       "parts": [
         {
           "range": "2.42–2.42",
           "titles": {
-            "en": "The flowery words of the Vedas",
-            "ne": "वेदका पुष्पित वचन",
-            "hi": "वेद के पुष्पित वचन"
+            "en": "The unwise speak flowery words and say “nothing else”",
+            "ne": "अज्ञानी पुष्पित वचन भन्दै “अरू केही छैन” भन्छन्",
+            "hi": "अज्ञानी पुष्पित वचन बोलकर “और कुछ नहीं” कहते हैं"
           },
           "descs": {
             "en": "The unwise delight in flowery Vedic words that say there is nothing more.",
@@ -7533,9 +7533,9 @@
         {
           "range": "2.43–2.43",
           "titles": {
-            "en": "Full of craving, longing for heaven",
-            "ne": "कामनाले भरिएका, स्वर्ग चाहने",
-            "hi": "कामना से भरे, स्वर्ग के इच्छुक"
+            "en": "Seeking heaven, they praise rites for joy and power",
+            "ne": "स्वर्ग चाहनेहरू भोग र ऐश्वर्यका कर्मको प्रशंसा गर्छन्",
+            "hi": "स्वर्ग चाहने वाले भोग और ऐश्वर्य के कर्मों की प्रशंसा करते हैं"
           },
           "descs": {
             "en": "Full of desire and craving heaven, they teach many rites for pleasure and power that bring only rebirth.",
@@ -7969,9 +7969,9 @@
         {
           "range": "2.46–2.46",
           "titles": {
-            "en": "The well and the flood",
-            "ne": "इनार र बाढी",
-            "hi": "कूप और बाढ़"
+            "en": "To the knower, Vedas are like a well amid a flood",
+            "ne": "ज्ञानीलाई सबैतिर पानी हुँदा इनारझैँ वेद उपयोगी हुन्छ",
+            "hi": "ज्ञानी को चारों ओर जल होने पर कुएँ जैसा वेद का उपयोग है"
           },
           "descs": {
             "en": "To a knower of Brahman the whole Veda is as useful as a well when water floods everywhere.",
@@ -8298,9 +8298,9 @@
         {
           "range": "2.48–2.48",
           "titles": {
-            "en": "Evenness is called yoga",
-            "ne": "समत्व नै योग",
-            "hi": "समत्व ही योग है"
+            "en": "Evenness in success and failure is yoga",
+            "ne": "सफलता र असफलतामा समत्व नै योग हो",
+            "hi": "सफलता और असफलता में समत्व ही योग है"
           },
           "descs": {
             "en": "Act established in yoga, without attachment, even in success and failure; this evenness is yoga.",
@@ -8448,9 +8448,9 @@
         {
           "range": "2.49–2.49",
           "titles": {
-            "en": "Action is far inferior to buddhi-yoga",
-            "ne": "कर्म बुद्धियोगभन्दा धेरै निकृष्ट",
-            "hi": "कर्म बुद्धि-योग से बहुत निकृष्ट"
+            "en": "Action is inferior to buddhi-yoga; seek its refuge",
+            "ne": "कर्म बुद्धियोगभन्दा निकृष्ट छ; बुद्धिको शरण लेऊ",
+            "hi": "कर्म बुद्धियोग से निकृष्ट है; बुद्धि की शरण ले"
           },
           "descs": {
             "en": "Action is far inferior to the yoga of discernment; those who act for results are pitiable.",
@@ -8899,9 +8899,9 @@
         {
           "range": "2.52–2.52",
           "titles": {
-            "en": "Beyond the mire of delusion",
-            "ne": "मोहको दलदल तरेपछि",
-            "hi": "मोह के दलदल के पार"
+            "en": "Beyond delusion, grow indifferent to what is heard",
+            "ne": "बुद्धि मोह पार गरी श्रुत र श्रुतव्यमा विरक्त हुन्छ",
+            "hi": "बुद्धि मोह पार कर सुने और सुनने योग्य से विरक्त होती है"
           },
           "descs": {
             "en": "When your intellect crosses beyond the dense mire of delusion, then you will attain dispassion toward all that is to be heard and all that has been heard.",
@@ -9199,9 +9199,9 @@
         "hi": "अर्जुन पूछते हैं; स्थितप्रज्ञ निष्काम और अविचल होते हैं"
       },
       "descs": {
-        "en": "Arjuna asks how the steady sage speaks, sits, and moves. Kṛṣṇa answers: content in the Self, free of desire, untroubled by sorrow or joy, drawing in the senses like a tortoise’s limbs.",
-        "ne": "अर्जुनले स्थिर बुद्धि भएको मानिस कसरी बोल्छ, बस्छ र हिँड्छ भनी सोध्छन्। कृष्णको उत्तरमा यस्तो व्यक्ति आत्मामै सन्तुष्ट, निष्काम, दुःख-सुखमा अविचल र कछुवाझैँ इन्द्रिय समेट्ने हुन्छ।",
-        "hi": "अर्जुन पूछते हैं कि स्थिर बुद्धि वाला व्यक्ति कैसे बोलता, बैठता और चलता है। कृष्ण बताते हैं: वह आत्मा में संतुष्ट, निष्काम, सुख-दुःख में अविचल और कछुए की तरह इंद्रियों को समेटने वाला होता है।"
+        "en": "Arjuna asks how the person of steady wisdom speaks, sits, and moves. Kṛṣṇa answers: content in the Self, free of desire, untroubled in sorrow and free of longing in joy, drawing the senses inward like a tortoise’s limbs.",
+        "ne": "अर्जुन स्थिर बुद्धि भएको मानिस कसरी बोल्छ, बस्छ र हिँड्छ भनी सोध्छन्। कृष्ण भन्नुहुन्छ: ऊ आत्मामा सन्तुष्ट, कामनारहित, दुःखमा अविचल र सुखमा स्पृहारहित हुन्छ; कछुवाझैँ इन्द्रिय समेट्छ।",
+        "hi": "अर्जुन पूछते हैं कि स्थिर बुद्धि वाला कैसे बोलता, बैठता और चलता है। कृष्ण कहते हैं: वह आत्मा में संतुष्ट, कामनारहित, दुःख में अविचल और सुख में स्पृहारहित होता है; कछुए की तरह इंद्रियाँ समेटता है।"
       },
       "parts": [
         {
@@ -9378,9 +9378,9 @@
         {
           "range": "2.55–2.55",
           "titles": {
-            "en": "Abandon desire and be content in the Self",
-            "ne": "कामना त्यागेर आत्मामै सन्तुष्ट",
-            "hi": "कामनाएँ त्यागकर आत्मा में ही संतुष्ट"
+            "en": "Free of desires, content in the Self: steady wisdom",
+            "ne": "कामना त्यागी आत्मामा सन्तुष्ट व्यक्ति स्थितप्रज्ञ हो",
+            "hi": "कामना त्याग आत्मा में संतुष्ट व्यक्ति स्थितप्रज्ञ है"
           },
           "descs": {
             "en": "Steady wisdom: giving up all desires of the mind and being content in the Self by the Self.",
@@ -9556,9 +9556,9 @@
         {
           "range": "2.56–2.56",
           "titles": {
-            "en": "The muni of steady wisdom",
-            "ne": "स्थिर बुद्धिका मुनि",
-            "hi": "स्थितप्रज्ञ मुनि"
+            "en": "The steady sage is untroubled in sorrow",
+            "ne": "दुःखमा अविचल मुनि स्थिर बुद्धिको हुन्छ",
+            "hi": "दुःख में अविचल मुनि स्थिर बुद्धि वाला होता है"
           },
           "descs": {
             "en": "Unshaken in sorrow, free of craving in joy, and free of passion, fear and anger.",
@@ -9706,9 +9706,9 @@
         {
           "range": "2.57–2.57",
           "titles": {
-            "en": "Neither rejoicing nor recoiling",
-            "ne": "न हर्ष, न द्वेष",
-            "hi": "न हर्ष, न द्वेष"
+            "en": "Unattached, he neither rejoices nor hates",
+            "ne": "अनासक्त व्यक्ति न हर्ष गर्छ न द्वेष",
+            "hi": "अनासक्त व्यक्ति न हर्ष करता है न द्वेष"
           },
           "descs": {
             "en": "Without clinging anywhere, neither rejoicing nor hating whatever comes.",
@@ -9877,9 +9877,9 @@
         {
           "range": "2.58–2.58",
           "titles": {
-            "en": "Withdraw the senses as a tortoise its limbs",
-            "ne": "कछुवाले अङ्गझैँ इन्द्रियहरू विषयबाट समेट्नु",
-            "hi": "कछुए के अंगों की तरह इंद्रियों को विषयों से समेटना"
+            "en": "As a tortoise draws its limbs, he withdraws senses",
+            "ne": "कछुवाले अङ्ग समेटेझैँ ऊ इन्द्रिय समेट्छ",
+            "hi": "कछुआ जैसे अंग समेटता है, वह वैसे इंद्रियाँ समेटता है"
           },
           "descs": {
             "en": "He withdraws the senses from their objects as a tortoise draws in its limbs.",
@@ -10049,9 +10049,9 @@
         {
           "range": "2.59–2.59",
           "titles": {
-            "en": "Craving ends when the Supreme is seen",
-            "ne": "परम सत्य देखेपछि विषयको लालसा हट्छ",
-            "hi": "परम सत्य के दर्शन से विषयों की लालसा मिटती है"
+            "en": "The taste for objects ends on seeing the Supreme",
+            "ne": "परम देखेपछि विषयको बाँकी रस पनि हट्छ",
+            "hi": "परम के दर्शन पर विषयों का शेष रस भी मिटता है"
           },
           "descs": {
             "en": "Objects fall away from the one who abstains, but the taste for them remains until the Supreme is seen.",
@@ -10335,9 +10335,9 @@
         {
           "range": "2.61–2.61",
           "titles": {
-            "en": "Reining in the senses",
-            "ne": "इन्द्रियहरू वशीभूत",
-            "hi": "इन्द्रियाँ वशीभूत"
+            "en": "Control the senses and sit intent on me",
+            "ne": "इन्द्रिय वशमा राखेर ममा चित्त लगाई बस",
+            "hi": "इंद्रियों को वश में कर मुझमें चित्त लगाकर बैठ"
           },
           "descs": {
             "en": "Restraining all the senses, one should sit yoked and intent on me as the Supreme; for whose senses are mastered, that person’s wisdom stands steady.",
@@ -10499,7 +10499,7 @@
         "hi": "विषय-चिंतन और कामना से विनाश तक"
       },
       "descs": {
-        "en": "Dwelling on sense objects breeds attachment, desire, and anger; anger clouds memory and destroys judgment, until the person is lost.",
+        "en": "Dwelling on sense-objects breeds attachment, desire, and anger. Anger leads to delusion, then confused memory and ruined understanding; with understanding lost, the person perishes.",
         "ne": "विषयको चिन्तनले आसक्ति जन्माउँछ; आसक्तिले कामना र कामनाले क्रोध जन्माउँछ। क्रोधबाट मोह, मोहबाट स्मृतिभ्रम र त्यसबाट बुद्धिको नाश हुन्छ; बुद्धि नष्ट हुँदा मानिस पतन हुन्छ।",
         "hi": "विषयों का चिंतन आसक्ति को जन्म देता है; आसक्ति से कामना और कामना से क्रोध उत्पन्न होता है। क्रोध से मोह, मोह से स्मृति-भ्रम और उससे बुद्धि का नाश होता है; बुद्धि नष्ट होने पर मनुष्य पतित होता है।"
       },
@@ -10508,8 +10508,8 @@
           "range": "2.62–2.62",
           "titles": {
             "en": "Contemplation breeds attachment, desire and anger",
-            "ne": "विषयचिन्तनबाट आसक्ति, कामना र क्रोध",
-            "hi": "विषयचिंतन से आसक्ति, कामना और क्रोध"
+            "ne": "विषयचिन्तनले आसक्ति, कामना र क्रोध जन्माउँछ",
+            "hi": "विषयचिंतन से आसक्ति, कामना और क्रोध जन्मते हैं"
           },
           "descs": {
             "en": "Brooding on objects breeds attachment, then desire, then anger.",
@@ -10657,9 +10657,9 @@
         {
           "range": "2.63–2.63",
           "titles": {
-            "en": "Anger brings delusion and ruin",
-            "ne": "क्रोध, मोह र बुद्धिको विनाश",
-            "hi": "क्रोध से मोह और बुद्धि का नाश"
+            "en": "Anger brings delusion, loss of understanding and ruin",
+            "ne": "क्रोधबाट मोह, बुद्धिनाश र पतन हुन्छ",
+            "hi": "क्रोध से मोह, बुद्धिनाश और पतन होता है"
           },
           "descs": {
             "en": "Anger brings delusion, lost memory, ruined understanding and destruction.",
@@ -10944,9 +10944,9 @@
         {
           "range": "2.65–2.65",
           "titles": {
-            "en": "In peace, all suffering ends",
-            "ne": "शान्तिमा दुःखको अन्त्य",
-            "hi": "शांति में दुःख का अंत"
+            "en": "In serenity all sorrows cease",
+            "ne": "प्रसन्न चित्तमा सबै दुःखको अन्त्य हुन्छ",
+            "hi": "प्रसन्न चित्त में सब दुःख समाप्त होते हैं"
           },
           "descs": {
             "en": "In serenity all sorrow ends and the mind quickly steadies.",
@@ -11094,17 +11094,17 @@
         "hi": "संयम बिना शांति नहीं; इंद्रियों को समेटो"
       },
       "descs": {
-        "en": "The undisciplined have no steady wisdom, no meditation, no peace, and no happiness. As wind sweeps a boat on water, wandering senses carry off understanding—therefore draw them back completely.",
-        "ne": "असंयमीमा न बुद्धि हुन्छ, न ध्यान, न शान्ति, न सुख। हावाले पानीमा डुङ्गा बगाएझैँ भट्किरहने इन्द्रियले बुद्धि हरण गर्छन्—त्यसैले इन्द्रियलाई पूर्णतः वशमा राख।",
-        "hi": "असंयमी में न बुद्धि होती है, न ध्यान, न शांति और न सुख। जैसे हवा जल में नाव को बहा ले जाती है, वैसे ही भटकती इंद्रियाँ बुद्धि हर लेती हैं—इसलिए उन्हें पूरी तरह समेट लो।"
+        "en": "The undisciplined have no steady wisdom, meditation, peace, or happiness. The mind following wandering senses carries away understanding, as wind carries a boat—therefore restrain the senses.",
+        "ne": "असंयमीमा न बुद्धि हुन्छ, न ध्यान, न शान्ति, न सुख। भट्किने इन्द्रियको पछि लागेको मनले हावाले डुङ्गा बगाएझैँ बुद्धि हरण गर्छ—त्यसैले इन्द्रियलाई वशमा राख।",
+        "hi": "असंयमी में न बुद्धि होती है, न ध्यान, न शांति और न सुख। भटकती इंद्रियों के पीछे लगा मन, हवा से बहती नाव की तरह बुद्धि हर लेता है—इसलिए इंद्रियों को वश में रख।"
       },
       "parts": [
         {
           "range": "2.66–2.66",
           "titles": {
-            "en": "No peace, no happiness",
-            "ne": "न शान्ति, न सुख",
-            "hi": "न शान्ति, न सुख"
+            "en": "Without peace, how can there be happiness?",
+            "ne": "शान्तिविना सुख कसरी हुन्छ?",
+            "hi": "शांति बिना सुख कैसे हो सकता है?"
           },
           "descs": {
             "en": "Without discipline there is no wisdom, meditation or peace — and without peace, no happiness.",
@@ -11437,9 +11437,9 @@
         {
           "range": "2.68–2.68",
           "titles": {
-            "en": "The senses fully drawn back",
-            "ne": "इन्द्रिय पूर्ण रूपमा समेटिएका",
-            "hi": "इन्द्रियाँ पूर्णतः समेटी हुई"
+            "en": "With senses restrained, wisdom is firmly set",
+            "ne": "इन्द्रिय पूर्ण वशमा हुँदा बुद्धि स्थिर हुन्छ",
+            "hi": "इंद्रियाँ पूर्ण वश में हों तो बुद्धि स्थिर होती है"
           },
           "descs": {
             "en": "So whoever’s senses are fully withdrawn from their objects has steady wisdom.",
@@ -11588,9 +11588,9 @@
         {
           "range": "2.69–2.69",
           "titles": {
-            "en": "The disciplined wake where others see night",
-            "ne": "प्राणीको रातमा संयमी जाग्छ; तिनको दिन उसको रात",
-            "hi": "प्राणियों की रात में संयमी जागता; उनका दिन उसकी रात"
+            "en": "The disciplined wake where beings see night",
+            "ne": "प्राणीको रातमा संयमी जाग्छ; तिनको दिन उसको रात हुन्छ",
+            "hi": "प्राणियों की रात में संयमी जागता है; उनका दिन उसकी रात है"
           },
           "descs": {
             "en": "What is night for all beings is waking for the sage, and the other way round.",
@@ -11746,8 +11746,8 @@
           "range": "2.70–2.70",
           "titles": {
             "en": "Desires enter the steadfast like waters the ocean",
-            "ne": "कामना पसे पनि समुद्रझैँ अचल",
-            "hi": "कामनाएँ आएँ तो भी समुद्र की तरह अचल"
+            "ne": "कामना पसे पनि ऊ समुद्रझैँ अचल रहन्छ",
+            "hi": "कामनाएँ आने पर भी वह समुद्र की तरह अचल रहता है"
           },
           "descs": {
             "en": "As rivers enter the ocean without disturbing it, desires come to the sage without shaking him. He finds peace; one who chases desires does not.",
@@ -11930,9 +11930,9 @@
         {
           "range": "2.71–2.71",
           "titles": {
-            "en": "Without longing, without ego",
-            "ne": "स्पृहा र अहङ्कारविना",
-            "hi": "स्पृहा और अहंकार बिना"
+            "en": "Free of longing and ego, one attains peace",
+            "ne": "स्पृहा र अहङ्कार त्याग्नेले शान्ति पाउँछ",
+            "hi": "स्पृहा और अहंकार त्यागने वाला शांति पाता है"
           },
           "descs": {
             "en": "Giving up all desires, free of longing, possessiveness and ego, one finds peace.",
@@ -12080,9 +12080,9 @@
         {
           "range": "2.72–2.72",
           "titles": {
-            "en": "In the Brāhmī state: no delusion, Brahman-nirvāṇa",
-            "ne": "ब्राह्मी स्थितिमा मोह हट्छ; अन्त्यमा ब्रह्मनिर्वाण",
-            "hi": "ब्राह्मी स्थिति में मोह मिटता; अंत में ब्रह्मनिर्वाण"
+            "en": "In the Brāhmī state, one is free from delusion",
+            "ne": "ब्राह्मी स्थिति पाएपछि मोह हुँदैन",
+            "hi": "ब्राह्मी स्थिति पाकर मोह नहीं होता"
           },
           "descs": {
             "en": "This is the Brāhmī state: reaching it, one is no longer deluded, and even at the end one attains Brahman-nirvāṇa.",
