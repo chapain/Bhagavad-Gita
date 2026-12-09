@@ -114,4 +114,29 @@ class ChaptersThirteenToFifteenReview(unittest.TestCase):
                          ['of detachment', 'अनासक्ति (को)', 'अनासक्ति (की)'])
 
 
+class ChaptersSixteenToEighteenReview(unittest.TestCase):
+    def test_1610_and_1622_pride_arrogance_and_gates_of_darkness(self):
+        self.assertEqual(row(16, '16.10', 'मान')[3:], ['मान (र)', 'मान (और)'])
+        self.assertEqual(row(16, '16.10', 'मद')[2:],
+                         ['and arrogance', 'अहंकार (ले)', 'अहंकार (से)'])
+        self.assertEqual(row(16, '16.22', 'तमोद्वारैः')[2:],
+                         ['the gates of darkness', 'अन्धकारका ढोकाहरूबाट', 'अन्धकार के द्वारों से'])
+
+    def test_1714_and_1718_compound_relations(self):
+        self.assertEqual(row(17, '17.14', 'प्राज्ञ')[2:],
+                         ['and the wise', 'ज्ञानीहरू (को)', 'ज्ञानियों (की)'])
+        self.assertEqual(row(17, '17.18', 'सत्कार')[2:],
+                         ['for honour', 'सम्मान', 'सम्मान'])
+        self.assertEqual(row(17, '17.18', 'मान')[3:], ['मान (र)', 'मान (और)'])
+
+    def test_1830_1855_and_1866_grammar_clarity(self):
+        self.assertEqual(row(18, '18.30', 'भयाभये')[2:],
+                         ['fear and fearlessness', 'भय र अभय', 'भय और अभय'])
+        self.assertEqual(row(18, '18.55', 'तत्')[2:],
+                         ['after that', 'त्यस (पछि)', 'उसके (बाद)'])
+        self.assertEqual(row(18, '18.66', 'मा')[2:], ['do not', 'न', 'मत'])
+        self.assertEqual(row(18, '18.66', 'शुचः')[2:], ['grieve', 'शोक गर', 'शोक कर'])
+
+
+
 

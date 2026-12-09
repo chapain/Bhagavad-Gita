@@ -116,5 +116,31 @@ selective rather than mechanical:
   Hindi); and removed repeated Hindi dual/numeral glosses after द्वौ in
   15.16.
 
+## Chapters 16–18
+
+Read 16.01–16.24, 17.01–17.28 and 18.01–18.78 against Sanskrit and the
+three gloss lanes, consulting the literals for context. Changes remain
+selective rather than mechanical:
+
+- **16.10, 16.22:** Clarified dvandva coordination and instrumental relation
+  in दम्भमानमदान्विताः (“full of hypocrisy, pride and arrogance”), and aligned
+  तमोद्वारैः with विमुक्तः in 16.22 as separation (“from the gates of
+  darkness”) rather than agency (द्वारा).
+- **17.08–09, 17.14, 17.18:** Supplied coordination and genitive/purposive
+  compound relations across सुखप्रीतिविवर्धनाः, तीक्ष्णरूक्षविदाहिनः,
+  दुःखशोकामयप्रदाः, देवद्विजगुरुप्राज्ञपूजनम् (matching feminine पूजा in
+  Hindi without leaving an unbracketed genitive ending only on देव), and
+  सत्कारमानपूजार्थम् (removing unbracketed का निम्ति / के लिए from the first
+  stem while पूजार्थम् carries -अर्थम्).
+- **18.21, 18.30, 18.55, 18.66, 18.73:** Corrected नानाभावान् in Nepali from
+  “various beings” to “manifold states of being” (अनेक भावहरूलाई) and
+  accusative dual भयाभये in 18.30 from a locative gloss (“in fear and
+  fearlessness”) to the direct object of वेत्ति; clarified the stem तत् in
+  तदनन्तरम् (“immediately after that”) in 18.55; fixed prohibitive मा शुचः in
+  18.66 so शुचः is imperative/prohibitive (“grieve”, matching 11.34 मा
+  व्यथिष्ठाः) rather than indicative “you grieve”; and removed duplicate
+  “your” on वचनम् before तव in 18.73.
+
+
 
 
