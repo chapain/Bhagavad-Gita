@@ -21,17 +21,17 @@
         "hi": "अर्जुन के सात प्रश्न और कृष्ण की परिभाषाएँ"
       },
       "descs": {
-        "en": "Arjuna asks about Brahman, adhyātma, action, the elements, deities, sacrifice, and knowing Kṛṣṇa at death. Kṛṣṇa concisely defines each term before turning to the final moment.",
-        "ne": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ र मृत्युकालको स्मरणबारे सोध्छन्। अन्तिम क्षणको उपदेशअघि कृष्ण हरेक शब्दको संक्षिप्त परिभाषा दिनुहुन्छ।",
-        "hi": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ और मृत्युकाल के स्मरण पर प्रश्न करते हैं। अंतिम क्षण की शिक्षा से पहले कृष्ण हर पद की संक्षिप्त परिभाषा देते हैं।"
+        "en": "Arjuna asks about Brahman, adhyātma, action, adhibhūta, adhidaiva, adhiyajña, and knowing Kṛṣṇa at death. Kṛṣṇa defines the six terms; the teaching on remembrance at death follows.",
+        "ne": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ र मृत्युकालमा कृष्णलाई कसरी जान्ने भनी सोध्छन्। कृष्ण छ पदको अर्थ बताउनुहुन्छ; मृत्युकालको स्मरणबारे शिक्षा त्यसपछि आउँछ।",
+        "hi": "अर्जुन ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ और मृत्युकाल में कृष्ण को कैसे जानें, यह पूछते हैं। कृष्ण छह पदों का अर्थ बताते हैं; मृत्यु में स्मरण की शिक्षा आगे आती है।"
       },
       "parts": [
         {
           "range": "8.01–8.01",
           "titles": {
-            "en": "Brahman, adhyātma, action, adhibhūta, adhidaiva?",
-            "ne": "ब्रह्म, अध्यात्म, कर्म, अधिभूत र अधिदैव के हुन्?",
-            "hi": "ब्रह्म, अध्यात्म, कर्म, अधिभूत और अधिदैव क्या हैं?"
+            "en": "What are Brahman, adhyātma and karma?",
+            "ne": "ब्रह्म, अध्यात्म र कर्म के हुन्?",
+            "hi": "ब्रह्म, अध्यात्म और कर्म क्या हैं?"
           },
           "descs": {
             "en": "Arjuna asks: what are Brahman, adhyātma and karma, and what are adhibhūta and adhidaiva?",
@@ -378,9 +378,9 @@
         {
           "range": "8.03–8.03",
           "titles": {
-            "en": "Brahman, inner nature, and creative action",
-            "ne": "अक्षर ब्रह्म, स्वभाव अध्यात्म र सृष्टिकर्म",
-            "hi": "अक्षर ब्रह्म, स्वभाव अध्यात्म और सृष्टिकर्म"
+            "en": "The imperishable is Brahman; inner nature is adhyātma",
+            "ne": "अक्षर ब्रह्म हो; स्वभावलाई अध्यात्म भनिन्छ",
+            "hi": "अक्षर ब्रह्म है; स्वभाव को अध्यात्म कहते हैं"
           },
           "descs": {
             "en": "Kṛṣṇa defines them: the Imperishable is Brahman, one’s own nature is adhyātma, and the creative impulse is karma.",
@@ -528,9 +528,9 @@
         {
           "range": "8.04–8.04",
           "titles": {
-            "en": "Adhibhūta, adhidaivata, and I as adhiyajña",
-            "ne": "अधिभूत प्रकृति, अधिदैव पुरुष र अधियज्ञ म",
-            "hi": "अधिभूत प्रकृति, अधिदैव पुरुष और अधियज्ञ मैं"
+            "en": "The perishable is adhibhūta; I am adhiyajña",
+            "ne": "नाशवान् अधिभूत हो; अधियज्ञ म नै हुँ",
+            "hi": "नाशवान अधिभूत है; अधियज्ञ मैं ही हूँ"
           },
           "descs": {
             "en": "Adhibhūta is perishable nature, the Puruṣa is adhidaivata, and I myself am the adhiyajña here in the body.",
@@ -1227,9 +1227,9 @@
         "hi": "मृत्युकाल में भक्तियोग से परम पुरुष की प्राप्ति"
       },
       "descs": {
-        "en": "With a mind steadied by constant practice, meditating on the ancient, all-knowing Seer subtler than an atom, and holding the vital breath between the brows, one reaches the supreme divine Person.",
-        "ne": "निरन्तर अभ्यासले स्थिर मन, अणुभन्दा सूक्ष्म प्राचीन द्रष्टाको ध्यान र भृकुटीबीच प्राण राखेर भक्तिपूर्वक प्रस्थान गर्नेले परम दिव्य पुरुष पाउँछ।",
-        "hi": "निरंतर अभ्यास से स्थिर मन, अणु से सूक्ष्म प्राचीन द्रष्टा के ध्यान और भृकुटी के मध्य प्राण धारण कर भक्तिपूर्वक प्रस्थान करने वाला परम दिव्य पुरुष को पाता है।"
+        "en": "With a mind steadied by practice, meditating on the ancient seer subtler than the subtle, and holding the vital breath between the brows at death with devotion, one reaches the supreme divine Person.",
+        "ne": "अभ्यासले स्थिर मन, सूक्ष्मभन्दा सूक्ष्म प्राचीन द्रष्टाको ध्यान र भृकुटीबीच प्राण राखेर भक्तिपूर्वक प्रस्थान गर्नेले परम दिव्य पुरुष पाउँछ।",
+        "hi": "अभ्यास से स्थिर मन, सूक्ष्म से सूक्ष्म प्राचीन द्रष्टा का ध्यान और भृकुटी के मध्य प्राण रखकर भक्तिपूर्वक प्रस्थान करने वाला परम दिव्य पुरुष को पाता है।"
       },
       "parts": [
         {
@@ -1371,9 +1371,9 @@
         {
           "range": "8.09–8.09",
           "titles": {
-            "en": "The ancient seer, subtler than the atom",
-            "ne": "अणुभन्दा सूक्ष्म प्राचीन द्रष्टा",
-            "hi": "अणु से सूक्ष्म प्राचीन द्रष्टा"
+            "en": "Meditate on the ancient seer, subtler than the subtle",
+            "ne": "सूक्ष्मभन्दा सूक्ष्म प्राचीन द्रष्टाको ध्यान गर",
+            "hi": "सूक्ष्म से सूक्ष्म प्राचीन द्रष्टा का ध्यान कर"
           },
           "descs": {
             "en": "Whoever meditates on the ancient seer and ruler, subtler than the subtle, support of all, radiant like the sun beyond darkness…",
@@ -1528,9 +1528,9 @@
         {
           "range": "8.10–8.10",
           "titles": {
-            "en": "At death, with the breath between the brows",
-            "ne": "मृत्युमा भ्रूमध्यमा प्राण राखेर",
-            "hi": "मृत्यु में भ्रूमध्य में प्राण रखकर"
+            "en": "At death, breath between the brows, he reaches Him",
+            "ne": "मृत्युमा भ्रूमध्यमा प्राण राख्नेले परम पुरुष पाउँछ",
+            "hi": "मृत्यु में भ्रूमध्य में प्राण रखने वाला परम पुरुष को पाता है"
           },
           "descs": {
             "en": "…at death, with an unwavering mind, devotion, and yogic power, holding the breath between the brows, reaches that supreme divine Person.",
@@ -1927,9 +1927,9 @@
         {
           "range": "8.12–8.12",
           "titles": {
-            "en": "Restrain the gates, fix mind and breath in yoga",
+            "en": "Restrain the gates; fix mind in heart, breath in head",
             "ne": "द्वार रोकी मन हृदयमा, प्राण शिरमा स्थिर गर",
-            "hi": "द्वार रोक मन हृदय में, प्राण सिर में स्थिर करो"
+            "hi": "द्वार रोक मन हृदय में, प्राण सिर में स्थिर कर"
           },
           "descs": {
             "en": "Closing the body’s gates, holding the mind in the heart and the breath in the head, one stays in yogic concentration…",
@@ -2078,8 +2078,8 @@
           "range": "8.13–8.13",
           "titles": {
             "en": "Uttering Om and remembering me, one reaches the goal",
-            "ne": "ॐ उच्चारण र मेरो स्मरणसहित प्रस्थानले परम गति",
-            "hi": "ॐ उच्चारण और मेरा स्मरण कर प्रस्थान से परम गति"
+            "ne": "ॐ उच्चारण र मेरो स्मरणसहित प्रस्थान गर्नेले परम गति पाउँछ",
+            "hi": "ॐ उच्चारण और मेरा स्मरण कर प्रस्थान करने वाला परम गति पाता है"
           },
           "descs": {
             "en": "…uttering the single syllable Om, which is Brahman, and remembering me, whoever departs leaving the body reaches the supreme goal.",
@@ -2578,9 +2578,9 @@
         {
           "range": "8.16–8.16",
           "titles": {
-            "en": "Even Brahmā’s world returns",
-            "ne": "ब्रह्मलोकसम्म पनि फर्किन्छन्",
-            "hi": "ब्रह्मलोक तक भी लौटते हैं"
+            "en": "Worlds return; having reached me, one is not reborn",
+            "ne": "लोकहरू पुनरावर्ती छन्; मलाई पाएपछि पुनर्जन्म हुँदैन",
+            "hi": "लोक पुनरावर्ती हैं; मुझे पाकर पुनर्जन्म नहीं होता"
           },
           "descs": {
             "en": "All worlds up to Brahmā’s realm are subject to return; but on reaching me, there is no rebirth.",
@@ -2736,8 +2736,8 @@
           "range": "8.17–8.17",
           "titles": {
             "en": "Brahmā’s day and night each last a thousand ages",
-            "ne": "ब्रह्माको दिन र रात प्रत्येक हजार युगका",
-            "hi": "ब्रह्मा का दिन और रात प्रत्येक हज़ार युग के"
+            "ne": "ब्रह्माको दिन र रात प्रत्येक हजार युगका हुन्छन्",
+            "hi": "ब्रह्मा का दिन और रात प्रत्येक हजार युग के होते हैं"
           },
           "descs": {
             "en": "Brahmā’s day is a thousand yugas and his night as long; those who know this know day and night.",
@@ -2871,9 +2871,9 @@
         {
           "range": "8.18–8.18",
           "titles": {
-            "en": "At daybreak all emerge, at nightfall dissolve",
-            "ne": "दिन आउँदा प्रकट, रात आउँदा विलीन",
-            "hi": "दिन आने पर प्रकट, रात आने पर विलीन"
+            "en": "All emerge at daybreak and dissolve at nightfall",
+            "ne": "दिन आउँदा सबै प्रकट हुन्छन्, रात आउँदा विलीन हुन्छन्",
+            "hi": "दिन आने पर सब प्रकट होते हैं, रात आने पर विलीन होते हैं"
           },
           "descs": {
             "en": "At the coming of day all manifest things emerge from the unmanifest; at night they dissolve back into it.",
@@ -3007,9 +3007,9 @@
         {
           "range": "8.19–8.19",
           "titles": {
-            "en": "At Brahmā’s dawn, beings rise; at night, they dissolve",
-            "ne": "ब्रह्माको दिनमा प्राणी उत्पन्न, रातमा विलीन",
-            "hi": "ब्रह्मा के दिन प्राणी उत्पन्न, रात में विलीन"
+            "en": "Beings arise by day and dissolve again at night",
+            "ne": "प्राणी दिनमा उत्पन्न हुन्छन् र रातमा फेरि विलीन हुन्छन्",
+            "hi": "प्राणी दिन में उत्पन्न होते और रात में फिर विलीन होते हैं"
           },
           "descs": {
             "en": "The same multitude of beings arises again and again and dissolves helplessly at nightfall.",
@@ -3343,9 +3343,9 @@
         {
           "range": "8.21–8.21",
           "titles": {
-            "en": "Reaching it, they do not return",
-            "ne": "त्यहाँ पुगेपछि फर्कँदैनन्",
-            "hi": "वहाँ पहुँचकर लौटते नहीं"
+            "en": "My supreme abode is imperishable; none return from it",
+            "ne": "मेरो परमधाम अविनाशी छ; त्यहाँ पुगेपछि फर्कँदैनन्",
+            "hi": "मेरा परमधाम अविनाशी है; वहाँ पहुँचकर लौटते नहीं"
           },
           "descs": {
             "en": "That unmanifest is called the Imperishable and the supreme goal; reaching it, none return — that is my supreme abode.",
@@ -3522,8 +3522,8 @@
           "range": "8.22–8.22",
           "titles": {
             "en": "The supreme Person is reached by undivided devotion",
-            "ne": "परम पुरुष अनन्य भक्तिले प्राप्य",
-            "hi": "परम पुरुष अनन्य भक्ति से प्राप्त"
+            "ne": "परम पुरुष अनन्य भक्तिले प्राप्त हुन्छन्",
+            "hi": "परम पुरुष अनन्य भक्ति से प्राप्त होते हैं"
           },
           "descs": {
             "en": "The supreme Person is reached by undivided devotion; in him all beings dwell and by him all is pervaded.",
@@ -4171,9 +4171,9 @@
         {
           "range": "8.26–8.26",
           "titles": {
-            "en": "The two eternal paths",
-            "ne": "दुई सनातन गति",
-            "hi": "दो सनातन गतियाँ"
+            "en": "One eternal path returns; the other does not",
+            "ne": "एक सनातन मार्गबाट फर्किन्छन्; अर्कोबाट फर्किँदैनन्",
+            "hi": "एक सनातन मार्ग से लौटते हैं; दूसरे से नहीं लौटते"
           },
           "descs": {
             "en": "These bright and dark paths are the world’s eternal ways: by one there is no return, by the other one returns.",
@@ -4343,9 +4343,9 @@
         {
           "range": "8.27–8.27",
           "titles": {
-            "en": "Knowing both, no yogi is deluded",
-            "ne": "दुवै जानेर योगी मोहित हुँदैन",
-            "hi": "दोनों जानकर योगी मोहित नहीं होता"
+            "en": "Knowing the two paths, remain steadfast in yoga",
+            "ne": "दुई मार्ग जानेर सदा योगमा स्थिर रह",
+            "hi": "दो मार्ग जानकर सदा योग में स्थिर रह"
           },
           "descs": {
             "en": "Knowing these two paths, no yogi is ever deluded; therefore be steadfast in yoga at all times, Arjuna.",
@@ -4507,9 +4507,9 @@
         {
           "range": "8.28–8.28",
           "titles": {
-            "en": "Beyond fruits of Vedas, sacrifice, austerity and gifts",
-            "ne": "वेद, यज्ञ, तप र दानको फलभन्दा पर",
-            "hi": "वेद, यज्ञ, तप और दान के फल से परे"
+            "en": "The yogi transcends merit and reaches the supreme goal",
+            "ne": "यो जानेर योगी पुण्यफल पार गरी परम पद पाउँछ",
+            "hi": "यह जानकर योगी पुण्यफल पार कर परम पद पाता है"
           },
           "descs": {
             "en": "The yogi who knows this goes beyond all the merit promised for Vedas, sacrifice, austerity and giving, and reaches the supreme original state.",
