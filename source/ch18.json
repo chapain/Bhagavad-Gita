@@ -1300,9 +1300,9 @@
         {
           "range": "18.09–18.09",
           "titles": {
-            "en": "Doing it because it ought to be done",
-            "ne": "गर्नुपर्छ भनेर गर्नु — सात्त्विक",
-            "hi": "करना चाहिए इसलिए करना — सात्त्विक"
+            "en": "Doing duty without attachment or fruit is sāttvic",
+            "ne": "कर्तव्य ठानेर आसक्ति र फल त्यागी गरिने कर्म सात्त्विक",
+            "hi": "कर्तव्य मानकर आसक्ति और फल त्याग किए कर्म सात्त्विक"
           },
           "descs": {
             "en": "Performing prescribed duty simply because it ought to be done, while letting go of attachment and fruit, is esteemed as sāttvic relinquishment.",
@@ -2799,9 +2799,9 @@
         {
           "range": "18.18–18.18",
           "titles": {
-            "en": "Knowledge, action, agent",
-            "ne": "ज्ञान, कर्म, कर्ता",
-            "hi": "ज्ञान, कर्म, कर्ता"
+            "en": "The threefold impulse and threefold basis of action",
+            "ne": "कर्मका तीन प्रेरक र तीन आधार",
+            "hi": "कर्म के तीन प्रेरक और तीन आधार"
           },
           "descs": {
             "en": "Knowledge, the object of knowledge, and the knower are the threefold impulse to action; instrument, act, and agent are the threefold basis of action.",
@@ -3257,8 +3257,8 @@
           "range": "18.21–18.21",
           "titles": {
             "en": "Rājasic knowledge sees beings as separate",
-            "ne": "राजस ज्ञान: पृथक् प्राणी",
-            "hi": "राजस ज्ञान: पृथक् प्राणी"
+            "ne": "राजस ज्ञानले प्राणीहरूमा छुट्टाछुट्टै भाव देख्छ",
+            "hi": "राजस ज्ञान प्राणियों में अलग-अलग भाव देखता है"
           },
           "descs": {
             "en": "Know that knowledge to be rājasic which sees in all beings distinct entities of various kinds as separate from one another.",
@@ -3413,9 +3413,9 @@
         {
           "range": "18.22–18.22",
           "titles": {
-            "en": "Irrational, clinging to a part",
-            "ne": "अविवेकी, अंशमा अड्किएको",
-            "hi": "अविवेकी, अंश में अटका"
+            "en": "Tāmasic knowledge clings blindly to a single part",
+            "ne": "तामस ज्ञान बिना युक्ति एउटै अंशमा अड्किन्छ",
+            "hi": "तामस ज्ञान बिना युक्ति एक ही अंश में अटकता है"
           },
           "descs": {
             "en": "Knowledge that clings to a single effect as if it were the whole—without reason, without truth, and narrow—is declared tāmasic.",
@@ -3721,9 +3721,9 @@
         {
           "range": "18.24–18.24",
           "titles": {
-            "en": "Rājasic action serves desire",
-            "ne": "राजस कर्म: इच्छाका लागि",
-            "hi": "राजस कर्म: इच्छा के लिए"
+            "en": "Rājasic action is done with strain for desire or ego",
+            "ne": "कामना र अहङ्कारले परिश्रमसाथ गरिने कर्म राजस",
+            "hi": "कामना और अहंकार से परिश्रमपूर्वक किया कर्म राजस"
           },
           "descs": {
             "en": "Action performed with great strain by one who seeks to gratify desires or is driven by egoism is declared rājasic.",
@@ -3872,8 +3872,8 @@
           "range": "18.25–18.25",
           "titles": {
             "en": "Tāmasic action ignores consequences, loss and harm",
-            "ne": "परिणाम, हानि र हिंसा नहेरी मोहले कर्म तामस",
-            "hi": "परिणाम, हानि और हिंसा न देख मोह से कर्म तामस"
+            "ne": "परिणाम, हानि र हिंसा नहेरी मोहले गरिने कर्म तामस",
+            "hi": "परिणाम, हानि और हिंसा न देख मोह से किया कर्म तामस"
           },
           "descs": {
             "en": "Action undertaken out of delusion, without regard for consequence, loss, injury to others, or one’s own capacity, is declared tāmasic.",
@@ -5409,9 +5409,9 @@
         {
           "range": "18.35–18.35",
           "titles": {
-            "en": "Holds on to sleep and fear",
-            "ne": "निद्रा र भय समात्ने",
-            "hi": "निद्रा और भय पकड़े रहने वाली"
+            "en": "Tāmasic resolve clings to sleep, fear, grief and pride",
+            "ne": "निद्रा, भय, शोक र मद नछोड्ने धृति तामस",
+            "hi": "निद्रा, भय, शोक और मद न छोड़ने वाली धृति तामस"
           },
           "descs": {
             "en": "The fortitude by which the dull-minded do not let go of sleep, fear, grief, despair, and conceit is tāmasic, O Pārtha.",
@@ -6052,9 +6052,9 @@
         {
           "range": "18.39–18.39",
           "titles": {
-            "en": "Delusive from beginning to end",
-            "ne": "सुरु र अन्त्य दुवैमा मोहित पार्ने",
-            "hi": "आरम्भ और अन्त दोनों में मोहित"
+            "en": "Tāmasic happiness deludes from beginning to end",
+            "ne": "सुरु र अन्त्य दुवैमा मोहित पार्ने सुख तामस",
+            "hi": "आरम्भ और अन्त दोनों में मोहित करने वाला सुख तामस"
           },
           "descs": {
             "en": "Happiness that deludes the self both at first and in the end, arising from sleep, sloth, and heedlessness, is declared tāmasic.",
@@ -7440,8 +7440,8 @@
           "range": "18.48–18.48",
           "titles": {
             "en": "Do not abandon natural duty: all acts have defects",
-            "ne": "स्वाभाविक कर्म दोषले नछोड; सबै कर्म दोषले ढाकिएका छन्",
-            "hi": "स्वाभाविक कर्म दोष से न छोड़ो; सब कर्म दोष से ढके हैं"
+            "ne": "दोषयुक्त भए पनि सहज कर्म नछोड; सबै कर्म दोषले ढाकिएका छन्",
+            "hi": "दोषयुक्त होने पर भी सहज कर्म न छोड़; सब कर्म दोष से ढके हैं"
           },
           "descs": {
             "en": "One should not give up the work one’s nature gives just because it has faults; every undertaking has faults, as fire has smoke.",
@@ -8677,9 +8677,9 @@
         {
           "range": "18.56–18.56",
           "titles": {
-            "en": "By my grace, the eternal state",
-            "ne": "मेरो कृपाले नित्य अवस्था",
-            "hi": "मेरी कृपा से नित्य अवस्था"
+            "en": "Acting in my refuge brings the eternal state",
+            "ne": "मेरो शरणमा सदा कर्म गर्नेले कृपाले शाश्वत पद पाउँछ",
+            "hi": "मेरी शरण में सदा कर्म करने से कृपा द्वारा शाश्वत पद"
           },
           "descs": {
             "en": "Even while performing all actions at all times, one who takes refuge in me reaches the eternal, imperishable state by my grace.",
@@ -8813,9 +8813,9 @@
         {
           "range": "18.57–18.57",
           "titles": {
-            "en": "Surrender all actions to me",
-            "ne": "सबै कर्म ममा समर्पण",
-            "hi": "सब कर्म मुझमें समर्पण"
+            "en": "Surrender all actions to me and keep your mind on me",
+            "ne": "सबै कर्म ममा अर्पण गरी सदा ममा चित्त राख",
+            "hi": "सब कर्म मुझमें अर्पित कर सदा मुझमें चित्त रख"
           },
           "descs": {
             "en": "Surrendering all actions to me in thought, holding me as the supreme goal, and relying on the yoga of discernment, keep your mind ever fixed on me.",
@@ -8950,8 +8950,8 @@
           "range": "18.58–18.58",
           "titles": {
             "en": "Mind on me crosses hardship; ego’s refusal perishes",
-            "ne": "ममा मनले सङ्कट तरिन्छ; अहङ्कारले नसुने विनाश",
-            "hi": "मुझमें मन से संकट पार; अहंकार से न सुनने पर विनाश"
+            "ne": "ममा चित्त राखे सङ्कट तरिन्छ; अहङ्कारले नसुने विनाश",
+            "hi": "मुझमें चित्त रखने से संकट पार; अहंकार से न सुनने पर विनाश"
           },
           "descs": {
             "en": "With your mind fixed on me, you shall cross all difficulties by my grace; but if out of ego you will not listen, you shall perish.",
