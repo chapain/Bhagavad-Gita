@@ -185,48 +185,48 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 3.01 | If knowledge is better, why urge me to act? | Arjuna said: If, O Janārdana, wisdom is considered by you to be superior to action, then why, O Keśava, do you engage me in this dreadful action? | ☐ | ☐ | ☐ |
-|  | 3.02 | Tell me one thing decisively | With words that appear equivocal you seem to confuse my intellect. Tell me one thing decisively, by which I may attain the good. | ☐ | ☐ | ☐ |
-|  | 3.03 | Knowledge for some, action for others | The Blessed Lord said: In this world a twofold path of steadfastness was declared by me of old, O sinless one: the yoga of knowledge for the Sāṅkhyas, and the yoga of action for the yogis. | ☐ | ☐ | ☐ |
+|  | 3.01 | Why urge me to dreadful action if knowledge is better? | Arjuna said: If, O Janārdana, wisdom is considered by you to be superior to action, then why, O Keśava, do you engage me in this dreadful action? | ☐ | ☐ | ☐ |
+|  | 3.02 | Tell me one certain path to the highest good | With words that appear equivocal you seem to confuse my intellect. Tell me one thing decisively, by which I may attain the good. | ☐ | ☐ | ☐ |
+|  | 3.03 | I taught paths of knowledge and action | The Blessed Lord said: In this world a twofold path of steadfastness was declared by me of old, O sinless one: the yoga of knowledge for the Sāṅkhyas, and the yoga of action for the yogis. | ☐ | ☐ | ☐ |
 |  | 3.04 | Inaction is not actionlessness; mere renouncing fails | Not by the non-performance of actions does one attain freedom from action, nor by mere renunciation alone does one reach perfection. | ☐ | ☐ | ☐ |
 |  | 3.05 | No one rests idle: nature’s guṇas compel action | Indeed no one ever remains actionless even for a moment; everyone is made to act, helpless, by the guṇas born of prakṛti. | ☐ | ☐ | ☐ |
-|  | 3.06 | Organs of action restrained, mind on sense-objects | He who, restraining the organs of action, sits recollecting sense objects in his mind — that deluded one is called a hypocrite. | ☐ | ☐ | ☐ |
-|  | 3.07 | He who acts unattached excels | But he who, O Arjuna, controlling the senses by the mind, undertakes karma-yoga with the organs of action, unattached — he excels. | ☐ | ☐ | ☐ |
-|  | 3.08 | Do the allotted duty | Perform your prescribed action, for action is superior to inaction; even the maintenance of the body would not be accomplished by inaction. | ☐ | ☐ | ☐ |
-|  | 3.09 | Act for sacrifice alone | The world is bound by action, except action performed for the sake of sacrifice; for that purpose, O son of Kuntī, perform action free from attachment. | ☐ | ☐ | ☐ |
+|  | 3.06 | He restrains action-organs but recalls sense-objects | He who, restraining the organs of action, sits recollecting sense objects in his mind — that deluded one is called a hypocrite. | ☐ | ☐ | ☐ |
+|  | 3.07 | He who controls the senses and acts unattached excels | But he who, O Arjuna, controlling the senses by the mind, undertakes karma-yoga with the organs of action, unattached — he excels. | ☐ | ☐ | ☐ |
+|  | 3.08 | Perform your prescribed duty | Perform your prescribed action, for action is superior to inaction; even the maintenance of the body would not be accomplished by inaction. | ☐ | ☐ | ☐ |
+|  | 3.09 | Act without attachment for the sake of sacrifice | The world is bound by action, except action performed for the sake of sacrifice; for that purpose, O son of Kuntī, perform action free from attachment. | ☐ | ☐ | ☐ |
 |  | 3.10 | Prajāpati made beings with sacrifice | Having created creatures together with sacrifice from the beginning, Prajāpati declared: “By this shall you prosper; may this be to you the cow of desires.” | ☐ | ☐ | ☐ |
-|  | 3.11 | Nourish one another to attain the highest good | With this nourish the gods, and may the gods nourish you; nourishing one another, you shall attain the highest good. | ☐ | ☐ | ☐ |
-|  | 3.12 | He who enjoys without giving is a thief | Nourished by sacrifice, the gods will give you the joys you desire; he who enjoys what they have given without offering back to them is verily a thief. | ☐ | ☐ | ☐ |
-|  | 3.13 | Sacrificial remnants free one from sin | The good who eat the remnants of sacrifice are released from all sins; but the wicked who cook for their own sake verily eat sin. | ☐ | ☐ | ☐ |
-|  | 3.14 | From action to sacrifice, rain, food and beings | Beings arise from food; food arises from rain; rain arises from sacrifice; sacrifice arises from action. | ☐ | ☐ | ☐ |
-|  | 3.15 | Action arises from Brahman | Know that action arises from Brahman, and Brahman from the Imperishable; therefore the all-pervading Brahman is ever established in sacrifice. | ☐ | ☐ | ☐ |
+|  | 3.11 | Nourish the gods and be nourished by them | With this nourish the gods, and may the gods nourish you; nourishing one another, you shall attain the highest good. | ☐ | ☐ | ☐ |
+|  | 3.12 | Enjoying gods’ gifts without giving back is theft | Nourished by sacrifice, the gods will give you the joys you desire; he who enjoys what they have given without offering back to them is verily a thief. | ☐ | ☐ | ☐ |
+|  | 3.13 | Those eating sacrificial remnants are freed from sin | The good who eat the remnants of sacrifice are released from all sins; but the wicked who cook for their own sake verily eat sin. | ☐ | ☐ | ☐ |
+|  | 3.14 | From action come sacrifice, rain, food and beings | Beings arise from food; food arises from rain; rain arises from sacrifice; sacrifice arises from action. | ☐ | ☐ | ☐ |
+|  | 3.15 | Action comes from Brahman, present in sacrifice | Know that action arises from Brahman, and Brahman from the Imperishable; therefore the all-pervading Brahman is ever established in sacrifice. | ☐ | ☐ | ☐ |
 |  | 3.16 | Who does not follow the wheel lives in vain | He who does not follow here this wheel thus set in motion, whose life is sin, delighting in the senses — lives in vain, O Pārtha. | ☐ | ☐ | ☐ |
-|  | 3.17 | Content in the Self, he has no duty left | But the man who rejoices only in the Self, is gratified with the Self, and is content in the Self alone — for him there is nothing to do. | ☐ | ☐ | ☐ |
-|  | 3.18 | Nothing to gain or lose | For him there is no purpose in what has been done or not done, nor does he depend on any being for any purpose. | ☐ | ☐ | ☐ |
-|  | 3.19 | Therefore act, unattached | Therefore, always perform the action that is your duty, unattached; for performing action without attachment, a man attains the Supreme. | ☐ | ☐ | ☐ |
+|  | 3.17 | Content in the Self, one has no duty left | But the man who rejoices only in the Self, is gratified with the Self, and is content in the Self alone — for him there is nothing to do. | ☐ | ☐ | ☐ |
+|  | 3.18 | He has no purpose in action or inaction | For him there is no purpose in what has been done or not done, nor does he depend on any being for any purpose. | ☐ | ☐ | ☐ |
+|  | 3.19 | Perform your duty without attachment | Therefore, always perform the action that is your duty, unattached; for performing action without attachment, a man attains the Supreme. | ☐ | ☐ | ☐ |
 |  | 3.20 | Janaka attained perfection; act for world welfare | Indeed by action alone did Janaka and others attain perfection; even having regard for the welfare of the world, you should act. | ☐ | ☐ | ☐ |
-|  | 3.21 | As the great one does, so do others | Whatever the best person does, that indeed the common person does; whatever he makes the standard, the world follows. | ☐ | ☐ | ☐ |
+|  | 3.21 | What the best person does, others follow | Whatever the best person does, that indeed the common person does; whatever he makes the standard, the world follows. | ☐ | ☐ | ☐ |
 |  | 3.22 | Nothing I need, yet I act | For me, O Pārtha, there is nothing to be done in the three worlds, nothing unattained to be attained — yet I continue to act. | ☐ | ☐ | ☐ |
-|  | 3.23 | All would follow my example | If I did not ever engage in action untiringly … For people follow my path in all respects, O Pārtha. | ☐ | ☐ | ☐ |
-|  | 3.24 | These worlds would perish | These worlds would perish if I did not perform action; I would be the maker of chaos and would destroy these creatures. | ☐ | ☐ | ☐ |
+|  | 3.23 | If I stopped acting, people would follow my path | If I did not ever engage in action untiringly … For people follow my path in all respects, O Pārtha. | ☐ | ☐ | ☐ |
+|  | 3.24 | If I ceased acting, these worlds would perish | These worlds would perish if I did not perform action; I would be the maker of chaos and would destroy these creatures. | ☐ | ☐ | ☐ |
 |  | 3.25 | Act as the unwise do—but without attachment | As the unwise act, attached to action, O Bhārata, so should the wise act, unattached, desiring the welfare of the world. | ☐ | ☐ | ☐ |
-|  | 3.26 | Do not unsettle the ignorant | Let the wise one not create disturbance in the minds of the ignorant who are attached to action; acting himself with devotion, let him encourage them to perform all actions. | ☐ | ☐ | ☐ |
+|  | 3.26 | The wise should not unsettle the ignorant | Let the wise one not create disturbance in the minds of the ignorant who are attached to action; acting himself with devotion, let him encourage them to perform all actions. | ☐ | ☐ | ☐ |
 |  | 3.27 | The guṇas act; deluded ego says “I am the doer” | All actions are performed by the guṇas of prakṛti in every way; the one deluded by egoism thinks, “I am the doer.” | ☐ | ☐ | ☐ |
-|  | 3.28 | Qualities act on qualities | But the knower of truth, O mighty-armed, knowing the distinction of the guṇas and actions, and that the guṇas move among the guṇas, does not become attached. | ☐ | ☐ | ☐ |
-|  | 3.29 | Let the knower not disturb them | Those deluded by the guṇas of prakṛti cling to actions born of the guṇas; the one of complete knowledge should not unsettle the dull-witted, partial knowers. | ☐ | ☐ | ☐ |
+|  | 3.28 | The knower sees guṇas act on guṇas, unattached | But the knower of truth, O mighty-armed, knowing the distinction of the guṇas and actions, and that the guṇas move among the guṇas, does not become attached. | ☐ | ☐ | ☐ |
+|  | 3.29 | The wise should not unsettle those deluded by guṇas | Those deluded by the guṇas of prakṛti cling to actions born of the guṇas; the one of complete knowledge should not unsettle the dull-witted, partial knowers. | ☐ | ☐ | ☐ |
 |  | 3.30 | Renouncing all actions in me, fight | Renouncing all actions in me, with the mind fixed on the Self, being free from desire and from possessiveness, fight — free from fever. | ☐ | ☐ | ☐ |
-|  | 3.31 | Those who follow it are freed | Those men who always follow this teaching of mine with faith, without finding fault, are released even from actions. | ☐ | ☐ | ☐ |
+|  | 3.31 | Those who follow my teaching with faith are freed | Those men who always follow this teaching of mine with faith, without finding fault, are released even from actions. | ☐ | ☐ | ☐ |
 |  | 3.32 | Those who find fault and do not follow are lost | But those who, finding fault, do not follow this teaching of mine — know them as deluded in all knowledge, ruined, and without understanding. | ☐ | ☐ | ☐ |
-|  | 3.33 | Even the wise follow their nature | Even a man of knowledge acts according to his own nature; beings follow their nature — what will forcible suppression accomplish? | ☐ | ☐ | ☐ |
+|  | 3.33 | Even the wise act according to their own nature | Even a man of knowledge acts according to his own nature; beings follow their nature — what will forcible suppression accomplish? | ☐ | ☐ | ☐ |
 |  | 3.34 | Attraction and aversion obstruct: do not yield | Attachment and aversion are fixed regarding the object of each sense; let one not come under their power, for they are one's waylayers. | ☐ | ☐ | ☐ |
-|  | 3.35 | Better one’s own dharma, though flawed | Better is one's own dharma, though defective, than another's well-performed; death in one's own dharma is better — another's dharma brings fear. | ☐ | ☐ | ☐ |
-|  | 3.36 | Arjuna asks: what drives a person to sin? | Arjuna said: Then, impelled by what, O Vārṣṇeya, does a man commit evil, even against his will, as though forced by power? | ☐ | ☐ | ☐ |
-|  | 3.37 | Desire and anger, the all-consuming enemy | The Blessed Lord said: It is desire, it is anger, born of the rajo-guṇa; all-devouring, greatly sinful — know this as the enemy here. | ☐ | ☐ | ☐ |
-|  | 3.38 | Smoke veils fire, dust a mirror, membrane an embryo | As fire is enveloped by smoke, and a mirror by dust, and an embryo by its membrane, so is this covered by that. | ☐ | ☐ | ☐ |
+|  | 3.35 | One’s own imperfect dharma is better than another’s | Better is one's own dharma, though defective, than another's well-performed; death in one's own dharma is better — another's dharma brings fear. | ☐ | ☐ | ☐ |
+|  | 3.36 | What forces a person to sin against their will? | Arjuna said: Then, impelled by what, O Vārṣṇeya, does a man commit evil, even against his will, as though forced by power? | ☐ | ☐ | ☐ |
+|  | 3.37 | Desire and anger born of rajas are the enemy | The Blessed Lord said: It is desire, it is anger, born of the rajo-guṇa; all-devouring, greatly sinful — know this as the enemy here. | ☐ | ☐ | ☐ |
+|  | 3.38 | As smoke veils fire, desire veils knowledge | As fire is enveloped by smoke, and a mirror by dust, and an embryo by its membrane, so is this covered by that. | ☐ | ☐ | ☐ |
 |  | 3.39 | Desire, insatiable as fire, covers wisdom | Wisdom is covered by this constant enemy of the wise, having the form of desire, which is insatiable, O son of Kuntī, like fire. | ☐ | ☐ | ☐ |
-|  | 3.40 | Its seat: senses, mind, intellect | The senses, the mind and the intellect are said to be its seat; covering wisdom by these, it deludes the embodied soul. | ☐ | ☐ | ☐ |
-|  | 3.41 | Rein in the senses first | Therefore, O bull of the Bhāratas, first controlling the senses, cast off this sinner, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
-|  | 3.42 | Senses, mind, intellect—and beyond intellect, the Self | They say the senses are higher; higher than the senses is the mind; higher than the mind is the intellect; but higher than the intellect is He (the Self). | ☐ | ☐ | ☐ |
+|  | 3.40 | Desire dwells in senses, mind and intellect | The senses, the mind and the intellect are said to be its seat; covering wisdom by these, it deludes the embodied soul. | ☐ | ☐ | ☐ |
+|  | 3.41 | Control the senses first and cast off desire | Therefore, O bull of the Bhāratas, first controlling the senses, cast off this sinner, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
+|  | 3.42 | Beyond senses, mind and intellect is the Self | They say the senses are higher; higher than the senses is the mind; higher than the mind is the intellect; but higher than the intellect is He (the Self). | ☐ | ☐ | ☐ |
 |  | 3.43 | Slay the hard-to-conquer enemy, desire | Thus knowing Him who is beyond the intellect, restraining the self by the Self, O mighty-armed one, slay the enemy having the form of desire, so difficult to conquer. | ☐ | ☐ | ☐ |
 
 
@@ -237,79 +237,79 @@ want them to survive a regeneration.
 |  | 4.01 | I taught Vivasvān; he taught Manu; Manu Ikṣvāku | The Blessed Lord said: I declared this imperishable yoga to Vivasvān; Vivasvān communicated it to Manu; Manu proclaimed it to Ikṣvāku. | ☐ | ☐ | ☐ |
 |  | 4.02 | In time this yoga was lost | Thus received in succession, the royal sages came to know it; but in the long course of time, this yoga was lost, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 4.03 | I declare that ancient yoga to you | This same ancient yoga is declared to you by me today, because you are my devotee and friend — truly, this is the supreme secret. | ☐ | ☐ | ☐ |
-|  | 4.04 | Arjuna asks: how could you teach it then? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
+|  | 4.04 | How could you have taught Vivasvān in the beginning? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
 |  | 4.05 | I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I come into being through my own māyā. | ☐ | ☐ | ☐ |
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I bring myself into being. | ☐ | ☐ | ☐ |
 |  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good, for the destruction of the evil-doers, for the establishment of dharma, I take birth age after age. | ☐ | ☐ | ☐ |
 |  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he is not born again; he comes to me, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 4.10 | Refuged in me and purified by wisdom, many reach me | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
+|  | 4.10 | Taking refuge in me, many attained my state | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
 |  | 4.11 | As they approach me, so I respond | In whatever way people take refuge in me, in that same way I favour them; people follow my path in every way, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 4.12 | Those who want quick fruit worship gods | Those who desire the success of actions worship the gods here; indeed, in this human world success born of action comes quickly. | ☐ | ☐ | ☐ |
 |  | 4.13 | I made the fourfold order, yet I am the non-doer | The fourfold order was created by me according to the distinction of guṇas and actions; though I am its author, know me as the non-doer and imperishable. | ☐ | ☐ | ☐ |
 |  | 4.14 | Action does not stain me; the knower is not bound | Actions do not stain me, nor have I any longing for the fruit of action; he who knows me thus is not bound by actions. | ☐ | ☐ | ☐ |
-|  | 4.15 | The ancients acted so | Knowing this, the ancient seekers of liberation performed action; therefore you too perform action, as was done before by the ancients. | ☐ | ☐ | ☐ |
-|  | 4.16 | Even the wise are bewildered here | What is action, what is inaction — even the wise are bewildered here; I shall declare to you that action, knowing which you will be released from evil. | ☐ | ☐ | ☐ |
-|  | 4.17 | Know action, wrong action and inaction | Indeed the nature of action must be understood, and of forbidden action too, and of inaction; mysterious is the course of action. | ☐ | ☐ | ☐ |
-|  | 4.18 | Inaction in action, action in inaction | He who sees inaction in action, and action in inaction, is intelligent among men; he is engaged in yoga and performs all actions. | ☐ | ☐ | ☐ |
-|  | 4.19 | Actions burned in the fire of knowledge | Whose undertakings are all free from desire and resolve, and whose actions are burnt by the fire of knowledge — him the wise call a man of learning. | ☐ | ☐ | ☐ |
+|  | 4.15 | Act as the ancient seekers of liberation did | Knowing this, the ancient seekers of liberation performed action; therefore you too perform action, as was done before by the ancients. | ☐ | ☐ | ☐ |
+|  | 4.16 | Even the wise are bewildered about action and inaction | What is action, what is inaction — even the wise are bewildered here; I shall declare to you that action, knowing which you will be released from evil. | ☐ | ☐ | ☐ |
+|  | 4.17 | Know action, forbidden action and inaction | Indeed the nature of action must be understood, and of forbidden action too, and of inaction; mysterious is the course of action. | ☐ | ☐ | ☐ |
+|  | 4.18 | The wise see inaction in action and action in inaction | He who sees inaction in action, and action in inaction, is intelligent among men; he is engaged in yoga and performs all actions. | ☐ | ☐ | ☐ |
+|  | 4.19 | Knowledge burns the actions of the desireless | Whose undertakings are all free from desire and resolve, and whose actions are burnt by the fire of knowledge — him the wise call a man of learning. | ☐ | ☐ | ☐ |
 |  | 4.20 | Though acting, he does nothing | Having abandoned attachment to the fruit of action, ever content, without any support — though engaged in action, he verily does nothing. | ☐ | ☐ | ☐ |
 |  | 4.21 | The self-controlled, acting bodily, incur no sin | Free from desire, with the mind and self controlled, having given up all possessions, performing only bodily action, he does not incur sin. | ☐ | ☐ | ☐ |
-|  | 4.22 | Content with what comes | Content with what comes unsought, beyond the pairs of opposites, free from envy, equal in success and failure — even acting, he is not bound. | ☐ | ☐ | ☐ |
+|  | 4.22 | Content with what comes unasked, he is not bound | Content with what comes unsought, beyond the pairs of opposites, free from envy, equal in success and failure — even acting, he is not bound. | ☐ | ☐ | ☐ |
 |  | 4.23 | Actions of the freed one dissolve | The actions of one free from attachment, liberated, whose mind is established in knowledge and who acts for sacrifice — they dissolve entirely. | ☐ | ☐ | ☐ |
-|  | 4.24 | Brahman is the ladle, Brahman the oblation | The ladle is Brahman, the oblation is Brahman, offered in the fire of Brahman by Brahman; Brahman alone is reached by him who is absorbed in the action of Brahman. | ☐ | ☐ | ☐ |
-|  | 4.25 | Sacrifice to the gods, and into Brahman | Some yogis worship the gods through sacrifice; others offer the sacrifice itself, by sacrifice, into the fire of Brahman. | ☐ | ☐ | ☐ |
-|  | 4.26 | Senses offered into the fires of restraint | Some offer hearing and the other senses into the fires of restraint; others offer sound and the other sense-objects into the fires of the senses. | ☐ | ☐ | ☐ |
-|  | 4.27 | All action offered in the fire of yoga | And others offer all the activities of the senses and of the vital breaths into the fire of the yoga of self-restraint, kindled by knowledge. | ☐ | ☐ | ☐ |
-|  | 4.28 | Sacrifices of wealth, austerity, yoga and study | Others perform the sacrifices of wealth, austerity, yoga, and scriptural study and knowledge — ascetics of firm vows. | ☐ | ☐ | ☐ |
-|  | 4.29 | Breath offered to breath | Some offer the up-breath into the down-breath, and the down-breath into the up-breath, checking the courses of the breaths, devoted to breath-control. | ☐ | ☐ | ☐ |
-|  | 4.30 | Breath offered into breath, sins consumed | Others, with regulated diet, offer the vital breaths into the vital breaths; all these are knowers of sacrifice, whose sins are consumed by sacrifice. | ☐ | ☐ | ☐ |
-|  | 4.31 | Not even this world for the non-sacrificer | Tasting the nectar of the remnant of sacrifice, they reach the eternal Brahman; this world is not for the non-sacrificer, how then the next, O best of the Kurus? | ☐ | ☐ | ☐ |
+|  | 4.24 | Brahman is the offering, the ladle and the fire | The ladle is Brahman, the oblation is Brahman, offered in the fire of Brahman by Brahman; Brahman alone is reached by him who is absorbed in the action of Brahman. | ☐ | ☐ | ☐ |
+|  | 4.25 | Some sacrifice to gods, others into Brahman’s fire | Some yogis worship the gods through sacrifice; others offer the sacrifice itself, by sacrifice, into the fire of Brahman. | ☐ | ☐ | ☐ |
+|  | 4.26 | Some offer the senses into the fires of restraint | Some offer hearing and the other senses into the fires of restraint; others offer sound and the other sense-objects into the fires of the senses. | ☐ | ☐ | ☐ |
+|  | 4.27 | Some offer senses and breath into the fire of yoga | And others offer all the activities of the senses and of the vital breaths into the fire of the yoga of self-restraint, kindled by knowledge. | ☐ | ☐ | ☐ |
+|  | 4.28 | Some sacrifice through wealth, austerity, yoga, study | Others perform the sacrifices of wealth, austerity, yoga, and scriptural study and knowledge — ascetics of firm vows. | ☐ | ☐ | ☐ |
+|  | 4.29 | Some offer breath into breath in breath-control | Some offer the up-breath into the down-breath, and the down-breath into the up-breath, checking the courses of the breaths, devoted to breath-control. | ☐ | ☐ | ☐ |
+|  | 4.30 | Regulating diet, some offer breath into breath | Others, with regulated diet, offer the vital breaths into the vital breaths; all these are knowers of sacrifice, whose sins are consumed by sacrifice. | ☐ | ☐ | ☐ |
+|  | 4.31 | Sacrifice’s remnants lead to eternal Brahman | Tasting the nectar of the remnant of sacrifice, they reach the eternal Brahman; this world is not for the non-sacrificer, how then the next, O best of the Kurus? | ☐ | ☐ | ☐ |
 |  | 4.32 | All sacrifices are born of action | Thus manifold sacrifices are set forth in the mouth of Brahman; know them all as born of action — knowing this, you shall be released. | ☐ | ☐ | ☐ |
-|  | 4.33 | Knowledge-sacrifice excels material sacrifice | The sacrifice of knowledge is better than the sacrifice of material things, O scorcher of foes; all action, in its entirety, O Pārtha, culminates in knowledge. | ☐ | ☐ | ☐ |
+|  | 4.33 | Knowledge-sacrifice surpasses material sacrifice | The sacrifice of knowledge is better than the sacrifice of material things, O scorcher of foes; all action, in its entirety, O Pārtha, culminates in knowledge. | ☐ | ☐ | ☐ |
 |  | 4.34 | Learn from the wise through inquiry and service | Know that wisdom through prostration, by questioning, and by service; the knowers of truth who have seen reality will instruct you. | ☐ | ☐ | ☐ |
 |  | 4.35 | Through knowledge, see all beings in yourself and me | Knowing that, O son of Pāṇḍu, you will not again fall under delusion; by it you will see all beings without exception in the Self, and also in me. | ☐ | ☐ | ☐ |
 |  | 4.36 | Even the worst sinner crosses evil by knowledge | Even if you are the most sinful of all sinners, you shall cross all evil by the boat of knowledge alone. | ☐ | ☐ | ☐ |
 |  | 4.37 | As fire burns fuel, knowledge burns all action | As the kindled fire reduces fuel to ashes, O Arjuna, so does the fire of knowledge reduce all actions to ashes. | ☐ | ☐ | ☐ |
 |  | 4.38 | Nothing purifies like knowledge | Indeed, nothing here is as purifying as knowledge; one perfected in yoga finds it in the Self in time, of himself. | ☐ | ☐ | ☐ |
 |  | 4.39 | The faithful gain knowledge and supreme peace | The faithful man, intent on it, with senses subdued, attains knowledge; and having attained knowledge, he soon reaches supreme peace. | ☐ | ☐ | ☐ |
-|  | 4.40 | The doubting soul perishes | But the ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness. | ☐ | ☐ | ☐ |
+|  | 4.40 | The faithless, doubting person perishes | But the ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness. | ☐ | ☐ | ☐ |
 |  | 4.41 | Actions do not bind one whose doubt is cut | Actions do not bind him who has renounced actions through yoga, whose doubt is destroyed by knowledge, who is self-possessed, O Dhanañjaya. | ☐ | ☐ | ☐ |
-|  | 4.42 | Cut the doubt and take your stand | Therefore, cut this doubt about the Self, born of ignorance and dwelling in your heart, with the sword of knowledge; stand firm in yoga — arise, O Bhārata! | ☐ | ☐ | ☐ |
+|  | 4.42 | Cut doubt with knowledge and rise in yoga | Therefore, cut this doubt about the Self, born of ignorance and dwelling in your heart, with the sword of knowledge; stand firm in yoga — arise, O Bhārata! | ☐ | ☐ | ☐ |
 
 
 ### Chapter 5 — Karma-Sannyāsa Yoga · verses 5.01–5.29 · 29 titles, 0 flagged
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 5.01 | Arjuna asks: sannyāsa or karma-yoga? | Arjuna said: You praise renunciation of actions, O Kṛṣṇa, and also the yoga of action; tell me for certain which one of the two is better. | ☐ | ☐ | ☐ |
+|  | 5.01 | Which is better: renunciation or karma-yoga? | Arjuna said: You praise renunciation of actions, O Kṛṣṇa, and also the yoga of action; tell me for certain which one of the two is better. | ☐ | ☐ | ☐ |
 |  | 5.02 | Both lead to good; karma-yoga excels renunciation | The Blessed Lord said: Both renunciation and karma-yoga lead to the supreme good; but of the two, karma-yoga is superior to the renunciation of action. | ☐ | ☐ | ☐ |
-|  | 5.03 | He who neither hates nor longs is free | He is to be known as ever-renouncing who neither hates nor longs; free from the pairs of opposites, O mighty-armed one, he is easily released from bondage. | ☐ | ☐ | ☐ |
+|  | 5.03 | One who neither hates nor longs is ever-renouncing | He is to be known as ever-renouncing who neither hates nor longs; free from the pairs of opposites, O mighty-armed one, he is easily released from bondage. | ☐ | ☐ | ☐ |
 |  | 5.04 | The unwise distinguish sāṅkhya and yoga | The childish, not the wise, speak of sāṅkhya and yoga as different; one who is rightly established in even one of them attains the fruit of both. | ☐ | ☐ | ☐ |
 |  | 5.05 | Sāṅkhya and yoga reach the same goal | The state attained by the sāṅkhyas is also reached by the yogis; he who sees sāṅkhya and yoga as one — he truly sees. | ☐ | ☐ | ☐ |
-|  | 5.06 | Renunciation is hard without yoga | But renunciation, O mighty-armed one, is hard to attain without yoga; the sage endowed with yoga reaches Brahman before long. | ☐ | ☐ | ☐ |
-|  | 5.07 | The Self of all beings acts unstained | Devoted to karma-yoga, of pure soul, self-conquered, senses conquered, whose self has become the self of all beings — though acting, he is not stained. | ☐ | ☐ | ☐ |
-|  | 5.08 | “I do nothing at all” | “I do nothing at all” — thus should the knower of truth established in yoga think, while seeing, hearing, touching, smelling, eating, moving, sleeping, breathing, | ☐ | ☐ | ☐ |
+|  | 5.06 | Renunciation is hard to attain without yoga | But renunciation, O mighty-armed one, is hard to attain without yoga; the sage endowed with yoga reaches Brahman before long. | ☐ | ☐ | ☐ |
+|  | 5.07 | The self-controlled yogi acts without being stained | Devoted to karma-yoga, of pure soul, self-conquered, senses conquered, whose self has become the self of all beings — though acting, he is not stained. | ☐ | ☐ | ☐ |
+|  | 5.08 | The knower of truth thinks: “I do nothing at all” | “I do nothing at all” — thus should the knower of truth established in yoga think, while seeing, hearing, touching, smelling, eating, moving, sleeping, breathing, | ☐ | ☐ | ☐ |
 |  | 5.09 | The senses among their objects | speaking, giving up, holding, opening and closing the eyes — holding that the senses move among the objects of the senses. | ☐ | ☐ | ☐ |
-|  | 5.10 | Act unattached, unstained like a lotus leaf | He who acts, offering all actions to Brahman and abandoning attachment, is not stained by sin, just as a lotus leaf is not wetted by water. | ☐ | ☐ | ☐ |
-|  | 5.11 | Action for self-purification | The yogis perform action by body, mind, intellect, and even by the senses alone, having abandoned attachment, for the purification of the self. | ☐ | ☐ | ☐ |
+|  | 5.10 | Offer acts to Brahman; be unstained like a lotus leaf | He who acts, offering all actions to Brahman and abandoning attachment, is not stained by sin, just as a lotus leaf is not wetted by water. | ☐ | ☐ | ☐ |
+|  | 5.11 | Yogis act without attachment for self-purification | The yogis perform action by body, mind, intellect, and even by the senses alone, having abandoned attachment, for the purification of the self. | ☐ | ☐ | ☐ |
 |  | 5.12 | The yogi finds peace; the fruit-attached is bound | The one established in yoga, giving up the fruit of action, attains lasting peace; the one not established, impelled by desire, attached to the fruit, becomes bound. | ☐ | ☐ | ☐ |
 |  | 5.13 | The embodied renouncer rests in the nine-gated city | Having mentally renounced all actions, the self-controlled embodied one dwells happily in the city of nine gates, neither acting nor causing others to act. | ☐ | ☐ | ☐ |
 |  | 5.14 | The Lord creates no doership | The Lord neither creates agency nor actions for the world, nor the connection of action with its fruit; it is nature that acts. | ☐ | ☐ | ☐ |
-|  | 5.15 | He takes on neither sin nor merit | The all-pervading One neither accepts the sin nor the merit of anyone; knowledge is enveloped by ignorance, and thereby beings are deluded. | ☐ | ☐ | ☐ |
-|  | 5.16 | Knowledge reveals like the sun | But for those whose ignorance is destroyed by the knowledge of the Self, that knowledge shines forth like the sun, revealing the Supreme. | ☐ | ☐ | ☐ |
+|  | 5.15 | The all-pervading accepts neither sin nor merit | The all-pervading One neither accepts the sin nor the merit of anyone; knowledge is enveloped by ignorance, and thereby beings are deluded. | ☐ | ☐ | ☐ |
+|  | 5.16 | Self-knowledge reveals the supreme like the sun | But for those whose ignorance is destroyed by the knowledge of the Self, that knowledge shines forth like the sun, revealing the Supreme. | ☐ | ☐ | ☐ |
 |  | 5.17 | Intellect, self and refuge all in that | With their intellect in that, their self in that, steadfast in that, and that as their highest goal — they reach the state of no return, their sins cleansed by knowledge. | ☐ | ☐ | ☐ |
 |  | 5.18 | The sage sees the same in all | The wise look equally on a brāhmaṇa endowed with learning and humility, a cow, an elephant, a dog, and even an outcaste. | ☐ | ☐ | ☐ |
 |  | 5.19 | Equanimity conquers the world of birth and death | Here itself the world of birth and death is conquered by those whose minds rest in equanimity; Brahman is flawless and equal; therefore they are established in Brahman. | ☐ | ☐ | ☐ |
-|  | 5.20 | Unmoved by the pleasant and the unpleasant | He does not rejoice on obtaining what is dear, nor is he perturbed on obtaining what is not dear; with steady intellect, undeluded, the knower of Brahman abides in Brahman. | ☐ | ☐ | ☐ |
-|  | 5.21 | The joy within | With the self unattached to external contacts, he finds the happiness that is in the Self; joined with the yoga of Brahman, he enjoys bliss that is imperishable. | ☐ | ☐ | ☐ |
+|  | 5.20 | The wise remain steady in the pleasant and unpleasant | He does not rejoice on obtaining what is dear, nor is he perturbed on obtaining what is not dear; with steady intellect, undeluded, the knower of Brahman abides in Brahman. | ☐ | ☐ | ☐ |
+|  | 5.21 | Unattached to outer contacts, one finds inner joy | With the self unattached to external contacts, he finds the happiness that is in the Self; joined with the yoga of Brahman, he enjoys bliss that is imperishable. | ☐ | ☐ | ☐ |
 |  | 5.22 | Contact-born pleasures are sources of sorrow | Indeed, the pleasures born of contact with the senses are only wombs of sorrow; they have a beginning and an end, O son of Kuntī — the wise do not rejoice in them. | ☐ | ☐ | ☐ |
 |  | 5.23 | Who endures desire and anger’s impulse is a happy yogi | He who, even here, before the release of the body, is able to endure the impulse born of desire and anger — he is yoked in yoga, he is a happy man. | ☐ | ☐ | ☐ |
 |  | 5.24 | Joy and light within lead the yogi to Brahman-nirvāṇa | He who is happy within, who delights within, who is illumined within — that yogi, become Brahman, attains to Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
 |  | 5.25 | Sages with dispelled doubts reach Brahman-nirvāṇa | The seers whose sins are destroyed, whose doubts are cut, whose selves are controlled, who delight in the welfare of all beings — they attain Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
 |  | 5.26 | Self-knowing ascetics find Brahman-nirvāṇa all around | For the ascetics free from desire and anger, whose thoughts are controlled, who know the Self — Brahman-nirvāṇa is present all around. | ☐ | ☐ | ☐ |
-|  | 5.27 | Withdraw senses, fix gaze, equalise the breaths | Leaving external sense objects outside, fixing the vision between the eyebrows, making the out-breath and in-breath flow evenly within the nostrils — | ☐ | ☐ | ☐ |
-|  | 5.28 | Free of craving, fear and anger, the sage is ever free | — with senses, mind and intellect controlled, the sage intent on liberation, free from desire, fear and anger — he is ever free. | ☐ | ☐ | ☐ |
+|  | 5.27 | Withdraw objects, fix gaze and balance the breaths | Leaving external sense objects outside, fixing the vision between the eyebrows, making the out-breath and in-breath flow evenly within the nostrils — | ☐ | ☐ | ☐ |
+|  | 5.28 | The sage free of desire, fear and anger is ever free | — with senses, mind and intellect controlled, the sage intent on liberation, free from desire, fear and anger — he is ever free. | ☐ | ☐ | ☐ |
 |  | 5.29 | Knowing me, friend of all beings, he attains peace | Knowing me as the enjoyer of sacrifices and austerities, the great Lord of all the worlds, the friend of all beings — he attains peace. | ☐ | ☐ | ☐ |
 
 

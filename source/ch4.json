@@ -30,8 +30,8 @@
           "range": "4.01–4.01",
           "titles": {
             "en": "I taught Vivasvān; he taught Manu; Manu Ikṣvāku",
-            "ne": "मैले विवस्वान्लाई, उनले मनुलाई, मनुले इक्ष्वाकुलाई",
-            "hi": "मैंने विवस्वान् को, उसने मनु को, मनु ने इक्ष्वाकु को"
+            "ne": "मैले विवस्वान्लाई सिकाएँ, उनले मनुलाई र मनुले इक्ष्वाकुलाई",
+            "hi": "मैंने विवस्वान् को सिखाया, उन्होंने मनु को और मनु ने इक्ष्वाकु को"
           },
           "descs": {
             "en": "I declared this imperishable yoga to Vivasvān; Vivasvān told it to Manu, and Manu spoke it to Ikṣvāku.",
@@ -359,7 +359,7 @@
           "titles": {
             "en": "I declare that ancient yoga to you",
             "ne": "त्यही पुरातन योग तिमीलाई भन्छु",
-            "hi": "वही प्राचीन योग तुम्हें कहता हूँ"
+            "hi": "वही प्राचीन योग तुझे कहता हूँ"
           },
           "descs": {
             "en": "That very same ancient yoga I have declared to you today, for you are my devotee and my friend, and this is indeed the supreme secret.",
@@ -571,9 +571,9 @@
         {
           "range": "4.04–4.04",
           "titles": {
-            "en": "Arjuna asks: how could you teach it then?",
-            "ne": "अर्जुन सोध्छन्: यो कसरी सम्भव छ?",
-            "hi": "अर्जुन पूछते हैं: यह कैसे सम्भव है?"
+            "en": "How could you have taught Vivasvān in the beginning?",
+            "ne": "सुरुमा तपाईंले विवस्वान्लाई कसरी सिकाउनुभयो?",
+            "hi": "आरंभ में आपने विवस्वान् को कैसे सिखाया?"
           },
           "descs": {
             "en": "Your birth was later, and the birth of Vivasvān was earlier; how then am I to understand that you declared it in the beginning?",
@@ -1619,9 +1619,9 @@
         {
           "range": "4.10–4.10",
           "titles": {
-            "en": "Refuged in me and purified by wisdom, many reach me",
-            "ne": "राग-भय-क्रोधमुक्त भई मेरो शरण लिनेहरू मेरो भावमा पुग्छन्",
-            "hi": "राग-भय-क्रोध से मुक्त हो मेरी शरण आए जन मेरे भाव को पाते हैं"
+            "en": "Taking refuge in me, many attained my state",
+            "ne": "मेरो शरण लिई धेरैले मेरो भाव प्राप्त गरे",
+            "hi": "मेरी शरण लेकर अनेक लोगों ने मेरा भाव पाया"
           },
           "descs": {
             "en": "Freed from attachment, fear, and anger, absorbed in me and taking refuge in me, many purified by the austerity of knowledge have attained my being.",
@@ -2484,9 +2484,9 @@
         {
           "range": "4.15–4.15",
           "titles": {
-            "en": "The ancients acted so",
-            "ne": "पूर्वजहरूले गरेजस्तै",
-            "hi": "पूर्वजों जैसा कर्म"
+            "en": "Act as the ancient seekers of liberation did",
+            "ne": "मुक्ति चाहने पूर्वजले झैँ तिमी पनि कर्म गर",
+            "hi": "मुक्ति चाहने वाले पूर्वजों की तरह तू भी कर्म कर"
           },
           "descs": {
             "en": "Knowing this, even the ancient seekers of liberation performed action; therefore perform action just as the ancients did in former times.",
@@ -2655,9 +2655,9 @@
         {
           "range": "4.16–4.16",
           "titles": {
-            "en": "Even the wise are bewildered here",
-            "ne": "यहाँ ज्ञानी पनि मोहित हुन्छन्",
-            "hi": "यहाँ ज्ञानी भी मोहित होते हैं"
+            "en": "Even the wise are bewildered about action and inaction",
+            "ne": "कर्म र अकर्मबारे ज्ञानी पनि मोहित हुन्छन्",
+            "hi": "कर्म और अकर्म पर ज्ञानी भी मोहित होते हैं"
           },
           "descs": {
             "en": "What is action, and what is inaction? Even the wise are bewildered here; I shall declare that action to you, knowing which you will be freed from ill.",
@@ -2840,9 +2840,9 @@
         {
           "range": "4.17–4.17",
           "titles": {
-            "en": "Know action, wrong action and inaction",
-            "ne": "कर्म, विकर्म र अकर्मको गति गहन छ",
-            "hi": "कर्म, विकर्म और अकर्म की गति गहन है"
+            "en": "Know action, forbidden action and inaction",
+            "ne": "कर्म, विकर्म र अकर्मको तत्त्व जान",
+            "hi": "कर्म, विकर्म और अकर्म का तत्त्व जान"
           },
           "descs": {
             "en": "One must understand action, forbidden action and inaction; the way of action is subtle.",
@@ -2997,9 +2997,9 @@
         {
           "range": "4.18–4.18",
           "titles": {
-            "en": "Inaction in action, action in inaction",
-            "ne": "कर्ममा अकर्म, अकर्ममा कर्म",
-            "hi": "कर्म में अकर्म, अकर्म में कर्म"
+            "en": "The wise see inaction in action and action in inaction",
+            "ne": "बुद्धिमान्ले कर्ममा अकर्म र अकर्ममा कर्म देख्छ",
+            "hi": "बुद्धिमान कर्म में अकर्म और अकर्म में कर्म देखता है"
           },
           "descs": {
             "en": "The wise one sees inaction in action and action in inaction, and acts with yoga.",
@@ -3176,9 +3176,9 @@
         {
           "range": "4.19–4.19",
           "titles": {
-            "en": "Actions burned in the fire of knowledge",
-            "ne": "ज्ञानाग्निले कर्म दग्ध",
-            "hi": "ज्ञानाग्नि से कर्म दग्ध"
+            "en": "Knowledge burns the actions of the desireless",
+            "ne": "कामनारहित व्यक्तिका कर्म ज्ञानाग्निले भस्म गर्छ",
+            "hi": "कामनारहित व्यक्ति के कर्म ज्ञानाग्नि से भस्म होते हैं"
           },
           "descs": {
             "en": "Whose undertakings are free of desire and whose actions are burnt in the fire of knowledge, the wise call a sage.",
@@ -3654,9 +3654,9 @@
         {
           "range": "4.22–4.22",
           "titles": {
-            "en": "Content with what comes",
-            "ne": "आएकोमा सन्तुष्ट",
-            "hi": "प्राप्त में संतुष्ट"
+            "en": "Content with what comes unasked, he is not bound",
+            "ne": "यदृच्छालाभमा सन्तुष्ट ऊ कर्मले बाँधिँदैन",
+            "hi": "यदृच्छा से मिले में संतुष्ट वह कर्म से नहीं बँधता"
           },
           "descs": {
             "en": "Content with what comes, beyond opposites, free of envy and even in success and failure, he is not bound.",
@@ -3963,9 +3963,9 @@
     {
       "range": "4.24–4.28",
       "titles": {
-        "en": "All is Brahman: sacrifice takes many forms",
-        "ne": "सबै ब्रह्म हो: यज्ञका अनेक रूप",
-        "hi": "सब ब्रह्म है: यज्ञ के अनेक रूप"
+        "en": "Brahman in sacrifice; offerings take many forms",
+        "ne": "यज्ञमा ब्रह्म; अर्पणका अनेक रूप",
+        "hi": "यज्ञ में ब्रह्म; अर्पण के अनेक रूप"
       },
       "descs": {
         "en": "Seeing Brahman as ladle, offering, fire, and offerer leads to Brahman. Beyond ritual, sacrifice expands into restraint of senses, control of vital activity, wealth, austerity, yoga, and study.",
@@ -3976,9 +3976,9 @@
         {
           "range": "4.24–4.24",
           "titles": {
-            "en": "Brahman is the ladle, Brahman the oblation",
-            "ne": "ब्रह्म अर्पण, ब्रह्म हवि",
-            "hi": "ब्रह्म अर्पण, ब्रह्म हवि"
+            "en": "Brahman is the offering, the ladle and the fire",
+            "ne": "अर्पण, हवि र अग्नि ब्रह्म हुन्",
+            "hi": "अर्पण, हवि और अग्नि ब्रह्म हैं"
           },
           "descs": {
             "en": "In the act of offering everything is Brahman — ladle, oblation, fire and offerer — and Brahman alone is reached.",
@@ -4147,9 +4147,9 @@
         {
           "range": "4.25–4.25",
           "titles": {
-            "en": "Sacrifice to the gods, and into Brahman",
-            "ne": "देवयज्ञ र ब्रह्माग्निमा हवन",
-            "hi": "देवयज्ञ और ब्रह्माग्नि में हवन"
+            "en": "Some sacrifice to gods, others into Brahman’s fire",
+            "ne": "कोही देवयज्ञ गर्छन्, कोही ब्रह्माग्निमा यज्ञ अर्पन्छन्",
+            "hi": "कुछ देवयज्ञ करते हैं, कुछ ब्रह्माग्नि में यज्ञ अर्पित करते हैं"
           },
           "descs": {
             "en": "Some yogis worship the gods through sacrifice; others offer sacrifice itself into the fire of Brahman.",
@@ -4304,9 +4304,9 @@
         {
           "range": "4.26–4.26",
           "titles": {
-            "en": "Senses offered into the fires of restraint",
-            "ne": "इन्द्रिय संयमरूपी अग्निमा हवन",
-            "hi": "इन्द्रियाँ संयम-अग्नि में आहुत"
+            "en": "Some offer the senses into the fires of restraint",
+            "ne": "कोही इन्द्रियलाई संयमरूपी अग्निमा अर्पण गर्छन्",
+            "hi": "कुछ इंद्रियों को संयम की अग्नि में अर्पित करते हैं"
           },
           "descs": {
             "en": "Some offer the senses into the fires of restraint; others offer sense-objects into the fires of the senses.",
@@ -4454,9 +4454,9 @@
         {
           "range": "4.27–4.27",
           "titles": {
-            "en": "All action offered in the fire of yoga",
-            "ne": "सबै क्रिया योगाग्निमा हवन",
-            "hi": "सब क्रियाएँ योगाग्नि में आहुत"
+            "en": "Some offer senses and breath into the fire of yoga",
+            "ne": "कोही इन्द्रिय र प्राणका क्रिया योगाग्निमा अर्पन्छन्",
+            "hi": "कुछ इंद्रियों और प्राण की क्रियाएँ योगाग्नि में अर्पित करते हैं"
           },
           "descs": {
             "en": "Others offer all the actions of senses and breath into the fire of self-restraint, lit by knowledge.",
@@ -4618,9 +4618,9 @@
         {
           "range": "4.28–4.28",
           "titles": {
-            "en": "Sacrifices of wealth, austerity, yoga and study",
-            "ne": "धन, तप, योग र अध्ययनका यज्ञ",
-            "hi": "धन, तप, योग और अध्ययन के यज्ञ"
+            "en": "Some sacrifice through wealth, austerity, yoga, study",
+            "ne": "कोही द्रव्य, तप, योग र स्वाध्यायको यज्ञ गर्छन्",
+            "hi": "कुछ द्रव्य, तप, योग और स्वाध्याय का यज्ञ करते हैं"
           },
           "descs": {
             "en": "Others sacrifice with wealth, austerity, yoga and study — ascetics of firm vows.",
@@ -4804,9 +4804,9 @@
         {
           "range": "4.29–4.29",
           "titles": {
-            "en": "Breath offered to breath",
-            "ne": "श्वासमा श्वास अर्पण",
-            "hi": "श्वास में श्वास अर्पित"
+            "en": "Some offer breath into breath in breath-control",
+            "ne": "कोही प्राण र अपान एक-अर्कामा अर्पेर प्राणायाम गर्छन्",
+            "hi": "कुछ प्राण और अपान एक-दूसरे में अर्पित कर प्राणायाम करते हैं"
           },
           "descs": {
             "en": "Some practise breath-control, offering the in-breath into the out-breath and the reverse.",
@@ -4961,9 +4961,9 @@
         {
           "range": "4.30–4.30",
           "titles": {
-            "en": "Breath offered into breath, sins consumed",
-            "ne": "प्राणमा प्राण हवन, पाप भस्म",
-            "hi": "प्राण में प्राण की आहुति, पाप भस्म"
+            "en": "Regulating diet, some offer breath into breath",
+            "ne": "नियत आहार गर्ने कोही प्राणलाई प्राणमा अर्पन्छन्",
+            "hi": "नियत आहार वाले कुछ प्राणों को प्राणों में अर्पित करते हैं"
           },
           "descs": {
             "en": "Others, eating little, offer breaths into breaths; all these know sacrifice and have their sins consumed by it.",
@@ -5118,9 +5118,9 @@
         {
           "range": "4.31–4.31",
           "titles": {
-            "en": "Not even this world for the non-sacrificer",
-            "ne": "यज्ञरहितलाई यो लोक पनि छैन",
-            "hi": "यज्ञ-रहित को यह लोक भी नहीं"
+            "en": "Sacrifice’s remnants lead to eternal Brahman",
+            "ne": "यज्ञशेषको अमृत खानेहरू सनातन ब्रह्ममा पुग्छन्",
+            "hi": "यज्ञशेष का अमृत खाने वाले सनातन ब्रह्म को पाते हैं"
           },
           "descs": {
             "en": "They taste the sacrifice’s remnant and reach eternal Brahman; without sacrifice, not even this world is for one.",
@@ -5461,9 +5461,9 @@
         {
           "range": "4.33–4.33",
           "titles": {
-            "en": "Knowledge-sacrifice excels material sacrifice",
-            "ne": "द्रव्ययज्ञभन्दा ज्ञानयज्ञ श्रेष्ठ",
-            "hi": "द्रव्ययज्ञ से ज्ञानयज्ञ श्रेष्ठ"
+            "en": "Knowledge-sacrifice surpasses material sacrifice",
+            "ne": "द्रव्ययज्ञभन्दा ज्ञानयज्ञ श्रेष्ठ छ",
+            "hi": "द्रव्ययज्ञ से ज्ञानयज्ञ श्रेष्ठ है"
           },
           "descs": {
             "en": "The sacrifice of knowledge is better than sacrifice with material things; all action ends in knowledge.",
@@ -6555,9 +6555,9 @@
         {
           "range": "4.40–4.40",
           "titles": {
-            "en": "The doubting soul perishes",
-            "ne": "संशयी नष्ट",
-            "hi": "संशयी नष्ट"
+            "en": "The faithless, doubting person perishes",
+            "ne": "अश्रद्धालु र संशयी व्यक्ति नष्ट हुन्छ",
+            "hi": "अश्रद्धालु और संशयी व्यक्ति नष्ट होता है"
           },
           "descs": {
             "en": "The ignorant, faithless doubter perishes; for the doubter there is no world, no beyond and no happiness.",
@@ -6869,9 +6869,9 @@
         {
           "range": "4.42–4.42",
           "titles": {
-            "en": "Cut the doubt and take your stand",
-            "ne": "संशय काटेर योगमा स्थित होऊ",
-            "hi": "संशय काटकर योग में स्थित होओ"
+            "en": "Cut doubt with knowledge and rise in yoga",
+            "ne": "ज्ञानले संशय काटेर योगमा स्थित भई उठ",
+            "hi": "ज्ञान से संशय काटकर योग में स्थित हो और उठ"
           },
           "descs": {
             "en": "Therefore, severing with the sword of knowledge this ignorance-born doubt dwelling in your heart, take your stand in yoga and arise, O Bhārata.",
