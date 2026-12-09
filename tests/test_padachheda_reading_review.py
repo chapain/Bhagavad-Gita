@@ -26,3 +26,23 @@ class PadachhedaReadingReview(unittest.TestCase):
 
     def test_313_own_sake(self):
         self.assertEqual(row(3, '3.13', 'आत्म')[3:], ['आफ्नो', 'अपने'])
+
+
+class ChaptersFourToSixReview(unittest.TestCase):
+    def test_442_doubt_born_of_ignorance(self):
+        self.assertEqual(row(4, '4.42', 'अज्ञान')[2:],
+                         ['ignorance', 'अज्ञान (बाट)', 'अज्ञान (से)'])
+        self.assertEqual(row(4, '4.42', 'सम्भूतम्')[2:],
+                         ['born of', 'जन्मेको', 'उत्पन्न'])
+
+    def test_523_before_release_not_from_release(self):
+        self.assertEqual(row(5, '5.23', 'प्राक्')[2:], ['before', 'पहिले', 'पहले'])
+        self.assertEqual(row(5, '5.23', 'विमोक्षणात्')[2:], ['release', 'मुक्ति', 'मुक्ति'])
+
+    def test_608_contented_by_knowledge_and_realization(self):
+        self.assertEqual(row(6, '6.08', 'विज्ञान')[3:], ['साक्षात्कार (ले)', 'साक्षात्कार (से)'])
+        self.assertEqual(row(6, '6.08', 'तृप्तात्मा')[2:],
+                         ['whose self is content', 'जसको आत्मा तृप्त छ', 'जिसका आत्मा तृप्त है'])
+
+    def test_624_desires_arise_from_intention(self):
+        self.assertEqual(row(6, '6.24', 'सङ्कल्प')[3:], ['सङ्कल्प (बाट)', 'संकल्प (से)'])
