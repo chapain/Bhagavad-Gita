@@ -29,9 +29,9 @@
         {
           "range": "13.01–13.01",
           "titles": {
-            "en": "The body is the field; its knower is field-knower",
-            "ne": "शरीर क्षेत्र; यसलाई जान्ने क्षेत्रज्ञ",
-            "hi": "शरीर क्षेत्र; इसे जानने वाला क्षेत्रज्ञ"
+            "en": "The body is the field; its knower is the field-knower",
+            "ne": "शरीर क्षेत्र हो; यसलाई जान्ने क्षेत्रज्ञ हो",
+            "hi": "शरीर क्षेत्र है; इसे जानने वाला क्षेत्रज्ञ है"
           },
           "descs": {
             "en": "This body, O son of Kuntī, is called the field, and the wise call one who knows it the knower of the field.",
@@ -216,7 +216,7 @@
           "titles": {
             "en": "Know me as knower in all fields; this is knowledge",
             "ne": "सबै क्षेत्रमा मलाई क्षेत्रज्ञ जान; यही ज्ञान हो",
-            "hi": "सब क्षेत्रों में मुझे क्षेत्रज्ञ जानो; यही ज्ञान है"
+            "hi": "सब क्षेत्रों में मुझे क्षेत्रज्ञ जान; यही ज्ञान है"
           },
           "descs": {
             "en": "Know me also as the knower of the field in all fields; the knowledge of field and knower is what I deem true knowledge.",
@@ -378,9 +378,9 @@
         {
           "range": "13.03–13.03",
           "titles": {
-            "en": "Hear in brief what the field is",
-            "ne": "क्षेत्र के हो, संक्षेपमा सुन",
-            "hi": "क्षेत्र क्या है, संक्षेप में सुनो"
+            "en": "Hear from me briefly of the field and its knower",
+            "ne": "क्षेत्र र क्षेत्रज्ञ के हुन्, मबाट संक्षेपमा सुन",
+            "hi": "क्षेत्र और क्षेत्रज्ञ क्या हैं, मुझसे संक्षेप में सुन"
           },
           "descs": {
             "en": "What the field is, what it is like, what its modifications are, from what it arises, and who the knower is and what his powers are — hear all this from me in brief.",
@@ -584,9 +584,9 @@
         {
           "range": "13.04–13.04",
           "titles": {
-            "en": "Sung by the seers",
-            "ne": "ऋषिहरूले गाएका",
-            "hi": "मुनियों ने गाया"
+            "en": "Sages have sung this teaching in many ways",
+            "ne": "यो ज्ञान ऋषिहरूले अनेक प्रकारले गाएका छन्",
+            "hi": "इस ज्ञान को ऋषियों ने अनेक प्रकार से गाया है"
           },
           "descs": {
             "en": "Seers have sung of this in many ways, in verse and in the reasoned aphorisms of Brahman.",
@@ -727,9 +727,9 @@
         {
           "range": "13.05–13.05",
           "titles": {
-            "en": "The elements of the field",
-            "ne": "क्षेत्रका तत्त्वहरू",
-            "hi": "क्षेत्र के तत्त्व"
+            "en": "Elements, senses and mind belong to the field",
+            "ne": "महाभूत, इन्द्रिय र मन क्षेत्रका तत्त्व हुन्",
+            "hi": "महाभूत, इंद्रियाँ और मन क्षेत्र के तत्त्व हैं"
           },
           "descs": {
             "en": "The field: the great elements, ego, intellect, the unmanifest, the senses, the mind and the five sense-objects…",
@@ -884,9 +884,9 @@
         {
           "range": "13.06–13.06",
           "titles": {
-            "en": "Desire and aversion",
-            "ne": "इच्छा र द्वेष",
-            "hi": "इच्छा और द्वेष"
+            "en": "Desire, aversion and feeling are the field’s changes",
+            "ne": "इच्छा, द्वेष र सुख-दुःख क्षेत्रका विकार हुन्",
+            "hi": "इच्छा, द्वेष और सुख-दुःख क्षेत्र के विकार हैं"
           },
           "descs": {
             "en": "…desire, aversion, pleasure, pain, the body, awareness and steadiness — the field in brief, with its changes.",
@@ -1049,9 +1049,9 @@
         {
           "range": "13.07–13.07",
           "titles": {
-            "en": "Humility, non-violence, service to the teacher",
-            "ne": "नम्रता, अहिंसा, गुरुसेवा",
-            "hi": "नम्रता, अहिंसा, गुरुसेवा"
+            "en": "Humility, non-violence and service are knowledge",
+            "ne": "नम्रता, अहिंसा र गुरुसेवा ज्ञानका अङ्ग हुन्",
+            "hi": "नम्रता, अहिंसा और गुरुसेवा ज्ञान के अंग हैं"
           },
           "descs": {
             "en": "The qualities that make up knowledge begin: humility, non-violence, patience, uprightness and service to the teacher…",
@@ -1178,9 +1178,9 @@
         {
           "range": "13.08–13.08",
           "titles": {
-            "en": "Dispassion; see pain in birth, death, age, illness",
-            "ne": "वैराग्य; जन्म-मृत्यु-जरा-रोगको दुःख देख्नु",
-            "hi": "वैराग्य; जन्म-मृत्यु-जरा-रोग का दुःख देखना"
+            "en": "Dispassion and seeing life’s suffering are knowledge",
+            "ne": "वैराग्य र जन्म-मृत्युको दुःख देख्नु ज्ञान हो",
+            "hi": "वैराग्य और जन्म-मृत्यु का दुःख देखना ज्ञान है"
           },
           "descs": {
             "en": "…dispassion for sense-objects, absence of ego, and seeing the pain in birth, death, age and illness.",
@@ -1293,9 +1293,9 @@
         {
           "range": "13.09–13.09",
           "titles": {
-            "en": "Non-attachment and evenness",
-            "ne": "अनासक्ति र समता",
-            "hi": "अनासक्ति और समता"
+            "en": "Non-attachment and evenness are part of knowledge",
+            "ne": "अनासक्ति र समता ज्ञानका अङ्ग हुन्",
+            "hi": "अनासक्ति और समता ज्ञान के अंग हैं"
           },
           "descs": {
             "en": "Non-clinging to family and home, and constant evenness in the pleasant and unpleasant…",
@@ -1408,9 +1408,9 @@
         {
           "range": "13.10–13.10",
           "titles": {
-            "en": "Unwavering devotion, delight in solitude",
-            "ne": "अविचल भक्ति, एकान्त-रति",
-            "hi": "अविचल भक्ति, एकान्त-रति"
+            "en": "Steadfast devotion to me and solitude are knowledge",
+            "ne": "ममा अविचल भक्ति र एकान्तप्रेम ज्ञान हुन्",
+            "hi": "मुझमें अविचल भक्ति और एकांत प्रेम ज्ञान हैं"
           },
           "descs": {
             "en": "…unwavering devotion to me through undivided yoga, love of solitude, and distaste for worldly crowds…",
@@ -1530,9 +1530,9 @@
         {
           "range": "13.11–13.11",
           "titles": {
-            "en": "The aim of truth-knowledge",
-            "ne": "तत्त्वज्ञानको लक्ष्य",
-            "hi": "तत्त्वज्ञान का लक्ष्य"
+            "en": "Self-knowledge and insight into truth are knowledge",
+            "ne": "आत्मज्ञानमा निष्ठा र तत्त्वदृष्टि ज्ञान हुन्",
+            "hi": "आत्मज्ञान में निष्ठा और तत्त्वदृष्टि ज्ञान हैं"
           },
           "descs": {
             "en": "…steady attention to Self-knowledge and insight into the goal of truth: all this is knowledge, the rest ignorance.",
@@ -1681,9 +1681,9 @@
         {
           "range": "13.12–13.12",
           "titles": {
-            "en": "Know the beginningless Brahman and attain immortality",
-            "ne": "अनादि ब्रह्म ज्ञेय; त्यसलाई जानेर अमरत्व",
-            "hi": "अनादि ब्रह्म ज्ञेय; उसे जानकर अमरत्व"
+            "en": "Knowing beginningless Brahman, one tastes immortality",
+            "ne": "अनादि ब्रह्मलाई जानेर अमरत्वको अनुभव हुन्छ",
+            "hi": "अनादि ब्रह्म को जानकर अमरत्व का अनुभव होता है"
           },
           "descs": {
             "en": "I shall now declare the knowable, knowing which one tastes immortality: the beginningless supreme Brahman, called neither being nor non-being.",
@@ -1866,9 +1866,9 @@
         {
           "range": "13.13–13.13",
           "titles": {
-            "en": "All hands, all feet",
-            "ne": "सबैतिर हात, सबैतिर खुट्टा",
-            "hi": "सब हाथ, सब पैर"
+            "en": "Brahman pervades all, with hands and feet everywhere",
+            "ne": "ब्रह्मका हात र खुट्टा सर्वत्र छन्; त्यो सबमा व्याप्त छ",
+            "hi": "ब्रह्म के हाथ और पैर सर्वत्र हैं; वह सबमें व्याप्त है"
           },
           "descs": {
             "en": "It has hands, feet, eyes, heads and ears everywhere, and stands pervading all.",
@@ -2009,9 +2009,9 @@
         {
           "range": "13.14–13.14",
           "titles": {
-            "en": "Without senses, yet the enjoyer",
-            "ne": "इन्द्रियरहित तर भोक्ता",
-            "hi": "इन्द्रियरहित पर भोक्ता"
+            "en": "Brahman sustains all, yet is without senses or guṇas",
+            "ne": "ब्रह्म इन्द्रिय र गुणरहित भई पनि सबैको आधार हो",
+            "hi": "ब्रह्म इंद्रिय और गुणरहित होकर भी सबका आधार है"
           },
           "descs": {
             "en": "It seems to have all sense-qualities yet has no senses, is unattached yet upholds all, and has no guṇas yet enjoys them.",
@@ -2138,9 +2138,9 @@
         {
           "range": "13.15–13.15",
           "titles": {
-            "en": "Within and without, far and near",
-            "ne": "भित्र र बाहिर, टाढा र नजिक",
-            "hi": "भीतर और बाहर, दूर और निकट"
+            "en": "Brahman is within and without, far and near",
+            "ne": "ब्रह्म भित्र र बाहिर, टाढा र नजिक छ",
+            "hi": "ब्रह्म भीतर और बाहर, दूर और निकट है"
           },
           "descs": {
             "en": "It is within and outside beings, unmoving and moving, too subtle to be known, far and near.",
@@ -2316,9 +2316,9 @@
         {
           "range": "13.16–13.16",
           "titles": {
-            "en": "Undivided, yet appearing divided among beings",
-            "ne": "अविभाजित, तर प्राणीहरूमा विभाजितझैँ",
-            "hi": "अविभाजित, पर प्राणियों में विभाजित-सा"
+            "en": "Brahman is undivided, yet appears divided in beings",
+            "ne": "ब्रह्म अविभाजित छ, तर प्राणीमा विभाजितझैँ देखिन्छ",
+            "hi": "ब्रह्म अविभाजित है, पर प्राणियों में विभाजित-सा दिखता है"
           },
           "descs": {
             "en": "It is undivided yet seems divided among beings; it supports, devours and creates them.",
@@ -2480,9 +2480,9 @@
         {
           "range": "13.17–13.17",
           "titles": {
-            "en": "The light of lights",
-            "ne": "ज्योतिको ज्योति",
-            "hi": "ज्योतियों की ज्योति"
+            "en": "The light of lights dwells in the hearts of all",
+            "ne": "ज्योतिको ज्योति सबैको हृदयमा स्थित छ",
+            "hi": "ज्योतियों की ज्योति सबके हृदय में स्थित है"
           },
           "descs": {
             "en": "It is the light of lights, beyond darkness — knowledge, the knowable and the goal, seated in every heart.",
@@ -2809,9 +2809,9 @@
         {
           "range": "13.19–13.19",
           "titles": {
-            "en": "Both prakṛti and puruṣa are beginningless",
-            "ne": "प्रकृति र पुरुष दुवै अनादि",
-            "hi": "प्रकृति और पुरुष दोनों अनादि"
+            "en": "Know prakṛti and puruṣa as beginningless",
+            "ne": "प्रकृति र पुरुष दुवैलाई अनादि जान",
+            "hi": "प्रकृति और पुरुष दोनों को अनादि जान"
           },
           "descs": {
             "en": "Prakṛti and puruṣa are both beginningless; its changes and guṇas arise from prakṛti.",
@@ -3109,9 +3109,9 @@
         {
           "range": "13.21–13.21",
           "titles": {
-            "en": "Attachment to the guṇas causes birth",
-            "ne": "गुणमा आसक्तिले जन्म",
-            "hi": "गुणों में आसक्ति से जन्म"
+            "en": "Attachment to guṇas causes birth in different wombs",
+            "ne": "गुणमा आसक्तिले असल र खराब योनिमा जन्म हुन्छ",
+            "hi": "गुणों में आसक्ति से अच्छी और बुरी योनियों में जन्म होता है"
           },
           "descs": {
             "en": "Puruṣa, resting in prakṛti, enjoys its guṇas; attachment to them causes birth in good and bad wombs.",
@@ -3266,9 +3266,9 @@
         {
           "range": "13.22–13.22",
           "titles": {
-            "en": "The witness and Lord",
-            "ne": "साक्षी र स्वामी",
-            "hi": "साक्षी और स्वामी"
+            "en": "The supreme Self in the body is witness and Lord",
+            "ne": "देहमा रहेको परमात्मा साक्षी र स्वामी हो",
+            "hi": "देह में स्थित परमात्मा साक्षी और स्वामी है"
           },
           "descs": {
             "en": "The supreme Puruṣa in this body is witness, approver, supporter, enjoyer, great Lord and supreme Self.",
@@ -3623,9 +3623,9 @@
         {
           "range": "13.24–13.24",
           "titles": {
-            "en": "Beholding the Self by meditation, knowledge, or action",
-            "ne": "ध्यान, साङ्ख्ययोग वा कर्मयोगद्वारा आत्मदर्शन",
-            "hi": "ध्यान, सांख्ययोग या कर्मयोग से आत्मदर्शन"
+            "en": "Some see the Self by meditation, knowledge or action",
+            "ne": "कसैले ध्यान, ज्ञान वा कर्मयोगद्वारा आत्मा देख्छन्",
+            "hi": "कुछ ध्यान, ज्ञान या कर्मयोग से आत्मा को देखते हैं"
           },
           "descs": {
             "en": "Some see the Self by meditation, others by the yoga of knowledge, others by the yoga of action.",
@@ -3773,9 +3773,9 @@
         {
           "range": "13.25–13.25",
           "titles": {
-            "en": "Crossing beyond death by hearing with faith",
-            "ne": "श्रद्धापूर्वक सुनेर उपासना गर्नेले पनि मृत्यु पार गर्छ",
-            "hi": "श्रद्धापूर्वक सुनकर उपासना करने से भी मृत्यु से पार"
+            "en": "Those who worship after hearing also cross death",
+            "ne": "अरूबाट सुनेर उपासना गर्नेहरू पनि मृत्यु पार गर्छन्",
+            "hi": "दूसरों से सुनकर उपासना करने वाले भी मृत्यु पार करते हैं"
           },
           "descs": {
             "en": "Others, not knowing, worship after hearing from others, and they too cross beyond death.",
@@ -4403,9 +4403,9 @@
         {
           "range": "13.29–13.29",
           "titles": {
-            "en": "Prakṛti acts, the Self does nothing",
-            "ne": "कर्म प्रकृतिले गर्छ, आत्मा अकर्ता",
-            "hi": "प्रकृति करती है, आत्मा अकर्ता"
+            "en": "Prakṛti acts; the Self is the non-doer",
+            "ne": "सबै कर्म प्रकृतिले गर्छ; आत्मा अकर्ता हो",
+            "hi": "सब कर्म प्रकृति करती है; आत्मा अकर्ता है"
           },
           "descs": {
             "en": "One who sees that prakṛti does all actions and the Self does nothing truly sees.",
@@ -4703,9 +4703,9 @@
         {
           "range": "13.31–13.31",
           "titles": {
-            "en": "Without beginning or guṇas, it does not act",
-            "ne": "अनादि र निर्गुण, त्यो कर्ता होइन",
-            "hi": "अनादि और निर्गुण, वह कर्ता नहीं"
+            "en": "The beginningless Self neither acts nor is stained",
+            "ne": "अनादि आत्माले न कर्म गर्छ न लिप्त हुन्छ",
+            "hi": "अनादि आत्मा न कर्म करता है न लिप्त होता है"
           },
           "descs": {
             "en": "The supreme Self, being beginningless and free of guṇas, is imperishable; though in the body, it neither acts nor is tainted.",
@@ -4853,9 +4853,9 @@
         {
           "range": "13.32–13.32",
           "titles": {
-            "en": "As space is unstained, so the Self in the body",
-            "ne": "आकाशझैँ शरीरमा रहेको आत्मा अलिप्त",
-            "hi": "आकाश की तरह देह में स्थित आत्मा अलिप्त"
+            "en": "Like space, the Self in every body remains unstained",
+            "ne": "आकाशझैँ सबै देहमा रहेको आत्मा अलिप्त रहन्छ",
+            "hi": "आकाश की तरह हर देह में स्थित आत्मा अलिप्त रहता है"
           },
           "descs": {
             "en": "As all-pervading space is not stained, being subtle, so the Self in every body is not stained.",
@@ -5167,9 +5167,9 @@
         {
           "range": "13.34–13.34",
           "titles": {
-            "en": "Know field, knower and freedom from nature",
-            "ne": "क्षेत्र-क्षेत्रज्ञको भेद र प्रकृतिबाट मुक्ति जान",
-            "hi": "क्षेत्र-क्षेत्रज्ञ का भेद और प्रकृति से मुक्ति जानो"
+            "en": "Knowing field and knower, one reaches the supreme",
+            "ne": "क्षेत्र र क्षेत्रज्ञको भेद जानेर परम पद पाइन्छ",
+            "hi": "क्षेत्र और क्षेत्रज्ञ का भेद जानकर परम पद मिलता है"
           },
           "descs": {
             "en": "Those who see, with the eye of knowledge, the difference between field and knower, and the freedom of beings from nature, reach the Supreme.",

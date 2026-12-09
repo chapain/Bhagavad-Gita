@@ -398,7 +398,7 @@ ok(ch11Warriors.range === '11.26–11.30' && ch11Warriors.descs.en.includes('War
    && reviewedPage(11).includes('Time’s decree and Arjuna’s task'),
    'chapter 11 places warrior destruction in its own passage before Time’s answer ×3');
 const ch12Close = reviewedPart(12,'12.20');
-ok(ch12Close.titles.en === 'They who follow this immortal dharma are dearest'
+ok(ch12Close.titles.en === 'Those following this immortal dharma are dearest to me'
    && ch12Close.titles.ne.includes('अत्यन्त प्रिय') && ch12Close.titles.hi.includes('अत्यन्त प्रिय')
    && ch12Close.descs.en.includes('faithfully')
    && reviewedTheme(12,'12.09').descs.en.includes('A graded path')

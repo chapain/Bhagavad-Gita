@@ -29,9 +29,9 @@
         {
           "range": "12.01–12.01",
           "titles": {
-            "en": "Devotees or worshippers of the unmanifest: who excels?",
-            "ne": "भक्त र अव्यक्त उपासकमध्ये योगमा श्रेष्ठ को?",
-            "hi": "भक्त और अव्यक्त उपासकों में योग में श्रेष्ठ कौन?"
+            "en": "Who excels: your devotees or the unmanifest’s seekers?",
+            "ne": "तिम्रा भक्त र अव्यक्तका उपासकमध्ये योगमा श्रेष्ठ को?",
+            "hi": "तेरे भक्त और अव्यक्त के उपासकों में योग में श्रेष्ठ कौन?"
           },
           "descs": {
             "en": "Of those ever-united devotees who worship you and those who worship the imperishable unmanifest, which are the best knowers of yoga?",
@@ -214,9 +214,9 @@
         {
           "range": "12.02–12.02",
           "titles": {
-            "en": "Those who worship with supreme faith are most united",
-            "ne": "परम श्रद्धाले मेरो उपासना गर्ने सबैभन्दा युक्त लाग्छन्",
-            "hi": "परम श्रद्धा से मेरी उपासना करने वाले मुझे श्रेष्ठ युक्त लगते हैं"
+            "en": "I deem those who worship me with faith most united",
+            "ne": "परम श्रद्धाले मेरो उपासना गर्नेलाई म श्रेष्ठ युक्त मान्छु",
+            "hi": "परम श्रद्धा से मेरी उपासना करने वालों को मैं श्रेष्ठ मानता हूँ"
           },
           "descs": {
             "en": "Those who fix their minds on me and ever worship me endowed with supreme faith — them I deem the most united in yoga.",
@@ -700,9 +700,9 @@
         {
           "range": "12.05–12.05",
           "titles": {
-            "en": "Greater is the toil of those set on the unmanifest",
-            "ne": "अव्यक्तमा लागेकाको क्लेश अधिक",
-            "hi": "अव्यक्त में लगे लोगों का क्लेश अधिक"
+            "en": "The unmanifest is harder for embodied beings to reach",
+            "ne": "देहधारीलाई अव्यक्त प्राप्त गर्न कठिन छ",
+            "hi": "देहधारियों के लिए अव्यक्त को पाना कठिन है"
           },
           "descs": {
             "en": "Yet greater is the toil of those whose minds are set on the unmanifest, for the unmanifest goal is hard for embodied beings to attain.",
@@ -865,9 +865,9 @@
         {
           "range": "12.06–12.06",
           "titles": {
-            "en": "Those who surrender all actions to me",
-            "ne": "सबै कर्म ममा अर्पण गर्नेहरू",
-            "hi": "सब कर्म मुझमें अर्पित करने वाले"
+            "en": "Some offer me all actions and meditate on me",
+            "ne": "कतिपय सबै कर्म मलाई अर्पेर मेरो ध्यान गर्छन्",
+            "hi": "कुछ सब कर्म मुझे अर्पित कर मेरा ध्यान करते हैं"
           },
           "descs": {
             "en": "But those who surrender all actions to me, holding me supreme, and worship me while meditating on me with undivided yoga…",
@@ -1167,7 +1167,7 @@
           "titles": {
             "en": "Fix mind and intellect in me; you will live in me",
             "ne": "मन र बुद्धि ममा राख; ममै निवास गर्नेछौ",
-            "hi": "मन और बुद्धि मुझमें रखो; मुझमें ही निवास करोगे"
+            "hi": "मन और बुद्धि मुझमें रख; मुझमें ही निवास करेगा"
           },
           "descs": {
             "en": "Fix your mind on me alone and rest your intellect in me; thereafter you shall live in me alone — of this there is no doubt.",
@@ -1344,9 +1344,9 @@
         {
           "range": "12.09–12.09",
           "titles": {
-            "en": "Then seek me by repeated practice",
-            "ne": "अभ्यासयोगले मलाई खोज",
-            "hi": "अभ्यासयोग से मुझे खोजो"
+            "en": "If your mind cannot stay on me, practise to reach me",
+            "ne": "मन ममा स्थिर राख्न नसके अभ्यासयोगले मलाई खोज",
+            "hi": "मन मुझमें स्थिर न कर सके तो अभ्यासयोग से मुझे खोज"
           },
           "descs": {
             "en": "If you cannot hold your mind steady on me, then seek to reach me through the yoga of repeated practice, O Dhanañjaya.",
@@ -1501,9 +1501,9 @@
         {
           "range": "12.10–12.10",
           "titles": {
-            "en": "If not, work for my sake",
-            "ne": "नसके मेरो निम्ति कर्म गर",
-            "hi": "न हो तो मेरे लिए कर्म करो"
+            "en": "If practice is too hard, work for my sake",
+            "ne": "अभ्यास गर्न नसके मेरो निम्ति कर्म गर",
+            "hi": "अभ्यास न कर सके तो मेरे लिए कर्म कर"
           },
           "descs": {
             "en": "If you are unable even to practise, be intent on working for me; even by performing actions for my sake you shall attain perfection.",
@@ -1651,9 +1651,9 @@
         {
           "range": "12.11–12.11",
           "titles": {
-            "en": "If not even that, renounce the fruit",
-            "ne": "त्यो पनि नसके फल त्याग",
-            "hi": "वह भी न हो तो फल त्यागो"
+            "en": "If unable to work for me, renounce all action’s fruit",
+            "ne": "मेरो निम्ति कर्म गर्न नसके सबै कर्मको फल त्याग",
+            "hi": "मेरे लिए कर्म न कर सके तो सब कर्मों का फल त्याग"
           },
           "descs": {
             "en": "If you cannot do even this, then taking refuge in my yoga and self-controlled, renounce the fruit of all actions.",
@@ -1966,9 +1966,9 @@
         {
           "range": "12.13–12.13",
           "titles": {
-            "en": "Hating no being, friendly and compassionate",
-            "ne": "कसैप्रति द्वेष नराख्ने, मैत्र र करुण",
-            "hi": "किसी से द्वेष न रखने वाला, मैत्र और करुण"
+            "en": "The devotee is kind, compassionate and free of hate",
+            "ne": "भक्त द्वेषरहित, मैत्रीपूर्ण र करुणामय हुन्छ",
+            "hi": "भक्त द्वेषरहित, मैत्रीपूर्ण और करुणामय होता है"
           },
           "descs": {
             "en": "He who hates no being, is friendly and compassionate, free from ‘mine’ and ‘I’, equal in pain and pleasure, and forgiving…",
@@ -2102,9 +2102,9 @@
         {
           "range": "12.14–12.14",
           "titles": {
-            "en": "Ever content, resolved, given to me",
-            "ne": "सदा सन्तुष्ट, दृढ, ममा अर्पित",
-            "hi": "सदा सन्तुष्ट, दृढ़, मुझमें अर्पित"
+            "en": "My content and steadfast devotee is dear to me",
+            "ne": "सन्तुष्ट र दृढ मेरो भक्त मलाई प्रिय छ",
+            "hi": "संतुष्ट और दृढ़ मेरा भक्त मुझे प्रिय है"
           },
           "descs": {
             "en": "…ever content, a self-controlled yogi of firm resolve, with mind and intellect offered to me — that devotee of mine is dear to me.",
@@ -2259,9 +2259,9 @@
         {
           "range": "12.15–12.15",
           "titles": {
-            "en": "Neither disturbs the world nor is disturbed by it",
-            "ne": "संसारलाई न विचलित पार्ने, संसारबाट न विचलित हुने",
-            "hi": "न जगत को विचलित करे, न उससे विचलित हो"
+            "en": "One untroubled by and not troubling the world is dear",
+            "ne": "संसारलाई नखलबल्याउने र त्यसबाट नखलबलिने मलाई प्रिय छ",
+            "hi": "जगत को विचलित न करने और उससे न होने वाला मुझे प्रिय है"
           },
           "descs": {
             "en": "He by whom the world is not agitated and who is not agitated by the world, freed from elation, anger, fear, and anxiety — he is dear to me.",
@@ -2458,9 +2458,9 @@
         {
           "range": "12.16–12.16",
           "titles": {
-            "en": "Unattached, pure, capable, untroubled",
-            "ne": "अनासक्त, शुचि, दक्ष, उदासीन",
-            "hi": "अनासक्त, शुचि, दक्ष, उदासीन"
+            "en": "My pure, capable and untroubled devotee is dear to me",
+            "ne": "निरपेक्ष, शुद्ध र दक्ष मेरो भक्त मलाई प्रिय छ",
+            "hi": "निरपेक्ष, शुद्ध और दक्ष मेरा भक्त मुझे प्रिय है"
           },
           "descs": {
             "en": "Free from expectation, pure, capable, impartial, untroubled, and renouncing all selfish undertakings — that devotee of mine is dear to me.",
@@ -2616,9 +2616,9 @@
         {
           "range": "12.17–12.17",
           "titles": {
-            "en": "Neither joy, hate, grief nor desire: my dear devotee",
-            "ne": "न हर्ष, न द्वेष, न शोक, न चाह: भक्त मलाई प्रिय",
-            "hi": "न हर्ष, न द्वेष, न शोक, न चाह: भक्त मुझे प्रिय"
+            "en": "My devotee free of joy, hate and grief is dear to me",
+            "ne": "हर्ष, द्वेष र शोकबाट मुक्त भक्त मलाई प्रिय छ",
+            "hi": "हर्ष, द्वेष और शोक से मुक्त भक्त मुझे प्रिय है"
           },
           "descs": {
             "en": "He who neither rejoices nor hates, neither grieves nor craves, renouncing both auspicious and inauspicious — that devoted one is dear to me.",
@@ -2787,9 +2787,9 @@
         {
           "range": "12.18–12.18",
           "titles": {
-            "en": "Equal to friend and foe, honour and dishonour",
-            "ne": "शत्रु-मित्र, मान-अपमानमा समान",
-            "hi": "शत्रु-मित्र, मान-अपमान में समान"
+            "en": "A devotee sees friend, foe, honour and shame alike",
+            "ne": "भक्त शत्रु-मित्र र मान-अपमानमा समान हुन्छ",
+            "hi": "भक्त शत्रु-मित्र और मान-अपमान में सम रहता है"
           },
           "descs": {
             "en": "Equal toward foe and friend as well as in honour and dishonour, equal in cold and heat, pleasure and pain, and free from attachment…",
@@ -2937,9 +2937,9 @@
         {
           "range": "12.19–12.19",
           "titles": {
-            "en": "Silent, satisfied with anything",
-            "ne": "मौन, जे पाए पनि सन्तुष्ट",
-            "hi": "मौन, जो मिले उसी में सन्तुष्ट"
+            "en": "My silent, content and steadfast devotee is dear to me",
+            "ne": "मौन, सन्तुष्ट र स्थिर भक्त मलाई प्रिय छ",
+            "hi": "मौन, संतुष्ट और स्थिर भक्त मुझे प्रिय है"
           },
           "descs": {
             "en": "…equal in blame and praise, silent, content with whatever comes, without fixed abode, steady-minded, and full of devotion — that person is dear to me.",
@@ -3094,9 +3094,9 @@
         {
           "range": "12.20–12.20",
           "titles": {
-            "en": "They who follow this immortal dharma are dearest",
-            "ne": "यो अमृत धर्म पछ्याउनेहरू मलाई अत्यन्त प्रिय",
-            "hi": "इस अमृत धर्म का पालन करने वाले मुझे अत्यन्त प्रिय"
+            "en": "Those following this immortal dharma are dearest to me",
+            "ne": "यो अमृत धर्म पछ्याउने भक्त मलाई अत्यन्त प्रिय छन्",
+            "hi": "इस अमृत धर्म का पालन करने वाले भक्त मुझे अत्यन्त प्रिय हैं"
           },
           "descs": {
             "en": "Those devotees who faithfully follow this immortal dharma as declared, holding me as their supreme goal, are exceedingly dear to me.",
