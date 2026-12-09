@@ -29,3 +29,27 @@ Changes are selective, principally in Nepali and Hindi:
 - Existing nuanced readings, including 1.10 and 2.05, remain unchanged.
   **4.42** is outside this batch; the suggested अज्ञान (बाट) / अज्ञान (से)
   belongs in the next batch, after checking its full compound and context.
+
+## Chapters 4–6
+
+Read 4.01–4.42, 5.01–5.29 and 6.01–6.47 against Sanskrit and the
+three gloss lanes, with literals consulted for context. Changes are targeted,
+not a claim that every possible ambiguity or interpretive dispute is resolved.
+
+- **4.02, 4.13, 4.23, 4.27, 4.30, 4.41–42:** Clarified relationships
+  within compounds: transmission through tradition, qualities and actions,
+  knowledge as a location or instrument, and doubt born from ignorance.
+  In 4.42 the sword is the sword of knowledge; the supplied postpositions
+  appear on the relevant constituent, not as separate Sanskrit words.
+- **4.07:** Expressed आत्मानम् as “myself” in context and सृजामि as
+  “manifest,” consistent with the English lane's existing alternative.
+- **5.17–18, 5.23, 5.26:** Clarified instrument, conjunction, and separation.
+  In 5.23 प्राक् already supplies “before,” so विमोक्षणात् is glossed
+  “release” rather than adding a misleading “from” in all three languages.
+- **6.08, 6.24, 6.45:** Made explicit the relation of knowledge and
+  realization to a contented self, desires arising from intention, and
+  perfection through many births. The 6.08 compound describes a person
+  satisfied by knowledge and realization, rather than satisfaction *in* Self.
+- **6.39:** Adjusted the Nepali and Hindi gloss of अर्हसि in Arjuna's
+  address to Krishna to a respectful expression of what is appropriate.
+  The separately documented interpretive qualification on 6.41 remains.
