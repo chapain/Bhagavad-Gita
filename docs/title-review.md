@@ -319,51 +319,51 @@ want them to survive a regeneration.
 |---|---|---|---|:-:|:-:|:-:|
 |  | 6.01 | He who acts without fruit-seeking: renouncer and yogi | The Blessed Lord said: He who performs his bounden action without depending on its fruit — he is both a renouncer and a yogi, not he who is without fire and without rites. | ☐ | ☐ | ☐ |
 |  | 6.02 | Renunciation is yoga | That which they call renunciation, know that to be yoga, O son of Pāṇḍu; for none becomes a yogi who has not renounced resolve. | ☐ | ☐ | ☐ |
-|  | 6.03 | Action for the ascending, stillness for the ascended | For the sage who wishes to ascend in yoga, action is said to be the means; for him who has ascended, quiescence is said to be the means. | ☐ | ☐ | ☐ |
-|  | 6.04 | Clinging to nothing, he has risen in yoga | When one is attached neither to sense-objects nor to actions, having abandoned every resolve — then he is said to have ascended in yoga. | ☐ | ☐ | ☐ |
+|  | 6.03 | Action helps ascent; stillness helps the ascended | For the sage who wishes to ascend in yoga, action is said to be the means; for him who has ascended, quiescence is said to be the means. | ☐ | ☐ | ☐ |
+|  | 6.04 | Unattached to action and sense-objects, one rises | When one is attached neither to sense-objects nor to actions, having abandoned every resolve — then he is said to have ascended in yoga. | ☐ | ☐ | ☐ |
 |  | 6.05 | Lift yourself by the Self; never degrade it | Let one raise the self by the Self and not degrade the self; for the Self alone is the friend of the self, and the Self alone is the enemy of the self. | ☐ | ☐ | ☐ |
 |  | 6.06 | Mastered, the self is a friend; unmastered, an enemy | For him who has conquered the self by the Self, the Self is a friend; but for him who has not conquered the self, the Self abides as an enemy, hostile. | ☐ | ☐ | ☐ |
 |  | 6.07 | Self-conquered and calm, equal in joy and pain | The self-conquered, tranquil one is established in the Self — equal in cold and heat, pleasure and pain, honour and dishonour. | ☐ | ☐ | ☐ |
-|  | 6.08 | Equal toward clod, stone and gold: truly yoked | He who is satisfied with knowledge and realization, whose self is steadfast, whose senses are conquered, to whom a clod of earth, a stone and gold are the same — he is called yoked. | ☐ | ☐ | ☐ |
-|  | 6.09 | Equal toward friend, foe and all: he excels | He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels. | ☐ | ☐ | ☐ |
+|  | 6.08 | One who sees earth, stone and gold alike is a yogi | He who is satisfied with knowledge and realization, whose self is steadfast, whose senses are conquered, to whom a clod of earth, a stone and gold are the same — he is called yoked. | ☐ | ☐ | ☐ |
+|  | 6.09 | One equal to friend, foe and others excels | He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels. | ☐ | ☐ | ☐ |
 |  | 6.10 | Practise yoga constantly in solitude | Let the yogi constantly discipline himself, abiding in a solitary place, alone, with mind and self controlled, free from desire and possessiveness. | ☐ | ☐ | ☐ |
-|  | 6.11 | A clean place and a seat neither high nor low | Establishing in a pure spot a steady seat for himself, neither too high nor too low, covered with cloth, a deer-skin and kuśa grass, | ☐ | ☐ | ☐ |
+|  | 6.11 | Make a clean, steady seat, neither high nor low | Establishing in a pure spot a steady seat for himself, neither too high nor too low, covered with cloth, a deer-skin and kuśa grass, | ☐ | ☐ | ☐ |
 |  | 6.12 | Focus the mind to purify the self | making the mind one-pointed, restraining the activities of the mind and the senses, seated on that seat, let him practise yoga for the purification of the self. | ☐ | ☐ | ☐ |
-|  | 6.13 | Body, head and neck erect; gaze steady | Steady, holding body, head and neck straight and unmoving, gazing at the tip of his own nose, not looking about, | ☐ | ☐ | ☐ |
+|  | 6.13 | Hold body, head and neck erect; gaze at the nose tip | Steady, holding body, head and neck straight and unmoving, gazing at the tip of his own nose, not looking about, | ☐ | ☐ | ☐ |
 |  | 6.14 | Calm and fearless, sit with mind fixed on me | with a serene mind, fearless, firm in the vow of brahmacarya, the mind controlled, thoughts resting on me — let the yoked one sit, devoted to me. | ☐ | ☐ | ☐ |
 |  | 6.15 | The yogi attains supreme peace resting in me | Thus disciplining himself always, the yogi of controlled mind attains the peace of supreme nirvāṇa that abides in me. | ☐ | ☐ | ☐ |
 |  | 6.16 | Yoga is not attained through extremes | Verily yoga is not attained by him who eats too much nor by him who does not eat at all, nor by him who sleeps too much nor by him who keeps awake too much, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 6.17 | Balanced living makes yoga end all sorrow | For him who is temperate in food and recreation, temperate in his efforts, temperate in sleep and waking, yoga becomes the destroyer of sorrow. | ☐ | ☐ | ☐ |
+|  | 6.17 | Moderation makes yoga the destroyer of sorrow | For him who is temperate in food and recreation, temperate in his efforts, temperate in sleep and waking, yoga becomes the destroyer of sorrow. | ☐ | ☐ | ☐ |
 |  | 6.18 | Mind stilled in the Self: one is truly yoked | When the well-trained mind rests in the Self alone, free from longing for all objects of desire — then one is said to be yoked. | ☐ | ☐ | ☐ |
 |  | 6.19 | A steady mind is like a lamp sheltered from wind | As a lamp placed in a windless spot does not flicker — this simile is declared of a yogi of controlled mind, practising yoga of the Self. | ☐ | ☐ | ☐ |
-|  | 6.20 | Beholding the Self, content in the Self | That in which the mind, restrained by the practice of yoga, comes to rest, and beholding the Self by the self, one is content in the Self alone — | ☐ | ☐ | ☐ |
-|  | 6.21 | A joy the senses cannot reach | — that joy, boundless, to be grasped by the intellect, beyond the senses, which one knows; and established in it, this one never moves from the truth — | ☐ | ☐ | ☐ |
+|  | 6.20 | Seeing the Self, one is content in the Self | That in which the mind, restrained by the practice of yoga, comes to rest, and beholding the Self by the self, one is content in the Self alone — | ☐ | ☐ | ☐ |
+|  | 6.21 | The boundless joy is beyond the senses | — that joy, boundless, to be grasped by the intellect, beyond the senses, which one knows; and established in it, this one never moves from the truth — | ☐ | ☐ | ☐ |
 |  | 6.22 | Greatest gain: unshaken even by heavy sorrow | — having gained which one deems no other gain greater, and established in which one is not shaken even by heavy sorrow — | ☐ | ☐ | ☐ |
 |  | 6.23 | Yoga: separation from suffering; practise with resolve | Know that as yoga, called the disconnection of union with sorrow; that yoga should be practised with firm resolve and an undiscouraged mind. | ☐ | ☐ | ☐ |
 |  | 6.24 | Abandon all desires; rein in the senses | Abandoning without exception all desires born of resolve, restraining the whole group of senses on every side by the mind alone — | ☐ | ☐ | ☐ |
 |  | 6.25 | Slowly quiet the mind; rest in the Self alone | — slowly, gradually, let him come to rest through the intellect held firm by resolve; and fixing the mind on the Self alone, let him think of nothing else. | ☐ | ☐ | ☐ |
-|  | 6.26 | Wherever the mind wanders, bring it back | Wherever the restless, unsteady mind wanders, let him restrain it from there and bring it under the control of the Self. | ☐ | ☐ | ☐ |
+|  | 6.26 | Wherever the mind wanders, bring it back to the Self | Wherever the restless, unsteady mind wanders, let him restrain it from there and bring it under the control of the Self. | ☐ | ☐ | ☐ |
 |  | 6.27 | Supreme bliss comes to the calm, stainless yogi | Supreme bliss verily comes to this yogi whose mind is peaceful, whose passion is stilled, who is become Brahman, free from stain. | ☐ | ☐ | ☐ |
 |  | 6.28 | The stainless yogi enjoys union with Brahman | Thus constantly disciplining the self, the yogi, freed from stain, easily attains the endless joy of union with Brahman. | ☐ | ☐ | ☐ |
-|  | 6.29 | See the Self in all beings and all beings in the Self | The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self. | ☐ | ☐ | ☐ |
+|  | 6.29 | The yogi sees the Self in all, and all in the Self | The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self. | ☐ | ☐ | ☐ |
 |  | 6.30 | Seeing me everywhere, we are never lost to each other | He who sees me everywhere and sees everything in me — for him I am not lost, and he is not lost to me. | ☐ | ☐ | ☐ |
 |  | 6.31 | Worshipping me in all beings, he lives in me | The yogi who, established in unity, worships me abiding in all beings lives in me, whatever his way of life. | ☐ | ☐ | ☐ |
 |  | 6.32 | Feeling all joy and pain as one’s own: supreme yogi | He who, through the likeness of the self, sees the same everywhere, in pleasure and in pain — he is deemed the supreme yogi, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 6.33 | Arjuna: the mind is too restless for this | Arjuna said: This yoga of equanimity declared by you, O Madhusūdana — I see no firm foundation for it, because of restlessness. | ☐ | ☐ | ☐ |
+|  | 6.33 | I see no stability in this yoga: the mind is restless | Arjuna said: This yoga of equanimity declared by you, O Madhusūdana — I see no firm foundation for it, because of restlessness. | ☐ | ☐ | ☐ |
 |  | 6.34 | The mind is as hard to restrain as the wind | Verily the mind is restless, turbulent, strong and unyielding, O Kṛṣṇa; I think it is as hard to restrain as the wind. | ☐ | ☐ | ☐ |
 |  | 6.35 | The mind is restrained by practice and detachment | The Blessed Lord said: Undoubtedly the mind is restless and hard to restrain, O mighty-armed one; but it is restrained, O son of Kuntī, by practice and by dispassion. | ☐ | ☐ | ☐ |
-|  | 6.36 | Hard for the unrestrained; won by self-mastery | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
+|  | 6.36 | Yoga is hard for the unrestrained, won by effort | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
 |  | 6.37 | Arjuna asks: what befalls a faithful fallen yogi? | Arjuna said: He who, full of faith but unable to control himself, whose mind has fallen away from yoga — not attaining perfection in yoga — what end does he reach, O Kṛṣṇa? | ☐ | ☐ | ☐ |
 |  | 6.38 | Does he perish like a torn cloud? | Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman? | ☐ | ☐ | ☐ |
-|  | 6.39 | This doubt you must dispel | This doubt of mine you should dispel wholly, O Kṛṣṇa; no other than you is found to destroy this doubt. | ☐ | ☐ | ☐ |
+|  | 6.39 | Please dispel this doubt of mine completely | This doubt of mine you should dispel wholly, O Kṛṣṇa; no other than you is found to destroy this doubt. | ☐ | ☐ | ☐ |
 |  | 6.40 | No doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my dear, goes to evil. | ☐ | ☐ | ☐ |
-|  | 6.41 | After righteous worlds, reborn in a pure house | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
-|  | 6.42 | Or reborn among wise yogis: the rarest birth | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
+|  | 6.41 | The fallen yogi is reborn in a pure, prosperous home | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
+|  | 6.42 | Or the fallen yogi is born in a rare family of yogis | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
 |  | 6.43 | He regains the insight of his former life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
-|  | 6.44 | Past practice carries him beyond the scriptural word | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
-|  | 6.45 | Perfected through many births, reaching the highest | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |
+|  | 6.44 | Past practice draws him; seekers pass word-Brahman | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
+|  | 6.45 | Through many births the yogi reaches the highest | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |
 |  | 6.46 | The yogi excels ascetics and scholars; be a yogi | The yogi is greater than the ascetics, deemed greater than even the men of knowledge, and greater than the men of action; therefore be a yogi, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 6.47 | Highest is the yogi who worships me with full faith | And among all yogis, he who, full of faith, worships me with his inmost self established in me — him I deem the most yoked, in my view. | ☐ | ☐ | ☐ |
+|  | 6.47 | I deem the faithful yogi who worships me most united | And among all yogis, he who, full of faith, worships me with his inmost self established in me — him I deem the most yoked, in my view. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 7 — Jñāna-Vijñāna Yoga · verses 7.01–7.30 · 30 titles, 0 flagged
@@ -371,29 +371,29 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 7.01 | With mind and refuge in me, hear how to know me fully | The Blessed Lord said: With the mind attached to me, O Pārtha, practising yoga and taking refuge in me — how, without doubt, you will know me in full, that listen. | ☐ | ☐ | ☐ |
-|  | 7.02 | Knowledge with realization leaves nothing else to know | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
+|  | 7.02 | I shall teach knowledge after which nothing remains | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
 |  | 7.03 | Among thousands, few know me in truth | Among thousands of men, one perchance strives for perfection; even among the perfected who strive, one perchance knows me in truth. | ☐ | ☐ | ☐ |
 |  | 7.04 | Earth to ego: my lower nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
 |  | 7.05 | My higher nature: the life-force sustaining the world | This is the lower nature; but know my other nature, higher than this, O mighty-armed one — the life-element, by which the world is upheld. | ☐ | ☐ | ☐ |
-|  | 7.06 | Beings arise from both; I am source and dissolution | Know that these two natures are the womb of all beings; I am the origin and also the dissolution of the whole world. | ☐ | ☐ | ☐ |
+|  | 7.06 | All beings arise from both; I am source and end | Know that these two natures are the womb of all beings; I am the origin and also the dissolution of the whole world. | ☐ | ☐ | ☐ |
 |  | 7.07 | Nothing higher than me; all is strung on me like gems | There is nothing whatever higher than me, O Dhanañjaya; all this is strung on me, like a row of gems on a thread. | ☐ | ☐ | ☐ |
-|  | 7.08 | Taste in water, light in sun and moon, Om in the Vedas | I am the taste in waters, O son of Kuntī; I am the radiance of the moon and the sun; the sacred syllable Om in all the Vedas; the sound in ether; the manliness in men. | ☐ | ☐ | ☐ |
-|  | 7.09 | Earth’s fragrance, fire’s heat, life and austerity | I am the pure fragrance of the earth and the heat of fire; the life of all beings and the austerity of the ascetics. | ☐ | ☐ | ☐ |
-|  | 7.10 | Eternal seed of all, intelligence and brilliance | Know me, O Pārtha, as the eternal seed of all beings; I am the intelligence of the intelligent, the splendour of the splendid. | ☐ | ☐ | ☐ |
-|  | 7.11 | Strength free of passion; desire unopposed to dharma | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
+|  | 7.08 | I am taste in water and light in sun and moon | I am the taste in waters, O son of Kuntī; I am the radiance of the moon and the sun; the sacred syllable Om in all the Vedas; the sound in ether; the manliness in men. | ☐ | ☐ | ☐ |
+|  | 7.09 | I am earth’s pure fragrance and the heat of fire | I am the pure fragrance of the earth and the heat of fire; the life of all beings and the austerity of the ascetics. | ☐ | ☐ | ☐ |
+|  | 7.10 | I am the eternal seed and the intellect of the wise | Know me, O Pārtha, as the eternal seed of all beings; I am the intelligence of the intelligent, the splendour of the splendid. | ☐ | ☐ | ☐ |
+|  | 7.11 | I am strength free of desire and desire within dharma | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
 |  | 7.12 | Guṇa-states arise from me: they in me, I not in them | And whatever states there are, of sattva, rajas or tamas — know them all as from me alone; yet I am not in them, they are in me. | ☐ | ☐ | ☐ |
 |  | 7.13 | Deluded by the three guṇas, the world knows me not | Deluded by these states made of the three guṇas, this entire world does not know me, who am beyond them, imperishable. | ☐ | ☐ | ☐ |
 |  | 7.14 | Take refuge in me to cross my difficult māyā | This divine māyā of mine, consisting of the guṇas, is hard to overcome; but those who take refuge in me alone cross beyond this māyā. | ☐ | ☐ | ☐ |
 |  | 7.15 | The evildoers do not come to me | The wrong-doers, the deluded, the lowest of men do not resort to me; robbed of knowledge by māyā, they cling to a demoniac nature. | ☐ | ☐ | ☐ |
 |  | 7.16 | Four kinds worship me | Four kinds of men of good deeds worship me, O Arjuna: the afflicted, the seeker of knowledge, the seeker of wealth, and the wise, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
-|  | 7.17 | The wise one is dearest | Of them, the man of knowledge, ever yoked, of single devotion, is the best; for I am extremely dear to the wise, and he is dear to me. | ☐ | ☐ | ☐ |
+|  | 7.17 | The wise devotee is dear to me, and I to him | Of them, the man of knowledge, ever yoked, of single devotion, is the best; for I am extremely dear to the wise, and he is dear to me. | ☐ | ☐ | ☐ |
 |  | 7.18 | The wise one is my very Self | Noble are all these; but the wise one is my very self, in my opinion; for he, self-possessed, is established in me, the supreme goal. | ☐ | ☐ | ☐ |
-|  | 7.19 | After many births: Vāsudeva is all | At the end of many births, the man of wisdom resorts to me, thinking 'Vāsudeva is all'; that great soul is very rare. | ☐ | ☐ | ☐ |
+|  | 7.19 | After many births the wise know Vāsudeva is all | At the end of many births, the man of wisdom resorts to me, thinking 'Vāsudeva is all'; that great soul is very rare. | ☐ | ☐ | ☐ |
 |  | 7.20 | Desire steals discernment; people seek other gods | Those whose knowledge is stolen by desires resort to other deities, following this or that rite, constrained by their own nature. | ☐ | ☐ | ☐ |
 |  | 7.21 | Whatever form a devotee worships, I steady that faith | Whatever form a devotee desires to worship with faith, I render that very faith of his steady. | ☐ | ☐ | ☐ |
-|  | 7.22 | Through that worship, desires granted by me | United with that faith, he engages in the worship of that deity, and from it obtains his desires — which are verily ordained by me. | ☐ | ☐ | ☐ |
-|  | 7.23 | Finite fruit: god-worshippers go to gods, mine to me | But the fruit of those of little understanding comes to an end; the worshippers of the gods go to the gods, and my devotees indeed come to me. | ☐ | ☐ | ☐ |
-|  | 7.24 | The unwise think me, the unmanifest, merely manifest | The unintelligent, not knowing my higher nature — imperishable and unsurpassed — think of me, the unmanifest, as one who has taken on manifestation. | ☐ | ☐ | ☐ |
+|  | 7.22 | Through that worship, they obtain what I ordain | United with that faith, he engages in the worship of that deity, and from it obtains his desires — which are verily ordained by me. | ☐ | ☐ | ☐ |
+|  | 7.23 | God-worshippers reach gods; my devotees reach me | But the fruit of those of little understanding comes to an end; the worshippers of the gods go to the gods, and my devotees indeed come to me. | ☐ | ☐ | ☐ |
+|  | 7.24 | The unwise think the unmanifest me has become manifest | The unintelligent, not knowing my higher nature — imperishable and unsurpassed — think of me, the unmanifest, as one who has taken on manifestation. | ☐ | ☐ | ☐ |
 |  | 7.25 | Veiled by yoga-māyā, I am not known to all | I am not manifest to all, being enveloped by yoga-māyā; this deluded world does not know me, the unborn, the imperishable. | ☐ | ☐ | ☐ |
 |  | 7.26 | I know all beings past, present, future; none knows me | I know, O Arjuna, the beings that have passed, that exist now, and that are to come; but no one knows me. | ☐ | ☐ | ☐ |
 |  | 7.27 | Desire and aversion delude beings at birth | By the delusion of the pairs of opposites, arising from desire and aversion, O Bhārata, all beings go to delusion at birth, O scorcher of foes. | ☐ | ☐ | ☐ |
@@ -406,34 +406,34 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 8.01 | Brahman, adhyātma, action, adhibhūta, adhidaiva? | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
+|  | 8.01 | What are Brahman, adhyātma and karma? | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
 |  | 8.02 | Who is adhiyajña? How are you known at death? | Who and how is adhiyajña here in this body, O Madhusūdana? And how are you to be known at the time of death by the self-controlled? | ☐ | ☐ | ☐ |
-|  | 8.03 | Brahman, inner nature, and creative action | The Blessed Lord said: The imperishable is the supreme Brahman; one's own nature is called adhyātma; the creative impulse that brings forth beings is called karma. | ☐ | ☐ | ☐ |
-|  | 8.04 | Adhibhūta, adhidaivata, and I as adhiyajña | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
+|  | 8.03 | The imperishable is Brahman; inner nature is adhyātma | The Blessed Lord said: The imperishable is the supreme Brahman; one's own nature is called adhyātma; the creative impulse that brings forth beings is called karma. | ☐ | ☐ | ☐ |
+|  | 8.04 | The perishable is adhibhūta; I am adhiyajña | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
 |  | 8.05 | Remembering me at death, one reaches my being | Whoever, at the end, leaves the body remembering me alone — he attains my being; there is no doubt of this. | ☐ | ☐ | ☐ |
 |  | 8.06 | Whatever one remembers at death, that one reaches | Whatever state one remembers at the end while leaving the body — to that state one goes, O son of Kuntī, ever pervaded by that thought. | ☐ | ☐ | ☐ |
 |  | 8.07 | Therefore remember me and fight | Therefore, at all times remember me and fight; with mind and intellect offered to me, you will come to me without doubt. | ☐ | ☐ | ☐ |
 |  | 8.08 | With a focused mind, one reaches the supreme Person | United with the yoga of practice, with a mind that goes nowhere else, O Pārtha — one reaches the supreme divine Person, contemplating him. | ☐ | ☐ | ☐ |
-|  | 8.09 | The ancient seer, subtler than the atom | He who meditates on the ancient seer, the ruler, subtler than the subtle, the support of all, of inconceivable form, radiant as the sun, beyond darkness — | ☐ | ☐ | ☐ |
-|  | 8.10 | At death, with the breath between the brows | — at the time of death, with an unwavering mind, united with devotion and the power of yoga, breath properly fixed between the brows — he reaches that supreme divine Person. | ☐ | ☐ | ☐ |
+|  | 8.09 | Meditate on the ancient seer, subtler than the subtle | He who meditates on the ancient seer, the ruler, subtler than the subtle, the support of all, of inconceivable form, radiant as the sun, beyond darkness — | ☐ | ☐ | ☐ |
+|  | 8.10 | At death, breath between the brows, he reaches Him | — at the time of death, with an unwavering mind, united with devotion and the power of yoga, breath properly fixed between the brows — he reaches that supreme divine Person. | ☐ | ☐ | ☐ |
 |  | 8.11 | I will declare the imperishable goal of the Vedas | That which the knowers of the Vedas call the imperishable, which the desireless ascetics enter, desiring which they practise celibacy — that goal I shall declare to you briefly. | ☐ | ☐ | ☐ |
-|  | 8.12 | Restrain the gates, fix mind and breath in yoga | Restraining all the gates of the body, confining the mind in the heart, fixing the life-breath in the head, established in yogic concentration — | ☐ | ☐ | ☐ |
+|  | 8.12 | Restrain the gates; fix mind in heart, breath in head | Restraining all the gates of the body, confining the mind in the heart, fixing the life-breath in the head, established in yogic concentration — | ☐ | ☐ | ☐ |
 |  | 8.13 | Uttering Om and remembering me, one reaches the goal | — uttering the single syllable Om, the Brahman, and remembering me — he who departs, giving up the body, reaches the supreme goal. | ☐ | ☐ | ☐ |
 |  | 8.14 | Easily reached by one who remembers me always | He who always remembers me, with a single mind, ever — for that ever-yoked yogi I am easy to reach, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 8.15 | Having reached me, the great souls are not reborn | Having reached me, the great souls do not return to birth — the abode of sorrow, impermanent — they have attained the highest perfection. | ☐ | ☐ | ☐ |
-|  | 8.16 | Even Brahmā’s world returns | All worlds up to the world of Brahmā return again, O Arjuna; but having reached me, O Kaunteya, there is no rebirth. | ☐ | ☐ | ☐ |
+|  | 8.16 | Worlds return; having reached me, one is not reborn | All worlds up to the world of Brahmā return again, O Arjuna; but having reached me, O Kaunteya, there is no rebirth. | ☐ | ☐ | ☐ |
 |  | 8.17 | Brahmā’s day and night each last a thousand ages | Those who know Brahmā's day to end in a thousand yugas, and the night to end in a thousand — they know day and night. | ☐ | ☐ | ☐ |
-|  | 8.18 | At daybreak all emerge, at nightfall dissolve | From the unmanifest all manifest things arise at the coming of day; at the coming of night they dissolve into the unmanifest. | ☐ | ☐ | ☐ |
-|  | 8.19 | At Brahmā’s dawn, beings rise; at night, they dissolve | This same host of beings, arising again and again, dissolves helpless at the coming of night, O Pārtha, and arises at the coming of day. | ☐ | ☐ | ☐ |
+|  | 8.18 | All emerge at daybreak and dissolve at nightfall | From the unmanifest all manifest things arise at the coming of day; at the coming of night they dissolve into the unmanifest. | ☐ | ☐ | ☐ |
+|  | 8.19 | Beings arise by day and dissolve again at night | This same host of beings, arising again and again, dissolves helpless at the coming of night, O Pārtha, and arises at the coming of day. | ☐ | ☐ | ☐ |
 |  | 8.20 | Beyond the unmanifest is another, imperishable | But beyond this unmanifest is another unmanifest, eternal — which, when all beings perish, does not perish. | ☐ | ☐ | ☐ |
-|  | 8.21 | Reaching it, they do not return | That unmanifest is called the imperishable; they call it the supreme goal; reaching which they do not return — that is my supreme abode. | ☐ | ☐ | ☐ |
+|  | 8.21 | My supreme abode is imperishable; none return from it | That unmanifest is called the imperishable; they call it the supreme goal; reaching which they do not return — that is my supreme abode. | ☐ | ☐ | ☐ |
 |  | 8.22 | The supreme Person is reached by undivided devotion | That supreme Person, O Pārtha, is attainable by devotion to him alone; in him all beings dwell, and by him all this is pervaded. | ☐ | ☐ | ☐ |
 |  | 8.23 | I will declare the time of non-return and return | Now I shall declare, O bull of the Bhāratas, the time in which yogis, departing, do not return, and the time in which they return. | ☐ | ☐ | ☐ |
 |  | 8.24 | Fire and light: the knowers of Brahman reach Brahman | Fire, light, day, the bright fortnight, the six months of the northern course — departing by that path, the knowers of Brahman go to Brahman. | ☐ | ☐ | ☐ |
 |  | 8.25 | Smoke and night: the yogi reaches the moon and returns | Smoke, night, the dark fortnight, the six months of the southern course — attaining the lunar light by that path, the yogi returns. | ☐ | ☐ | ☐ |
-|  | 8.26 | The two eternal paths | These two paths, bright and dark, are held to be the eternal paths of the world; by one, one goes without return, by the other one returns again. | ☐ | ☐ | ☐ |
-|  | 8.27 | Knowing both, no yogi is deluded | Knowing these two paths, O Pārtha, the yogi is never deluded; therefore, at all times be united in yoga, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 8.28 | Beyond fruits of Vedas, sacrifice, austerity and gifts | Whatever fruit of merit is declared in the Vedas, sacrifices, austerities and gifts — the yogi, knowing all this, transcends it all and reaches the supreme primeval abode. | ☐ | ☐ | ☐ |
+|  | 8.26 | One eternal path returns; the other does not | These two paths, bright and dark, are held to be the eternal paths of the world; by one, one goes without return, by the other one returns again. | ☐ | ☐ | ☐ |
+|  | 8.27 | Knowing the two paths, remain steadfast in yoga | Knowing these two paths, O Pārtha, the yogi is never deluded; therefore, at all times be united in yoga, O Arjuna. | ☐ | ☐ | ☐ |
+|  | 8.28 | The yogi transcends merit and reaches the supreme goal | Whatever fruit of merit is declared in the Vedas, sacrifices, austerities and gifts — the yogi, knowing all this, transcends it all and reaches the supreme primeval abode. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 9 — Rāja-Vidyā-Rāja-Guhya Yoga · verses 9.01–9.34 · 34 titles, 0 flagged

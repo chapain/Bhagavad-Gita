@@ -30,8 +30,8 @@
           "range": "6.01–6.01",
           "titles": {
             "en": "He who acts without fruit-seeking: renouncer and yogi",
-            "ne": "फलमा आश्रित नभई कर्म गर्ने नै संन्यासी र योगी",
-            "hi": "फल पर आश्रित हुए बिना कर्म करने वाला ही संन्यासी और योगी"
+            "ne": "फलमा आश्रित नभई कर्म गर्ने नै संन्यासी र योगी हो",
+            "hi": "फल पर आश्रित हुए बिना कर्म करने वाला ही संन्यासी और योगी है"
           },
           "descs": {
             "en": "True renunciation is doing one’s duty without depending on its fruit, not merely giving up fire and rites.",
@@ -399,9 +399,9 @@
         {
           "range": "6.03–6.03",
           "titles": {
-            "en": "Action for the ascending, stillness for the ascended",
-            "ne": "आरोहीलाई कर्म, आरूढलाई शम",
-            "hi": "आरोही को कर्म, आरूढ़ को शम"
+            "en": "Action helps ascent; stillness helps the ascended",
+            "ne": "आरोहीलाई कर्म र योगारूढलाई शम साधन हो",
+            "hi": "आरोही के लिए कर्म और योगारूढ़ के लिए शम साधन है"
           },
           "descs": {
             "en": "For one rising in yoga action is the means; for one who has risen, stillness is.",
@@ -549,9 +549,9 @@
         {
           "range": "6.04–6.04",
           "titles": {
-            "en": "Clinging to nothing, he has risen in yoga",
-            "ne": "केहीमा नअल्झी योगमा आरूढ",
-            "hi": "किसी में न अटककर योग में आरूढ़"
+            "en": "Unattached to action and sense-objects, one rises",
+            "ne": "कर्म र विषयमा अनासक्त व्यक्ति योगमा आरूढ हुन्छ",
+            "hi": "कर्म और विषयों से अनासक्त व्यक्ति योगारूढ़ होता है"
           },
           "descs": {
             "en": "One attached neither to sense-objects nor to actions, free of selfish intention, has risen in yoga.",
@@ -1221,9 +1221,9 @@
         {
           "range": "6.08–6.08",
           "titles": {
-            "en": "Equal toward clod, stone and gold: truly yoked",
-            "ne": "माटो, ढुङ्गा र सुन समान देख्ने नै योगी",
-            "hi": "मिट्टी, पत्थर और स्वर्ण समान देखने वाला योगी"
+            "en": "One who sees earth, stone and gold alike is a yogi",
+            "ne": "माटो, ढुङ्गा र सुन समान देख्ने योगयुक्त हो",
+            "hi": "मिट्टी, पत्थर और सोना समान देखने वाला योगयुक्त है"
           },
           "descs": {
             "en": "Satisfied with knowledge and realisation, steady, senses conquered, he sees earth, stone and gold as equal.",
@@ -1371,9 +1371,9 @@
         {
           "range": "6.09–6.09",
           "titles": {
-            "en": "Equal toward friend, foe and all: he excels",
-            "ne": "मित्र, शत्रु, साधु र पापीमा समबुद्धि नै श्रेष्ठ",
-            "hi": "मित्र, शत्रु, साधु और पापी में समबुद्धि श्रेष्ठ"
+            "en": "One equal to friend, foe and others excels",
+            "ne": "मित्र, शत्रु र सबैमा समबुद्धि राख्ने श्रेष्ठ हुन्छ",
+            "hi": "मित्र, शत्रु और सबमें समबुद्धि रखने वाला श्रेष्ठ है"
           },
           "descs": {
             "en": "He who is the same to friends, foes, the indifferent, neutrals, those hated, kin, the righteous and even sinners excels.",
@@ -1686,9 +1686,9 @@
         {
           "range": "6.11–6.11",
           "titles": {
-            "en": "A clean place and a seat neither high nor low",
-            "ne": "शुद्ध ठाउँमा न अग्लो न होचो आसन",
-            "hi": "शुद्ध स्थान पर न ऊँचा न नीचा आसन"
+            "en": "Make a clean, steady seat, neither high nor low",
+            "ne": "शुद्ध ठाउँमा न अग्लो न होचो स्थिर आसन बनाऊ",
+            "hi": "शुद्ध स्थान पर न ऊँचा न नीचा स्थिर आसन बना"
           },
           "descs": {
             "en": "He sets up a steady seat in a clean place, neither too high nor too low, with grass, deerskin and cloth.",
@@ -2014,9 +2014,9 @@
         {
           "range": "6.13–6.13",
           "titles": {
-            "en": "Body, head and neck erect; gaze steady",
-            "ne": "शिर-शरीर सीधा, दृष्टि नासिकाग्रमा स्थिर",
-            "hi": "शरीर-सिर सीधे, दृष्टि नासिकाग्र पर स्थिर"
+            "en": "Hold body, head and neck erect; gaze at the nose tip",
+            "ne": "देह, शिर र घाँटी सीधा राख; नासिकाग्रमा दृष्टि राख",
+            "hi": "देह, सिर और गर्दन सीधे रख; नासिकाग्र पर दृष्टि रख"
           },
           "descs": {
             "en": "Body, head and neck held erect and still, gaze steady, not looking about…",
@@ -2664,7 +2664,7 @@
         {
           "range": "6.17–6.17",
           "titles": {
-            "en": "Balanced living makes yoga end all sorrow",
+            "en": "Moderation makes yoga the destroyer of sorrow",
             "ne": "सन्तुलित जीवनले योग दुःखनाशक बन्छ",
             "hi": "संतुलित जीवन से योग दुःखनाशक बनता है"
           },
@@ -2972,8 +2972,8 @@
           "range": "6.19–6.19",
           "titles": {
             "en": "A steady mind is like a lamp sheltered from wind",
-            "ne": "संयत मन वायुरहित ठाउँको अचल दियोझैँ",
-            "hi": "संयत मन वायुरहित स्थान के अचल दीपक जैसा"
+            "ne": "संयत मन वायुरहित ठाउँको अचल दियोझैँ हुन्छ",
+            "hi": "संयत मन वायुरहित स्थान के अचल दीपक जैसा है"
           },
           "descs": {
             "en": "As a lamp in a windless place does not flicker, so is the yogi of controlled mind.",
@@ -3143,9 +3143,9 @@
         {
           "range": "6.20–6.20",
           "titles": {
-            "en": "Beholding the Self, content in the Self",
-            "ne": "आत्मा देखेर आत्मामै सन्तुष्ट",
-            "hi": "आत्मा देखकर आत्मा में ही सन्तुष्ट"
+            "en": "Seeing the Self, one is content in the Self",
+            "ne": "आत्मा देखेर व्यक्ति आत्मामै सन्तुष्ट हुन्छ",
+            "hi": "आत्मा देखकर व्यक्ति आत्मा में ही संतुष्ट होता है"
           },
           "descs": {
             "en": "The state where the mind comes to rest through practice and, seeing the Self by the self, one is content in it alone…",
@@ -3307,9 +3307,9 @@
         {
           "range": "6.21–6.21",
           "titles": {
-            "en": "A joy the senses cannot reach",
-            "ne": "इन्द्रियले नभेट्ने आनन्द",
-            "hi": "इन्द्रियों से परे का आनन्द"
+            "en": "The boundless joy is beyond the senses",
+            "ne": "त्यो असीम आनन्द इन्द्रियभन्दा पर छ",
+            "hi": "वह असीम आनंद इंद्रियों से परे है"
           },
           "descs": {
             "en": "…where one knows boundless joy grasped by the intellect beyond the senses, and never again strays from the truth…",
@@ -4114,9 +4114,9 @@
         {
           "range": "6.26–6.26",
           "titles": {
-            "en": "Wherever the mind wanders, bring it back",
-            "ne": "जता मन भाग्छ, त्यतैबाट फर्काऊ",
-            "hi": "जहाँ मन भागे, वहीं से लौटाओ"
+            "en": "Wherever the mind wanders, bring it back to the Self",
+            "ne": "जता मन भड्किन्छ, त्यतैबाट आत्मामा फर्काऊ",
+            "hi": "जहाँ मन भटके, वहीं से आत्मा में लौटा"
           },
           "descs": {
             "en": "Wherever the wavering, restless mind wanders, he should draw it back and bring it under the Self’s control.",
@@ -4279,8 +4279,8 @@
           "range": "6.27–6.27",
           "titles": {
             "en": "Supreme bliss comes to the calm, stainless yogi",
-            "ne": "शान्त मन र ब्रह्मभूत योगीलाई उत्तम सुख",
-            "hi": "शांत मन और ब्रह्मभूत योगी को उत्तम सुख"
+            "ne": "शान्त र निष्पाप योगीलाई परम सुख मिल्छ",
+            "hi": "शांत और निष्पाप योगी को परम सुख मिलता है"
           },
           "descs": {
             "en": "Supreme bliss comes to the yogi whose mind is calm, passion stilled, stainless, and who has become Brahman.",
@@ -4586,9 +4586,9 @@
         {
           "range": "6.29–6.29",
           "titles": {
-            "en": "See the Self in all beings and all beings in the Self",
-            "ne": "सबै प्राणीमा आत्मा, आत्मामा सबै प्राणी देख्नु",
-            "hi": "सब प्राणियों में आत्मा, आत्मा में सब प्राणी देखना"
+            "en": "The yogi sees the Self in all, and all in the Self",
+            "ne": "योगीले सबैमा आत्मा र आत्मामा सबै प्राणी देख्छ",
+            "hi": "योगी सबमें आत्मा और आत्मा में सब प्राणी देखता है"
           },
           "descs": {
             "en": "One who sees the Self in all beings and all beings in the Self, sees the same everywhere.",
@@ -5243,9 +5243,9 @@
         {
           "range": "6.33–6.33",
           "titles": {
-            "en": "Arjuna: the mind is too restless for this",
-            "ne": "अर्जुन: मन धेरै चञ्चल छ",
-            "hi": "अर्जुन: मन बहुत चंचल है"
+            "en": "I see no stability in this yoga: the mind is restless",
+            "ne": "मन चञ्चल भएकाले यस योगको स्थिरता देख्दिनँ",
+            "hi": "मन चंचल होने से इस योग की स्थिरता नहीं देखता"
           },
           "descs": {
             "en": "For this yoga of equanimity that has been declared by you, O Madhusūdana, I do not see a steady state, because the mind is restless.",
@@ -5771,9 +5771,9 @@
         {
           "range": "6.36–6.36",
           "titles": {
-            "en": "Hard for the unrestrained; won by self-mastery",
-            "ne": "असंयतलाई योग कठिन, संयमीलाई साध्य",
-            "hi": "असंयत को योग कठिन, संयमी को साध्य"
+            "en": "Yoga is hard for the unrestrained, won by effort",
+            "ne": "असंयमीलाई योग कठिन, प्रयत्नशील संयमीलाई साध्य हुन्छ",
+            "hi": "असंयमी को योग कठिन, प्रयत्नशील संयमी को साध्य है"
           },
           "descs": {
             "en": "By one whose self is unrestrained, yoga is hard to attain—such is my conviction; but by one whose self is mastered and who strives through right means, it can be won.",
@@ -6257,9 +6257,9 @@
         {
           "range": "6.39–6.39",
           "titles": {
-            "en": "This doubt you must dispel",
-            "ne": "यो संशय मेटिदिनुहोस्",
-            "hi": "यह संशय मिटा दीजिए"
+            "en": "Please dispel this doubt of mine completely",
+            "ne": "मेरो यो संशय पूर्ण रूपमा मेटिदिनुहोस्",
+            "hi": "मेरा यह संशय पूरी तरह मिटा दीजिए"
           },
           "descs": {
             "en": "You ought to dispel this doubt of mine completely, O Kṛṣṇa; for no dispel-ler of this doubt is to be found other than you.",
@@ -6435,9 +6435,9 @@
         "hi": "जन्म-जन्म में शुभ प्रयास व्यर्थ नहीं जाता"
       },
       "descs": {
-        "en": "No doer of good ever comes to grief, here or hereafter. After righteous worlds, the fallen yogi is reborn in a pure or yogic family, regains past insight, and is carried onward by former practice.",
-        "ne": "शुभ कर्म गर्नेको न यहाँ न परलोकमा दुर्गति हुन्छ। पुण्यलोकपछि योगभ्रष्ट शुद्ध वा योगीकुलमा जन्मिन्छ, पूर्वजन्मको बुद्धि पुनः पाउँछ र अघिल्लो अभ्यासले उसलाई अघि लैजान्छ।",
-        "hi": "शुभ कर्म करने वाले की न यहाँ न परलोक में दुर्गति होती है। पुण्यलोक के बाद योगभ्रष्ट शुद्ध या योगीकुल में जन्म लेता है, पूर्वजन्म की बुद्धि पुनः पाता है और पुराना अभ्यास उसे आगे ले जाता है।"
+        "en": "No doer of good comes to grief here or hereafter. The fallen yogi may reach righteous worlds and be born in a pure, prosperous home, or be born into a family of wise yogis; past understanding and practice carry the seeker onward.",
+        "ne": "शुभ कर्म गर्नेको यहाँ वा परलोकमा दुर्गति हुँदैन। योगभ्रष्ट पुण्यलोकपछि शुद्ध र सम्पन्न घरमा वा ज्ञानी योगीको कुलमा जन्मिन्छ; पूर्वबुद्धि र अभ्यासले उसलाई अघि बढाउँछन्।",
+        "hi": "शुभ कर्म करने वाले की यहाँ या परलोक में दुर्गति नहीं होती। योगभ्रष्ट पुण्यलोक के बाद शुद्ध और समृद्ध घर में या ज्ञानी योगियों के कुल में जन्मता है; पूर्वबुद्धि और अभ्यास उसे आगे बढ़ाते हैं।"
       },
       "parts": [
         {
@@ -6642,9 +6642,9 @@
         {
           "range": "6.41–6.41",
           "titles": {
-            "en": "After righteous worlds, reborn in a pure house",
-            "ne": "पुण्यलोकपछि शुद्ध र सम्पन्न घरमा पुनर्जन्म",
-            "hi": "पुण्यलोक के बाद शुद्ध और समृद्ध घर में जन्म"
+            "en": "The fallen yogi is reborn in a pure, prosperous home",
+            "ne": "योगभ्रष्ट शुद्ध र सम्पन्न घरमा पुनर्जन्म लिन्छ",
+            "hi": "योगभ्रष्ट शुद्ध और समृद्ध घर में जन्म लेता है"
           },
           "descs": {
             "en": "The one who fell from yoga reaches the worlds of the righteous, then is born in a pure and prosperous family.",
@@ -6785,9 +6785,9 @@
         {
           "range": "6.42–6.42",
           "titles": {
-            "en": "Or reborn among wise yogis: the rarest birth",
-            "ne": "वा ज्ञानी योगीकुलमा जन्म — अत्यन्त दुर्लभ",
-            "hi": "या ज्ञानी योगीकुल में जन्म — अत्यंत दुर्लभ"
+            "en": "Or the fallen yogi is born in a rare family of yogis",
+            "ne": "वा योगभ्रष्ट ज्ञानी योगीकुलमा जन्मिन्छ; यस्तो जन्म दुर्लभ छ",
+            "hi": "या योगभ्रष्ट ज्ञानी योगियों के कुल में जन्मता है; यह दुर्लभ है"
           },
           "descs": {
             "en": "Or he is born into a family of wise yogis, a birth very hard to obtain.",
@@ -7085,9 +7085,9 @@
         {
           "range": "6.44–6.44",
           "titles": {
-            "en": "Past practice carries him beyond the scriptural word",
-            "ne": "पूर्वाभ्यासले तानिन्छ; जिज्ञासुले शब्दब्रह्म नाघ्छ",
-            "hi": "पूर्वाभ्यास से खिंचता है; जिज्ञासु शब्दब्रह्म से परे"
+            "en": "Past practice draws him; seekers pass word-Brahman",
+            "ne": "पूर्वाभ्यासले उसलाई तान्छ; जिज्ञासु शब्दब्रह्म नाघ्छ",
+            "hi": "पूर्वाभ्यास उसे खींचता है; जिज्ञासु शब्दब्रह्म से परे जाता है"
           },
           "descs": {
             "en": "Carried along by earlier practice even against his will, even one who only wishes to know yoga rises above the scriptural word.",
@@ -7257,9 +7257,9 @@
         {
           "range": "6.45–6.45",
           "titles": {
-            "en": "Perfected through many births, reaching the highest",
+            "en": "Through many births the yogi reaches the highest",
             "ne": "अनेक जन्ममा सिद्ध योगीले परम गति पाउँछ",
-            "hi": "अनेक जन्मों में सिद्ध होकर परम गति पाता है"
+            "hi": "अनेक जन्मों में सिद्ध योगी परम गति पाता है"
           },
           "descs": {
             "en": "The yogi who strives with effort, is cleansed of sin and perfected over many births reaches the highest state.",
@@ -7408,8 +7408,8 @@
           "range": "6.46–6.46",
           "titles": {
             "en": "The yogi excels ascetics and scholars; be a yogi",
-            "ne": "योगी तपस्वी, ज्ञानी र कर्मीभन्दा श्रेष्ठ; योगी बन",
-            "hi": "योगी तपस्वी, ज्ञानी और कर्मी से श्रेष्ठ; योगी बनो"
+            "ne": "योगी तपस्वी र ज्ञानीभन्दा श्रेष्ठ छ; योगी बन",
+            "hi": "योगी तपस्वी और ज्ञानी से श्रेष्ठ है; योगी बन"
           },
           "descs": {
             "en": "The yogi is greater than the ascetic, held greater even than the men of knowledge, and greater than the ritualists; therefore be a yogi, O Arjuna.",
@@ -7578,9 +7578,9 @@
         {
           "range": "6.47–6.47",
           "titles": {
-            "en": "Highest is the yogi who worships me with full faith",
-            "ne": "श्रद्धाले मलाई भज्ने योगी नै मेरो मतमा युक्ततम",
-            "hi": "श्रद्धा से मुझे भजने वाला योगी मेरे मत में युक्ततम"
+            "en": "I deem the faithful yogi who worships me most united",
+            "ne": "श्रद्धाले मलाई भज्ने योगीलाई म युक्ततम मान्छु",
+            "hi": "श्रद्धा से मुझे भजने वाले योगी को मैं युक्ततम मानता हूँ"
           },
           "descs": {
             "en": "And among all yogis, the one who worships me with faith, with the inmost self absorbed in me, I hold to be the most devoutly yoked.",
