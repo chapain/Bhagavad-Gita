@@ -440,30 +440,30 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 9.01 | I teach secret knowledge that frees from evil | The Blessed Lord said: To you, who do not find fault, I will declare this profoundest secret — knowledge together with its realization; knowing which, you shall be freed from evil. | ☐ | ☐ | ☐ |
-|  | 9.02 | Royal knowledge, royal secret, pure and joyful | This is the royal knowledge, the royal secret, the supreme purifier, directly perceived, righteous, very easy to practise, and imperishable. | ☐ | ☐ | ☐ |
+|  | 9.01 | I teach you the secret knowledge that frees from evil | The Blessed Lord said: To you, who do not find fault, I will declare this profoundest secret — knowledge together with its realization; knowing which, you shall be freed from evil. | ☐ | ☐ | ☐ |
+|  | 9.02 | This royal knowledge is pure and easy to practise | This is the royal knowledge, the royal secret, the supreme purifier, directly perceived, righteous, very easy to practise, and imperishable. | ☐ | ☐ | ☐ |
 |  | 9.03 | The faithless return to death and rebirth | The men without faith in this dharma, O scorcher of foes, not reaching me, return to the path of death and rebirth. | ☐ | ☐ | ☐ |
 |  | 9.04 | All beings abide in me, yet I am not in them | By me this whole world is pervaded in my unmanifest form; all beings rest in me, but I am not contained in them. | ☐ | ☐ | ☐ |
 |  | 9.05 | Beings do not abide in me; behold my divine power | And beings do not rest in me — behold my divine yoga! I sustain all beings yet stand apart, and my self is the origin of beings. | ☐ | ☐ | ☐ |
-|  | 9.06 | As wind in space | As the vast wind, moving everywhere, always abides in space, so all beings abide in me — know this. | ☐ | ☐ | ☐ |
-|  | 9.07 | At the end of a kalpa beings return; I send them forth | All beings, O son of Kuntī, return to my prakṛti at the end of a kalpa; at the beginning of a kalpa I send them forth again. | ☐ | ☐ | ☐ |
-|  | 9.08 | Again and again I create | Taking hold of my own prakṛti, I send forth again and again this whole host of beings, helpless under the power of nature. | ☐ | ☐ | ☐ |
+|  | 9.06 | All beings abide in me as the wind abides in space | As the vast wind, moving everywhere, always abides in space, so all beings abide in me — know this. | ☐ | ☐ | ☐ |
+|  | 9.07 | Beings return to nature; I send them forth again | All beings, O son of Kuntī, return to my prakṛti at the end of a kalpa; at the beginning of a kalpa I send them forth again. | ☐ | ☐ | ☐ |
+|  | 9.08 | I send all beings forth again and again | Taking hold of my own prakṛti, I send forth again and again this whole host of beings, helpless under the power of nature. | ☐ | ☐ | ☐ |
 |  | 9.09 | Unattached, these acts do not bind me | These actions do not bind me, O Dhanañjaya, for I sit as one indifferent, unattached to these actions. | ☐ | ☐ | ☐ |
 |  | 9.10 | Under my direction nature brings forth the world | Under my supervision, prakṛti brings forth the moving and the unmoving; for this reason, O son of Kuntī, the world revolves. | ☐ | ☐ | ☐ |
 |  | 9.11 | The deluded despise me | The deluded, not knowing my supreme being, the great Lord of beings, despise me wearing a human form. | ☐ | ☐ | ☐ |
-|  | 9.12 | Vain hopes, vain works, vain knowledge | Of vain hopes, vain works and vain knowledge, senseless — they cling to the deluding, demoniac and asuric nature. | ☐ | ☐ | ☐ |
+|  | 9.12 | Their hopes, works and knowledge are in vain | Of vain hopes, vain works and vain knowledge, senseless — they cling to the deluding, demoniac and asuric nature. | ☐ | ☐ | ☐ |
 |  | 9.13 | The great souls know me as imperishable | But the great souls, O Pārtha, taking refuge in the divine nature, worship me with undivided mind, knowing me as the imperishable source of beings. | ☐ | ☐ | ☐ |
-|  | 9.14 | Ever glorifying me, firm in vows | Always glorifying me, striving with firm vows, bowing to me with devotion, ever united — they worship me. | ☐ | ☐ | ☐ |
+|  | 9.14 | My devotees always glorify and worship me | Always glorifying me, striving with firm vows, bowing to me with devotion, ever united — they worship me. | ☐ | ☐ | ☐ |
 |  | 9.15 | Others worship me through the sacrifice of knowledge | And others, worshipping with the sacrifice of knowledge, adore me as one, as distinct, and in many ways as facing everywhere. | ☐ | ☐ | ☐ |
 |  | 9.16 | I am the sacrifice | I am the rite, I am the sacrifice, I am the oblation to the ancestors, I am the herb; I am the mantra, I am the butter, I am the fire, I am the offering. | ☐ | ☐ | ☐ |
-|  | 9.17 | I am father and mother | I am the father and mother of this world, its supporter and grandsire; I am the object of knowledge, the purifier, the syllable Om, and the Ṛk, Sāma and Yajus. | ☐ | ☐ | ☐ |
+|  | 9.17 | I am the father and mother of this world | I am the father and mother of this world, its supporter and grandsire; I am the object of knowledge, the purifier, the syllable Om, and the Ṛk, Sāma and Yajus. | ☐ | ☐ | ☐ |
 |  | 9.18 | I am the goal, support, witness, refuge and seed | I am the goal, the sustainer, the lord, the witness, the abode, the refuge and the friend; the origin, dissolution, ground, treasure and eternal seed. | ☐ | ☐ | ☐ |
 |  | 9.19 | I send and withhold the rain | I give heat; I send and withhold the rain; I am immortality and also death; I am the real and the unreal, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 9.20 | Soma drinkers seek heaven | The knowers of the three Vedas, drinking soma, purified of sin, worshipping me by sacrifice, pray for the path to heaven; attaining the holy world of Indra, they enjoy the divine pleasures of the … | ☐ | ☐ | ☐ |
 |  | 9.21 | Merit spent, they fall back to earth | Having enjoyed the vast world of heaven, when their merit is exhausted they return to the world of mortals; thus, following the dharma of the three Vedas, desiring desires, they come and go. | ☐ | ☐ | ☐ |
 |  | 9.22 | I bear the welfare of my devotees | To those who worship me, ever united, thinking of me alone — for them, ever devoted, I myself carry what they lack and preserve what they have. | ☐ | ☐ | ☐ |
 |  | 9.23 | Those worshipping other gods worship me too | Even those who, devoted to other deities, worship them with faith — they worship me alone, O son of Kuntī, though not in the prescribed way. | ☐ | ☐ | ☐ |
-|  | 9.24 | I am the enjoyer of all sacrifices | For I alone am the enjoyer and lord of all sacrifices; but they do not know me in truth, and so they fall. | ☐ | ☐ | ☐ |
+|  | 9.24 | I am the enjoyer and Lord of all sacrifices | For I alone am the enjoyer and lord of all sacrifices; but they do not know me in truth, and so they fall. | ☐ | ☐ | ☐ |
 |  | 9.25 | Each reaches the object they worship | The worshippers of the gods go to the gods; the worshippers of the ancestors go to the ancestors; the worshippers of the spirits go to the spirits; and my worshippers too come to me. | ☐ | ☐ | ☐ |
 |  | 9.26 | I accept a leaf, flower, fruit or water with devotion | Whoever offers me with devotion a leaf, a flower, a fruit or water — I accept that offering of the pure-hearted. | ☐ | ☐ | ☐ |
 |  | 9.27 | Whatever you do, offer it to me | Whatever you do, whatever you eat, whatever you offer, whatever you give, whatever austerity you perform, O son of Kuntī — do it as an offering to me. | ☐ | ☐ | ☐ |
@@ -483,16 +483,16 @@ want them to survive a regeneration.
 |  | 10.01 | Hear again my supreme word | The Blessed Lord said: Hear again, O mighty-armed one, my supreme words, which I shall speak to you who are dear, wishing your good. | ☐ | ☐ | ☐ |
 |  | 10.02 | Neither gods nor seers know my origin | Neither the hosts of gods nor the great seers know my origin; for I am the beginning of the gods and the great seers in every way. | ☐ | ☐ | ☐ |
 |  | 10.03 | Knowing me unborn and beginningless, one is freed | He who knows me as unborn, without beginning, the great Lord of the world — undeluded among mortals, he is freed from all sins. | ☐ | ☐ | ☐ |
-|  | 10.04 | Intellect, knowledge, non-delusion | Intellect, knowledge, freedom from delusion, forbearance, truth, self-control, calm — pleasure, pain, birth, death, fear and fearlessness, | ☐ | ☐ | ☐ |
+|  | 10.04 | Intellect, knowledge and freedom from delusion | Intellect, knowledge, freedom from delusion, forbearance, truth, self-control, calm — pleasure, pain, birth, death, fear and fearlessness, | ☐ | ☐ | ☐ |
 |  | 10.05 | All these states arise from me | non-violence, equanimity, contentment, austerity, generosity, fame and infamy — these various states of beings arise from me alone. | ☐ | ☐ | ☐ |
-|  | 10.06 | The seven seers and Manus born of my mind | The seven great seers, and the four ancient Manus, of my nature, born of my mind — from them come the beings of this world. | ☐ | ☐ | ☐ |
+|  | 10.06 | The seers and Manus were born of my mind | The seven great seers, and the four ancient Manus, of my nature, born of my mind — from them come the beings of this world. | ☐ | ☐ | ☐ |
 |  | 10.07 | Knowing this glory, one gains unwavering yoga | He who knows in truth this glory and power of mine is united to me by unwavering yoga — of this there is no doubt. | ☐ | ☐ | ☐ |
 |  | 10.08 | I am the origin of all; the wise worship me | I am the source of all; everything proceeds from me. Knowing this, the wise worship me, filled with devotion. | ☐ | ☐ | ☐ |
 |  | 10.09 | Speaking of me, my devotees rejoice | Their thoughts on me, their lives given to me, enlightening one another, always speaking of me — they are content and rejoice. | ☐ | ☐ | ☐ |
 |  | 10.10 | To loving devotees I give wisdom to reach me | To them, ever devoted, worshipping me with love, I give the yoga of discernment, by which they come to me. | ☐ | ☐ | ☐ |
 |  | 10.11 | I destroy the darkness with the lamp of knowledge | Out of compassion for them, dwelling in their hearts, I destroy the darkness born of ignorance with the shining lamp of knowledge. | ☐ | ☐ | ☐ |
 |  | 10.12 | You are the supreme Brahman | Arjuna said: You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
-|  | 10.13 | All the sages say so | All the seers call you — Nārada the divine sage, Asita, Devala, Vyāsa — and you yourself tell me. | ☐ | ☐ | ☐ |
+|  | 10.13 | The sages and you yourself declare this of you | All the seers call you — Nārada the divine sage, Asita, Devala, Vyāsa — and you yourself tell me. | ☐ | ☐ | ☐ |
 |  | 10.14 | Neither gods nor demons know your manifestation | I hold all this you tell me as true, Keśava; indeed, neither gods nor demons, O Lord, know your manifestation. | ☐ | ☐ | ☐ |
 |  | 10.15 | You alone know yourself by yourself | You yourself know yourself by yourself, O supreme Person — O source of beings, Lord of beings, God of gods, Lord of the world! | ☐ | ☐ | ☐ |
 |  | 10.16 | Tell me of your divine glories | Tell me without omission your divine glories, by which you abide, pervading these worlds. | ☐ | ☐ | ☐ |
@@ -500,25 +500,25 @@ want them to survive a regeneration.
 |  | 10.18 | I am never sated hearing your nectar | Tell me again, in detail, your yoga and your glory, O Janārdana; I am never satiated with hearing your nectar. | ☐ | ☐ | ☐ |
 |  | 10.19 | I tell my chief glories, for they have no end | The Blessed Lord said: Yes, I shall declare to you my divine glories — chiefly, O best of the Kurus; there is no end to my extent. | ☐ | ☐ | ☐ |
 |  | 10.20 | I am the Self in all hearts, beginning, middle and end | I am the Self, O Guḍākeśa, dwelling in the hearts of all beings; I am the beginning, the middle, and the end of all beings. | ☐ | ☐ | ☐ |
-|  | 10.21 | Viṣṇu, the sun, the moon | Among the Ādityas I am Viṣṇu; among the lights, the radiant sun; I am Marīci among the winds; I am the moon among the stars. | ☐ | ☐ | ☐ |
+|  | 10.21 | I am Viṣṇu, the sun and the moon | Among the Ādityas I am Viṣṇu; among the lights, the radiant sun; I am Marīci among the winds; I am the moon among the stars. | ☐ | ☐ | ☐ |
 |  | 10.22 | Among the senses I am the mind | Among the Vedas I am the Sāma-veda; among the gods I am Indra; among the senses I am the mind; among beings I am consciousness. | ☐ | ☐ | ☐ |
-|  | 10.23 | Śaṅkara, Kubera, fire, Meru | Among the Rudras I am Śaṅkara; among the yakṣas and rākṣasas, the lord of wealth; among the Vasus I am fire; among mountains, Meru. | ☐ | ☐ | ☐ |
-|  | 10.24 | Bṛhaspati, Skanda, the ocean | Among priests, O Pārtha, know me as the chief, Bṛhaspati; among generals I am Skanda; among waters I am the ocean. | ☐ | ☐ | ☐ |
-|  | 10.25 | Among words, the syllable Om | Among the great seers I am Bhṛgu; among words I am the single syllable Om; among sacrifices I am the japa-sacrifice; among the immovable I am the Himālaya. | ☐ | ☐ | ☐ |
-|  | 10.26 | The aśvattha, Nārada, Kapila | Among all trees I am the aśvattha; among the divine sages, Nārada; among the gandharvas, Citraratha; among the perfected, the sage Kapila. | ☐ | ☐ | ☐ |
-|  | 10.27 | Uccaiḥśravas, Airāvata, the king | Among horses know me as Uccaiḥśravas, born of nectar; among lordly elephants, Airāvata; among men, the king. | ☐ | ☐ | ☐ |
-|  | 10.28 | The thunderbolt, Kāmadhuk, Vāsuki | Among weapons I am the thunderbolt; among cows I am Kāmadhuk; I am Kandarpa, the procreator; among serpents, Vāsuki. | ☐ | ☐ | ☐ |
-|  | 10.29 | Ananta, Varuṇa, Aryaman, Yama | I am Ananta among nāgas; Varuṇa among aquatic beings; among the ancestors I am Aryaman; among rulers, Yama. | ☐ | ☐ | ☐ |
-|  | 10.30 | Prahlāda, time, the lion, Garuḍa | Among the demons I am Prahlāda; among the calculators, time; among beasts I am the lion; among birds, Garuḍa. | ☐ | ☐ | ☐ |
-|  | 10.31 | The wind, Rāma, the Ganges | Among purifiers I am the wind; among weapon-bearers I am Rāma; among fishes I am the makara; among streams I am the Ganges. | ☐ | ☐ | ☐ |
-|  | 10.32 | The beginning, middle and end of all | Of creations I am the beginning, the middle, and also the end, O Arjuna; among the sciences I am the science of the Self; among debaters, the argument. | ☐ | ☐ | ☐ |
-|  | 10.33 | Among letters, the letter a | Among letters I am the letter A; among compounds the dvandva; I am indeed inexhaustible time; I am the ordainer facing everywhere. | ☐ | ☐ | ☐ |
+|  | 10.23 | I am Śaṅkara, Kubera, fire and Meru | Among the Rudras I am Śaṅkara; among the yakṣas and rākṣasas, the lord of wealth; among the Vasus I am fire; among mountains, Meru. | ☐ | ☐ | ☐ |
+|  | 10.24 | I am Bṛhaspati, Skanda and the ocean | Among priests, O Pārtha, know me as the chief, Bṛhaspati; among generals I am Skanda; among waters I am the ocean. | ☐ | ☐ | ☐ |
+|  | 10.25 | Among words I am the syllable Om | Among the great seers I am Bhṛgu; among words I am the single syllable Om; among sacrifices I am the japa-sacrifice; among the immovable I am the Himālaya. | ☐ | ☐ | ☐ |
+|  | 10.26 | I am the aśvattha, Nārada and Kapila | Among all trees I am the aśvattha; among the divine sages, Nārada; among the gandharvas, Citraratha; among the perfected, the sage Kapila. | ☐ | ☐ | ☐ |
+|  | 10.27 | I am Uccaiḥśravas, Airāvata and the king | Among horses know me as Uccaiḥśravas, born of nectar; among lordly elephants, Airāvata; among men, the king. | ☐ | ☐ | ☐ |
+|  | 10.28 | I am the thunderbolt, Kāmadhuk and Vāsuki | Among weapons I am the thunderbolt; among cows I am Kāmadhuk; I am Kandarpa, the procreator; among serpents, Vāsuki. | ☐ | ☐ | ☐ |
+|  | 10.29 | I am Ananta, Varuṇa, Aryaman and Yama | I am Ananta among nāgas; Varuṇa among aquatic beings; among the ancestors I am Aryaman; among rulers, Yama. | ☐ | ☐ | ☐ |
+|  | 10.30 | I am Prahlāda, time, the lion and Garuḍa | Among the demons I am Prahlāda; among the calculators, time; among beasts I am the lion; among birds, Garuḍa. | ☐ | ☐ | ☐ |
+|  | 10.31 | I am the wind, Rāma and the Ganges | Among purifiers I am the wind; among weapon-bearers I am Rāma; among fishes I am the makara; among streams I am the Ganges. | ☐ | ☐ | ☐ |
+|  | 10.32 | I am the beginning, middle and end of creation | Of creations I am the beginning, the middle, and also the end, O Arjuna; among the sciences I am the science of the Self; among debaters, the argument. | ☐ | ☐ | ☐ |
+|  | 10.33 | Among letters I am the letter A | Among letters I am the letter A; among compounds the dvandva; I am indeed inexhaustible time; I am the ordainer facing everywhere. | ☐ | ☐ | ☐ |
 |  | 10.34 | I am death and the origin of things to come | I am all-devouring death and the birth of all that will be; among women I am fame, fortune, speech, memory, wisdom, constancy and forbearance. | ☐ | ☐ | ☐ |
-|  | 10.35 | The Bṛhat-sāma, the Gāyatrī, the spring | Among the Sāma-chants I am the Bṛhat-sāma; among metres the Gāyatrī; among months I am Mārgaśīrṣa; among seasons the spring. | ☐ | ☐ | ☐ |
-|  | 10.36 | The gambling of cheats, the splendour of the splendid | I am the gambling of the deceitful; I am the splendour of the splendid; I am victory, I am determination; I am the goodness of the good. | ☐ | ☐ | ☐ |
-|  | 10.37 | Among the Pāṇḍavas, Arjuna | Among the Vṛṣṇis I am Vāsudeva; among the Pāṇḍavas, Arjuna; among the sages I am Vyāsa; among the poets, Uśanā the poet. | ☐ | ☐ | ☐ |
-|  | 10.38 | The silence of secrets | I am the rod of those who subdue; among those seeking victory I am policy; I am the silence of the secret; among the knowing I am knowledge. | ☐ | ☐ | ☐ |
-|  | 10.39 | Whatever is the seed of all beings | And whatever is the seed of all beings, that I am, O Arjuna; no being, moving or unmoving, exists without me. | ☐ | ☐ | ☐ |
+|  | 10.35 | I am Bṛhat-sāma, Gāyatrī and spring | Among the Sāma-chants I am the Bṛhat-sāma; among metres the Gāyatrī; among months I am Mārgaśīrṣa; among seasons the spring. | ☐ | ☐ | ☐ |
+|  | 10.36 | I am gambling of cheats and splendour of the splendid | I am the gambling of the deceitful; I am the splendour of the splendid; I am victory, I am determination; I am the goodness of the good. | ☐ | ☐ | ☐ |
+|  | 10.37 | Among the Pāṇḍavas I am Arjuna | Among the Vṛṣṇis I am Vāsudeva; among the Pāṇḍavas, Arjuna; among the sages I am Vyāsa; among the poets, Uśanā the poet. | ☐ | ☐ | ☐ |
+|  | 10.38 | I am the silence of secrets | I am the rod of those who subdue; among those seeking victory I am policy; I am the silence of the secret; among the knowing I am knowledge. | ☐ | ☐ | ☐ |
+|  | 10.39 | I am the seed of all beings | And whatever is the seed of all beings, that I am, O Arjuna; no being, moving or unmoving, exists without me. | ☐ | ☐ | ☐ |
 |  | 10.40 | There is no end to my glories | There is no end to my divine glories, O scorcher of foes; this is but a summary declared by me of the extent of my glory. | ☐ | ☐ | ☐ |
 |  | 10.41 | Whatever is glorious is a spark of my splendour | Whatever being is glorious, radiant or powerful — know that to be born of a portion of my splendour. | ☐ | ☐ | ☐ |
 |  | 10.42 | I support this whole world with one fragment | But what need, Arjuna, of this detailed knowledge? I stand supporting this whole world with one part of myself. | ☐ | ☐ | ☐ |
@@ -529,58 +529,58 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 11.01 | Your teaching dispelled my delusion | Arjuna said: By your compassionate words about the supreme secret of the Self, my delusion is gone. | ☐ | ☐ | ☐ |
-|  | 11.02 | I have heard how beings arise and pass | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
+|  | 11.02 | I have heard from you how beings arise and pass | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
 |  | 11.03 | I want to see your form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
-|  | 11.04 | If you think I can see it, show me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
+|  | 11.04 | If you think I can see your form, show it to me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
 |  | 11.05 | Behold my hundreds and thousands of forms | The Blessed Lord said: Behold, O Pārtha, my divine forms by the hundred and thousand, of various kinds, colours and shapes. | ☐ | ☐ | ☐ |
-|  | 11.06 | Behold the Ādityas, Vasus, Rudras, Aśvins | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
+|  | 11.06 | Behold the Ādityas, Vasus, Rudras and Aśvins | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 11.07 | See the whole world in my body | Behold now the whole universe, moving and unmoving, gathered in one body here in mine, O Guḍākeśa — and whatever else you wish to see. | ☐ | ☐ | ☐ |
 |  | 11.08 | Your eyes cannot see me; I give you divine sight | But you cannot see me with your own eye; I give you the divine eye — behold my divine sovereignty. | ☐ | ☐ | ☐ |
 |  | 11.09 | The great Lord of yoga showed his form | Sañjaya said: Having spoken thus, O king, the great Lord of yoga, Hari, showed Pārtha his supreme divine form. | ☐ | ☐ | ☐ |
-|  | 11.10 | Marvels beyond count | With countless faces and eyes, with countless wondrous sights, with countless divine ornaments and uplifted divine weapons, | ☐ | ☐ | ☐ |
-|  | 11.11 | Infinite, facing everywhere, full of wonders | wearing divine garlands and robes, anointed with divine perfumes, full of all wonders — the infinite God, facing everywhere. | ☐ | ☐ | ☐ |
-|  | 11.12 | Like the splendour of a thousand suns | If the splendour of a thousand suns were to rise at once in the sky, it might resemble the splendour of that great being. | ☐ | ☐ | ☐ |
-|  | 11.13 | The whole universe in one place | There, in the body of the God of gods, the son of Pāṇḍu then saw the whole universe, gathered in one place yet divided in many ways. | ☐ | ☐ | ☐ |
-|  | 11.14 | Hair on end, bowing with folded hands | Then, filled with wonder, his hair standing on end, Dhanañjaya bowed his head to the God and spoke with joined palms. | ☐ | ☐ | ☐ |
+|  | 11.10 | The divine form has countless faces and eyes | With countless faces and eyes, with countless wondrous sights, with countless divine ornaments and uplifted divine weapons, | ☐ | ☐ | ☐ |
+|  | 11.11 | The infinite Lord faces every direction | wearing divine garlands and robes, anointed with divine perfumes, full of all wonders — the infinite God, facing everywhere. | ☐ | ☐ | ☐ |
+|  | 11.12 | His radiance is like a thousand suns rising at once | If the splendour of a thousand suns were to rise at once in the sky, it might resemble the splendour of that great being. | ☐ | ☐ | ☐ |
+|  | 11.13 | Arjuna saw the whole universe in the divine body | There, in the body of the God of gods, the son of Pāṇḍu then saw the whole universe, gathered in one place yet divided in many ways. | ☐ | ☐ | ☐ |
+|  | 11.14 | Astonished, Arjuna bowed with folded hands | Then, filled with wonder, his hair standing on end, Dhanañjaya bowed his head to the God and spoke with joined palms. | ☐ | ☐ | ☐ |
 |  | 11.15 | I see all beings in your body | Arjuna said: I see all the gods in your body, O God, and the hosts of various beings; Brahmā the Lord seated on the lotus, and all the seers and divine serpents. | ☐ | ☐ | ☐ |
-|  | 11.16 | Infinite arms, no beginning, middle or end | I see you with countless arms, bellies, mouths and eyes — of endless form on every side; I see no end, no middle, no beginning of you, O Lord of the universe, O cosmic form. | ☐ | ☐ | ☐ |
-|  | 11.17 | A blazing mass of radiance | I see you crowned, wielding mace and discus, a mass of light shining everywhere — hard to gaze upon, blazing like fire and sun, immeasurable. | ☐ | ☐ | ☐ |
+|  | 11.16 | I see your endless form, without beginning or end | I see you with countless arms, bellies, mouths and eyes — of endless form on every side; I see no end, no middle, no beginning of you, O Lord of the universe, O cosmic form. | ☐ | ☐ | ☐ |
+|  | 11.17 | I see you blazing like fire and sun | I see you crowned, wielding mace and discus, a mass of light shining everywhere — hard to gaze upon, blazing like fire and sun, immeasurable. | ☐ | ☐ | ☐ |
 |  | 11.18 | You are the imperishable, the supreme to be known | You are the imperishable, the supreme object of knowledge; you are the supreme refuge of this universe; you are the inexhaustible guardian of eternal dharma — the eternal Person, so I deem you. | ☐ | ☐ | ☐ |
-|  | 11.19 | Sun and moon for eyes | Without beginning, middle or end, of infinite power, with countless arms, with sun and moon for eyes — I see you blazing with fire-like mouths, scorching the whole world with your radiance. | ☐ | ☐ | ☐ |
+|  | 11.19 | I see you with sun and moon for eyes | Without beginning, middle or end, of infinite power, with countless arms, with sun and moon for eyes — I see you blazing with fire-like mouths, scorching the whole world with your radiance. | ☐ | ☐ | ☐ |
 |  | 11.20 | The three worlds tremble | The space between earth and heaven is filled by you alone, and all the directions; seeing your wondrous, terrible form, the three worlds are in anguish, O great soul. | ☐ | ☐ | ☐ |
 |  | 11.21 | The hosts of gods enter you | The hosts of gods enter you; some, afraid, praise you with folded hands; the hosts of great seers and siddhas, saying 'may all be well', extol you with abundant hymns. | ☐ | ☐ | ☐ |
-|  | 11.22 | Rudras, Ādityas, Vasus gaze in wonder | The Rudras, Ādityas, Vasus, Sādhyas, Viśve-devas, Aśvins, Maruts and the ancestors — the gandharvas, yakṣas, demons and siddhas — all gaze on you in wonder. | ☐ | ☐ | ☐ |
+|  | 11.22 | Gods and celestial hosts gaze at you in wonder | The Rudras, Ādityas, Vasus, Sādhyas, Viśve-devas, Aśvins, Maruts and the ancestors — the gandharvas, yakṣas, demons and siddhas — all gaze on you in wonder. | ☐ | ☐ | ☐ |
 |  | 11.23 | Seeing your fearsome form, the worlds and I tremble | Seeing your immense form, O mighty-armed one, with many mouths and eyes, many arms, thighs and feet, many bellies, many fearsome fangs, the worlds tremble — and so do I. | ☐ | ☐ | ☐ |
-|  | 11.24 | Touching the sky, blazing with many colours | Seeing you touching the sky, blazing, of many colours, with gaping mouths and blazing wide eyes, I find no firmness or peace, my inmost self trembling, O Viṣṇu. | ☐ | ☐ | ☐ |
-|  | 11.25 | Like the fire at the end of time | Seeing your terrible mouths with their fearful fangs, like the fire of the end of time, I do not know the directions, nor do I find peace; be gracious, O Lord of gods, abode of the world. | ☐ | ☐ | ☐ |
-|  | 11.26 | Dhṛtarāṣṭra’s sons and the leading warriors | All these sons of Dhṛtarāṣṭra, together with the hosts of kings — Bhīṣma, Droṇa and that charioteer's son too, together with our chief warriors — you … | ☐ | ☐ | ☐ |
-|  | 11.27 | They enter the mouths; some are crushed in the teeth | hurrying, they enter your mouths, terrible and frightful with fangs; some are seen stuck between the teeth, their heads crushed. | ☐ | ☐ | ☐ |
+|  | 11.24 | Seeing your blazing form, I find no peace | Seeing you touching the sky, blazing, of many colours, with gaping mouths and blazing wide eyes, I find no firmness or peace, my inmost self trembling, O Viṣṇu. | ☐ | ☐ | ☐ |
+|  | 11.25 | Your fearsome mouths leave me lost and without peace | Seeing your terrible mouths with their fearful fangs, like the fire of the end of time, I do not know the directions, nor do I find peace; be gracious, O Lord of gods, abode of the world. | ☐ | ☐ | ☐ |
+|  | 11.26 | I see Dhṛtarāṣṭra’s sons and the leading warriors | All these sons of Dhṛtarāṣṭra, together with the hosts of kings — Bhīṣma, Droṇa and that charioteer's son too, together with our chief warriors — you … | ☐ | ☐ | ☐ |
+|  | 11.27 | Warriors enter your mouths; some are crushed in teeth | hurrying, they enter your mouths, terrible and frightful with fangs; some are seen stuck between the teeth, their heads crushed. | ☐ | ☐ | ☐ |
 |  | 11.28 | Warriors enter your mouths like rivers the ocean | As the many rushing currents of rivers pour into the ocean, so these heroes of the mortal world enter your blazing mouths. | ☐ | ☐ | ☐ |
-|  | 11.29 | Like moths into fire, beings enter to perish | As moths fly with full speed into a blazing fire for their destruction, so these worlds fly with full speed into your mouths for their destruction. | ☐ | ☐ | ☐ |
-|  | 11.30 | You lick up all the worlds | You lick up all the worlds with your flaming mouths, devouring them on every side; your terrible rays blaze, filling the whole universe with radiance, O Viṣṇu. | ☐ | ☐ | ☐ |
-|  | 11.31 | Tell me who you are | Tell me who you are, O terrible form; I bow to you — be gracious, O best of gods! I long to know you, the primeval one; I do not understand your workings. | ☐ | ☐ | ☐ |
-|  | 11.32 | I am time, destroyer of worlds | The Blessed Lord said: I am Time, the world-destroyer, grown mature; I have come to destroy these worlds — even without you, none of these warriors arrayed against you will remain. | ☐ | ☐ | ☐ |
+|  | 11.29 | Like moths in fire, beings enter your mouths to perish | As moths fly with full speed into a blazing fire for their destruction, so these worlds fly with full speed into your mouths for their destruction. | ☐ | ☐ | ☐ |
+|  | 11.30 | You lick up and devour all the worlds | You lick up all the worlds with your flaming mouths, devouring them on every side; your terrible rays blaze, filling the whole universe with radiance, O Viṣṇu. | ☐ | ☐ | ☐ |
+|  | 11.31 | Tell me who you are; I bow to you | Tell me who you are, O terrible form; I bow to you — be gracious, O best of gods! I long to know you, the primeval one; I do not understand your workings. | ☐ | ☐ | ☐ |
+|  | 11.32 | I am time, the destroyer of worlds | The Blessed Lord said: I am Time, the world-destroyer, grown mature; I have come to destroy these worlds — even without you, none of these warriors arrayed against you will remain. | ☐ | ☐ | ☐ |
 |  | 11.33 | Rise: they are slain already; be my instrument | Therefore arise and win glory; conquer your enemies and enjoy the thriving kingdom — they are already slain by me; be only the instrument, O Savyasācin. | ☐ | ☐ | ☐ |
 |  | 11.34 | They are already slain by me | Slay Droṇa, Bhīṣma, Jayadratha, Karṇa and the other warrior-heroes — already killed by me; do not be distressed, fight — you shall conquer your rivals in battle. | ☐ | ☐ | ☐ |
-|  | 11.35 | Trembling, with faltering voice | Sañjaya said: Hearing these words of Keśava, the crowned Arjuna, trembling and greatly afraid, folded his palms and, bowing again, spoke to Kṛṣṇa with faltering voice. | ☐ | ☐ | ☐ |
+|  | 11.35 | Trembling, Arjuna bows and speaks in a faltering voice | Sañjaya said: Hearing these words of Keśava, the crowned Arjuna, trembling and greatly afraid, folded his palms and, bowing again, spoke to Kṛṣṇa with faltering voice. | ☐ | ☐ | ☐ |
 |  | 11.36 | The world rejoices in your glory | Arjuna said: It is fitting, Hṛṣīkeśa, that the world rejoices and delights in your glory; the rākṣasas flee in fear in all directions, and the hosts of siddhas bow to you. | ☐ | ☐ | ☐ |
 |  | 11.37 | Why should they not bow to you? | Why should they not bow to you, O great soul, greater than Brahmā, the primal creator — O infinite Lord of gods, abode of the universe; you are the imperishable, and that which is being, non-being … | ☐ | ☐ | ☐ |
 |  | 11.38 | You are the primal God, the ancient person | You are the primal God, the ancient Person, the supreme refuge of this universe; you are the knower and the known, the supreme abode; by you this universe is pervaded, O infinite form. | ☐ | ☐ | ☐ |
-|  | 11.39 | You are Vāyu, Yama, Agni, the moon | You are wind, Yama, fire, Varuṇa, the moon, and the progenitor — and the great grandsire; I bow to you a thousand times — again and yet again I bow to you. | ☐ | ☐ | ☐ |
-|  | 11.40 | Salutation on every side | I bow to you from the front and from behind; I bow to you on every side, O all! You are of infinite might and measureless vigour; you pervade all, and so you are all. | ☐ | ☐ | ☐ |
-|  | 11.41 | Whatever I said, calling you “friend” | Whatever I said in rash familiarity — 'O Kṛṣṇa, O Yādava, O friend' — not knowing your majesty, whether in carelessness or in love, | ☐ | ☐ | ☐ |
-|  | 11.42 | Whatever disrespect I showed in sport | and whatever disrespect I showed you for the sake of jest in sport, rest, sitting or at meals, alone or before others, O Acyuta — that I beg you to forgive, O immeasurable one. | ☐ | ☐ | ☐ |
-|  | 11.43 | Father of the world, teacher beyond compare | You are the father of this world, moving and unmoving; you are its supreme object of worship and the most venerable teacher; none equals you in the three worlds, how then could any surpass you, O … | ☐ | ☐ | ☐ |
-|  | 11.44 | Forgive as a father forgives his son | Therefore, bowing and prostrating my body, I implore you, the adorable Lord, to forgive me as a father forgives his son, a friend his friend, and a lover his beloved, O God. | ☐ | ☐ | ☐ |
+|  | 11.39 | You are Vāyu, Yama, Agni and the moon | You are wind, Yama, fire, Varuṇa, the moon, and the progenitor — and the great grandsire; I bow to you a thousand times — again and yet again I bow to you. | ☐ | ☐ | ☐ |
+|  | 11.40 | I bow to you from every side | I bow to you from the front and from behind; I bow to you on every side, O all! You are of infinite might and measureless vigour; you pervade all, and so you are all. | ☐ | ☐ | ☐ |
+|  | 11.41 | I called you “friend” without knowing your majesty | Whatever I said in rash familiarity — 'O Kṛṣṇa, O Yādava, O friend' — not knowing your majesty, whether in carelessness or in love, | ☐ | ☐ | ☐ |
+|  | 11.42 | Please forgive the disrespect I showed in jest | and whatever disrespect I showed you for the sake of jest in sport, rest, sitting or at meals, alone or before others, O Acyuta — that I beg you to forgive, O immeasurable one. | ☐ | ☐ | ☐ |
+|  | 11.43 | You are the father of the world, the peerless teacher | You are the father of this world, moving and unmoving; you are its supreme object of worship and the most venerable teacher; none equals you in the three worlds, how then could any surpass you, O … | ☐ | ☐ | ☐ |
+|  | 11.44 | Forgive me as a father forgives his son | Therefore, bowing and prostrating my body, I implore you, the adorable Lord, to forgive me as a father forgives his son, a friend his friend, and a lover his beloved, O God. | ☐ | ☐ | ☐ |
 |  | 11.45 | Glad yet afraid, I ask to see your former form | Having seen what I never saw before, I am delighted, yet my mind trembles with fear; show me, O God, that very form — be merciful, O Lord of gods, O abode of the universe. | ☐ | ☐ | ☐ |
 |  | 11.46 | Show your four-armed form with crown, mace and discus | I long to see you as before — crowned, with mace and discus in hand; appear in that four-armed form, O thousand-armed, universal form. | ☐ | ☐ | ☐ |
-|  | 11.47 | By my grace you have seen it | The Blessed Lord said: By my grace, Arjuna, I have shown you this supreme form by my own power — the luminous, universal, infinite, primeval form that none but you has ever seen. | ☐ | ☐ | ☐ |
-|  | 11.48 | Not by Vedas or austerities can it be seen | Not by the study of the Vedas and sacrifices, nor by gifts, rites or fierce austerities, can I be seen in this form in the world of men — by any but you, O prince of the Kurus. | ☐ | ☐ | ☐ |
-|  | 11.49 | Be not afraid or bewildered | Do not be afraid or bewildered at the sight of this terrible form of mine; free from fear, with a glad heart, behold once more this very form of mine. | ☐ | ☐ | ☐ |
+|  | 11.47 | By my grace I have shown you my supreme form | The Blessed Lord said: By my grace, Arjuna, I have shown you this supreme form by my own power — the luminous, universal, infinite, primeval form that none but you has ever seen. | ☐ | ☐ | ☐ |
+|  | 11.48 | Not by Vedas or austerities can my form be seen | Not by the study of the Vedas and sacrifices, nor by gifts, rites or fierce austerities, can I be seen in this form in the world of men — by any but you, O prince of the Kurus. | ☐ | ☐ | ☐ |
+|  | 11.49 | Do not fear; behold my form again | Do not be afraid or bewildered at the sight of this terrible form of mine; free from fear, with a glad heart, behold once more this very form of mine. | ☐ | ☐ | ☐ |
 |  | 11.50 | Vāsudeva shows his own form again | Sañjaya said: Having spoken thus to Arjuna, Vāsudeva again showed his own form, and the great soul comforted the frightened Arjuna, once more in his gracious appearance. | ☐ | ☐ | ☐ |
 |  | 11.51 | Now I am composed and restored | Arjuna said: Seeing this your gracious human form, O Janārdana, I am now composed and restored to my own nature. | ☐ | ☐ | ☐ |
 |  | 11.52 | Even the gods long to see this form | The Blessed Lord said: This form of mine that you have seen is very hard to see; even the gods ever long to see this form. | ☐ | ☐ | ☐ |
-|  | 11.53 | Not by Vedas, austerity or gifts | Neither through the Vedas, nor austerity, nor gifts, nor worship can I be seen in this form, as you have seen me. | ☐ | ☐ | ☐ |
+|  | 11.53 | Not by Vedas, austerity or gifts can I be seen thus | Neither through the Vedas, nor austerity, nor gifts, nor worship can I be seen in this form, as you have seen me. | ☐ | ☐ | ☐ |
 |  | 11.54 | By undivided devotion know, see and enter me | But through single-pointed devotion I can be known, seen and entered in truth, O Arjuna, in this very form, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 11.55 | My devotee, free from attachment and hate, reaches me | He who does my work, who holds me as the supreme goal, who is devoted to me, free from attachment, without enmity toward any being — he comes to me, O Pāṇḍava. | ☐ | ☐ | ☐ |
 

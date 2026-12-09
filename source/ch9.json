@@ -29,9 +29,9 @@
         {
           "range": "9.01–9.01",
           "titles": {
-            "en": "I teach secret knowledge that frees from evil",
-            "ne": "यो गोप्य ज्ञान-विज्ञान जानेर अशुभबाट मुक्त हुनेछौ",
-            "hi": "यह गुह्य ज्ञान-विज्ञान जानकर अशुभ से मुक्त होगे"
+            "en": "I teach you the secret knowledge that frees from evil",
+            "ne": "म मुक्तिदायी गोप्य ज्ञान-विज्ञान तिमीलाई बताउँछु",
+            "hi": "मैं मुक्तिदायक गुह्य ज्ञान-विज्ञान तुझे बताता हूँ"
           },
           "descs": {
             "en": "To you who do not find fault, I will declare this profoundest secret — knowledge with realization, knowing which you will be freed from evil.",
@@ -200,9 +200,9 @@
         {
           "range": "9.02–9.02",
           "titles": {
-            "en": "Royal knowledge, royal secret, pure and joyful",
-            "ne": "राजविद्या र राजगुह्य: पवित्र, प्रत्यक्ष र सुखद",
-            "hi": "राजविद्या और राजगुह्य: पवित्र, प्रत्यक्ष और सुखद"
+            "en": "This royal knowledge is pure and easy to practise",
+            "ne": "यो राजविद्या पवित्र र अभ्यास गर्न सहज छ",
+            "hi": "यह राजविद्या पवित्र और अभ्यास में सहज है"
           },
           "descs": {
             "en": "This royal knowledge is the supreme purifier, directly perceivable, righteous, easy to practise and imperishable.",
@@ -481,8 +481,8 @@
           "range": "9.04–9.04",
           "titles": {
             "en": "All beings abide in me, yet I am not in them",
-            "ne": "मेरो अव्यक्त रूपले जगत् व्याप्त; प्राणी ममा, म तिनमा छैन",
-            "hi": "मेरे अव्यक्त रूप से जगत व्याप्त; प्राणी मुझमें, मैं उनमें नहीं"
+            "ne": "सबै प्राणी ममा छन्, तर म तिनमा छैन",
+            "hi": "सब प्राणी मुझमें हैं, पर मैं उनमें नहीं हूँ"
           },
           "descs": {
             "en": "I pervade the whole world in my unmanifest form; all beings rest in me, yet I am not contained in them.",
@@ -639,7 +639,7 @@
           "titles": {
             "en": "Beings do not abide in me; behold my divine power",
             "ne": "प्राणी ममा छैनन्; मेरो दिव्य योग हेर",
-            "hi": "प्राणी मुझमें नहीं; मेरा दिव्य योग देखो"
+            "hi": "प्राणी मुझमें नहीं हैं; मेरा दिव्य योग देख"
           },
           "descs": {
             "en": "And yet beings do not rest in me — behold my divine yoga! I sustain all beings yet do not dwell in them.",
@@ -808,9 +808,9 @@
         {
           "range": "9.06–9.06",
           "titles": {
-            "en": "As wind in space",
-            "ne": "आकाशमा हावाजस्तै",
-            "hi": "जैसे आकाश में वायु"
+            "en": "All beings abide in me as the wind abides in space",
+            "ne": "आकाशमा वायु रहेझैँ सबै प्राणी ममा रहन्छन्",
+            "hi": "आकाश में वायु जैसे सब प्राणी मुझमें रहते हैं"
           },
           "descs": {
             "en": "As the mighty wind moves everywhere yet always rests in space, know that all beings likewise abide in me.",
@@ -958,9 +958,9 @@
         {
           "range": "9.07–9.07",
           "titles": {
-            "en": "At the end of a kalpa beings return; I send them forth",
-            "ne": "कल्पान्तमा प्राणी प्रकृतिमा; कल्पादिमा म फेरि सृजना गर्छु",
-            "hi": "कल्पांत में प्राणी प्रकृति में; कल्पादि में मैं फिर रचता हूँ"
+            "en": "Beings return to nature; I send them forth again",
+            "ne": "प्राणी मेरो प्रकृतिमा फर्कन्छन्; म फेरि सृजना गर्छु",
+            "hi": "प्राणी मेरी प्रकृति में लौटते हैं; मैं फिर रचता हूँ"
           },
           "descs": {
             "en": "At the end of a cosmic age all beings return into my nature, and at the dawn of the next I send them forth again.",
@@ -1101,9 +1101,9 @@
         {
           "range": "9.08–9.08",
           "titles": {
-            "en": "Again and again I create",
-            "ne": "फेरि-फेरि सृष्टि गर्छु",
-            "hi": "बार-बार सृष्टि करता हूँ"
+            "en": "I send all beings forth again and again",
+            "ne": "म सबै प्राणीलाई फेरि-फेरि सृजना गर्छु",
+            "hi": "मैं सब प्राणियों को बार-बार उत्पन्न करता हूँ"
           },
           "descs": {
             "en": "Relying on my own nature, I send forth this whole multitude of beings again and again, helpless under nature’s sway.",
@@ -1710,9 +1710,9 @@
         {
           "range": "9.12–9.12",
           "titles": {
-            "en": "Vain hopes, vain works, vain knowledge",
-            "ne": "व्यर्थ आशा, व्यर्थ कर्म, व्यर्थ ज्ञान",
-            "hi": "व्यर्थ आशा, व्यर्थ कर्म, व्यर्थ ज्ञान"
+            "en": "Their hopes, works and knowledge are in vain",
+            "ne": "तिनका आशा, कर्म र ज्ञान व्यर्थ हुन्छन्",
+            "hi": "उनकी आशा, कर्म और ज्ञान व्यर्थ होते हैं"
           },
           "descs": {
             "en": "Their hopes, works and knowledge are all vain; they cling to a deluded, demonic nature.",
@@ -2018,9 +2018,9 @@
         {
           "range": "9.14–9.14",
           "titles": {
-            "en": "Ever glorifying me, firm in vows",
-            "ne": "सधैँ कीर्तन गर्दै, दृढव्रत",
-            "hi": "सदा कीर्तन करते हुए, दृढ़व्रत"
+            "en": "My devotees always glorify and worship me",
+            "ne": "मेरा भक्त सधैँ मेरो कीर्तन र उपासना गर्छन्",
+            "hi": "मेरे भक्त सदा मेरा कीर्तन और उपासना करते हैं"
           },
           "descs": {
             "en": "Always glorifying me, striving with firm vows, and bowing to me in devotion, they worship me ever united.",
@@ -2511,9 +2511,9 @@
         {
           "range": "9.17–9.17",
           "titles": {
-            "en": "I am father and mother",
-            "ne": "म पिता र माता",
-            "hi": "मैं पिता और माता"
+            "en": "I am the father and mother of this world",
+            "ne": "म यस जगत्को पिता र माता हुँ",
+            "hi": "मैं इस जगत का पिता और माता हूँ"
           },
           "descs": {
             "en": "I am the father, mother, supporter, and grandsire of this world, the object of knowledge, the purifier, the syllable Om, and the three Vedas.",
@@ -2840,8 +2840,8 @@
           "range": "9.19–9.19",
           "titles": {
             "en": "I send and withhold the rain",
-            "ne": "वर्षा रोक्छु, बर्साउँछु",
-            "hi": "वर्षा रोकता, बरसाता हूँ"
+            "ne": "म वर्षा गराउँछु र रोक्छु",
+            "hi": "मैं वर्षा कराता और रोकता हूँ"
           },
           "descs": {
             "en": "I give heat, I withhold and send forth the rain; I am immortality and death, and both being and non-being, Arjuna.",
@@ -3703,9 +3703,9 @@
         {
           "range": "9.24–9.24",
           "titles": {
-            "en": "I am the enjoyer of all sacrifices",
-            "ne": "म नै सबै यज्ञको भोक्ता",
-            "hi": "मैं ही सब यज्ञों का भोक्ता"
+            "en": "I am the enjoyer and Lord of all sacrifices",
+            "ne": "म नै सबै यज्ञको भोक्ता र स्वामी हुँ",
+            "hi": "मैं ही सब यज्ञों का भोक्ता और स्वामी हूँ"
           },
           "descs": {
             "en": "For I alone am the enjoyer and lord of all sacrifices; not knowing me in truth, they fall back.",
@@ -4212,7 +4212,7 @@
           "titles": {
             "en": "Whatever you do, offer it to me",
             "ne": "जे गर्छौ, मलाई अर्पण गर",
-            "hi": "जो करो, मुझे अर्पण करो"
+            "hi": "जो करे, मुझे अर्पण कर"
           },
           "descs": {
             "en": "Whatever you do, eat, offer in sacrifice, give away, or practise as austerity — do it as an offering to me.",
@@ -4376,7 +4376,7 @@
           "titles": {
             "en": "Freed from action’s bonds, you will come to me",
             "ne": "कर्मबन्धनबाट मुक्त भई मकहाँ आउनेछौ",
-            "hi": "कर्मबंधन से मुक्त होकर मेरे पास आओगे"
+            "hi": "कर्मबंधन से मुक्त होकर मेरे पास आएगा"
           },
           "descs": {
             "en": "Thus you will be freed from the bonds of action bearing good and evil fruit; with your self yoked in renunciation and liberated, you will come to me.",
@@ -4497,8 +4497,8 @@
           "range": "9.29–9.29",
           "titles": {
             "en": "Equal to all, I dwell in those who worship me",
-            "ne": "सबैप्रति समान; भक्त ममा र म भक्तमा छु",
-            "hi": "सबके प्रति समान; भक्त मुझमें और मैं भक्त में हूँ"
+            "ne": "म सबैप्रति समान छु; भक्त ममा र म भक्तमा छु",
+            "hi": "मैं सबके प्रति समान हूँ; भक्त मुझमें और मैं भक्त में हूँ"
           },
           "descs": {
             "en": "I am equal toward all beings, with none hated or dear; yet those who worship me with devotion abide in me, and I in them.",
@@ -4883,7 +4883,7 @@
           "titles": {
             "en": "My devotee never perishes",
             "ne": "मेरो भक्त नष्ट हुँदैन",
-            "hi": "मेरा भक्त नष्ट नहीं"
+            "hi": "मेरा भक्त नष्ट नहीं होता"
           },
           "descs": {
             "en": "Quickly he becomes righteous and attains lasting peace; know for certain, Kaunteya, that my devotee never perishes.",
@@ -5218,7 +5218,7 @@
           "titles": {
             "en": "Having come to this fleeting world, worship me",
             "ne": "यो अनित्य लोकमा आएर मेरो पूजा गर",
-            "hi": "इस अनित्य लोक में आकर मेरा भजन करो"
+            "hi": "इस अनित्य लोक में आकर मेरा भजन कर"
           },
           "descs": {
             "en": "How much more then the holy brāhmaṇas and devoted royal sages! Having come into this fleeting, joyless world, worship me.",
@@ -5382,7 +5382,7 @@
           "titles": {
             "en": "Fix your mind on me, worship and bow; you reach me",
             "ne": "ममा मन राख, भक्त बन, पूजा र प्रणाम गर; मकहाँ आउँछौ",
-            "hi": "मुझमें मन रखो, भक्त बनो, पूजा और प्रणाम करो; मुझे पाओगे"
+            "hi": "मुझमें मन रख, भक्त बन, पूजा और प्रणाम कर; मुझे पाएगा"
           },
           "descs": {
             "en": "Fix your mind on me, be my devotee, sacrifice to me, and bow to me; thus yoking yourself and intent on me, you will surely come to me.",

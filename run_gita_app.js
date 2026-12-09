@@ -393,7 +393,7 @@ const ch11Warriors = reviewedTheme(11,'11.26'), ch11Victims = reviewedPart(11,'1
 const ch11ForgivePart = reviewedPart(11,'11.44');
 ok(ch11Warriors.range === '11.26–11.30' && ch11Warriors.descs.en.includes('Warriors from both sides')
    && ch11Victims.titles.ne.includes('धृतराष्ट्रका छोराहरू') && ch11Victims.titles.hi.includes('धृतराष्ट्र के पुत्र')
-   && ch11ForgivePart.titles.hi === 'जैसे पिता पुत्र को क्षमा करता है'
+   && ch11ForgivePart.titles.hi === 'जैसे पिता पुत्र को क्षमा करता है, मुझे क्षमा कीजिए'
    && ch11ForgivePart.descs.ne.includes('दण्डवत्')
    && reviewedPage(11).includes('Time’s decree and Arjuna’s task'),
    'chapter 11 places warrior destruction in its own passage before Time’s answer ×3');
