@@ -778,19 +778,19 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 18.01 | Arjuna asks how sannyāsa differs from tyāga | Arjuna said: I wish to know the truth of renunciation, O mighty-armed one, and of abandonment, O Hṛṣīkeśa, and the difference between the two, O slayer of Keśin. | ☐ | ☐ | ☐ |
+|  | 18.01 | I wish to know the truth of sannyāsa and tyāga | Arjuna said: I wish to know the truth of renunciation, O mighty-armed one, and of abandonment, O Hṛṣīkeśa, and the difference between the two, O slayer of Keśin. | ☐ | ☐ | ☐ |
 |  | 18.02 | Sannyāsa drops desire-led acts; tyāga drops all fruits | The Blessed Lord said: The wise call the giving up of desired actions renunciation; the abandonment of all fruits of action the wise call tyāga. | ☐ | ☐ | ☐ |
 |  | 18.03 | Some reject action; others retain sacrifice and gifts | Some wise men say action is to be given up as evil; others say sacrifice, gift and austerity are not to be given up. | ☐ | ☐ | ☐ |
-|  | 18.04 | Tyāga is of three kinds | Hear my certain conclusion on tyāga, O best of the Bhāratas; for tyāga, O tiger among men, is declared to be of three kinds. | ☐ | ☐ | ☐ |
+|  | 18.04 | Hear my conclusion: tyāga is of three kinds | Hear my certain conclusion on tyāga, O best of the Bhāratas; for tyāga, O tiger among men, is declared to be of three kinds. | ☐ | ☐ | ☐ |
 |  | 18.05 | Sacrifice, gift and austerity are not to be given up | The acts of sacrifice, gift and austerity are not to be given up; they must be performed, for they purify even the wise. | ☐ | ☐ | ☐ |
 |  | 18.06 | Perform these acts unattached; renounce their fruits | But even these actions should be performed, giving up attachment and the fruits, O Pārtha — this is my certain and best conviction. | ☐ | ☐ | ☐ |
-|  | 18.07 | Giving up duty through delusion is tāmasic | The renunciation of prescribed action is not proper; abandoning it through delusion is declared tāmasic. | ☐ | ☐ | ☐ |
-|  | 18.08 | Giving it up from fear of pain is rājasic | He who gives up action because it brings pain, from fear of bodily suffering — performing the rājasic abandonment, he does not gain the fruit of renunciation. | ☐ | ☐ | ☐ |
+|  | 18.07 | Giving up prescribed duty out of delusion is tāmasic | The renunciation of prescribed action is not proper; abandoning it through delusion is declared tāmasic. | ☐ | ☐ | ☐ |
+|  | 18.08 | Dropping duty from fear of bodily pain is rājasic | He who gives up action because it brings pain, from fear of bodily suffering — performing the rājasic abandonment, he does not gain the fruit of renunciation. | ☐ | ☐ | ☐ |
 |  | 18.09 | Doing duty without attachment or fruit is sāttvic | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
 |  | 18.10 | Unpleasant acts not hated, pleasant ones not clung to | The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unpleasant action nor clings to pleasant. | ☐ | ☐ | ☐ |
 |  | 18.11 | The embodied cannot abandon action; renounce its fruit | Indeed, the embodied one cannot give up all actions entirely; but he who gives up the fruit of action is called a true renouncer. | ☐ | ☐ | ☐ |
 |  | 18.12 | Threefold fruit follows non-renouncers, not renouncers | The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer. | ☐ | ☐ | ☐ |
-|  | 18.13 | Learn the five causes | Learn from me, O mighty-armed one, these five causes for the accomplishment of all actions, declared in the philosophy of the end of action: | ☐ | ☐ | ☐ |
+|  | 18.13 | Learn from me the five causes of all action | Learn from me, O mighty-armed one, these five causes for the accomplishment of all actions, declared in the philosophy of the end of action: | ☐ | ☐ | ☐ |
 |  | 18.14 | Ground, agent, instruments, efforts and providence | — the seat, the agent, the instruments of various kinds, the various separate efforts, and destiny, the fifth. | ☐ | ☐ | ☐ |
 |  | 18.15 | Five causes underlie action of body, speech and mind | Whatever action a man undertakes with body, speech or mind — rightly or wrongly — these five are its causes. | ☐ | ☐ | ☐ |
 |  | 18.16 | Seeing the Self alone as the doer is mistaken | That being so, he who — wrong-minded and with imperfect understanding — sees the Self alone as the agent, does not truly see. | ☐ | ☐ | ☐ |
@@ -813,36 +813,36 @@ want them to survive a regeneration.
 |  | 18.33 | Sāttvic resolve steadies mind, breath and senses | The unwavering fortitude by which one holds, through yoga, the activities of the mind, breath and senses — that, O Pārtha, is sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.34 | Rājasic resolve clings to duty, desire and wealth | But the fortitude by which one holds to duty, pleasure and wealth, attached and desiring fruit — that, O Arjuna, is rājasic, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 18.35 | Tāmasic resolve clings to sleep, fear, grief and pride | The fortitude by which a dull man does not give up sleep, fear, grief, despair and arrogance — that, O Pārtha, is tāmasic. | ☐ | ☐ | ☐ |
-|  | 18.36 | The threefold happiness | Hear now from me, O bull of the Bhāratas, the threefold happiness — that in which one rejoices by practice and reaches the end of suffering. | ☐ | ☐ | ☐ |
-|  | 18.37 | Poison at first, nectar at the end | That which is like poison at first and nectar at the end — born of the clarity of the intellect concerning the Self — is declared sāttvic happiness. | ☐ | ☐ | ☐ |
-|  | 18.38 | Sweet at first, poison at last | The happiness from the contact of the senses with their objects, like nectar at first and like poison at the end — is declared rājasic. | ☐ | ☐ | ☐ |
+|  | 18.36 | Hear the threefold joy where practice ends sorrow | Hear now from me, O bull of the Bhāratas, the threefold happiness — that in which one rejoices by practice and reaches the end of suffering. | ☐ | ☐ | ☐ |
+|  | 18.37 | Sāttvic joy: poison at first, nectar in the end | That which is like poison at first and nectar at the end — born of the clarity of the intellect concerning the Self — is declared sāttvic happiness. | ☐ | ☐ | ☐ |
+|  | 18.38 | Rājasic joy: nectar at first, poison in the end | The happiness from the contact of the senses with their objects, like nectar at first and like poison at the end — is declared rājasic. | ☐ | ☐ | ☐ |
 |  | 18.39 | Tāmasic happiness deludes from beginning to end | The happiness that deludes the soul at first and at the end, born of sleep, sloth and heedlessness — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.40 | No being on earth or among gods is free of guṇas | There is no being on earth, nor among the gods in heaven, free from these three guṇas born of prakṛti. | ☐ | ☐ | ☐ |
-|  | 18.41 | The fourfold duties | The duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are divided according to the qualities born of their own nature, O scorcher of foes. | ☐ | ☐ | ☐ |
+|  | 18.41 | The fourfold duties are divided by innate nature | The duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are divided according to the qualities born of their own nature, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 18.42 | The brāhmaṇa’s duty, born of his nature | Tranquillity, self-control, austerity, purity, patience, uprightness, knowledge, wisdom and faith — the duty of the brāhmaṇa, born of his nature. | ☐ | ☐ | ☐ |
 |  | 18.43 | The kṣatriya’s duty, born of his nature | Valour, splendour, fortitude, skill, not fleeing in battle, generosity and lordship — the duty of the kṣatriya, born of his nature. | ☐ | ☐ | ☐ |
-|  | 18.44 | The vaiśya’s and the śūdra’s duty | Agriculture, cattle-rearing and trade — the duty of the vaiśya, born of his nature; and service — the duty of the śūdra, also born of his nature. | ☐ | ☐ | ☐ |
-|  | 18.45 | Perfection through duty | Devoted to his own duty, a man attains perfection — hear how one who delights in his own work attains perfection. | ☐ | ☐ | ☐ |
-|  | 18.46 | Worship the source through one’s own work | Worshipping, through his own duty, the source of all beings, by whom all this is pervaded — a man attains perfection. | ☐ | ☐ | ☐ |
-|  | 18.47 | One’s own duty is better | Better is one's own dharma, though imperfect, than another's well-performed; doing the work determined by his own nature, a man incurs no sin. | ☐ | ☐ | ☐ |
+|  | 18.44 | The natural duties of the vaiśya and the śūdra | Agriculture, cattle-rearing and trade — the duty of the vaiśya, born of his nature; and service — the duty of the śūdra, also born of his nature. | ☐ | ☐ | ☐ |
+|  | 18.45 | Delighting in one’s own duty brings perfection | Devoted to his own duty, a man attains perfection — hear how one who delights in his own work attains perfection. | ☐ | ☐ | ☐ |
+|  | 18.46 | Worshipping the all-pervading Source by one’s duty | Worshipping, through his own duty, the source of all beings, by whom all this is pervaded — a man attains perfection. | ☐ | ☐ | ☐ |
+|  | 18.47 | Imperfect own dharma beats another’s; it brings no sin | Better is one's own dharma, though imperfect, than another's well-performed; doing the work determined by his own nature, a man incurs no sin. | ☐ | ☐ | ☐ |
 |  | 18.48 | Do not abandon natural duty: all acts have defects | One should not abandon one's natural work, O son of Kuntī, though it be faulty; for all undertakings are covered with fault, as fire with smoke. | ☐ | ☐ | ☐ |
-|  | 18.49 | Attaining freedom from action | With intellect unattached everywhere, self-conquered and free from desire, one attains the supreme perfection of freedom from action through renunciation. | ☐ | ☐ | ☐ |
-|  | 18.50 | How one reaches Brahman | Learn from me in brief, O son of Kuntī, how one who has attained this perfection reaches Brahman — that supreme state of knowledge. | ☐ | ☐ | ☐ |
-|  | 18.51 | Renouncing sense-objects, desire and aversion | Endowed with pure intellect, restraining the self with fortitude, giving up sound and the other objects, casting aside desire and aversion, | ☐ | ☐ | ☐ |
-|  | 18.52 | Solitude, little food, restrained speech | — dwelling in solitude, eating little, controlling speech, body and mind, ever devoted to meditation-yoga, taking refuge in dispassion, | ☐ | ☐ | ☐ |
-|  | 18.53 | Freed from ego, power and possessiveness | — free from ego, power, pride, desire, anger and possessiveness, tranquil, no longer claiming 'mine' — such a one becomes fit to become Brahman. | ☐ | ☐ | ☐ |
+|  | 18.49 | Unattached and self-mastered, one reaches naiṣkarmya | With intellect unattached everywhere, self-conquered and free from desire, one attains the supreme perfection of freedom from action through renunciation. | ☐ | ☐ | ☐ |
+|  | 18.50 | Learn from me how the perfected one reaches Brahman | Learn from me in brief, O son of Kuntī, how one who has attained this perfection reaches Brahman — that supreme state of knowledge. | ☐ | ☐ | ☐ |
+|  | 18.51 | Pure intellect, self-restraint, dropping sense-objects | Endowed with pure intellect, restraining the self with fortitude, giving up sound and the other objects, casting aside desire and aversion, | ☐ | ☐ | ☐ |
+|  | 18.52 | Solitude, light food, meditation and dispassion | — dwelling in solitude, eating little, controlling speech, body and mind, ever devoted to meditation-yoga, taking refuge in dispassion, | ☐ | ☐ | ☐ |
+|  | 18.53 | Free of ego and possessiveness, one is fit for Brahman | — free from ego, power, pride, desire, anger and possessiveness, tranquil, no longer claiming 'mine' — such a one becomes fit to become Brahman. | ☐ | ☐ | ☐ |
 |  | 18.54 | Serene in Brahman, equal to all, one gains devotion | Become Brahman, serene of soul, he neither grieves nor desires; equal to all beings, he attains supreme devotion to me. | ☐ | ☐ | ☐ |
 |  | 18.55 | Through devotion know me; knowing me, enter me | By that devotion he knows me in truth, who and what I am; then, knowing me in truth, he enters me immediately. | ☐ | ☐ | ☐ |
 |  | 18.56 | Acting in my refuge brings the eternal state | Performing all actions ever, taking refuge in me, he attains the eternal, imperishable state by my grace. | ☐ | ☐ | ☐ |
 |  | 18.57 | Surrender all actions to me and keep your mind on me | Surrendering all actions to me in thought, making me supreme, resorting to the yoga of discernment, always fix your mind on me. | ☐ | ☐ | ☐ |
 |  | 18.58 | Mind on me crosses hardship; ego’s refusal perishes | With your mind on me, you shall cross all difficulties by my grace; but if from ego you will not listen, you shall be destroyed. | ☐ | ☐ | ☐ |
-|  | 18.59 | Your nature will drive you | If, relying on ego, you think 'I will not fight' — vain is your resolve; your nature will compel you. | ☐ | ☐ | ☐ |
-|  | 18.60 | Your own nature will compel you | Bound, O son of Kuntī, by your own action born of your nature, what through delusion you do not wish to do — that you will do helplessly. | ☐ | ☐ | ☐ |
+|  | 18.59 | Thinking “I will not fight” is vain; nature drives you | If, relying on ego, you think 'I will not fight' — vain is your resolve; your nature will compel you. | ☐ | ☐ | ☐ |
+|  | 18.60 | Bound by innate duty, you will do what delusion shuns | Bound, O son of Kuntī, by your own action born of your nature, what through delusion you do not wish to do — that you will do helplessly. | ☐ | ☐ | ☐ |
 |  | 18.61 | The Lord in every heart turns beings by māyā | The Lord dwells in the heart of all beings, O Arjuna, causing all beings to revolve by his māyā, as if mounted on a machine. | ☐ | ☐ | ☐ |
-|  | 18.62 | Take refuge in him with all your being | Take refuge in him alone with all your being, O Bhārata; by his grace you shall attain supreme peace and the eternal abode. | ☐ | ☐ | ☐ |
-|  | 18.63 | Reflect on it fully, then do as you will | Thus I have declared to you the knowledge, more secret than the secret; reflect on it fully, and do as you will. | ☐ | ☐ | ☐ |
+|  | 18.62 | Take refuge in Him alone for supreme peace and abode | Take refuge in him alone with all your being, O Bhārata; by his grace you shall attain supreme peace and the eternal abode. | ☐ | ☐ | ☐ |
+|  | 18.63 | Ponder this deepest secret fully, then do as you will | Thus I have declared to you the knowledge, more secret than the secret; reflect on it fully, and do as you will. | ☐ | ☐ | ☐ |
 |  | 18.64 | Hear my deepest secret—you are dearly loved | Hear again my supreme word, the most secret of all: you are dearly loved by me, so I shall speak for your good. | ☐ | ☐ | ☐ |
-|  | 18.65 | Fix your mind on me, be my devotee | Fix your mind on me, be my devotee, offer to me, bow to me — you shall surely come to me; I promise you truly, for you are dear to me. | ☐ | ☐ | ☐ |
+|  | 18.65 | Fix your mind on me, be my devotee, and reach me | Fix your mind on me, be my devotee, offer to me, bow to me — you shall surely come to me; I promise you truly, for you are dear to me. | ☐ | ☐ | ☐ |
 |  | 18.66 | Take refuge in me alone; I free you from all sins | Abandon all dharmas and take refuge in me alone; I will free you from all sins — grieve not. | ☐ | ☐ | ☐ |
 |  | 18.67 | Who should not receive this teaching | This is never to be spoken by you to one without austerity, nor to one without devotion, nor to one who does not serve, nor to one who reviles me. | ☐ | ☐ | ☐ |
 |  | 18.68 | Who teaches this to devotees comes to me | He who teaches this supreme secret among my devotees, having offered supreme devotion to me, shall come to me alone, without doubt. | ☐ | ☐ | ☐ |
@@ -852,8 +852,8 @@ want them to survive a regeneration.
 |  | 18.72 | Did you listen? Has your delusion gone? | Has this been heard by you, O Pārtha, with a one-pointed mind? Has your delusion of ignorance been destroyed, O Dhanañjaya? | ☐ | ☐ | ☐ |
 |  | 18.73 | My delusion is gone; memory restored; I shall act | Arjuna said: Destroyed is my delusion; I have gained memory by your grace, O Acyuta; I stand firm, my doubt gone — I will do your word. | ☐ | ☐ | ☐ |
 |  | 18.74 | Thus I heard this wondrous dialogue | Sañjaya said: Thus I heard the wondrous, thrilling dialogue of Vāsudeva and the great-souled Pārtha. | ☐ | ☐ | ☐ |
-|  | 18.75 | The grace of Vyāsa | By the grace of Vyāsa I heard this supreme secret, this yoga, directly from Kṛṣṇa, the Lord of yoga, as he himself spoke. | ☐ | ☐ | ☐ |
-|  | 18.76 | The joy of remembering | Remembering again and again this wondrous, holy dialogue of Keśava and Arjuna, O king, I rejoice again and again. | ☐ | ☐ | ☐ |
+|  | 18.75 | By Vyāsa’s grace I heard this yoga straight from Kṛṣṇa | By the grace of Vyāsa I heard this supreme secret, this yoga, directly from Kṛṣṇa, the Lord of yoga, as he himself spoke. | ☐ | ☐ | ☐ |
+|  | 18.76 | Recalling this sacred dialogue, I thrill with joy | Remembering again and again this wondrous, holy dialogue of Keśava and Arjuna, O king, I rejoice again and again. | ☐ | ☐ | ☐ |
 |  | 18.77 | Remembering that form, I rejoice again | And remembering again and again that most wondrous form of Hari, my wonder is great, O king — and I rejoice again and again. | ☐ | ☐ | ☐ |
 |  | 18.78 | Where Kṛṣṇa and Arjuna are: prosperity and victory | Wherever Kṛṣṇa, the Lord of yoga, and Pārtha, the archer, are — there are prosperity, victory, glory and unfailing prudence; so I deem. | ☐ | ☐ | ☐ |
 
