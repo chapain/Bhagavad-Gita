@@ -371,7 +371,7 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 7.01 | With mind and refuge in me, hear how to know me fully | The Blessed Lord said: With the mind attached to me, O Pārtha, practising yoga and taking refuge in me — how, without doubt, you will know me in full, that listen. | ☐ | ☐ | ☐ |
-|  | 7.02 | I shall teach knowledge after which nothing remains | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
+|  | 7.02 | Knowledge and realization: nothing remains to be known | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
 |  | 7.03 | Among thousands, few know me in truth | Among thousands of men, one perchance strives for perfection; even among the perfected who strive, one perchance knows me in truth. | ☐ | ☐ | ☐ |
 |  | 7.04 | Earth to ego: my lower nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
 |  | 7.05 | My higher nature: the life-force sustaining the world | This is the lower nature; but know my other nature, higher than this, O mighty-armed one — the life-element, by which the world is upheld. | ☐ | ☐ | ☐ |
@@ -380,7 +380,7 @@ want them to survive a regeneration.
 |  | 7.08 | I am taste in water and light in sun and moon | I am the taste in waters, O son of Kuntī; I am the radiance of the moon and the sun; the sacred syllable Om in all the Vedas; the sound in ether; the manliness in men. | ☐ | ☐ | ☐ |
 |  | 7.09 | I am earth’s pure fragrance and the heat of fire | I am the pure fragrance of the earth and the heat of fire; the life of all beings and the austerity of the ascetics. | ☐ | ☐ | ☐ |
 |  | 7.10 | I am the eternal seed and the intellect of the wise | Know me, O Pārtha, as the eternal seed of all beings; I am the intelligence of the intelligent, the splendour of the splendid. | ☐ | ☐ | ☐ |
-|  | 7.11 | I am strength free of desire and desire within dharma | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
+|  | 7.11 | Strength without craving or attachment; dharmic desire | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
 |  | 7.12 | Guṇa-states arise from me: they in me, I not in them | And whatever states there are, of sattva, rajas or tamas — know them all as from me alone; yet I am not in them, they are in me. | ☐ | ☐ | ☐ |
 |  | 7.13 | Deluded by the three guṇas, the world knows me not | Deluded by these states made of the three guṇas, this entire world does not know me, who am beyond them, imperishable. | ☐ | ☐ | ☐ |
 |  | 7.14 | Take refuge in me to cross my difficult māyā | This divine māyā of mine, consisting of the guṇas, is hard to overcome; but those who take refuge in me alone cross beyond this māyā. | ☐ | ☐ | ☐ |
@@ -406,7 +406,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 8.01 | What are Brahman, adhyātma and karma? | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
+|  | 8.01 | Brahman, adhyātma, karma, adhibhūta, adhidaiva? | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
 |  | 8.02 | Who is adhiyajña? How are you known at death? | Who and how is adhiyajña here in this body, O Madhusūdana? And how are you to be known at the time of death by the self-controlled? | ☐ | ☐ | ☐ |
 |  | 8.03 | The imperishable is Brahman; inner nature is adhyātma | The Blessed Lord said: The imperishable is the supreme Brahman; one's own nature is called adhyātma; the creative impulse that brings forth beings is called karma. | ☐ | ☐ | ☐ |
 |  | 8.04 | The perishable is adhibhūta; I am adhiyajña | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
@@ -441,7 +441,7 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 9.01 | I teach you the secret knowledge that frees from evil | The Blessed Lord said: To you, who do not find fault, I will declare this profoundest secret — knowledge together with its realization; knowing which, you shall be freed from evil. | ☐ | ☐ | ☐ |
-|  | 9.02 | This royal knowledge is pure and easy to practise | This is the royal knowledge, the royal secret, the supreme purifier, directly perceived, righteous, very easy to practise, and imperishable. | ☐ | ☐ | ☐ |
+|  | 9.02 | Royal knowledge and secret: pure and easy to practise | This is the royal knowledge, the royal secret, the supreme purifier, directly perceived, righteous, very easy to practise, and imperishable. | ☐ | ☐ | ☐ |
 |  | 9.03 | The faithless return to death and rebirth | The men without faith in this dharma, O scorcher of foes, not reaching me, return to the path of death and rebirth. | ☐ | ☐ | ☐ |
 |  | 9.04 | All beings abide in me, yet I am not in them | By me this whole world is pervaded in my unmanifest form; all beings rest in me, but I am not contained in them. | ☐ | ☐ | ☐ |
 |  | 9.05 | Beings do not abide in me; behold my divine power | And beings do not rest in me — behold my divine yoga! I sustain all beings yet stand apart, and my self is the origin of beings. | ☐ | ☐ | ☐ |
@@ -470,9 +470,9 @@ want them to survive a regeneration.
 |  | 9.28 | Freed from action’s bonds, you will come to me | Thus you shall be freed from the bonds of actions, which bear good and evil fruit; with the self yoked in renunciation, liberated, you shall come to me. | ☐ | ☐ | ☐ |
 |  | 9.29 | Equal to all, I dwell in those who worship me | I am the same to all beings; none is dear or hated by me; but those who worship me with devotion — they are in me, and I am in them. | ☐ | ☐ | ☐ |
 |  | 9.30 | Even a grave sinner, if wholly devoted, is righteous | Even if a man of very evil conduct worships me with single-minded devotion, he is to be regarded as good, for he is rightly resolved. | ☐ | ☐ | ☐ |
-|  | 9.31 | My devotee never perishes | Quickly he becomes righteous of soul and attains lasting peace; know this for certain, O son of Kuntī: my devotee never perishes. | ☐ | ☐ | ☐ |
+|  | 9.31 | He soon turns righteous; my devotee never perishes | Quickly he becomes righteous of soul and attains lasting peace; know this for certain, O son of Kuntī: my devotee never perishes. | ☐ | ☐ | ☐ |
 |  | 9.32 | All who take refuge reach the supreme goal | For those who take refuge in me, O Pārtha — even those of sinful birth, women, vaiśyas and śūdras — they too reach the supreme goal. | ☐ | ☐ | ☐ |
-|  | 9.33 | Having come to this fleeting world, worship me | How much more then the holy brāhmaṇas and the devoted royal sages! Having come to this impermanent, joyless world, worship me. | ☐ | ☐ | ☐ |
+|  | 9.33 | This fleeting, joyless world: worship me | How much more then the holy brāhmaṇas and the devoted royal sages! Having come to this impermanent, joyless world, worship me. | ☐ | ☐ | ☐ |
 |  | 9.34 | Fix your mind on me, be my devotee and reach me | Fix your mind on me, be my devotee, offer to me, bow to me — thus yoking the self to me, intent on me, you shall surely come to me. | ☐ | ☐ | ☐ |
 
 

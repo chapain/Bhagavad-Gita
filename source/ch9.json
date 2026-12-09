@@ -200,9 +200,9 @@
         {
           "range": "9.02–9.02",
           "titles": {
-            "en": "This royal knowledge is pure and easy to practise",
-            "ne": "यो राजविद्या पवित्र र अभ्यास गर्न सहज छ",
-            "hi": "यह राजविद्या पवित्र और अभ्यास में सहज है"
+            "en": "Royal knowledge and secret: pure and easy to practise",
+            "ne": "राजविद्या र राजगुह्य पवित्र र अभ्यास गर्न सहज छ",
+            "hi": "राजविद्या और राजगुह्य पवित्र और अभ्यास में सहज हैं"
           },
           "descs": {
             "en": "This royal knowledge is the supreme purifier, directly perceivable, righteous, easy to practise and imperishable.",
@@ -472,7 +472,7 @@
         "hi": "सब प्राणी मुझमें स्थित; जगत उदय और लय होता है"
       },
       "descs": {
-        "en": "Like vast wind resting in space, all beings abide in me yet do not contain me. At the end of each cosmic age they return into my nature, and at its dawn I send the whole multitude forth again and again.",
+        "en": "Like vast wind resting in space, all beings abide in me yet I am not contained in them. At the end of each cosmic age they return into my nature, and at its dawn I send the whole multitude forth again and again.",
         "ne": "आकाशमा फैलिएको महान् वायुझैँ सबै प्राणी ममा रहन्छन्, तर म तिनमा सीमित छैन। कल्पको अन्त्यमा ती मेरो प्रकृतिमा लीन हुन्छन् र कल्पको सुरुमा म तिनलाई बारम्बार सृजना गर्छु।",
         "hi": "आकाश में फैली महान वायु की तरह सब प्राणी मुझमें स्थित हैं, पर मैं उनमें सीमित नहीं हूँ। कल्प के अंत में वे मेरी प्रकृति में लीन होते हैं और कल्प के आदि में मैं उन्हें बार-बार रचता हूँ।"
       },
@@ -4881,9 +4881,9 @@
         {
           "range": "9.31–9.31",
           "titles": {
-            "en": "My devotee never perishes",
-            "ne": "मेरो भक्त नष्ट हुँदैन",
-            "hi": "मेरा भक्त नष्ट नहीं होता"
+            "en": "He soon turns righteous; my devotee never perishes",
+            "ne": "ऊ चाँडै धर्मात्मा हुन्छ; मेरो भक्त नष्ट हुँदैन",
+            "hi": "वह शीघ्र धर्मात्मा होता है; मेरा भक्त नष्ट नहीं होता"
           },
           "descs": {
             "en": "Quickly he becomes righteous and attains lasting peace; know for certain, Kaunteya, that my devotee never perishes.",
@@ -5216,9 +5216,9 @@
         {
           "range": "9.33–9.33",
           "titles": {
-            "en": "Having come to this fleeting world, worship me",
-            "ne": "यो अनित्य लोकमा आएर मेरो पूजा गर",
-            "hi": "इस अनित्य लोक में आकर मेरा भजन कर"
+            "en": "This fleeting, joyless world: worship me",
+            "ne": "यो अनित्य, दुःखमय लोकमा मेरो पूजा गर",
+            "hi": "इस अनित्य, सुखरहित लोक में मेरा भजन कर"
           },
           "descs": {
             "en": "How much more then the holy brāhmaṇas and devoted royal sages! Having come into this fleeting, joyless world, worship me.",
