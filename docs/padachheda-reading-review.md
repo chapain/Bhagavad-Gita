@@ -74,3 +74,23 @@ selective rather than mechanical:
   action bearing good and evil fruit”), aligned across all three lanes rather
   than reading as an independent instrumental agent.
 
+## Chapters 10–12
+
+Read 10.01–10.42, 11.01–11.55 and 12.01–12.20 against Sanskrit and the
+three gloss lanes, consulting the literals for context. Changes remain
+selective rather than mechanical:
+
+- **10.39:** विना already supplies “without / बिना,” so मया is glossed
+  “me / म / मेरे” rather than adding an instrumental “by me / मद्वारा /
+  मेरे द्वारा” (paralleling 5.23 प्राक् and 8.16 आ).
+- **11.02, 11.42:** Clarified dvandva coordination in भवाप्ययौ (“the origin
+  and passing away”) and विहारशय्यासनभोजनेषु, where only the final member
+  carries the Sanskrit locative ending rather than repeating unbracketed
+  locative postpositions on each uninflected stem. In 11.32 त्वाम् with ऋते
+  (“without”) uses तेरे to match the verse's Hindi register.
+- **12.15, 12.18–19:** Clarified dvandva and bahuvrīhi relationships:
+  freed *from* joy, anger, fear and anxiety (उद्वेगैः with मुक्तः rather than
+  instrumental “by anxieties”); equanimity in honour and dishonour, cold-heat
+  and pleasure-pain; and तुल्यनिन्दास्तुतिः (“equal in blame and praise”).
+
+

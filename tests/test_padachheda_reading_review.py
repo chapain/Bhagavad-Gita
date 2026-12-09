@@ -70,3 +70,23 @@ class ChaptersSevenToNineReview(unittest.TestCase):
         self.assertEqual(row(9, '9.28', 'शुभाशुभफलैः')[2:],
                          ['bearing good and evil fruit', 'शुभ-अशुभ फल दिने', 'शुभ-अशुभ फल वाले'])
 
+
+class ChaptersTenToTwelveReview(unittest.TestCase):
+    def test_1039_without_me_not_without_by_me(self):
+        self.assertEqual(row(10, '10.39', 'विना')[2:], ['without', 'बिना', 'बिना'])
+        self.assertEqual(row(10, '10.39', 'मया')[2:], ['me', 'म', 'मेरे'])
+
+    def test_1102_origin_and_dissolution(self):
+        self.assertEqual(row(11, '11.02', 'भव')[2:],
+                         ['the origin', 'उत्पत्ति (र)', 'उत्पत्ति (और)'])
+
+    def test_1215_freed_from_joy_anger_fear_and_anxiety(self):
+        self.assertEqual(row(12, '12.15', 'भय')[3:], ['भय (र)', 'भय (और)'])
+        self.assertEqual(row(12, '12.15', 'उद्वेगैः')[2:],
+                         ['and anxiety', 'उद्वेगहरूबाट', 'उद्वेगों से'])
+
+    def test_1219_equal_in_blame_and_praise(self):
+        self.assertEqual(row(12, '12.19', 'निन्दा')[3:], ['निन्दा (र)', 'निन्दा (और)'])
+        self.assertEqual(row(12, '12.19', 'स्तुतिः')[3:], ['स्तुति (मा)', 'स्तुति (में)'])
+
+

@@ -268,7 +268,8 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 15.14 lit.en aligned पचामि from "I cook" to "I digest" (matching row gloss; 960 → 959).
 # 7.22 ईहते row aligned from "he seeks" to "he engages in" (matching lit.en; 959 → 958).
 # 2.29 कश्चित् now uses "someone" in both the row and literal (958 → 957).
-ROW_LITERAL_CENSUS = 957
+# 11.02 भव row aligned from "of coming into being" to "the origin" (matching lit.en; 957 → 956).
+ROW_LITERAL_CENSUS = 956
 
 
 def _fold_diacritics(word):
