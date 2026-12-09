@@ -21,15 +21,15 @@
         "hi": "धृतराष्ट्र के प्रश्न के बाद दुर्योधन पांडव सेना का निरीक्षण करते हैं"
       },
       "descs": {
-        "en": "Sañjaya answers with Duryodhana inspecting the Pāṇḍava ranks.",
-        "ne": "दुर्योधनले पाण्डव सेनाको व्यूह हेरेको दृश्यबाट सञ्जयको वर्णन सुरु हुन्छ।",
-        "hi": "संजय के वर्णन की शुरुआत दुर्योधन द्वारा पांडव सेना का व्यूह देखने से होती है।"
+        "en": "Dhṛtarāṣṭra asks what his people and the Pāṇḍavas did at Kurukṣetra. Sañjaya begins with Duryodhana seeing the Pāṇḍava ranks, approaching Droṇa and asking him to behold the army arrayed by his pupil.",
+        "ne": "धृतराष्ट्र आफ्ना र पाण्डुका पुत्रहरूले कुरुक्षेत्रमा के गरे भनी सोध्छन्। सञ्जय पाण्डव व्यूह देखेर दुर्योधन द्रोणकहाँ पुगेको र उहाँलाई आफ्ना शिष्यले सजाएको सेना हेर्न भनेको वर्णन गर्छन्।",
+        "hi": "धृतराष्ट्र पूछते हैं कि उनके और पांडु के पुत्रों ने कुरुक्षेत्र में क्या किया। संजय बताते हैं कि पांडव व्यूह देखकर दुर्योधन द्रोण के पास पहुँचे और उन्हें अपने शिष्य की सजाई सेना देखने को कहा।"
       },
       "parts": [
         {
           "range": "1.01–1.01",
           "titles": {
-            "en": "What did my people and the Pāṇḍavas do?",
+            "en": "What did my people and Pāṇḍavas do at Kurukṣetra?",
             "ne": "मेरो पक्ष र पाण्डवहरूले कुरुक्षेत्रमा के गरे?",
             "hi": "कुरुक्षेत्र में मेरे पक्ष और पांडवों ने क्या किया?"
           },
@@ -550,9 +550,9 @@
         {
           "range": "1.04–1.04",
           "titles": {
-            "en": "Bowmen equal in battle to Bhīma and Arjuna",
-            "ne": "भीम र अर्जुनसमान वीर धनुर्धरहरू",
-            "hi": "भीम और अर्जुन के समान वीर धनुर्धर"
+            "en": "Here are archers equal in battle to Bhīma and Arjuna",
+            "ne": "यहाँ भीम र अर्जुनसमान वीर धनुर्धर छन्",
+            "hi": "यहाँ भीम और अर्जुन के समान वीर धनुर्धर हैं"
           },
           "descs": {
             "en": "Here are heroic mighty archers equal to Bhīma and Arjuna in battle: Yuyudhāna, Virāṭa, and the great-chariot warrior Drupada.",
@@ -721,9 +721,9 @@
         {
           "range": "1.05–1.05",
           "titles": {
-            "en": "More Pāṇḍava kings and champions named",
-            "ne": "थप पाण्डव राजा र वीरहरूको नाम",
-            "hi": "और पांडव राजाओं व वीरों के नाम"
+            "en": "Here are Dhṛṣṭaketu, Cekitāna and other warriors",
+            "ne": "यहाँ धृष्टकेतु, चेकितान र अन्य वीरहरू छन्",
+            "hi": "यहाँ धृष्टकेतु, चेकितान और अन्य वीर हैं"
           },
           "descs": {
             "en": "The list continues with more allied kings and champions.",
@@ -864,9 +864,9 @@
         {
           "range": "1.06–1.06",
           "titles": {
-            "en": "Abhimanyu and the warriors",
-            "ne": "अभिमन्यु र योद्धाहरू",
-            "hi": "अभिमन्यु और योद्धा"
+            "en": "Here are Subhadrā’s son and Draupadī’s sons",
+            "ne": "यहाँ सुभद्राका छोरा र द्रौपदीका छोराहरू छन्",
+            "hi": "यहाँ सुभद्रा के पुत्र और द्रौपदी के पुत्र हैं"
           },
           "descs": {
             "en": "It closes with Yudhāmanyu, Uttamaujas, Abhimanyu and the sons of Draupadī, all great chariot-warriors.",
@@ -1192,9 +1192,9 @@
         {
           "range": "1.08–1.08",
           "titles": {
-            "en": "Bhīṣma, Karṇa, Kṛpa, Aśvatthāmā and others",
-            "ne": "भीष्म, कर्ण, कृप, अश्वत्थामा र अरूहरू",
-            "hi": "भीष्म, कर्ण, कृप, अश्वत्थामा और अन्य"
+            "en": "You, Bhīṣma and Karṇa are among my warriors",
+            "ne": "तपाईं, भीष्म र कर्ण मेरा योद्धाहरूमध्ये हुनुहुन्छ",
+            "hi": "आप, भीष्म और कर्ण मेरे योद्धाओं में हैं"
           },
           "descs": {
             "en": "Yourself, Bhīṣma, Karṇa, and Kṛpa ever-victorious in battle, along with Aśvatthāmā, Vikarṇa, and the son of Somadatta.",
@@ -1363,9 +1363,9 @@
         {
           "range": "1.09–1.09",
           "titles": {
-            "en": "Many other skilled heroes ready to die for me",
-            "ne": "मेरा लागि प्राण त्याग्न तयार अरू अनेक शूरवीर",
-            "hi": "मेरे लिए प्राण त्यागने को तैयार अन्य अनेक शूरवीर"
+            "en": "Many heroes are ready to give their lives for me",
+            "ne": "मेरा लागि प्राण त्याग्न तयार अरू धेरै वीर छन्",
+            "hi": "मेरे लिए प्राण त्यागने को तैयार अन्य बहुत वीर हैं"
           },
           "descs": {
             "en": "And many other heroes as well, armed with varied weapons and all skilled in war, have staked their lives for my sake.",
@@ -1536,8 +1536,8 @@
           "range": "1.10–1.10",
           "titles": {
             "en": "Bhīṣma guards our army; Bhīma guards theirs",
-            "ne": "भीष्म र भीम आ-आफ्ना सेनाका रक्षक",
-            "hi": "भीष्म और भीम अपनी-अपनी सेनाओं के रक्षक"
+            "ne": "भीष्मले हाम्रो र भीमले तिनीहरूको सेना रक्षा गर्छन्",
+            "hi": "भीष्म हमारी और भीम उनकी सेना की रक्षा करते हैं"
           },
           "descs": {
             "en": "Our force guarded by Bhīṣma is differently matched beside their force guarded by Bhīma.",
@@ -1692,9 +1692,9 @@
         {
           "range": "1.11–1.11",
           "titles": {
-            "en": "Protect Bhīṣma above all",
-            "ne": "सबैले भीष्मको रक्षा गर्नुहोस्",
-            "hi": "सब मिलकर भीष्म की रक्षा करो"
+            "en": "All of you protect Bhīṣma",
+            "ne": "तपाईंहरू सबैले भीष्मकै रक्षा गर्नुहोस्",
+            "hi": "आप सब भीष्म की ही रक्षा करें"
           },
           "descs": {
             "en": "Standing in your appointed divisions across every strategic approach, all of you must guard Bhīṣma above all.",
@@ -2021,9 +2021,9 @@
         {
           "range": "1.13–1.13",
           "titles": {
-            "en": "Conches, drums and horns together",
-            "ne": "शङ्ख, नगरा र तुरही एकैचोटि",
-            "hi": "शंख, नगाड़े और तुरही एक साथ"
+            "en": "Conches, drums and horns sound together",
+            "ne": "शङ्ख, नगरा र तुरही एकैचोटि बज्छन्",
+            "hi": "शंख, नगाड़े और तुरही एक साथ बजते हैं"
           },
           "descs": {
             "en": "Conches, drums and horns answer together in a tumult.",
@@ -2199,9 +2199,9 @@
         "hi": "पांडवों का शंखनाद कौरवों को हिला देता है"
       },
       "descs": {
-        "en": "Kṛṣṇa and Arjuna lead the reply; Bhīma and the other Pāṇḍava heroes sound their conches, and the uproar shatters Kaurava hearts.",
-        "ne": "जवाफमा कृष्ण र अर्जुन शङ्ख बजाउनुहुन्छ; भीमसहित अरू पाण्डव वीरहरूको शङ्खनादले कौरवहरूको हृदय थर्काउँछ।",
-        "hi": "कृष्ण और अर्जुन उत्तर की शुरुआत करते हैं; भीम सहित अन्य पांडव वीरों का शंखनाद कौरवों के हृदय विदीर्ण कर देता है।"
+        "en": "Kṛṣṇa and Arjuna sound their divine conches; Bhīma and the other Pāṇḍava heroes also sound theirs, and the uproar shatters the hearts of Dhṛtarāṣṭra’s sons.",
+        "ne": "कृष्ण र अर्जुन दिव्य शङ्ख बजाउनुहुन्छ; भीमसहित अरू पाण्डव वीरहरूले पनि शङ्ख बजाउँछन् र त्यो कोलाहलले धृतराष्ट्रका छोराहरूको हृदय चिरिदिन्छ।",
+        "hi": "कृष्ण और अर्जुन अपने दिव्य शंख बजाते हैं; भीम सहित अन्य पांडव वीर भी शंख बजाते हैं और उस कोलाहल से धृतराष्ट्र के पुत्रों के हृदय विदीर्ण होते हैं।"
       },
       "parts": [
         {
@@ -2371,9 +2371,9 @@
         {
           "range": "1.15–1.15",
           "titles": {
-            "en": "Three conches: Pāñcajanya, Devadatta, Pauṇḍra",
-            "ne": "तीन शङ्ख: पाञ्चजन्य, देवदत्त, पौण्ड्र",
-            "hi": "तीन शंख: पांचजन्य, देवदत्त, पौंड्र"
+            "en": "Pāñcajanya, Devadatta and Pauṇḍra sound",
+            "ne": "पाञ्चजन्य, देवदत्त र पौण्ड्र शङ्ख बज्छन्",
+            "hi": "पांचजन्य, देवदत्त और पौंड्र शंख बजते हैं"
           },
           "descs": {
             "en": "Kṛṣṇa, Arjuna and Bhīma sound their conches: Pāñcajanya, Devadatta and Pauṇḍra.",
@@ -2643,9 +2643,9 @@
         {
           "range": "1.17–1.17",
           "titles": {
-            "en": "Kāśī’s king, Śikhaṇḍī and other heroes",
-            "ne": "काशीका राजा, शिखण्डी र अन्य वीरहरू",
-            "hi": "काशी के राजा, शिखंडी और अन्य वीर"
+            "en": "Kāśī’s king and Śikhaṇḍī are among the warriors",
+            "ne": "वीरहरूमध्ये काशीका राजा र शिखण्डी पनि छन्",
+            "hi": "वीरों में काशी के राजा और शिखंडी भी हैं"
           },
           "descs": {
             "en": "The king of Kāśī, Śikhaṇḍī, Dhṛṣṭadyumna, Virāṭa and Sātyaki join in.",
@@ -3628,9 +3628,9 @@
         {
           "range": "1.23–1.23",
           "titles": {
-            "en": "Those who came to please Duryodhana",
-            "ne": "दुर्योधनलाई खुसी पार्न आएका",
-            "hi": "दुर्योधन को प्रसन्न करने आए"
+            "en": "I wish to see those gathered to please Duryodhana",
+            "ne": "दुर्योधनलाई खुसी पार्न जम्मा भएकाहरूलाई हेर्न चाहन्छु",
+            "hi": "दुर्योधन को प्रसन्न करने जुटे लोगों को देखना चाहता हूँ"
           },
           "descs": {
             "en": "I wish to look upon those gathered here ready to fight, wishing in battle to please the evil-minded son of Dhṛtarāṣṭra.",
@@ -3942,9 +3942,9 @@
         {
           "range": "1.25–1.25",
           "titles": {
-            "en": "Before Bhīṣma and Droṇa: behold the Kurus",
-            "ne": "भीष्म र द्रोणका अघि: यी कुरुवंशीहरूलाई हेर",
-            "hi": "भीष्म और द्रोण के सामने: इन कुरुओं को देखो"
+            "en": "Before Bhīṣma and Droṇa, Kṛṣṇa says: behold the Kurus",
+            "ne": "भीष्म र द्रोणका अघि कृष्ण भन्नुहुन्छ: यी कुरुहरूलाई हेर",
+            "hi": "भीष्म और द्रोण के सामने कृष्ण कहते हैं: इन कुरुओं को देख"
           },
           "descs": {
             "en": "Facing Bhīṣma, Droṇa and the kings, he tells Arjuna to look at the assembled Kurus.",
@@ -4285,9 +4285,9 @@
         {
           "range": "1.27–1.27",
           "titles": {
-            "en": "Kinsmen and friends stand on both sides",
-            "ne": "दुवै पक्षमा आफन्त र हितैषीहरू",
-            "hi": "दोनों ओर अपने कुटुंबी और हितैषी"
+            "en": "He sees kinsmen and well-wishers on both sides",
+            "ne": "उनी दुवै पक्षमा आफन्त र हितैषीहरू देख्छन्",
+            "hi": "वे दोनों ओर कुटुंबियों और हितैषियों को देखते हैं"
           },
           "descs": {
             "en": "He sees in-laws and well-wishers on both sides — all of them his own kin.",
@@ -4634,9 +4634,9 @@
         {
           "range": "1.29–1.29",
           "titles": {
-            "en": "My limbs fail",
-            "ne": "मेरा अङ्गहरू शिथिल हुन्छन्",
-            "hi": "मेरे अंग शिथिल हैं"
+            "en": "My limbs fail and my mouth dries",
+            "ne": "मेरा अङ्ग शिथिल हुन्छन् र मुख सुक्छ",
+            "hi": "मेरे अंग शिथिल होते हैं और मुँह सूखता है"
           },
           "descs": {
             "en": "—my limbs sink down, my mouth dries up, my body trembles, and my hair stands on end.",
@@ -4798,9 +4798,9 @@
         {
           "range": "1.30–1.30",
           "titles": {
-            "en": "The Gāṇḍīva slips from my hand",
-            "ne": "हातबाट गाण्डीव चिप्लिन्छ",
-            "hi": "हाथ से गाण्डीव सरकता है"
+            "en": "My Gāṇḍīva slips; my mind reels",
+            "ne": "मेरो गाण्डीव चिप्लिन्छ र मन घुमेजस्तो हुन्छ",
+            "hi": "मेरा गाण्डीव सरकता है और मन घूमता-सा लगता है"
           },
           "descs": {
             "en": "Gāṇḍīva slips from my hand, my skin burns all over, I cannot remain standing, and my mind seems to whirl.",
@@ -5148,9 +5148,9 @@
         {
           "range": "1.32–1.32",
           "titles": {
-            "en": "Of what use is a kingdom?",
-            "ne": "राज्यको के काम?",
-            "hi": "राज्य किस काम का?"
+            "en": "I want no victory; of what use is a kingdom?",
+            "ne": "म विजय चाहन्नँ; राज्यको के काम?",
+            "hi": "मैं विजय नहीं चाहता; राज्य किस काम का?"
           },
           "descs": {
             "en": "I do not desire victory, O Kṛṣṇa, nor kingdom, nor pleasures; of what use to us is sovereignty, enjoyment, or even life itself, O Govinda?",
@@ -5511,9 +5511,9 @@
         {
           "range": "1.34–1.34",
           "titles": {
-            "en": "Teachers, fathers, sons and other kin",
-            "ne": "गुरु, पिता, पुत्र र अन्य आफन्तहरू",
-            "hi": "गुरु, पिता, पुत्र और अन्य संबंधी"
+            "en": "Among them are teachers, fathers, sons and other kin",
+            "ne": "उनीहरूमध्ये गुरु, पिता, पुत्र र अन्य आफन्त छन्",
+            "hi": "उनमें गुरु, पिता, पुत्र और अन्य संबंधी हैं"
           },
           "descs": {
             "en": "Teachers, fathers, sons, and grandfathers as well; maternal uncles, fathers-in-law, grandsons, brothers-in-law, and other kinsmen.",
@@ -5839,9 +5839,9 @@
         {
           "range": "1.36–1.36",
           "titles": {
-            "en": "Only sin would follow",
-            "ne": "पाप मात्र लाग्नेछ",
-            "hi": "पाप ही लगेगा"
+            "en": "Killing Dhṛtarāṣṭra’s sons would bring us sin",
+            "ne": "धृतराष्ट्रका छोराहरूलाई मार्दा हामीलाई पाप लाग्छ",
+            "hi": "धृतराष्ट्र के पुत्रों को मारने से हमें पाप लगेगा"
           },
           "descs": {
             "en": "What joy could be ours by slaying the sons of Dhṛtarāṣṭra, O Janārdana? Only sin would attach to us by killing these aggressors.",
@@ -6196,9 +6196,9 @@
         {
           "range": "1.38–1.38",
           "titles": {
-            "en": "Greed blinds them to the crime",
-            "ne": "लोभले तिनलाई पाप देख्न दिँदैन",
-            "hi": "लोभ उन्हें पाप नहीं दिखने देता"
+            "en": "Greed blinds them to the fault of destroying family",
+            "ne": "लोभले उनीहरू कुलनाशको दोष देख्दैनन्",
+            "hi": "लोभ से वे कुलनाश का दोष नहीं देखते"
           },
           "descs": {
             "en": "Even if these men, with minds blinded by greed, see no wrong in destroying a family or betraying friends—",
@@ -6817,9 +6817,9 @@
         {
           "range": "1.42–1.42",
           "titles": {
-            "en": "Hell for the family; the ancestors fall",
-            "ne": "कुल नरकतर्फ, पितृहरूको पतन",
-            "hi": "कुल नरक की ओर, पितरों का पतन"
+            "en": "Varṇa mixing leads to hell; ancestors fall",
+            "ne": "वर्णसङ्करले नरकमा पुर्‍याउँछ; पितृहरूको पतन हुन्छ",
+            "hi": "वर्णसंकर नरक में ले जाता है; पितरों का पतन होता है"
           },
           "descs": {
             "en": "Such mixing drags the family and its destroyers to hell, and the ancestors fall when offerings stop.",
@@ -7303,9 +7303,9 @@
         {
           "range": "1.45–1.45",
           "titles": {
-            "en": "For a kingdom, we are ready to kill our kin",
-            "ne": "राज्यको लोभले आफ्नै कुटुम्ब मार्ने महापाप",
-            "hi": "राज्य के लोभ से स्वजनों की हत्या का महापाप"
+            "en": "For kingdom and joy, we are ready to kill our kin",
+            "ne": "राज्य र सुखको लोभले आफ्नै कुटुम्ब मार्न तयार छौँ",
+            "hi": "राज्य और सुख के लोभ से हम अपने स्वजन मारने को तैयार हैं"
           },
           "descs": {
             "en": "Alas! We have resolved to commit a great sin, since out of greed for the pleasures of kingdom we stand ready to slay our own kin.",
