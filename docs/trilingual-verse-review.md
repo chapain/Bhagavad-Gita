@@ -11,7 +11,8 @@ and semantic audit documents.
 
 - Chapter 1: 1.01–1.47 read in Sanskrit and in all six translations. Findings
   addressed below; this is a review, not a guarantee of an error-free chapter.
-- Chapters 2–3: pending in this pass (the earlier 2.29 correction remains in place).
+- Chapter 2: 2.01–2.72 read in Sanskrit and in all six translations; findings below. The earlier 2.29 correction remains in place.
+- Chapter 3: pending in this pass.
 
 ## Findings
 
@@ -32,3 +33,26 @@ and semantic audit documents.
   translations (insufficient/sufficient or immeasurable/limited). The present
   three-language reading was not silently changed; a different interpretation
   would need a deliberate textual decision.
+
+## Chapter 2 findings
+
+- **2.18:** नित्य means eternal; the Nepali literal and Nepali and Hindi
+  paraphrases said “infinite.” Changed these to नित्य to match the verse and
+  the other renderings.
+- **2.31:** The English paraphrase expressed “you will not hesitate”; changed
+  it to “you should not hesitate,” retaining the instruction.
+- **2.36:** सामर्थ्य is strength or capacity. The three paraphrases narrowed
+  it to courage; they now speak of strength or capacity.
+- **2.48:** Nepali and Hindi paraphrases narrowed success and failure to
+  victory and defeat. Restored success and failure in both.
+- **2.52:** Hindi “both will seem meaningless” overstated indifference;
+  changed it to dispassion toward both.
+- **2.67:** Sanskrit says water, not specifically sea. All paraphrases now say
+  water.
+- **2.71:** Rendered अहंकार as ego rather than the bare word “I” in all
+  paraphrases, so it does not suggest elimination of ordinary self-reference.
+- **2.05:** The earlier owner-approved interpretive decision is preserved;
+  this pass does not reopen the attachment of अर्थकामान्.
+- **2.46 and 2.53:** “little use” and “conflicting scriptures” in the
+  paraphrases are interpretive choices, not unambiguous word-for-word
+  translations. Retained pending a deliberate interpretive review.
