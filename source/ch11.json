@@ -221,9 +221,9 @@
         {
           "range": "11.02–11.02",
           "titles": {
-            "en": "I have heard from you how beings arise and pass",
-            "ne": "मैले तपाईंबाट प्राणीको उत्पत्ति र प्रलय सुनेँ",
-            "hi": "मैंने आपसे प्राणियों की उत्पत्ति और प्रलय सुना है"
+            "en": "I heard of beings’ rise and fall, and your glory",
+            "ne": "प्राणीको उत्पत्ति र विनाश तथा तपाईंको महिमा सुनेँ",
+            "hi": "प्राणियों की उत्पत्ति और विनाश तथा आपका वैभव सुना"
           },
           "descs": {
             "en": "I have heard from you in detail the origin and dissolution of beings, O lotus-eyed one, as well as your imperishable greatness.",
@@ -885,9 +885,9 @@
         {
           "range": "11.06–11.06",
           "titles": {
-            "en": "Behold the Ādityas, Vasus, Rudras and Aśvins",
-            "ne": "आदित्य, वसु, रुद्र र अश्विनीकुमार हेर",
-            "hi": "आदित्य, वसु, रुद्र और अश्विनीकुमार देख"
+            "en": "Behold Ādityas, Vasus, Rudras, Aśvins and Maruts",
+            "ne": "आदित्य, वसु, रुद्र, अश्विनीकुमार र मरुत्हरू हेर",
+            "hi": "आदित्य, वसु, रुद्र, अश्विनीकुमार और मरुतों को देख"
           },
           "descs": {
             "en": "Behold the Ādityas, Vasus, Rudras, twin Aśvins, and Maruts, and many wonders never seen before, Bhārata.",
@@ -7149,9 +7149,9 @@
         "hi": "पिता जैसे पुत्र को, मेरी धृष्टता क्षमा कीजिए"
       },
       "descs": {
-        "en": "Not knowing your greatness, whatever I rashly said calling you “O Kṛṣṇa, O friend,” or whatever disrespect I showed in jest—I bow before you, the father and peerless teacher of the world, imploring you to forgive me as a father forgives a son.",
-        "ne": "तपाईंको महिमा नजानी ‘हे कृष्ण, हे सखा’ भनी लापरवाही वा प्रेमले मैले जे भनेँ वा हाँसोमा जे अनादर गरेँ—जगत्का पिता र अतुल्य गुरु तपाईंलाई प्रणाम गर्दै पिताले छोरालाई र मित्रले मित्रलाई झैँ क्षमा गर्न प्रार्थना गर्छु।",
-        "hi": "आपकी महिमा न जानकर ‘हे कृष्ण, हे सखा’ कहकर प्रमाद या प्रेम से मैंने जो कहा या परिहास में जो अनादर किया—जगत के पिता और अतुल्य गुरु आपको प्रणाम कर पिता जैसे पुत्र को और मित्र जैसे मित्र को क्षमा करने की प्रार्थना करता हूँ।"
+        "en": "Not knowing your greatness, whatever I rashly said calling you “O Kṛṣṇa, O friend,” or whatever disrespect I showed in jest—I bow before you, the father and peerless teacher of the world, imploring you to forgive me as a father forgives a son, a friend a friend, and a lover a beloved.",
+        "ne": "तपाईंको महिमा नजानी ‘हे कृष्ण, हे सखा’ भनी लापरवाही वा प्रेमले मैले जे भनेँ वा हाँसोमा जे अनादर गरेँ—जगत्का पिता र अतुल्य गुरु तपाईंलाई प्रणाम गर्दै पिताले छोरालाई, मित्रले मित्रलाई र प्रेमीले प्रियलाई झैँ क्षमा गर्न प्रार्थना गर्छु।",
+        "hi": "आपकी महिमा न जानकर ‘हे कृष्ण, हे सखा’ कहकर प्रमाद या प्रेम से मैंने जो कहा या परिहास में जो अनादर किया—जगत के पिता और अतुल्य गुरु आपको प्रणाम कर पिता जैसे पुत्र को, मित्र जैसे मित्र को और प्रेमी जैसे अपनी प्रिया को क्षमा करने की प्रार्थना करता हूँ।"
       },
       "parts": [
         {
@@ -7775,9 +7775,9 @@
         {
           "range": "11.44–11.44",
           "titles": {
-            "en": "Forgive me as a father forgives his son",
-            "ne": "बाबुले छोरालाई क्षमा गरेझैँ मलाई क्षमा गर्नुहोस्",
-            "hi": "जैसे पिता पुत्र को क्षमा करता है, मुझे क्षमा कीजिए"
+            "en": "Forgive me as father, friend and lover forgive",
+            "ne": "पिता, मित्र र प्रेमीले झैँ मलाई क्षमा गर्नुहोस्",
+            "hi": "पिता, मित्र और प्रेमी जैसे क्षमा करते हैं, मुझे क्षमा कीजिए"
           },
           "descs": {
             "en": "Therefore, bowing and prostrating my body, I implore your grace, O adorable Lord: bear with me as a father with a son, a friend with a friend, or a lover with a beloved.",
