@@ -4154,8 +4154,8 @@
               },
               "paras": {
                 "en": "“The doer who is unattached, ego-free, steady and energetic, untouched by success or failure — that doer is sāttvic.”",
-                "ne": "“आसक्ति-रहित, अहंकार-रहित, स्थिर र ऊर्जावान्, जित-हारले नछुने कर्ता — त्यो सात्त्विक हो।”",
-                "hi": "“आसक्ति-रहित, अहंकार-रहित, स्थिर और ऊर्जावान्, जीत-हार से न छूने वाला कर्ता — वह सात्त्विक है।”"
+                "ne": "“आसक्तिरहित, अहंकाररहित, धैर्य र उत्साहले युक्त, सफलता वा असफलतामा अविचलित कर्ता सात्त्विक हो।”",
+                "hi": "“आसक्ति और अहंकार से मुक्त, धैर्य और उत्साह से युक्त, सफलता या असफलता में अविचल कर्ता सात्त्विक है।”"
               },
               "anvaya": "मुक्तसङ्गः, अनहंवादी, धृत्युत्साहसमन्वितः, सिद्ध्यसिद्ध्योः निर्विकारः कर्ता सात्त्विकः उच्यते।",
               "anvaya_iast": "muktasaṅgaḥ, anahaṃvādī, dhṛtyutsāhasamanvitaḥ, siddhyasiddhyoḥ nirvikāraḥ kartā sāttvikaḥ ucyate."
@@ -4283,8 +4283,8 @@
               },
               "paras": {
                 "en": "“The doer who is passionate, hungry for results, greedy, cruel, impure, swayed by elation and despair — that doer is rājasic.”",
-                "ne": "“भावुक, फलको भोको, लोभी, क्रूर, अशुद्ध, उल्लास-निराशामा डगमगाउने कर्ता — त्यो राजस हो।”",
-                "hi": "“भावुक, फल का भूखा, लोभी, क्रूर, अशुद्ध, उल्लास-निराशा से डोलने वाला कर्ता — वह राजस है।”"
+                "ne": "“आसक्त, कर्मफलको लालसा गर्ने, लोभी, हिंसक र अशुद्ध, हर्ष र शोकले डगमगाउने कर्ता राजस हो।”",
+                "hi": "“आसक्त, कर्मफल का लालची, लोभी, हिंसक और अशुद्ध, हर्ष और शोक से डोलने वाला कर्ता राजस है।”"
               },
               "anvaya": "रागी, कर्मफलप्रेप्सुः, लुब्धः, हिंसात्मकः, अशुचिः, हर्षशोकान्वितः कर्ता राजसः परिकीर्तितः।",
               "anvaya_iast": "rāgī, karmaphalaprepsuḥ, lubdhaḥ, hiṃsātmakaḥ, aśuciḥ, harṣaśokānvitaḥ kartā rājasaḥ parikīrtitaḥ."
@@ -6512,7 +6512,7 @@
                 "hi": "हे परंतप, ब्राह्मण, क्षत्रिय, वैश्य और शूद्र के कर्तव्य अपने स्वभाव से उत्पन्न गुणों के अनुसार विभक्त हैं।"
               },
               "paras": {
-                "en": "“The duties of the four orders — priest, warrior, merchant, worker — are set by the qualities of their own nature.”",
+                "en": "“The duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are apportioned according to qualities arising from their own nature.”",
                 "ne": "“ब्राह्मण, क्षत्रिय, वैश्य र शूद्र — यी चार वर्णका कर्तव्य तिनको आफ्नै प्रकृतिका गुणले निर्धारित हुन्छन्।”",
                 "hi": "“चार वर्गों — ब्राह्मण, क्षत्रिय, वैश्य और शूद्र — के कर्तव्य उनकी अपनी प्रकृति के गुणों से निर्धारित होते हैं।”"
               },
@@ -10238,7 +10238,7 @@
                 "hi": "मन मुझ में लगा, मेरा भक्त बन, मुझे अर्पण कर, मुझे प्रणाम कर — तू निश्चय मुझे प्राप्त होगा; मैं सत्य वचन देता हूँ, क्योंकि तू मुझे प्रिय है।"
               },
               "paras": {
-                "en": "“Set your heart on me, worship me, sacrifice to me, bow to me — you will surely reach me. This I promise, for you are dear to me.”",
+                "en": "“Keep your thoughts on me, become my devotee, offer worship and bow to me. You will reach me; truly I promise this, because you are dear to me.”",
                 "ne": "“हृदय ममै टिकाऊ, मेरो भक्त होऊ, यज्ञ-अर्पण गर र प्रणाम गर — तिमी पक्कै मसम्म पुग्नेछौ। मेरो यो साँचो वाचा हो, तिमी मलाई अति प्रिय छौ।”",
                 "hi": "“मन मुझ पर टिका, मेरा भक्त बन, मेरा पूजन कर और मुझे प्रणाम कर — तू निश्चय ही मुझ तक पहुँचेगा। यह मेरी सच्ची प्रतिज्ञा है, क्योंकि तू मुझे प्रिय है।”"
               },
@@ -10581,8 +10581,8 @@
                 "hi": "तुझे यह बात कभी न तपस्या-रहित को कहनी चाहिए, न भक्ति-रहित को, न सेवा न करने वाले को, न मेरी निन्दा करने वाले को।"
               },
               "paras": {
-                "en": "“Do not teach this to one who lacks discipline, to the faithless, to the unwilling, or to one who despises me.”",
-                "ne": "“यो शिक्षा अनुशासनहीनलाई, श्रद्धारहितलाई, इच्छुक नभएकालाई वा मलाई घृणा गर्नेलाई नदेऊ।”",
+                "en": "“Never teach this to one without austerity or devotion, one unwilling to listen, or one who finds fault with me.”",
+                "ne": "“तपस्यारहित, भक्तिरहित, सुन्न नचाहने वा ममा दोष देख्नेलाई यो शिक्षा कहिल्यै नदेऊ।”",
                 "hi": "“यह शिक्षा अनुशासन-रहित को, भक्ति-रहित को, सुनने को अनिच्छुक को या मुझमें दोष देखने वाले को कभी मत दे।”"
               },
               "anvaya": "इदं ते कदाचन न अतपस्काय, न अभक्ताय, न च अशुश्रूषवे वाच्यं, न च यः माम् अभ्यसूयति।",

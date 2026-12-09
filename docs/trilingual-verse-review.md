@@ -210,3 +210,31 @@ that every remaining rendering is error-free.
   other readings of देहसमुद्भवान् exist. **13.18** “attains” versus “becomes
   fit for” and **15.16** the identity of the imperishable are also interpretive
   choices; no single doctrinal reading is asserted as beyond dispute.
+
+## Chapters 16–18: Sanskrit-first pass
+
+Read 16.01–16.24, 17.01–17.28 and 18.01–18.78 against the printed
+Sanskrit and all six translations. This completes this pass through all 18
+chapters; it is not proof that the translations are error-free.
+
+- **16.02–16.03:** Restored modesty and absence of fickleness, and forgiveness
+  separately from fortitude, in the paraphrases.
+- **16.18, 16.24:** Restored hostile/fault-finding conduct toward Krishna in
+  one's own and others' bodies; clarified scripture as the guide to what is
+  to be done and not done, not merely an abstract good/bad distinction.
+- **17.04, 17.15:** Named the yakṣas in English and Hindi, and restored speech
+  that does not cause distress plus regular scriptural study, without imposing
+  an explicitly daily schedule.
+- **18.26–18.27:** Replaced the narrower victory/defeat with success/failure,
+  and “emotional” with attachment in Nepali and Hindi.
+- **18.41, 18.65, 18.67:** English retains the four named varṇas rather than
+  reducing them to occupations and restores the explicit instruction to be a
+  devotee; English and Nepali 18.67 now retain austerity, devotion, willingness
+  to listen and fault-finding rather than substituting faith or hate.
+- **Interpretations retained:** 18.55's यावान् can express extent as well as
+  nature; Nepali paraphrase retains the extent, while the other renderings
+  use “what” or form. 18.67 अशुश्रूषवे can be read as unwilling to listen or
+  serve; the literal and paraphrase reflect these alternatives. The previously
+  owner-sensitive 18.66 paraphrases remain unchanged; their inclusion of
+  adharma and doership is an interpretive expansion beyond the verse's wording.
+  The 16.05 reading and 17.05–06 “not prescribed” also remain unchanged.

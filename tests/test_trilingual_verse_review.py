@@ -82,3 +82,23 @@ class TrilingualVerseReview(unittest.TestCase):
         p = verse(15, '15.10')['paras']
         self.assertIn('उसलाई', p['ne'])
         self.assertIn('उसे नहीं देखते', p['hi'])
+
+    def test_1704_yakshas_and_1715_no_distress(self):
+        p = verse(17, '17.04')['paras']
+        for lang, phrase in [('en', 'yakṣas'), ('ne', 'यक्ष'), ('hi', 'यक्ष')]:
+            self.assertIn(phrase, p[lang])
+        p = verse(17, '17.15')['paras']
+        for lang, phrase in [('en', 'do not disturb'), ('ne', 'उद्वेग नदिने'), ('hi', 'उद्वेग न दे')]:
+            self.assertIn(phrase, p[lang])
+
+    def test_1826_success_failure_not_just_victory(self):
+        p = verse(18, '18.26')['paras']
+        self.assertIn('सफलता वा असफलता', p['ne'])
+        self.assertIn('सफलता या असफलता', p['hi'])
+
+    def test_1865_devotee_and_1867_listening(self):
+        self.assertIn('my devotee', verse(18, '18.65')['paras']['en'])
+        p = verse(18, '18.67')['paras']
+        self.assertIn('unwilling to listen', p['en'])
+        self.assertIn('भक्तिरहित', p['ne'])
+        self.assertIn('सुन्न नचाहने', p['ne'])
