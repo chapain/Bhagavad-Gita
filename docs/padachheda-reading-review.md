@@ -93,4 +93,28 @@ selective rather than mechanical:
   instrumental “by anxieties”); equanimity in honour and dishonour, cold-heat
   and pleasure-pain; and तुल्यनिन्दास्तुतिः (“equal in blame and praise”).
 
+## Chapters 13–15
+
+Read 13.01–13.34, 14.01–14.27 and 15.01–15.20 against Sanskrit and the
+three gloss lanes, consulting the literals for context. Changes remain
+selective rather than mechanical:
+
+- **13.05, 13.13, 13.21:** Removed duplicate “and” on एकम् before च in
+  13.05; aligned the bahuvrīhi पाणिपादम् (“with hands and feet”) with its
+  parallel compounds अक्षिशिरोमुखम् and श्रुतिमत् in 13.13; and clarified the
+  compound relations in सदसद्योनिजन्मसु (“in births in good and evil wombs”)
+  in 13.21 without leaving an unbracketed locative ending on the stem योनि.
+- **14.02, 14.17, 14.19:** Removed the repeated pronoun मेरो on साधर्म्यम्
+  after मम in 14.02; aligned ablative तमसः (“from tamas”) with the Nepali,
+  Hindi and full literal in 14.17; and separated comparative गुणेभ्यः (“than
+  the guṇas”) from परम् (“what is beyond”) in 14.19 so “beyond” is not
+  counted twice across the two words.
+- **15.01, 15.03, 15.16:** Clarified bahuvrīhi relations in
+  ऊर्ध्वमूलमधःशाखम् (“with root above and branches below”) and सुविरूढमूलम्
+  (“firmly rooted”) modifying अश्वत्थम्; supplied the genitive relation in
+  असङ्गशस्त्रेण (“with the axe of detachment”, matching feminine कुल्हाड़ी in
+  Hindi); and removed repeated Hindi dual/numeral glosses after द्वौ in
+  15.16.
+
+
 

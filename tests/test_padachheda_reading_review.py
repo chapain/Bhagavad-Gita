@@ -6,11 +6,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def row(chapter, number, sanskrit):
+def verse(chapter, number):
     data = json.loads((ROOT / f'source/ch{chapter}.json').read_text())
-    verse = next(v for t in data['themes'] for p in t['parts']
-                 for v in p['sutras'] if v['n'] == number)
-    return next(w for f in verse['flow'] for w in f['words'] if w[0] == sanskrit)
+    return next(v for t in data['themes'] for p in t['parts']
+                for v in p['sutras'] if v['n'] == number)
+
+
+def row(chapter, number, sanskrit):
+    v = verse(chapter, number)
+    return next(w for f in v['flow'] for w in f['words'] if w[0] == sanskrit)
 
 
 class PadachhedaReadingReview(unittest.TestCase):
@@ -88,5 +92,26 @@ class ChaptersTenToTwelveReview(unittest.TestCase):
     def test_1219_equal_in_blame_and_praise(self):
         self.assertEqual(row(12, '12.19', 'निन्दा')[3:], ['निन्दा (र)', 'निन्दा (और)'])
         self.assertEqual(row(12, '12.19', 'स्तुतिः')[3:], ['स्तुति (मा)', 'स्तुति (में)'])
+
+
+class ChaptersThirteenToFifteenReview(unittest.TestCase):
+    def test_1321_births_in_good_and_evil_wombs(self):
+        self.assertEqual(row(13, '13.21', 'सत्')[3:], ['असल (र)', 'शुभ (और)'])
+        self.assertEqual(row(13, '13.21', 'योनि')[3:], ['योनि (का)', 'योनियों (के)'])
+
+    def test_1417_and_1419_ablative_and_comparative(self):
+        self.assertEqual(row(14, '14.17', 'तमसः')[2:],
+                         ['from tamas', 'तमबाट', 'तम से'])
+        words_1419 = [w for f in verse(14, '14.19')['flow'] for w in f['words'] if w[0] == 'गुणेभ्यः']
+        self.assertEqual(words_1419[1][2:], ['than the guṇas', 'गुणहरूभन्दा', 'गुणों से'])
+
+    def test_1501_and_1503_bahuvrihi_and_axe_of_detachment(self):
+        self.assertEqual(row(15, '15.01', 'मूलम्')[2:],
+                         ['with root', 'जरा (र)', 'जड़ (और)'])
+        self.assertEqual(row(15, '15.01', 'शाखम्')[3:],
+                         ['हाँगा भएको', 'शाखाओं वाला'])
+        self.assertEqual(row(15, '15.03', 'असङ्ग')[2:],
+                         ['of detachment', 'अनासक्ति (को)', 'अनासक्ति (की)'])
+
 
 
