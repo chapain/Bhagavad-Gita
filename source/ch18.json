@@ -29,7 +29,7 @@
         {
           "range": "18.01–18.01",
           "titles": {
-            "en": "I wish to know the truth of sannyāsa and tyāga",
+            "en": "I wish to know sannyāsa, tyāga and their difference",
             "ne": "म संन्यास र त्यागको तत्त्व तथा भेद जान्न चाहन्छु",
             "hi": "मैं संन्यास और त्याग का तत्त्व व भेद जानना चाहता हूँ"
           },
@@ -3577,9 +3577,9 @@
         "hi": "तीन गुणों के अनुसार कर्म"
       },
       "descs": {
-        "en": "Sāttvic action performs ordained duty without attachment, liking, or hatred; rājasic action chases desire with ego and heavy strain; tāmasic action begins in delusion, blind to consequence, loss, or harm.",
-        "ne": "सात्त्विक कर्म राग-द्वेष र फलासक्तिविना गरिने कर्तव्य हो; राजसिक कर्म कामना, अहङ्कार र परिश्रमसहित हुन्छ; तामसिक कर्म परिणाम, हानि र हिंसा नहेरी मोहमा सुरु हुन्छ।",
-        "hi": "सात्त्विक कर्म राग-द्वेष और फलासक्ति के बिना किया कर्तव्य है; राजसिक कर्म कामना, अहंकार और भारी श्रम से होता है; तामसिक कर्म परिणाम, हानि और हिंसा देखे बिना मोह में किया जाता है।"
+        "en": "Sāttvic action is prescribed duty without attachment, liking, or hatred; rājasic action is strenuous and driven by desire or ego; tāmasic action begins in delusion, heedless of consequence, loss, or harm.",
+        "ne": "सात्त्विक कर्म राग-द्वेष र आसक्तिविना गरिने नियत कर्म हो; राजस कर्म कामना वा अहङ्कारले धेरै परिश्रमसाथ गरिन्छ; तामस कर्म परिणाम, हानि र हिंसा नहेरी मोहमा सुरु हुन्छ।",
+        "hi": "सात्त्विक कर्म राग-द्वेष और आसक्ति बिना किया नियत कर्म है; राजस कर्म कामना या अहंकार से बहुत परिश्रमपूर्वक होता है; तामस कर्म परिणाम, हानि और हिंसा न देखकर मोह में आरम्भ होता है।"
       },
       "parts": [
         {
@@ -3721,9 +3721,9 @@
         {
           "range": "18.24–18.24",
           "titles": {
-            "en": "Rājasic action is done with strain for desire or ego",
-            "ne": "कामना र अहङ्कारले परिश्रमसाथ गरिने कर्म राजस",
-            "hi": "कामना और अहंकार से परिश्रमपूर्वक किया कर्म राजस"
+            "en": "Rājasic action strains for desire or ego",
+            "ne": "कामना वा अहङ्कारले परिश्रमसाथ गरिने कर्म राजस हो",
+            "hi": "कामना या अहंकार से परिश्रमपूर्वक किया कर्म राजस है"
           },
           "descs": {
             "en": "Action performed with great strain by one who seeks to gratify desires or is driven by egoism is declared rājasic.",
@@ -3871,9 +3871,9 @@
         {
           "range": "18.25–18.25",
           "titles": {
-            "en": "Tāmasic action ignores consequences, loss and harm",
-            "ne": "परिणाम, हानि र हिंसा नहेरी मोहले गरिने कर्म तामस",
-            "hi": "परिणाम, हानि और हिंसा न देख मोह से किया कर्म तामस"
+            "en": "Tāmasic action ignores consequences through delusion",
+            "ne": "परिणाम नहेरी मोहले गरिने कर्म तामस हो",
+            "hi": "परिणाम न देखकर मोह से किया कर्म तामस है"
           },
           "descs": {
             "en": "Action undertaken out of delusion, without regard for consequence, loss, injury to others, or one’s own capacity, is declared tāmasic.",
@@ -7139,7 +7139,7 @@
         {
           "range": "18.46–18.46",
           "titles": {
-            "en": "Worshipping the all-pervading Source by one’s duty",
+            "en": "Worship by duty of the all-pervading brings perfection",
             "ne": "आफ्नै कर्मले सर्वव्यापी प्रभुपूजा गरी सिद्धि पाइन्छ",
             "hi": "अपने कर्म से सर्वव्यापी प्रभु को पूजकर सिद्धि मिलती है"
           },
@@ -7911,7 +7911,7 @@
         {
           "range": "18.51–18.51",
           "titles": {
-            "en": "Pure intellect, self-restraint, dropping sense-objects",
+            "en": "Pure intellect, restraint, renouncing desire and hate",
             "ne": "विशुद्ध बुद्धि, आत्मसंयम र राग-द्वेषको त्याग",
             "hi": "विशुद्ध बुद्धि, आत्मसंयम और राग-द्वेष का त्याग"
           },
@@ -8677,9 +8677,9 @@
         {
           "range": "18.56–18.56",
           "titles": {
-            "en": "Acting in my refuge brings the eternal state",
-            "ne": "मेरो शरणमा सदा कर्म गर्नेले कृपाले शाश्वत पद पाउँछ",
-            "hi": "मेरी शरण में सदा कर्म करने से कृपा द्वारा शाश्वत पद"
+            "en": "In my refuge, work brings the eternal by my grace",
+            "ne": "मेरो शरणमा कर्म गर्नेले मेरो कृपाले शाश्वत पद पाउँछ",
+            "hi": "मेरी शरण में कर्म करने वाला मेरी कृपा से शाश्वत पद पाता है"
           },
           "descs": {
             "en": "Even while performing all actions at all times, one who takes refuge in me reaches the eternal, imperishable state by my grace.",
@@ -10079,9 +10079,9 @@
         {
           "range": "18.65–18.65",
           "titles": {
-            "en": "Fix your mind on me, be my devotee, and reach me",
-            "ne": "ममा मन राख, भक्त बन र पूजा गर—तिमी मकहाँ आउनेछौ",
-            "hi": "मुझमें मन रख, भक्त बन और पूजन कर—तू मुझ तक आएगा"
+            "en": "Fix your mind on me, worship me, and reach me",
+            "ne": "ममा मन राख र मेरो पूजा गर; तिमी मकहाँ आउनेछौ",
+            "hi": "मुझमें मन रख और मेरी पूजा कर; तू मुझ तक आएगा"
           },
           "descs": {
             "en": "Fix your mind on me, be my devotee, worship me, and bow to me; you shall surely come to me—I promise you truly, for you are dear to me.",
@@ -11278,7 +11278,7 @@
         {
           "range": "18.72–18.72",
           "titles": {
-            "en": "Did you listen? Has your delusion gone?",
+            "en": "Did you listen attentively? Has your delusion gone?",
             "ne": "ध्यान दिएर सुन्यौ? तिम्रो मोह हट्यो?",
             "hi": "एकाग्र होकर सुना? क्या तेरा मोह मिटा?"
           },
