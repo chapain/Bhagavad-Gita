@@ -63,3 +63,22 @@ class TrilingualVerseReview(unittest.TestCase):
         v = verse(12, '12.20')
         for lang, phrase in [('en', 'as taught'), ('ne', 'बताएअनुसार'), ('hi', 'बताए अनुसार')]:
             self.assertIn(phrase, v['paras'][lang])
+
+    def test_1309_equanimity_covers_welcome_and_unwelcome(self):
+        v = verse(13, '13.09')
+        for lang, phrase in [('en', 'welcome or unwelcome'), ('ne', 'इष्ट वा अनिष्ट'), ('hi', 'इष्ट या अनिष्ट')]:
+            self.assertIn(phrase, v['paras'][lang])
+
+    def test_1502_up_and_down_and_1504_ancient_course(self):
+        p = verse(15, '15.02')['paras']
+        for lang, phrase in [('en', 'upward and downward'), ('ne', 'माथि र तल'), ('hi', 'ऊपर और नीचे')]:
+            self.assertIn(phrase, p[lang])
+        p = verse(15, '15.04')['paras']
+        for lang, phrase in [('en', 'ancient course'), ('ne', 'पुरातन प्रवाह'), ('hi', 'पुरातन प्रवाह')]:
+            self.assertIn(phrase, p[lang])
+        self.assertIn('I take refuge', p['en'])
+
+    def test_1510_deluded_do_not_see_him(self):
+        p = verse(15, '15.10')['paras']
+        self.assertIn('उसलाई', p['ne'])
+        self.assertIn('उसे नहीं देखते', p['hi'])

@@ -181,3 +181,32 @@ review, not a guarantee of complete fidelity.
   Brahmā as the primal creator. 12.19's “homeless” and paraphrased nonattachment
   to place reflect distinct readings of अनिकेतः. These require editorial
   judgment; the current readings have not been presented as exclusive.
+
+## Chapters 13–15: Sanskrit-first pass
+
+Read 13.01–13.34, 14.01–14.27 and 15.01–15.20 against the printed
+Sanskrit and all six renderings. This review is fallible and does not establish
+that every remaining rendering is error-free.
+
+- **13.09:** Earlier review retained “success and failure”; on this pass the
+  paraphrases now use the broader arrival of the desirable and undesirable,
+  avoiding the narrower interpretation. Non-clinging and constant equanimity
+  remain explicit.
+- **13.29:** English and Hindi now say the Self is not the *doer*, rather
+  than “does nothing,” aligning with the Nepali and अकर्तारम्.
+- **14.13, 14.24:** Nepali and Hindi distinguish absence of light from
+  inactivity; English restores the discerning/steadfast quality (धीरः).
+- **15.02, 15.04:** Restored both upward and downward branch directions;
+  corrected the place reached from which there is no return, restored the
+  *ancient* course (not necessarily eternal), and kept the first-person refuge.
+- **15.08, 15.10:** Nepali and Hindi now carry scent from a source rather
+  than specifically a flower, and say the deluded do not see *him* rather
+  than that they see nothing at all.
+- **14.02 — interpretation retained:** साधर्म्य is read as identity by
+  Śaṅkara but as sharing or likeness of nature by other commentators. The
+  existing unity reading is defensible, not exclusive. See [commentaries](https://www.bhagavad-gita.us/bhagavad-gita-14-2/).
+- **14.20 — interpretation retained:** The guṇas as the cause of the body
+  follows Śaṅkara's commentary ([source](https://shlokam.org/bhagavad-gita/14-20/));
+  other readings of देहसमुद्भवान् exist. **13.18** “attains” versus “becomes
+  fit for” and **15.16** the identity of the imperishable are also interpretive
+  choices; no single doctrinal reading is asserted as beyond dispute.
