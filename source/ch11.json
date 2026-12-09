@@ -1391,9 +1391,9 @@
         "hi": "संजय अद्भुत विश्वरूप का वर्णन करते हैं"
       },
       "descs": {
-        "en": "Sañjaya narrates the marvel of countless faces, ornaments, and weapons blazing like a thousand suns rising at once. Seeing the whole universe gathered in one place, Arjuna bows with folded hands.",
-        "ne": "सञ्जय असङ्ख्य मुख, अलङ्कार, शस्त्र र एकसाथ उदाएका हजार सूर्यजस्तो तेज वर्णन गर्छन्। एउटैमा सम्पूर्ण जगत् देखेर अर्जुन रोमाञ्चित भई हात जोडेर नमन गर्छन्।",
-        "hi": "संजय असंख्य मुख, अलंकार, शस्त्र और एक साथ उगे सहस्र सूर्यों जैसे तेज का वर्णन करते हैं। एक स्थान पर समस्त जगत देखकर अर्जुन रोमांचित हो हाथ जोड़कर प्रणाम करते हैं।"
+        "en": "Sañjaya describes the divine form with countless faces, ornaments, and weapons. Its splendour might resemble a thousand suns rising at once. Seeing the whole universe in one place, Arjuna bows with folded hands.",
+        "ne": "सञ्जय असङ्ख्य मुख, अलङ्कार र शस्त्र भएको दिव्य रूप वर्णन गर्छन्। त्यसको तेज एकैसाथ उदाएका हजार सूर्यको तेजझैँ हुन सक्छ। एउटैमा सम्पूर्ण जगत् देखेर अर्जुन हात जोडेर नमन गर्छन्।",
+        "hi": "संजय असंख्य मुख, अलंकार और शस्त्र वाले दिव्य रूप का वर्णन करते हैं। उसका तेज एक साथ उगे हजार सूर्यों के तेज जैसा हो सकता है। एक स्थान पर समस्त जगत देखकर अर्जुन हाथ जोड़कर प्रणाम करते हैं।"
       },
       "parts": [
         {
@@ -1765,9 +1765,9 @@
         {
           "range": "11.12–11.12",
           "titles": {
-            "en": "His radiance is like a thousand suns rising at once",
-            "ne": "उहाँको तेज एकैसाथ उदाएका हजार सूर्यझैँ छ",
-            "hi": "उनका तेज एक साथ उदित हजार सूर्यों जैसा है"
+            "en": "His radiance may be like a thousand suns rising as one",
+            "ne": "उहाँको तेज एकैसाथ उदाएका हजार सूर्यझैँ हुन सक्छ",
+            "hi": "उनका तेज एक साथ उगे हजार सूर्यों जैसा हो सकता है"
           },
           "descs": {
             "en": "The splendour of a thousand suns rising together in the sky might resemble that of the great being.",
@@ -4196,9 +4196,9 @@
         "hi": "योद्धा विनाशकारी मुखों की ओर दौड़ते हैं"
       },
       "descs": {
-        "en": "Warriors from both sides surge into your fearsome mouths; some are caught crushed between your teeth. Like rivers racing to the sea and moths plunging into flame, you devour all worlds with blazing jaws.",
-        "ne": "दुवै पक्षका योद्धा तपाईंका भयानक मुखभित्र पस्छन्; कोही दाँतबीच पिसिन्छन्। समुद्रतिर बग्ने नदी र आगोमा हाम फाल्ने पुतलीझैँ तपाईं ज्वालामय मुखले सबै लोक निल्नुहुन्छ।",
-        "hi": "दोनों पक्षों के योद्धा आपके भयानक मुखों में समाते हैं; कुछ दाँतों के बीच पिसते हैं। समुद्र की ओर दौड़ती नदियों और अग्नि में गिरते पतंगों की तरह आप ज्वलंत मुखों से सब लोकों को निगलते हैं।"
+        "en": "Warriors from both sides rush into your fearsome mouths; some are crushed between your teeth. Like rivers flowing to the sea and moths into flame, they rush to destruction; you devour all worlds with blazing mouths.",
+        "ne": "दुवै पक्षका योद्धा तपाईंका भयङ्कर मुखमा पस्छन्; कोही दाँतबीच पिसिन्छन्। नदी समुद्रमा र पतङ्ग आगोमा पसेझैँ तिनीहरू विनाशतिर दौडिन्छन्; तपाईं ज्वलन्त मुखले सबै लोक निल्नुहुन्छ।",
+        "hi": "दोनों पक्षों के योद्धा आपके भयानक मुखों में जाते हैं; कुछ दाँतों के बीच पिसते हैं। नदियों के समुद्र में और पतंगों के आग में जाने जैसे वे विनाश को दौड़ते हैं; आप ज्वलंत मुखों से सब लोक निगलते हैं।"
       },
       "parts": [
         {
@@ -5928,8 +5928,8 @@
           "range": "11.35–11.35",
           "titles": {
             "en": "Trembling, Arjuna bows and speaks in a faltering voice",
-            "ne": "काँप्दै अर्जुन गद्गद वाणीले बोल्छन्",
-            "hi": "काँपते हुए अर्जुन गद्गद वाणी से बोलते हैं"
+            "ne": "काँप्दै अर्जुन नमन गरी गद्गद वाणीले बोल्छन्",
+            "hi": "काँपते हुए अर्जुन प्रणाम कर गद्गद वाणी से बोलते हैं"
           },
           "descs": {
             "en": "Hearing this, Arjuna trembles, folds his hands, bows again and speaks to Kṛṣṇa in a faltering voice.",
@@ -8373,9 +8373,9 @@
         "hi": "कृपा से परिचित सौम्य रूप लौटता है"
       },
       "descs": {
-        "en": "Kṛṣṇa explains that neither Vedas nor austerities grant this vision—only grace. Soothing Arjuna’s fear, Vāsudeva lays aside the terrible form and reveals his gentle human presence once more.",
-        "ne": "वेद वा तपले होइन, केवल कृपाले यो दुर्लभ दर्शन मिलेको कृष्ण बताउनुहुन्छ। अर्जुनको भय शान्त पार्दै वासुदेव पुनः आफ्नो सौम्य रूप देखाउनुहुन्छ।",
-        "hi": "वेद या तप से नहीं, केवल कृपा से यह दुर्लभ दर्शन मिला है—कृष्ण बताते हैं। अर्जुन का भय शांत करते हुए वासुदेव फिर अपना सौम्य रूप दिखाते हैं।"
+        "en": "Kṛṣṇa says he showed Arjuna the supreme form by grace, not obtainable through Vedas or austerities. He urges Arjuna not to fear; Vāsudeva then shows his own gentle form and comforts him.",
+        "ne": "कृष्ण भन्नुहुन्छ—वेद वा तपले नदेखिने परम रूप मैले कृपाले देखाएँ। अर्जुनलाई नडराउन भन्दै वासुदेव पुनः आफ्नो सौम्य रूप देखाई उनलाई सान्त्वना दिनुहुन्छ।",
+        "hi": "कृष्ण कहते हैं—वेद या तप से न दिखने वाला परम रूप मैंने कृपा से दिखाया। अर्जुन को न डरने को कहकर वासुदेव फिर अपना सौम्य रूप दिखाते और उन्हें सांत्वना देते हैं।"
       },
       "parts": [
         {

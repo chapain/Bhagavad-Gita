@@ -1049,9 +1049,9 @@
         {
           "range": "13.07–13.07",
           "titles": {
-            "en": "Humility, non-violence and service are knowledge",
-            "ne": "नम्रता, अहिंसा र गुरुसेवा ज्ञानका अङ्ग हुन्",
-            "hi": "नम्रता, अहिंसा और गुरुसेवा ज्ञान के अंग हैं"
+            "en": "Humility and service to the teacher are knowledge",
+            "ne": "नम्रता र गुरुसेवा ज्ञानका अङ्ग हुन्",
+            "hi": "नम्रता और गुरुसेवा ज्ञान के अंग हैं"
           },
           "descs": {
             "en": "The qualities that make up knowledge begin: humility, non-violence, patience, uprightness and service to the teacher…",
@@ -1178,9 +1178,9 @@
         {
           "range": "13.08–13.08",
           "titles": {
-            "en": "Dispassion and seeing life’s suffering are knowledge",
-            "ne": "वैराग्य र जन्म-मृत्युको दुःख देख्नु ज्ञान हो",
-            "hi": "वैराग्य और जन्म-मृत्यु का दुःख देखना ज्ञान है"
+            "en": "Dispassion and seeing birth’s pain are knowledge",
+            "ne": "वैराग्य र जन्मको दुःख देख्नु ज्ञान हो",
+            "hi": "वैराग्य और जन्म का दुःख देखना ज्ञान है"
           },
           "descs": {
             "en": "…dispassion for sense-objects, absence of ego, and seeing the pain in birth, death, age and illness.",
@@ -1530,7 +1530,7 @@
         {
           "range": "13.11–13.11",
           "titles": {
-            "en": "Self-knowledge and insight into truth are knowledge",
+            "en": "Commitment to Self-knowledge and insight are knowledge",
             "ne": "आत्मज्ञानमा निष्ठा र तत्त्वदृष्टि ज्ञान हुन्",
             "hi": "आत्मज्ञान में निष्ठा और तत्त्वदृष्टि ज्ञान हैं"
           },
