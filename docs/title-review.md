@@ -727,7 +727,7 @@ want them to survive a regeneration.
 |  | 16.11 | Boundless cares and pleasure consume them until death | Given to boundless cares ending only in death, intent on the enjoyment of desires, thinking 'this is all' — | ☐ | ☐ | ☐ |
 |  | 16.12 | Bound by hope, they seek wealth unjustly for pleasure | — bound by hundreds of fetters of hope, given to desire and anger, they strive to amass wealth by unjust means for the gratification of lust. | ☐ | ☐ | ☐ |
 |  | 16.13 | “I gained this today; still more wealth shall be mine” | 'This I gained today; this wish I shall fulfil; this wealth is mine — and more shall be mine,' they think — | ☐ | ☐ | ☐ |
-|  | 16.14 | “I slew this enemy; I am powerful and happy” | 'I have slain this enemy, and I will slay others too; I am the lord, I am the enjoyer, I am accomplished, powerful and happy,' | ☐ | ☐ | ☐ |
+|  | 16.14 | I slew my enemy; I am the lord, strong and happy | 'I have slain this enemy, and I will slay others too; I am the lord, I am the enjoyer, I am accomplished, powerful and happy,' | ☐ | ☐ | ☐ |
 |  | 16.15 | “I am wealthy and noble; who else is like me?” | 'I am rich and well-born; who else is like me? I will sacrifice, I will give, I will rejoice' — thus deluded by ignorance. | ☐ | ☐ | ☐ |
 |  | 16.16 | Ensnared by delusion and pleasure, they fall to hell | Bewildered by many thoughts, wrapped in the net of delusion, devoted to sensual pleasures, they fall into a foul hell. | ☐ | ☐ | ☐ |
 |  | 16.17 | Proud of wealth, they sacrifice in name only | Self-conceited, stubborn, filled with the pride of wealth, they perform sacrifices in name only, with hypocrisy, not according to the rule. | ☐ | ☐ | ☐ |
@@ -744,7 +744,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 17.01 | What is the faith of those who worship without rule? | Arjuna said: Those who, casting aside the ordinance of scripture, worship with faith — what is their state, O Kṛṣṇa? Is it sattva, rajas or tamas? | ☐ | ☐ | ☐ |
+|  | 17.01 | Faithful worship ignoring scripture: which guṇa? | Arjuna said: Those who, casting aside the ordinance of scripture, worship with faith — what is their state, O Kṛṣṇa? Is it sattva, rajas or tamas? | ☐ | ☐ | ☐ |
 |  | 17.02 | Hear of threefold faith born of one’s nature | The Blessed Lord said: The faith of embodied beings is threefold, born of their own nature — sāttvic, rājasic and tāmasic; hear of it. | ☐ | ☐ | ☐ |
 |  | 17.03 | As a person’s faith is, so is the person | The faith of each is in accord with his own being, O Bhārata; a man is made of his faith — as is his faith, so is he. | ☐ | ☐ | ☐ |
 |  | 17.04 | Each worships gods, yakṣas or spirits by their nature | The sāttvic worship the gods; the rājasic the yakṣas and rākṣasas; and others — the tāmasic — worship ghosts and the hosts of spirits. | ☐ | ☐ | ☐ |
@@ -758,7 +758,7 @@ want them to survive a regeneration.
 |  | 17.12 | Rājasic sacrifice seeks fruit and display | But the sacrifice offered seeking fruit and for the sake of display, O best of the Bhāratas — know that as rājasic. | ☐ | ☐ | ☐ |
 |  | 17.13 | Tāmasic sacrifice lacks rule, gifts, mantra and faith | The sacrifice without rule, without food-gifts, without mantra, without fees, devoid of faith — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 17.14 | Worship, purity and non-violence are bodily austerity | Worship of the gods, the twice-born, teachers and the wise; purity, uprightness, chastity and non-violence — this is the austerity of the body. | ☐ | ☐ | ☐ |
-|  | 17.15 | Truthful and beneficial speech is austerity of speech | Speech that causes no distress, that is truthful, pleasant and beneficial, and the regular study of scripture — this is the austerity of speech. | ☐ | ☐ | ☐ |
+|  | 17.15 | Truthful, pleasant and helpful speech is austerity | Speech that causes no distress, that is truthful, pleasant and beneficial, and the regular study of scripture — this is the austerity of speech. | ☐ | ☐ | ☐ |
 |  | 17.16 | Serenity and self-control are austerity of mind | Serenity of mind, gentleness, silence, self-control, and purity of heart — this is called the austerity of the mind. | ☐ | ☐ | ☐ |
 |  | 17.17 | Faithful threefold austerity without fruit is sāttvic | This threefold austerity, performed with supreme faith by the steadfast, without desire for fruit — is declared sāttvic. | ☐ | ☐ | ☐ |
 |  | 17.18 | Austerity for honour and display is rājasic | Austerity performed for honour, reverence and worship, and with hypocrisy — is here declared rājasic, unstable and transitory. | ☐ | ☐ | ☐ |
@@ -821,7 +821,7 @@ want them to survive a regeneration.
 |  | 18.41 | The fourfold duties are divided by innate nature | The duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are divided according to the qualities born of their own nature, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 18.42 | The brāhmaṇa’s duty, born of his nature | Tranquillity, self-control, austerity, purity, patience, uprightness, knowledge, wisdom and faith — the duty of the brāhmaṇa, born of his nature. | ☐ | ☐ | ☐ |
 |  | 18.43 | The kṣatriya’s duty, born of his nature | Valour, splendour, fortitude, skill, not fleeing in battle, generosity and lordship — the duty of the kṣatriya, born of his nature. | ☐ | ☐ | ☐ |
-|  | 18.44 | The natural duties of the vaiśya and the śūdra | Agriculture, cattle-rearing and trade — the duty of the vaiśya, born of his nature; and service — the duty of the śūdra, also born of his nature. | ☐ | ☐ | ☐ |
+|  | 18.44 | Vaiśya: farming, cattle, trade; śūdra: service | Agriculture, cattle-rearing and trade — the duty of the vaiśya, born of his nature; and service — the duty of the śūdra, also born of his nature. | ☐ | ☐ | ☐ |
 |  | 18.45 | Delighting in one’s own duty brings perfection | Devoted to his own duty, a man attains perfection — hear how one who delights in his own work attains perfection. | ☐ | ☐ | ☐ |
 |  | 18.46 | Worship by duty of the all-pervading brings perfection | Worshipping, through his own duty, the source of all beings, by whom all this is pervaded — a man attains perfection. | ☐ | ☐ | ☐ |
 |  | 18.47 | Imperfect own dharma beats another’s; it brings no sin | Better is one's own dharma, though imperfect, than another's well-performed; doing the work determined by his own nature, a man incurs no sin. | ☐ | ☐ | ☐ |
@@ -839,7 +839,7 @@ want them to survive a regeneration.
 |  | 18.59 | Thinking “I will not fight” is vain; nature drives you | If, relying on ego, you think 'I will not fight' — vain is your resolve; your nature will compel you. | ☐ | ☐ | ☐ |
 |  | 18.60 | Bound by innate duty, you will do what delusion shuns | Bound, O son of Kuntī, by your own action born of your nature, what through delusion you do not wish to do — that you will do helplessly. | ☐ | ☐ | ☐ |
 |  | 18.61 | The Lord in every heart turns beings by māyā | The Lord dwells in the heart of all beings, O Arjuna, causing all beings to revolve by his māyā, as if mounted on a machine. | ☐ | ☐ | ☐ |
-|  | 18.62 | Take refuge in Him alone for supreme peace and abode | Take refuge in him alone with all your being, O Bhārata; by his grace you shall attain supreme peace and the eternal abode. | ☐ | ☐ | ☐ |
+|  | 18.62 | Seek Him wholeheartedly for peace and eternal abode | Take refuge in him alone with all your being, O Bhārata; by his grace you shall attain supreme peace and the eternal abode. | ☐ | ☐ | ☐ |
 |  | 18.63 | Ponder this deepest secret fully, then do as you will | Thus I have declared to you the knowledge, more secret than the secret; reflect on it fully, and do as you will. | ☐ | ☐ | ☐ |
 |  | 18.64 | Hear my deepest secret—you are dearly loved | Hear again my supreme word, the most secret of all: you are dearly loved by me, so I shall speak for your good. | ☐ | ☐ | ☐ |
 |  | 18.65 | Fix your mind on me, worship me, and reach me | Fix your mind on me, be my devotee, offer to me, bow to me — you shall surely come to me; I promise you truly, for you are dear to me. | ☐ | ☐ | ☐ |
