@@ -81,3 +81,23 @@ and semantic audit documents.
   deluded in all three paraphrases.
 - **3.15:** Retained the existing Brahman/Imperishable rendering. Brahman here
   has interpretive readings; no claim that one gloss resolves every tradition.
+
+## Chapters 4–6 batch — in progress
+
+The complete Sanskrit-first, six-rendering reading of this batch is **not yet
+finished**. The following targeted findings were checked and corrected; they do
+not constitute coverage of every verse in these chapters. Chapter 5 remains
+pending, as do the rest of Chapters 4 and 6.
+
+- **4.05:** बहूनि is “many,” not necessarily “countless”; वेद says “knows,”
+  rather than specifically “remembers.” Corrected all three paraphrases.
+- **4.11:** सर्वशः is “in every way,” not merely “in many ways.” Corrected
+  all three paraphrases to match the literals.
+- **4.12:** Seeking success is distinct from seeking *quick* success; the
+  verse separately states that success arises quickly. Corrected all three.
+- **6.36:** शक्य means attainable; replaced unconditional “will attain” with
+  “can attain” in all three paraphrases.
+- **6.38:** “Both” is not explicitly “both worlds.” Removed that narrowing
+  from English and Hindi, keeping the question and lack of support in all three.
+- **6.42:** दुर्लभतरम् is comparative (“even harder to obtain”), not
+  “rarest of all.” Restored the comparison in all three.
