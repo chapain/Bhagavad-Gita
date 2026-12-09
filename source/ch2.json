@@ -5146,9 +5146,9 @@
             "hi": "आत्मा अद्भुत है, पर जानना कठिन"
           },
           "descs": {
-            "en": "The Self is a wonder: seen, spoken of and heard of as a wonder, yet no one truly knows it.",
-            "ne": "कसैले आत्मालाई आश्चर्यका रूपमा देख्छ, अर्कोले त्यसरी नै वर्णन गर्छ, अनि अर्कोले त्यसबारे सुन्छ। तर सुनेर पनि कसैले त्यसलाई साँच्चै चिन्दैन।",
-            "hi": "कोई आत्मा को आश्चर्य की तरह देखता है, दूसरा उसका वैसा ही वर्णन करता है और कोई उसके बारे में सुनता है; फिर भी सुनकर कोई उसे सचमुच नहीं जानता।"
+            "en": "One sees the Self as a wonder, another speaks of it, and another hears of it as a wonder; yet some do not know it even after hearing.",
+            "ne": "कोही आत्मालाई आश्चर्यझैँ देख्छ, अर्कोले त्यसरी वर्णन गर्छ र अर्कोले सुन्छ; तर कोही सुनेर पनि यसलाई जान्दैन।",
+            "hi": "कोई आत्मा को आश्चर्य की तरह देखता है, दूसरा उसका वर्णन करता है और दूसरा उसे सुनता है; पर कोई सुनकर भी इसे नहीं जानता।"
           },
           "sutras": [
             {
@@ -5345,7 +5345,7 @@
                     [
                       "कश्चित्",
                       "kaścit",
-                      "anyone",
+                      "someone",
                       "कोही",
                       "कोई"
                     ]
@@ -5353,14 +5353,14 @@
                 }
               ],
               "lits": {
-                "en": "One sees the Self as a wonder, another speaks of it as a wonder, another hears of it as a wonder — and even having heard, no one truly knows it.",
-                "ne": "कोही आत्मालाई आश्चर्यरूप देख्छ, कोही आश्चर्यरूप वर्णन गर्छ, कोही आश्चर्यरूप सुन्छ — र सुनेर पनि कसैले साँच्चै जान्दैन।",
-                "hi": "कोई आत्मा को आश्चर्य की तरह देखता है, कोई आश्चर्य की तरह वर्णन करता है, कोई आश्चर्य की तरह सुनता है — और सुनकर भी कोई सचमुच नहीं जानता।"
+                "en": "One sees the Self as a wonder, another speaks of it as a wonder, and another hears of it as a wonder; yet someone does not know it even after hearing.",
+                "ne": "कोही आत्मालाई आश्चर्यझैँ देख्छ, अर्कोले आश्चर्यझैँ वर्णन गर्छ, अर्कोले आश्चर्यझैँ सुन्छ; तर कोही सुनेर पनि यसलाई जान्दैन।",
+                "hi": "कोई आत्मा को आश्चर्य की तरह देखता है, दूसरा उसका आश्चर्य की तरह वर्णन करता है, और दूसरा उसे आश्चर्य की तरह सुनता है; पर कोई सुनकर भी इसे नहीं जानता।"
               },
               "paras": {
-                "en": "“Some behold the Self as a marvel, some describe it as a marvel, some hear of it as a marvel — and even after hearing, none really understands it.”",
-                "ne": "“कोही आत्मालाई चमत्कारका रूपमा देख्छन्, कोही वर्णन गर्छन्, कोही सुन्छन् — तर सुनेर पनि वास्तवमा कोही बुझ्दैन।”",
-                "hi": "“कोई आत्मा को अद्भुत रूप में देखता है, कोई वर्णन करता है, कोई सुनता है — और सुनकर भी वास्तव में कोई नहीं समझता।”"
+                "en": "“For one person the Self is a marvel to behold, for another a marvel to describe, and for another a marvel to hear about; still, some do not understand it even after hearing.”",
+                "ne": "“कसैलाई आत्मा देख्दा आश्चर्य लाग्छ, कसैले त्यसलाई अद्भुत भनी बताउँछ र कसैले अद्भुत मानी सुन्छ; तैपनि सुनेपछि पनि कोही त्यसलाई बुझ्दैन।”",
+                "hi": "“किसी को आत्मा देखने में अद्भुत लगती है, कोई उसे अद्भुत बताता है और कोई उसे अद्भुत मानकर सुनता है; फिर भी कुछ लोग सुनने के बाद भी उसे नहीं समझते।”"
               }
             }
           ]

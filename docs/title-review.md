@@ -133,7 +133,7 @@ want them to survive a regeneration.
 |  | 2.26 | Even if the Self is born and dies, do not grieve | But even if you think the Self is perpetually born and perpetually dies, O mighty-armed one, even then you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.27 | Death is certain for the born; birth for the dead | For death is certain for the born, and birth is certain for the dead. Therefore, in an unavoidable matter, you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.28 | Beings are unmanifest at the beginning and end | All beings are unmanifest in their beginning, manifest in their middle, and unmanifest again in their end. What is there to lament, O Bhārata? | ☐ | ☐ | ☐ |
-|  | 2.29 | The Self is wondrous, yet hard to know | One sees the Self as a wonder, another speaks of it as a wonder, another hears of it as a wonder — and even having heard, no one truly knows it. | ☐ | ☐ | ☐ |
+|  | 2.29 | The Self is wondrous, yet hard to know | One sees the Self as a wonder, another speaks of it as a wonder, and another hears of it as a wonder; yet someone does not know it even after hearing. | ☐ | ☐ | ☐ |
 |  | 2.30 | Grieve for no being | The embodied Self in the body of everyone is eternally inviolable, O Bhārata. Therefore you should not grieve for any being. | ☐ | ☐ | ☐ |
 |  | 2.31 | For a kṣatriya, nothing is better than a righteous war | Considering also your own dharma, you should not waver; for a kṣatriya, nothing is better than a righteous war. | ☐ | ☐ | ☐ |
 |  | 2.32 | A righteous war is an open gate to heaven | Happy are the kṣatriyas, O Pārtha, who obtain such a war — come of its own accord, an open door to heaven. | ☐ | ☐ | ☐ |
@@ -288,7 +288,7 @@ want them to survive a regeneration.
 |  | 5.04 | The unwise distinguish sāṅkhya and yoga | The childish, not the wise, speak of sāṅkhya and yoga as different; one who is rightly established in even one of them attains the fruit of both. | ☐ | ☐ | ☐ |
 |  | 5.05 | Sāṅkhya and yoga reach the same goal | The state attained by the sāṅkhyas is also reached by the yogis; he who sees sāṅkhya and yoga as one — he truly sees. | ☐ | ☐ | ☐ |
 |  | 5.06 | Renunciation is hard to attain without yoga | But renunciation, O mighty-armed one, is hard to attain without yoga; the sage endowed with yoga reaches Brahman before long. | ☐ | ☐ | ☐ |
-|  | 5.07 | The self-controlled yogi acts without being stained | Devoted to karma-yoga, of pure soul, self-conquered, senses conquered, whose self has become the self of all beings — though acting, he is not stained. | ☐ | ☐ | ☐ |
+|  | 5.07 | Seeing the Self in all, the yogi acts unstained | Devoted to karma-yoga, of pure soul, self-conquered, senses conquered, whose self has become the self of all beings — though acting, he is not stained. | ☐ | ☐ | ☐ |
 |  | 5.08 | The knower of truth thinks: “I do nothing at all” | “I do nothing at all” — thus should the knower of truth established in yoga think, while seeing, hearing, touching, smelling, eating, moving, sleeping, breathing, | ☐ | ☐ | ☐ |
 |  | 5.09 | The senses among their objects | speaking, giving up, holding, opening and closing the eyes — holding that the senses move among the objects of the senses. | ☐ | ☐ | ☐ |
 |  | 5.10 | Offer acts to Brahman; be unstained like a lotus leaf | He who acts, offering all actions to Brahman and abandoning attachment, is not stained by sin, just as a lotus leaf is not wetted by water. | ☐ | ☐ | ☐ |
@@ -352,13 +352,13 @@ want them to survive a regeneration.
 |  | 6.33 | I see no stability in this yoga: the mind is restless | Arjuna said: This yoga of equanimity declared by you, O Madhusūdana — I see no firm foundation for it, because of restlessness. | ☐ | ☐ | ☐ |
 |  | 6.34 | The mind is as hard to restrain as the wind | Verily the mind is restless, turbulent, strong and unyielding, O Kṛṣṇa; I think it is as hard to restrain as the wind. | ☐ | ☐ | ☐ |
 |  | 6.35 | The mind is restrained by practice and detachment | The Blessed Lord said: Undoubtedly the mind is restless and hard to restrain, O mighty-armed one; but it is restrained, O son of Kuntī, by practice and by dispassion. | ☐ | ☐ | ☐ |
-|  | 6.36 | Yoga is hard for the unrestrained, won by effort | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
+|  | 6.36 | Yoga is hard without self-mastery, won through effort | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
 |  | 6.37 | Arjuna asks: what befalls a faithful fallen yogi? | Arjuna said: He who, full of faith but unable to control himself, whose mind has fallen away from yoga — not attaining perfection in yoga — what end does he reach, O Kṛṣṇa? | ☐ | ☐ | ☐ |
 |  | 6.38 | Does he perish like a torn cloud? | Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman? | ☐ | ☐ | ☐ |
 |  | 6.39 | Please dispel this doubt of mine completely | This doubt of mine you should dispel wholly, O Kṛṣṇa; no other than you is found to destroy this doubt. | ☐ | ☐ | ☐ |
 |  | 6.40 | No doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my dear, goes to evil. | ☐ | ☐ | ☐ |
-|  | 6.41 | The fallen yogi is reborn in a pure, prosperous home | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
-|  | 6.42 | Or the fallen yogi is born in a rare family of yogis | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
+|  | 6.41 | Fallen yogi: righteous worlds, then a pure, rich home | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
+|  | 6.42 | Birth among wise yogis is rare for the fallen yogi | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
 |  | 6.43 | He regains the insight of his former life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
 |  | 6.44 | Past practice draws him; seekers pass word-Brahman | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
 |  | 6.45 | Through many births the yogi reaches the highest | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |

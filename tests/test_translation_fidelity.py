@@ -267,7 +267,8 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 6.13 straight and 7.23 indeed then removed two misses (984 → 982).
 # 15.14 lit.en aligned पचामि from "I cook" to "I digest" (matching row gloss; 960 → 959).
 # 7.22 ईहते row aligned from "he seeks" to "he engages in" (matching lit.en; 959 → 958).
-ROW_LITERAL_CENSUS = 958
+# 2.29 कश्चित् now uses "someone" in both the row and literal (958 → 957).
+ROW_LITERAL_CENSUS = 957
 
 
 def _fold_diacritics(word):
@@ -1220,6 +1221,15 @@ class WholeBookFidelity(unittest.TestCase):
         self.assertEqual(census, ROW_LITERAL_CENSUS,
                          "the row-to-literal substitution census moved; read the "
                          "new rows before changing this number")
+
+class Verse229Reading(unittest.TestCase):
+    def test_hearing_does_not_imply_nobody_knows(self):
+        verse = load_verse("2.29")
+        self.assertIn("someone does not know it even after hearing", verse["lits"]["en"])
+        self.assertIn("कोही सुनेर पनि", verse["lits"]["ne"])
+        self.assertIn("कोई सुनकर भी", verse["lits"]["hi"])
+        self.assertEqual(verse["flow"][-1]["words"][-1][2], "someone")
+
 
 if __name__ == "__main__":
     unittest.main()
