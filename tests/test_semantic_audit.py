@@ -119,9 +119,9 @@ REVIEWED = {
             "hi": "संजय ने कहा: गुडाकेश द्वारा ऐसा कहे जाने पर, हृषीकेश ने, हे भरतवंशी, उस उत्तम रथ को दोनों सेनाओं के बीच रखकर —",
         },
         "paras": {
-            "en": "Sañjaya continues: “So ordered by Arjuna, O descendant of Bharata, Kṛṣṇa placed the finest chariot between the two armies.”",
+            "en": "Sañjaya continues: “Hearing Arjuna’s request, O descendant of Bharata, Kṛṣṇa placed the finest chariot between the two armies.”",
             "ne": "सञ्जय अगाडि भन्छन्: “अर्जुनको अनुरोध सुनेर, हे भरतवंशी, कृष्णले उत्तम रथ दुवै सेनाको बीचमा राख्नुभयो।”",
-            "hi": "संजय आगे कहते हैं: “अर्जुन की आज्ञा पाकर, हे भरतवंशी, कृष्ण ने उत्तम रथ को दोनों सेनाओं के बीच रखा।”",
+            "hi": "संजय आगे कहते हैं: “अर्जुन का अनुरोध सुनकर, हे भरतवंशी, कृष्ण ने उत्तम रथ को दोनों सेनाओं के बीच रखा।”",
         },
     },
     "1.46": {
