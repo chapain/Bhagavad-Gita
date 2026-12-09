@@ -44,3 +44,22 @@ class TrilingualVerseReview(unittest.TestCase):
         self.assertIn('offered into it', v['paras']['en'])
         self.assertIn('यज्ञ', v['paras']['hi'])
         self.assertIn('आहुति', v['paras']['hi'])
+
+    def test_1013_all_sages_and_only_narada_divine_sage(self):
+        v = verse(10, '10.13')
+        self.assertIn('All the sages', v['paras']['en'])
+        self.assertIn('देवर्षि नारद', v['paras']['ne'])
+        self.assertIn('सभी ऋषि', v['paras']['hi'])
+
+    def test_1122_all_named_groups(self):
+        v = verse(11, '11.22')
+        for lang, phrases in [('en', ('ancestors', 'asuras', 'Aśvin')), ('ne', ('पितृ', 'असुर', 'अश्विनी')), ('hi', ('पितर', 'असुर', 'अश्विनी'))]:
+            for phrase in phrases:
+                self.assertIn(phrase, v['paras'][lang])
+
+    def test_1214_intellect_and_1220_as_taught(self):
+        self.assertIn('mind and intellect', verse(12, '12.14')['paras']['en'])
+        self.assertIn('मन और बुद्धि', verse(12, '12.14')['paras']['hi'])
+        v = verse(12, '12.20')
+        for lang, phrase in [('en', 'as taught'), ('ne', 'बताएअनुसार'), ('hi', 'बताए अनुसार')]:
+            self.assertIn(phrase, v['paras'][lang])

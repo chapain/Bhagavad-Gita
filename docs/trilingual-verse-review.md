@@ -154,3 +154,30 @@ renderings. This is a review, not a guarantee that no errors remain.
   in Gambhirananda's translation, reads “proclaim boldly” ([source](https://shlokam.org/gita/gita-9-31.htm));
   the existing “know for certain” is retained as the earlier review's defensible
   editorial choice, not presented as the only reading.
+
+## Chapters 10–12: Sanskrit-first pass
+
+Read 10.01–10.42, 11.01–11.55 and 12.01–12.20 against the printed
+Sanskrit and all six literal and paraphrase renderings. This is a fallible
+review, not a guarantee of complete fidelity.
+
+- **10.03:** Nepali and Hindi no longer add that the knower will *never again*
+  be confused; the verse describes the knower as undeluded.
+- **10.13:** Restored all sages as well as the named examples; only Nārada is
+  identified as a divine sage in the Sanskrit, rather than all four.
+- **11.05, 11.20, 11.22, 11.23:** Restored divine forms and their shapes;
+  corrected the space *between* heaven and earth and all directions; restored
+  the named groups including ancestors and asuras; and restored thighs and
+  fangs in English. The descriptions retain Arjuna's respectful address.
+- **11.39, 11.48:** Restored the progenitor and great grandsire distinctly;
+  clarified that the listed means do not enable others to see the form, rather
+  than suggesting an unconditional prohibition on anyone else seeing it.
+- **12.01, 12.14, 12.20:** Restored the devotees' continual union, mind and
+  intellect, and following the teaching as stated; अत्यन्त प्रिय is “exceedingly
+  dear,” without adding “of all” in the paraphrases.
+- **Interpretive choices retained:** 10.06's “four Manus” is one traditional
+  parsing; another takes “four” as a separate group of ancient sages. 11.37
+  can also be read as addressing the primal creator *of Brahmā*, rather than
+  Brahmā as the primal creator. 12.19's “homeless” and paraphrased nonattachment
+  to place reflect distinct readings of अनिकेतः. These require editorial
+  judgment; the current readings have not been presented as exclusive.
