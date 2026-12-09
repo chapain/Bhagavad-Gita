@@ -53,3 +53,24 @@ not a claim that every possible ambiguity or interpretive dispute is resolved.
 - **6.39:** Adjusted the Nepali and Hindi gloss of अर्हसि in Arjuna's
   address to Krishna to a respectful expression of what is appropriate.
   The separately documented interpretive qualification on 6.41 remains.
+
+## Chapters 7–9
+
+Read 7.01–7.30, 8.01–8.28 and 9.01–9.34 against Sanskrit and the
+three gloss lanes, consulting the literals for context. Changes remain
+selective rather than mechanical:
+
+- **7.06, 7.25, 7.27, 7.29–30:** Clarified compound relationships for
+  envelopment by yoga-māyā, delusion arising from desire and aversion,
+  release from old age and death, and knowing Krishna together with
+  adhibhūta and adhidaiva. In 7.06 भूतानि is nominative/accusative plural
+  (“beings”) agreeing with एतद्योनीनि rather than genitive “of beings.”
+- **8.16, 8.20:** In 8.16 आ already supplies “up to / सम्म / तक,” so
+  ब्रह्मभुवनात् is glossed “the world of Brahmā” without a misleading “from”
+  or duplicate inline note (paralleling 5.23 प्राक् … विमोक्षणात्). In 8.20
+  अव्यक्तात् expresses comparison (“than the unmanifest / अव्यक्तभन्दा”)
+  rather than origin (“from”).
+- **9.28:** शुभाशुभफलैः is a bahuvrīhi qualifier of कर्मबन्धनैः (“bonds of
+  action bearing good and evil fruit”), aligned across all three lanes rather
+  than reading as an independent instrumental agent.
+

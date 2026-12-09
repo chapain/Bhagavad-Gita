@@ -46,3 +46,27 @@ class ChaptersFourToSixReview(unittest.TestCase):
 
     def test_624_desires_arise_from_intention(self):
         self.assertEqual(row(6, '6.24', 'सङ्कल्प')[3:], ['सङ्कल्प (बाट)', 'संकल्प (से)'])
+
+
+class ChaptersSevenToNineReview(unittest.TestCase):
+    def test_727_arising_from_desire_and_aversion(self):
+        self.assertEqual(row(7, '7.27', 'इच्छा')[3:], ['इच्छा (र)', 'इच्छा (और)'])
+        self.assertEqual(row(7, '7.27', 'द्वेष')[3:], ['द्वेष (बाट)', 'द्वेष (से)'])
+
+    def test_729_freedom_from_old_age_and_death(self):
+        self.assertEqual(row(7, '7.29', 'जरा')[3:], ['बुढ्यौली (र)', 'बुढ़ापे (और)'])
+        self.assertEqual(row(7, '7.29', 'मरण')[3:], ['मृत्यु (बाट)', 'मृत्यु (से)'])
+
+    def test_816_up_to_world_of_brahma_not_from(self):
+        self.assertEqual(row(8, '8.16', 'आ')[2:], ['up to', 'सम्म', 'तक'])
+        self.assertEqual(row(8, '8.16', 'ब्रह्मभुवनात्')[2:],
+                         ['the world of Brahmā', 'ब्रह्मलोक', 'ब्रह्म-लोक'])
+
+    def test_820_beyond_the_unmanifest_comparative(self):
+        self.assertEqual(row(8, '8.20', 'अव्यक्तात्')[2:],
+                         ['than the unmanifest', 'अव्यक्तभन्दा', 'अव्यक्त से'])
+
+    def test_928_bahuvrihi_fruits_of_good_and_evil(self):
+        self.assertEqual(row(9, '9.28', 'शुभाशुभफलैः')[2:],
+                         ['bearing good and evil fruit', 'शुभ-अशुभ फल दिने', 'शुभ-अशुभ फल वाले'])
+
