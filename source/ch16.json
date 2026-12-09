@@ -331,9 +331,9 @@
                 "hi": "— अहिंसा, सत्य, क्रोध-रहितता, त्याग, शान्ति, निन्दा-रहितता, प्राणियों के प्रति करुणा, अस्पृहता, कोमलता, लज्जा और स्थिरता —"
               },
               "paras": {
-                "en": "“— harmlessness, truth, freedom from anger, letting go, calm, no backbiting, compassion, no greed, gentleness, humility, and firmness —”",
-                "ne": "“— अहिंसा, सत्य, क्रोधबाट मुक्ति, त्याग, शान्ति, अरूको निन्दा नगर्ने, करुणा, लोभरहितता, कोमलता, नम्रता र दृढता —”",
-                "hi": "“— अहिंसा, सत्य, क्रोध से मुक्ति, त्याग, शान्ति, चुगली न करना, करुणा, लोभ-रहितता, कोमलता, विनम्रता और दृढ़ता —”"
+                "en": "“— non-violence, truthfulness, absence of anger, renunciation, calm, freedom from slander, compassion for beings, lack of greed, gentleness, modesty and absence of fickleness —”",
+                "ne": "“— अहिंसा र सत्य, रिसबाट मुक्ति, त्याग, शान्त मन, परनिन्दा नगर्नु, सबै जीवप्रति दया, लोभ नहुनु, कोमलता, लज्जा र चञ्चल नहुनु —”",
+                "hi": "“— अहिंसा, सत्य, क्रोध का अभाव, त्याग, शांति, चुगली से दूर रहना, प्राणियों पर दया, लोभ का अभाव, कोमलता, लज्जा और चंचलता का अभाव —”"
               },
               "anvaya": "अहिंसा, सत्यम्, अक्रोधः, त्यागः, शान्तिः, अपैशुनं, भूतेषु दया, अलोलुप्त्वं, मार्दवं, ह्रीः, अचापलम्।",
               "anvaya_iast": "ahiṃsā, satyam, akrodhaḥ, tyāgaḥ, śāntiḥ, apaiśunaṃ, bhūteṣu dayā, aloluptvaṃ, mārdavaṃ, hrīḥ, acāpalam."
@@ -481,9 +481,9 @@
                 "hi": "— तेज, क्षमा, धैर्य, शुद्धता, द्वेष-रहितता और अत्यधिक अभिमान-रहितता — ये, हे भारत, दैवी सम्पदा से जन्मे की पहचान हैं।"
               },
               "paras": {
-                "en": "“— energy, patience, resolve, purity, and freedom from spite and vanity — these are the marks of one born to the divine nature.”",
-                "ne": "“— ऊर्जा, धैर्य, दृढता, शुद्धता, र द्वेष र अहंकारबाट मुक्ति — यी दैवी प्रकृतिका चिह्न हुन्।”",
-                "hi": "“— ऊर्जा, धैर्य, दृढ़ता, शुद्धता, और द्वेष तथा अहंकार से मुक्ति — ये दैवी प्रकृति के चिह्न हैं।”"
+                "en": "“— energy and forgiveness, steadfast courage, cleanness, and neither malice nor excessive self-importance: these mark those born with divine qualities.”",
+                "ne": "“— तेज, क्षमा, धैर्य र निर्मलता; द्वेष नगर्नु र अत्यधिक घमण्डबाट मुक्त रहनु — यी दैवी गुण लिएर जन्मेकाका चिह्न हुन्।”",
+                "hi": "“— तेज, क्षमा, धैर्य, शुद्धता, द्वेष और अत्यधिक अभिमान का अभाव — ये दैवी सम्पदा लेकर जन्मे के गुण हैं।”"
               },
               "anvaya": "भारत! तेजः, क्षमा, धृतिः, शौचम्, अद्रोहः, नातिमानिता दैवीं सम्पदम् अभिजातस्य भवन्ति।",
               "anvaya_iast": "bhārata! tejaḥ, kṣamā, dhṛtiḥ, śaucam, adrohaḥ, nātimānitā daivīṃ sampadam abhijātasya bhavanti."
@@ -2762,9 +2762,9 @@
                 "hi": "अहंकार, बल, दर्प, कामना और क्रोध से भरे, अपने और दूसरों के शरीरों में स्थित मुझसे द्वेष रखने वाले ये दुष्ट प्राणी —"
               },
               "paras": {
-                "en": "“Full of ego, might, arrogance, lust, and rage, they despise me dwelling in their own and others' bodies —”",
-                "ne": "“अहंकार, शक्ति, घमण्ड, कामना र क्रोधले भरिएर, आफ्नो र अरूको शरीरमा बसेको मलाई तुच्छ ठान्ने —”",
-                "hi": "“अहंकार, शक्ति, घमण्ड, कामना और क्रोध से भरकर, अपने और दूसरों के शरीरों में बसे मुझे तुच्छ समझने वाले —”"
+                "en": "“Given to ego, power, arrogance, desire and anger, they maliciously hate me dwelling in their own and others' bodies —”",
+                "ne": "“अहंकार, बल, घमण्ड, कामना र क्रोधमा लागेर आफ्नो र अरूको शरीरमा बसेको मलाई द्वेष गर्ने, दोष खोज्नेहरूलाई —”",
+                "hi": "“अहंकार, बल, घमण्ड, कामना और क्रोध में डूबकर अपने और दूसरों के शरीरों में बसे मुझसे द्वेष करने वाले, दोष निकालने वाले —”"
               },
               "anvaya": "अहङ्कारं, बलं, दर्पं, कामं, क्रोधं च संश्रिताः, अभ्यसूयकाः आत्मपरदेहेषु मां प्रद्विषन्तः।",
               "anvaya_iast": "ahaṅkāraṃ, balaṃ, darpaṃ, kāmaṃ, krodhaṃ ca saṃśritāḥ, abhyasūyakāḥ ātmaparadeheṣu māṃ pradviṣantaḥ."
@@ -3719,9 +3719,9 @@
                 "hi": "इसलिए कर्तव्य-अकर्तव्य के निर्णय में शास्त्र ही तेरा प्रमाण हो; शास्त्र के विधान को जानकर, यहाँ उसी के अनुसार कर्म कर।"
               },
               "paras": {
-                "en": "“So let scripture be your guide in deciding right and wrong; knowing its command, do your work here accordingly.”",
-                "ne": "“त्यसैले असल-नराम्रो छुट्याउन शास्त्रलाई नै आफ्नो मार्गदर्शक बनाऊ; यसको आज्ञा जानेर, यहाँ सोहीअनुसार काम गर।”",
-                "hi": "“इसलिए अच्छे-बुरे का निर्णय करने में शास्त्र को ही अपना मार्गदर्शक बना; उसकी आज्ञा जानकर, यहाँ उसी के अनुसार काम कर।”"
+                "en": "“So let scripture guide your decision about what should and should not be done; knowing its ordinance, act accordingly here.”",
+                "ne": "“त्यसैले के गर्नुपर्ने र के नगर्नुपर्ने भन्ने निर्णयमा शास्त्रलाई प्रमाण मान; यसको विधान जानेर यहाँ त्यसअनुसार कर्म गर।”",
+                "hi": "“इसलिए क्या करना चाहिए और क्या नहीं, इसका निर्णय शास्त्र से कर; उसका विधान जानकर यहाँ उसी के अनुसार कर्म कर।”"
               },
               "anvaya": "तस्मात् कार्याकार्यव्यवस्थितौ शास्त्रं ते प्रमाणम्; इह शास्त्रविधानोक्तं कर्म ज्ञात्वा कर्तुम् अर्हसि।",
               "anvaya_iast": "tasmāt kāryākāryavyavasthitau śāstraṃ te pramāṇam; iha śāstravidhānoktaṃ karma jñātvā kartum arhasi."

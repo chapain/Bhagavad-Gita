@@ -516,9 +516,9 @@
                 "hi": "श्री भगवान् ने कहा: अविनाशी ही परम ब्रह्म है; अपना स्वभाव अध्यात्म कहलाता है; प्राणियों को उत्पन्न करने वाली सृष्टि-प्रेरणा कर्म कहलाती है।"
               },
               "paras": {
-                "en": "Kṛṣṇa said: “The imperishable is the supreme Brahman; one's own being is adhyātma; and the impulse of creation is karma.”",
-                "ne": "कृष्णले भन्नुभयो: “अविनाशी नै परम ब्रह्म हो; आफ्नो अस्तित्व अध्यात्म हो; र सृष्टिको प्रेरणा कर्म हो।”",
-                "hi": "कृष्ण ने कहा: “अविनाशी ही परम ब्रह्म है; अपना अस्तित्व अध्यात्म है; और सृष्टि की प्रेरणा कर्म है।”"
+                "en": "Kṛṣṇa said: “The imperishable is the supreme Brahman; one’s own nature is adhyātma; the creative act that brings beings into existence is karma.”",
+                "ne": "कृष्णले भन्नुभयो: “अविनाशी परम ब्रह्म हो; आफ्नो स्वभाव अध्यात्म हो; र प्राणीहरू उत्पन्न गराउने सृष्टि-विसर्ग कर्म हो।”",
+                "hi": "कृष्ण ने कहा: “परम ब्रह्म अक्षर है और अध्यात्म अपना स्वभाव है। प्राणियों के जन्म का कारण बनने वाला विसर्ग कर्म कहलाता है।”"
               },
               "anvaya": "श्रीभगवानुवाच — परमम् अक्षरं ब्रह्म, स्वभावः अध्यात्मम् उच्यते; भूतभावोद्भवकरः विसर्गः कर्मसंज्ञितः।",
               "anvaya_iast": "śrībhagavānuvāca — paramam akṣaraṃ brahma, svabhāvaḥ adhyātmam ucyate; bhūtabhāvodbhavakaraḥ visargaḥ karmasaṃjñitaḥ."
@@ -1715,9 +1715,9 @@
                 "hi": "— मृत्यु-काल में अविचलित मन, भक्ति और योग-शक्ति से युक्त, भ्रूमध्य में प्राण को भली-भाँति स्थिर करके — वह उस परम दिव्य पुरुष को प्राप्त होता है।"
               },
               "paras": {
-                "en": "“— at death, with a steady mind, devotion, and yogic power, breath held between the brows — reaches that supreme divine Person.”",
-                "ne": "“— मृत्युमा स्थिर मन, भक्ति र योगशक्तिले, भौँको बीचमा श्वास रोकेर — त्यो परम दिव्य पुरुषसम्म पुग्छ।”",
-                "hi": "“— मृत्यु में स्थिर मन, भक्ति और योग-शक्ति से, भौंहों के बीच श्वास को रोककर — उस परम दिव्य पुरुष तक पहुँचता है।”"
+                "en": "“— at death, with a steady mind, devotion, and yogic power, having fixed the vital breath between the brows, reaches that supreme divine Person.”",
+                "ne": "“— अन्तिम घडीमा मन अडोल राखी, भक्तिपूर्वक योगबलले प्राण भौँको बीचमा स्थापित गर्ने व्यक्ति परम दिव्य पुरुषलाई प्राप्त हुन्छ।”",
+                "hi": "“— अंतिम क्षण में मन अडिग रखकर, भक्ति और योगबल से भौंहों के बीच प्राण स्थापित करने वाला उस परम दिव्य पुरुष को पाता है।”"
               },
               "anvaya": "प्रयाणकाले अचलेन मनसा भक्त्या योगबलेन च एव युक्तः भ्रुवोः मध्ये प्राणं सम्यक् आवेश्य सः तं परं दिव्यं पुरुषम् उपैति।",
               "anvaya_iast": "prayāṇakāle acalena manasā bhaktyā yogabalena ca eva yuktaḥ bhruvoḥ madhye prāṇaṃ samyak āveśya saḥ taṃ paraṃ divyaṃ puruṣam upaiti."
@@ -2723,9 +2723,9 @@
                 "hi": "हे अर्जुन, ब्रह्म-लोक तक के सब लोक फिर लौटने वाले हैं; किन्तु हे कुन्तीपुत्र, मुझे प्राप्त करने पर पुनर्जन्म नहीं होता।"
               },
               "paras": {
-                "en": "“All worlds, even up to Brahmā's, revolve and return; but one who reaches me is never reborn.”",
+                "en": "“Even those who reach Brahmā’s world return to rebirth; but one who reaches me is never reborn.”",
                 "ne": "“ब्रह्माको लोकसम्मै पुगे पनि फेरि जन्मनुपर्छ; तर जो मसम्म पुग्छ, ऊ फेरि जन्मिँदैन।”",
-                "hi": "“ब्रह्मा के लोक तक के सब संसार घूमकर लौटते हैं; किन्तु जो मुझ तक पहुँचता है, वह फिर जन्म नहीं लेता।”"
+                "hi": "“ब्रह्मा के लोक तक पहुँचने वालों को भी लौटना होता है; पर जो मुझे पाता है, उसका फिर जन्म नहीं होता।”"
               },
               "anvaya": "अर्जुन! आ ब्रह्मभुवनात् लोकाः पुनरावर्तिनः; कौन्तेय! माम् उपेत्य तु पुनर्जन्म न विद्यते।",
               "anvaya_iast": "arjuna! ā brahmabhuvanāt lokāḥ punarāvartinaḥ; kaunteya! mām upetya tu punarjanma na vidyate."
