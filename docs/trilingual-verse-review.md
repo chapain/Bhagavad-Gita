@@ -12,7 +12,7 @@ and semantic audit documents.
 - Chapter 1: 1.01–1.47 read in Sanskrit and in all six translations. Findings
   addressed below; this is a review, not a guarantee of an error-free chapter.
 - Chapter 2: 2.01–2.72 read in Sanskrit and in all six translations; findings below. The earlier 2.29 correction remains in place.
-- Chapter 3: pending in this pass.
+- Chapter 3: 3.01–3.43 read in Sanskrit and in all six translations; findings below.
 
 ## Findings
 
@@ -56,3 +56,28 @@ and semantic audit documents.
 - **2.46 and 2.53:** “little use” and “conflicting scriptures” in the
   paraphrases are interpretive choices, not unambiguous word-for-word
   translations. Retained pending a deliberate interpretive review.
+
+## Chapter 3 findings
+
+- **3.01:** Paraphrases now use “action” and respectful address rather than
+  “pushing” or “ढकेलना”; battle is context, not the explicit word here.
+- **3.04:** Renunciation is no longer narrowed to “giving up the world.”
+- **3.06:** The organs of action and recollection of sense objects are
+  restored rather than narrowing them to idle hands and pleasures.
+- **3.11:** Restored the gods and the addressed participants attaining the
+  highest good, rather than the broader “all.”
+- **3.13–3.14:** Eating sin no longer becomes “eating nothing but sin”;
+  action is no longer qualified as “right action” where the verse does not.
+- **3.16–3.18:** Restored the sinful life and the Self; removed “only” and
+  restored the broader “any being” instead of “any person” where appropriate.
+- **3.22:** English and Hindi paraphrases now include both having no duty
+  and nothing to gain, as Nepali already did.
+- **3.26:** Restored the wise person's encouragement of all actions instead
+  of merely allowing others to learn by example.
+- **3.37:** Removed the added assertion that anger is born of desire; this
+  verse identifies both and their source in rajas. The sequence of desire and
+  anger appears in 2.62, but is not stated here.
+- **3.40:** Restored the veiling of knowledge before the embodied being is
+  deluded in all three paraphrases.
+- **3.15:** Retained the existing Brahman/Imperishable rendering. Brahman here
+  has interpretive readings; no claim that one gloss resolves every tradition.
