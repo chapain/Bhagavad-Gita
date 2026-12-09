@@ -5279,9 +5279,9 @@
                 "hi": "यज्ञ के बचे अमृत का रस चखकर वे अनन्त ब्रह्म को प्राप्त होते हैं; हे कुरुश्रेष्ठ, यह लोक भी यज्ञ-रहित का नहीं — परलोक तो क्या?"
               },
               "paras": {
-                "en": "“Those who live on the blessed remnant of the offering reach the eternal Brahman. Without sacrifice you cannot even enjoy this world — let alone the next.”",
-                "ne": "“यज्ञशेषको पवित्र अमृतमा बाँच्नेहरू नित्य ब्रह्ममा पुग्छन्। यज्ञ बिना यो संसार पनि सुखमय हुँदैन — परलोकको त कुरै छाडौँ।”",
-                "hi": "“अर्पण के पवित्र बचे भाग पर जीने वाले नित्य ब्रह्म तक पहुँचते हैं। यज्ञ के बिना यह लोक भी भोगा नहीं जा सकता — परलोक तो दूर की बात।”"
+                "en": "“Those who partake of the nectar left by sacrifice reach eternal Brahman. For one who offers no sacrifice, not even this world is theirs — much less the next.”",
+                "ne": "“यज्ञपछि बाँकी अमृत ग्रहण गर्नेहरू नित्य ब्रह्ममा पुग्छन्। यज्ञ नगर्नेका लागि यो लोक पनि छैन — परलोकको त कुरै के?”",
+                "hi": "“यज्ञ के बाद बचे अमृत को ग्रहण करने वाले नित्य ब्रह्म को पाते हैं। यज्ञ न करने वाले के लिए यह लोक भी नहीं — परलोक की तो बात ही क्या?”"
               }
             }
           ]
@@ -6716,9 +6716,9 @@
                 "hi": "किन्तु अज्ञानी, श्रद्धा-रहित, सन्देह से भरा हुआ पुरुष नष्ट होता है; सन्देही आत्मा के लिए न यह लोक है, न परलोक, न सुख।"
               },
               "paras": {
-                "en": "“The ignorant and faithless, torn by doubt, are lost — the doubter enjoys nothing here or beyond.”",
-                "ne": "“अज्ञानी र श्रद्धारहित, सन्देहमा डुबेकाहरू नष्ट हुन्छन् — सन्देहीलाई यहाँ वा पर, कतै सुख छैन।”",
-                "hi": "“अज्ञानी और श्रद्धा-रहित, सन्देह से टूटे हुए लोग खो जाते हैं — सन्देही को यहाँ या परे, कहीं सुख नहीं।”"
+                "en": "“The ignorant, faithless doubter perishes; for one full of doubt there is no world here, no world beyond, and no happiness.”",
+                "ne": "“ज्ञान र श्रद्धा नभई शङ्कामा फसेको मानिस नष्ट हुन्छ; त्यस्तो सन्देहीका लागि यस संसार, अर्को संसार वा आनन्द केही हुँदैन।”",
+                "hi": "“अज्ञानी, श्रद्धाहीन और संदेह में डूबा व्यक्ति नष्ट होता है; संशय करने वाले के लिए न यह लोक है, न परलोक, न सुख।”"
               }
             }
           ]
@@ -6945,9 +6945,9 @@
                     [
                       "आत्मनः",
                       "ātmanaḥ",
-                      "about the Self",
-                      "आत्मासम्बन्धी",
-                      "आत्म-विषयक"
+                      "your",
+                      "आफ्नो",
+                      "अपना"
                     ]
                   ]
                 },
@@ -7018,14 +7018,14 @@
                 }
               ],
               "lits": {
-                "en": "Therefore, cut this doubt about the Self, born of ignorance and dwelling in your heart, with the sword of knowledge; stand firm in yoga — arise, O Bhārata!",
-                "ne": "त्यसैले, हृदयमा रहेको अज्ञानबाट उत्पन्न यस आत्मासम्बन्धी सन्देहलाई ज्ञानरूपी तरबारले काटेर, योगमा दृढ भएर उठ, हे भारत!",
-                "hi": "इसलिए हृदय में स्थित अज्ञान से उत्पन्न इस आत्म-विषयक सन्देह को ज्ञान-रूप तलवार से काटकर, योग में स्थिर होकर उठ, हे भारत!"
+                "en": "Therefore, having cut your doubt, born of ignorance and dwelling in the heart, with the sword of knowledge, take your stand in yoga and arise, O Bhārata!",
+                "ne": "त्यसैले, अज्ञानबाट जन्मेको र हृदयमा रहेको आफ्नो यो सन्देह ज्ञानरूपी तरबारले काटेर योगमा स्थित होऊ र उठ, हे भारत!",
+                "hi": "इसलिए अज्ञान से उत्पन्न और हृदय में स्थित अपने इस संदेह को ज्ञानरूपी तलवार से काटकर योग में स्थित हो और उठ, हे भारत!"
               },
               "paras": {
-                "en": "“So cut the doubt about the Self in your heart with the sword of wisdom, take your stand in yoga — and rise up, Arjuna!”",
-                "ne": "“त्यसैले, हृदयमा रहेको आत्मासम्बन्धी सन्देहलाई ज्ञानको तरबारले काट, योगमा अडिग रह — र उठ, अर्जुन!”",
-                "hi": "“इसलिए हृदय में आत्मा के बारे में उठे सन्देह को ज्ञान की तलवार से काट, योग में दृढ़ रह — और उठ, अर्जुन!”"
+                "en": "“So cut your ignorance-born doubt, lodged in your heart, with the sword of wisdom. Stand firm in yoga, and rise, Arjuna!”",
+                "ne": "“अज्ञानले उब्जाएको हृदयको आफ्नो शङ्का ज्ञानको खड्गले छिनाल; योगमा अडिग भएर खडा होऊ, अर्जुन!”",
+                "hi": "“इसलिए हृदय में स्थित अज्ञान से जन्मे अपने संदेह को ज्ञान की तलवार से काट, योग में दृढ़ रह और उठ, अर्जुन!”"
               }
             }
           ]

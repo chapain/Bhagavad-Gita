@@ -82,12 +82,9 @@ and semantic audit documents.
 - **3.15:** Retained the existing Brahman/Imperishable rendering. Brahman here
   has interpretive readings; no claim that one gloss resolves every tradition.
 
-## Chapters 4–6 batch — in progress
+## Chapters 4–6 batch — completed
 
-The complete Sanskrit-first, six-rendering reading of this batch is **not yet
-finished**. The following targeted findings were checked and corrected; they do
-not constitute coverage of every verse in these chapters. Chapter 5 remains
-pending, as do the rest of Chapters 4 and 6.
+Chapters 4–6 (4.01–4.42, 5.01–5.29 and 6.01–6.47) were read against the printed Sanskrit and all six renderings. The following are findings, not a claim that no errors remain. The initial targeted edits were followed by a complete reading of this batch.
 
 - **4.05:** बहूनि is “many,” not necessarily “countless”; वेद says “knows,”
   rather than specifically “remembers.” Corrected all three paraphrases.
@@ -101,3 +98,22 @@ pending, as do the rest of Chapters 4 and 6.
   from English and Hindi, keeping the question and lack of support in all three.
 - **6.42:** दुर्लभतरम् is comparative (“even harder to obtain”), not
   “rarest of all.” Restored the comparison in all three.
+
+- **4.31:** Restored the statement that even this world is not for one who
+  does not sacrifice, rather than merely that it will not be pleasant.
+- **4.40:** Restored the distinct clauses “neither this world nor the next nor
+  happiness” in the paraphrases.
+- **4.42:** आत्मनः can mean “your own”; here the doubt is not explicitly
+  *about the Self*. Changed word glosses, literals and paraphrases to “your
+  doubt,” retaining its origin in ignorance and location in the heart.
+- **5.04:** Removed the assertion that sāṅkhya and yoga are not separate
+  *paths*: the verse contrasts those who call the two different with the
+  shared fruit of being properly established in either.
+- **5.20:** Restored the distinction between receiving the pleasant and the
+  unpleasant, rather than narrowing these to pleasure and pain.
+- **6.37:** Restored the lack of self-restraint, not just “tries but fails.”
+- **6.41:** शाश्वतीः समाः denotes long years, not specifically countless
+  years or cosmic ages. Updated the word glosses, literals and paraphrases.
+- **6.07:** Retained the existing interpretation of परमात्मा after consulting
+  the prior review, which records the alternative reading as the yogi’s own
+  higher Self. This is not proof that one interpretation is exclusive.

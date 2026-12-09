@@ -6090,9 +6090,9 @@
                 "hi": "अर्जुन ने कहा: हे कृष्ण, जो श्रद्धा से भरा पर स्वयं को वश में न कर सका, जिसका मन योग से च्युत हो गया — योग में सिद्धि न पाकर — वह किस गति को प्राप्त होता है?"
               },
               "paras": {
-                "en": "Arjuna asks: “What happens to someone who tries, with faith, but fails — whose mind falls from yoga before reaching perfection, Kṛṣṇa?”",
-                "ne": "अर्जुन सोध्छन्: “जसले श्रद्धासाथ प्रयास गर्छ तर असफल हुन्छ — सिद्धिमा पुग्नुअघि नै जसको मन योगबाट खस्छ — त्यसको के हुन्छ, कृष्ण?”",
-                "hi": "अर्जुन पूछते हैं: “जो श्रद्धा से प्रयास करता है पर असफल हो जाता है — सिद्धि तक पहुँचने से पहले ही जिसका मन योग से गिर जाता है — उसका क्या होता है, कृष्ण?”"
+                "en": "Arjuna asks: “What happens to the person who has faith but lacks self-restraint, whose mind slips from yoga before reaching perfection, Kṛṣṇa?”",
+                "ne": "अर्जुन सोध्छन्: “श्रद्धा भए पनि आत्मसंयम नभएको, सिद्धिमा पुग्नुअघि जसको मन योगबाट च्युत हुन्छ, त्यसको के गति हुन्छ, कृष्ण?”",
+                "hi": "अर्जुन पूछते हैं: “श्रद्धा होने पर भी जिसका संयम नहीं है और जिसका मन सिद्धि से पहले योग से च्युत हो जाता है, उसकी क्या गति होती है, कृष्ण?”"
               }
             }
           ]
@@ -6704,9 +6704,9 @@
                     [
                       "शाश्वतीः",
                       "śāśvatīḥ",
-                      "for immemorial",
-                      "असंख्य",
-                      "असंख्य"
+                      "long",
+                      "लामो",
+                      "लंबे"
                     ],
                     [
                       "समाः",
@@ -6770,14 +6770,14 @@
                 }
               ],
               "lits": {
-                "en": "Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous.",
-                "ne": "पुण्यकर्मीहरूका लोक प्राप्त गरेर, त्यहाँ असंख्य वर्ष बिताएर, योगबाट च्युत व्यक्ति शुद्ध र समृद्ध घरमा फेरि जन्मिन्छ।",
-                "hi": "पुण्य-कर्मियों के लोकों को प्राप्त कर, वहाँ असंख्य वर्षों तक निवास कर, योग से च्युत पुरुष शुद्ध और समृद्ध घर में फिर जन्म लेता है।"
+                "en": "Having attained the worlds of the righteous and dwelt there for many long years, he who fell from yoga is born again in the house of the pure and prosperous.",
+                "ne": "पुण्यकर्मीहरूका लोक प्राप्त गरेर, त्यहाँ धेरै वर्ष बिताएर, योगबाट च्युत व्यक्ति शुद्ध र समृद्ध घरमा फेरि जन्मिन्छ।",
+                "hi": "पुण्य-कर्मियों के लोकों को प्राप्त कर, वहाँ बहुत वर्षों तक निवास कर, योग से च्युत पुरुष शुद्ध और समृद्ध घर में फिर जन्म लेता है।"
               },
               "paras": {
-                "en": "“He enjoys the realms of the virtuous for ages, then is reborn in a pure and prosperous family.”",
-                "ne": "“ऊ सत्पुरुषहरूका लोकमा युगौँसम्म बस्छ, अनि शुद्ध र समृद्ध परिवारमा पुनर्जन्म लिन्छ।”",
-                "hi": "“वह सत्पुरुषों के लोकों में युगों तक रहता है, फिर शुद्ध और समृद्ध परिवार में पुनर्जन्म लेता है।”"
+                "en": "“He dwells for long years in the worlds of the virtuous, then the fallen yogi is reborn in a pure and prosperous family.”",
+                "ne": "“योगबाट च्युत व्यक्ति सत्पुरुषहरूका लोकमा लामो समय बसेपछि शुद्ध र समृद्ध परिवारमा पुनर्जन्म लिन्छ।”",
+                "hi": "“योग से च्युत व्यक्ति सत्पुरुषों के लोकों में लंबे समय तक रहकर फिर शुद्ध और समृद्ध परिवार में जन्म लेता है।”"
               }
             }
           ]

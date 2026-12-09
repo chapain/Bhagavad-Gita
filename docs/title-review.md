@@ -275,7 +275,7 @@ want them to survive a regeneration.
 |  | 4.39 | The faithful gain knowledge and supreme peace | The faithful man, intent on it, with senses subdued, attains knowledge; and having attained knowledge, he soon reaches supreme peace. | ☐ | ☐ | ☐ |
 |  | 4.40 | The faithless, doubting person perishes | But the ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness. | ☐ | ☐ | ☐ |
 |  | 4.41 | Actions do not bind one whose doubt is cut | Actions do not bind him who has renounced actions through yoga, whose doubt is destroyed by knowledge, who is self-possessed, O Dhanañjaya. | ☐ | ☐ | ☐ |
-|  | 4.42 | Cut doubt with knowledge and rise in yoga | Therefore, cut this doubt about the Self, born of ignorance and dwelling in your heart, with the sword of knowledge; stand firm in yoga — arise, O Bhārata! | ☐ | ☐ | ☐ |
+|  | 4.42 | Cut doubt with knowledge and rise in yoga | Therefore, having cut your doubt, born of ignorance and dwelling in the heart, with the sword of knowledge, take your stand in yoga and arise, O Bhārata! | ☐ | ☐ | ☐ |
 
 
 ### Chapter 5 — Karma-Sannyāsa Yoga · verses 5.01–5.29 · 29 titles, 0 flagged
@@ -357,7 +357,7 @@ want them to survive a regeneration.
 |  | 6.38 | Does he perish like a torn cloud? | Falling from both, does he not perish like a riven cloud, O mighty-armed one, without support, deluded on the path of Brahman? | ☐ | ☐ | ☐ |
 |  | 6.39 | Please dispel this doubt of mine completely | This doubt of mine you should dispel wholly, O Kṛṣṇa; no other than you is found to destroy this doubt. | ☐ | ☐ | ☐ |
 |  | 6.40 | No doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my dear, goes to evil. | ☐ | ☐ | ☐ |
-|  | 6.41 | Fallen yogi: righteous worlds, then a pure, rich home | Having attained the worlds of the righteous and dwelt there for immemorial years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
+|  | 6.41 | Fallen yogi: righteous worlds, then a pure, rich home | Having attained the worlds of the righteous and dwelt there for many long years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
 |  | 6.42 | Birth among wise yogis is rare for the fallen yogi | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
 |  | 6.43 | He regains the insight of his former life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
 |  | 6.44 | Past practice draws him; seekers pass word-Brahman | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
