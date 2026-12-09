@@ -622,7 +622,7 @@ want them to survive a regeneration.
 |  | 13.05 | Elements, senses and mind belong to the field | — the great elements, ego, intellect, the unmanifest, the ten senses and the one, the five objects of the senses, | ☐ | ☐ | ☐ |
 |  | 13.06 | Desire, aversion and feeling are the field’s changes | — desire, aversion, pleasure, pain, the body, consciousness and constancy: this field, with its modifications, has been declared in brief. | ☐ | ☐ | ☐ |
 |  | 13.07 | Humility and service to the teacher are knowledge | Humility, modesty, non-violence, forbearance, uprightness, service to the teacher, purity, steadfastness, self-control, | ☐ | ☐ | ☐ |
-|  | 13.08 | Dispassion and seeing birth’s pain are knowledge | — dispassion toward the objects of the senses, absence of ego, and the perception of the evil of suffering in birth, death, old age and disease, | ☐ | ☐ | ☐ |
+|  | 13.08 | Dispassion; seeing pain in birth, death, age, illness | — dispassion toward the objects of the senses, absence of ego, and the perception of the evil of suffering in birth, death, old age and disease, | ☐ | ☐ | ☐ |
 |  | 13.09 | Non-attachment and evenness are part of knowledge | — non-attachment, non-clinging to son, wife, home and the like, constant even-mindedness toward the pleasant and unpleasant, | ☐ | ☐ | ☐ |
 |  | 13.10 | Steadfast devotion to me and solitude are knowledge | — unwavering devotion to me through undivided yoga, delight in solitude, distaste for the company of men, | ☐ | ☐ | ☐ |
 |  | 13.11 | Commitment to Self-knowledge and insight are knowledge | — constant commitment to Self-knowledge, and insight into the purpose of the knowledge of truth: this is declared knowledge; what is other than this is ignorance. | ☐ | ☐ | ☐ |
@@ -635,7 +635,7 @@ want them to survive a regeneration.
 |  | 13.18 | Field, knowledge and knowable: my devotee knows | Thus the field, knowledge and the knowable have been declared in brief; my devotee, knowing this, attains my being. | ☐ | ☐ | ☐ |
 |  | 13.19 | Know prakṛti and puruṣa as beginningless | Know prakṛti and puruṣa both as beginningless; and know the modifications and the guṇas as born of prakṛti. | ☐ | ☐ | ☐ |
 |  | 13.20 | Nature acts; puruṣa experiences pleasure and pain | Prakṛti is declared the cause in the agency of effect and cause; puruṣa is declared the cause of the enjoyment of pleasure and pain. | ☐ | ☐ | ☐ |
-|  | 13.21 | Attachment to guṇas causes birth in different wombs | Puruṣa, seated in prakṛti, enjoys the guṇas born of prakṛti; attachment to the guṇas is the cause of birth in good and evil wombs. | ☐ | ☐ | ☐ |
+|  | 13.21 | Attachment to guṇas brings birth in good and bad wombs | Puruṣa, seated in prakṛti, enjoys the guṇas born of prakṛti; attachment to the guṇas is the cause of birth in good and evil wombs. | ☐ | ☐ | ☐ |
 |  | 13.22 | The supreme Self in the body is witness and Lord | The witness, the approver, the sustainer, the enjoyer, the great Lord — and called the supreme Self: this supreme puruṣa in the body. | ☐ | ☐ | ☐ |
 |  | 13.23 | Knowing puruṣa and prakṛti, one is not reborn | He who thus knows puruṣa and prakṛti with its guṇas — whatever his way of life, he is not born again. | ☐ | ☐ | ☐ |
 |  | 13.24 | Some see the Self by meditation, knowledge or action | Some see the Self within the self by the self through meditation; others by the yoga of knowledge; still others by the yoga of action. | ☐ | ☐ | ☐ |
@@ -702,7 +702,7 @@ want them to survive a regeneration.
 |  | 15.12 | The light of sun, moon and fire is mine | The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine. | ☐ | ☐ | ☐ |
 |  | 15.13 | I sustain earth’s beings and nourish plants | Entering the earth I sustain all beings with my energy; becoming the sap-laden moon I nourish all herbs. | ☐ | ☐ | ☐ |
 |  | 15.14 | As digestive fire I digest the four kinds of food | Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I digest the four kinds of food. | ☐ | ☐ | ☐ |
-|  | 15.15 | I dwell in all hearts; memory and knowledge are mine | I am seated in the heart of all; from me come memory, knowledge and their removal; by all the Vedas I alone am to be known — I am the author of Vedānta and the knower of the Vedas. | ☐ | ☐ | ☐ |
+|  | 15.15 | Memory, knowledge and their loss come from me | I am seated in the heart of all; from me come memory, knowledge and their removal; by all the Vedas I alone am to be known — I am the author of Vedānta and the knower of the Vedas. | ☐ | ☐ | ☐ |
 |  | 15.16 | Beings are perishable; the unchanging is imperishable | There are two persons in this world: the perishable and the imperishable. The perishable is all beings; the unchanging is called the imperishable. | ☐ | ☐ | ☐ |
 |  | 15.17 | The supreme Person sustains the three worlds | But there is another, the supreme Person, called the supreme Self — the eternal Lord who, entering the three worlds, sustains them. | ☐ | ☐ | ☐ |
 |  | 15.18 | Beyond both, I am known as Puruṣottama | Since I transcend the perishable and am higher than the imperishable, I am known in the world and in the Veda as the highest Person. | ☐ | ☐ | ☐ |
