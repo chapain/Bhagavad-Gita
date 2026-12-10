@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-09, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-10, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -49,7 +49,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 1.01 | What did my people and Pāṇḍavas do at Kurukṣetra? | Dhṛtarāṣṭra said: On the field of dharma, the field of the Kurus, assembled and eager for battle — my people and the sons of Pāṇḍu — what did they do, O Sañjaya? | ☐ | ☐ | ☐ |
+|  | 1.01 | Dhṛtarāṣṭra asks what happened at Kurukṣetra | Dhṛtarāṣṭra said: On the field of dharma, the field of the Kurus, assembled and eager for battle — my people and the sons of Pāṇḍu — what did they do, O Sañjaya? | ☐ | ☐ | ☐ |
 |  | 1.02 | Seeing the Pāṇḍava formation, Duryodhana nears Droṇa | Sañjaya said: Seeing the Pāṇḍava army drawn up in battle-array, Duryodhana then approached his teacher, and the king spoke these words. | ☐ | ☐ | ☐ |
 |  | 1.03 | Behold the Pāṇḍava army formed by your pupil | Behold, O teacher, this great army of the sons of Pāṇḍu, arrayed for battle by the son of Drupada, your wise disciple. | ☐ | ☐ | ☐ |
 |  | 1.04 | Here are archers equal in battle to Bhīma and Arjuna | Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior. | ☐ | ☐ | ☐ |
@@ -69,7 +69,7 @@ want them to survive a regeneration.
 |  | 1.18 | Drupada, Draupadī’s sons, and Abhimanyu sound theirs | Drupada and the sons of Draupadī, O lord of the earth, and the mighty-armed son of Subhadrā — all blew their conches, each his own. | ☐ | ☐ | ☐ |
 |  | 1.19 | The uproar shatters Kaurava hearts | That uproar shattered the hearts of the sons of Dhṛtarāṣṭra, resounding tumultuously through the sky and the earth. | ☐ | ☐ | ☐ |
 |  | 1.20 | Arjuna raises his bow as battle nears | Then the Pāṇḍava, whose banner bore the ape, seeing the Dhārtarāṣṭras stationed in array as the clash of weapons was about to begin, and raising his bow — | ☐ | ☐ | ☐ |
-|  | 1.21 | Place my chariot between the armies | O lord of the earth, he then spoke this word to Hṛṣīkeśa: “Place my chariot between the two armies, O Acyuta.” | ☐ | ☐ | ☐ |
+|  | 1.21 | Arjuna asks: place my chariot between the armies | O lord of the earth, he then spoke this word to Hṛṣīkeśa: “Place my chariot between the two armies, O Acyuta.” | ☐ | ☐ | ☐ |
 |  | 1.22 | Let me see whom I must fight | “So that I may see those standing here eager for battle — with whom I must contend in this great enterprise of war.” | ☐ | ☐ | ☐ |
 |  | 1.23 | I wish to see those gathered to please Duryodhana | “I wish to see those who are to fight, who have gathered here — desiring to please the evil-minded son of Dhṛtarāṣṭra in battle.” | ☐ | ☐ | ☐ |
 |  | 1.24 | Kṛṣṇa places the chariot between the armies | Sañjaya said: Thus addressed by Guḍākeśa, O descendant of Bharata, Hṛṣīkeśa, having placed that best of chariots between the two armies — | ☐ | ☐ | ☐ |
@@ -106,9 +106,9 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 | ⚑ | 2.01 | Kṛṣṇa addresses the grieving Arjuna | Sañjaya said: To him, thus overcome with compassion, his eyes filled with tears and agitated, and grieving, Madhusūdana spoke these words. | ☐ | ☐ | ☐ |
-|  | 2.02 | Where has this weakness come from? | The Blessed Lord said: Whence has this dejection come upon you in this peril, O Arjuna — unworthy of an Āryan, not leading to heaven, and bringing disgrace? | ☐ | ☐ | ☐ |
+|  | 2.02 | The Lord asks: whence this faintness in crisis? | The Blessed Lord said: Whence has this dejection come upon you in this peril, O Arjuna — unworthy of an Āryan, not leading to heaven, and bringing disgrace? | ☐ | ☐ | ☐ |
 |  | 2.03 | Cast off this faintness of heart and arise | Yield not to unmanliness, O Pārtha — it does not become you. Cast off this petty faintness of heart and arise, O scorcher of foes! | ☐ | ☐ | ☐ |
-|  | 2.04 | How can I strike Bhīṣma and Droṇa? | Arjuna said: How shall I strike Bhīṣma and Droṇa in battle with my arrows, O Madhusūdana — they who are worthy of worship, O slayer of foes? | ☐ | ☐ | ☐ |
+|  | 2.04 | Arjuna asks: how can I strike Bhīṣma and Droṇa? | Arjuna said: How shall I strike Bhīṣma and Droṇa in battle with my arrows, O Madhusūdana — they who are worthy of worship, O slayer of foes? | ☐ | ☐ | ☐ |
 |  | 2.05 | Better to beg than kill revered teachers | Better to eat alms-food even here in this world than to slay these noble, great-souled teachers. Killing these very teachers — even for the sake of wealth and desires — I would taste pleasures … | ☐ | ☐ | ☐ |
 |  | 2.06 | Victory or defeat—which is better? | Nor do we know which is better for us — to conquer them or be conquered. The very sons of Dhṛtarāṣṭra stand before us; killing them, we should not care to live. | ☐ | ☐ | ☐ |
 |  | 2.07 | Teach me, I am your disciple | My nature is overcome by the defect of weakness; my mind is confused about duty. I ask you: tell me for certain what is good. I am your disciple; teach me, who have taken refuge in you. | ☐ | ☐ | ☐ |
@@ -185,7 +185,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 3.01 | Why urge me to dreadful action if knowledge is better? | Arjuna said: If, O Janārdana, wisdom is considered by you to be superior to action, then why, O Keśava, do you engage me in this dreadful action? | ☐ | ☐ | ☐ |
+|  | 3.01 | Arjuna asks: if wisdom excels, why urge war? | Arjuna said: If, O Janārdana, wisdom is considered by you to be superior to action, then why, O Keśava, do you engage me in this dreadful action? | ☐ | ☐ | ☐ |
 |  | 3.02 | Tell me one certain path to the highest good | With words that appear equivocal you seem to confuse my intellect. Tell me one thing decisively, by which I may attain the good. | ☐ | ☐ | ☐ |
 |  | 3.03 | I taught paths of knowledge and action | The Blessed Lord said: In this world a twofold path of steadfastness was declared by me of old, O sinless one: the yoga of knowledge for the Sāṅkhyas, and the yoga of action for the yogis. | ☐ | ☐ | ☐ |
 |  | 3.04 | Inaction is not actionlessness; mere renouncing fails | Not by the non-performance of actions does one attain freedom from action, nor by mere renunciation alone does one reach perfection. | ☐ | ☐ | ☐ |
@@ -220,7 +220,7 @@ want them to survive a regeneration.
 |  | 3.33 | Even the wise act according to their own nature | Even a man of knowledge acts according to his own nature; beings follow their nature — what will forcible suppression accomplish? | ☐ | ☐ | ☐ |
 |  | 3.34 | Attraction and aversion obstruct: do not yield | Attachment and aversion are fixed regarding the object of each sense; let one not come under their power, for they are one's waylayers. | ☐ | ☐ | ☐ |
 |  | 3.35 | One’s own imperfect dharma is better than another’s | Better is one's own dharma, though defective, than another's well-performed; death in one's own dharma is better — another's dharma brings fear. | ☐ | ☐ | ☐ |
-|  | 3.36 | What forces a person to sin against their will? | Arjuna said: Then, impelled by what, O Vārṣṇeya, does a man commit evil, even against his will, as though forced by power? | ☐ | ☐ | ☐ |
+|  | 3.36 | Arjuna asks: what drives one to sin unwillingly? | Arjuna said: Then, impelled by what, O Vārṣṇeya, does a man commit evil, even against his will, as though forced by power? | ☐ | ☐ | ☐ |
 |  | 3.37 | Desire and anger born of rajas are the enemy | The Blessed Lord said: It is desire, it is anger, born of the rajo-guṇa; all-devouring, greatly sinful — know this as the enemy here. | ☐ | ☐ | ☐ |
 |  | 3.38 | As smoke veils fire, desire veils knowledge | As fire is enveloped by smoke, and a mirror by dust, and an embryo by its membrane, so is this covered by that. | ☐ | ☐ | ☐ |
 |  | 3.39 | Desire, insatiable as fire, covers wisdom | Wisdom is covered by this constant enemy of the wise, having the form of desire, which is insatiable, O son of Kuntī, like fire. | ☐ | ☐ | ☐ |
@@ -237,7 +237,7 @@ want them to survive a regeneration.
 |  | 4.01 | I taught Vivasvān; he taught Manu; Manu Ikṣvāku | The Blessed Lord said: I declared this imperishable yoga to Vivasvān; Vivasvān communicated it to Manu; Manu proclaimed it to Ikṣvāku. | ☐ | ☐ | ☐ |
 |  | 4.02 | In time this yoga was lost | Thus received in succession, the royal sages came to know it; but in the long course of time, this yoga was lost, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 4.03 | I declare that ancient yoga to you | This same ancient yoga is declared to you by me today, because you are my devotee and friend — truly, this is the supreme secret. | ☐ | ☐ | ☐ |
-|  | 4.04 | How could you have taught Vivasvān in the beginning? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
+|  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
 |  | 4.05 | I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I come into being through my own māyā. | ☐ | ☐ | ☐ |
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I bring myself into being. | ☐ | ☐ | ☐ |
@@ -282,7 +282,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 5.01 | Which is better: renunciation or karma-yoga? | Arjuna said: You praise renunciation of actions, O Kṛṣṇa, and also the yoga of action; tell me for certain which one of the two is better. | ☐ | ☐ | ☐ |
+|  | 5.01 | Arjuna asks: renunciation or karma-yoga? | Arjuna said: You praise renunciation of actions, O Kṛṣṇa, and also the yoga of action; tell me for certain which one of the two is better. | ☐ | ☐ | ☐ |
 |  | 5.02 | Both lead to good; karma-yoga excels renunciation | The Blessed Lord said: Both renunciation and karma-yoga lead to the supreme good; but of the two, karma-yoga is superior to the renunciation of action. | ☐ | ☐ | ☐ |
 |  | 5.03 | One who neither hates nor longs is ever-renouncing | He is to be known as ever-renouncing who neither hates nor longs; free from the pairs of opposites, O mighty-armed one, he is easily released from bondage. | ☐ | ☐ | ☐ |
 |  | 5.04 | The unwise distinguish sāṅkhya and yoga | The childish, not the wise, speak of sāṅkhya and yoga as different; one who is rightly established in even one of them attains the fruit of both. | ☐ | ☐ | ☐ |
@@ -349,7 +349,7 @@ want them to survive a regeneration.
 |  | 6.30 | Seeing me everywhere, we are never lost to each other | He who sees me everywhere and sees everything in me — for him I am not lost, and he is not lost to me. | ☐ | ☐ | ☐ |
 |  | 6.31 | Worshipping me in all beings, he lives in me | The yogi who, established in unity, worships me abiding in all beings lives in me, whatever his way of life. | ☐ | ☐ | ☐ |
 |  | 6.32 | Feeling all joy and pain as one’s own: supreme yogi | He who, through the likeness of the self, sees the same everywhere, in pleasure and in pain — he is deemed the supreme yogi, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 6.33 | I see no stability in this yoga: the mind is restless | Arjuna said: This yoga of equanimity declared by you, O Madhusūdana — I see no firm foundation for it, because of restlessness. | ☐ | ☐ | ☐ |
+|  | 6.33 | Arjuna says: the restless mind destabilizes yoga | Arjuna said: This yoga of equanimity declared by you, O Madhusūdana — I see no firm foundation for it, because of restlessness. | ☐ | ☐ | ☐ |
 |  | 6.34 | The mind is as hard to restrain as the wind | Verily the mind is restless, turbulent, strong and unyielding, O Kṛṣṇa; I think it is as hard to restrain as the wind. | ☐ | ☐ | ☐ |
 |  | 6.35 | The mind is restrained by practice and detachment | The Blessed Lord said: Undoubtedly the mind is restless and hard to restrain, O mighty-armed one; but it is restrained, O son of Kuntī, by practice and by dispassion. | ☐ | ☐ | ☐ |
 |  | 6.36 | Yoga is hard without self-mastery, won through effort | Yoga is hard to attain, I think, for one whose self is unrestrained; but for the self-controlled one who strives by the proper means, it is attainable. | ☐ | ☐ | ☐ |
@@ -406,7 +406,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 8.01 | Brahman, adhyātma, karma, adhibhūta, adhidaiva? | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
+|  | 8.01 | Arjuna asks of Brahman, adhyātma, and karma | Arjuna said: What is that Brahman, what is adhyātma, what is action, O best of men? What is declared adhibhūta, and what is called adhidaiva? | ☐ | ☐ | ☐ |
 |  | 8.02 | Who is adhiyajña? How are you known at death? | Who and how is adhiyajña here in this body, O Madhusūdana? And how are you to be known at the time of death by the self-controlled? | ☐ | ☐ | ☐ |
 |  | 8.03 | The imperishable is Brahman; inner nature is adhyātma | The Blessed Lord said: The imperishable is the supreme Brahman; one's own nature is called adhyātma; the creative impulse that brings forth beings is called karma. | ☐ | ☐ | ☐ |
 |  | 8.04 | The perishable is adhibhūta; I am adhiyajña | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
@@ -491,7 +491,7 @@ want them to survive a regeneration.
 |  | 10.09 | Speaking of me, my devotees rejoice | Their thoughts on me, their lives given to me, enlightening one another, always speaking of me — they are content and rejoice. | ☐ | ☐ | ☐ |
 |  | 10.10 | To loving devotees I give wisdom to reach me | To them, ever devoted, worshipping me with love, I give the yoga of discernment, by which they come to me. | ☐ | ☐ | ☐ |
 |  | 10.11 | I destroy the darkness with the lamp of knowledge | Out of compassion for them, dwelling in their hearts, I destroy the darkness born of ignorance with the shining lamp of knowledge. | ☐ | ☐ | ☐ |
-|  | 10.12 | You are the supreme Brahman | Arjuna said: You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
+|  | 10.12 | Arjuna declares: you are the supreme Brahman | Arjuna said: You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
 |  | 10.13 | The sages and you yourself declare this of you | All the seers call you — Nārada the divine sage, Asita, Devala, Vyāsa — and you yourself tell me. | ☐ | ☐ | ☐ |
 |  | 10.14 | Neither gods nor demons know your manifestation | I hold all this you tell me as true, Keśava; indeed, neither gods nor demons, O Lord, know your manifestation. | ☐ | ☐ | ☐ |
 |  | 10.15 | You alone know yourself by yourself | You yourself know yourself by yourself, O supreme Person — O source of beings, Lord of beings, God of gods, Lord of the world! | ☐ | ☐ | ☐ |
@@ -528,7 +528,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 11.01 | Your teaching dispelled my delusion | Arjuna said: By your compassionate words about the supreme secret of the Self, my delusion is gone. | ☐ | ☐ | ☐ |
+|  | 11.01 | Arjuna says: your teaching dispelled my delusion | Arjuna said: By your compassionate words about the supreme secret of the Self, my delusion is gone. | ☐ | ☐ | ☐ |
 |  | 11.02 | I heard of beings’ rise and fall, and your glory | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
 |  | 11.03 | I want to see your form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
 |  | 11.04 | If you think I can see your form, show it to me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
@@ -542,7 +542,7 @@ want them to survive a regeneration.
 |  | 11.12 | His radiance may be like a thousand suns rising as one | If the splendour of a thousand suns were to rise at once in the sky, it might resemble the splendour of that great being. | ☐ | ☐ | ☐ |
 |  | 11.13 | Arjuna saw the whole universe in the divine body | There, in the body of the God of gods, the son of Pāṇḍu then saw the whole universe, gathered in one place yet divided in many ways. | ☐ | ☐ | ☐ |
 |  | 11.14 | Astonished, Arjuna bowed with folded hands | Then, filled with wonder, his hair standing on end, Dhanañjaya bowed his head to the God and spoke with joined palms. | ☐ | ☐ | ☐ |
-|  | 11.15 | I see all beings in your body | Arjuna said: I see all the gods in your body, O God, and the hosts of various beings; Brahmā the Lord seated on the lotus, and all the seers and divine serpents. | ☐ | ☐ | ☐ |
+|  | 11.15 | Arjuna says: I see all beings within your body | Arjuna said: I see all the gods in your body, O God, and the hosts of various beings; Brahmā the Lord seated on the lotus, and all the seers and divine serpents. | ☐ | ☐ | ☐ |
 |  | 11.16 | I see your endless form, without beginning or end | I see you with countless arms, bellies, mouths and eyes — of endless form on every side; I see no end, no middle, no beginning of you, O Lord of the universe, O cosmic form. | ☐ | ☐ | ☐ |
 |  | 11.17 | I see you blazing like fire and sun | I see you crowned, wielding mace and discus, a mass of light shining everywhere — hard to gaze upon, blazing like fire and sun, immeasurable. | ☐ | ☐ | ☐ |
 |  | 11.18 | You are the imperishable, the supreme to be known | You are the imperishable, the supreme object of knowledge; you are the supreme refuge of this universe; you are the inexhaustible guardian of eternal dharma — the eternal Person, so I deem you. | ☐ | ☐ | ☐ |
@@ -563,7 +563,7 @@ want them to survive a regeneration.
 |  | 11.33 | Rise: they are slain already; be my instrument | Therefore arise and win glory; conquer your enemies and enjoy the thriving kingdom — they are already slain by me; be only the instrument, O Savyasācin. | ☐ | ☐ | ☐ |
 |  | 11.34 | They are already slain by me | Slay Droṇa, Bhīṣma, Jayadratha, Karṇa and the other warrior-heroes — already killed by me; do not be distressed, fight — you shall conquer your rivals in battle. | ☐ | ☐ | ☐ |
 |  | 11.35 | Trembling, Arjuna bows and speaks in a faltering voice | Sañjaya said: Hearing these words of Keśava, the crowned Arjuna, trembling and greatly afraid, folded his palms and, bowing again, spoke to Kṛṣṇa with faltering voice. | ☐ | ☐ | ☐ |
-|  | 11.36 | The world rejoices in your glory | Arjuna said: It is fitting, Hṛṣīkeśa, that the world rejoices and delights in your glory; the rākṣasas flee in fear in all directions, and the hosts of siddhas bow to you. | ☐ | ☐ | ☐ |
+|  | 11.36 | Arjuna praises: the world delights in your glory | Arjuna said: It is fitting, Hṛṣīkeśa, that the world rejoices and delights in your glory; the rākṣasas flee in fear in all directions, and the hosts of siddhas bow to you. | ☐ | ☐ | ☐ |
 |  | 11.37 | Why should they not bow to you? | Why should they not bow to you, O great soul, greater than Brahmā, the primal creator — O infinite Lord of gods, abode of the universe; you are the imperishable, and that which is being, non-being … | ☐ | ☐ | ☐ |
 |  | 11.38 | You are the primal God, the ancient person | You are the primal God, the ancient Person, the supreme refuge of this universe; you are the knower and the known, the supreme abode; by you this universe is pervaded, O infinite form. | ☐ | ☐ | ☐ |
 |  | 11.39 | You are Vāyu, Yama, Agni and the moon | You are wind, Yama, fire, Varuṇa, the moon, and the progenitor — and the great grandsire; I bow to you a thousand times — again and yet again I bow to you. | ☐ | ☐ | ☐ |
@@ -578,7 +578,7 @@ want them to survive a regeneration.
 |  | 11.48 | Not by Vedas or austerities can my form be seen | Not by the study of the Vedas and sacrifices, nor by gifts, rites or fierce austerities, can I be seen in this form in the world of men — by any but you, O prince of the Kurus. | ☐ | ☐ | ☐ |
 |  | 11.49 | Do not fear; behold my form again | Do not be afraid or bewildered at the sight of this terrible form of mine; free from fear, with a glad heart, behold once more this very form of mine. | ☐ | ☐ | ☐ |
 |  | 11.50 | Vāsudeva shows his own form again | Sañjaya said: Having spoken thus to Arjuna, Vāsudeva again showed his own form, and the great soul comforted the frightened Arjuna, once more in his gracious appearance. | ☐ | ☐ | ☐ |
-|  | 11.51 | Now I am composed and restored | Arjuna said: Seeing this your gracious human form, O Janārdana, I am now composed and restored to my own nature. | ☐ | ☐ | ☐ |
+|  | 11.51 | Arjuna says: seeing your human form, I am calm | Arjuna said: Seeing this your gracious human form, O Janārdana, I am now composed and restored to my own nature. | ☐ | ☐ | ☐ |
 |  | 11.52 | Even the gods long to see this form | The Blessed Lord said: This form of mine that you have seen is very hard to see; even the gods ever long to see this form. | ☐ | ☐ | ☐ |
 |  | 11.53 | Not by Vedas, austerity or gifts can I be seen thus | Neither through the Vedas, nor austerity, nor gifts, nor worship can I be seen in this form, as you have seen me. | ☐ | ☐ | ☐ |
 |  | 11.54 | By undivided devotion know, see and enter me | But through single-pointed devotion I can be known, seen and entered in truth, O Arjuna, in this very form, O scorcher of foes. | ☐ | ☐ | ☐ |
@@ -589,7 +589,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 12.01 | Who excels: your devotees or the unmanifest’s seekers? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the best knowers of yoga? | ☐ | ☐ | ☐ |
+|  | 12.01 | Arjuna asks: devotees of you or the unmanifest? | Arjuna said: Those devotees who, ever united, worship you — and those who worship the imperishable unmanifest — which of these are the best knowers of yoga? | ☐ | ☐ | ☐ |
 |  | 12.02 | I deem devotees of supreme faith most united | The Blessed Lord said: Those who, fixing their minds on me, ever united, worship me with supreme faith — them I deem the most yoked. | ☐ | ☐ | ☐ |
 |  | 12.03 | Some worship the imperishable unmanifest | But those who worship the imperishable, the indefinable, the unmanifest — the all-pervading, unthinkable, unchanging, immovable, eternal — | ☐ | ☐ | ☐ |
 |  | 12.04 | Self-controlled, equal, caring for all, they reach me | — controlling all the senses, of equal mind everywhere, rejoicing in the welfare of all beings — they too reach me. | ☐ | ☐ | ☐ |
@@ -675,7 +675,7 @@ want them to survive a regeneration.
 |  | 14.18 | Sattva rises, rajas stays midway, tamas descends | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, sunk in the lowest qualities, go downward. | ☐ | ☐ | ☐ |
 |  | 14.19 | Seeing guṇas act, knowing beyond, one reaches me | When the seer perceives no agent other than the guṇas, and knows what is beyond them, he attains my being. | ☐ | ☐ | ☐ |
 |  | 14.20 | Beyond guṇas, free of birth and death, one is immortal | Transcending these three guṇas that give rise to the body, freed from birth, death, old age and sorrow, the embodied one tastes immortality. | ☐ | ☐ | ☐ |
-|  | 14.21 | What marks the guṇa-free; how do they act and cross? | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
+|  | 14.21 | Arjuna asks the marks of one beyond the guṇas | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
 |  | 14.22 | He neither hates nor craves light, action or delusion | The Blessed Lord said: He who neither hates illumination, activity and delusion when they arise, nor longs for them when they cease, O Pāṇḍava, | ☐ | ☐ | ☐ |
 |  | 14.23 | Unmoved, he knows that the guṇas alone are acting | — seated as one indifferent, unshaken by the guṇas, thinking 'the guṇas act' and abiding unmoved — | ☐ | ☐ | ☐ |
 |  | 14.24 | Even in pleasure and pain; clod, stone and gold alike | — equal in pleasure and pain, self-abiding, to whom a clod, stone and gold are alike, equal to the pleasant and unpleasant, firm, equal in blame and praise of oneself — | ☐ | ☐ | ☐ |
@@ -744,7 +744,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 17.01 | Faithful worship ignoring scripture: which guṇa? | Arjuna said: Those who, casting aside the ordinance of scripture, worship with faith — what is their state, O Kṛṣṇa? Is it sattva, rajas or tamas? | ☐ | ☐ | ☐ |
+|  | 17.01 | Arjuna asks: what guṇa shapes unscriptural faith? | Arjuna said: Those who, casting aside the ordinance of scripture, worship with faith — what is their state, O Kṛṣṇa? Is it sattva, rajas or tamas? | ☐ | ☐ | ☐ |
 |  | 17.02 | Hear of threefold faith born of one’s nature | The Blessed Lord said: The faith of embodied beings is threefold, born of their own nature — sāttvic, rājasic and tāmasic; hear of it. | ☐ | ☐ | ☐ |
 |  | 17.03 | As a person’s faith is, so is the person | The faith of each is in accord with his own being, O Bhārata; a man is made of his faith — as is his faith, so is he. | ☐ | ☐ | ☐ |
 |  | 17.04 | Each worships gods, yakṣas or spirits by their nature | The sāttvic worship the gods; the rājasic the yakṣas and rākṣasas; and others — the tāmasic — worship ghosts and the hosts of spirits. | ☐ | ☐ | ☐ |
@@ -778,7 +778,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 18.01 | I wish to know sannyāsa, tyāga and their difference | Arjuna said: I wish to know the truth of renunciation, O mighty-armed one, and of abandonment, O Hṛṣīkeśa, and the difference between the two, O slayer of Keśin. | ☐ | ☐ | ☐ |
+|  | 18.01 | Arjuna asks the truth of sannyāsa and tyāga | Arjuna said: I wish to know the truth of renunciation, O mighty-armed one, and of abandonment, O Hṛṣīkeśa, and the difference between the two, O slayer of Keśin. | ☐ | ☐ | ☐ |
 |  | 18.02 | Sannyāsa drops desire-led acts; tyāga drops all fruits | The Blessed Lord said: The wise call the giving up of desired actions renunciation; the abandonment of all fruits of action the wise call tyāga. | ☐ | ☐ | ☐ |
 |  | 18.03 | Some reject action; others retain sacrifice and gifts | Some wise men say action is to be given up as evil; others say sacrifice, gift and austerity are not to be given up. | ☐ | ☐ | ☐ |
 |  | 18.04 | Hear my conclusion: tyāga is of three kinds | Hear my certain conclusion on tyāga, O best of the Bhāratas; for tyāga, O tiger among men, is declared to be of three kinds. | ☐ | ☐ | ☐ |
@@ -850,8 +850,8 @@ want them to survive a regeneration.
 |  | 18.70 | One who studies this dialogue worships me by knowledge | And he who studies this sacred dialogue of ours — by him I am worshipped with the sacrifice of knowledge; so I deem. | ☐ | ☐ | ☐ |
 |  | 18.71 | The faithful listener is freed | Even the man who hears it with faith, without carping — freed, he attains the auspicious worlds of the virtuous. | ☐ | ☐ | ☐ |
 |  | 18.72 | Did you listen attentively? Has your delusion gone? | Has this been heard by you, O Pārtha, with a one-pointed mind? Has your delusion of ignorance been destroyed, O Dhanañjaya? | ☐ | ☐ | ☐ |
-|  | 18.73 | My delusion is gone; memory restored; I shall act | Arjuna said: Destroyed is my delusion; I have gained memory by your grace, O Acyuta; I stand firm, my doubt gone — I will do your word. | ☐ | ☐ | ☐ |
-|  | 18.74 | Thus I heard this wondrous dialogue | Sañjaya said: Thus I heard the wondrous, thrilling dialogue of Vāsudeva and the great-souled Pārtha. | ☐ | ☐ | ☐ |
+|  | 18.73 | Arjuna says: delusion gone, I shall do your word | Arjuna said: Destroyed is my delusion; I have gained memory by your grace, O Acyuta; I stand firm, my doubt gone — I will do your word. | ☐ | ☐ | ☐ |
+|  | 18.74 | Sañjaya says: thus I heard their wondrous dialogue | Sañjaya said: Thus I heard the wondrous, thrilling dialogue of Vāsudeva and the great-souled Pārtha. | ☐ | ☐ | ☐ |
 |  | 18.75 | By Vyāsa’s grace I heard this yoga straight from Kṛṣṇa | By the grace of Vyāsa I heard this supreme secret, this yoga, directly from Kṛṣṇa, the Lord of yoga, as he himself spoke. | ☐ | ☐ | ☐ |
 |  | 18.76 | Recalling this sacred dialogue, I thrill with joy | Remembering again and again this wondrous, holy dialogue of Keśava and Arjuna, O king, I rejoice again and again. | ☐ | ☐ | ☐ |
 |  | 18.77 | Remembering that form, I rejoice again | And remembering again and again that most wondrous form of Hari, my wonder is great, O king — and I rejoice again and again. | ☐ | ☐ | ☐ |
