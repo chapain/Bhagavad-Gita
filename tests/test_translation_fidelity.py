@@ -568,7 +568,7 @@ class IvaLiteralAudit(unittest.TestCase):
     def test_qualifiers_survive_in_reviewed_verses(self):
         # 1.30 and 3.02 express seeming; 18.38 compares happiness to poison.
         for ref, expected in {
-            "1.30": {"en": "seems to reel", "ne": "घुमेझैँ", "hi": "मानो"},
+            "1.30": {"en": "seems to reel", "ne": "रिँगाएझैँ", "hi": "मानो"},
             "3.02": {"en": "seem to confuse", "ne": "मानौँ", "hi": "मानो"},
             "18.38": {"en": "like poison", "ne": "विषझैँ", "hi": "विष के समान"},
         }.items():
