@@ -297,9 +297,9 @@ ok(ch1Varna.titles.en === 'Adharma leads to varṇa mixing'
    && reviewedPage(1).includes(ch1Varna.titles.en),
    '1.41 labels the stated varṇa consequence without importing fear ×3');
 const ch2Intellect = reviewedPart(2,'2.53');
-ok(ch2Intellect.titles.en === 'Śruti-tossed intellect, steadied in samādhi, wins yoga'
-   && ch2Intellect.titles.ne === 'श्रुतिले विचलित तिम्रो बुद्धि समाधिमा स्थिर हुँदा योग पाउनेछौ'
-   && ch2Intellect.titles.hi === 'श्रुतियों से विचलित तुम्हारी बुद्धि समाधि में स्थिर हो तो योग पाओगे'
+ok(ch2Intellect.titles.en === 'Intellect steady in samādhi attains yoga'
+   && ch2Intellect.titles.ne === 'समाधिमा स्थिर बुद्धिले योग पाउँछ'
+   && ch2Intellect.titles.hi === 'समाधि में स्थिर बुद्धि योग पाती है'
    && ch2Intellect.descs.en.includes('intellect')
    && reviewedPage(2).includes(ch2Intellect.titles.en),
    '2.53 identifies buddhi as intellect in all three titles');
