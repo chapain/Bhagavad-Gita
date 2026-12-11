@@ -207,9 +207,9 @@
         {
           "range": "1.02–1.02",
           "titles": {
-            "en": "Seeing the Pāṇḍava formation, Duryodhana nears Droṇa",
-            "ne": "पाण्डव व्यूह देखेर दुर्योधन द्रोणाचार्यकहाँ पुग्छन्",
-            "hi": "पांडव व्यूह देख दुर्योधन द्रोणाचार्य के पास जाते हैं"
+            "en": "Sañjaya says: seeing the army, Duryodhana nears Droṇa",
+            "ne": "सञ्जय भन्छन्: पाण्डव व्यूह देखेर दुर्योधन द्रोणाचार्यकहाँ पुग्छन्",
+            "hi": "संजय कहते हैं: पांडव व्यूह देखकर दुर्योधन द्रोणाचार्य के पास जाते हैं"
           },
           "descs": {
             "en": "Duryodhana sees the Pāṇḍava army drawn up for battle and goes to his teacher Droṇa.",
@@ -3778,9 +3778,9 @@
         {
           "range": "1.24–1.24",
           "titles": {
-            "en": "Kṛṣṇa places the chariot between the armies",
-            "ne": "कृष्ण दुवै सेनाको बीचमा रथ राख्नुहुन्छ",
-            "hi": "कृष्ण रथ को दोनों सेनाओं के बीच रखते हैं"
+            "en": "Sañjaya says: Kṛṣṇa halts the chariot between armies",
+            "ne": "सञ्जय भन्छन्: कृष्ण दुवै सेनाको बीचमा रथ राख्नुहुन्छ",
+            "hi": "संजय कहते हैं: कृष्ण रथ को दोनों सेनाओं के बीच रखते हैं"
           },
           "descs": {
             "en": "Kṛṣṇa drives the finest of chariots to the middle, between the armies.",
@@ -4113,7 +4113,7 @@
         "hi": "स्वजनों को देखकर अर्जुन विचलित होते हैं"
       },
       "descs": {
-        "en": "Seeing teachers, kinsmen, and friends on both sides, compassion turns physical: his limbs fail, his mouth dries, his bow slips, and his mind reels.",
+        "en": "Seeing teachers, kinsmen, and friends on both sides, compassion turns physical: his limbs give way, his mouth goes dry, his bow slips, and his mind reels.",
         "ne": "दुवैतर्फ गुरु, आफन्त र मित्र देख्दा करुणा बढ्छ र शरीर-मन डगमगाउँछन्—अङ्ग शिथिल हुन्छन्, मुख सुक्छ, गाण्डीव खस्छ र चित्त अस्थिर हुन्छ।",
         "hi": "दोनों ओर गुरु, स्वजन और मित्र देखकर करुणा उमड़ती है और शरीर-मन डगमगा जाते हैं—अंग शिथिल होते हैं, मुँह सूखता है, गांडीव छूटता है और चित्त अस्थिर हो जाता है।"
       },
@@ -4456,9 +4456,9 @@
         {
           "range": "1.28–1.28",
           "titles": {
-            "en": "Seeing his kin, Arjuna is moved by compassion",
-            "ne": "आफन्तहरूलाई देखेर अर्जुन करुणा र शोकले भरिन्छन्",
-            "hi": "स्वजनों को देखकर अर्जुन करुणा और शोक से भरते हैं"
+            "en": "Seeing his kin, Arjuna speaks with compassion",
+            "ne": "आफन्त देखेर करुणा र शोकमग्न अर्जुन बोल्छन्",
+            "hi": "स्वजनों को देख करुणा और शोक से भर अर्जुन बोलते हैं"
           },
           "descs": {
             "en": "Overcome by deep compassion and sorrowing, Arjuna says: O Kṛṣṇa, seeing my own kinsmen gathered here eager to fight—",
@@ -4620,8 +4620,8 @@
               ],
               "lits": {
                 "en": "Overwhelmed with profound compassion and grieving, he spoke — Arjuna said: “Seeing these my own people, O Kṛṣṇa, standing here eager for battle…”",
-                "ne": "गहिरो करुणाले भरिएर, शोक गर्दै, उनले भने — अर्जुनले भने: “मेरा यी आफ्नै मानिसहरूलाई देखेर, हे कृष्ण, यहाँ युद्धका लागि उभिएका…”",
-                "hi": "गहन करुणा से भरकर, शोक करते हुए, उन्होंने कहा — अर्जुन ने कहा: “मेरे इन अपने लोगों को देखकर, हे कृष्ण, यहाँ युद्ध के लिए खड़े…”"
+                "ne": "गहिरो करुणाले भरिएर, शोक गर्दै, उनले भने — अर्जुनले भने: “यी मेरा स्वजनहरूलाई देखेर, हे कृष्ण, यहाँ युद्धका लागि उभिएका…”",
+                "hi": "गहन करुणा से भरकर, शोक करते हुए, उन्होंने कहा — अर्जुन ने कहा: “अपने इन स्वजनों को देखकर, हे कृष्ण, यहाँ युद्ध के लिए खड़े…”"
               },
               "paras": {
                 "en": "Filled with deep pity and grief, Arjuna said: “O Kṛṣṇa, seeing my own family before me, ready to fight…”",
@@ -4634,13 +4634,13 @@
         {
           "range": "1.29–1.29",
           "titles": {
-            "en": "My limbs fail and my mouth dries",
-            "ne": "मेरा अङ्ग शिथिल हुन्छन् र मुख सुक्छ",
-            "hi": "मेरे अंग शिथिल होते हैं और मुँह सूखता है"
+            "en": "My limbs are failing and my mouth is drying up",
+            "ne": "मेरा अङ्गहरू शिथिल हुँदैछन् र मुख सुक्दैछ",
+            "hi": "मेरे अंग शिथिल हो रहे हैं और मुँह सूख रहा है"
           },
           "descs": {
-            "en": "—my limbs sink down, my mouth dries up, my body trembles, and my hair stands on end.",
-            "ne": "—मेरा अङ्गहरू शिथिल हुन्छन्, मुख सुक्छ, मेरो शरीरमा कम्पन आउँछ र रौँ ठाडा हुन्छन्।",
+            "en": "—my limbs are failing, my mouth is drying up, my body is trembling, and my hair stands on end.",
+            "ne": "—मेरा अङ्गहरू शिथिल हुँदैछन्, मुख सुक्दैछ, शरीरमा कम्पन भइरहेछ र रौँ ठाडा भइरहेछन्।",
             "hi": "—मेरे अंग शिथिल हो रहे हैं, मुख सूख रहा है, मेरे शरीर में कंपन हो रहा है और रोंगटे खड़े हो रहे हैं।"
           },
           "sutras": [
@@ -4783,14 +4783,14 @@
                 }
               ],
               "lits": {
-                "en": "“My limbs fail, my mouth dries up, trembling runs through my body, and my hair stands on end.”",
-                "ne": "“मेरा अङ्गहरू शिथिल हुन्छन्, मेरो मुख सुक्छ, मेरो शरीर काँप्छ, र मेरा रौँ ठाडा हुन्छन्।”",
-                "hi": "“मेरे अंग शिथिल होते हैं, मेरा मुँह सूखता है, मेरे शरीर में कंपन होता है, और मेरे रोंगटे खड़े हो जाते हैं।”"
+                "en": "“My limbs are failing, my mouth is drying up, trembling arises in my body, and my hair stands on end.”",
+                "ne": "“मेरा अङ्गहरू शिथिल हुँदैछन्, मेरो मुख सुक्दैछ, मेरो शरीरमा कम्पन भइरहेछ, र रौँ ठाडा भइरहेछन्।”",
+                "hi": "“मेरे अंग शिथिल हो रहे हैं, मेरा मुँह सूख रहा है, मेरे शरीर में कंपन हो रहा है, और मेरे रोंगटे खड़े हो रहे हैं।”"
               },
               "paras": {
-                "en": "“My limbs give way, my mouth goes dry, my whole body trembles, and my hair bristles with dread.”",
-                "ne": "“सारा जीउ गलेको छ, मुख सुकेको छ, शरीरभरि कम्पन फैलिन्छ र शरीरका रौँ ठाडा हुन्छन्।”",
-                "hi": "“सारा बदन ढीला पड़ गया है, मुँह सूख रहा है, शरीर थरथरा रहा है और डर से रोंगटे उठ रहे हैं।”"
+                "en": "“My limbs are giving way, my mouth is going dry, my whole body is trembling, and my hair is standing on end.”",
+                "ne": "“मेरा हातगोडा गल्दैछन्, मुख सुक्दैछ, सारा जिउ थरथर काँपिरहेछ र रौँ ठाडा भइरहेछन्।”",
+                "hi": "“मेरे अंग ढीले पड़ रहे हैं, मुँह सूख रहा है, सारा शरीर थरथरा रहा है और रोंगटे खड़े हो रहे हैं।”"
               }
             }
           ]
@@ -4798,9 +4798,9 @@
         {
           "range": "1.30–1.30",
           "titles": {
-            "en": "My Gāṇḍīva slips; my mind reels",
-            "ne": "मेरो गाण्डीव चिप्लिन्छ र मन घुमेजस्तो हुन्छ",
-            "hi": "मेरा गाण्डीव सरकता है और मन घूमता-सा लगता है"
+            "en": "My Gāṇḍīva is slipping; my mind is reeling",
+            "ne": "मेरो गाण्डीव चिप्लिँदैछ र मन चकराएझैँ छ",
+            "hi": "मेरा गांडीव फिसल रहा है; मन मानो चकरा रहा है"
           },
           "descs": {
             "en": "Gāṇḍīva slips from my hand, my skin burns all over, I cannot remain standing, and my mind seems to whirl.",
@@ -4961,14 +4961,14 @@
                 }
               ],
               "lits": {
-                "en": "“The Gāṇḍīva slips from my hand, my skin burns; I cannot stand still, and my mind seems to reel.”",
+                "en": "“The Gāṇḍīva slips from my hand, my skin burns; I cannot remain standing, and my mind seems to reel.”",
                 "ne": "“गाण्डीव मेरो हातबाट चिप्लिन्छ, छाला पोल्छ; म उभिन सक्दिनँ, र मेरो मन चकराएझैँ हुन्छ।”",
                 "hi": "“गांडीव मेरे हाथ से फिसलता है, मेरी त्वचा जलती है; मैं खड़ा नहीं रह पाता, और मेरा मन मानो घूम रहा है।”"
               },
               "paras": {
-                "en": "“Gāṇḍīva falls from my hand, my skin burns; I can hardly stand, and my mind is spinning out of control.”",
-                "ne": "“हातबाट गाण्डीव खस्न थाल्यो, शरीर पोल्दै छ; अब त उभिनै मुस्किल भयो, मन पनि चकराइरहेछ।”",
-                "hi": "“धनुष हाथ से फिसल रहा है, त्वचा जल रही है। पैर जमते ही नहीं, और मन जगह पर टिकता ही नहीं।”"
+                "en": "“Gāṇḍīva is slipping from my hand, my skin is burning; I can hardly stand, and my mind is spinning.”",
+                "ne": "“हातबाट गाण्डीव खस्न थाल्यो, छाला पोल्दै छ; अब त उभिनै मुस्किल भयो, मन पनि चकराइरहेछ।”",
+                "hi": "“धनुष हाथ से फिसल रहा है, त्वचा जल रही है; पैर जमते ही नहीं, और मन मानो चकरा रहा है।”"
               }
             }
           ]
@@ -7645,9 +7645,9 @@
         {
           "range": "1.47–1.47",
           "titles": {
-            "en": "Grief-stricken, Arjuna lays down his bow and sits",
-            "ne": "शोकले व्यथित अर्जुन धनुष-बाण त्यागेर रथमा बस्छन्",
-            "hi": "शोक से व्यथित अर्जुन धनुष-बाण छोड़ रथ में बैठते हैं"
+            "en": "Sañjaya says: grieving, Arjuna drops his bow and sits",
+            "ne": "सञ्जय भन्छन्: शोकले व्यथित अर्जुन धनुष-बाण त्यागेर रथमा बस्छन्",
+            "hi": "संजय कहते हैं: शोक से व्यथित अर्जुन धनुष-बाण छोड़ रथ में बैठते हैं"
           },
           "descs": {
             "en": "Having spoken, he sits down in the chariot, drops his bow and arrows, overwhelmed with grief — the stage is set for the teaching.",

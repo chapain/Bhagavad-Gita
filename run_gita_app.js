@@ -338,9 +338,9 @@ ok(ch3Enemy.titles.en === 'What drives sin? Desire and anger veil wisdom'
    && reviewedPage(3).includes(ch3Enemy.titles.en),
    'chapter 3 retains the all-devouring enemy and its correct thematic location ×3');
 const ch4BirthPart = reviewedPart(4,'4.05');
-ok(ch4BirthPart.titles.en === 'I know all our past births'
-   && ch4BirthPart.titles.ne === 'म हाम्रा सबै पूर्वजन्म जान्दछु'
-   && ch4BirthPart.titles.hi === 'मैं हमारे सभी पूर्वजन्म जानता हूँ'
+ok(ch4BirthPart.titles.en === 'The Lord says: I know all our past births'
+   && ch4BirthPart.titles.ne === 'भगवान् भन्नुहुन्छ: म हाम्रा सबै पूर्वजन्म जान्दछु'
+   && ch4BirthPart.titles.hi === 'भगवान कहते हैं: मैं हमारे सभी पूर्वजन्म जानता हूँ'
    && reviewedPage(4).includes(ch4BirthPart.titles.en),
    'chapter 4 reviewed birth pearl survives regrouping unchanged ×3');
 const ch5Verse = reviewedPart(5,'5.19'), ch5Paths = reviewedPart(5,'5.04');
@@ -354,7 +354,7 @@ ok(ch5Verse.titles.en === 'Equanimity conquers the world of birth and death'
 const ch6Meditation = reviewedTheme(6,'6.10'), ch6Resolve = reviewedPart(6,'6.23');
 const ch6FormerLife = reviewedPart(6,'6.43'), ch6Renunciation = reviewedPart(6,'6.01');
 ok(ch6Meditation.titles.en === 'Meditation: solitude, posture, focus and peace'
-   && ch6Renunciation.titles.en === 'He who acts without fruit-seeking: renouncer and yogi'
+   && ch6Renunciation.titles.en === 'The Lord says: selfless doer is renouncer and yogi'
    && ch6Resolve.titles.en === 'Yoga: separation from suffering; practise with resolve'
    && ch6Resolve.descs.ne.includes('निराश नभई') && ch6Resolve.descs.hi.includes('निराश हुए बिना')
    && ch6FormerLife.titles.en === 'He regains the insight of his former life'

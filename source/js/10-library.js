@@ -124,7 +124,7 @@ function meterText(s){
 }
 /* @build-omit What a verse answers to: its number, both scripts, all three translations and
    paraphrases, the title it is filed under, and every word gloss. The glosses
-   and the part title are why "not hating" or "My limbs fail" can find a verse:
+   and the part title are why "not hating" or "My limbs are failing" can find a verse:
    a reader remembers a phrase from the word-by-word row as often as from the
    translation, and a study edition should not make them guess which column. */
 function verseSearchText(v, part){
