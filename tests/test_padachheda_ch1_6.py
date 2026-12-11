@@ -40,7 +40,7 @@ REVIEWED = json.loads(r'''{
     "lits": {
       "en": "Sañjaya said: Having spoken thus on the battlefield, Arjuna sat down on the seat of the chariot, casting aside his bow and arrows, his mind overwhelmed with grief.",
       "ne": "सञ्जयले भने: युद्धभूमिमा यसरी बोलेर, अर्जुन रथको आसनमा बसे, धनुष-बाण त्यागेर, मन शोकले भरिएको।",
-      "hi": "संजय ने कहा: युद्धभूमि में ऐसा कहकर, अर्जुन रथ के आसन पर बैठ गया, धनुष-बाण त्यागकर, मन शोक से भरा हुआ।"
+      "hi": "संजय ने कहा: युद्धभूमि में ऐसा कहकर, अर्जुन रथ के आसन पर बैठ गए, धनुष-बाण त्यागकर, मन शोक से भरा हुआ।"
     },
     "flow_text": [
       [
@@ -172,8 +172,8 @@ REVIEWED = json.loads(r'''{
     ],
     "lits": {
       "en": "Whoever regards this as the killer, and whoever thinks it is killed — both of them do not know: it does not kill, nor is it killed.",
-      "ne": "जसले आत्माले मार्छ भनी ठान्छ र जसले आत्मा मारिन्छ भनी ठान्छ — दुवै साँच्चै बुझ्दैनन्: यसले न मार्छ न मारिन्छ।",
-      "hi": "जो आत्मा को मारने वाला समझता है, और जो आत्मा मारा जाता है समझता है — दोनों सचमुच नहीं जानते: यह न मारता है, न मारा जाता है।"
+      "ne": "जसले आत्माले मार्छ भनी ठान्छ र जसले आत्मा मारिन्छ भनी ठान्छ — दुवै साँच्चै बुझ्दैनन्: यो न मार्छ न मारिन्छ।",
+      "hi": "जो आत्मा को मारने वाला समझता है, और जो इसे मरा हुआ मानता है — दोनों सचमुच नहीं जानते: यह न मारती है, न मारी जाती है।"
     },
     "flow_text": [
       [
@@ -216,7 +216,7 @@ REVIEWED = json.loads(r'''{
     "lits": {
       "en": "It is never born, never dies; having been, it will never again cease to be. Unborn, eternal, everlasting and ancient — it is not slain when the body is slain.",
       "ne": "यो कहिल्यै जन्मँदैन, कहिल्यै मर्दैन; भएपछि यो फेरि कहिल्यै नहुने होइन। अजन्मा, नित्य, शाश्वत र पुरातन — शरीर मारिए पनि यो मारिँदैन।",
-      "hi": "यह कभी जन्मता नहीं, कभी मरता नहीं; होकर यह फिर कभी न होने वाला नहीं है। अजन्मा, नित्य, शाश्वत और पुरातन — शरीर मारे जाने पर यह नहीं मारा जाता।"
+      "hi": "यह कभी जन्मती नहीं, कभी मरती नहीं; होकर यह फिर कभी न होने वाली नहीं है। अजन्मा, नित्य, शाश्वत और पुरातन — शरीर मारे जाने पर भी यह नहीं मारी जाती।"
     },
     "flow_text": [
       [
@@ -547,8 +547,7 @@ REVIEWED = json.loads(r'''{
       ]
     ]
   }
-}
-''')
+}''')
 
 
 class ChapterOneToSixPadachhedaTests(unittest.TestCase):
