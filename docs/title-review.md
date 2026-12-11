@@ -121,7 +121,7 @@ want them to survive a regeneration.
 |  | 2.14 | Endure passing heat and cold, pleasure and pain | The contacts of the senses with their objects, O son of Kuntī, give cold and heat, pleasure and pain; they come and go, impermanent — endure them, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 2.15 | The steady one is fit for immortality | The man whom these cannot disturb, O bull among men — the wise one who is equal in pleasure and pain — he is fit for immortality. | ☐ | ☐ | ☐ |
 |  | 2.16 | The unreal has no being; the real never ceases | The unreal has no being; the real never ceases to be. The truth of both is seen by the seers of the essence. | ☐ | ☐ | ☐ |
-|  | 2.17 | The imperishable pervades all | Know that to be imperishable by which all this is pervaded. No one can bring about the destruction of that inexhaustible one. | ☐ | ☐ | ☐ |
+|  | 2.17 | The imperishable pervades all; none can destroy it | Know that to be imperishable by which all this is pervaded. No one can bring about the destruction of that inexhaustible one. | ☐ | ☐ | ☐ |
 |  | 2.18 | Bodies perish, but the embodied Self is eternal | These bodies of the eternal, indestructible, immeasurable embodied Self are said to have an end; therefore fight, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 2.19 | The Self neither kills nor is killed | Whoever regards this as the killer, and whoever thinks it is killed — both of them do not know: it does not kill, nor is it killed. | ☐ | ☐ | ☐ |
 |  | 2.20 | The Self is never born and never dies | It is never born, never dies; having been, it will never again cease to be. Unborn, eternal, everlasting and ancient — it is not slain when the body is slain. | ☐ | ☐ | ☐ |
@@ -134,7 +134,7 @@ want them to survive a regeneration.
 |  | 2.27 | Death is certain for the born; birth for the dead | For death is certain for the born, and birth is certain for the dead. Therefore, in an unavoidable matter, you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.28 | Beings are unmanifest at the beginning and end | All beings are unmanifest in their beginning, manifest in their middle, and unmanifest again in their end. What is there to lament, O Bhārata? | ☐ | ☐ | ☐ |
 |  | 2.29 | The Self is wondrous, yet hard to know | One sees the Self as a wonder, another speaks of it as a wonder, and another hears of it as a wonder; yet someone does not know it even after hearing. | ☐ | ☐ | ☐ |
-|  | 2.30 | Grieve for no being | The embodied Self in the body of everyone is eternally inviolable, O Bhārata. Therefore you should not grieve for any being. | ☐ | ☐ | ☐ |
+|  | 2.30 | The Self is ever inviolable; grieve for no being | The embodied Self in the body of everyone is eternally inviolable, O Bhārata. Therefore you should not grieve for any being. | ☐ | ☐ | ☐ |
 |  | 2.31 | For a kṣatriya, nothing is better than a righteous war | Considering also your own dharma, you should not waver; for a kṣatriya, nothing is better than a righteous war. | ☐ | ☐ | ☐ |
 |  | 2.32 | A righteous war is an open gate to heaven | Happy are the kṣatriyas, O Pārtha, who obtain such a war — come of its own accord, an open door to heaven. | ☐ | ☐ | ☐ |
 |  | 2.33 | Abandoning your duty in battle, you incur sin | But if you do not wage this righteous war, then, abandoning your own dharma and your glory, you will incur sin. | ☐ | ☐ | ☐ |
@@ -148,8 +148,8 @@ want them to survive a regeneration.
 |  | 2.41 | A resolute intellect has one aim | The intellect of the resolute is single and one-pointed here, O joy of the Kurus; but the intellects of the irresolute branch out endlessly. | ☐ | ☐ | ☐ |
 |  | 2.42 | The unwise speak flowery words and say “nothing else” | The unwise, delighting in Vedic pronouncements, O Pārtha, saying “there is nothing else,” speak this flowery speech — | ☐ | ☐ | ☐ |
 |  | 2.43 | Seeking heaven, they praise rites for joy and power | — desire-filled and seeking heaven, they speak of what gives birth as the fruit of action and abounds in special rites directed toward enjoyment and power. | ☐ | ☐ | ☐ |
-|  | 2.44 | No samādhi for the scattered | For those attached to pleasure and power, whose minds are carried away by such words, the one-pointed intellect of samādhi is not established. | ☐ | ☐ | ☐ |
-|  | 2.45 | Rise above the three guṇas | The Vedas deal with the three guṇas; rise above the three guṇas, O Arjuna — free from the pairs of opposites, ever established in sattva, beyond gain and keeping, self-possessed. | ☐ | ☐ | ☐ |
+|  | 2.44 | A mind attached to pleasure cannot steady in samādhi | For those attached to pleasure and power, whose minds are carried away by such words, the one-pointed intellect of samādhi is not established. | ☐ | ☐ | ☐ |
+|  | 2.45 | Vedas deal with the three guṇas; rise above them | The Vedas deal with the three guṇas; rise above the three guṇas, O Arjuna — free from the pairs of opposites, ever established in sattva, beyond gain and keeping, self-possessed. | ☐ | ☐ | ☐ |
 |  | 2.46 | To the knower, Vedas are like a well amid a flood | As much use as a well is when water floods everywhere, so much is all the Veda for a brāhmaṇa of understanding. | ☐ | ☐ | ☐ |
 |  | 2.47 | Your right: action, not fruit; don’t cling to inaction | Your right is to action alone, never to its fruits. Let not the fruits of action be your motive, nor let your attachment be to inaction. | ☐ | ☐ | ☐ |
 |  | 2.48 | Evenness in success and failure is yoga | Established in yoga, perform your actions, casting off attachment, O Dhanañjaya; equal in success and failure — this evenness is called yoga. | ☐ | ☐ | ☐ |
@@ -160,7 +160,7 @@ want them to survive a regeneration.
 |  | 2.53 | The intellect stands firm in samādhi | When your intellect, bewildered by the scriptures, stands firm and unmoved in samādhi, then you will attain yoga. | ☐ | ☐ | ☐ |
 |  | 2.54 | Arjuna asks the marks of steady wisdom | Arjuna said: What is the description of the man of steady wisdom, established in samādhi, O Keśava? How does the steady-minded one speak, how sit, how move? | ☐ | ☐ | ☐ |
 |  | 2.55 | The Lord says: free of desires, content in the Self | The Blessed Lord said: When one casts off all desires of the mind, O Pārtha, and is content in the Self alone through the Self — then one is called steady in wisdom. | ☐ | ☐ | ☐ |
-|  | 2.56 | The steady sage is untroubled in sorrow | One whose mind is untroubled in sorrow and free from longing in joy, from whom passion, fear and anger have departed — that one is the steady-minded sage. | ☐ | ☐ | ☐ |
+|  | 2.56 | Unmoved in sorrow, desireless in joy: steady sage | One whose mind is untroubled in sorrow and free from longing in joy, from whom passion, fear and anger have departed — that one is the steady-minded sage. | ☐ | ☐ | ☐ |
 |  | 2.57 | Unattached, he neither rejoices nor hates | One who is everywhere free from attachment, who neither rejoices nor hates on meeting good or evil — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
 |  | 2.58 | As a tortoise draws its limbs, he withdraws senses | When, like a tortoise drawing in its limbs from all sides, one withdraws the senses from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
 |  | 2.59 | The taste for objects ends on seeing the Supreme | Sense objects fall away from the embodied one who abstains, except for the taste; when one has seen the Supreme, even that taste departs. | ☐ | ☐ | ☐ |
@@ -168,7 +168,7 @@ want them to survive a regeneration.
 |  | 2.61 | Control the senses and sit intent on me | Having restrained them all, the disciplined one should sit intent on Me; for one whose senses are under control, wisdom is firmly set. | ☐ | ☐ | ☐ |
 |  | 2.62 | Contemplation breeds attachment, desire and anger | Brooding on sense objects breeds attachment to them; from attachment arises desire; from desire arises anger. | ☐ | ☐ | ☐ |
 |  | 2.63 | Anger brings delusion, loss of understanding and ruin | From anger comes delusion; from delusion, confusion of memory; from broken memory, the ruin of understanding; and from that ruin, one is destroyed. | ☐ | ☐ | ☐ |
-|  | 2.64 | The self-controlled attain serenity | But one who moves among objects with the senses mastered, free from attraction and aversion, self-controlled — that one attains serenity. | ☐ | ☐ | ☐ |
+|  | 2.64 | Free of love and hate, self-control brings serenity | But one who moves among objects with the senses mastered, free from attraction and aversion, self-controlled — that one attains serenity. | ☐ | ☐ | ☐ |
 |  | 2.65 | In serenity all sorrows cease | In serenity, all sorrows cease for that one; for the intellect of one whose mind is serene quickly becomes steady. | ☐ | ☐ | ☐ |
 |  | 2.66 | Without peace, how can there be happiness? | There is no wisdom for the undisciplined, no meditation for the unsteady; and without meditation there is no peace — how can there be happiness without peace? | ☐ | ☐ | ☐ |
 |  | 2.67 | The mind carries off wisdom like wind a boat | For the mind that follows the wandering senses carries away the understanding, as the wind carries a boat on the waters. | ☐ | ☐ | ☐ |
