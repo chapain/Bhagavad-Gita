@@ -698,7 +698,7 @@ want them to survive a regeneration.
 |  | 15.08 | The soul carries senses as wind carries fragrance | When the lord of the body takes up a body, and when he departs from it, he goes taking these with him, as the wind carries fragrance from its seat. | ☐ | ☐ | ☐ |
 |  | 15.09 | The embodied soul enjoys through mind and senses | Presiding over hearing, sight, touch, taste and smell, and the mind, he enjoys the sense-objects. | ☐ | ☐ | ☐ |
 |  | 15.10 | The wise see the embodied soul; the deluded do not | The deluded do not see him as he departs, dwells, or enjoys, joined with the guṇas; but those with the eye of knowledge see him. | ☐ | ☐ | ☐ |
-|  | 15.11 | Striving yogis see the Self; the undisciplined do not | The striving yogis see him established in the Self; but the undisciplined, though striving, do not see him, lacking true understanding. | ☐ | ☐ | ☐ |
+|  | 15.11 | Yogis see the soul in the Self; undisciplined do not | The striving yogis see him established in the Self; but the undisciplined, though striving, do not see him, lacking true understanding. | ☐ | ☐ | ☐ |
 |  | 15.12 | The light of sun, moon and fire is mine | The light in the sun, which illumines the whole world, and that in the moon and in fire — know that light as mine. | ☐ | ☐ | ☐ |
 |  | 15.13 | I sustain earth’s beings and nourish plants | Entering the earth I sustain all beings with my energy; becoming the sap-laden moon I nourish all herbs. | ☐ | ☐ | ☐ |
 |  | 15.14 | As digestive fire I digest the four kinds of food | Becoming the fire of digestion in the bodies of living beings, joined with the in-breath and out-breath, I digest the four kinds of food. | ☐ | ☐ | ☐ |
