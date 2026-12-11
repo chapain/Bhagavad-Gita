@@ -347,7 +347,7 @@ const ch5Verse = reviewedPart(5,'5.19'), ch5Paths = reviewedPart(5,'5.04');
 ok(ch5Verse.titles.en === 'Equanimity conquers the world of birth and death'
    && ch5Verse.titles.ne.includes('जन्म-मृत्यु') && ch5Verse.titles.hi.includes('जन्म-मृत्यु')
    && ch5Paths.titles.en === 'The unwise distinguish sāṅkhya and yoga'
-   && ch5Paths.titles.ne === 'अज्ञानीले साङ्ख्य र योगलाई भिन्न भन्छन्'
+   && ch5Paths.titles.ne === 'अज्ञानीहरूले साङ्ख्य र योगलाई भिन्न भन्छन्'
    && ch5Paths.titles.hi === 'अज्ञानी सांख्य और योग को भिन्न कहते हैं'
    && reviewedPage(5).includes(ch5Paths.titles.en) && reviewedPage(5).includes(ch5Verse.titles.en),
    'chapter 5 approved path/equanimity pearls stay trilingual and reachable');
@@ -433,7 +433,7 @@ ok(ch16Scripture.descs.ne.includes('शास्त्रविधि छोड�
    'chapter 16 preserves the corrected scripture/destiny pearls while joining the practical exit');
 const ch18Teaching = reviewedTheme(18,'18.67'), ch18Listener = reviewedPart(18,'18.71');
 ok(ch18Teaching.descs.en.includes('lacks austerity or devotion')
-   && ch18Teaching.descs.ne.includes('सुन्न नचाहने') && ch18Teaching.descs.hi.includes('कृष्ण में दोष देखने')
+   && ch18Teaching.descs.ne.includes('सुन्न नचाहने') && ch18Teaching.descs.hi.includes('मुझमें दोष देखने')
    && ch18Listener.titles.en === 'The faithful listener is freed'
    && reviewedPage(18).includes(ch18Teaching.titles.en),
    'chapter 18 preserves the audience conditions, teacher and faithful listener');

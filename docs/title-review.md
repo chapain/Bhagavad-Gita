@@ -431,7 +431,7 @@ want them to survive a regeneration.
 |  | 8.23 | I will declare the time of non-return and return | Now I shall declare, O bull of the Bhāratas, the time in which yogis, departing, do not return, and the time in which they return. | ☐ | ☐ | ☐ |
 |  | 8.24 | Fire and light: the knowers of Brahman reach Brahman | Fire, light, day, the bright fortnight, the six months of the northern course — departing by that path, the knowers of Brahman go to Brahman. | ☐ | ☐ | ☐ |
 |  | 8.25 | Smoke and night: the yogi reaches the moon and returns | Smoke, night, the dark fortnight, the six months of the southern course — attaining the lunar light by that path, the yogi returns. | ☐ | ☐ | ☐ |
-|  | 8.26 | One eternal path returns; the other does not | These two paths, bright and dark, are held to be the eternal paths of the world; by one, one goes without return, by the other one returns again. | ☐ | ☐ | ☐ |
+|  | 8.26 | Two eternal paths: one has no return; one returns | These two paths, bright and dark, are held to be the eternal paths of the world; by one, one goes without return, by the other one returns again. | ☐ | ☐ | ☐ |
 |  | 8.27 | Knowing the two paths, remain steadfast in yoga | Knowing these two paths, O Pārtha, the yogi is never deluded; therefore, at all times be united in yoga, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 8.28 | The yogi transcends merit and reaches the supreme goal | Whatever fruit of merit is declared in the Vedas, sacrifices, austerities and gifts — the yogi, knowing all this, transcends it all and reaches the supreme primeval abode. | ☐ | ☐ | ☐ |
 
@@ -832,7 +832,7 @@ want them to survive a regeneration.
 |  | 18.52 | Solitude, light food, meditation and dispassion | — dwelling in solitude, eating little, controlling speech, body and mind, ever devoted to meditation-yoga, taking refuge in dispassion, | ☐ | ☐ | ☐ |
 |  | 18.53 | Free of ego and possessiveness, one is fit for Brahman | — free from ego, power, pride, desire, anger and possessiveness, tranquil, no longer claiming 'mine' — such a one becomes fit to become Brahman. | ☐ | ☐ | ☐ |
 |  | 18.54 | Serene in Brahman, equal to all, one gains devotion | Become Brahman, serene of soul, he neither grieves nor desires; equal to all beings, he attains supreme devotion to me. | ☐ | ☐ | ☐ |
-|  | 18.55 | Through devotion know me; knowing me, enter me | By that devotion he knows me in truth, who and what I am; then, knowing me in truth, he enters me immediately. | ☐ | ☐ | ☐ |
+|  | 18.55 | Through devotion one knows me; knowing me, enters me | By that devotion he knows me in truth, who and what I am; then, knowing me in truth, he enters me immediately. | ☐ | ☐ | ☐ |
 |  | 18.56 | In my refuge, work brings the eternal by my grace | Performing all actions ever, taking refuge in me, he attains the eternal, imperishable state by my grace. | ☐ | ☐ | ☐ |
 |  | 18.57 | Surrender all actions to me and keep your mind on me | Surrendering all actions to me in thought, making me supreme, resorting to the yoga of discernment, always fix your mind on me. | ☐ | ☐ | ☐ |
 |  | 18.58 | Mind on me crosses hardship; ego’s refusal perishes | With your mind on me, you shall cross all difficulties by my grace; but if from ego you will not listen, you shall be destroyed. | ☐ | ☐ | ☐ |
