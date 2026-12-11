@@ -29,7 +29,7 @@
         {
           "range": "9.01–9.01",
           "titles": {
-            "en": "The Lord says: hear the secret that frees from evil",
+            "en": "The Lord says: I tell the secret that frees from evil",
             "ne": "भगवान् भन्नुहुन्छ: अशुभबाट मुक्त गर्ने गोप्य ज्ञान बताउँछु",
             "hi": "भगवान कहते हैं: अशुभ से मुक्त करने वाला गुह्य ज्ञान बताता हूँ"
           },
@@ -1567,9 +1567,9 @@
         {
           "range": "9.11–9.11",
           "titles": {
-            "en": "The deluded despise me",
-            "ne": "मोहितहरू मलाई हेला गर्छन्",
-            "hi": "मोहित मुझे तुच्छ समझते हैं"
+            "en": "The deluded despise me in human form",
+            "ne": "मूढहरू मानवरूपमा मलाई हेला गर्छन्",
+            "hi": "मूढ़ मानवरूप में मुझे तुच्छ समझते हैं"
           },
           "descs": {
             "en": "The deluded despise me when I take a human form, not knowing my supreme nature as the great Lord of beings.",
@@ -1868,9 +1868,9 @@
         {
           "range": "9.13–9.13",
           "titles": {
-            "en": "The great souls know me as imperishable",
-            "ne": "महात्माहरूले मलाई अक्षर जान्दछन्",
-            "hi": "महात्मा मुझे अक्षर जानते हैं"
+            "en": "Great souls worship me, eternal source of beings",
+            "ne": "महात्माहरू प्राणीका अविनाशी मूल मलाई भज्छन्",
+            "hi": "महात्मा प्राणियों के अविनाशी मूल मुझे भजते हैं"
           },
           "descs": {
             "en": "But the great souls, abiding in the divine nature, worship me with an undivided mind, knowing me as the imperishable origin of beings.",
@@ -3546,7 +3546,7 @@
         {
           "range": "9.23–9.23",
           "titles": {
-            "en": "Those worshipping other gods worship me too",
+            "en": "Those worshipping other gods worship me alone",
             "ne": "अरू देवता पुज्नेहरूले पनि मलाई नै पुज्छन्",
             "hi": "अन्य देवताओं को पूजने वाले भी मुझे ही पूजते हैं"
           },
@@ -4496,7 +4496,7 @@
         {
           "range": "9.29–9.29",
           "titles": {
-            "en": "Equal to all, I dwell in those who worship me",
+            "en": "Equal to all: devotees dwell in me and I in them",
             "ne": "म सबैप्रति समान छु; भक्त ममा र म भक्तमा छु",
             "hi": "मैं सबके प्रति समान हूँ; भक्त मुझमें और मैं भक्त में हूँ"
           },
@@ -5217,7 +5217,7 @@
           "range": "9.33–9.33",
           "titles": {
             "en": "This fleeting, joyless world: worship me",
-            "ne": "यो अनित्य, दुःखमय लोकमा मेरो पूजा गर",
+            "ne": "यो अनित्य, सुखरहित लोकमा मलाई भज",
             "hi": "इस अनित्य, सुखरहित लोक में मेरा भजन कर"
           },
           "descs": {

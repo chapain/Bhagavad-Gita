@@ -440,7 +440,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 9.01 | The Lord says: hear the secret that frees from evil | The Blessed Lord said: To you, who do not find fault, I will declare this profoundest secret — knowledge together with its realization; knowing which, you shall be freed from evil. | ☐ | ☐ | ☐ |
+|  | 9.01 | The Lord says: I tell the secret that frees from evil | The Blessed Lord said: To you, who do not find fault, I will declare this profoundest secret — knowledge together with its realization; knowing which, you shall be freed from evil. | ☐ | ☐ | ☐ |
 |  | 9.02 | Royal knowledge and secret: pure and easy to practise | This is the royal knowledge, the royal secret, the supreme purifier, directly perceived, righteous, very easy to practise, and imperishable. | ☐ | ☐ | ☐ |
 |  | 9.03 | The faithless return to death and rebirth | The men without faith in this dharma, O scorcher of foes, not reaching me, return to the path of death and rebirth. | ☐ | ☐ | ☐ |
 |  | 9.04 | All beings abide in me, yet I am not in them | By me this whole world is pervaded in my unmanifest form; all beings rest in me, but I am not contained in them. | ☐ | ☐ | ☐ |
@@ -450,9 +450,9 @@ want them to survive a regeneration.
 |  | 9.08 | I send all beings forth again and again | Taking hold of my own prakṛti, I send forth again and again this whole host of beings, helpless under the power of nature. | ☐ | ☐ | ☐ |
 |  | 9.09 | Unattached, these acts do not bind me | These actions do not bind me, O Dhanañjaya, for I sit as one indifferent, unattached to these actions. | ☐ | ☐ | ☐ |
 |  | 9.10 | Under my direction nature brings forth the world | Under my supervision, prakṛti brings forth the moving and the unmoving; for this reason, O son of Kuntī, the world revolves. | ☐ | ☐ | ☐ |
-|  | 9.11 | The deluded despise me | The deluded, not knowing my supreme being, the great Lord of beings, despise me wearing a human form. | ☐ | ☐ | ☐ |
+|  | 9.11 | The deluded despise me in human form | The deluded, not knowing my supreme being, the great Lord of beings, despise me wearing a human form. | ☐ | ☐ | ☐ |
 |  | 9.12 | Their hopes, works and knowledge are in vain | Of vain hopes, vain works and vain knowledge, senseless — they cling to the deluding, demoniac and asuric nature. | ☐ | ☐ | ☐ |
-|  | 9.13 | The great souls know me as imperishable | But the great souls, O Pārtha, taking refuge in the divine nature, worship me with undivided mind, knowing me as the imperishable source of beings. | ☐ | ☐ | ☐ |
+|  | 9.13 | Great souls worship me, eternal source of beings | But the great souls, O Pārtha, taking refuge in the divine nature, worship me with undivided mind, knowing me as the imperishable source of beings. | ☐ | ☐ | ☐ |
 |  | 9.14 | My devotees always glorify and worship me | Always glorifying me, striving with firm vows, bowing to me with devotion, ever united — they worship me. | ☐ | ☐ | ☐ |
 |  | 9.15 | Others worship me through the sacrifice of knowledge | And others, worshipping with the sacrifice of knowledge, adore me as one, as distinct, and in many ways as facing everywhere. | ☐ | ☐ | ☐ |
 |  | 9.16 | I am the sacrifice | I am the rite, I am the sacrifice, I am the oblation to the ancestors, I am the herb; I am the mantra, I am the butter, I am the fire, I am the offering. | ☐ | ☐ | ☐ |
@@ -462,13 +462,13 @@ want them to survive a regeneration.
 |  | 9.20 | Soma drinkers seek heaven | The knowers of the three Vedas, drinking soma, purified of sin, worshipping me by sacrifice, pray for the path to heaven; attaining the holy world of Indra, they enjoy the divine pleasures of the … | ☐ | ☐ | ☐ |
 |  | 9.21 | Merit spent, they fall back to earth | Having enjoyed the vast world of heaven, when their merit is exhausted they return to the world of mortals; thus, following the dharma of the three Vedas, desiring desires, they come and go. | ☐ | ☐ | ☐ |
 |  | 9.22 | I bear the welfare of my devotees | To those who worship me, ever united, thinking of me alone — for them, ever devoted, I myself carry what they lack and preserve what they have. | ☐ | ☐ | ☐ |
-|  | 9.23 | Those worshipping other gods worship me too | Even those who, devoted to other deities, worship them with faith — they worship me alone, O son of Kuntī, though not in the prescribed way. | ☐ | ☐ | ☐ |
+|  | 9.23 | Those worshipping other gods worship me alone | Even those who, devoted to other deities, worship them with faith — they worship me alone, O son of Kuntī, though not in the prescribed way. | ☐ | ☐ | ☐ |
 |  | 9.24 | I am the enjoyer and Lord of all sacrifices | For I alone am the enjoyer and lord of all sacrifices; but they do not know me in truth, and so they fall. | ☐ | ☐ | ☐ |
 |  | 9.25 | Each reaches the object they worship | The worshippers of the gods go to the gods; the worshippers of the ancestors go to the ancestors; the worshippers of the spirits go to the spirits; and my worshippers too come to me. | ☐ | ☐ | ☐ |
 |  | 9.26 | I accept a leaf, flower, fruit or water with devotion | Whoever offers me with devotion a leaf, a flower, a fruit or water — I accept that offering of the pure-hearted. | ☐ | ☐ | ☐ |
 |  | 9.27 | Whatever you do, offer it to me | Whatever you do, whatever you eat, whatever you offer, whatever you give, whatever austerity you perform, O son of Kuntī — do it as an offering to me. | ☐ | ☐ | ☐ |
 |  | 9.28 | Freed from action’s bonds, you will come to me | Thus you shall be freed from the bonds of actions, which bear good and evil fruit; with the self yoked in renunciation, liberated, you shall come to me. | ☐ | ☐ | ☐ |
-|  | 9.29 | Equal to all, I dwell in those who worship me | I am the same to all beings; none is dear or hated by me; but those who worship me with devotion — they are in me, and I am in them. | ☐ | ☐ | ☐ |
+|  | 9.29 | Equal to all: devotees dwell in me and I in them | I am the same to all beings; none is dear or hated by me; but those who worship me with devotion — they are in me, and I am in them. | ☐ | ☐ | ☐ |
 |  | 9.30 | Even a grave sinner, if wholly devoted, is righteous | Even if a man of very evil conduct worships me with single-minded devotion, he is to be regarded as good, for he is rightly resolved. | ☐ | ☐ | ☐ |
 |  | 9.31 | He soon turns righteous; my devotee never perishes | Quickly he becomes righteous of soul and attains lasting peace; proclaim it solemnly, O son of Kuntī: my devotee never perishes. | ☐ | ☐ | ☐ |
 |  | 9.32 | All who take refuge reach the supreme goal | For those who take refuge in me, O Pārtha — even those of sinful birth, women, vaiśyas and śūdras — they too reach the supreme goal. | ☐ | ☐ | ☐ |
