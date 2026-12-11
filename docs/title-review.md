@@ -328,7 +328,7 @@ want them to survive a regeneration.
 |  | 6.09 | One equal to friend, foe and others excels | He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels. | ☐ | ☐ | ☐ |
 |  | 6.10 | Practise yoga constantly in solitude | Let the yogi constantly discipline himself, abiding in a solitary place, alone, with mind and self controlled, free from desire and possessiveness. | ☐ | ☐ | ☐ |
 |  | 6.11 | Make a clean, steady seat, neither high nor low | Establishing in a pure spot a steady seat for himself, neither too high nor too low, covered with cloth, a deer-skin and kuśa grass, | ☐ | ☐ | ☐ |
-|  | 6.12 | Focus the mind to purify the self | making the mind one-pointed, restraining the activities of the mind and the senses, seated on that seat, let him practise yoga for the purification of the self. | ☐ | ☐ | ☐ |
+|  | 6.12 | Focus the mind, practise yoga to purify the self | making the mind one-pointed, restraining the activities of the mind and the senses, seated on that seat, let him practise yoga for the purification of the self. | ☐ | ☐ | ☐ |
 |  | 6.13 | Hold body, head and neck erect; gaze at the nose tip | Steady, holding body, head and neck straight and unmoving, gazing at the tip of his own nose, not looking about, | ☐ | ☐ | ☐ |
 |  | 6.14 | Calm and fearless, sit with mind fixed on me | with a serene mind, fearless, firm in the vow of brahmacarya, the mind controlled, thoughts resting on me — let the yoked one sit, devoted to me. | ☐ | ☐ | ☐ |
 |  | 6.15 | The yogi attains supreme peace resting in me | Thus disciplining himself always, the yogi of controlled mind attains the peace of supreme nirvāṇa that abides in me. | ☐ | ☐ | ☐ |
@@ -344,7 +344,7 @@ want them to survive a regeneration.
 |  | 6.25 | Slowly quiet the mind; rest in the Self alone | — slowly, gradually, let him come to rest through the intellect held firm by resolve; and fixing the mind on the Self alone, let him think of nothing else. | ☐ | ☐ | ☐ |
 |  | 6.26 | Wherever the mind wanders, bring it back to the Self | Wherever the restless, unsteady mind wanders, let him restrain it from there and bring it under the control of the Self. | ☐ | ☐ | ☐ |
 |  | 6.27 | Supreme bliss comes to the calm, stainless yogi | Supreme bliss verily comes to this yogi whose mind is peaceful, whose passion is stilled, who is become Brahman, free from stain. | ☐ | ☐ | ☐ |
-|  | 6.28 | The stainless yogi enjoys union with Brahman | Thus constantly disciplining the self, the yogi, freed from stain, easily attains the endless joy of union with Brahman. | ☐ | ☐ | ☐ |
+|  | 6.28 | The stainless yogi easily enjoys Brahman’s bliss | Thus constantly disciplining the self, the yogi, freed from stain, easily attains the endless joy of union with Brahman. | ☐ | ☐ | ☐ |
 |  | 6.29 | The yogi sees the Self in all, and all in the Self | The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self. | ☐ | ☐ | ☐ |
 |  | 6.30 | Seeing me everywhere, we are never lost to each other | He who sees me everywhere and sees everything in me — for him I am not lost, and he is not lost to me. | ☐ | ☐ | ☐ |
 |  | 6.31 | Worshipping me in all beings, he lives in me | The yogi who, established in unity, worships me abiding in all beings lives in me, whatever his way of life. | ☐ | ☐ | ☐ |
