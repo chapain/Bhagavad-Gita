@@ -632,7 +632,7 @@ want them to survive a regeneration.
 |  | 13.15 | Brahman is within and without, far and near | It is within and without all beings; it is unmoving and moving; being subtle, it is unknowable — it is far away, and yet near. | ☐ | ☐ | ☐ |
 |  | 13.16 | Brahman is undivided, yet appears divided in beings | It is undivided, yet appears as if divided among beings; that is to be known as the supporter of beings, the devourer and the creator. | ☐ | ☐ | ☐ |
 |  | 13.17 | The light of lights dwells in the hearts of all | It is the light of lights, declared beyond darkness — knowledge, the object of knowledge, and the goal of knowledge, seated in the heart of all. | ☐ | ☐ | ☐ |
-|  | 13.18 | Field, knowledge and knowable: my devotee knows | Thus the field, knowledge and the knowable have been declared in brief; my devotee, knowing this, attains my being. | ☐ | ☐ | ☐ |
+|  | 13.18 | Field, knowledge, knowable: devotee attains my being | Thus the field, knowledge and the knowable have been declared in brief; my devotee, knowing this, attains my being. | ☐ | ☐ | ☐ |
 |  | 13.19 | Know prakṛti and puruṣa as beginningless | Know prakṛti and puruṣa both as beginningless; and know the modifications and the guṇas as born of prakṛti. | ☐ | ☐ | ☐ |
 |  | 13.20 | Nature acts; puruṣa experiences pleasure and pain | Prakṛti is declared the cause in the agency of effect and cause; puruṣa is declared the cause of the enjoyment of pleasure and pain. | ☐ | ☐ | ☐ |
 |  | 13.21 | Attachment to guṇas brings birth in good and bad wombs | Puruṣa, seated in prakṛti, enjoys the guṇas born of prakṛti; attachment to the guṇas is the cause of birth in good and evil wombs. | ☐ | ☐ | ☐ |
@@ -648,7 +648,7 @@ want them to survive a regeneration.
 |  | 13.31 | The beginningless Self neither acts nor is stained | O son of Kuntī, because it is beginningless and without guṇas, this supreme Self is imperishable — though dwelling in the body, it neither acts nor is stained. | ☐ | ☐ | ☐ |
 |  | 13.32 | Like space, the Self in every body remains unstained | As the all-pervading space is not stained, being subtle, so the Self, present in every body, is not stained. | ☐ | ☐ | ☐ |
 |  | 13.33 | The knower lights the field as the sun the world | As the one sun illumines this whole world, so the knower of the field illumines the whole field, O Bhārata. | ☐ | ☐ | ☐ |
-|  | 13.34 | Knowing field and knower, one reaches the supreme | Those who thus know, with the eye of knowledge, the distinction between the field and its knower, and the liberation of beings from prakṛti — they reach the supreme. | ☐ | ☐ | ☐ |
+|  | 13.34 | Knowing field from knower, one reaches the supreme | Those who thus know, with the eye of knowledge, the distinction between the field and its knower, and the liberation of beings from prakṛti — they reach the supreme. | ☐ | ☐ | ☐ |
 
 
 ### Chapter 14 — Guṇa-Traya-Vibhāga Yoga · verses 14.01–14.27 · 27 titles, 0 flagged
