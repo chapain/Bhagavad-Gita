@@ -373,7 +373,7 @@ want them to survive a regeneration.
 |  | 7.01 | The Lord says: fix your mind on me to know me fully | The Blessed Lord said: With the mind attached to me, O Pārtha, practising yoga and taking refuge in me — how, without doubt, you will know me in full, that listen. | ☐ | ☐ | ☐ |
 |  | 7.02 | Knowledge and realization: nothing remains to be known | I shall declare to you this knowledge together with its realization, without remainder; when one knows it, nothing further remains to be known here. | ☐ | ☐ | ☐ |
 |  | 7.03 | Among thousands, few know me in truth | Among thousands of men, one perchance strives for perfection; even among the perfected who strive, one perchance knows me in truth. | ☐ | ☐ | ☐ |
-|  | 7.04 | Earth to ego: my lower nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
+|  | 7.04 | Earth to ego: my nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
 |  | 7.05 | My higher nature: the life-force sustaining the world | This is the lower nature; but know my other nature, higher than this, O mighty-armed one — the life-element, by which the world is upheld. | ☐ | ☐ | ☐ |
 |  | 7.06 | All beings arise from both; I am source and end | Know that these two natures are the womb of all beings; I am the origin and also the dissolution of the whole world. | ☐ | ☐ | ☐ |
 |  | 7.07 | Nothing higher than me; all is strung on me like gems | There is nothing whatever higher than me, O Dhanañjaya; all this is strung on me, like a row of gems on a thread. | ☐ | ☐ | ☐ |
@@ -383,11 +383,11 @@ want them to survive a regeneration.
 |  | 7.11 | Strength without craving or attachment; dharmic desire | And I am the strength of the strong, devoid of desire and attachment; and in beings I am desire that is not opposed to dharma, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
 |  | 7.12 | Guṇa-states arise from me: they in me, I not in them | And whatever states there are, of sattva, rajas or tamas — know them all as from me alone; yet I am not in them, they are in me. | ☐ | ☐ | ☐ |
 |  | 7.13 | Deluded by the three guṇas, the world knows me not | Deluded by these states made of the three guṇas, this entire world does not know me, who am beyond them, imperishable. | ☐ | ☐ | ☐ |
-|  | 7.14 | Take refuge in me to cross my difficult māyā | This divine māyā of mine, consisting of the guṇas, is hard to overcome; but those who take refuge in me alone cross beyond this māyā. | ☐ | ☐ | ☐ |
-|  | 7.15 | The evildoers do not come to me | The wrong-doers, the deluded, the lowest of men do not resort to me; robbed of knowledge by māyā, they cling to a demoniac nature. | ☐ | ☐ | ☐ |
-|  | 7.16 | Four kinds worship me | Four kinds of men of good deeds worship me, O Arjuna: the afflicted, the seeker of knowledge, the seeker of wealth, and the wise, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
+|  | 7.14 | My divine māyā is hard; refuge in me crosses it | This divine māyā of mine, consisting of the guṇas, is hard to overcome; but those who take refuge in me alone cross beyond this māyā. | ☐ | ☐ | ☐ |
+|  | 7.15 | Deluded evildoers do not take refuge in me | The wrong-doers, the deluded, the lowest of men do not resort to me; robbed of knowledge by māyā, they cling to a demoniac nature. | ☐ | ☐ | ☐ |
+|  | 7.16 | Four kinds of virtuous people worship me | Four kinds of men of good deeds worship me, O Arjuna: the afflicted, the seeker of knowledge, the seeker of wealth, and the wise, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
 |  | 7.17 | The wise devotee is dear to me, and I to him | Of them, the man of knowledge, ever yoked, of single devotion, is the best; for I am extremely dear to the wise, and he is dear to me. | ☐ | ☐ | ☐ |
-|  | 7.18 | The wise one is my very Self | Noble are all these; but the wise one is my very self, in my opinion; for he, self-possessed, is established in me, the supreme goal. | ☐ | ☐ | ☐ |
+|  | 7.18 | All are noble, yet the wise one is my very Self | Noble are all these; but the wise one is my very self, in my opinion; for he, self-possessed, is established in me, the supreme goal. | ☐ | ☐ | ☐ |
 |  | 7.19 | After many births the wise know Vāsudeva is all | At the end of many births, the man of wisdom resorts to me, thinking 'Vāsudeva is all'; that great soul is very rare. | ☐ | ☐ | ☐ |
 |  | 7.20 | Desire steals discernment; people seek other gods | Those whose knowledge is stolen by desires resort to other deities, following this or that rite, constrained by their own nature. | ☐ | ☐ | ☐ |
 |  | 7.21 | Whatever form a devotee worships, I steady that faith | Whatever form a devotee desires to worship with faith, I render that very faith of his steady. | ☐ | ☐ | ☐ |
