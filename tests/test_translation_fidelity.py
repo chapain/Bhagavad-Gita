@@ -610,7 +610,7 @@ class LiteralReview1234(unittest.TestCase):
         expected = {
             "1.11": {"en": "according to your divisions", "ne": "विभागअनुसार", "hi": "विभाग के अनुसार"},
             "1.13": {"en": "suddenly", "ne": "अचानक", "hi": "अचानक"},
-            "1.30": {"en": "slips", "ne": "चिप्लिन्छ", "hi": "फिसलता"},
+            "1.30": {"en": "slips", "ne": "चिप्लिँदैछ", "hi": "फिसलता"},
             "2.01": {"en": "To him", "ne": "उनलाई", "hi": "उसे"},
             "2.02": {"en": "not leading to heaven", "ne": "स्वर्ग नदिने", "hi": "स्वर्ग न देने"},
             "2.59": {"en": "abstains", "ne": "आहारबाट विरत", "hi": "आहार से विरत"},
