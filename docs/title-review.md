@@ -530,7 +530,7 @@ want them to survive a regeneration.
 |---|---|---|---|:-:|:-:|:-:|
 |  | 11.01 | Arjuna says: your teaching dispelled my delusion | Arjuna said: By your compassionate words about the supreme secret of the Self, my delusion is gone. | ☐ | ☐ | ☐ |
 |  | 11.02 | I heard of beings’ rise and fall, and your glory | The origin and dissolution of beings have I heard from you in detail, O lotus-eyed one, and your infinite glory. | ☐ | ☐ | ☐ |
-|  | 11.03 | I want to see your form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
+|  | 11.03 | I want to see your cosmic form | Even as you have described yourself, O supreme Lord, I long to see your cosmic form, O best of persons. | ☐ | ☐ | ☐ |
 |  | 11.04 | If you think I can see your form, show it to me | If you think it can be seen by me, O Lord, then show me your imperishable self, O Lord of yoga. | ☐ | ☐ | ☐ |
 |  | 11.05 | The Lord says: see my hundreds and thousands of forms | The Blessed Lord said: Behold, O Pārtha, my divine forms by the hundred and thousand, of various kinds, colours and shapes. | ☐ | ☐ | ☐ |
 |  | 11.06 | Behold Ādityas, Vasus, Rudras, Aśvins and Maruts | Behold the Ādityas, the Vasus, the Rudras, the Aśvins and the Maruts; behold many wonders never seen before, O Bhārata. | ☐ | ☐ | ☐ |
@@ -561,7 +561,7 @@ want them to survive a regeneration.
 |  | 11.31 | Tell me who you are; I bow to you | Tell me who you are, O terrible form; I bow to you — be gracious, O best of gods! I long to know you, the primeval one; I do not understand your workings. | ☐ | ☐ | ☐ |
 |  | 11.32 | The Lord says: I am time, the destroyer of worlds | The Blessed Lord said: I am Time, the world-destroyer, grown mature; I have come to destroy these worlds — even without you, none of these warriors arrayed against you will remain. | ☐ | ☐ | ☐ |
 |  | 11.33 | Rise: they are slain already; be my instrument | Therefore arise and win glory; conquer your enemies and enjoy the thriving kingdom — they are already slain by me; be only the instrument, O Savyasācin. | ☐ | ☐ | ☐ |
-|  | 11.34 | They are already slain by me | Slay Droṇa, Bhīṣma, Jayadratha, Karṇa and the other warrior-heroes — already killed by me; do not be distressed, fight — you shall conquer your rivals in battle. | ☐ | ☐ | ☐ |
+|  | 11.34 | Slay those I have already slain; fight and conquer | Slay Droṇa, Bhīṣma, Jayadratha, Karṇa and the other warrior-heroes — already killed by me; do not be distressed, fight — you shall conquer your rivals in battle. | ☐ | ☐ | ☐ |
 |  | 11.35 | Sañjaya says: trembling, Arjuna bows and speaks | Sañjaya said: Hearing these words of Keśava, the crowned Arjuna, trembling and greatly afraid, folded his palms and, bowing again, spoke to Kṛṣṇa with faltering voice. | ☐ | ☐ | ☐ |
 |  | 11.36 | Arjuna praises: the world delights in your glory | Arjuna said: It is fitting, Hṛṣīkeśa, that the world rejoices and delights in your glory; the rākṣasas flee in fear in all directions, and the hosts of siddhas bow to you. | ☐ | ☐ | ☐ |
 |  | 11.37 | Why should they not bow to you? | Why should they not bow to you, O great soul, greater than Brahmā, the primal creator — O infinite Lord of gods, abode of the universe; you are the imperishable, and that which is being, non-being … | ☐ | ☐ | ☐ |
@@ -576,9 +576,9 @@ want them to survive a regeneration.
 |  | 11.46 | Show your four-armed form with crown, mace and discus | I long to see you as before — crowned, with mace and discus in hand; appear in that four-armed form, O thousand-armed, universal form. | ☐ | ☐ | ☐ |
 |  | 11.47 | The Lord says: by grace I showed you my supreme form | The Blessed Lord said: By my grace, Arjuna, I have shown you this supreme form by my own power — the luminous, universal, infinite, primeval form that none but you has ever seen. | ☐ | ☐ | ☐ |
 |  | 11.48 | Not by Vedas or austerities can my form be seen | Not by the study of the Vedas and sacrifices, nor by gifts, rites or fierce austerities, can I be seen in this form in the world of men — by any but you, O prince of the Kurus. | ☐ | ☐ | ☐ |
-|  | 11.49 | Do not fear; behold my form again | Do not be afraid or bewildered at the sight of this terrible form of mine; free from fear, with a glad heart, behold once more this very form of mine. | ☐ | ☐ | ☐ |
-|  | 11.50 | Sañjaya says: Vāsudeva shows his own form again | Sañjaya said: Having spoken thus to Arjuna, Vāsudeva again showed his own form, and the great soul comforted the frightened Arjuna, once more in his gracious appearance. | ☐ | ☐ | ☐ |
-|  | 11.51 | Arjuna says: seeing your human form, I am calm | Arjuna said: Seeing this your gracious human form, O Janārdana, I am now composed and restored to my own nature. | ☐ | ☐ | ☐ |
+|  | 11.49 | Do not fear; behold my former form again | Do not be afraid or bewildered at the sight of this terrible form of mine; free from fear, with a glad heart, behold once more this very form of mine. | ☐ | ☐ | ☐ |
+|  | 11.50 | Sañjaya says: Vāsudeva showed his own form again | Sañjaya said: Having spoken thus to Arjuna, Vāsudeva again showed his own form, and the great soul comforted the frightened Arjuna, once more in his gracious appearance. | ☐ | ☐ | ☐ |
+|  | 11.51 | Arjuna says: seeing your gentle human form calms me | Arjuna said: Seeing this your gracious human form, O Janārdana, I am now composed and restored to my own nature. | ☐ | ☐ | ☐ |
 |  | 11.52 | The Lord says: even the gods long to see this form | The Blessed Lord said: This form of mine that you have seen is very hard to see; even the gods ever long to see this form. | ☐ | ☐ | ☐ |
 |  | 11.53 | Not by Vedas, austerity or gifts can I be seen thus | Neither through the Vedas, nor austerity, nor gifts, nor worship can I be seen in this form, as you have seen me. | ☐ | ☐ | ☐ |
 |  | 11.54 | By undivided devotion know, see and enter me | But through single-pointed devotion I can be known, seen and entered in truth, O Arjuna, in this very form, O scorcher of foes. | ☐ | ☐ | ☐ |
