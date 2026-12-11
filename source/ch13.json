@@ -1163,7 +1163,7 @@
               "lits": {
                 "en": "Humility, modesty, non-violence, forbearance, uprightness, service to the teacher, purity, steadfastness, self-control,",
                 "ne": "नम्रता, दम्भको अभाव, अहिंसा, सहनशीलता, सरलता, गुरुसेवा, शुद्धता, स्थिरता, आत्मसंयम,",
-                "hi": "अमानित्व, अदम्भित्व, अहिंसा, क्षमा, आर्जव, आचार्य-सेवा, शौच, स्थैर्य, आत्म-संयम,"
+                "hi": "विनम्रता, दम्भ का अभाव, अहिंसा, क्षमा, सरलता, आचार्य-सेवा, पवित्रता, स्थिरता, आत्म-संयम,"
               },
               "paras": {
                 "en": "“Humility, modesty, harmlessness, patience, honesty, serving one's teacher, purity, firmness, self-mastery,”",
@@ -1850,13 +1850,13 @@
               ],
               "lits": {
                 "en": "I shall declare the object of knowledge, knowing which one tastes immortality — the beginningless supreme Brahman, which is called neither being nor non-being.",
-                "ne": "म जान्नुपर्ने वस्तु बताउनेछु, जसलाई जानेर मानिस अमरत्व चाख्छ — आदिरहित परम ब्रह्म, जसलाई न सत् भनिन्छ न असत्।",
-                "hi": "मैं जानने-योग्य वस्तु कहूँगा, जिसे जानकर मनुष्य अमरत्व का रस चखता है — आदि-रहित परम ब्रह्म, जिसे न सत् कहा जाता है न असत्।"
+                "ne": "म जान्नुपर्ने वस्तु बताउनेछु, जसलाई जानेर मानिस अमरत्व प्राप्त गर्छ — आदिरहित परम ब्रह्म, जसलाई न सत् भनिन्छ न असत्।",
+                "hi": "मैं जानने-योग्य वस्तु कहूँगा, जिसे जानकर मनुष्य अमरत्व प्राप्त करता है — आदि-रहित परम ब्रह्म, जिसे न सत् कहा जाता है न असत्।"
               },
               "paras": {
                 "en": "“I will tell you of the knowable, knowing which you taste immortality — the beginningless supreme Brahman, beyond being and non-being.”",
-                "ne": "“म तिमीलाई जान्नयोग्य वस्तु बताउँछु, जसलाई जानेर तिमी अमरत्व चाख्नेछौ — आदिरहित परम ब्रह्म, सत् र असत् दुवैभन्दा पर।”",
-                "hi": "“मैं तुझे जानने-योग्य वस्तु बताता हूँ, जिसे जानकर तू अमरत्व चखेगा — आदि-रहित परम ब्रह्म, सत् और असत् दोनों से परे।”"
+                "ne": "“म तिमीलाई जान्नयोग्य तत्त्व बताउँछु, जसलाई जानेर तिमी अमर बन्नेछौ — आदिरहित परम ब्रह्म, सत् र असत् दुवैभन्दा पर।”",
+                "hi": "“मैं तुझे जानने-योग्य तत्त्व बताता हूँ, जिसे जानकर तू अमर हो जाएगा — आदि-रहित परम ब्रह्म, सत् और असत् दोनों से परे।”"
               },
               "anvaya": "यत् ज्ञेयं तत् प्रवक्ष्यामि, यत् ज्ञात्वा अमृतम् अश्नुते — अनादिमत् परं ब्रह्म न सत् न असत् तत् उच्यते।",
               "anvaya_iast": "yat jñeyaṃ tat pravakṣyāmi, yat jñātvā amṛtam aśnute — anādimat paraṃ brahma na sat na asat tat ucyate."
@@ -1998,8 +1998,8 @@
               },
               "paras": {
                 "en": "“Wherever you look there are hands and feet, eyes and heads and faces, ears without number. Nothing in the world falls outside it.”",
-                "ne": "“यसका हात-खुट्टा सबै दिशामा छन्, आँखा, शिर र मुख सबैतिर, कान सबैतिर — यो सबैलाई अँगालेर उभिएको छ।”",
-                "hi": "“इसके हाथ-पैर सब दिशाओं में हैं, नेत्र, सिर और मुख सब ओर, कान सब ओर — यह सबको आलिंगन किए खड़ा है।”"
+                "ne": "“यसका हात-खुट्टा सबै दिशामा छन्, आँखा, शिर र मुख सबैतिर, कान सबैतिर — यो सबैलाई ढाकेर स्थित छ।”",
+                "hi": "“इसके हाथ-पैर सब दिशाओं में हैं, नेत्र, सिर और मुख सब ओर, कान सब ओर — यह सबको समेटे हुए स्थित है।”"
               },
               "anvaya": "तत् सर्वतःपाणिपादं, सर्वतोक्षिशिरोमुखं, सर्वतःश्रुतिमत्, लोके सर्वम् आवृत्य तिष्ठति।",
               "anvaya_iast": "tat sarvataḥpāṇipādaṃ, sarvatokṣiśiromukhaṃ, sarvataḥśrutimat, loke sarvam āvṛtya tiṣṭhati."
@@ -3099,7 +3099,7 @@
               "paras": {
                 "en": "“Nature accounts for effect and cause; the person accounts for the tasting of joy and sorrow.”",
                 "ne": "“प्रकृति कार्य र कारणको हेतु हो; पुरुष सुख-दुःख भोग्ने हेतु हो।”",
-                "hi": "“प्रकृति कार्य और कारण की हेतु है; पुरुष सुख-दुःख भोगने का हेतु है।”"
+                "hi": "“प्रकृति कार्य और कारण का हेतु है; पुरुष सुख-दुःख भोगने का हेतु है।”"
               },
               "anvaya": "कार्यकारणकर्तृत्वे प्रकृतिः हेतुः उच्यते; पुरुषः सुखदुःखानां भोक्तृत्वे हेतुः उच्यते।",
               "anvaya_iast": "kāryakāraṇakartṛtve prakṛtiḥ hetuḥ ucyate; puruṣaḥ sukhaduḥkhānāṃ bhoktṛtve hetuḥ ucyate."
@@ -3927,7 +3927,7 @@
               "paras": {
                 "en": "“Still others worship after listening to others, though they do not know in this way; devoted to what they have heard, they too cross beyond death.”",
                 "ne": "“यसरी नजानेका कतिपयले अरूको कुरा सुनेर पूजा गर्छन्; सुनेको शिक्षामा समर्पित भएर तिनीहरू पनि मृत्यु पार गर्छन्।”",
-                "hi": "“अन्य, इस तरह न जानकर, दूसरों से सुनकर पूजा करते हैं — और वे भी सुने गए उपदेश में श्रद्धा से मृत्यु पार कर जाते हैं।”"
+                "hi": "“अन्य, इस तरह न जानकर, दूसरों से सुनकर पूजा करते हैं — और वे भी सुने गए उपदेश के सहारे मृत्यु पार कर जाते हैं।”"
               },
               "anvaya": "अन्ये तु एवम् अजानन्तः अन्येभ्यः श्रुत्वा उपासते; श्रुतिपरायणाः ते अपि च मृत्युम् अतितरन्ति एव।",
               "anvaya_iast": "anye tu evam ajānantaḥ anyebhyaḥ śrutvā upāsate; śrutiparāyaṇāḥ te api ca mṛtyum atitaranti eva."
@@ -4544,7 +4544,7 @@
               ],
               "lits": {
                 "en": "He who sees that all actions are performed by prakṛti, and the Self as the non-doer — he truly sees.",
-                "ne": "जसले सबै कर्म प्रकृतिले सम्पन्न हुन्छन्, र आत्मा अकर्ता हो — भनी देख्छ, उसैले साँच्चै देख्छ।",
+                "ne": "जसले सबै कर्म प्रकृतिले सम्पन्न हुन्छन्, र आत्मा अकर्ता हो भनी देख्छ, उसैले साँच्चै देख्छ।",
                 "hi": "जो देखता है कि सब कर्म प्रकृति से सम्पन्न होते हैं, और आत्मा अकर्ता है — वही सचमुच देखता है।"
               },
               "paras": {
