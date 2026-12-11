@@ -1617,7 +1617,7 @@
               },
               "paras": {
                 "en": "“The sāttvic renouncer, wise and free from doubt, neither dislikes unpleasant work nor is attached to pleasant work.”",
-                "ne": "“ज्ञानी र सन्देहरहित सात्त्विक त्यागी न त अप्रिय कामप्रति रिसाउँछ, न प्रिय काममा आसक्त हुन्छ।”",
+                "ne": "“ज्ञानी र सन्देहरहित सात्त्विक त्यागी न त अप्रिय कामलाई घृणा गर्छ, न प्रिय काममा आसक्त हुन्छ।”",
                 "hi": "“ज्ञानी और संदेह से मुक्त सात्त्विक त्यागी न तो अप्रिय काम से चिढ़ता है, न प्रिय काम में आसक्त होता है।”"
               },
               "anvaya": "सत्त्वसमाविष्टः मेधावी छिन्नसंशयः त्यागी अकुशलं कर्म न द्वेष्टि, कुशले न अनुषज्जते।",
@@ -1941,12 +1941,12 @@
               "lits": {
                 "en": "The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer.",
                 "ne": "त्याग नगर्नेहरूका निम्ति कर्मको त्रिविध फल — प्रिय, अप्रिय र मिश्रित — मृत्युपछि आउँछ; त्यागीका निम्ति कहिल्यै होइन।",
-                "hi": "अ-त्यागी को कर्म का त्रिविध फल — प्रिय, अप्रिय और मिश्रित — मृत्यु के बाद मिलता है; त्यागी को कभी नहीं।"
+                "hi": "त्याग न करने वालों को कर्म का त्रिविध फल — प्रिय, अप्रिय और मिश्रित — मृत्यु के बाद मिलता है; त्यागी को कभी नहीं।"
               },
               "paras": {
                 "en": "“Cling to results and three kinds of fruit follow you past death — sweet, bitter and mixed. Let them go and none does.”",
                 "ne": "“कर्मका तीन फल — असल, नराम्रो र मिश्रित — मृत्युपछि त्यागी नभएकालाई मिल्छन्; त्यागीलाई कहिल्यै होइन।”",
-                "hi": "“कर्म के तीन फल — अच्छा, बुरा और मिश्रित — मृत्यु के बाद अ-त्यागी को मिलते हैं; त्यागी को कभी नहीं।”"
+                "hi": "“कर्म के तीन फल — अच्छा, बुरा और मिश्रित — मृत्यु के बाद त्याग न करने वालों को मिलते हैं; त्यागी को कभी नहीं।”"
               },
               "anvaya": "अत्यागिनां प्रेत्य अनिष्टम्, इष्टं, मिश्रं च त्रिविधं कर्मणः फलं भवति; संन्यासिनां तु क्वचित् न।",
               "anvaya_iast": "atyāgināṃ pretya aniṣṭam, iṣṭaṃ, miśraṃ ca trividhaṃ karmaṇaḥ phalaṃ bhavati; saṃnyāsināṃ tu kvacit na."
@@ -3710,8 +3710,8 @@
               },
               "paras": {
                 "en": "“An action done as duty, without attachment, without liking or disliking, by one who wants no reward — that is sāttvic.”",
-                "ne": "“कर्तव्यका रूपमा, आसक्तिबिना, रुचि-अरुचिबिना, पुरस्कार नचाहनेले गरेको कर्म — त्यो सात्त्विक हो।”",
-                "hi": "“कर्तव्य के रूप में, बिना आसक्ति, बिना रुचि-अरुचि, पुरस्कार न चाहने वाले द्वारा किया गया कर्म — वह सात्त्विक है।”"
+                "ne": "“कर्तव्यका रूपमा, आसक्तिबिना, रुचि-अरुचिबिना, फल नचाहनेले गरेको कर्म — त्यो सात्त्विक हो।”",
+                "hi": "“कर्तव्य के रूप में, बिना आसक्ति, बिना रुचि-अरुचि, फल न चाहने वाले द्वारा किया गया कर्म — वह सात्त्विक है।”"
               },
               "anvaya": "अफलप्रेप्सुना अरागद्वेषतः कृतं नियतं सङ्गरहितं यत् कर्म, तत् सात्त्विकम् उच्यते।",
               "anvaya_iast": "aphalaprepsunā arāgadveṣataḥ kṛtaṃ niyataṃ saṅgarahitaṃ yat karma, tat sāttvikam ucyate."
@@ -4150,7 +4150,7 @@
               "lits": {
                 "en": "The agent free from attachment, free from ego, firm and zealous, unmoved by success and failure — is declared sāttvic.",
                 "ne": "आसक्तिरहित, अहंकाररहित, दृढ र उत्साही, सफलता-असफलताले नडगमगाउने कर्ता — सात्त्विक भनिएको छ।",
-                "hi": "आसक्ति-रहित, अहंकार-रहित, दृढ़ और उत्साही, सफलता-असफलता से न चलने वाला कर्ता — सात्त्विक कहा गया है।"
+                "hi": "आसक्ति-रहित, अहंकार-रहित, दृढ़ और उत्साही, सफलता-असफलता में निर्विकार रहने वाला कर्ता — सात्त्विक कहा गया है।"
               },
               "paras": {
                 "en": "“The doer who is unattached, ego-free, steady and energetic, untouched by success or failure — that doer is sāttvic.”",
@@ -4279,7 +4279,7 @@
               "lits": {
                 "en": "The agent full of passion, longing for the fruit of action, greedy, cruel, impure, moved by joy and sorrow — is declared rājasic.",
                 "ne": "रागले भरिएको, कर्मफल चाहने, लोभी, क्रूर, अशुद्ध, हर्ष-शोकमा चञ्चल कर्ता — राजस भनिएको छ।",
-                "hi": "राग से भरा, कर्म-फल चाहने वाला, लोभी, क्रूर, अशुद्ध, हर्ष-शोक से चलने वाला कर्ता — राजस कहा गया है।"
+                "hi": "राग से भरा, कर्म-फल चाहने वाला, लोभी, क्रूर, अशुद्ध, हर्ष-शोक से विचलित होने वाला कर्ता — राजस कहा गया है।"
               },
               "paras": {
                 "en": "“The doer who is passionate, hungry for results, greedy, cruel, impure, swayed by elation and despair — that doer is rājasic.”",
@@ -4765,7 +4765,7 @@
               "lits": {
                 "en": "O Pārtha, the intellect that knows action and inaction, what ought and ought not to be done, fear and fearlessness, bondage and liberation — is sāttvic.",
                 "ne": "हे पार्थ, जसले प्रवृत्ति र निवृत्ति, कर्तव्य र अकर्तव्य, भय र अभय, बन्धन र मुक्ति जान्दछ — त्यो बुद्धि सात्त्विक हो।",
-                "hi": "हे पार्थ, जो प्रवृत्ति और निवृत्ति, कर्तव्य और अकर्तव्य, भय और अभय, बन्धन और मुक्ति को जानता है — वह बुद्धि सात्त्विकी है।"
+                "hi": "हे पार्थ, जो बुद्धि प्रवृत्ति और निवृत्ति, कर्तव्य और अकर्तव्य, भय और अभय, बन्धन और मुक्ति को जानती है — वह सात्त्विकी है।"
               },
               "paras": {
                 "en": "“Sound understanding distinguishes engaging in work from withdrawing, duty from what must not be done, danger from safety, and bondage from freedom. Such discernment is sāttvic.”",
@@ -8481,7 +8481,7 @@
               "paras": {
                 "en": "“United with Brahman, tranquil in heart, he neither mourns nor craves; seeing all equally, he wins the highest devotion to me.”",
                 "ne": "“ब्रह्मसँग एक, शान्त हृदय, ऊ न शोक गर्छ न लालसा; सबैलाई समान देखेर, उसले मप्रति सर्वोच्च भक्ति पाउँछ।”",
-                "hi": "“ब्रह्म से एक, शान्त हृदय, वह न शोक करता है न लालसा; सबको समान देखकर, वह मुझ में सर्वोच्च भक्ति जीतता है।”"
+                "hi": "“ब्रह्म से एक, शान्त हृदय, वह न शोक करता है न लालसा; सबको समान देखकर, वह मुझ में सर्वोच्च भक्ति पाता है।”"
               },
               "anvaya": "ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति; सर्वेषु भूतेषु समः परां मद्भक्तिं लभते।",
               "anvaya_iast": "brahmabhūtaḥ prasannātmā na śocati na kāṅkṣati; sarveṣu bhūteṣu samaḥ parāṃ madbhaktiṃ labhate."
@@ -10577,8 +10577,8 @@
               ],
               "lits": {
                 "en": "This is never to be spoken by you to one without austerity, nor to one without devotion, nor to one who does not serve, nor to one who reviles me.",
-                "ne": "तिमीले यो कुरा कहिल्यै न तपस्याबिनाकोलाई भन्नुपर्छ, न भक्तिरहितलाई, न सुन्न-सेवा गर्न नचाहनेलाई, न मलाई निन्दा गर्नेलाई।",
-                "hi": "तुझे यह बात कभी न तपस्या-रहित को कहनी चाहिए, न भक्ति-रहित को, न सेवा न करने वाले को, न मेरी निन्दा करने वाले को।"
+                "ne": "तिमीले यो कुरा कहिल्यै न तपहीनलाई भन्नुपर्छ, न भक्तिहीनलाई, न सेवा-विमुखलाई, न ममा दोष देख्नेलाई।",
+                "hi": "तुझे यह बात कभी न तपस्या-रहित को कहनी चाहिए, न भक्ति-रहित को, न सेवा-भाव से रहित को, न मेरी निन्दा करने वाले को।"
               },
               "paras": {
                 "en": "“Never teach this to one without austerity or devotion, one unwilling to listen, or one who finds fault with me.”",
@@ -12410,7 +12410,7 @@
               "paras": {
                 "en": "“Where Kṛṣṇa, the Lord of yoga, and Arjuna, the archer, stand — there are fortune, victory, abundance, and steadfast right conduct. This is my conviction.”",
                 "ne": "“जहाँ योगका स्वामी कृष्ण र धनुर्धारी अर्जुन उभिनुहुन्छ — त्यहाँ श्री, विजय, समृद्धि र अडिग सदाचार हुन्छ। यो मेरो दृढ विश्वास हो।”",
-                "hi": "“जहाँ योग के स्वामी कृष्ण और धनुर्धारी अर्जुन खड़े हैं — वहाँ भाग्य, विजय, समृद्धि और अटल सदाचार होता है। यह मेरा दृढ़ विश्वास है।”"
+                "hi": "“जहाँ योग के स्वामी कृष्ण और धनुर्धारी अर्जुन खड़े हैं — वहाँ श्री, विजय, समृद्धि और अटल सदाचार होता है। यह मेरा दृढ़ विश्वास है।”"
               },
               "anvaya": "यत्र योगेश्वरः कृष्णः, यत्र धनुर्धरः पार्थः, तत्र श्रीः, विजयः, भूतिः, ध्रुवा नीतिः मम मतिः।",
               "anvaya_iast": "yatra yogeśvaraḥ kṛṣṇaḥ, yatra dhanurdharaḥ pārthaḥ, tatra śrīḥ, vijayaḥ, bhūtiḥ, dhruvā nītiḥ mama matiḥ."
