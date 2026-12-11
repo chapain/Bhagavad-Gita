@@ -6521,7 +6521,7 @@
       "range": "2.37–2.38",
       "titles": {
         "en": "Slain, heaven; victorious, the earth — fight in equanimity",
-        "ne": "मरे स्वर्ग, जिते पृथ्वीको राज; समभावले लड",
+        "ne": "मरे स्वर्ग, जिते पृथ्वीको राज्य; समभावले लड",
         "hi": "मरे तो स्वर्ग, जीते तो पृथ्वी का राज; समभाव से लड़ो"
       },
       "descs": {
@@ -7369,7 +7369,7 @@
       },
       "descs": {
         "en": "The unwise delight in flowery Vedic words, declare “nothing else,” and seek pleasure, power and heaven through rites; their intellect is not steady. Rise beyond the guṇas; to a knower, the Vedas are like a well when water is everywhere.",
-        "ne": "अज्ञानी वेदका पुष्पित वचनमा रमी “अरू केही छैन” भन्छन् र कर्मबाट भोग, ऐश्वर्य र स्वर्ग चाहन्छन्; तिनको बुद्धि स्थिर हुँदैन। गुणभन्दा माथि उठ; ज्ञानीलाई सबैतिर पानी हुँदा इनारझैँ वेद उपयोगी हुन्छ।",
+        "ne": "अज्ञानीहरू वेदका पुष्पित वचनमा रमी “अरू केही छैन” भन्छन् र कर्मबाट भोग, ऐश्वर्य र स्वर्ग चाहन्छन्; तिनीहरूको बुद्धि स्थिर हुँदैन। गुणभन्दा माथि उठ; ज्ञानीलाई सबैतिर पानी हुँदा इनारझैँ वेद उपयोगी हुन्छ।",
         "hi": "अज्ञानी वेदों के पुष्पित वचनों में रत होकर “और कुछ नहीं” कहते हैं और कर्म से भोग, ऐश्वर्य और स्वर्ग चाहते हैं; उनकी बुद्धि स्थिर नहीं होती। गुणों से ऊपर उठ; ज्ञानी को चारों ओर जल होने पर कुएँ जैसा वेद का उपयोग है।"
       },
       "parts": [
@@ -8900,8 +8900,8 @@
           "range": "2.52–2.52",
           "titles": {
             "en": "Beyond delusion, grow indifferent to what is heard",
-            "ne": "बुद्धि मोह पार गरी श्रुत र श्रुतव्यमा विरक्त हुन्छ",
-            "hi": "बुद्धि मोह पार कर सुने और सुनने योग्य से विरक्त होती है"
+            "ne": "बुद्धिले मोह पार गर्दा तिमी श्रुत र श्रोतव्यप्रति विरक्त हुनेछौ",
+            "hi": "बुद्धि के मोह पार करने पर तुम श्रुत और श्रोतव्य से विरक्त होगे"
           },
           "descs": {
             "en": "When your intellect crosses beyond the dense mire of delusion, then you will attain dispassion toward all that is to be heard and all that has been heard.",
@@ -9195,8 +9195,8 @@
       "range": "2.54–2.58",
       "titles": {
         "en": "Arjuna asks; the steady sage is desireless and unshaken",
-        "ne": "अर्जुन सोध्छन्; स्थितप्रज्ञ निष्काम र अविचल हुन्छन्",
-        "hi": "अर्जुन पूछते हैं; स्थितप्रज्ञ निष्काम और अविचल होते हैं"
+        "ne": "अर्जुन सोध्छन्; स्थितप्रज्ञ निष्काम र अविचल हुन्छ",
+        "hi": "अर्जुन पूछते हैं; स्थितप्रज्ञ निष्काम और अविचल होता है"
       },
       "descs": {
         "en": "Arjuna asks how the person of steady wisdom speaks, sits, and moves. Kṛṣṇa answers: content in the Self, free of desire, untroubled in sorrow and free of longing in joy, drawing the senses inward like a tortoise’s limbs.",
@@ -10500,7 +10500,7 @@
       },
       "descs": {
         "en": "Dwelling on sense-objects breeds attachment, desire, and anger. Anger leads to delusion, then confused memory and ruined understanding; with understanding lost, the person perishes.",
-        "ne": "विषयको चिन्तनले आसक्ति जन्माउँछ; आसक्तिले कामना र कामनाले क्रोध जन्माउँछ। क्रोधबाट मोह, मोहबाट स्मृतिभ्रम र त्यसबाट बुद्धिको नाश हुन्छ; बुद्धि नष्ट हुँदा मानिस पतन हुन्छ।",
+        "ne": "विषयको चिन्तनले आसक्ति जन्माउँछ; आसक्तिले कामना र कामनाले क्रोध जन्माउँछ। क्रोधबाट मोह, मोहबाट स्मृतिभ्रम र त्यसबाट बुद्धिको नाश हुन्छ; बुद्धि नष्ट हुँदा मानिसको पतन हुन्छ।",
         "hi": "विषयों का चिंतन आसक्ति को जन्म देता है; आसक्ति से कामना और कामना से क्रोध उत्पन्न होता है। क्रोध से मोह, मोह से स्मृति-भ्रम और उससे बुद्धि का नाश होता है; बुद्धि नष्ट होने पर मनुष्य पतित होता है।"
       },
       "parts": [
@@ -11274,7 +11274,7 @@
           "range": "2.67–2.67",
           "titles": {
             "en": "The mind carries off wisdom like wind a boat",
-            "ne": "इन्द्रियपछिको मनले बुद्धि डुङ्गाझैँ बगाउँछ",
+            "ne": "इन्द्रियको पछि लाग्ने मनले बुद्धि डुङ्गाझैँ बगाउँछ",
             "hi": "इंद्रियों के पीछे मन बुद्धि को नाव की तरह बहाता है"
           },
           "descs": {

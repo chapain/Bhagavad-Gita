@@ -187,8 +187,8 @@
           "range": "18.02–18.02",
           "titles": {
             "en": "The Lord says: sannyāsa and tyāga distinguished",
-            "ne": "भगवान् भन्नुहुन्छ: काम्य कर्म त्याग संन्यास; सबै फल त्याग त्याग हो",
-            "hi": "भगवान कहते हैं: काम्य कर्म त्याग संन्यास; सब फल त्याग त्याग है"
+            "ne": "भगवान् भन्नुहुन्छ: काम्य कर्म त्याग संन्यास; सबै फलको त्याग ‘त्याग’ हो",
+            "hi": "भगवान कहते हैं: काम्य कर्म त्याग संन्यास; सब फल का त्याग ‘त्याग’ है"
           },
           "descs": {
             "en": "The wise know giving up desire-driven actions as renunciation (sannyāsa), and the discerning call giving up the fruit of all actions relinquishment (tyāga).",
@@ -344,8 +344,8 @@
           "range": "18.03–18.03",
           "titles": {
             "en": "Some reject action; others retain sacrifice and gifts",
-            "ne": "कोही कर्म त्याज्य भन्छन्, कोही यज्ञादि त्याज्य होइन",
-            "hi": "कुछ कर्म त्याज्य कहते हैं, कुछ यज्ञ आदि नहीं"
+            "ne": "कोही कर्म त्याज्य भन्छन्, कोही यज्ञादि त्याज्य होइन भन्छन्",
+            "hi": "कुछ कर्म त्याज्य कहते हैं, कुछ यज्ञ आदि त्याज्य नहीं कहते"
           },
           "descs": {
             "en": "Some thinkers say all action should be abandoned as flawed, while others declare that acts of sacrifice, gift, and austerity should never be given up.",
@@ -979,8 +979,8 @@
       },
       "descs": {
         "en": "Dropping duty from delusion is tāmasic; from fear of hardship, rājasic; doing duty because it ought to be done, without attachment, is sāttvic. Since the embodied cannot drop all action, renounce its fruit.",
-        "ne": "मोहले कर्तव्य छोड्नु तामसिक, कष्टको डरले छोड्नु राजसिक र आसक्तिविना कर्तव्य गर्नु सात्त्विक त्याग हो। देहधारीले सबै कर्म छोड्न नसक्ने भएकाले कर्मफल त्याग।",
-        "hi": "मोह से कर्तव्य छोड़ना तामसिक, कष्ट के भय से छोड़ना राजसिक और आसक्तिरहित होकर कर्तव्य करना सात्त्विक त्याग है। देहधारी सब कर्म नहीं छोड़ सकता, इसलिए कर्मफल त्यागो।"
+        "ne": "मोहले कर्तव्य छोड्नु तामस, कष्टको डरले छोड्नु राजस र आसक्तिविना कर्तव्य गर्नु सात्त्विक त्याग हो। देहधारीले सबै कर्म छोड्न नसक्ने भएकाले कर्मफल त्याग गर।",
+        "hi": "मोह से कर्तव्य छोड़ना तामस, कष्ट के भय से छोड़ना राजस और आसक्तिरहित होकर कर्तव्य करना सात्त्विक त्याग है। देहधारी सब कर्म नहीं छोड़ सकता, इसलिए कर्मफल त्यागो।"
       },
       "parts": [
         {
@@ -4036,8 +4036,8 @@
       },
       "descs": {
         "en": "The sāttvic agent is unattached, ego-free, resolute, and steady in success or failure; the rājasic agent is impassioned, greedy, and swayed by joy and grief; the tāmasic agent is unruly, stubborn, deceitful, and slothful.",
-        "ne": "सात्त्विक कर्ता अनासक्त, अहङ्काररहित, उत्साही र सफलता-असफलतामा स्थिर हुन्छ; राजसिक कर्ता लोभी, आसक्त र हर्ष-शोकमा बग्छ; तामसिक कर्ता हठी, कपटी र अल्छी हुन्छ।",
-        "hi": "सात्त्विक कर्ता अनासक्त, अहंकाररहित, उत्साही और सफलता-असफलता में स्थिर होता है; राजसिक कर्ता लोभी, आसक्त और हर्ष-शोक में बहता है; तामसिक कर्ता हठी, कपटी और आलसी होता है।"
+        "ne": "सात्त्विक कर्ता अनासक्त, अहङ्काररहित, उत्साही र सफलता-असफलतामा स्थिर हुन्छ; राजस कर्ता लोभी, आसक्त र हर्ष-शोकमा बग्छ; तामस कर्ता हठी, कपटी र अल्छी हुन्छ।",
+        "hi": "सात्त्विक कर्ता अनासक्त, अहंकाररहित, उत्साही और सफलता-असफलता में स्थिर होता है; राजस कर्ता लोभी, आसक्त और हर्ष-शोक में बहता है; तामस कर्ता हठी, कपटी और आलसी होता है।"
       },
       "parts": [
         {
@@ -4166,8 +4166,8 @@
           "range": "18.27–18.27",
           "titles": {
             "en": "Rājasic agent: greedy, swayed by joy and grief",
-            "ne": "राजसिक कर्ता: लोभी, आसक्त र हर्ष-शोकमा चञ्चल",
-            "hi": "राजसिक कर्ता: लोभी, आसक्त और हर्ष-शोक से विचलित"
+            "ne": "राजस कर्ता: लोभी, आसक्त र हर्ष-शोकमा चञ्चल",
+            "hi": "राजस कर्ता: लोभी, आसक्त और हर्ष-शोक से विचलित"
           },
           "descs": {
             "en": "An agent full of passion, eager for the fruit of action, greedy, harmful, impure, and swayed by joy and grief is declared rājasic.",
@@ -4295,8 +4295,8 @@
           "range": "18.28–18.28",
           "titles": {
             "en": "Tāmasic agent: unruly, deceitful, stubborn, lazy",
-            "ne": "तामसिक कर्ता: अस्थिर, कपटी, हठी र अल्छी",
-            "hi": "तामसिक कर्ता: अस्थिर, कपटी, हठी और आलसी"
+            "ne": "तामस कर्ता: अस्थिर, कपटी, हठी र अल्छी",
+            "hi": "तामस कर्ता: अस्थिर, कपटी, हठी और आलसी"
           },
           "descs": {
             "en": "An agent who is undisciplined, crude, stubborn, deceitful, malicious, lazy, despondent, and procrastinating is called tāmasic.",
@@ -4452,8 +4452,8 @@
       },
       "descs": {
         "en": "Sāttvic intellect clearly knows action and restraint, duty and fear, bondage and freedom; rājasic intellect judges right and wrong imperfectly; tāmasic intellect, wrapped in darkness, takes wrong for right.",
-        "ne": "सात्त्विक बुद्धिले प्रवृत्ति-निवृत्ति, कर्तव्य, भय र मुक्ति स्पष्ट चिन्छ; राजसिक बुद्धिले धर्म-अधर्म अपूर्ण बुझ्छ; तामसिक बुद्धि अन्धकारमा अधर्मलाई नै धर्म ठान्छ।",
-        "hi": "सात्त्विक बुद्धि प्रवृत्ति-निवृत्ति, कर्तव्य, भय और मुक्ति को स्पष्ट पहचानती है; राजसिक बुद्धि धर्म-अधर्म को अधूरा समझती है; तामसिक बुद्धि अंधकार में अधर्म को ही धर्म मानती है।"
+        "ne": "सात्त्विक बुद्धिले प्रवृत्ति-निवृत्ति, कर्तव्य, भय र मुक्ति स्पष्ट चिन्छ; राजस बुद्धिले धर्म-अधर्म अपूर्ण बुझ्छ; तामस बुद्धि अन्धकारमा अधर्मलाई नै धर्म ठान्छ।",
+        "hi": "सात्त्विक बुद्धि प्रवृत्ति-निवृत्ति, कर्तव्य, भय और मुक्ति को स्पष्ट पहचानती है; राजस बुद्धि धर्म-अधर्म को अधूरा समझती है; तामस बुद्धि अंधकार में अधर्म को ही धर्म मानती है।"
       },
       "parts": [
         {
@@ -4952,8 +4952,8 @@
           "range": "18.32–18.32",
           "titles": {
             "en": "Tāmasic intellect takes wrong for right",
-            "ne": "तामसिक बुद्धिले अधर्मलाई धर्म र सबै उल्टो देख्छ",
-            "hi": "तामसिक बुद्धि अधर्म को धर्म और सब उल्टा देखती है"
+            "ne": "तामस बुद्धिले अधर्मलाई धर्म र सबै उल्टो देख्छ",
+            "hi": "तामस बुद्धि अधर्म को धर्म और सब उल्टा देखती है"
           },
           "descs": {
             "en": "The intellect shrouded in darkness that regards adharma as dharma and sees all things upside down is tāmasic, O Pārtha.",
@@ -5116,8 +5116,8 @@
       },
       "descs": {
         "en": "Sāttvic fortitude holds mind, breath, and senses steadily in yoga; rājasic fortitude clings to duty, pleasure, and wealth for their fruit; tāmasic fortitude refuses to let go of sleep, fear, grief, and conceit.",
-        "ne": "सात्त्विक धृतिले मन, प्राण र इन्द्रियलाई योगमा स्थिर राख्छ; राजसिक धृतिले फलका लागि धर्म, काम र अर्थ समाउँछ; तामसिक धृतिले निद्रा, भय, शोक र मद छोड्दैन।",
-        "hi": "सात्त्विक धृति मन, प्राण और इंद्रियों को योग में स्थिर रखती है; राजसिक धृति फल के लिए धर्म, काम और अर्थ पकड़े रहती है; तामसिक धृति निद्रा, भय, शोक और मद नहीं छोड़ती।"
+        "ne": "सात्त्विक धृतिले मन, प्राण र इन्द्रियलाई योगमा स्थिर राख्छ; राजस धृतिले फलका लागि धर्म, काम र अर्थ समाउँछ; तामस धृतिले निद्रा, भय, शोक र मद छोड्दैन।",
+        "hi": "सात्त्विक धृति मन, प्राण और इंद्रियों को योग में स्थिर रखती है; राजस धृति फल के लिए धर्म, काम और अर्थ पकड़े रहती है; तामस धृति निद्रा, भय, शोक और मद नहीं छोड़ती।"
       },
       "parts": [
         {
@@ -5588,8 +5588,8 @@
       },
       "descs": {
         "en": "Sāttvic joy tastes like poison at first yet ripens into nectar born of serene clarity; rājasic pleasure begins like nectar from sense contact and turns to poison; tāmasic pleasure deludes through sleep and sloth.",
-        "ne": "सात्त्विक सुख सुरुमा विषझैँ तर अन्त्यमा आत्मप्रसादको अमृत बन्छ; राजसिक सुख सुरुमा अमृतझैँ तर अन्त्यमा विष हुन्छ; तामसिक सुख निद्रा र आलस्यले सधैँ मोहित पार्छ।",
-        "hi": "सात्त्विक सुख आरंभ में विष जैसा पर अंत में आत्मप्रसाद का अमृत बनता है; राजसिक सुख पहले अमृत जैसा पर अंत में विष हो जाता है; तामसिक सुख निद्रा और आलस्य से सदा मोहित करता है।"
+        "ne": "सात्त्विक सुख सुरुमा विषझैँ तर अन्त्यमा आत्मप्रसादको अमृत बन्छ; राजस सुख सुरुमा अमृतझैँ तर अन्त्यमा विष हुन्छ; तामस सुख निद्रा र आलस्यले सधैँ मोहित पार्छ।",
+        "hi": "सात्त्विक सुख आरंभ में विष जैसा पर अंत में आत्मप्रसाद का अमृत बनता है; राजस सुख पहले अमृत जैसा पर अंत में विष हो जाता है; तामस सुख निद्रा और आलस्य से सदा मोहित करता है।"
       },
       "parts": [
         {
@@ -7140,7 +7140,7 @@
           "range": "18.46–18.46",
           "titles": {
             "en": "Worship by duty of the all-pervading brings perfection",
-            "ne": "आफ्नै कर्मले सर्वव्यापी प्रभुपूजा गरी सिद्धि पाइन्छ",
+            "ne": "आफ्नै कर्मले सर्वव्यापी प्रभुको पूजा गरी सिद्धि पाइन्छ",
             "hi": "अपने कर्म से सर्वव्यापी प्रभु को पूजकर सिद्धि मिलती है"
           },
           "descs": {
@@ -8329,8 +8329,8 @@
       "range": "18.54–18.55",
       "titles": {
         "en": "Serenity in Brahman opens to supreme devotion",
-        "ne": "ब्रह्मप्रसन्नताबाट परा भक्तितिर",
-        "hi": "ब्रह्मप्रसन्नता से परा भक्ति की ओर"
+        "ne": "ब्रह्मभाव र प्रसन्नताबाट परा भक्तितिर",
+        "hi": "ब्रह्मभाव और प्रसन्नता से परा भक्ति की ओर"
       },
       "descs": {
         "en": "Having become Brahman, serene within, neither grieving nor craving, and equal toward all beings, one attains supreme devotion to me. By that devotion one knows me in truth—how great and who I am—and enters into me at once.",
@@ -8491,8 +8491,8 @@
         {
           "range": "18.55–18.55",
           "titles": {
-            "en": "Through devotion know me; knowing me, enter me",
-            "ne": "भक्तिले मलाई जान्दछ; जानेपछि ममा प्रवेश गर्छ",
+            "en": "Through devotion one knows me; knowing me, enters me",
+            "ne": "भक्तिद्वारा उसले मलाई जान्दछ; जानेपछि ममा प्रवेश गर्छ",
             "hi": "भक्ति से मुझे जानता है; जानकर मुझमें प्रवेश करता है"
           },
           "descs": {
@@ -8670,7 +8670,7 @@
       },
       "descs": {
         "en": "Taking refuge in me while performing all actions, one reaches the eternal imperishable state by my grace. Surrender every action to me in thought and keep your mind on me to cross all difficulties; if out of ego you refuse to listen, you will perish.",
-        "ne": "मेरो शरण लिई सदा सबै कर्म परायण रहँदा पनि मेरो कृपाले शाश्वत अविनाशी पद पाइन्छ। मनले सबै कर्म ममा अर्पण गरी ममा चित्त राखे मेरो कृपाले सबै सङ्कट तरिन्छ; अहङ्कारले नसुन्यौ भने विनाश हुनेछ।",
+        "ne": "मेरो शरण लिई सदा सबै कर्म गर्दागर्दै पनि मेरो कृपाले शाश्वत अविनाशी पद पाइन्छ। मनले सबै कर्म ममा अर्पण गरी ममा चित्त राखे मेरो कृपाले सबै सङ्कट तरिन्छ; अहङ्कारले नसुनेमा विनाश हुनेछ।",
         "hi": "मेरी शरण लेकर सदा सब कर्म करते हुए भी मेरी कृपा से शाश्वत अविनाशी पद मिलता है। मन से सब कर्म मुझमें समर्पित कर मुझमें चित्त रखने से मेरी कृपा द्वारा सब संकट पार होते हैं; अहंकारवश न सुनने पर विनाश होगा।"
       },
       "parts": [
@@ -9580,8 +9580,8 @@
           "range": "18.62–18.62",
           "titles": {
             "en": "Seek Him wholeheartedly for peace and eternal abode",
-            "ne": "सर्वभावले उनैको शरण जाऊ; परम शान्ति र शाश्वत धाम पाऊ",
-            "hi": "सर्वभाव से उन्हीं की शरण जा; परम शांति व शाश्वत धाम पा"
+            "ne": "सर्वभावले उहाँकै शरण जाऊ; परम शान्ति र शाश्वत धाम पाउनेछौ",
+            "hi": "सर्वभाव से उन्हीं की शरण जा; परम शांति व शाश्वत धाम पाएगा"
           },
           "descs": {
             "en": "Take refuge in Him alone with all your being, O Bhārata; by His grace you shall attain supreme peace and the eternal abode.",
@@ -10409,7 +10409,7 @@
       "descs": {
         "en": "Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with me. Teaching my devotees brings my highest love, studying this dialogue worships me through knowledge, and even the faithful listener is freed.",
         "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा ममा दोष देख्नेलाई यो उपदेश कहिल्यै नदेऊ। मेरा भक्तलाई यो परमगुह्य सिकाउने मलाई सबैभन्दा प्रिय हुन्छ, अध्ययन ज्ञानयज्ञ हो र श्रद्धावान् श्रोता पनि मुक्त हुन्छ।",
-        "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या मुझ कृष्ण में दोष देखने वाले को यह उपदेश कभी न दो। मेरे भक्तों को सिखाने वाला मुझे सबसे प्रिय है, अध्ययन ज्ञानयज्ञ से मेरी पूजा है, और श्रद्धावान श्रोता भी मुक्त होता है।"
+        "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या मुझमें दोष देखने वाले को यह उपदेश कभी न दो। मेरे भक्तों को सिखाने वाला मुझे सबसे प्रिय है, अध्ययन ज्ञानयज्ञ से मेरी पूजा है, और श्रद्धावान श्रोता भी मुक्त होता है।"
       },
       "parts": [
         {

@@ -1752,8 +1752,8 @@
           "range": "14.12–14.12",
           "titles": {
             "en": "Greed, activity and craving arise with rajas",
-            "ne": "रज बढ्दा लोभ, कर्मप्रवृत्ति र तृष्णा बढ्छ",
-            "hi": "रज बढ़ने पर लोभ, कर्मप्रवृत्ति और तृष्णा बढ़ती है"
+            "ne": "रज बढ्दा लोभ, कर्मप्रवृत्ति र तृष्णा बढ्छन्",
+            "hi": "रज बढ़ने पर लोभ, कर्मप्रवृत्ति और तृष्णा बढ़ते हैं"
           },
           "descs": {
             "en": "Greed, activity, starting ventures, restlessness and longing arise when rajas has grown.",
@@ -1895,7 +1895,7 @@
           "range": "14.13–14.13",
           "titles": {
             "en": "Darkness, heedlessness and delusion grow with tamas",
-            "ne": "तम बढ्दा अप्रकाश, प्रमाद र मोह बढ्छ",
+            "ne": "तम बढ्दा अप्रकाश, प्रमाद र मोह बढ्छन्",
             "hi": "तम बढ़ने पर अप्रकाश, प्रमाद और मोह बढ़ते हैं"
           },
           "descs": {
@@ -2060,7 +2060,7 @@
           "range": "14.14–14.14",
           "titles": {
             "en": "Dying in sattva, one reaches the pure worlds",
-            "ne": "सत्त्व प्रबल हुँदा मृत्यु पाए शुद्ध लोक पुग्छ",
+            "ne": "सत्त्व प्रबल हुँदा मर्ने व्यक्ति शुद्ध लोक पुग्छ",
             "hi": "सत्त्व प्रबल होने पर मृत्यु से शुद्ध लोक मिलता है"
           },
           "descs": {
@@ -2797,9 +2797,9 @@
     {
       "range": "14.19–14.20",
       "titles": {
-        "en": "See the guṇas act; cross them to immortality",
-        "ne": "गुण कर्ता हुन्; तिनलाई पार गरी अमरत्व पाऊ",
-        "hi": "गुण कर्ता हैं; उन्हें पार कर अमृतत्व पाओ"
+        "en": "The guṇas act; crossing them brings immortality",
+        "ne": "गुण कर्ता हुन्; ती पार गर्दा अमरत्व पाइन्छ",
+        "hi": "गुण कर्ता हैं; उन्हें पार करने से अमृतत्व मिलता है"
       },
       "descs": {
         "en": "Seeing no agent other than the guṇas and knowing what stands beyond them, the seer attains my being. Crossing these three body-born guṇas frees the embodied one from birth, death, age, and sorrow into immortality.",
@@ -2811,8 +2811,8 @@
           "range": "14.19–14.19",
           "titles": {
             "en": "Seeing guṇas act, knowing beyond, one reaches me",
-            "ne": "गुणलाई कर्ता र गुणातीतलाई जानेर मेरो भाव पाउँछ",
-            "hi": "गुणों को कर्ता और गुणातीत को जान मेरा भाव पाता है"
+            "ne": "गुणलाई नै कर्ता र गुणभन्दा परको तत्त्व जान्नेले मेरो भाव पाउँछ",
+            "hi": "गुणों को ही कर्ता और उनसे परे तत्त्व को जान मेरा भाव पाता है"
           },
           "descs": {
             "en": "When the seer perceives no agent other than the guṇas and knows what is beyond them, he attains my being.",
@@ -3126,7 +3126,7 @@
           "range": "14.21–14.21",
           "titles": {
             "en": "Arjuna asks the marks of one beyond the guṇas",
-            "ne": "अर्जुन सोध्छन्: तीन गुण अतीत हुनेका लक्षण के हुन्?",
+            "ne": "अर्जुन सोध्छन्: तीन गुण पार गर्नेका लक्षण के हुन्?",
             "hi": "अर्जुन पूछते हैं: गुणातीत के लक्षण और आचरण क्या हैं?"
           },
           "descs": {
@@ -3325,7 +3325,7 @@
           "range": "14.22–14.22",
           "titles": {
             "en": "The Lord says: neither hating nor craving guṇa effects",
-            "ne": "भगवान् भन्नुहुन्छ: ऊ प्रकाश, प्रवृत्ति र मोहलाई न द्वेष गर्छ न चाहन्छ",
+            "ne": "भगवान् भन्नुहुन्छ: ऊ प्रकाश, प्रवृत्ति र मोहलाई न घृणा गर्छ न चाहन्छ",
             "hi": "भगवान कहते हैं: वह प्रकाश, प्रवृत्ति और मोह से न द्वेष करता न चाहता"
           },
           "descs": {

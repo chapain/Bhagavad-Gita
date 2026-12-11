@@ -22,7 +22,7 @@
       },
       "descs": {
         "en": "Out of love for your welfare, I speak my supreme word again: neither gods nor great seers know my origin, for I am their source in every way. Knowing me as the unborn, beginningless Lord of all worlds frees a mortal from delusion and all sin.",
-        "ne": "तिम्रो हितका निम्ति म फेरि परम वचन भन्छु—देवता र महर्षिले मेरो उत्पत्ति जान्दैनन्, किनकि म नै तिनको आदि हुँ। मलाई अजन्मा र अनादि लोकमहेश्वर जान्ने मानिस मोह र सबै पापबाट मुक्त हुन्छ।",
+        "ne": "तिम्रो हितका निम्ति म फेरि परम वचन भन्छु—देवता र महर्षिहरूले मेरो उत्पत्ति जान्दैनन्, किनकि म नै तिनीहरूको आदि हुँ। मलाई अजन्मा र अनादि लोकमहेश्वर जान्ने मानिस मोह र सबै पापबाट मुक्त हुन्छ।",
         "hi": "तुम्हारे हित की कामना से मैं फिर परम वचन कहता हूँ—देवता और महर्षि मेरी उत्पत्ति नहीं जानते, क्योंकि मैं ही सब प्रकार से उनका आदि हूँ। मुझे अजन्मा और अनादि लोकमहेश्वर जानने वाला मनुष्य मोह और सब पापों से मुक्त हो जाता है।"
       },
       "parts": [
@@ -537,8 +537,8 @@
           "range": "10.04–10.04",
           "titles": {
             "en": "Intellect and freedom from delusion arise from me",
-            "ne": "बुद्धि र मोहबाट मुक्ति मबाट उत्पन्न हुन्छन्",
-            "hi": "बुद्धि और मोह से मुक्ति मुझसे उत्पन्न होते हैं"
+            "ne": "मोहबाट मुक्ति र बुद्धि मबाट उत्पन्न हुन्छन्",
+            "hi": "मोह से मुक्ति और बुद्धि मुझसे उत्पन्न होते हैं"
           },
           "descs": {
             "en": "Intellect, knowledge, truth, self-control, pleasure and pain, birth and death, fear and fearlessness…",
@@ -1029,7 +1029,7 @@
           "range": "10.07–10.07",
           "titles": {
             "en": "Knowing this glory, one gains unwavering yoga",
-            "ne": "यो विभूति जानेर अचल योगमा युक्त हुन्छ",
+            "ne": "यो विभूति जान्ने व्यक्ति अचल योगमा युक्त हुन्छ",
             "hi": "यह विभूति जानकर अचल योग से युक्त होता है"
           },
           "descs": {
@@ -1207,7 +1207,7 @@
       },
       "descs": {
         "en": "Knowing me as the origin of all, the wise worship me in loving devotion, enlightening one another and rejoicing as they speak of me. To them I give the yoga of discernment and, dwelling within their hearts, dispel ignorance with the shining lamp of knowledge.",
-        "ne": "मलाई सबैको मूल जानेर ज्ञानीहरू प्रेमभावले मेरो भजन गर्छन् र मेरै चर्चामा रमाउँछन्। तिनलाई म बुद्धियोग दिन्छु र करुणाले तिनकै अन्तःकरणमा रही ज्ञानदीपले अज्ञानको अन्धकार नाश गर्छु।",
+        "ne": "मलाई सबैको मूल जानेर ज्ञानीहरू प्रेमभावले मेरो भजन गर्छन् र मेरै चर्चामा रमाउँछन्। तिनीहरूलाई म बुद्धियोग दिन्छु र करुणाले तिनीहरूकै अन्तःकरणमा रही ज्ञानदीपले अज्ञानको अन्धकार नाश गर्छु।",
         "hi": "मुझे सबका मूल जानकर ज्ञानी प्रेमभाव से मेरा भजन करते हैं और मेरी ही चर्चा में रमण करते हैं। उन्हें मैं बुद्धियोग देता हूँ और करुणावश उनके अंतःकरण में स्थित होकर ज्ञानदीप से अज्ञान का अंधकार मिटाता हूँ।"
       },
       "parts": [
@@ -1987,7 +1987,7 @@
           "range": "10.13–10.13",
           "titles": {
             "en": "The sages and you yourself declare this of you",
-            "ne": "ऋषिहरू र स्वयं तपाईंले पनि यसो भन्नुहुन्छ",
+            "ne": "ऋषिहरू र स्वयं तपाईं पनि यसो भन्नुहुन्छ",
             "hi": "ऋषि और स्वयं आप भी अपने विषय में ऐसा कहते हैं"
           },
           "descs": {
@@ -6209,9 +6209,9 @@
     {
       "range": "10.39–10.42",
       "titles": {
-        "en": "One seed, endless glories; one spark holds the world",
-        "ne": "एउटै बीज, अनन्त विभूति; एक अंशले जगत् धान्छ",
-        "hi": "एक बीज, अनंत विभूतियाँ; एक अंश जगत थामता है"
+        "en": "One seed, endless glories; one spark of mine holds the world",
+        "ne": "एउटै बीज, अनन्त विभूति; मेरो एक अंशले जगत् धान्छ",
+        "hi": "एक बीज, अनंत विभूतियाँ; मेरा एक अंश जगत थामता है"
       },
       "descs": {
         "en": "I am the seed of every being—nothing moving or unmoving exists without me. My divine glories have no end: whatever shines with power, beauty, or majesty springs from a spark of my splendour, and with a single fragment I sustain this entire universe.",
