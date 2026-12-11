@@ -192,9 +192,9 @@ want them to survive a regeneration.
 |  | 3.05 | No one rests idle: nature’s guṇas compel action | Indeed no one ever remains actionless even for a moment; everyone is made to act, helpless, by the guṇas born of prakṛti. | ☐ | ☐ | ☐ |
 |  | 3.06 | He restrains action-organs but recalls sense-objects | He who, restraining the organs of action, sits recollecting sense objects in his mind — that deluded one is called a hypocrite. | ☐ | ☐ | ☐ |
 |  | 3.07 | He who controls the senses and acts unattached excels | But he who, O Arjuna, controlling the senses by the mind, undertakes karma-yoga with the organs of action, unattached — he excels. | ☐ | ☐ | ☐ |
-|  | 3.08 | Perform your prescribed duty | Perform your prescribed action, for action is superior to inaction; even the maintenance of the body would not be accomplished by inaction. | ☐ | ☐ | ☐ |
+|  | 3.08 | Do your prescribed duty; action excels inaction | Perform your prescribed action, for action is superior to inaction; even the maintenance of the body would not be accomplished by inaction. | ☐ | ☐ | ☐ |
 |  | 3.09 | Act without attachment for the sake of sacrifice | The world is bound by action, except action performed for the sake of sacrifice; for that purpose, O son of Kuntī, perform action free from attachment. | ☐ | ☐ | ☐ |
-|  | 3.10 | Prajāpati made beings with sacrifice | Having created creatures together with sacrifice from the beginning, Prajāpati declared: “By this shall you prosper; may this be to you the cow of desires.” | ☐ | ☐ | ☐ |
+|  | 3.10 | Prajāpati made beings with sacrifice: prosper by it | Having created creatures together with sacrifice from the beginning, Prajāpati declared: “By this shall you prosper; may this be to you the cow of desires.” | ☐ | ☐ | ☐ |
 |  | 3.11 | Gods and humans nourish each other for highest good | With this nourish the gods, and may the gods nourish you; nourishing one another, you shall attain the highest good. | ☐ | ☐ | ☐ |
 |  | 3.12 | Enjoying gods’ gifts without giving back is theft | Nourished by sacrifice, the gods will give you the joys you desire; he who enjoys what they have given without offering back to them is verily a thief. | ☐ | ☐ | ☐ |
 |  | 3.13 | Those eating sacrificial remnants are freed from sin | The good who eat the remnants of sacrifice are released from all sins; but the wicked who cook for their own sake verily eat sin. | ☐ | ☐ | ☐ |
@@ -204,7 +204,7 @@ want them to survive a regeneration.
 |  | 3.17 | Content in the Self, one has no duty left | But the man who rejoices only in the Self, is gratified with the Self, and is content in the Self alone — for him there is nothing to do. | ☐ | ☐ | ☐ |
 |  | 3.18 | He has no purpose in action or inaction | For him there is no purpose in what has been done or not done, nor does he depend on any being for any purpose. | ☐ | ☐ | ☐ |
 |  | 3.19 | Perform your duty without attachment | Therefore, always perform the action that is your duty, unattached; for performing action without attachment, a man attains the Supreme. | ☐ | ☐ | ☐ |
-|  | 3.20 | Janaka attained perfection; act for world welfare | Indeed by action alone did Janaka and others attain perfection; even having regard for the welfare of the world, you should act. | ☐ | ☐ | ☐ |
+|  | 3.20 | Janaka won perfection by action; act for world welfare | Indeed by action alone did Janaka and others attain perfection; even having regard for the welfare of the world, you should act. | ☐ | ☐ | ☐ |
 |  | 3.21 | What the best person does, others follow | Whatever the best person does, that indeed the common person does; whatever he makes the standard, the world follows. | ☐ | ☐ | ☐ |
 |  | 3.22 | Nothing I need, yet I act | For me, O Pārtha, there is nothing to be done in the three worlds, nothing unattained to be attained — yet I continue to act. | ☐ | ☐ | ☐ |
 |  | 3.23 | If I stopped acting, people would follow my path | If I did not ever engage in action untiringly … For people follow my path in all respects, O Pārtha. | ☐ | ☐ | ☐ |
@@ -214,7 +214,7 @@ want them to survive a regeneration.
 |  | 3.27 | The guṇas act; deluded ego says “I am the doer” | All actions are performed by the guṇas of prakṛti in every way; the one deluded by egoism thinks, “I am the doer.” | ☐ | ☐ | ☐ |
 |  | 3.28 | The knower sees guṇas act on guṇas, unattached | But the knower of truth, O mighty-armed, knowing the distinction of the guṇas and actions, and that the guṇas move among the guṇas, does not become attached. | ☐ | ☐ | ☐ |
 |  | 3.29 | The wise should not unsettle those deluded by guṇas | Those deluded by the guṇas of prakṛti cling to actions born of the guṇas; the one of complete knowledge should not unsettle the dull-witted, partial knowers. | ☐ | ☐ | ☐ |
-|  | 3.30 | Renouncing all actions in me, fight | Renouncing all actions in me, with the mind fixed on the Self, being free from desire and from possessiveness, fight — free from fever. | ☐ | ☐ | ☐ |
+|  | 3.30 | Renounce all actions in me; fight free of fever | Renouncing all actions in me, with the mind fixed on the Self, being free from desire and from possessiveness, fight — free from fever. | ☐ | ☐ | ☐ |
 |  | 3.31 | Those who follow my teaching with faith are freed | Those men who always follow this teaching of mine with faith, without finding fault, are released even from actions. | ☐ | ☐ | ☐ |
 |  | 3.32 | Those who find fault and do not follow are lost | But those who, finding fault, do not follow this teaching of mine — know them as deluded in all knowledge, ruined, and without understanding. | ☐ | ☐ | ☐ |
 |  | 3.33 | Even the wise act according to their own nature | Even a man of knowledge acts according to his own nature; beings follow their nature — what will forcible suppression accomplish? | ☐ | ☐ | ☐ |
@@ -225,7 +225,7 @@ want them to survive a regeneration.
 |  | 3.38 | As smoke veils fire, desire veils knowledge | As fire is enveloped by smoke, and a mirror by dust, and an embryo by its membrane, so is this covered by that. | ☐ | ☐ | ☐ |
 |  | 3.39 | Desire, insatiable as fire, covers wisdom | Wisdom is covered by this constant enemy of the wise, having the form of desire, which is insatiable, O son of Kuntī, like fire. | ☐ | ☐ | ☐ |
 |  | 3.40 | Desire dwells in senses, mind and intellect | The senses, the mind and the intellect are said to be its seat; covering wisdom by these, it deludes the embodied soul. | ☐ | ☐ | ☐ |
-|  | 3.41 | Control the senses first and cast off desire | Therefore, O bull of the Bhāratas, first controlling the senses, slay this evil one, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
+|  | 3.41 | Control the senses first and destroy desire | Therefore, O bull of the Bhāratas, first controlling the senses, slay this evil one, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
 |  | 3.42 | Beyond senses, mind and intellect is the Self | They say the senses are higher; higher than the senses is the mind; higher than the mind is the intellect; but higher than the intellect is He (the Self). | ☐ | ☐ | ☐ |
 |  | 3.43 | Slay the hard-to-conquer enemy, desire | Thus knowing Him who is beyond the intellect, restraining the self by the Self, O mighty-armed one, slay the enemy having the form of desire, so difficult to conquer. | ☐ | ☐ | ☐ |
 
