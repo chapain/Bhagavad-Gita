@@ -16,9 +16,9 @@
     {
       "range": "3.01–3.02",
       "titles": {
-        "en": "Arjuna asks: if wisdom is higher, why act?",
-        "ne": "अर्जुन सोध्छन्: ज्ञान श्रेष्ठ भए कर्म किन गर्ने?",
-        "hi": "अर्जुन पूछते हैं: ज्ञान श्रेष्ठ है तो कर्म क्यों करूँ?"
+        "en": "If wisdom excels, why act? Arjuna asks for one decisive path",
+        "ne": "ज्ञान श्रेष्ठ भए कर्म किन? अर्जुन एउटै निश्चित मार्ग सोध्छन्",
+        "hi": "ज्ञान श्रेष्ठ तो कर्म क्यों? अर्जुन एक निश्चित मार्ग पूछते हैं"
       },
       "descs": {
         "en": "Perplexed by seemingly mixed words, Arjuna asks why he is urged into dreadful action if knowledge excels action, and asks for one decisive path to the highest good.",
@@ -908,7 +908,7 @@
       "descs": {
         "en": "One who restrains the organs of action but mentally recalls sense-objects is called a hypocrite. Control the senses with the mind, perform prescribed duty, and act unattached for sacrifice; other action binds.",
         "ne": "कर्मेन्द्रिय रोकेर मनमा विषय सम्झिरहने व्यक्ति मिथ्याचारी भनिन्छ। मनले इन्द्रिय सम्हालेर नियत कर्म गर; यज्ञबाहेकका कर्मले बाँध्छन्, त्यसैले अनासक्त भई यज्ञका लागि कर्म गर।",
-        "hi": "कर्मेन्द्रियाँ रोककर मन में विषयों को याद करने वाला मिथ्याचारी कहलाता है। मन से इंद्रियाँ सँभालकर नियत कर्म कर; यज्ञ से भिन्न कर्म बाँधते हैं, इसलिए अनासक्त होकर यज्ञ के लिए कर्म कर।"
+        "hi": "कर्मेन्द्रियाँ रोककर मन में विषयों को याद करने वाला मिथ्याचारी कहलाता है। मन से इंद्रियाँ सँभालकर नियत कर्म करो; यज्ञ से भिन्न कर्म बाँधते हैं, इसलिए अनासक्त होकर यज्ञ के लिए कर्म करो।"
       },
       "parts": [
         {
@@ -1586,9 +1586,9 @@
     {
       "range": "3.10–3.13",
       "titles": {
-        "en": "Sacrifice nourishes gods and people alike",
-        "ne": "यज्ञले देवता र मानिसको परस्पर पोषण गर्छ",
-        "hi": "यज्ञ देवताओं और मनुष्यों का परस्पर पोषण करता है"
+        "en": "Sacrifice nourishes all; give back to be freed from sin",
+        "ne": "यज्ञले परस्पर पोषण गर्छ; अर्पेर खाए पापमुक्ति",
+        "hi": "यज्ञ से परस्पर पोषण; अर्पित कर खाने से पापमुक्ति"
       },
       "descs": {
         "en": "Prajāpati created beings with sacrifice so gods and mortals nourish one another. Enjoying gifts without giving back is theft; sacrificial remnants free from sin, while cooking for oneself alone eats sin.",
@@ -2785,14 +2785,14 @@
     {
       "range": "3.17–3.21",
       "titles": {
-        "en": "Act unattached for perfection and the world’s welfare",
-        "ne": "सिद्धि र लोकहितका लागि अनासक्त कर्म गर",
-        "hi": "सिद्धि और लोकहित के लिए अनासक्त कर्म कर"
+        "en": "Self-content or not, act unattached for the world’s welfare",
+        "ne": "आत्मतृप्त होऊ वा नहोऊ, लोकहितका लागि अनासक्त कर्म गर",
+        "hi": "आत्मतृप्त हो या न हो, लोकहित के लिए अनासक्त कर्म करो"
       },
       "descs": {
         "en": "One content in the Self has no purpose in action or inaction, yet performing duty unattached leads to the Supreme. Janaka and others attained perfection through action; act for the world’s welfare, for people follow the best.",
         "ne": "आत्मामै तृप्त व्यक्तिका लागि कर्म गर्नु वा नगर्नुको कुनै प्रयोजन हुँदैन; तर अनासक्त कर्तव्यले परम पदमा पुर्‍याउँछ। जनक आदिले कर्मबाट सिद्धि पाए; लोकहितका लागि कर्म गर, किनकि मानिस श्रेष्ठको अनुसरण गर्छन्।",
-        "hi": "आत्मा में तृप्त व्यक्ति का कर्म करने या न करने में कोई प्रयोजन नहीं; पर अनासक्त कर्तव्य परम पद तक ले जाता है। जनक आदि ने कर्म से सिद्धि पाई; लोकहित के लिए कर्म कर, क्योंकि लोग श्रेष्ठ का अनुसरण करते हैं।"
+        "hi": "आत्मा में तृप्त व्यक्ति का कर्म करने या न करने में कोई प्रयोजन नहीं; पर अनासक्त कर्तव्य परम पद तक ले जाता है। जनक आदि ने कर्म से सिद्धि पाई; लोकहित के लिए कर्म करो, क्योंकि लोग श्रेष्ठ का अनुसरण करते हैं।"
       },
       "parts": [
         {
@@ -4510,7 +4510,7 @@
       },
       "descs": {
         "en": "Deluded ego thinks “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every action to me and fight free of fever.",
-        "ne": "मोहित अहङ्कारले “म कर्ता हुँ” ठान्छ, तर तत्त्वज्ञले गुणहरू नै गुणमा चलिरहेको देखेर आसक्त हुँदैन। अल्पज्ञलाई विचलित नपार; सबै कर्म ममा संन्यास गरी सन्तापविना युद्ध गर।",
+        "ne": "मोहित अहङ्कारले “म कर्ता हुँ” ठान्छ, तर तत्त्वज्ञ गुणहरू नै गुणमा चलिरहेको देखेर आसक्त हुँदैन। अल्पज्ञलाई विचलित नपार; सबै कर्म ममा संन्यास गरी सन्तापविना युद्ध गर।",
         "hi": "मोहित अहंकार स्वयं को कर्ता मानता है, जबकि तत्त्वज्ञ गुणों की गुणों में क्रिया देखकर अनासक्त रहता है। अल्पज्ञों को विचलित मत करो; सब कर्म मुझमें संन्यास कर संतापरहित युद्ध करो।"
       },
       "parts": [
@@ -5490,7 +5490,7 @@
       "descs": {
         "en": "Even the wise act according to their own nature; what can restraint accomplish? Do not yield to attraction and aversion regarding the senses—better one’s own imperfect dharma than another’s well performed.",
         "ne": "ज्ञानीसमेत आफ्नो प्रकृतिअनुसार कर्म गर्छन्; बलजफ्ती दमनले के गर्न सक्छ? इन्द्रियका राग-द्वेषको वशमा नपर—अरूको राम्रो धर्मभन्दा आफ्नै अपूर्ण धर्म श्रेष्ठ छ।",
-        "hi": "ज्ञानी भी अपनी प्रकृति के अनुसार कर्म करते हैं; बलपूर्वक दमन क्या कर सकता है? इंद्रियों के राग-द्वेष के वश में मत आ—दूसरे के उत्तम धर्म से अपना अपूर्ण धर्म श्रेष्ठ है।"
+        "hi": "ज्ञानी भी अपनी प्रकृति के अनुसार कर्म करते हैं; बलपूर्वक दमन क्या कर सकता है? इंद्रियों के राग-द्वेष के वश में मत आओ—दूसरे के उत्तम धर्म से अपना अपूर्ण धर्म श्रेष्ठ है।"
       },
       "parts": [
         {
