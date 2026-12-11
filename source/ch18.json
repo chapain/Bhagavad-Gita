@@ -186,9 +186,9 @@
         {
           "range": "18.02–18.02",
           "titles": {
-            "en": "The Lord says: sannyāsa and tyāga distinguished",
-            "ne": "भगवान् भन्नुहुन्छ: काम्य कर्म त्याग संन्यास; सबै फलको त्याग ‘त्याग’ हो",
-            "hi": "भगवान कहते हैं: काम्य कर्म त्याग संन्यास; सब फल का त्याग ‘त्याग’ है"
+            "en": "The Lord says: sannyāsa drops kāmya acts; tyāga, fruit",
+            "ne": "भगवान् भन्नुहुन्छ: काम्य कर्मको त्याग ‘संन्यास’; सबै फलको त्याग ‘त्याग’ हो",
+            "hi": "भगवान कहते हैं: काम्य कर्म का त्याग ‘संन्यास’; सब फल का त्याग ‘त्याग’ है"
           },
           "descs": {
             "en": "The wise know giving up desire-driven actions as renunciation (sannyāsa), and the discerning call giving up the fruit of all actions relinquishment (tyāga).",
@@ -1300,9 +1300,9 @@
         {
           "range": "18.09–18.09",
           "titles": {
-            "en": "Doing duty without attachment or fruit is sāttvic",
-            "ne": "कर्तव्य ठानेर आसक्ति र फल त्यागी गरिने कर्म सात्त्विक",
-            "hi": "कर्तव्य मानकर आसक्ति और फल त्याग किए कर्म सात्त्विक"
+            "en": "Doing duty without attachment or fruit: sāttvic tyāga",
+            "ne": "कर्तव्य ठानेर आसक्ति र फल त्यागी कर्म गर्नु सात्त्विक त्याग हो",
+            "hi": "कर्तव्य मानकर आसक्ति व फल त्यागकर कर्म करना सात्त्विक त्याग है"
           },
           "descs": {
             "en": "Performing prescribed duty simply because it ought to be done, while letting go of attachment and fruit, is esteemed as sāttvic relinquishment.",
@@ -1793,8 +1793,8 @@
           "range": "18.12–18.12",
           "titles": {
             "en": "Threefold fruit follows non-renouncers, not renouncers",
-            "ne": "प्रिय, अप्रिय, मिश्र फल अत्यागीलाई, त्यागीलाई होइन",
-            "hi": "प्रिय, अप्रिय, मिश्र फल अत्यागी को, त्यागी को नहीं"
+            "ne": "अप्रिय, प्रिय र मिश्र फल अत्यागीलाई हुन्छ, संन्यासीलाई होइन",
+            "hi": "अप्रिय, प्रिय और मिश्र फल अत्यागी को मिलता है, संन्यासी को नहीं"
           },
           "descs": {
             "en": "Unpleasant, pleasant, and mixed—this threefold fruit of action accrues after death to those who do not renounce, but never to true renouncers.",
@@ -2279,8 +2279,8 @@
           "range": "18.15–18.15",
           "titles": {
             "en": "Five causes underlie action of body, speech and mind",
-            "ne": "शरीर, वाणी र मनका कर्मका पाँच कारण",
-            "hi": "शरीर, वाणी और मन के कर्मों के पाँच कारण"
+            "ne": "शरीर, वाणी र मनबाट हुने कर्मका यही पाँच कारण हुन्",
+            "hi": "शरीर, वाणी और मन से किए कर्मों के यही पाँच कारण हैं"
           },
           "descs": {
             "en": "Whatever action a person undertakes by body, speech, or mind—whether right or wrong—these five are its causes.",
@@ -3585,9 +3585,9 @@
         {
           "range": "18.23–18.23",
           "titles": {
-            "en": "Sāttvic action seeks no fruit",
+            "en": "Sāttvic action is done without seeking fruit",
             "ne": "सात्त्विक कर्म फलको आशाविना गरिन्छ",
-            "hi": "सात्त्विक कर्म फल नहीं चाहता"
+            "hi": "सात्त्विक कर्म फल की आशा बिना किया जाता है"
           },
           "descs": {
             "en": "An obligatory action performed without attachment, without attraction or aversion, by one who seeks no fruit, is declared sāttvic.",
@@ -7297,8 +7297,8 @@
           "range": "18.47–18.47",
           "titles": {
             "en": "Imperfect own dharma beats another’s; it brings no sin",
-            "ne": "अपूर्ण स्वधर्म पनि श्रेष्ठ छ; सहज कर्ममा पाप लाग्दैन",
-            "hi": "अपूर्ण स्वधर्म भी श्रेष्ठ है; सहज कर्म में पाप नहीं"
+            "ne": "परधर्मभन्दा अपूर्ण स्वधर्म श्रेष्ठ छ; सहज कर्ममा पाप लाग्दैन",
+            "hi": "परधर्म से अपूर्ण स्वधर्म श्रेष्ठ है; सहज कर्म में पाप नहीं"
           },
           "descs": {
             "en": "One’s own duty, even flawed, is better than another’s done well, and it brings no sin.",
@@ -7619,7 +7619,7 @@
           "range": "18.49–18.49",
           "titles": {
             "en": "Unattached and self-mastered, one reaches naiṣkarmya",
-            "ne": "अनासक्त र जितेन्द्रियले नैष्कर्म्यसिद्धि पाउँछ",
+            "ne": "अनासक्त र जितेन्द्रियले परम नैष्कर्म्यसिद्धि पाउँछ",
             "hi": "अनासक्त और जितेन्द्रिय परम नैष्कर्म्य-सिद्धि पाता है"
           },
           "descs": {
@@ -8342,8 +8342,8 @@
           "range": "18.54–18.54",
           "titles": {
             "en": "Serene in Brahman, equal to all, one gains devotion",
-            "ne": "ब्रह्मभूत समदर्शीलाई परम भक्ति प्राप्त हुन्छ",
-            "hi": "ब्रह्मभूत समदर्शी को परम भक्ति प्राप्त होती है"
+            "ne": "ब्रह्मभूत, प्रसन्न र समदर्शीले परम भक्ति पाउँछ",
+            "hi": "ब्रह्मभूत, प्रसन्न और समदर्शी परम भक्ति पाता है"
           },
           "descs": {
             "en": "Having become Brahman and serene in self, one neither grieves nor craves; equal toward all beings, one attains supreme devotion to me.",
@@ -9272,8 +9272,8 @@
           "range": "18.60–18.60",
           "titles": {
             "en": "Bound by innate duty, you will do what delusion shuns",
-            "ne": "स्वभावजन्य कर्मले बाँधिई नचाहेको काम पनि विवश भई गर्छौ",
-            "hi": "स्वभावजन्य कर्म से बँधकर न चाहा कर्म भी विवश हो करेगा"
+            "ne": "स्वभावजन्य कर्मले बाँधिई मोहले नचाहेको काम पनि विवश भई गर्छौ",
+            "hi": "स्वभावजन्य कर्म से बँधकर मोह से न चाहा कर्म भी तू विवश हो करेगा"
           },
           "descs": {
             "en": "Bound by your own duty born of your nature, O son of Kuntī, even what out of delusion you do not wish to do, you will do helplessly.",
@@ -10250,7 +10250,7 @@
         {
           "range": "18.66–18.66",
           "titles": {
-            "en": "Take refuge in me alone; I free you from all sins",
+            "en": "Leave all dharmas, seek me alone; I free you from sin",
             "ne": "सबै धर्म त्यागी मेरो शरण आऊ; म पापबाट मुक्त गर्छु",
             "hi": "सब धर्म छोड़ मेरी शरण आ; मैं पापों से मुक्त करूँगा"
           },
@@ -10593,9 +10593,9 @@
         {
           "range": "18.68–18.68",
           "titles": {
-            "en": "Who teaches this to devotees comes to me",
-            "ne": "मेरा भक्तलाई यो परमगुह्य सिकाउने ममै आउँछ",
-            "hi": "मेरे भक्तों को यह परमगुह्य सिखाने वाला मुझे पाता है"
+            "en": "Who teaches this to devotees comes to me alone",
+            "ne": "मेरा भक्तलाई यो परमगुह्य सिकाउने मकहाँ नै आउँछ",
+            "hi": "मेरे भक्तों को यह परमगुह्य सिखाने वाला मुझ तक ही आता है"
           },
           "descs": {
             "en": "Whoever teaches this supreme secret among my devotees, offering supreme devotion to me, shall without doubt come to me alone.",
@@ -10758,7 +10758,7 @@
           "range": "18.69–18.69",
           "titles": {
             "en": "No one on earth is dearer to me than that teacher",
-            "ne": "पृथ्वीमा त्योभन्दा प्रिय र हितकारी मेरो अरू कोही छैन",
+            "ne": "पृथ्वीमा ऊभन्दा प्रिय र हितकारी मेरो अरू कोही छैन",
             "hi": "पृथ्वी पर उससे प्रिय और हितकारी मेरा और कोई नहीं"
           },
           "descs": {

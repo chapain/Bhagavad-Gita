@@ -779,14 +779,14 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 18.01 | Arjuna asks the truth of sannyāsa and tyāga | Arjuna said: I wish to know the truth of renunciation, O mighty-armed one, and of abandonment, O Hṛṣīkeśa, and the difference between the two, O slayer of Keśin. | ☐ | ☐ | ☐ |
-|  | 18.02 | The Lord says: sannyāsa and tyāga distinguished | The Blessed Lord said: The wise call the giving up of desired actions renunciation; the abandonment of all fruits of action the wise call tyāga. | ☐ | ☐ | ☐ |
+|  | 18.02 | The Lord says: sannyāsa drops kāmya acts; tyāga, fruit | The Blessed Lord said: The wise call the giving up of desired actions renunciation; the abandonment of all fruits of action the wise call tyāga. | ☐ | ☐ | ☐ |
 |  | 18.03 | Some reject action; others retain sacrifice and gifts | Some wise men say action is to be given up as evil; others say sacrifice, gift and austerity are not to be given up. | ☐ | ☐ | ☐ |
 |  | 18.04 | Hear my conclusion: tyāga is of three kinds | Hear my certain conclusion on tyāga, O best of the Bhāratas; for tyāga, O tiger among men, is declared to be of three kinds. | ☐ | ☐ | ☐ |
 |  | 18.05 | Sacrifice, gift and austerity are not to be given up | The acts of sacrifice, gift and austerity are not to be given up; they must be performed, for they purify even the wise. | ☐ | ☐ | ☐ |
 |  | 18.06 | Perform these acts unattached; renounce their fruits | But even these actions should be performed, giving up attachment and the fruits, O Pārtha — this is my certain and best conviction. | ☐ | ☐ | ☐ |
 |  | 18.07 | Giving up prescribed duty out of delusion is tāmasic | The renunciation of prescribed action is not proper; abandoning it through delusion is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.08 | Dropping duty from fear of bodily pain is rājasic | He who gives up action because it brings pain, from fear of bodily suffering — performing the rājasic abandonment, he does not gain the fruit of renunciation. | ☐ | ☐ | ☐ |
-|  | 18.09 | Doing duty without attachment or fruit is sāttvic | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
+|  | 18.09 | Doing duty without attachment or fruit: sāttvic tyāga | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
 |  | 18.10 | Unpleasant acts not hated, pleasant ones not clung to | The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unpleasant action nor clings to pleasant. | ☐ | ☐ | ☐ |
 |  | 18.11 | The embodied cannot abandon action; renounce its fruit | Indeed, the embodied one cannot give up all actions entirely; but he who gives up the fruit of action is called a true renouncer. | ☐ | ☐ | ☐ |
 |  | 18.12 | Threefold fruit follows non-renouncers, not renouncers | The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer. | ☐ | ☐ | ☐ |
@@ -800,7 +800,7 @@ want them to survive a regeneration.
 |  | 18.20 | Sāttvic knowledge sees the undivided in all beings | That knowledge by which one sees one imperishable being in all beings, undivided in the divided — know that as sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.21 | Rājasic knowledge sees beings as separate | But the knowledge that sees manifold and distinct states of being in all beings — know that as rājasic. | ☐ | ☐ | ☐ |
 |  | 18.22 | Tāmasic knowledge clings blindly to a single part | And the knowledge that clings to one single effect as if it were the whole, without reason, without truth, trivial — is declared tāmasic. | ☐ | ☐ | ☐ |
-|  | 18.23 | Sāttvic action seeks no fruit | Action done as prescribed, without attachment, without desire or aversion, by one who seeks no fruit — is declared sāttvic. | ☐ | ☐ | ☐ |
+|  | 18.23 | Sāttvic action is done without seeking fruit | Action done as prescribed, without attachment, without desire or aversion, by one who seeks no fruit — is declared sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.24 | Rājasic action strains for desire or ego | But action done with great effort, by one seeking the fulfilment of desires or full of ego — is declared rājasic. | ☐ | ☐ | ☐ |
 |  | 18.25 | Tāmasic action ignores consequences through delusion | Action begun through delusion, heedless of consequence, of ruin and injury, and of one's own capacity — is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.26 | Sāttvic agent: detached, steady in success or failure | The agent free from attachment, free from ego, firm and zealous, unmoved by success and failure — is declared sāttvic. | ☐ | ☐ | ☐ |
@@ -843,9 +843,9 @@ want them to survive a regeneration.
 |  | 18.63 | Ponder this deepest secret fully, then do as you will | Thus I have declared to you the knowledge, more secret than the secret; reflect on it fully, and do as you will. | ☐ | ☐ | ☐ |
 |  | 18.64 | Hear my deepest secret—you are dearly loved | Hear again my supreme word, the most secret of all: you are dearly loved by me, so I shall speak for your good. | ☐ | ☐ | ☐ |
 |  | 18.65 | Fix your mind on me, worship me, and reach me | Fix your mind on me, be my devotee, offer to me, bow to me — you shall surely come to me; I promise you truly, for you are dear to me. | ☐ | ☐ | ☐ |
-|  | 18.66 | Take refuge in me alone; I free you from all sins | Abandon all dharmas and take refuge in me alone; I will free you from all sins — grieve not. | ☐ | ☐ | ☐ |
+|  | 18.66 | Leave all dharmas, seek me alone; I free you from sin | Abandon all dharmas and take refuge in me alone; I will free you from all sins — grieve not. | ☐ | ☐ | ☐ |
 |  | 18.67 | Who should not receive this teaching | This is never to be spoken by you to one without austerity, nor to one without devotion, nor to one who does not serve, nor to one who reviles me. | ☐ | ☐ | ☐ |
-|  | 18.68 | Who teaches this to devotees comes to me | He who teaches this supreme secret among my devotees, having offered supreme devotion to me, shall come to me alone, without doubt. | ☐ | ☐ | ☐ |
+|  | 18.68 | Who teaches this to devotees comes to me alone | He who teaches this supreme secret among my devotees, having offered supreme devotion to me, shall come to me alone, without doubt. | ☐ | ☐ | ☐ |
 |  | 18.69 | No one on earth is dearer to me than that teacher | None among men does me greater service than he; and none shall be dearer to me on earth than he. | ☐ | ☐ | ☐ |
 |  | 18.70 | One who studies this dialogue worships me by knowledge | And he who studies this sacred dialogue of ours — by him I am worshipped with the sacrifice of knowledge; so I deem. | ☐ | ☐ | ☐ |
 |  | 18.71 | The faithful listener is freed | Even the man who hears it with faith, without carping — freed, he attains the auspicious worlds of the virtuous. | ☐ | ☐ | ☐ |
