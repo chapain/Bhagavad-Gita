@@ -783,7 +783,7 @@ want them to survive a regeneration.
 |  | 18.03 | Some reject action; others retain sacrifice and gifts | Some wise men say action is to be given up as evil; others say sacrifice, gift and austerity are not to be given up. | ☐ | ☐ | ☐ |
 |  | 18.04 | Hear my conclusion: tyāga is of three kinds | Hear my certain conclusion on tyāga, O best of the Bhāratas; for tyāga, O tiger among men, is declared to be of three kinds. | ☐ | ☐ | ☐ |
 |  | 18.05 | Sacrifice, gift and austerity are not to be given up | The acts of sacrifice, gift and austerity are not to be given up; they must be performed, for they purify even the wise. | ☐ | ☐ | ☐ |
-|  | 18.06 | Perform these acts unattached; renounce their fruits | But even these actions should be performed, giving up attachment and the fruits, O Pārtha — this is my certain and best conviction. | ☐ | ☐ | ☐ |
+|  | 18.06 | Perform these as duty, free of attachment and fruit | But even these actions must be performed as duty, giving up attachment and the fruits, O Pārtha — this is my certain and best conviction. | ☐ | ☐ | ☐ |
 |  | 18.07 | Giving up prescribed duty out of delusion is tāmasic | The renunciation of prescribed action is not proper; abandoning it through delusion is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.08 | Dropping duty from fear of bodily pain is rājasic | He who gives up action because it brings pain, from fear of bodily suffering — performing the rājasic abandonment, he does not gain the fruit of renunciation. | ☐ | ☐ | ☐ |
 |  | 18.09 | Doing duty without attachment or fruit: sāttvic tyāga | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
