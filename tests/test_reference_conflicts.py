@@ -46,6 +46,10 @@ gloss now reads भए, matching the literal's मौन भए (was भयो).
 Amended 2026-11-27 by the whole-book word-gloss case-marker pass: stripped
 redundant modifier/appositive case postpositions in 6.19 (यतचित्तस्य), 11.12
 (तस्य), and 11.44 (ईशम्) so only the head noun/pronoun carries the postposition.
+
+Amended 2026-12-09 by the full-book Nepali alignment sweep: fixed 1sg nasal
+छैनँ in 2.09 literal, ergative -ले in 2.71 literal, and opening/closing
+quotation marks in 18.53 paraphrase.
 """
 import json
 from pathlib import Path
