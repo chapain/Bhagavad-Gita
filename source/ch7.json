@@ -550,7 +550,7 @@
         {
           "range": "7.04–7.04",
           "titles": {
-            "en": "Earth to ego: my lower nature divided eightfold",
+            "en": "Earth to ego: my nature divided eightfold",
             "ne": "पृथ्वीदेखि अहङ्कारसम्म: आठ प्रकारमा विभक्त मेरो प्रकृति",
             "hi": "पृथ्वी से अहंकार तक: आठ प्रकार में विभक्त मेरी प्रकृति"
           },
@@ -2220,7 +2220,7 @@
         {
           "range": "7.14–7.14",
           "titles": {
-            "en": "Take refuge in me to cross my difficult māyā",
+            "en": "My divine māyā is hard; refuge in me crosses it",
             "ne": "मेरो दैवी माया पार गर्न कठिन छ; मेरो शरण लिनेहरू पार हुन्छन्",
             "hi": "मेरी दैवी माया पार करना कठिन है; मेरी शरण लेने वाले पार होते हैं"
           },
@@ -2391,9 +2391,9 @@
         {
           "range": "7.15–7.15",
           "titles": {
-            "en": "The evildoers do not come to me",
-            "ne": "दुष्कर्मीहरू मेरो शरणमा आउँदैनन्",
-            "hi": "दुष्कर्मी मेरी शरण में नहीं आते"
+            "en": "Deluded evildoers do not take refuge in me",
+            "ne": "मोहित दुष्कर्मीहरू मेरो शरणमा आउँदैनन्",
+            "hi": "मोहित दुष्कर्मी मेरी शरण में नहीं आते"
           },
           "descs": {
             "en": "Evildoers, the deluded and the lowest of people do not seek me; robbed of wisdom by māyā, they embrace a demoniac nature.",
@@ -2549,9 +2549,9 @@
         {
           "range": "7.16–7.16",
           "titles": {
-            "en": "Four kinds worship me",
-            "ne": "चार प्रकारका भक्त मलाई भज्छन्",
-            "hi": "चार प्रकार के भक्त मुझे भजते हैं"
+            "en": "Four kinds of virtuous people worship me",
+            "ne": "चार प्रकारका सत्कर्मी मलाई भज्छन्",
+            "hi": "चार प्रकार के सत्कर्मी मुझे भजते हैं"
           },
           "descs": {
             "en": "Four kinds of virtuous people worship me: the distressed, the seeker of knowledge, the seeker of worldly gain and the wise.",
@@ -2863,9 +2863,9 @@
         {
           "range": "7.18–7.18",
           "titles": {
-            "en": "The wise one is my very Self",
-            "ne": "ज्ञानी मेरै स्वरूप हुन्",
-            "hi": "ज्ञानी मेरा ही स्वरूप है"
+            "en": "All are noble, yet the wise one is my very Self",
+            "ne": "यी सबै उदार छन्, तर ज्ञानी मेरै स्वरूप हो",
+            "hi": "ये सब उदार हैं, पर ज्ञानी मेरा ही स्वरूप है"
           },
           "descs": {
             "en": "All four are noble, yet I hold the wise one to be my very Self, for with steadfast mind he abides in me as the supreme goal.",

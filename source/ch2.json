@@ -3015,9 +3015,9 @@
         {
           "range": "2.17–2.17",
           "titles": {
-            "en": "The imperishable pervades all",
-            "ne": "अविनाशीले सबै व्याप्त गरेको छ",
-            "hi": "अविनाशी सबमें व्याप्त है"
+            "en": "The imperishable pervades all; none can destroy it",
+            "ne": "अविनाशीद्वारा सबै व्याप्त छ; यसलाई कसैले नाश गर्न सक्दैन",
+            "hi": "अविनाशी सबमें व्याप्त है; इसे कोई नष्ट नहीं कर सकता"
           },
           "descs": {
             "en": "That by which all this is pervaded is imperishable, and no one can destroy it.",
@@ -3346,7 +3346,7 @@
           "titles": {
             "en": "The Self neither kills nor is killed",
             "ne": "आत्मा न मार्छ न मारिन्छ",
-            "hi": "आत्मा न मारता है न मारा जाता है"
+            "hi": "आत्मा न मारती है न मारी जाती है"
           },
           "descs": {
             "en": "Whoever thinks the Self kills, or is killed, does not know; it neither kills nor is killed.",
@@ -3538,7 +3538,7 @@
           "titles": {
             "en": "The Self is never born and never dies",
             "ne": "आत्मा न जन्मिन्छ न मर्छ",
-            "hi": "आत्मा न जन्मता है न मरता है"
+            "hi": "आत्मा न जन्मती है न मरती है"
           },
           "descs": {
             "en": "The Self is never born and never dies — unborn, eternal, ancient, and not slain when the body is slain.",
@@ -5368,9 +5368,9 @@
         {
           "range": "2.30–2.30",
           "titles": {
-            "en": "Grieve for no being",
-            "ne": "कुनै प्राणीका लागि शोक नगर",
-            "hi": "किसी प्राणी के लिए शोक मत करो"
+            "en": "The Self is ever inviolable; grieve for no being",
+            "ne": "देही सदा अवध्य छ; कुनै प्राणीका लागि शोक नगर",
+            "hi": "देही सदा अवध्य है; किसी प्राणी के लिए शोक मत कर"
           },
           "descs": {
             "en": "This embodied Self in the body of everyone is ever beyond slaying, O Bhārata; therefore you ought not to mourn for any being.",
@@ -7690,7 +7690,7 @@
         {
           "range": "2.44–2.44",
           "titles": {
-            "en": "No samādhi for the scattered",
+            "en": "A mind attached to pleasure cannot steady in samādhi",
             "ne": "भोगासक्त मन समाधिमा स्थिर हुँदैन",
             "hi": "भोगासक्त मन समाधि में स्थिर नहीं होता"
           },
@@ -7833,9 +7833,9 @@
         {
           "range": "2.45–2.45",
           "titles": {
-            "en": "Rise above the three guṇas",
-            "ne": "तीन गुण नाघ",
-            "hi": "तीनों गुणों से ऊपर उठो"
+            "en": "Vedas deal with the three guṇas; rise above them",
+            "ne": "वेद तीन गुणका विषय हुन्; तिनभन्दा माथि उठ",
+            "hi": "वेद तीन गुणों के विषय हैं; उनसे ऊपर उठो"
           },
           "descs": {
             "en": "The Vedas have the three guṇas as their sphere; become free of the three guṇas, O Arjuna—beyond dualities, ever established in sattva, free from acquisition and preservation, and self-possessed.",
@@ -9556,9 +9556,9 @@
         {
           "range": "2.56–2.56",
           "titles": {
-            "en": "The steady sage is untroubled in sorrow",
-            "ne": "दुःखमा अविचल मुनि स्थिर बुद्धिको हुन्छ",
-            "hi": "दुःख में अविचल मुनि स्थिर बुद्धि वाला होता है"
+            "en": "Unmoved in sorrow, desireless in joy: steady sage",
+            "ne": "दुःखमा अविचल, सुखमा निःस्पृह नै स्थिरबुद्धि मुनि हो",
+            "hi": "दुःख में अविचल, सुख में निःस्पृह ही स्थिरबुद्धि मुनि है"
           },
           "descs": {
             "en": "Unshaken in sorrow, free of craving in joy, and free of passion, fear and anger.",
@@ -10801,9 +10801,9 @@
         {
           "range": "2.64–2.64",
           "titles": {
-            "en": "The self-controlled attain serenity",
-            "ne": "संयमले चित्तलाई शान्त बनाउँछ",
-            "hi": "संयम से मन निर्मल और शांत होता है"
+            "en": "Free of love and hate, self-control brings serenity",
+            "ne": "राग-द्वेषरहित संयमीले प्रसन्नता पाउँछ",
+            "hi": "राग-द्वेष से रहित संयमी प्रसन्नता पाता है"
           },
           "descs": {
             "en": "The self-controlled one moves among objects free of attraction and aversion, and finds serenity.",

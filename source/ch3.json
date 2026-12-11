@@ -1242,9 +1242,9 @@
         {
           "range": "3.08–3.08",
           "titles": {
-            "en": "Perform your prescribed duty",
-            "ne": "आफ्नो नियत कर्म गर",
-            "hi": "अपना नियत कर्म कर"
+            "en": "Do your prescribed duty; action excels inaction",
+            "ne": "नियत कर्म गर; कर्म अकर्मभन्दा श्रेष्ठ छ",
+            "hi": "नियत कर्म कर; कर्म अकर्म से श्रेष्ठ है"
           },
           "descs": {
             "en": "Do the duty prescribed; action beats inaction, and even the body could not be maintained without it.",
@@ -1599,9 +1599,9 @@
         {
           "range": "3.10–3.10",
           "titles": {
-            "en": "Prajāpati made beings with sacrifice",
-            "ne": "प्रजापतिले यज्ञसहित सृष्टि गरे",
-            "hi": "प्रजापति ने यज्ञ सहित सृष्टि की"
+            "en": "Prajāpati made beings with sacrifice: prosper by it",
+            "ne": "प्रजापतिले यज्ञसहित सृष्टि गरी भने: यसैबाट फस्टाऊ",
+            "hi": "प्रजापति ने यज्ञ सहित सृष्टि कर कहा: इससे फलो-फूलो"
           },
           "descs": {
             "en": "Prajāpati created beings together with sacrifice and promised it would grant their wishes.",
@@ -2285,7 +2285,7 @@
     {
       "range": "3.14–3.16",
       "titles": {
-        "en": "The wheel of sacrifice sustains all life",
+        "en": "The wheel of sacrifice sustains life—ignoring it is in vain",
         "ne": "यज्ञचक्रले जीवन धान्छ—नमान्ने व्यर्थ बाँच्छ",
         "hi": "यज्ञचक्र जीवन चलाता है—न मानने वाला व्यर्थ जीता है"
       },
@@ -3332,7 +3332,7 @@
         {
           "range": "3.20–3.20",
           "titles": {
-            "en": "Janaka attained perfection; act for world welfare",
+            "en": "Janaka won perfection by action; act for world welfare",
             "ne": "जनकले कर्मबाट सिद्धि पाए; लोकसङ्ग्रहका लागि कर्म गर",
             "hi": "जनक ने कर्म से सिद्धि पाई; लोकसंग्रह के लिए कर्म करो"
           },
@@ -4988,9 +4988,9 @@
         {
           "range": "3.30–3.30",
           "titles": {
-            "en": "Renouncing all actions in me, fight",
-            "ne": "सबै कर्म ममा अर्पेर लड",
-            "hi": "सब कर्म मुझमें अर्पित कर लड़ो"
+            "en": "Renounce all actions in me; fight free of fever",
+            "ne": "सबै कर्म ममा अर्पेर सन्तापरहित भई लड",
+            "hi": "सब कर्म मुझमें अर्पित कर संताप-रहित लड़ो"
           },
           "descs": {
             "en": "Surrendering all actions to me with a mind centered on the Self, free of expectation and possessiveness, fight with your fever gone.",
@@ -6859,9 +6859,9 @@
         {
           "range": "3.41–3.41",
           "titles": {
-            "en": "Control the senses first and cast off desire",
-            "ne": "पहिले इन्द्रिय वशमा राख र कामशत्रु त्याग",
-            "hi": "पहले इंद्रियों को वश कर और कामशत्रु को त्याग"
+            "en": "Control the senses first and destroy desire",
+            "ne": "पहिले इन्द्रिय वशमा राख र कामशत्रु नष्ट गर",
+            "hi": "पहले इंद्रियाँ वश में कर और कामशत्रु नष्ट कर"
           },
           "descs": {
             "en": "Therefore, O best of the Bharatas, first restraining the senses, cast off this sinful destroyer of knowledge and realization.",
