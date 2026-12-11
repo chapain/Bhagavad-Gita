@@ -655,8 +655,8 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 14.01 | The Lord says: hear again the knowledge of the sages | The Blessed Lord said: I will again declare the supreme knowledge, the best of all knowledges — knowing which all the sages have gone from here to the highest perfection. | ☐ | ☐ | ☐ |
-|  | 14.02 | No birth at creation, no distress at dissolution | Taking refuge in this knowledge, they attain unity with my being; they are not born at creation, nor are they troubled at dissolution. | ☐ | ☐ | ☐ |
+|  | 14.01 | The Lord says: supreme knowledge that perfects sages | The Blessed Lord said: I will again declare the supreme knowledge, the best of all knowledges — knowing which all the sages have gone from here to the highest perfection. | ☐ | ☐ | ☐ |
+|  | 14.02 | Attaining my being: no birth, no distress at the end | Taking refuge in this knowledge, they attain unity with my being; they are not born at creation, nor are they troubled at dissolution. | ☐ | ☐ | ☐ |
 |  | 14.03 | Brahman is my womb; I place the seed of all beings | My womb is the great Brahman; in it I place the seed — from that comes the birth of all beings, O Bhārata. | ☐ | ☐ | ☐ |
 |  | 14.04 | Brahman is the womb; I am the seed-giving father | Whatever forms arise in any womb, O son of Kuntī — the great Brahman is their womb, and I am the father who gives the seed. | ☐ | ☐ | ☐ |
 |  | 14.05 | Sattva, rajas and tamas bind the embodied Self | Sattva, rajas and tamas — the qualities born of prakṛti — bind the imperishable embodied one in the body, O mighty-armed one. | ☐ | ☐ | ☐ |
@@ -669,13 +669,13 @@ want them to survive a regeneration.
 |  | 14.12 | Greed, activity and craving arise with rajas | Greed, activity, the undertaking of works, restlessness and longing arise when rajas has grown, O bull of the Bhāratas. | ☐ | ☐ | ☐ |
 |  | 14.13 | Darkness, heedlessness and delusion grow with tamas | Darkness, inertia, heedlessness and delusion arise when tamas has grown, O joy of the Kurus. | ☐ | ☐ | ☐ |
 |  | 14.14 | Dying in sattva, one reaches the pure worlds | If the embodied one meets death when sattva prevails, he attains the pure worlds of the knowers of the highest. | ☐ | ☐ | ☐ |
-|  | 14.15 | Death in rajas or tamas brings corresponding births | Dying in rajas, one is born among those attached to action; dying in tamas, one is born in the wombs of the deluded. | ☐ | ☐ | ☐ |
+|  | 14.15 | Dying in rajas: active birth; in tamas: deluded wombs | Dying in rajas, one is born among those attached to action; dying in tamas, one is born in the wombs of the deluded. | ☐ | ☐ | ☐ |
 |  | 14.16 | Good acts yield purity; rajas sorrow, tamas ignorance | They say the fruit of good action is pure and sāttvic; the fruit of rajas is sorrow; the fruit of tamas is ignorance. | ☐ | ☐ | ☐ |
 |  | 14.17 | Sattva gives knowledge, rajas greed, tamas delusion | From sattva arises knowledge; from rajas, greed; from tamas arise heedlessness and delusion, and also ignorance. | ☐ | ☐ | ☐ |
 |  | 14.18 | Sattva rises, rajas stays midway, tamas descends | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, sunk in the lowest qualities, go downward. | ☐ | ☐ | ☐ |
 |  | 14.19 | Seeing guṇas act, knowing beyond, one reaches me | When the seer perceives no agent other than the guṇas, and knows what is beyond them, he attains my being. | ☐ | ☐ | ☐ |
 |  | 14.20 | Beyond guṇas, free of birth and death, one is immortal | Transcending these three guṇas that give rise to the body, freed from birth, death, old age and sorrow, the embodied one tastes immortality. | ☐ | ☐ | ☐ |
-|  | 14.21 | Arjuna asks the marks of one beyond the guṇas | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
+|  | 14.21 | Arjuna asks: marks and conduct beyond the guṇas? | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
 |  | 14.22 | The Lord says: neither hating nor craving guṇa effects | The Blessed Lord said: He who neither hates illumination, activity and delusion when they arise, nor longs for them when they cease, O Pāṇḍava, | ☐ | ☐ | ☐ |
 |  | 14.23 | Unmoved, he knows that the guṇas alone are acting | — seated as one indifferent, unshaken by the guṇas, thinking 'the guṇas act' and abiding unmoved — | ☐ | ☐ | ☐ |
 |  | 14.24 | Even in pleasure and pain; clod, stone and gold alike | — equal in pleasure and pain, self-abiding, to whom a clod, stone and gold are alike, equal to the pleasant and unpleasant, firm, equal in blame and praise of oneself — | ☐ | ☐ | ☐ |
