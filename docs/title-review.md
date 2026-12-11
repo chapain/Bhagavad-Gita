@@ -727,7 +727,7 @@ want them to survive a regeneration.
 |  | 16.11 | Boundless cares and pleasure consume them until death | Given to boundless cares ending only in death, intent on the enjoyment of desires, thinking 'this is all' — | ☐ | ☐ | ☐ |
 |  | 16.12 | Bound by hope, they seek wealth unjustly for pleasure | — bound by hundreds of fetters of hope, given to desire and anger, they strive to amass wealth by unjust means for the gratification of lust. | ☐ | ☐ | ☐ |
 |  | 16.13 | “I gained this today; still more wealth shall be mine” | 'This I gained today; this wish I shall fulfil; this wealth is mine — and more shall be mine,' they think — | ☐ | ☐ | ☐ |
-|  | 16.14 | I slew my enemy; I am the lord, strong and happy | 'I have slain this enemy, and I will slay others too; I am the lord, I am the enjoyer, I am accomplished, powerful and happy,' | ☐ | ☐ | ☐ |
+|  | 16.14 | “I slew my enemy; I am the lord, strong and happy” | 'I have slain this enemy, and I will slay others too; I am the lord, I am the enjoyer, I am accomplished, powerful and happy,' | ☐ | ☐ | ☐ |
 |  | 16.15 | “I am wealthy and noble; who else is like me?” | 'I am rich and well-born; who else is like me? I will sacrifice, I will give, I will rejoice' — thus deluded by ignorance. | ☐ | ☐ | ☐ |
 |  | 16.16 | Ensnared by delusion and pleasure, they fall to hell | Bewildered by many thoughts, wrapped in the net of delusion, devoted to sensual pleasures, they fall into a foul hell. | ☐ | ☐ | ☐ |
 |  | 16.17 | Proud of wealth, they sacrifice in name only | Self-conceited, stubborn, filled with the pride of wealth, they perform sacrifices in name only, with hypocrisy, not according to the rule. | ☐ | ☐ | ☐ |
