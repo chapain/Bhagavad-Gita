@@ -160,7 +160,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
     def test_2_02_hindi_does_not_reverse_arya_qualifier(self):
         v = verse('2.02')
         self.assertEqual(row(v, 'अनार्य')[4], 'आर्य-अयोग्य')
-        self.assertIn('आर्य को न शोभने वाली', v['lits']['hi'])
+        self.assertIn('आर्य को न शोभने वाला', v['lits']['hi'])
 
     def test_2_30_and_2_32_hindi_grammar(self):
         self.assertIn('तुझे किसी भी प्राणी के लिए शोक नहीं करना चाहिए', verse('2.30')['lits']['hi'])

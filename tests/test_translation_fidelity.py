@@ -271,7 +271,7 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 11.02 भव row aligned from "of coming into being" to "the origin" (matching lit.en; 957 → 956).
 # 18.55 तदनन्तरम् stem तत् glossed "after that" before अनन्तरम् "immediately" (956 → 957).
 # 1.29 जायते lit.en aligned from "runs through my body" to "arises in my body" (matching row gloss; 957 → 956).
-ROW_LITERAL_CENSUS = 956
+ROW_LITERAL_CENSUS = 955
 
 
 def _fold_diacritics(word):

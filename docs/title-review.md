@@ -63,7 +63,7 @@ want them to survive a regeneration.
 | ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
 |  | 1.13 | Conches, drums and horns sound together | Then conches, drums, kettledrums, tabors and horns were suddenly struck together — that sound became tumultuous. | ☐ | ☐ | ☐ |
 |  | 1.14 | Kṛṣṇa and Arjuna sound their conches | Then, standing in a great chariot yoked with white horses, Mādhava and the son of Pāṇḍu blew their divine conches. | ☐ | ☐ | ☐ |
-|  | 1.15 | Pāñcajanya, Devadatta and Pauṇḍra sound | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, the doer of herculean deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
+|  | 1.15 | Pāñcajanya, Devadatta and Pauṇḍra sound | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, doer of mighty deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
 |  | 1.16 | Yudhiṣṭhira, Nakula and Sahadeva sound their conches | King Yudhiṣṭhira, son of Kuntī, blew Anantavijaya; Nakula and Sahadeva blew Sughoṣa and Maṇipuṣpaka. | ☐ | ☐ | ☐ |
 |  | 1.17 | Kāśī’s king and Śikhaṇḍī are among the warriors | And the king of Kāśī, the supreme archer, Śikhaṇḍī the great chariot-warrior, Dhṛṣṭadyumna, Virāṭa, and the unconquered Sātyaki. | ☐ | ☐ | ☐ |
 |  | 1.18 | Drupada, Draupadī’s sons, and Abhimanyu sound theirs | Drupada and the sons of Draupadī, O lord of the earth, and the mighty-armed son of Subhadrā — all blew their conches, each his own. | ☐ | ☐ | ☐ |
@@ -225,7 +225,7 @@ want them to survive a regeneration.
 |  | 3.38 | As smoke veils fire, desire veils knowledge | As fire is enveloped by smoke, and a mirror by dust, and an embryo by its membrane, so is this covered by that. | ☐ | ☐ | ☐ |
 |  | 3.39 | Desire, insatiable as fire, covers wisdom | Wisdom is covered by this constant enemy of the wise, having the form of desire, which is insatiable, O son of Kuntī, like fire. | ☐ | ☐ | ☐ |
 |  | 3.40 | Desire dwells in senses, mind and intellect | The senses, the mind and the intellect are said to be its seat; covering wisdom by these, it deludes the embodied soul. | ☐ | ☐ | ☐ |
-|  | 3.41 | Control the senses first and cast off desire | Therefore, O bull of the Bhāratas, first controlling the senses, cast off this sinner, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
+|  | 3.41 | Control the senses first and cast off desire | Therefore, O bull of the Bhāratas, first controlling the senses, slay this evil one, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
 |  | 3.42 | Beyond senses, mind and intellect is the Self | They say the senses are higher; higher than the senses is the mind; higher than the mind is the intellect; but higher than the intellect is He (the Self). | ☐ | ☐ | ☐ |
 |  | 3.43 | Slay the hard-to-conquer enemy, desire | Thus knowing Him who is beyond the intellect, restraining the self by the Self, O mighty-armed one, slay the enemy having the form of desire, so difficult to conquer. | ☐ | ☐ | ☐ |
 
