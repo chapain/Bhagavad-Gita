@@ -348,8 +348,8 @@
               },
               "paras": {
                 "en": "“Handed down from teacher to student, the sage-kings knew it — but after a very long time it was lost, Arjuna.”",
-                "ne": "“गुरुबाट शिष्यमा हस्तान्तरण हुँदै राजा-ऋषिहरूले यसलाई जाने — तर धेरै लामो समयपछि यो हरायो, अर्जुन।”",
-                "hi": "“गुरु से शिष्य तक पहुँचते हुए राजा-ऋषियों ने इसे जाना — पर बहुत लम्बे समय बाद यह खो गया, अर्जुन।”"
+                "ne": "“गुरुबाट शिष्यमा परम्पराले चल्दै आएर राजर्षिहरूले यसलाई जाने — तर धेरै लामो समयपछि यो हरायो, अर्जुन।”",
+                "hi": "“गुरु से शिष्य की परम्परा में चलते हुए राजर्षियों ने इसे जाना — पर बहुत लम्बे समय बाद यह लुप्त हो गया, अर्जुन।”"
               }
             }
           ]
@@ -3152,8 +3152,8 @@
               },
               "paras": {
                 "en": "“Who sees inaction in action, and action in inaction, is wise among men — yoked, he performs every action.”",
-                "ne": "“काम गर्दैगर्दा पनि त्यसमा अकर्म देख्ने, नगर्दा पनि त्यसमा कर्म देख्ने — ऊ नै ज्ञानी; योगमा बसेर उसले पूरा कर्म गर्छ।”",
-                "hi": "“करते हुए भी उसमें अकर्म देखे, न करते हुए भी उसमें कर्म देखे — वही ज्ञानी है; योगस्थ रहकर वह पूरा कर्म करता है।”"
+                "ne": "“काम गर्दैगर्दा पनि त्यसमा अकर्म देख्ने, नगर्दा पनि त्यसमा कर्म देख्ने — ऊ नै ज्ञानी; योगमा स्थित भएर उसले सबै कर्म सम्पन्न गर्छ।”",
+                "hi": "“करते हुए भी उसमें अकर्म देखे, न करते हुए भी उसमें कर्म देखे — वही ज्ञानी है; योगस्थ रहकर वह सभी कर्मों को सिद्ध करता है।”"
               }
             }
           ]
@@ -3487,9 +3487,9 @@
                 "hi": "कर्म-फल की आसक्ति का त्याग करके, सदा संतुष्ट, किसी आश्रय के बिना — कर्म में लगा होते हुए भी वह वास्तव में कुछ नहीं करता।"
               },
               "paras": {
-                "en": "“Free from clinging to results, always satisfied, needing nothing — such a person acts, yet nothing is done by him.”",
-                "ne": "“फलको मोहबाट मुक्त, सधैँ सन्तुष्ट, कुनै कुराको भर नपर्ने — यस्तो व्यक्ति कर्म गर्छ, तर उसबाट केही गरिएको हुँदैन।”",
-                "hi": "“फल के मोह से मुक्त, सदा संतोषी, किसी सहारे पर निर्भर न रहने वाला — ऐसा व्यक्ति कर्म करता है, फिर भी उससे कुछ नहीं होता।”"
+                "en": "“Free from clinging to results, always satisfied, needing nothing — such a person acts, yet does nothing at all.”",
+                "ne": "“फलको मोहबाट मुक्त, सधैँ सन्तुष्ट, कुनै कुराको भर नपर्ने — यस्तो व्यक्ति कर्ममा लागेर पनि वास्तवमा केही गर्दैन।”",
+                "hi": "“फल के मोह से मुक्त, सदा संतोषी, किसी सहारे पर निर्भर न रहने वाला — ऐसा व्यक्ति कर्म करते हुए भी वास्तव में कुछ नहीं करता।”"
               }
             }
           ]
@@ -3953,7 +3953,7 @@
               "paras": {
                 "en": "“One who is unattached and free, whose mind rests in wisdom and whose work is an offering — his karma melts away completely.”",
                 "ne": "“जो आसक्तिरहित र स्वतन्त्र छ, जसको मन ज्ञानमा टिक्छ र जसको काम अर्पण हो — उसको कर्म पूरै विलीन हुन्छ।”",
-                "hi": "“जो आसक्ति-रहित और स्वतंत्र है, जिसका मन ज्ञान में टिका है और जिसका काम अर्पण है — उसका कर्म पूरी तरह पिघल जाता है।”"
+                "hi": "“जो आसक्ति-रहित और स्वतंत्र है, जिसका मन ज्ञान में टिका है और जिसका काम अर्पण है — उसका कर्म पूरी तरह विलीन हो जाता है।”"
               }
             }
           ]
@@ -4291,7 +4291,7 @@
               "lits": {
                 "en": "Some yogis worship the gods through sacrifice; others offer the sacrifice itself, by sacrifice, into the fire of Brahman.",
                 "ne": "केही योगीहरू यज्ञद्वारा देवताहरूको पूजा गर्छन्; अरूहरू यज्ञलाई नै, यज्ञद्वारा, ब्रह्मरूपी अग्निमा अर्पण गर्छन्।",
-                "hi": "कुछ योगी यज्ञ द्वारा देवताओं की पूजा करते हैं; अन्य यज्ञ को ही, यज्ञ द्वारा, ब्रह्म-रूप अग्नि में आहुति करते हैं।"
+                "hi": "कुछ योगी यज्ञ द्वारा देवताओं की पूजा करते हैं; अन्य यज्ञ को ही, यज्ञ द्वारा, ब्रह्म-रूप अग्नि में आहुति देते हैं।"
               },
               "paras": {
                 "en": "“Some yogis worship the gods by performing a sacrifice. For others Brahman is the fire, and what they offer is the sacrifice itself.”",
@@ -4441,7 +4441,7 @@
               "lits": {
                 "en": "Some offer hearing and the other senses into the fires of restraint; others offer sound and the other sense-objects into the fires of the senses.",
                 "ne": "केहीले श्रवण आदि इन्द्रियहरूलाई संयमरूपी अग्निमा अर्पण गर्छन्; अरूले शब्द आदि विषयहरूलाई इन्द्रियरूपी अग्निमा अर्पण गर्छन्।",
-                "hi": "कुछ लोग श्रवण आदि इन्द्रियों को संयम-रूप अग्नि में आहुति करते हैं; अन्य शब्द आदि विषयों को इन्द्रिय-रूप अग्नि में आहुति करते हैं।"
+                "hi": "कुछ लोग श्रवण आदि इन्द्रियों को संयम-रूप अग्नि में अर्पित करते हैं; अन्य शब्द आदि विषयों को इन्द्रिय-रूप अग्नि में आहुति देते हैं।"
               },
               "paras": {
                 "en": "“One offering is to bring hearing and the other senses under restraint. Another is to offer sound and the other objects of perception into the senses as into a fire.”",
@@ -4605,7 +4605,7 @@
               "lits": {
                 "en": "And others offer all the activities of the senses and of the vital breaths into the fire of the yoga of self-restraint, kindled by knowledge.",
                 "ne": "र अरूहरूले इन्द्रियका सबै क्रियाहरू र प्राणका क्रियाहरूलाई, ज्ञानले प्रज्वलित आत्मसंयमयोगरूपी अग्निमा अर्पण गर्छन्।",
-                "hi": "और अन्य लोग इन्द्रियों की सब क्रियाओं और प्राणों की क्रियाओं को, ज्ञान से प्रज्वलित आत्म-संयम-योग-रूप अग्नि में आहुति करते हैं।"
+                "hi": "और अन्य लोग इन्द्रियों की सब क्रियाओं और प्राणों की क्रियाओं को, ज्ञान से प्रज्वलित आत्म-संयम-योग-रूप अग्नि में आहुति देते हैं।"
               },
               "paras": {
                 "en": "“Others surrender every act of the senses and of the breath into the fire of self-mastery, lit by wisdom.”",
@@ -4948,7 +4948,7 @@
               "lits": {
                 "en": "Some offer the up-breath into the down-breath, and the down-breath into the up-breath, checking the courses of the breaths, devoted to breath-control.",
                 "ne": "केहीले प्राणलाई अपानमा र अपानलाई प्राणमा अर्पण गर्छन्, प्राण र अपानको गति रोकेर, प्राणायाममा तत्पर भएर।",
-                "hi": "कुछ प्राण को अपान में, और अपान को प्राण में आहुति करते हैं, प्राण और अपान की गति को रोककर, प्राणायाम में तत्पर होकर।"
+                "hi": "कुछ प्राण को अपान में, और अपान को प्राण में आहुति देते हैं, प्राण और अपान की गति को रोककर, प्राणायाम में तत्पर होकर।"
               },
               "paras": {
                 "en": "“Others practise breath control, offering one breath into the other and stilling the flow of the life-forces.”",
@@ -5105,7 +5105,7 @@
               "lits": {
                 "en": "Others, with regulated diet, offer the vital breaths into the vital breaths; all these are knowers of sacrifice, whose sins are consumed by sacrifice.",
                 "ne": "अरूहरू आहारमा संयम राखेर प्राणलाई प्राणमै अर्पण गर्छन्; यी सबै यज्ञका ज्ञाता हुन्, जसका पाप यज्ञले भस्म हुन्छन्।",
-                "hi": "अन्य, आहार में संयम रखकर, प्राणों को प्राणों में ही आहुति करते हैं; ये सब यज्ञ के ज्ञाता हैं, जिनके पाप यज्ञ से भस्म हो जाते हैं।"
+                "hi": "अन्य, आहार में संयम रखकर, प्राणों को प्राणों में ही आहुति देते हैं; ये सब यज्ञ के ज्ञाता हैं, जिनके पाप यज्ञ से भस्म हो जाते हैं।"
               },
               "paras": {
                 "en": "“Others, disciplined in what they eat, offer breath into breath. All who understand sacrifice have their sins burnt away by it.”",
@@ -5595,8 +5595,8 @@
               },
               "paras": {
                 "en": "“The offering of wisdom is greater than any material offering — all action, without exception, reaches its end in knowledge.”",
-                "ne": "“ज्ञानको अर्पण कुनै पनि भौतिक अर्पणभन्दा ठूलो छ — सबै कर्म, अपवाद बिना, ज्ञानमै अन्त्य हुन्छ।”",
-                "hi": "“ज्ञान का अर्पण किसी भी भौतिक अर्पण से बड़ा है — सब कर्म, बिना किसी अपवाद के, ज्ञान में समाप्त होते हैं।”"
+                "ne": "“ज्ञानको अर्पण कुनै पनि भौतिक अर्पणभन्दा ठूलो छ — सबै कर्म, अपवाद बिना, ज्ञानमै पूर्ण हुन्छन्।”",
+                "hi": "“ज्ञान का अर्पण किसी भी भौतिक अर्पण से बड़ा है — सब कर्म, बिना किसी अपवाद के, ज्ञान में ही पूर्ण होते हैं।”"
               }
             }
           ]
@@ -6060,7 +6060,7 @@
               "paras": {
                 "en": "“Even if you were the worst sinner imaginable, the boat of knowledge would carry you across all your sins.”",
                 "ne": "“यदि तिमी सबैभन्दा घोर पापी भए पनि, ज्ञानको डुङ्गाले तिमीलाई सबै पाप पारि पुर्‍याउनेछ।”",
-                "hi": "“यदि तू सबसे बुरा कल्पनीय पापी भी हो, तो ज्ञान की नाव तुझे तेरे सब पापों के पार पहुँचा देगी।”"
+                "hi": "“यदि तू सबसे घोर पापी भी हो, तो भी ज्ञान की नाव तुझे तेरे सब पापों के पार उतार देगी।”"
               }
             }
           ]
