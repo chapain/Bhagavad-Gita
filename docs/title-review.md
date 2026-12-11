@@ -482,7 +482,7 @@ want them to survive a regeneration.
 |---|---|---|---|:-:|:-:|:-:|
 |  | 10.01 | The Lord says: hear again my supreme word | The Blessed Lord said: Hear again, O mighty-armed one, my supreme words, which I shall speak to you who are dear, wishing your good. | ☐ | ☐ | ☐ |
 |  | 10.02 | Neither gods nor seers know my origin | Neither the hosts of gods nor the great seers know my origin; for I am the beginning of the gods and the great seers in every way. | ☐ | ☐ | ☐ |
-|  | 10.03 | Knowing me unborn and beginningless, one is freed | He who knows me as unborn, without beginning, the great Lord of the world — undeluded among mortals, he is freed from all sins. | ☐ | ☐ | ☐ |
+|  | 10.03 | Knowing me unborn and beginningless frees from sin | He who knows me as unborn, without beginning, the great Lord of the world — undeluded among mortals, he is freed from all sins. | ☐ | ☐ | ☐ |
 |  | 10.04 | Intellect and freedom from delusion arise from me | Intellect, knowledge, freedom from delusion, forbearance, truth, self-control, calm — pleasure, pain, birth, death, fear and fearlessness, | ☐ | ☐ | ☐ |
 |  | 10.05 | All these states arise from me | non-violence, equanimity, contentment, austerity, generosity, fame and infamy — these various states of beings arise from me alone. | ☐ | ☐ | ☐ |
 |  | 10.06 | The seers and Manus were born of my mind | The seven great seers, and the four ancient Manus, of my nature, born of my mind — from them come the beings of this world. | ☐ | ☐ | ☐ |
@@ -491,7 +491,7 @@ want them to survive a regeneration.
 |  | 10.09 | Speaking of me, my devotees rejoice | Their thoughts on me, their lives given to me, enlightening one another, always speaking of me — they are content and rejoice. | ☐ | ☐ | ☐ |
 |  | 10.10 | To loving devotees I give wisdom to reach me | To them, ever devoted, worshipping me with love, I give the yoga of discernment, by which they come to me. | ☐ | ☐ | ☐ |
 |  | 10.11 | I destroy the darkness with the lamp of knowledge | Out of compassion for them, dwelling in their hearts, I destroy the darkness born of ignorance with the shining lamp of knowledge. | ☐ | ☐ | ☐ |
-|  | 10.12 | Arjuna declares: you are the supreme Brahman | Arjuna said: You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
+|  | 10.12 | Arjuna says: you are supreme Brahman, supreme abode | Arjuna said: You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn and all-pervading. | ☐ | ☐ | ☐ |
 |  | 10.13 | The sages and you yourself declare this of you | All the seers call you — Nārada the divine sage, Asita, Devala, Vyāsa — and you yourself tell me. | ☐ | ☐ | ☐ |
 |  | 10.14 | Neither gods nor demons know your manifestation | I hold all this you tell me as true, Keśava; indeed, neither gods nor demons, O Lord, know your manifestation. | ☐ | ☐ | ☐ |
 |  | 10.15 | You alone know yourself by yourself | You yourself know yourself by yourself, O supreme Person — O source of beings, Lord of beings, God of gods, Lord of the world! | ☐ | ☐ | ☐ |
