@@ -49,7 +49,7 @@ want them to survive a regeneration.
 
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
-|  | 1.01 | Dhṛtarāṣṭra asks what happened at Kurukṣetra | Dhṛtarāṣṭra said: On the field of dharma, the field of the Kurus, assembled and eager for battle — my people and the sons of Pāṇḍu — what did they do, O Sañjaya? | ☐ | ☐ | ☐ |
+|  | 1.01 | Dhṛtarāṣṭra asks what they did at Kurukṣetra | Dhṛtarāṣṭra said: On the field of dharma, the field of the Kurus, assembled and eager for battle — my people and the sons of Pāṇḍu — what did they do, O Sañjaya? | ☐ | ☐ | ☐ |
 |  | 1.02 | Sañjaya says: seeing the army, Duryodhana nears Droṇa | Sañjaya said: Seeing the Pāṇḍava army drawn up in battle-array, Duryodhana then approached his teacher, and the king spoke these words. | ☐ | ☐ | ☐ |
 |  | 1.03 | Behold the Pāṇḍava army formed by your pupil | Behold, O teacher, this great army of the sons of Pāṇḍu, arrayed for battle by the son of Drupada, your wise disciple. | ☐ | ☐ | ☐ |
 |  | 1.04 | Here are archers equal in battle to Bhīma and Arjuna | Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior. | ☐ | ☐ | ☐ |
@@ -62,7 +62,7 @@ want them to survive a regeneration.
 |  | 1.11 | All of you protect Bhīṣma | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
 | ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
 |  | 1.13 | Conches, drums and horns sound together | Then conches, drums, kettledrums, tabors and horns were suddenly struck together — that sound became tumultuous. | ☐ | ☐ | ☐ |
-|  | 1.14 | Kṛṣṇa and Arjuna sound their conches | Then, standing in a great chariot yoked with white horses, Mādhava and the son of Pāṇḍu blew their divine conches. | ☐ | ☐ | ☐ |
+|  | 1.14 | Kṛṣṇa and Arjuna sound their divine conches | Then, standing in a great chariot yoked with white horses, Mādhava and the son of Pāṇḍu blew their divine conches. | ☐ | ☐ | ☐ |
 |  | 1.15 | Pāñcajanya, Devadatta and Pauṇḍra sound | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, doer of mighty deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
 |  | 1.16 | Yudhiṣṭhira, Nakula and Sahadeva sound their conches | King Yudhiṣṭhira, son of Kuntī, blew Anantavijaya; Nakula and Sahadeva blew Sughoṣa and Maṇipuṣpaka. | ☐ | ☐ | ☐ |
 |  | 1.17 | Kāśī’s king and Śikhaṇḍī are among the warriors | And the king of Kāśī, the supreme archer, Śikhaṇḍī the great chariot-warrior, Dhṛṣṭadyumna, Virāṭa, and the unconquered Sātyaki. | ☐ | ☐ | ☐ |
@@ -76,7 +76,7 @@ want them to survive a regeneration.
 | ⚑ | 1.25 | Before Bhīṣma and Droṇa, Kṛṣṇa says: behold the Kurus | Before Bhīṣma, Droṇa, and all the rulers of the earth, he said: “O Pārtha, behold these Kurus assembled here.” | ☐ | ☐ | ☐ |
 |  | 1.26 | Arjuna sees teachers and relatives | There Arjuna saw stationed: fathers, grandfathers, teachers, maternal uncles, brothers, sons, grandsons, and friends as well. | ☐ | ☐ | ☐ |
 |  | 1.27 | He sees kinsmen and well-wishers on both sides | Fathers-in-law and well-wishers in both armies — seeing all these kinsmen stationed there, the son of Kuntī… | ☐ | ☐ | ☐ |
-|  | 1.28 | Seeing his kin, Arjuna speaks with compassion | Overwhelmed with profound compassion and grieving, he spoke — Arjuna said: “Seeing these my own people, O Kṛṣṇa, standing here eager for battle…” | ☐ | ☐ | ☐ |
+|  | 1.28 | Seeing kin, grieving Arjuna speaks with compassion | Overwhelmed with profound compassion and grieving, he spoke — Arjuna said: “Seeing these my own people, O Kṛṣṇa, standing here eager for battle…” | ☐ | ☐ | ☐ |
 |  | 1.29 | My limbs are failing and my mouth is drying up | “My limbs are failing, my mouth is drying up, trembling arises in my body, and my hair stands on end.” | ☐ | ☐ | ☐ |
 |  | 1.30 | My Gāṇḍīva is slipping; my mind is reeling | “The Gāṇḍīva slips from my hand, my skin burns; I cannot remain standing, and my mind seems to reel.” | ☐ | ☐ | ☐ |
 |  | 1.31 | I see no good in killing my kin | “And I see inauspicious omens, O Keśava; nor do I see any good in killing my own kinsmen in battle.” | ☐ | ☐ | ☐ |
