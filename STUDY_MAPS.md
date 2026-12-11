@@ -48,7 +48,7 @@ The 10-turn pilot map is retained; refined on 2026-12-04 for storyline flow and 
 4. **1.12–1.13 · The Kaurava war cry** — Bhīṣma’s roar and conch hearten Duryodhana; the Kaurava instruments sound together.
 5. **1.14–1.19 · The Pāṇḍava blast shakes the Kauravas** — Kṛṣṇa and Arjuna lead the reply; Bhīma and the other Pāṇḍava heroes sound their conches, and the uproar shatters Kaurava hearts.
 6. **1.20–1.25 · Arjuna asks to see the armies; Kṛṣṇa halts between them** — Raising his bow as battle nears, Arjuna asks to see whom he must fight; Kṛṣṇa places the chariot before Bhīṣma and Droṇa and bids him behold the Kurus.
-7. **1.26–1.30 · Arjuna sees his kin—and falters** — Seeing teachers, kinsmen, and friends on both sides, compassion turns physical: his limbs fail, his mouth dries, his bow slips, and his mind reels.
+7. **1.26–1.30 · Arjuna sees his kin—and falters** — Seeing teachers, kinsmen, and friends on both sides, compassion turns physical: his limbs give way, his mouth goes dry, his bow slips, and his mind reels.
 8. **1.31–1.37 · No victory is worth killing his kin** — Ill omens lead him to reject victory and kingdom; he argues that killing kin brings sin, not joy—not even dominion over the three worlds is worth it.
 9. **1.38–1.44 · The ruin that follows a family’s destruction** — He links family destruction to adharma and varṇa-saṅkara, the loss of family and social duties, and ancestors deprived of their offerings.
 10. **1.45–1.47 · A great sin—better killed unarmed; Arjuna drops his bow in grief** — He calls the choice a great sin and would rather be killed unarmed; laying down his bow and arrows, he sinks down in grief.

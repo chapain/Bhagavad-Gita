@@ -252,8 +252,8 @@ function partOf(ref) {
 test('a verse answers to its own title and to its word-by-word glosses', () => {
   const ctx = loadVerseIndex();
   const text = ref => ctx.verseSearchText(verse(ref), partOf(ref));
-  assert(searchMatches(text('1.29'), 'My limbs fail'),
-         'the verse title "My limbs fail" must find 1.29');
+  assert(searchMatches(text('1.29'), 'My limbs are failing'),
+         'the verse title "My limbs are failing" must find 1.29');
   assert(searchMatches(text('12.13'), 'not hating'),
          'a gloss word (not hating) must find its verse');
   assert(!searchMatches(text('12.13'), 'compassionate llama'),
