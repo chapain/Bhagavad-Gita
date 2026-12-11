@@ -470,7 +470,7 @@ want them to survive a regeneration.
 |  | 9.28 | Freed from action’s bonds, you will come to me | Thus you shall be freed from the bonds of actions, which bear good and evil fruit; with the self yoked in renunciation, liberated, you shall come to me. | ☐ | ☐ | ☐ |
 |  | 9.29 | Equal to all, I dwell in those who worship me | I am the same to all beings; none is dear or hated by me; but those who worship me with devotion — they are in me, and I am in them. | ☐ | ☐ | ☐ |
 |  | 9.30 | Even a grave sinner, if wholly devoted, is righteous | Even if a man of very evil conduct worships me with single-minded devotion, he is to be regarded as good, for he is rightly resolved. | ☐ | ☐ | ☐ |
-|  | 9.31 | He soon turns righteous; my devotee never perishes | Quickly he becomes righteous of soul and attains lasting peace; know this for certain, O son of Kuntī: my devotee never perishes. | ☐ | ☐ | ☐ |
+|  | 9.31 | He soon turns righteous; my devotee never perishes | Quickly he becomes righteous of soul and attains lasting peace; proclaim it solemnly, O son of Kuntī: my devotee never perishes. | ☐ | ☐ | ☐ |
 |  | 9.32 | All who take refuge reach the supreme goal | For those who take refuge in me, O Pārtha — even those of sinful birth, women, vaiśyas and śūdras — they too reach the supreme goal. | ☐ | ☐ | ☐ |
 |  | 9.33 | This fleeting, joyless world: worship me | How much more then the holy brāhmaṇas and the devoted royal sages! Having come to this impermanent, joyless world, worship me. | ☐ | ☐ | ☐ |
 |  | 9.34 | Fix your mind on me, be my devotee and reach me | Fix your mind on me, be my devotee, offer to me, bow to me — thus yoking the self to me, intent on me, you shall surely come to me. | ☐ | ☐ | ☐ |
