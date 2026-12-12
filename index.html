@@ -1286,6 +1286,26 @@
   @media (hover:hover){
     .m-anvaya:hover, .m-line:hover{ background:var(--teal-soft); }
   }
+  html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+    .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+    background:var(--teal-soft);
+  }
+  @media (hover:hover){
+    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:#CFE0D4;
+    }
+  }
+  @media (hover:none){
+    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:var(--teal-soft);
+    }
+    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+      background:#CFE0D4;
+    }
+  }
   .tabbar{ display:none; }
   .m-search{ display:none; }
   @media (max-width:760px){

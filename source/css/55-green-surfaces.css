@@ -1,0 +1,26 @@
+  /* The quiet green previously reserved for hover now belongs to the main
+     light-theme surfaces. The page and verse list remain paper, so the green
+     has room to breathe. Dark mode keeps its own established palette. */
+  html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+    .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+    background:var(--teal-soft);
+  }
+  /* A small deepening plus the saffron edge is enough to signal interaction;
+     the chosen green retains 4.56:1 contrast with the small saffron text. */
+  @media (hover:hover){
+    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:#CFE0D4;
+    }
+  }
+  @media (hover:none){
+    /* Neutralize sticky simulated hover before applying the live press. */
+    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:var(--teal-soft);
+    }
+    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+      background:#CFE0D4;
+    }
+  }
