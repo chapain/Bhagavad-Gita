@@ -10,7 +10,7 @@ __FONTS__
          --on-accent:#FFF8EC; --on-saffron:#2A2118; --hdr-a:#123829; --hdr-b:#194532; --hdr-c:#2A806C; --hdr-sub:#CDE2DA; --hdr-saffron-text:#F2B85F;
          --toolbar:#E9ECE5; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFFFFF;
          --shadow:42,33,24; --scrim:rgba(15,42,52,.72); --fade:241,241,235;
-         --chip:rgba(255,248,236,.12); --chip-hover:rgba(255,248,236,.10); --chip-line:rgba(255,248,236,.35); }
+         --lang-selected:#D2E2D7; --chip:rgba(255,248,236,.12); --chip-hover:rgba(255,248,236,.10); --chip-line:rgba(255,248,236,.35); }
 
   /* ---- dark theme ----------------------------------------------------
      Warm, not neutral: a dark brown-black keeps the manuscript feel rather
@@ -30,7 +30,7 @@ __FONTS__
     --on-accent:#1A1209; --on-saffron:#1A1209; --hdr-a:#0E2A24; --hdr-b:#143832; --hdr-c:#1A4840; --hdr-sub:#C5DDD4; --hdr-saffron-text:#F2B85F;
     --toolbar:#1E1811; --field:#2A2219; --muted:#A79A80; --muted-fill:#382F25; --focus:#F2B85F; --danger:#E86B5C; --danger-soft:#3A211C; --on-danger:#1A1209;
     --shadow:0,0,0; --scrim:rgba(0,0,0,.78); --fade:23,19,14;
-    --chip:rgba(242,231,213,.10); --chip-hover:rgba(242,231,213,.20); --chip-line:rgba(242,231,213,.28);
+    --lang-selected:#294B3F; --chip:rgba(242,231,213,.10); --chip-hover:rgba(242,231,213,.20); --chip-line:rgba(242,231,213,.28);
   }
   /* Skip link: keyboard users jump past header/toolbar to the main view. */
   .skip-link{ position:absolute; top:6px; left:6px; z-index:100; padding:8px 14px;
@@ -101,17 +101,13 @@ __FONTS__
   .header-inner .tag{ display:block; color:var(--hdr-sub); font-size:.82rem;
                       margin:4px 0 0; text-align:left; }
   .langbar{ display:flex; gap:8px; margin-left:auto; align-items:center;}
-  /* iOS-style segmented control: one translucent track, the active language
-     raised as a neutral segment — chrome stays quiet, no orange in the header */
-  /* Language bar: the owner's iOS-segment look, restored 2026-08-30 after the
-     chip experiment ("revert to previous looks") — but the hover keeps the
-     warming the chip pass taught it: saffron-dark fill, lamp-black letter. */
+  /* The chosen language carries a quiet green, outlined against the header. */
   .seg{ display:flex; gap:2px; background:var(--chip); border:1px solid var(--chip-line); border-radius:999px; padding:3px; }
   /* Native-script language labels must not depend on a system UI font. */
   .lang-btn[lang="ne"], .lang-btn[lang="hi"]{ font-family:"Noto Serif Devanagari",Georgia,serif; }
   .seg .lang-btn{ background:transparent; border:none; color:var(--hdr-sub); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background-color .15s, color .15s; }
   .seg .lang-btn:hover{ background:var(--chip-hover); color:#FFF8EC; }
-  .seg .lang-btn.on{ background:var(--paper); color:var(--ink); font-weight:700; box-shadow:0 1px 3px rgba(0,0,0,.28); }
+  .seg .lang-btn.on{ background:var(--lang-selected); color:var(--ink); font-weight:700; box-shadow:inset 0 0 0 1px var(--teal), 0 1px 3px rgba(0,0,0,.28); }
   .lang-btn{ background:var(--chip); color:var(--hdr-sub); border:1px solid var(--chip-line); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background-color .15s, color .15s;}
   .lang-btn:hover{ background:var(--chip-hover); color:#FFF8EC;}
   /* the theme toggle lives in the language bar; it must not stretch like the
@@ -179,32 +175,18 @@ __FONTS__
      starts to look like a dashboard (owner 2026-09-02: "not gaudy, Apple
      style"). The restraint is the point.
      Saffron = something you act on. Teal = something already yours. */
-  .mode-box{ border-left:1px solid var(--line); }
   .card .chip{ align-self:flex-start; background:var(--saffron-soft); color:var(--saffron-text); font-weight:600; font-size:.72rem;
                letter-spacing:.02em; padding:4px 10px; border-radius:999px; margin-bottom:8px;}
   .card .chip.locked{ background:var(--muted-fill); color:var(--muted);}
-  /* The three ways of receiving a chapter live ON the chapter page as an
-     iOS-style segmented control — the same grammar as the language pills in
-     the header (owner 2026-08-30: the intermediary choice page "was just
-     making things weirder"). One quiet line above says Choose; the raised
-     segment says where you are. Content-area variant of .seg: paper track,
-     hairline border, teal raise — no orange, chrome stays quiet. */
-  /* The instruction and the control live in one hairline tray (owner
-     2026-08-30: "put the choose and the three options in a box, and make it
-     instructive"). Same body as every card — paper, hairline, 16px radius —
-     so the chrome reads as one quiet object set apart from the scripture. */
-  /* Phase 3.1: chapter-mode strip is a quiet tab row under the subtitle —
-     no card, no "How would you like…" question. Active tab gets a teal
-     underline; inactive tabs are soft grey, warm on hover. Reads like a
-     book, not a setup dialog. */
-  .mode-box{ margin:0 0 18px; display:flex; align-items:center; gap:0; }
-  .mode-seg{ display:flex; gap:0; align-items:flex-end; max-width:100%; border-bottom:1px solid var(--line); }
-  .mode-seg .ms-btn{ background:transparent; color:var(--ink-soft); border:0;
-                     padding:8px 14px 10px; font-size:.9rem; font-weight:600;
-                     border-bottom:2px solid transparent; margin-bottom:-1px;
-                     cursor:pointer; transition:color .15s, border-color .15s;
-                     border-radius:0; }
-  .mode-seg .ms-btn:hover, .mode-seg .ms-btn:focus-visible{ color:var(--teal); background:transparent; }
-  .mode-seg .ms-btn.on{ color:var(--teal); border-bottom-color:var(--teal); }
-  .mode-seg .ms-btn.on:hover{ color:var(--teal); background:transparent; }
-
+  /* A quiet two-way choice: a raised segment marks the current study mode. */
+  .mode-box{ margin:0 0 18px; display:flex; align-items:center; }
+  .mode-seg{ display:inline-flex; gap:3px; max-width:100%; padding:3px;
+             background:var(--paper); border:1px solid var(--line); border-radius:14px; }
+  .mode-seg .ms-btn{ min-width:0; min-height:40px; padding:8px 16px; border:1px solid transparent;
+                     border-radius:10px; background:transparent; color:var(--ink-soft);
+                     font-size:.9rem; font-weight:600; line-height:1.3; cursor:pointer;
+                     transition:background .15s, color .15s, border-color .15s, box-shadow .15s; }
+  .mode-seg .ms-btn.on{ background:var(--teal-soft); border-color:var(--line); color:var(--teal);
+                        box-shadow:0 1px 3px rgba(var(--shadow),.10); }
+  @media (hover:hover){ .mode-seg .ms-btn:not(.on):hover{ background:var(--cream); color:var(--teal); } }
+  .mode-seg .ms-btn:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }

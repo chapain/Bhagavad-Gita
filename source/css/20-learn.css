@@ -338,8 +338,7 @@
      grammar — soft pill = an option, gold pill = where you are, hover = the
      door warming to saffron-dark. The segments ARE crumbs now; the paper
      track retired because the pills carry their own round boundary. */
-  /* Legacy pill .mode-seg rules retired Phase 3.1 in favour of the
-     underlined-tab style declared near .mode-box above. */
+  /* Chapter-mode segments are shared with the chapter view in foundation. */
   /* purana chapter view: clean hairline cards; saffron only for numbers */
   .th-flow .theme{ background:var(--paper); border:1px solid var(--line); border-radius:12px;
                    padding:16px 18px; margin:0 0 14px; cursor:pointer;

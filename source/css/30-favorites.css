@@ -33,48 +33,27 @@
   .mini-crumb .bc-cur .bc-num{ color:var(--saffron-text);}
   .mini-crumb .bc-sep{ align-self:center; color:var(--line); font-weight:800; font-size:1rem; padding:0 2px;}
 
-  /* the breadcrumb: quiet names, not a second strip of pills */
-  /* The running head. Intellect: ancestors recede (soft ink, regular weight),
-     separators are the faintest thing on the line, and the current page is
-     the darkest — the eye lands on "where you are" without being told.
-     Eyes: hover speaks the app's one accent language (saffron), never a
-     second hue; Devanagari in the trail renders in the embedded serif. */
-  /* The trail as chips (owner 2026-08-30: "not prominent … chapter1, chapter2
-     style"). Chips are how this app labels structure, so the map reads in the
-     project's own vocabulary — but with one refinement: ancestors wear the
-     saffron-SOFT pill of the chapter list (doors you can walk back through)
-     while the current page wears the gold-leaf chip, the same metal as the
-     raised segment in the tray. Soft = door, gold = where you stand.
-     No uppercase/letter-spacing here: the crumbs mix Latin and Devanagari,
-     and tracking strains the mātrā flow. */
-  .way-crumb{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:2px 0 18px;
-              padding:8px 12px; border-radius:14px; border:1px solid transparent;
-              font-family:system-ui, -apple-system, "Segoe UI", "Noto Serif Devanagari", sans-serif;
-              transition:background .15s, border-color .15s; }
-  /* Place, not a door: teal wash only. Saffron edge stays on the chooser box. */
-  .way-crumb:hover{ background:var(--teal-soft); border-color:var(--line); }
+  /* A quiet trail: ancestors are links; the current place is not a control. */
+  .way-crumb{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:2px 0 18px;
+              font-family:system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
 
   .card.is-press, .mini.is-press, .res-card.is-press, .welcome .w-day.is-press,
-  .th-flow .theme.is-press, .lr-chip.is-press, .pl-mode.is-press, .mode-box.is-press{
+  .th-flow .theme.is-press, .lr-chip.is-press, .pl-mode.is-press{
     border-color:var(--saffron); background:var(--teal-soft);
     box-shadow:0 3px 12px rgba(var(--shadow),.08);
   }
-  .way-crumb.is-press{ background:var(--teal-soft); border-color:var(--line); }
   .lr-opt.is-press:not(:disabled), .lr-chip2.is-press:not(:disabled),
   .lr-ghost.is-press:not(:disabled){ background:var(--saffron-soft); border-color:var(--saffron); }
   .lr-cta.is-press{ background:var(--saffron-dark); border-color:var(--saffron-dark); }
 
-  /* Volume control (owner 2026-08-31: "too much orange"): one gold per page.
-     Gold = the decision you're IN (the raised segment in the tray). The trail
-     steps down: current page = soft pill, ancestors = neutral hairline pills —
-     prominent by size and shape, not by hue. Hover still warms, one step. */
-  .wc-chip{ background:var(--paper); color:var(--ink-soft); border:1px solid var(--line); border-radius:999px;
-            padding:7px 16px; font-size:.88rem; font-weight:700; font-family:inherit; line-height:1.4;
-            transition:background-color .15s, color .15s, border-color .15s; }
-  button.wc-chip{ cursor:pointer; }
-  button.wc-chip:hover, button.wc-chip:focus-visible{ background:var(--saffron-soft); color:var(--saffron-text);
-            border-color:var(--saffron-soft); }
-  .wc-chip.wc-cur{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft); }
+  .wc-chip{ background:transparent; color:var(--teal); border:1px solid transparent; border-radius:10px;
+            padding:7px 10px; font-size:.88rem; font-weight:600; font-family:inherit; line-height:1.4;
+            transition:background-color .15s, color .15s; }
+  button.wc-chip{ cursor:pointer; text-decoration:underline; text-decoration-color:var(--line);
+                  text-underline-offset:3px; }
+  @media (hover:hover){ button.wc-chip:hover{ background:var(--teal-soft); text-decoration-color:currentColor; } }
+  button.wc-chip:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+  .wc-chip.wc-cur{ background:var(--teal-soft); color:var(--teal); }
   .wc-sep{ color:var(--muted); font-size:.78rem; }
 
 

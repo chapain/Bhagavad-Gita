@@ -219,10 +219,7 @@ function wayName(k){ /* the trail carries the Sanskrit mārga name, as the
    where you are. The segment descriptions ride in title/aria, so the
    control stays quiet but never cryptic. */
 function modeSwitch(ci){
-  /* Phase 3.1: compact tab strip. No framing card, no "How would you like…"
-     label — with only two modes (read / learn) a question is dead weight.
-     Quiet underlined tabs read like a book ("the text" / "memorize"), not a
-     setup wizard. */
+  /* Two quiet segments share one track; aria-pressed announces the choice. */
   const m = state.view === 'learn' ? 'learn' : 'chapter';
   const btn = (mode, lab, fn, tip) =>
     `<button class="ms-btn${m === mode ? ' on' : ''}" title="${tip}" aria-pressed="${m === mode ? 'true' : 'false'}" onclick="${fn}">${lab}</button>`;

@@ -802,15 +802,15 @@ def run(pw, url, offline_capable=False):
     ok("कर्ममार्ग" in cr[2], f"the way crumb carries its Sanskrit mārga name ({cr[2]})")
     chipc = pg.eval_on_selector_all(".way-crumb .wc-chip",
         "e=>e.map(x=>[x.className.includes('wc-cur'), getComputedStyle(x).backgroundColor])")
-    SOFT, PAPER = colour("--saffron-soft"), colour("--paper")
+    SOFT, PAPER = colour("--teal-soft"), "rgba(0, 0, 0, 0)"
     ok(all((c[0] and c[1] == SOFT) or (not c[0] and c[1] == PAPER) for c in chipc),
-       f"volume control: current page soft, ancestors neutral — one gold left on the page ({chipc})")
+       f"breadcrumb: current page green, ancestor links neutral ({chipc})")
     pg.locator(".way-crumb .wc-link").first.hover()
     pg.wait_for_timeout(300)
     hov = pg.evaluate("getComputedStyle(document.querySelector('.way-crumb .wc-link')).backgroundColor")
     touch_only = pg.evaluate("matchMedia('(hover:none)').matches")
-    ok(hov == ("rgba(0, 0, 0, 0)" if touch_only else colour("--saffron-soft")),
-       f"an ancestor hover stays inert on touch and warms on mouse devices ({hov})")
+    ok(hov == ("rgba(0, 0, 0, 0)" if touch_only else colour("--teal-soft")),
+       f"an ancestor hover stays inert on touch and turns green on mouse devices ({hov})")
     pg.mouse.move(2,2)
     pg.wait_for_timeout(250)
     pg.locator(".way-crumb .wc-link").first.click()
@@ -841,25 +841,26 @@ def run(pw, url, offline_capable=False):
     ok(pg.locator(".mode-box .mode-seg").count() == 1
        and pg.locator(".mode-lbl").count() == 0,
        "the control is a label-less tab strip (no 'how would you like' card)")
-    # Tab strip: hairline under the strip, active tab has teal underline + teal text
+    # The raised green segment and pressed state make the current choice clear.
     barc  = pg.evaluate("getComputedStyle(document.querySelector('.mode-seg')).borderBottomColor")
     onc   = pg.evaluate("getComputedStyle(document.querySelector('.mode-seg .ms-btn.on')).color")
-    onbb  = pg.evaluate("getComputedStyle(document.querySelector('.mode-seg .ms-btn.on')).borderBottomColor")
-    ok(barc == colour("--line") and onc == colour("--teal") and onbb == colour("--teal"),
-       f"the tab strip sits on a hairline; the active tab is teal underlined ({barc} {onc} {onbb})")
+    onbg  = pg.evaluate("getComputedStyle(document.querySelector('.mode-seg .ms-btn.on')).backgroundColor")
+    pressed = pg.locator(".mode-seg .ms-btn.on").get_attribute("aria-pressed")
+    ok(barc == colour("--line") and onc == colour("--teal") and onbg == colour("--teal-soft") and pressed == "true",
+       f"the active segment is raised in green and announced as pressed ({barc} {onc} {onbg})")
     rest = pg.evaluate("getComputedStyle(document.querySelector('.mode-seg .ms-btn:not(.on)')).color")
     ok(rest == colour("--ink-soft"),
        f"an inactive tab stays ink-soft, not shouting ({rest})")
     pg.locator(".mode-seg .ms-btn:not(.on)").first.hover()
     pg.wait_for_timeout(300)
-    # Tab strip: hover just colours the text teal (no background change),
-    # both touch and mouse — it's a quieter control than the old pill card.
+    # A mouse warms the inactive segment; touch-only devices avoid sticky hover.
     hovt = pg.evaluate("getComputedStyle(document.querySelector('.mode-seg .ms-btn:not(.on)')).color")
-    ok(hovt == colour("--teal"),
-       f"hovering an inactive tab turns its text teal ({hovt})")
+    touch_only = pg.evaluate("matchMedia('(hover:none)').matches")
+    ok(hovt == colour("--ink-soft" if touch_only else "--teal"),
+       f"inactive segment responds to a mouse without sticky hover on touch ({hovt})")
     lang = pg.evaluate("getComputedStyle(document.querySelector('.seg .lang-btn.on')).backgroundColor")
-    ok(lang == colour("--paper"),
-       f"the language bar keeps its iOS-segment look: the active tongue raised on paper ({lang})")
+    ok(lang == colour("--lang-selected"),
+       f"the language bar keeps its iOS-segment look: the active language highlighted in green ({lang})")
     pg.locator(".seg .lang-btn:not(.on)").first.hover()
     pg.wait_for_timeout(300)
     langhov = pg.evaluate("getComputedStyle(document.querySelector('.seg .lang-btn:not(.on)')).backgroundColor")
@@ -2488,7 +2489,7 @@ def run(pw, url, offline_capable=False):
             q.locator(".way-crumb .wc-link").first.hover()
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".way-crumb .wc-link", "e=>getComputedStyle(e).backgroundColor")
-               == colour("--saffron-soft", q), "Desktop: a mouse hover warms the ancestor crumb")
+               == colour("--teal-soft", q), "Desktop: a mouse hover highlights the ancestor crumb")
             q.locator(".mode-seg .ms-btn:not(.on)").first.hover()
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".mode-seg .ms-btn:not(.on)", "e=>getComputedStyle(e).color")
