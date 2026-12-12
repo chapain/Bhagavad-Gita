@@ -1306,6 +1306,26 @@
       background:#CFE0D4;
     }
   }
+  html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+    .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+    background:var(--teal-soft);
+  }
+  @media (hover:hover){
+    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:#20372E;
+    }
+  }
+  @media (hover:none){
+    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:var(--teal-soft);
+    }
+    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+      background:#20372E;
+    }
+  }
   .tabbar{ display:none; }
   .m-search{ display:none; }
   @media (max-width:760px){
