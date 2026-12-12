@@ -3070,9 +3070,19 @@ def run(pw, url, offline_capable=False):
         v = axe_run(dp)
         theme_matches = dp.evaluate(
             "document.documentElement.getAttribute('data-theme') === 'dark'")
-        ok(theme_matches == dark and not v,
+        verse_ok = True
+        if surface == 'reader sheet':
+            dp.mouse.move(0, 0); dp.wait_for_timeout(200)
+            verse = dp.locator('#modal .m-whole-verse')
+            rest = verse.evaluate("e => {const s=getComputedStyle(e);return {bg:s.backgroundColor, border:s.borderColor}}")
+            verse.hover(); dp.wait_for_timeout(250)
+            hover = verse.evaluate("e => {const s=getComputedStyle(e);return {bg:s.backgroundColor, border:s.borderColor}}")
+            verse_ok = (rest['bg'] == colour('--teal-soft', dp) and rest['border'] == colour('--line', dp)
+                        and hover['bg'] == colour('--teal-soft', dp) and hover['border'] == colour('--saffron', dp))
+            dp.mouse.move(0, 0)
+        ok(theme_matches == dark and not v and verse_ok,
            f"desktop {surface} ({'dark' if dark else 'light'} app theme): "
-           f"0 axe violations ({v[:2]})")
+           f"0 axe violations and verse styling valid ({v[:2]}, verse={verse_ok})")
 
     # Welcome is already active. For each changed layout/state, run both app
     # themes in this same desktop context; the light pass is explicit too.

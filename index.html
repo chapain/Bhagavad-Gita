@@ -1326,6 +1326,15 @@
       background:#20372E;
     }
   }
+  .m-whole-verse{ background:var(--teal-soft); }
+  .m-whole-verse .verse-expand-hint{ background:var(--paper); }
+  @media (hover:hover){
+    .m-whole-verse:hover{ border-color:var(--saffron); background:var(--teal-soft); }
+  }
+  @media (hover:none){
+    .m-whole-verse:hover{ border-color:var(--line); background:var(--teal-soft); }
+    .m-whole-verse:is(:active,.is-press){ border-color:var(--saffron); }
+  }
   .tabbar{ display:none; }
   .m-search{ display:none; }
   @media (max-width:760px){
@@ -5495,7 +5504,7 @@ function gitaBoot(){
 }
 (function(){
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
-  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-summary';
+  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-summary,.m-whole-verse';
   var cur = null;
   function hit(el){
     while (el && el.nodeType === 1){

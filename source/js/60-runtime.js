@@ -192,7 +192,7 @@ function gitaBoot(){
 
 (function(){
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
-  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-summary';
+  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-summary,.m-whole-verse';
   var cur = null;
   function hit(el){
     while (el && el.nodeType === 1){
