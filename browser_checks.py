@@ -2515,18 +2515,30 @@ def run(pw, url, offline_capable=False):
                     if kind == 'row':
                         q.mouse.move(0, 0); q.wait_for_timeout(250)
                         idle = q.locator('.stage-portrait').evaluate("e => {const s=getComputedStyle(e); return {left:s.borderLeftColor, top:s.borderTopColor, width:s.borderLeftWidth, bg:s.backgroundColor};}")
+                    green_card = selector in ('.welcome .w-day', '.card.sect', '.grid.chapters .card', '.pl-mode')
+                    resting_bg = item.evaluate("e => getComputedStyle(e).backgroundColor")
                     item.hover(); q.wait_for_timeout(250)
                     style = item.evaluate("e => { const s = getComputedStyle(e); return {bg:s.backgroundColor, border:s.borderTopColor, outline:s.outlineColor, transform:s.transform}; }")
+                    hover_green = 'rgb(32, 55, 46)' if dark else 'rgb(207, 224, 212)'
                     if kind == "button":
                         consistent = style['bg'] == colour('--teal', q) and style['border'] == colour('--teal', q)
                     else:
                         edge = style['outline'] if kind == 'row' else style['border']
-                        consistent = style['bg'] == colour('--teal-soft', q) and edge == colour('--saffron', q) and style['transform'] == 'none'
+                        expected_bg = hover_green if green_card else colour('--teal-soft', q)
+                        consistent = style['bg'] == expected_bg and edge == colour('--saffron', q) and style['transform'] == 'none'
+                        if green_card:
+                            consistent = consistent and resting_bg == colour('--teal-soft', q)
                     ok(consistent, f"{'dark' if dark else 'light'} {selector}: house hover ({style})")
                     if kind == 'row':
                         portrait = q.locator('.stage-portrait').evaluate("e => {const s=getComputedStyle(e);return {bg:s.backgroundColor, cursor:s.cursor};}")
-                        ok(portrait['bg'] == colour('--teal-soft', q) and portrait['cursor'] == 'default' and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--paper', q),
-                           f"{'dark' if dark else 'light'} portrait has a neutral house border at rest and shares the hover while its verse row responds")
+                        summary = q.locator('.stage-summary')
+                        summary_rest = summary.evaluate('e => getComputedStyle(e).backgroundColor')
+                        summary.hover(); q.wait_for_timeout(250)
+                        summary_hover = summary.evaluate('e => getComputedStyle(e).backgroundColor')
+                        ok(portrait['bg'] == colour('--paper', q) and portrait['cursor'] == 'default'
+                           and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--paper', q)
+                           and summary_rest == colour('--teal-soft', q) and summary_hover == hover_green,
+                           f"{'dark' if dark else 'light'} portrait stays neutral; theme and verse respond independently")
         assert_clean(q, responsive_errors,
                      f"{name}: layout flows complete without JS/network errors")
         c.close()
