@@ -838,10 +838,10 @@
                    min-height:clamp(240px,38vh,340px); background:var(--paper);
                    box-shadow:0 1px 2px rgba(var(--shadow),.05);
                    transition:border-color .15s, background .15s, box-shadow .15s; }
-  @media (hover:hover){
-    .card.stage-portrait:hover{ border-color:var(--saffron); background:var(--teal-soft);
-                               box-shadow:0 3px 12px rgba(var(--shadow),.08); }
-  }
+  .card.stage-portrait:hover{ border-color:var(--line); background:var(--paper);
+                               box-shadow:0 1px 2px rgba(var(--shadow),.05); }
+  .stage-summary{ margin:0 -10px; padding:10px; border-radius:10px; transition:background .15s; }
+  @media (hover:hover){ .stage-summary:hover{ background:var(--teal-soft); } }
   .stage-top{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:8px; }
   .stage-num{ color:var(--saffron-text); font:700 .8rem/1 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
               letter-spacing:.03em; white-space:nowrap; font-variant-numeric:tabular-nums; }
@@ -1253,6 +1253,7 @@
     .tool-btn:not(.primary):active{ background:var(--saffron-soft); border-color:var(--saffron); filter:none; }
     .tool-btn.primary:active{ background:var(--saffron-dark); border-color:var(--saffron); filter:none; }
     .stage-btn:active:not(:disabled){ color:var(--saffron-text); background:var(--teal-soft); }
+    .stage-summary.is-press{ background:var(--teal-soft); }
     .stage-part:is(:active,.is-press){ color:var(--teal); }
     .stage-part:is(:active,.is-press) .part-arrow{ opacity:1; transform:translateX(0); }
   }
@@ -4265,11 +4266,13 @@ function stagePartsHtml(ch, ti){
 function stagePortraitHtml(ch, ti, dir){
   const t = ch.themes[ti], n = vCount(t);
   return `<article class="card stage-portrait${dir ? ' stage-' + dir : ''}" aria-labelledby="stageTitle">
+      <div class="stage-summary">
       <div class="stage-top">
         <span class="stage-num" aria-hidden="true">${esc(themeLabel(ti))}</span> <span class="stage-range">${esc(fmtRangeL(t.range))} · ${numL(n)} ${esc(L('verses'))}</span>
       </div>
       <h3 class="stage-title" id="stageTitle">${esc(T(t.titles))}</h3>
       <p class="stage-desc">${esc(T(t.descs))}</p>
+      </div>
       ${stagePartsHtml(ch, ti)}
     </article>`;
 }
@@ -5452,7 +5455,7 @@ function gitaBoot(){
 }
 (function(){
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
-  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part';
+  var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.mode-box,.way-crumb,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-summary';
   var cur = null;
   function hit(el){
     while (el && el.nodeType === 1){

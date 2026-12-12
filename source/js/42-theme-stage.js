@@ -72,11 +72,13 @@ function stagePartsHtml(ch, ti){
 function stagePortraitHtml(ch, ti, dir){
   const t = ch.themes[ti], n = vCount(t);
   return `<article class="card stage-portrait${dir ? ' stage-' + dir : ''}" aria-labelledby="stageTitle">
+      <div class="stage-summary">
       <div class="stage-top">
         <span class="stage-num" aria-hidden="true">${esc(themeLabel(ti))}</span> <span class="stage-range">${esc(fmtRangeL(t.range))} · ${numL(n)} ${esc(L('verses'))}</span>
       </div>
       <h3 class="stage-title" id="stageTitle">${esc(T(t.titles))}</h3>
       <p class="stage-desc">${esc(T(t.descs))}</p>
+      </div>
       ${stagePartsHtml(ch, ti)}
     </article>`;
 }
