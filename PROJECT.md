@@ -38,7 +38,7 @@ the start of every session.
   `gitaLearn` is byte-identical before and after a full Practice pass; the
   document suite gained nine assertions for the trilingual labels, static
   navigation, return-button composition, subtitle distinction and legacy
-  identifiers. Counts: 255 UI strings per language, 1032 document assertions,
+  identifiers. Counts: 254 UI strings per language, 1030 document assertions,
   425 browser checks over http (416 file://). Shell 373,431 chars, 1,569 under
   the 375,000 cap. Full build green (188 Python, 560 site-health, 9,658 study,
   425 browser/axe); focused Practice checks passed 12/12 at 390/1440 px in
@@ -248,7 +248,7 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 255 UI strings per language, 1032 assertions, 425 browser checks over
+Current UI/test counts: 254 UI strings per language, 1030 assertions, 425 browser checks over
 http (416 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.

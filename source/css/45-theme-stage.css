@@ -101,10 +101,8 @@
             font-variant-numeric:tabular-nums; white-space:nowrap; }
   .toc-name{ min-width:0; }
   .stage .colophon{ margin:6px 0 0; }
-  /* the chapter's exits: back to its six, and on to the next chapter */
+  /* the chapter's exit: back to its six */
   .stage-foot{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
-  .back-top.stage-next-ch{ border-color:var(--teal); color:var(--teal); }
-  .back-top.stage-next-ch:active{ filter:brightness(.93); }
   /* a step travels in from the side it came from; the first paint is still */
   @keyframes stageNext{ from{ opacity:0; transform:translateX(28px); } to{ opacity:1; transform:none; } }
   @keyframes stagePrev{ from{ opacity:0; transform:translateX(-28px); } to{ opacity:1; transform:none; } }
