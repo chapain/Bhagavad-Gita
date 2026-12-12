@@ -926,9 +926,9 @@ def run(pw, url, offline_capable=False):
     pg.wait_for_timeout(250)
     pressed = row.evaluate("""e => { const s=getComputedStyle(e), p=e.closest('.stage-portrait'), ps=getComputedStyle(p);
       return {row:e.classList.contains('is-press'), bg:s.backgroundColor, outline:s.outlineColor,
-              portrait:ps.backgroundColor, transform:ps.transform}; }""")
+              portrait:ps.backgroundColor, transform:ps.transform, arrow:getComputedStyle(e.querySelector('.part-arrow')).opacity}; }""")
     ok(pressed['row'] and pressed['bg'] == colour('--teal-soft') and pressed['outline'] == colour('--saffron')
-       and pressed['portrait'] == colour('--paper') and pressed['transform'] == 'none',
+       and pressed['portrait'] == colour('--paper') and pressed['transform'] == 'none' and pressed['arrow'] == '1',
        f"phone: pressing a verse highlights the row, not its portrait ({pressed})")
     touch.send('Input.dispatchTouchEvent', {'type':'touchCancel', 'touchPoints':[]}); pg.wait_for_timeout(250)
     ok(not row.evaluate("e => e.classList.contains('is-press')")
