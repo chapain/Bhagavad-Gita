@@ -1239,6 +1239,22 @@
     .stage-part:hover{ background:transparent; color:var(--ink); outline:none; }
     .stage-part:hover .part-arrow{ opacity:0; transform:translateX(-4px); }
     .stage-part:active, .stage-part.is-press{ background:var(--teal-soft); outline:1px solid var(--saffron); outline-offset:-1px; }
+    .card:not(.stage-portrait):not(.vcard):is(:active,.is-press),
+    .mini:is(:active,.is-press), .res-card:is(:active,.is-press),
+    .pl-mode:is(:active,.is-press), .lr-chip:is(:active,.is-press),
+    .th-flow .theme:is(:active,.is-press){
+      background:var(--teal-soft); border-color:var(--saffron);
+      box-shadow:0 3px 12px rgba(var(--shadow),.08); transform:none;
+    }
+    .welcome .w-day:hover{ box-shadow:0 0 0 5px var(--cream), 0 0 0 6px var(--line), 0 16px 36px rgba(var(--shadow),.10); }
+    .welcome .w-day:is(:active,.is-press){ background:var(--teal-soft); border-color:var(--saffron);
+      box-shadow:0 0 0 5px var(--cream), 0 0 0 6px var(--line), 0 10px 26px rgba(var(--shadow),.10); transform:none; }
+    .lr-cta:is(:active,.is-press){ background:var(--teal); border-color:var(--teal); color:var(--on-accent); }
+    .tool-btn:not(.primary):active{ background:var(--saffron-soft); border-color:var(--saffron); filter:none; }
+    .tool-btn.primary:active{ background:var(--saffron-dark); border-color:var(--saffron); filter:none; }
+    .stage-btn:active:not(:disabled){ color:var(--saffron-text); background:var(--teal-soft); }
+    .stage-part:is(:active,.is-press){ color:var(--teal); }
+    .stage-part:is(:active,.is-press) .part-arrow{ opacity:1; transform:translateX(0); }
   }
   .m-note{ margin:14px 0 0; border:1px solid var(--line); border-radius:12px; background:var(--cream); }
   .m-note summary{ list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px;
