@@ -929,9 +929,9 @@ def run(pw, url, offline_capable=False):
               portrait:ps.backgroundColor, transform:ps.transform, arrow:getComputedStyle(e.querySelector('.part-arrow')).opacity}; }""")
     ok(pressed['row'] and pressed['bg'] == colour('--teal-soft') and pressed['outline'] == colour('--saffron')
        and pressed['portrait'] == colour('--paper') and pressed['transform'] == 'none' and pressed['arrow'] == '1',
-       f"phone: pressing a verse highlights the row, not its portrait ({pressed})")
+       f"phone: pressing a verse highlights the row, not its theme card ({pressed})")
     touch.send('Input.dispatchTouchEvent', {'type':'touchCancel', 'touchPoints':[]}); pg.wait_for_timeout(250)
-    ok(not row.evaluate("e => e.classList.contains('is-press')")
+    ok(not row.evaluate("e => e.classList.contains('is-press') || e.closest('.stage-portrait').classList.contains('is-press')")
        and row.evaluate("e => getComputedStyle(e.querySelector('.part-arrow')).opacity") == '0',
        "phone: released verse has no sticky press or hover arrow")
     touch.detach()

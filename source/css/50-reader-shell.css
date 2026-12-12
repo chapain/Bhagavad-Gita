@@ -404,6 +404,7 @@
     .tool-btn:not(.primary):active{ background:var(--saffron-soft); border-color:var(--saffron); filter:none; }
     .tool-btn.primary:active{ background:var(--saffron-dark); border-color:var(--saffron); filter:none; }
     .stage-btn:active:not(:disabled){ color:var(--saffron-text); background:var(--teal-soft); }
+    .stage-summary.is-press{ background:var(--teal-soft); }
     .stage-part:is(:active,.is-press){ color:var(--teal); }
     .stage-part:is(:active,.is-press) .part-arrow{ opacity:1; transform:translateX(0); }
   }
