@@ -1,6 +1,6 @@
   /* The quiet green previously reserved for hover now belongs to the main
      light-theme surfaces. The page and verse list remain paper, so the green
-     has room to breathe. Dark mode keeps its own established palette. */
+     has room to breathe. Dark mode follows with its own muted green. */
   html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
     .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
     background:var(--teal-soft);
@@ -22,5 +22,28 @@
     html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
       .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
       background:#CFE0D4;
+    }
+  }
+
+  /* Dark mode uses the same hierarchy, with a muted green resting surface
+     and a lighter press. The warm page and verse list remain neutral. */
+  html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+    .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+    background:var(--teal-soft);
+  }
+  @media (hover:hover){
+    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:#20372E;
+    }
+  }
+  @media (hover:none){
+    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+      background:var(--teal-soft);
+    }
+    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
+      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+      background:#20372E;
     }
   }

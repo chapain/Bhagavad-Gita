@@ -1,0 +1,44 @@
+"""Green cards must remain legible in both resting and interaction states."""
+import pathlib
+import re
+import unittest
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+
+
+def luminance(colour):
+    rgb = [int(colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    linear = [v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4 for v in rgb]
+    return sum(v * weight for v, weight in zip(linear, (.2126, .7152, .0722)))
+
+
+def contrast(a, b):
+    low, high = sorted((luminance(a), luminance(b)))
+    return (high + .05) / (low + .05)
+
+
+class GreenSurfacesTest(unittest.TestCase):
+    def test_dark_card_text_contrast(self):
+        tokens = (ROOT / 'source/css/00-foundation.css').read_text()
+        dark = tokens.split('html[data-theme="dark"]{', 1)[1].split('}', 1)[0]
+        css = (ROOT / 'source/css/55-green-surfaces.css').read_text()
+        resting = re.search(r'--teal-soft:(#[0-9A-Fa-f]{6})', dark).group(1)
+        dark_rules = css.split('/* Dark mode uses', 1)[1]
+        hover = re.search(r'background:(#[0-9A-Fa-f]{6})', dark_rules).group(1)
+        for token in ('ink', 'ink-soft', 'saffron-text', 'teal'):
+            text = re.search(r'--' + token + r':(#[0-9A-Fa-f]{6})', dark).group(1)
+            for bg in (resting, hover):
+                with self.subTest(token=token, background=bg):
+                    self.assertGreaterEqual(contrast(text, bg), 4.5)
+
+    def test_dark_hover_and_touch_keep_the_same_surfaces(self):
+        css = (ROOT / 'source/css/55-green-surfaces.css').read_text().split('/* Dark mode uses', 1)[1]
+        for selector in ('.welcome .w-day', '.grid.chapters > .card', '.stage-summary', '.res-card'):
+            self.assertEqual(css.count(selector), 4, selector)
+        self.assertIn('@media (hover:hover)', css)
+        self.assertIn('@media (hover:none)', css)
+        self.assertIn(':is(:active,.is-press)', css)
+
+
+if __name__ == '__main__':
+    unittest.main()
