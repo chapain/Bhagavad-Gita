@@ -47,3 +47,15 @@
       background:#20372E;
     }
   }
+
+  /* The whole śloka is a doorway to its pādas; translations remain on paper.
+     Its fill is stable, while the saffron edge signals hover or touch. */
+  .m-whole-verse{ background:var(--teal-soft); }
+  .m-whole-verse .verse-expand-hint{ background:var(--paper); }
+  @media (hover:hover){
+    .m-whole-verse:hover{ border-color:var(--saffron); background:var(--teal-soft); }
+  }
+  @media (hover:none){
+    .m-whole-verse:hover{ border-color:var(--line); background:var(--teal-soft); }
+    .m-whole-verse:is(:active,.is-press){ border-color:var(--saffron); }
+  }
