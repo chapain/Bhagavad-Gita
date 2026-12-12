@@ -538,8 +538,8 @@ CHAPTER_CSS = _ch_font + """
    full --ink, flattening the hierarchy on all 18 pages. Keep the two names
    identical — source/check_site_health.py (CSS-var guard) now fails the build
    if they drift. */
-:root{ --paper:#FFF8EC; --ink:#2A2118; --ink-soft:#5C5142; --accent:#1A5648;
-       --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --card:#FFFFFF; --line:#E7D9C2; }
+:root{ --paper:#F1F1EB; --ink:#2A2118; --ink-soft:#5C5142; --accent:#1A5648;
+       --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --card:#FAFAF6; --line:#D9DED5; }
 @media (prefers-color-scheme:dark){
   :root{ --paper:#16120D; --ink:#E9DCC3; --ink-soft:#A79A80; --accent:#8FBEB0;
          --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --card:#201A13; --line:#382D20; }
@@ -669,7 +669,7 @@ manifest = {
     "scope": "./",
     "display": "standalone",
     "orientation": "any",
-    "background_color": "#FFF8EC",
+    "background_color": "#F1F1EB",
     "theme_color": "#1A5648",
     "lang": "en",
     "dir": "ltr",
