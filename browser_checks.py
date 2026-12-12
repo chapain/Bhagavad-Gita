@@ -1056,11 +1056,10 @@ def run(pw, url, offline_capable=False):
                f"{js}: foot button is a labelled back link ({foot[:1]})")
     pg.evaluate("showChapter(1,0)")
     pg.wait_for_timeout(500)
-    # The stage's foot carries two buttons (back to the chapters, next chapter);
-    # the back link is the first, and it alone goes to the chapter list.
-    ok(pg.locator(".back-foot .back-top").count() == 2
-       and pg.locator(".back-foot .stage-next-ch").inner_text().strip() == "Next chapter →",
-       "the chapter foot offers both back to the chapters and the next chapter")
+    # The stage's foot carries back to the chapters only (no next-chapter button).
+    ok(pg.locator(".back-foot .back-top").count() == 1
+       and pg.locator(".back-foot .stage-next-ch").count() == 0,
+       "the chapter foot offers back to the chapters without a next-chapter button")
     pg.locator(".back-foot .back-top").first.click()
     pg.wait_for_timeout(600)
     ok(pg.evaluate("state.view") == "chapters",

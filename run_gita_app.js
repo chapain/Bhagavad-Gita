@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1032;      // Shared-origin PWA cache scoping adds three assertions
+const TOTAL_ASSERTIONS = 1030;      // Theme stage removes next_chapter (-2 parity checks)
 const TOTAL_BROWSER_CHECKS = 425;   // browser_checks.py: 425 http / 416 file; Practice leaves Learn progress unchanged
 const path = require('path');
 
@@ -174,7 +174,7 @@ const enKeys = Object.keys(UI.en);
 // Recitation adds six localized labels.
 // Recitation review adds five localized messages.
 // The ladder adds two localized strings for the joined original.
-ok(enKeys.length === 255, `UI has 255 keys (got ${enKeys.length})`);
+ok(enKeys.length === 254, `UI has 254 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -1275,8 +1275,8 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'the method line is quiet prose in Devanagari-safe type (no uppercase, no tracking)');
   ok(html.includes("esc(L('stage_all_themes').replace('{n}', numL(ch.themes.length)))")
      && sc.includes("${esc(L('prev_theme'))}") && sc.includes("L(at === n - 1 ? 'first_theme' : 'next_theme')")
-     && html.includes("${esc(L('back_chapters'))}") && html.includes("${esc(L('next_chapter'))}"),
-     'Previous/Next and the contents summary are localized strings');
+     && html.includes("${esc(L('back_chapters'))}") && !html.includes('stage-next-ch'),
+     'Previous/Next and the contents summary are localized strings without a next-chapter exit');
   ok(!sc.includes("${L('click_hint')}"), 'the retired "click any verse title" hint is gone from the chapter page');
   const sw = fs.readFileSync(path.join(__dirname, 'sw.js'), 'utf8');
   ok(sw.includes('c.add(u).catch') && sw.includes('status: 504'),

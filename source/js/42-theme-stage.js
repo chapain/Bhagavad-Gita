@@ -89,13 +89,10 @@ function stageContentsHtml(ch, ti){
         `<span class="toc-rng">${esc(fmtRangeL(t.range))}</span><span class="toc-name">${esc(T(t.titles))}</span></button></li>`).join('')}</ol>
     </details>`;
 }
-/* The chapter's exits: back to its six, and on to the next chapter for a
-   sequential reader — the loop never says "done", so this does. */
+/* The chapter's exit: back to its six. */
 function stageFoot(ci){
-  const ch = DATA[ci], next = DATA[ci + 1];
-  return `<div class="back-foot stage-foot"><button class="back-top" onclick="showChapters(${Math.ceil(ch.num / 6)})">${esc(L('back_chapters'))}</button>` +
-    (next ? `<button class="back-top stage-next-ch" onclick="showChapter(${ci + 1})">${esc(L('next_chapter'))}</button>` : '') +
-    `</div>`;
+  const ch = DATA[ci];
+  return `<div class="back-foot stage-foot"><button class="back-top" onclick="showChapters(${Math.ceil(ch.num / 6)})">${esc(L('back_chapters'))}</button></div>`;
 }
 /* Move the open chapter to a theme. The route and the rail/count/portrait
    regions update in place — the page is not re-rendered — so the button that

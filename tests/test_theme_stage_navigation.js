@@ -240,11 +240,10 @@ for (const [ci, ch] of DATA.entries()) {
   assert(Number(rowOf(view.innerHTML)[2]) === Math.min(2, n - 1),
     `chapter ${ch.num}: returning to a chapter resumes where it was left`);
 
-  /* The exits: back to the six, and on to the next chapter (18 has none). */
+  /* The exit: back to the six (no next-chapter button). */
   const foot = view.innerHTML.slice(view.innerHTML.indexOf('class="back-foot stage-foot"'));
   assert(foot.includes(`onclick="showChapters(${Math.ceil(ch.num / 6)})"`), `chapter ${ch.num}: back to its six`);
-  if(ci < 17) assert(foot.includes(`onclick="showChapter(${ci + 1})"`), `chapter ${ch.num}: next chapter`);
-  else assert(!foot.includes('stage-next-ch'), 'chapter 18: no next chapter');
+  assert(!foot.includes('stage-next-ch') && !foot.includes(`showChapter(${ci + 1})`), `chapter ${ch.num}: no next chapter button`);
 }
 assert.equal(themesSeen, 189, 'every theme of the book was put on the stage');
 assert.equal(portraitsRead, 18, 'every chapter\'s first row opens its first verse');
