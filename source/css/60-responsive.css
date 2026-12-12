@@ -27,7 +27,8 @@
     .langbar .seg{ display:flex; width:100%; gap:2px; }
     .seg .lang-btn{ flex:1 1 0; padding:6px 4px; font-size:12.5px; min-height:30px; }
     .mode-box{ margin-bottom:14px; }
-    .mode-seg .ms-btn{ padding:7px 12px 8px; font-size:.85rem; min-height:36px; }
+    .mode-seg{ width:100%; }
+    .mode-seg .ms-btn{ flex:1 1 0; padding:8px 6px; font-size:.85rem; min-height:44px; }
 
     /* ---- desktop toolbar hidden on phones; bottom tab bar shown.
            The search field stays in the sticky top bar (it's where
@@ -83,7 +84,7 @@
     .crumbs{ font-size:.84rem; gap:6px; margin-bottom:14px; }
     .crumbs:empty{ display:none; }
     .way-crumb{ gap:6px; }
-    .wc-chip{ padding:7px 13px; font-size:.8rem; min-height:34px; }
+    .wc-chip{ padding:7px 8px; font-size:.8rem; min-height:44px; }
     .crumbs .back-top{ font-size:.82rem; padding:7px 14px; min-height:36px; }
     .grid{ gap:12px; }
     .grid.chapters, .grid.themes, .grid.verses, .grid.sections{ grid-template-columns:1fr; }

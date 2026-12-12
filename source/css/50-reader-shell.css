@@ -306,22 +306,19 @@
     /* Phone has no hover: undo laptop fills so a tap does not leave a stuck
        highlight, then replay the same fill on :active. */
     .card:hover, .mini:hover, .res-card:hover,
-    .th-flow .theme:hover, .lr-chip:hover, .pl-mode:hover, .mode-box:hover, .lr-step:hover{
+    .th-flow .theme:hover, .lr-chip:hover, .pl-mode:hover, .lr-step:hover{
       background:var(--paper); border-color:var(--line);
       box-shadow:0 1px 2px rgba(var(--shadow),.05); transform:none;
     }
     .welcome .w-day:hover{ background:var(--paper); border-color:var(--line);
       box-shadow:0 14px 34px rgba(var(--shadow),.1); transform:none; }
     .th-flow .theme:hover{ box-shadow:none; }
-    .way-crumb:hover{ background:transparent; border-color:transparent; }
-    .way-crumb:active{ background:var(--teal-soft); border-color:var(--line); }
     .lr-chip.ok:hover, .lr-step.done:hover{ border-color:var(--teal); background:var(--teal-soft); } .lr-step.now:hover{ border-left-color:var(--saffron-line); }
     .card:active, .mini:active, .res-card:active, .welcome .w-day:active,
-    .th-flow .theme:active, .lr-chip:active, .pl-mode:active, .mode-box:active{
+    .th-flow .theme:active, .lr-chip:active, .pl-mode:active{
       background:var(--teal-soft); border-color:var(--saffron);
       transform:scale(.985);
     }
-    .mode-box:active{ transform:none; }
     .lr-lad:hover:not(.on){ background:var(--cream); border-color:var(--line); }
     .lr-lad:active:not(.on){ background:var(--teal-soft); border-color:var(--saffron); }
     .mini-crumb .bc-btn:hover{ background:var(--paper); border-color:var(--line); }
@@ -329,10 +326,8 @@
     .tool-btn:hover{ background:var(--paper); border-color:var(--line); }
     .tool-btn.primary:hover{ background:var(--saffron); border-color:var(--saffron); }
     .tool-btn:active, .lang-btn:active, .m-nav button:active{ filter:brightness(.93); }
-    /* (tab-strip ms-btn hover/active set above; old pill overrides removed) */
-    button.wc-chip:hover{ background:transparent; color:inherit; border-color:transparent; }
-    button.wc-chip.wc-cur:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft); }
-    button.wc-chip:active{ background:var(--saffron-soft); color:var(--saffron-text); }
+    .mode-seg .ms-btn:not(.on):is(:active,.is-press){ background:var(--cream); color:var(--teal); }
+    button.wc-chip:is(:active,.is-press){ background:var(--teal-soft); color:var(--teal); }
     .fav-move:hover:not(:disabled){ border-color:var(--line); background:transparent; }
     .fav-move:active:not(:disabled){ border-color:var(--teal); background:var(--teal-soft); }
     .modal .m-close:hover{ background:transparent; color:inherit; border-color:transparent; }
