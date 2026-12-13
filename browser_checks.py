@@ -383,6 +383,14 @@ def run(pw, url, offline_capable=False):
     pg.locator(".mini").first.click()
     pg.wait_for_timeout(600)
     ok("4 quarters of 8" in pg.eval_on_selector(".m-meter", "e=>e.textContent"), "meter uses 'quarters'")
+    before_theme = pg.evaluate("themeIsDark()")
+    pg.locator("#readerThemeBtn").click()
+    ok(pg.evaluate("themeIsDark()") != before_theme, "verse theme button changes site theme")
+    ok(pg.get_attribute("#readerThemeBtn", "aria-label") == pg.get_attribute("#themeBtn", "aria-label"),
+       "verse and site theme buttons have matching labels")
+    ok(pg.evaluate("localStorage.getItem('gitaTheme')") == ("light" if before_theme else "dark"),
+       "verse theme choice is saved")
+    pg.locator("#readerThemeBtn").click()
     expand_verse()
     ok(pg.eval_on_selector_all(".pb-num", "e=>e.map(x=>x.textContent.trim())")
        == ["Quarter 1", "Quarter 2", "Quarter 3", "Quarter 4"], "boxes say Quarter 1-4")

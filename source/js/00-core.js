@@ -344,6 +344,7 @@ function syncLang(l){
     b.setAttribute('aria-pressed', String(selected));
   });
   applyStatic();
+  App.library.paintTheme();
 }
 function setLang(l){
   if(!GITA_LANGS.includes(l)) return;   // ignore a stale bookmark or a bad call
