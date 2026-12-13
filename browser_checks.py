@@ -1129,13 +1129,16 @@ def run(pw, url, offline_capable=False):
         '.m-verse-action,.m-words-section,details,summary,.m-pada-hint')]
         .some(el => visible(el) && !el.closest('.m-note'));
       return {
-        order: !!(kids[0] === container && kids[1]?.matches('.m-meter') && kids[2] === anvaya
-          && kids[3]?.matches('.m-line.lit') && kids[4]?.matches('.m-line.para')),
+        order: !!(kids[0] === container && kids[1]?.matches('.m-verse-meta')
+          && kids[1]?.querySelector('.m-meter') && kids[1]?.querySelector('.m-actions')
+          && kids[2]?.matches('.share-panel') && kids[3] === anvaya
+          && kids[4]?.matches('.m-line.lit') && kids[5]?.matches('.m-line.para')),
         soleVisibleChild: !!(container && content && [...container.children].filter(visible).length === 1
           && [...container.children].filter(visible)[0] === content),
         directAnvayaAndLiteral: !!(container && anvaya && visible(anvaya)
-          && container.nextElementSibling?.matches('.m-meter')
-          && container.nextElementSibling?.nextElementSibling === anvaya
+          && container.nextElementSibling?.matches('.m-verse-meta')
+          && container.nextElementSibling?.nextElementSibling?.matches('.share-panel')
+          && container.nextElementSibling?.nextElementSibling?.nextElementSibling === anvaya
           && anvaya.nextElementSibling?.matches('.m-line.lit')
           && anvaya.querySelector('[lang="sa"]')?.textContent.trim()
           && !anvaya.querySelector('.m-anvaya-iast')),

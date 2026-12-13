@@ -302,10 +302,23 @@ function fillModal(){
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
     </div>
+    <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
+    <div class="reader-copy">
+      <div id="verseContainer" class="m-verse-box-container">
+        <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"
+             aria-expanded="false"
+             onclick="App.reader.toggleVerseExpansion(event)"
+             onkeydown="if((event.key==='Enter'||event.key===' ')&&event.target===this&&!verseViewState.isExpanded){event.preventDefault();event.stopPropagation();App.reader.toggleVerseExpansion(event)}">
+          ${wholeVerseHtml}
+        </div>
+      </div>
+      <div class="m-verse-meta">
+        <div class="m-meter">${esc(meterText(s))}</div>
     <div class="m-actions">
       <button type="button" class="m-action" id="shareBtn" aria-controls="sharePanel" aria-expanded="false" onclick="openSharePanel()">${esc(L('share'))}</button>
       <button type="button" class="m-action${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
     </div>
+      </div>
     <div class="share-panel" id="sharePanel">
       <div class="sp-hint">${L('share_hint')}</div>
       <div class="sp-link" id="spLink"></div>
@@ -319,17 +332,6 @@ function fillModal(){
       <img class="sp-art" src="img/share-art.jpg" alt="" width="960" height="504"
            loading="lazy" decoding="async" onerror="this.remove()">
     </div>
-    <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
-    <div class="reader-copy">
-      <div id="verseContainer" class="m-verse-box-container">
-        <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"
-             aria-expanded="false"
-             onclick="App.reader.toggleVerseExpansion(event)"
-             onkeydown="if((event.key==='Enter'||event.key===' ')&&event.target===this&&!verseViewState.isExpanded){event.preventDefault();event.stopPropagation();App.reader.toggleVerseExpansion(event)}">
-          ${wholeVerseHtml}
-        </div>
-      </div>
-      <div class="m-meter">${esc(meterText(s))}</div>
       ${s.anvaya ? `<section class="m-anvaya" aria-label="${esc(L('anvaya'))}"><div class="m-anvaya-label">${esc(L('anvaya'))}</div><div lang="sa">${esc(s.anvaya)}</div>${state.lang === 'en' && s.anvaya_iast ? `<div class="m-anvaya-iast" lang="sa-Latn">${esc(s.anvaya_iast)}</div>` : ''}</section>` : ''}
       <div class="m-line lit"><span class="lb">${L('literal')}</span><div class="lt">${esc(T(s.lits))}</div></div>
       <div class="m-line para"><span class="lb">${L('in_other_words')}</span><div class="lt">${esc(T(s.paras))}</div></div>

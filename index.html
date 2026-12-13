@@ -976,7 +976,8 @@
     display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
   .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
-  .m-actions{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  .m-verse-meta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin:4px 0 12px; }
+  .m-actions{ display:flex; flex-wrap:wrap; gap:8px; margin:0; }
   .m-action, .m-verse .wb-btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px;
     min-height:40px; padding:7px 14px; border:1px solid var(--line); border-radius:999px;
     background:var(--paper); color:var(--teal); font:600 .84rem/1.3 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
@@ -1038,7 +1039,7 @@
            margin:0 52px 8px 0; line-height:1.4;}
   .m-title{ margin:0; padding:0; flex:1 1 auto; min-width:0; color:inherit; font:inherit; }
   .m-vtitle{ color:var(--teal); font-weight:600; font-size:1.05rem; }
-  .m-meter{ color:var(--ink-soft); font-size:.78rem; line-height:1.5; margin:4px 2px 12px; }
+  .m-meter{ color:var(--ink-soft); font-size:.78rem; line-height:1.5; margin:0 2px; }
   .reader-copy{ --reader-scale:1; }
   .m-verse{ background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:6px 0 4px;}
   .m-verse .spk{ font-family:"Noto Serif Devanagari", Georgia, serif; color:var(--saffron-text); font-size:calc(1.15rem * var(--reader-scale,1));
@@ -5082,10 +5083,23 @@ function fillModal(){
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
     </div>
+    <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
+    <div class="reader-copy">
+      <div id="verseContainer" class="m-verse-box-container">
+        <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"
+             aria-expanded="false"
+             onclick="App.reader.toggleVerseExpansion(event)"
+             onkeydown="if((event.key==='Enter'||event.key===' ')&&event.target===this&&!verseViewState.isExpanded){event.preventDefault();event.stopPropagation();App.reader.toggleVerseExpansion(event)}">
+          ${wholeVerseHtml}
+        </div>
+      </div>
+      <div class="m-verse-meta">
+        <div class="m-meter">${esc(meterText(s))}</div>
     <div class="m-actions">
       <button type="button" class="m-action" id="shareBtn" aria-controls="sharePanel" aria-expanded="false" onclick="openSharePanel()">${esc(L('share'))}</button>
       <button type="button" class="m-action${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
     </div>
+      </div>
     <div class="share-panel" id="sharePanel">
       <div class="sp-hint">${L('share_hint')}</div>
       <div class="sp-link" id="spLink"></div>
@@ -5099,17 +5113,6 @@ function fillModal(){
       <img class="sp-art" src="img/share-art.jpg" alt="" width="960" height="504"
            loading="lazy" decoding="async" onerror="this.remove()">
     </div>
-    <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
-    <div class="reader-copy">
-      <div id="verseContainer" class="m-verse-box-container">
-        <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"
-             aria-expanded="false"
-             onclick="App.reader.toggleVerseExpansion(event)"
-             onkeydown="if((event.key==='Enter'||event.key===' ')&&event.target===this&&!verseViewState.isExpanded){event.preventDefault();event.stopPropagation();App.reader.toggleVerseExpansion(event)}">
-          ${wholeVerseHtml}
-        </div>
-      </div>
-      <div class="m-meter">${esc(meterText(s))}</div>
       ${s.anvaya ? `<section class="m-anvaya" aria-label="${esc(L('anvaya'))}"><div class="m-anvaya-label">${esc(L('anvaya'))}</div><div lang="sa">${esc(s.anvaya)}</div>${state.lang === 'en' && s.anvaya_iast ? `<div class="m-anvaya-iast" lang="sa-Latn">${esc(s.anvaya_iast)}</div>` : ''}</section>` : ''}
       <div class="m-line lit"><span class="lb">${L('literal')}</span><div class="lt">${esc(T(s.lits))}</div></div>
       <div class="m-line para"><span class="lb">${L('in_other_words')}</span><div class="lt">${esc(T(s.paras))}</div></div>

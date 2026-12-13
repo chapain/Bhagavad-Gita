@@ -17,6 +17,9 @@ for (const [ref, counts] of [['2.06',[12,12,11,11]], ['2.29',[11,12,11,11]], ['8
 assert.equal(context.meterText(verse([9,8,8,8],'11.01')), 'anuṣṭubh · 33 syllables · 4 quarters (9/8/8/8)');
 assert(context.meterText(verse([8,8,8,8],'1.01')).startsWith('anuṣṭubh · '));
 assert(context.meterText(verse([11,11,11,11],'11.45')).startsWith('triṣṭubh · '));
+assert(reader.indexOf('class=\"m-part\"') < reader.indexOf('class=\"m-verse-meta\"'));
+assert(reader.indexOf('id=\"verseContainer\"') < reader.indexOf('class=\"m-verse-meta\"'));
+assert(reader.indexOf('class=\"m-verse-meta\"') < reader.indexOf('id=\"shareBtn\"'));
 const panel = {style:{display:'none'}};
 const btn = {attributes:{}, setAttribute(k,v){this.attributes[k]=v;}};
 const link = {};
