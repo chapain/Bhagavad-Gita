@@ -59,7 +59,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # Recitation, review, Practice and ladder add ten checks to both modes.
 # 2026-12-03: Play is renamed Practice; one check proves Practice leaves
 # Learn by heart progress unchanged → +1. 424 → 425 (http), 415 → 416 (file).
-EXPECTED_CHECKS = {"http": 425, "file": 416}
+# 2026-12-13: verse theme control adds three checks in both modes.
+EXPECTED_CHECKS = {"http": 428, "file": 419}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
