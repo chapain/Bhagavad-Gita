@@ -301,6 +301,7 @@ function fillModal(){
         <span class="m-vtitle">${esc(T(part.titles))}</span>
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
+      <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
     </div>
     <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
     <div class="reader-copy">

@@ -183,9 +183,12 @@ let FAV = [], FAVNOTE = {};
 function themeIsDark(){ return document.documentElement.getAttribute('data-theme') === 'dark'; }
 function paintTheme(){
   const dark = themeIsDark();
-  const icon = $('#themeIcon'); if(icon) icon.innerHTML = dark ? ICONS.sun : ICONS.moon;
-  const btn = $('#themeBtn');
-  if(btn) btn.setAttribute('aria-label', dark ? L('theme_light') : L('theme_dark'));
+  const label = dark ? L('theme_light') : L('theme_dark');
+  for(const [button, icon] of [['#themeBtn','#themeIcon'], ['#readerThemeBtn','#readerThemeIcon']]){
+    const glyph = $(icon); if(glyph) glyph.innerHTML = dark ? ICONS.sun : ICONS.moon;
+    const btn = $(button);
+    if(btn){ btn.setAttribute('aria-label', label); btn.title = label; }
+  }
   // colour the phone's status bar / address bar to match
   const mc = document.getElementById('themeColor');
   if(mc) mc.setAttribute('content', dark ? '#0E2A24' : '#1A5648');

@@ -20,6 +20,26 @@ assert(context.meterText(verse([11,11,11,11],'11.45')).startsWith('triṣṭubh 
 assert(reader.indexOf('class=\"m-part\"') < reader.indexOf('class=\"m-verse-meta\"'));
 assert(reader.indexOf('id=\"verseContainer\"') < reader.indexOf('class=\"m-verse-meta\"'));
 assert(reader.indexOf('class=\"m-verse-meta\"') < reader.indexOf('id=\"shareBtn\"'));
+// Both theme buttons use the same setting, icons, labels and persistence.
+assert(reader.includes('id="readerThemeBtn" onclick="toggleTheme()"'));
+let dark = false, saved = null;
+const themed = Object.fromEntries(['#themeIcon','#readerThemeIcon'].map(id=>[id,{innerHTML:''}]));
+for(const id of ['#themeBtn','#readerThemeBtn']) themed[id] = {attrs:{}, setAttribute(k,v){this.attrs[k]=v;}};
+const themeCtx = vm.createContext({
+  $:s=>themed[s], L:k=>({theme_light:'Switch to light mode',theme_dark:'Switch to dark mode'})[k],
+  ICONS:{sun:'sun',moon:'moon'}, localStorage:{setItem:(k,v)=>{saved=[k,v];}},
+  document:{documentElement:{getAttribute:()=>dark?'dark':null,setAttribute:()=>{dark=true;},removeAttribute:()=>{dark=false;}},getElementById:()=>null}
+});
+vm.runInContext(lib.slice(lib.indexOf('function themeIsDark(){'), lib.indexOf('// If the reader has never chosen')),themeCtx);
+themeCtx.paintTheme();
+assert.equal(themed['#readerThemeIcon'].innerHTML,'moon');
+assert.equal(themed['#readerThemeBtn'].attrs['aria-label'],'Switch to dark mode');
+themeCtx.toggleTheme();
+assert.deepEqual(saved,['gitaTheme','dark']);
+assert.equal(themed['#readerThemeIcon'].innerHTML,'sun');
+assert.equal(themed['#themeIcon'].innerHTML,'sun');
+assert.equal(themed['#readerThemeBtn'].attrs['aria-label'],'Switch to light mode');
+themeCtx.toggleTheme(); assert.equal(saved[1],'light');
 const panel = {style:{display:'none'}};
 const btn = {attributes:{}, setAttribute(k,v){this.attributes[k]=v;}};
 const link = {};

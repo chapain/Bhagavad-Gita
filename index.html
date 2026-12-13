@@ -976,6 +976,11 @@
     display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
   .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
+  .reader-theme-btn{ display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
+    width:40px; height:40px; border:1px solid var(--line); border-radius:50%;
+    background:var(--paper); color:var(--teal); cursor:pointer; }
+  .reader-theme-btn .ic{ width:18px; height:18px; margin:0; vertical-align:middle; }
+  .reader-theme-btn:hover{ background:var(--saffron-soft); color:var(--saffron-text); }
   .m-verse-meta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin:4px 0 12px; }
   .m-actions{ display:flex; flex-wrap:wrap; gap:8px; margin:0; }
   .m-action, .m-verse .wb-btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px;
@@ -1430,11 +1435,12 @@
     .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto;
                      width:40px; height:40px; font-size:18px;
                      box-shadow:none; border-radius:50%; }
+    .reader-theme-btn{ width:44px; height:44px; }
     .m-action, .m-verse .wb-btn{ min-height:44px; }
     .m-head .size-ctl button{ min-width:32px; min-height:34px; padding:0 7px; font-size:13px; }
     .m-head .m-num-chit{ font-size:.9rem; }
     .m-head .m-vtitle{ display:block; font-size:.82rem; line-height:1.2;
-                       overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:100%; }
+                       overflow-wrap:anywhere; max-width:100%; }
     .m-whole-verse .gl-tail{ position:static; }
     .m-part{ margin:0 0 12px; padding:8px 2px 0; color:var(--ink-soft);
              font-size:.78rem; line-height:1.5; }
@@ -1496,13 +1502,18 @@
   .m-rec-lbl{ color:var(--ink-soft); font-size:.8rem; font-weight:600; }
   @media print{
     .atm, header, .toolbar, .tabbar, .crumbs, .mode-box, .back-foot,
-    .m-close, .m-actions, .size-ctl, .share-panel, .m-nav, .m-recent, .wpeek,
+    .m-close, .m-actions, .size-ctl, .reader-theme-btn, .share-panel, .m-nav, .m-recent, .wpeek,
     .footer-links{ display:none !important; }
     body, .modal{ background:#FFFFFF !important; color:#000000 !important; }
     .modal-bg.open{ position:static !important; background:transparent !important; padding:0 !important; }
     .modal{ max-width:100% !important; max-height:none !important; overflow:visible !important;
             box-shadow:none !important; border:0 !important; padding:0 !important; }
     .ch-verse, .mini, .m-whole-verse, .pada-box, .stage-portrait{ break-inside:avoid; }
+  }
+  @media (max-width:480px){
+    .m-head{ flex-wrap:wrap; }
+    .m-head .m-title{ flex:1 1 calc(100% - 46px); }
+    .m-head .size-ctl{ margin-left:auto; }
   }
 </style>
 </head>
@@ -1992,6 +2003,7 @@ function syncLang(l){
     b.setAttribute('aria-pressed', String(selected));
   });
   applyStatic();
+  App.library.paintTheme();
 }
 function setLang(l){
   if(!GITA_LANGS.includes(l)) return;   // ignore a stale bookmark or a bad call
@@ -2165,9 +2177,12 @@ let FAV = [], FAVNOTE = {};
 function themeIsDark(){ return document.documentElement.getAttribute('data-theme') === 'dark'; }
 function paintTheme(){
   const dark = themeIsDark();
-  const icon = $('#themeIcon'); if(icon) icon.innerHTML = dark ? ICONS.sun : ICONS.moon;
-  const btn = $('#themeBtn');
-  if(btn) btn.setAttribute('aria-label', dark ? L('theme_light') : L('theme_dark'));
+  const label = dark ? L('theme_light') : L('theme_dark');
+  for(const [button, icon] of [['#themeBtn','#themeIcon'], ['#readerThemeBtn','#readerThemeIcon']]){
+    const glyph = $(icon); if(glyph) glyph.innerHTML = dark ? ICONS.sun : ICONS.moon;
+    const btn = $(button);
+    if(btn){ btn.setAttribute('aria-label', label); btn.title = label; }
+  }
   // colour the phone's status bar / address bar to match
   const mc = document.getElementById('themeColor');
   if(mc) mc.setAttribute('content', dark ? '#0E2A24' : '#1A5648');
@@ -5082,6 +5097,7 @@ function fillModal(){
         <span class="m-vtitle">${esc(T(part.titles))}</span>
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
+      <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
     </div>
     <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
     <div class="reader-copy">
