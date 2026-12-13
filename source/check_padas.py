@@ -364,11 +364,8 @@ for n, deva, iast, printed, stored in deva_flags:
     print("devanagari vs iast:", n, "|", deva, "|", iast,
           "| printed reads", printed, "but the transliteration reads", stored)
 
-# The method page tells the reader how the book scans: 644 verses anuṣṭubh at
-# eight syllables a pāda, 51 triṣṭubh at eleven, and five irregular verses named
-# one by one (2.6, 2.29, 8.10, 11.1, 15.3). A reader can count that, so it is
-# counted here rather than trusted as hand-written prose: an edit that changes a
-# pāda's syllable count must either correct the page or fail the build.
+# Check the printed pāda counts, independently of the editorial metre family
+# labels. Five verses differ from the usual 8/8/8/8 or 11/11/11/11 patterns.
 ANUSTUBH, TRISTUBH = (8, 8, 8, 8), (11, 11, 11, 11)
 IRREGULAR = {"2.06", "2.29", "8.10", "11.01", "15.03"}
 anu = sum(1 for m in meters.values() if m == ANUSTUBH)
@@ -376,16 +373,16 @@ tri = sum(1 for m in meters.values() if m == TRISTUBH)
 off = {n: m for n, m in meters.items() if m not in (ANUSTUBH, TRISTUBH)}
 meter_flags = []
 if anu != 644:
-    meter_flags.append(f"anuṣṭubh verses: {anu} — the method page says 644")
+    meter_flags.append(f"anuṣṭubh verses: {anu} — expected 644")
 if tri != 51:
-    meter_flags.append(f"triṣṭubh verses: {tri} — the method page says 51")
+    meter_flags.append(f"triṣṭubh verses: {tri} — expected 51")
 if len(meters) != 700:
     meter_flags.append(f"verses counted: {len(meters)} — the book has 700")
 for n in sorted(set(off) - IRREGULAR):
-    meter_flags.append(f"{n} scans {off[n]} but the page does not name it irregular")
+    meter_flags.append(f"{n} scans {off[n]} but is not in the expected differing-count list")
 for n in sorted(IRREGULAR - set(off)):
-    meter_flags.append(f"{n} is named irregular on the page but scans {meters.get(n)}")
-print("meter:", anu, "anuṣṭubh |", tri, "triṣṭubh |", len(off), "irregular")
+    meter_flags.append(f"{n} is expected to have differing counts but scans {meters.get(n)}")
+print("meter:", anu, "8/8/8/8 |", tri, "11/11/11/11 |", len(off), "other count patterns")
 for f in meter_flags:
     print("meter vs method page:", f)
 for f in flags:

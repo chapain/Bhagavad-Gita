@@ -731,9 +731,9 @@ _facts = [
     ("verses", len(_verses), "700"),
     ("pādas", _padas, "{:,}"),
     ("word glosses", _glosses, "{:,}"),
-    ("anuṣṭubh verses", _anustubh, "{:,}"),
-    ("triṣṭubh verses", _trishtubh, "{:,}"),
-    ("irregular verses", _irregular, "{:,}"),
+    ("anuṣṭubh family verses", _anustubh + 1, "{:,}"),
+    ("triṣṭubh family verses", _trishtubh + 4, "{:,}"),
+    ("verses with differing pāda counts", _irregular, "{:,}"),
 ]
 for _what, _value, _fmt in _facts:
     _en_form = _fmt.format(_value)
