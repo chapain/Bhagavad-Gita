@@ -96,20 +96,27 @@ function verseLines(s){
   if(ds.length !== ts.length) return [];
   return ds.map((d,i)=>({k:ts[i].endsWith('uvāca')?'s':'l', d, t:ts[i]}));
 }
-/* Compute the metre only when it is displayed. The canonical data needs just
-   each pāda's syllable count in `flow`; the UI formats this shape in the
-   reader's language and uses Devanagari digits in ne/hi. */
+/* Broad family classification following the verse list attributed to Swami
+   Ramsukhdas's Sadhaka Sanjivani (see the method page). This is an editorial
+   classification, not an inference that syllable totals prove the metre. */
 function meterText(s){
   if(!s) return '';
-  /* Syllable totals alone do not establish a Sanskrit metre. Report only
-     the counts we can verify from the canonical pāda data. */
   const pads = (Array.isArray(s.flow) ? s.flow : []).filter(x=>x.k==='p');
   const counts = pads.map(x=>Number(x.n)||0), total = counts.reduce((a,b)=>a+b,0);
   const equal = counts.length && counts[0] > 0 && counts.every(n=>n===counts[0]);
-  const bits = [L('meter_syllables').replace('{n}', numL(total))];
+  const ref = /^(\d{1,2})\.(\d{1,2})$/.exec(s.n || '');
+  const chapter = ref && Number(ref[1]), verse = ref && Number(ref[2]);
+  const tri = (chapter===2 && ([5,6,7,8,20,22,29,70].includes(verse))) ||
+    (chapter===8 && [9,10,11,28].includes(verse)) ||
+    (chapter===9 && [20,21].includes(verse)) ||
+    (chapter===11 && verse>=15 && verse<=50) ||
+    (chapter===15 && [2,3,4,5,15].includes(verse));
+  const bits = [];
+  if(ref && counts.length===4) bits.push(L(tri ? 'meter_trishtubh' : 'meter_anustubh'));
+  bits.push(L('meter_syllables').replace('{n}', numL(total)));
   bits.push(equal
     ? L('meter_padas_of').replace('{n}', numL(counts.length)).replace('{k}', numL(counts[0]))
-    : L('meter_padas').replace('{n}', numL(counts.length)));
+    : L('meter_padas').replace('{n}', numL(counts.length)) + ' (' + counts.map(numL).join('/') + ')');
   return bits.join(' · ');
 }
 /* @build-omit What a verse answers to: its number, both scripts, all three translations and
