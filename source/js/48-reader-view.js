@@ -1,5 +1,5 @@
 /* Scripture presentation: the pāda block, the measure-and-shrink fit, the verse
-   card's two shapes, reader text size, the ⋯ menu and the word-meaning switches.
+   card's two shapes, reader text size and the word-meaning switches.
    Split out of 50-reader.js on 2026-11-04 (604 of a 700-line guard); the sheet
    itself — opening, note field, history, sharing, navigation — stayed there.
    verseViewState lives here because every function below reads it. */
@@ -149,23 +149,6 @@ function applyReaderSize(){
   });
   fitWholeVerse();
 }
-/* @build-omit Phase 3.2 — verse-sheet overflow menu (⋯). Share / Save / meter /
-   Hide-meanings live here; text size sits inline in .m-head and the main header. */
-function toggleVerseMenu(){
-  const menu = $('#mVerseMenu'), btn = $('#mMoreBtn');
-  if(!menu || !btn) return;
-  if(menu.hasAttribute('hidden')){ menu.removeAttribute('hidden'); btn.setAttribute('aria-expanded','true'); }
-  else { menu.setAttribute('hidden',''); btn.setAttribute('aria-expanded','false'); }
-}
-function closeVerseMenu(){ const menu=$('#mVerseMenu'), btn=$('#mMoreBtn');
-  if(menu && !menu.hasAttribute('hidden')){ menu.setAttribute('hidden',''); if(btn) btn.setAttribute('aria-expanded','false'); }
-}
-document.addEventListener('click', function(e){
-  const menu = $('#mVerseMenu'), btn = $('#mMoreBtn');
-  if(!menu || menu.hasAttribute('hidden')) return;
-  if(menu.contains(e.target) || (btn && btn.contains(e.target))) return;
-  closeVerseMenu();
-});
 // toggle pada-chheda (word split) open/closed on the clicked element's box/line
 function toggleWords(el){
   const id = el.getAttribute('aria-controls');
@@ -183,7 +166,7 @@ function refreshWordsBtn(){
   const btn = document.querySelector('#modal .wb-btn');
   if(!btn) return;
   const anyOpen = !!document.querySelector('#modal .words.open');
-  btn.disabled = !anyOpen;
+  btn.disabled = !anyOpen; btn.hidden = !anyOpen;
   if(!anyOpen){   // fresh slate: next opening shows meanings again
     btn.dataset.state = '';
     btn.setAttribute('aria-pressed', 'false');

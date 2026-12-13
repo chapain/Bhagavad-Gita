@@ -137,7 +137,6 @@ function captureSessionSnapshot(){
           && document.getElementById('verseContainer').classList.contains('expanded-mode')),
         openWords:Array.from(document.querySelectorAll('#modal .words.open')).map(el=>el.id).filter(Boolean),
         meaningsHidden:!!document.querySelector('#modal .words.mean-off'),
-        menuOpen:!!(document.getElementById('mVerseMenu') && !document.getElementById('mVerseMenu').hasAttribute('hidden')),
         shareOpen:!!(document.getElementById('sharePanel')
           && getComputedStyle(document.getElementById('sharePanel')).display === 'flex'),
         scrollTop:document.getElementById('modal') ? document.getElementById('modal').scrollTop : 0};

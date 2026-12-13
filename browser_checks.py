@@ -399,10 +399,7 @@ def run(pw, url, offline_capable=False):
         # ⋯ overflow menu (open it to assert its localised text).
         ok("श्लोक २.४७" in pg.eval_on_selector(".m-title", "e=>e.textContent"), f"{lang}: verse ref")
         ok("पाद १" in pg.eval_on_selector_all(".pb-num", "e=>e.map(x=>x.textContent).join()"), f"{lang}: पाद boxes")
-        pg.evaluate("toggleVerseMenu()")
-        pg.wait_for_timeout(100)
-        ok("अक्षर" in pg.eval_on_selector(".m-menu .m-meter", "e=>e.textContent"), f"{lang}: meter localised")
-        pg.evaluate("closeVerseMenu()")
+        ok("अक्षर" in pg.eval_on_selector(".m-meter", "e=>e.textContent"), f"{lang}: syllable count localised")
         stacks = pg.eval_on_selector_all("#appTitle, .seg .lang-btn, .m-title",
             "els => els.map(e => ({lang:e.lang, family:getComputedStyle(e).fontFamily}))")
         ok(len(stacks) == 5
@@ -1132,17 +1129,20 @@ def run(pw, url, offline_capable=False):
         '.m-verse-action,.m-words-section,details,summary,.m-pada-hint')]
         .some(el => visible(el) && !el.closest('.m-note'));
       return {
-        order: !!(kids[0] === container && kids[1] === anvaya
-          && kids[2]?.matches('.m-line.lit') && kids[3]?.matches('.m-line.para')),
+        order: !!(kids[0] === container && kids[1]?.matches('.m-meter') && kids[2] === anvaya
+          && kids[3]?.matches('.m-line.lit') && kids[4]?.matches('.m-line.para')),
         soleVisibleChild: !!(container && content && [...container.children].filter(visible).length === 1
           && [...container.children].filter(visible)[0] === content),
         directAnvayaAndLiteral: !!(container && anvaya && visible(anvaya)
-          && container.nextElementSibling === anvaya
+          && container.nextElementSibling?.matches('.m-meter')
+          && container.nextElementSibling?.nextElementSibling === anvaya
           && anvaya.nextElementSibling?.matches('.m-line.lit')
           && anvaya.querySelector('[lang="sa"]')?.textContent.trim()
           && !anvaya.querySelector('.m-anvaya-iast')),
         forbidden: !!forbidden,
-        noAction: !document.querySelector('#modal .m-verse-action'),
+        noAction: !document.querySelector('#modal .m-verse-action')
+          && visible(document.querySelector('#shareBtn')) && visible(document.querySelector('#favBtn'))
+          && !document.querySelector('#mVerseMenu'),
         noMeaningDisclosure: [...document.querySelectorAll(
             '#modal .m-words-section, #modal details, #modal summary')]
           .every(el => el.closest('.m-note')),
@@ -1213,8 +1213,8 @@ def run(pw, url, offline_capable=False):
 
     # The master switch sleeps until a pāda is open; the four pādas are rendered
     # inside the exact same #verseContent node and carry valid hidden hints.
-    ok(pg.evaluate("document.querySelector('#modal .wb-btn').disabled"),
-       "the hide/show meanings switch is inactive before the quarters open")
+    ok(pg.evaluate("!document.querySelector('#modal .wb-btn')"),
+       "the hide/show meanings switch is absent until the quarters open")
     pg.locator("#modal #verseContent").click()
     pg.wait_for_timeout(300)
     converted = pg.evaluate(r"""() => {
@@ -1316,7 +1316,7 @@ def run(pw, url, offline_capable=False):
       const btn = document.querySelector('#modal .pada-toggle');
       const words = btn?.nextElementSibling;
       const master = document.querySelector('#modal .wb-btn');
-      if (!words?.classList.contains('open') || !content?.classList.contains('m-verse') || master.disabled) return false;
+      if (!words?.classList.contains('open') || !content?.classList.contains('m-verse') || !master || master.disabled || master.hidden) return false;
       master.click();
       const hidden = words.classList.contains('mean-off') && master.getAttribute('aria-pressed') === 'true';
       master.click();
