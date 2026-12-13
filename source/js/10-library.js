@@ -99,27 +99,17 @@ function verseLines(s){
 /* Compute the metre only when it is displayed. The canonical data needs just
    each pāda's syllable count in `flow`; the UI formats this shape in the
    reader's language and uses Devanagari digits in ne/hi. */
-function meterShape(s){
-  const pads = (s && Array.isArray(s.flow) ? s.flow : []).filter(x=>x.k==='p');
-  const total = pads.reduce((sum,x)=>sum + (Number(x.n)||0), 0), n = pads.length;
-  if(total === 32) return {name:'anustubh', irr:0, total:32, n:4, per:8};
-  if(total === 44) return {name:'trishtubh', irr:0, total:44, n:4, per:11};
-  if(total === 22 && n === 2) return {name:'trishtubh', irr:0, total:22, n:2, per:11};
-  if(total === 33 && n === 4) return {name:'anustubh', irr:1, total:33, n:4, per:0};
-  return {name:'', irr:0, total, n, per:0};
-}
 function meterText(s){
   if(!s) return '';
-  const m = meterShape(s), bits = [];
-  if(m.name){
-    let nm = L(m.name === 'anustubh' ? 'meter_anustubh' : 'meter_trishtubh');
-    if(m.irr) nm += ' (' + L('meter_irregular') + ')';
-    bits.push(nm);
-  }
-  bits.push(L('meter_syllables').replace('{n}', numL(m.total)));
-  bits.push(m.per
-    ? L('meter_padas_of').replace('{n}', numL(m.n)).replace('{k}', numL(m.per))
-    : L('meter_padas').replace('{n}', numL(m.n)));
+  /* Syllable totals alone do not establish a Sanskrit metre. Report only
+     the counts we can verify from the canonical pāda data. */
+  const pads = (Array.isArray(s.flow) ? s.flow : []).filter(x=>x.k==='p');
+  const counts = pads.map(x=>Number(x.n)||0), total = counts.reduce((a,b)=>a+b,0);
+  const equal = counts.length && counts[0] > 0 && counts.every(n=>n===counts[0]);
+  const bits = [L('meter_syllables').replace('{n}', numL(total))];
+  bits.push(equal
+    ? L('meter_padas_of').replace('{n}', numL(counts.length)).replace('{k}', numL(counts[0]))
+    : L('meter_padas').replace('{n}', numL(counts.length)));
   return bits.join(' · ');
 }
 /* @build-omit What a verse answers to: its number, both scripts, all three translations and

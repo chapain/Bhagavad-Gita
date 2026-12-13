@@ -142,7 +142,7 @@
     .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto;
                      width:40px; height:40px; font-size:18px;
                      box-shadow:none; border-radius:50%; }
-    .m-more{ width:40px; height:40px; font-size:22px; border-radius:50%; }
+    .m-action, .m-verse .wb-btn{ min-height:44px; }
     .m-head .size-ctl button{ min-width:32px; min-height:34px; padding:0 7px; font-size:13px; }
     .m-head .m-num-chit{ font-size:.9rem; }
     .m-head .m-vtitle{ display:block; font-size:.82rem; line-height:1.2;
@@ -224,7 +224,7 @@
   .m-rec-lbl{ color:var(--ink-soft); font-size:.8rem; font-weight:600; }
   @media print{
     .atm, header, .toolbar, .tabbar, .crumbs, .mode-box, .back-foot,
-    .m-close, .m-more, .m-menu, .size-ctl, .share-panel, .m-nav, .m-recent, .wpeek,
+    .m-close, .m-actions, .size-ctl, .share-panel, .m-nav, .m-recent, .wpeek,
     .footer-links{ display:none !important; }
     body, .modal{ background:#FFFFFF !important; color:#000000 !important; }
     .modal-bg.open{ position:static !important; background:transparent !important; padding:0 !important; }

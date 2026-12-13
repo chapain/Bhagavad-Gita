@@ -61,12 +61,7 @@
                    height:38px; border-radius:50%; font-size:18px; cursor:pointer; font-weight:600; margin:-8px -12px 0 0;}
   .modal .m-close:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft);}
 
-  /* Phase 3.2 (2026-10-16): verse-sheet header. Old top-of-sheet stacked
-     close + part-title + verse-title + Share/Fav + meter + text-size ate
-     ~half a screen of chrome before the śloka. Now one tight row with
-     close on the left, verse number+title in the middle, and a ⋯ overflow
-     button on the right that opens a menu containing Share, Save, meter and
-     the hide-meanings toggle; text size sits inline beside ⋯. */
+  /* Keep the title compact; visible actions follow in a quiet row. */
   .m-head{ display:flex; align-items:center; gap:10px; margin:0 0 6px; }
   .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto; }
   .m-head .m-title{ margin:0; padding:0; flex:1 1 0; min-width:0;
@@ -75,25 +70,16 @@
     display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
   .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
-  .m-more{ flex:0 0 auto; width:38px; height:38px; border:1px solid var(--line);
-    background:var(--paper); color:var(--ink-soft); border-radius:50%;
-    font-size:21px; font-weight:700; line-height:1; cursor:pointer; padding:0;
-    transition:.15s; }
-  .m-more:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft); }
-  .m-menu{ position:absolute; right:18px; top:52px; z-index:6;
-    background:var(--paper); border:1px solid var(--line); border-radius:12px;
-    box-shadow:0 8px 24px rgba(var(--shadow),.18);
-    padding:8px; min-width:220px; display:flex; flex-direction:column; gap:4px; }
-  .m-menu[hidden]{ display:none !important; }
-  .m-menu button{ display:flex; align-items:center; gap:8px; width:100%;
-    text-align:left; padding:9px 12px; border:0; background:transparent;
-    border-radius:8px; color:var(--ink); font:600 .85rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;
-    cursor:pointer; }
-  .m-menu button:hover{ background:var(--saffron-soft); color:var(--saffron-text); }
-  .m-menu button.saved{ color:var(--saffron-text); }
-  .m-menu-sep{ height:1px; background:var(--line); margin:4px 0; }
-  .m-menu .m-meter{ margin:4px 6px 8px; }
-  .m-menu .wb-btn{ justify-content:flex-start; gap:8px; }
+  .m-actions{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  .m-action, .m-verse .wb-btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px;
+    min-height:40px; padding:7px 14px; border:1px solid var(--line); border-radius:999px;
+    background:var(--paper); color:var(--teal); font:600 .84rem/1.3 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
+    cursor:pointer; transition:background .15s,border-color .15s; }
+  .m-action:hover, .m-verse .wb-btn:hover{ background:var(--teal-soft); border-color:var(--saffron); }
+  .m-action.saved{ color:var(--saffron-text); }
+  .m-action .ic, .m-verse .wb-btn .ic{ margin:0; }
+  .m-verse .wb-btn{ margin:0 0 10px; }
+  .m-verse .wb-btn[hidden]{ display:none; }
 
   .m-part{ font-family:Georgia,"Noto Serif Devanagari",serif; color:var(--ink-soft); font-size:.78rem; font-weight:600;
            margin:0 0 14px; line-height:1.4; letter-spacing:.01em; }
@@ -165,8 +151,7 @@
            margin:0 52px 8px 0; line-height:1.4;}
   .m-title{ margin:0; padding:0; flex:1 1 auto; min-width:0; color:inherit; font:inherit; }
   .m-vtitle{ color:var(--teal); font-weight:600; font-size:1.05rem; }
-  .m-meter{ display:inline-block; background:var(--teal-soft); color:var(--teal); font-size:.78rem; font-weight:700;
-            padding:3px 12px; border-radius:999px; margin:6px 0 12px; letter-spacing:.03em;}
+  .m-meter{ color:var(--ink-soft); font-size:.78rem; line-height:1.5; margin:4px 2px 12px; }
   .reader-copy{ --reader-scale:1; }
   .m-verse{ background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:6px 0 4px;}
   .m-verse .spk{ font-family:"Noto Serif Devanagari", Georgia, serif; color:var(--saffron-text); font-size:calc(1.15rem * var(--reader-scale,1));
@@ -303,6 +288,8 @@
      were added later and were never listed, which is exactly why their chips
      and cards stayed lit after a tap. */
   @media (hover:none){
+    .m-action:hover, .m-verse .wb-btn:hover{ background:var(--paper); border-color:var(--line); }
+    .m-action:active, .m-verse .wb-btn:active{ background:var(--teal-soft); border-color:var(--saffron); }
     /* Phone has no hover: undo laptop fills so a tap does not leave a stuck
        highlight, then replay the same fill on :active. */
     .card:hover, .mini:hover, .res-card:hover,

@@ -59,7 +59,7 @@ function openModal(ci,ti,si, mode, navIdx, invoker, restoring){
 function closeModal(){
   const bg = $('#modalBg');
   const wasOpen = bg.classList.contains('open');
-  closeVerseMenu(); closeSharePanel(); closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
+  closeSharePanel(); closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
   bg.classList.remove('open'); document.body.style.overflow='';
   document.body.classList.remove('modal-open');
   if(wasOpen){
@@ -92,14 +92,14 @@ function shareUrl(){
   return root + '/chapter/' + n.split('.')[0] + '/#v' + n;
 }
 function openSharePanel(){
-  closeVerseMenu();
   $('#spLink').textContent = shareUrl();
   const p = $('#sharePanel');
-  p.style.display = (p.style.display === 'flex') ? 'none' : 'flex';
+  const on = p.style.display !== 'flex'; p.style.display = on ? 'flex' : 'none';
+  const b = $('#shareBtn'); if(b) b.setAttribute('aria-expanded', String(on));
 }
-function closeSharePanel(){ const p=$('#sharePanel'); if(p) p.style.display='none'; }
+function closeSharePanel(){ const p=$('#sharePanel'), b=$('#shareBtn'); if(p) p.style.display='none'; if(b) b.setAttribute('aria-expanded','false'); }
 function copiedFeedback(msgKey){
-  const p = $('#sharePanel'); if(p) p.style.display = 'none';
+  closeSharePanel();
   const sh = $('#shareBtn');
   if(sh){ sh.textContent = L(msgKey || 'link_copied');
     setTimeout(function(){ sh.textContent = L('share'); }, 1600); }
@@ -285,6 +285,7 @@ function fillModal(){
       <span class="sr-only" id="padaHint">${esc(L('click_pada_meanings'))}</span>
       <button type="button" class="m-verse-back" aria-label="${esc(L('back_to_x').replace('{x}', L('verse')))}" title="${esc(L('back_to_x').replace('{x}', L('verse')))}" onclick="event.stopPropagation();App.reader.toggleVerseExpansion(event)">↩</button>
       <p class="pada-meanings-hint">${esc(L('click_pada_meanings'))}</p>
+      <button type="button" class="wb-btn" id="wbMasterBtn" onclick="toggleAllMeanings(this)" disabled hidden aria-pressed="false">${ICONS.eyeOff}<span>${esc(L('hide_meanings'))}</span></button>
       ${spkHtml(topS)}
       <div class="pada-grid">
         <div class="pada-row">${boxHtml(pads[0],0,pads.length)}${boxHtml(pads[1],1,pads.length)}</div>
@@ -300,14 +301,10 @@ function fillModal(){
         <span class="m-vtitle">${esc(T(part.titles))}</span>
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
-      <button type="button" class="m-more" id="mMoreBtn" aria-label="More" aria-haspopup="true" aria-expanded="false" onclick="toggleVerseMenu()">⋯</button>
     </div>
-    <div class="m-menu" id="mVerseMenu" role="menu" hidden>
-      <button type="button" role="menuitem" id="shareBtn" onclick="openSharePanel()">${L('share')}</button>
-      <button type="button" role="menuitem" class="${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
-      <div class="m-menu-sep" role="separator"></div>
-      <div class="m-meter">${esc(meterText(s))}</div>
-      <button type="button" role="menuitem" class="wb-btn" id="wbMasterBtn" onclick="toggleAllMeanings(this)" disabled aria-pressed="false">${ICONS.eyeOff}<span>${L('hide_meanings')}</span></button>
+    <div class="m-actions">
+      <button type="button" class="m-action" id="shareBtn" aria-controls="sharePanel" aria-expanded="false" onclick="openSharePanel()">${esc(L('share'))}</button>
+      <button type="button" class="m-action${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
     </div>
     <div class="share-panel" id="sharePanel">
       <div class="sp-hint">${L('share_hint')}</div>
@@ -332,6 +329,7 @@ function fillModal(){
           ${wholeVerseHtml}
         </div>
       </div>
+      <div class="m-meter">${esc(meterText(s))}</div>
       ${s.anvaya ? `<section class="m-anvaya" aria-label="${esc(L('anvaya'))}"><div class="m-anvaya-label">${esc(L('anvaya'))}</div><div lang="sa">${esc(s.anvaya)}</div>${state.lang === 'en' && s.anvaya_iast ? `<div class="m-anvaya-iast" lang="sa-Latn">${esc(s.anvaya_iast)}</div>` : ''}</section>` : ''}
       <div class="m-line lit"><span class="lb">${L('literal')}</span><div class="lt">${esc(T(s.lits))}</div></div>
       <div class="m-line para"><span class="lb">${L('in_other_words')}</span><div class="lt">${esc(T(s.paras))}</div></div>
@@ -386,7 +384,6 @@ function restoreModalSession(modalSnap){
     if(master && !master.disabled) toggleAllMeanings(master);
   }
   if(modalSnap.shareOpen) openSharePanel();
-  else if(modalSnap.menuOpen) toggleVerseMenu();
   if(Number.isFinite(modalSnap.scrollTop)) modal.scrollTop = Math.max(0, modalSnap.scrollTop);
 }
 function navSutra(d){
@@ -510,15 +507,11 @@ document.addEventListener('keydown', e=>{
       }
       return;
     }
-    /* Escape closes the word peek first, then the overflow menu, then the sheet. */
+    /* Escape closes the word peek or share panel before the verse sheet. */
     if(e.key==='Escape' && PEEK_ROW){ closeWordPeek(); return; }
     if(e.key==='Escape'){
-      const menu = $('#mVerseMenu');
-      if(menu && !menu.hasAttribute('hidden')){
-        closeVerseMenu();
-        const mb = $('#mMoreBtn'); if(mb && mb.focus) mb.focus();
-        return;
-      }
+      const panel = $('#sharePanel');
+      if(panel && panel.style.display === 'flex'){ closeSharePanel(); const b=$('#shareBtn'); if(b) b.focus(); return; }
       closeModal(); return;
     }
     if(state.mode==='random') return;
