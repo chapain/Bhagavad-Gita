@@ -5,20 +5,15 @@ function renderCrumbs(){
   const o = state.origin || { view:'welcome' };
   const clear = fn => { $('#searchInput').value=''; fn(); };
 
-  let label, action;
+  let label, action, backLabel;
   if(o.view === 'welcome'){
     label = L('home_plain');            action = ()=>clear(showWelcome);
-  } else if(o.chapter != null && o.theme != null){
-    // Name each level as what it is — "Theme 1 · The Royal Secret", not just the
-    // title, which can echo the chapter name (ch.9's theme 1 is "राजगुह्य", the
-    // chapter "राजविद्या राजगुह्य योग"). Matches the verse modal's own wording.
-    const ch = DATA[o.chapter];
-    label = `${L('theme_sg')} ${numL(o.theme+1)} · ${T(ch.themes[o.theme].titles)}`;
-    action = ()=>clear(()=>showChapter(o.chapter, o.theme));
   } else if(o.chapter != null){
+    // Search/Favorites return to the containing chapter; restore its remembered
+    // theme, but keep the label concise and independent of the long theme title.
     const ch = DATA[o.chapter];
-    label = `${L('chapter')} ${numL(ch.num)} · ${T(ch.names)}`;
-    action = ()=>clear(()=>showChapter(o.chapter));
+    backLabel = fmt(L('back_chapter_n'), {n:numL(ch.num)});
+    action = ()=>clear(()=>showChapter(o.chapter, o.theme == null ? undefined : o.theme));
   } else if(o.section != null){
     label = L('tab_'+['','karma','bhakti','jnana'][o.section]);
     action = ()=>clear(()=>showChapters(o.section));
@@ -28,7 +23,7 @@ function renderCrumbs(){
 
   const b = document.createElement('button');
   b.className = 'back-top';
-  b.textContent = L('back_to_x').replace('{x}', label);
+  b.textContent = backLabel || L('back_to_x').replace('{x}', label);
   b.title = b.textContent; b.setAttribute('aria-label', b.textContent);
   b.onclick = action;
   crumbs.appendChild(b);

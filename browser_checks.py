@@ -60,8 +60,9 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # 2026-12-03: Play is renamed Practice; one check proves Practice leaves
 # Learn by heart progress unchanged → +1. 424 → 425 (http), 415 → 416 (file).
 # 2026-12-12: localized fraction counters add one browser assertion in both modes.
+# 2026-12-12: concise origin locator adds three locale assertions in both modes.
 # 2026-12-13: verse theme control adds three checks in both modes.
-EXPECTED_CHECKS = {"http": 429, "file": 420}
+EXPECTED_CHECKS = {"http": 432, "file": 423}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -601,6 +602,25 @@ def run(pw, url, offline_capable=False):
         ok(g["inOutline"] == "none" and g["fFocus"] and g["fShadow"] != "none",
            f"{width}px: focus draws one ring on the field, none on the input")
     pg.set_viewport_size({"width": 390, "height": 844})
+    pg.fill("#searchInput", "")
+
+    # A search opened from a theme offers the concise chapter-level return label.
+    pg.evaluate("App.views.chapter(0, 0)")
+    pg.wait_for_selector(".stage-portrait", timeout=15000)
+    pg.fill("#searchInput", "1.1")
+    pg.wait_for_function("state.view === 'search' && document.querySelector('.mini')", timeout=15000)
+    back_labels = {
+        "en": "← Back to Chapter 1",
+        "ne": "← अध्याय १ मा फर्कनुहोस्",
+        "hi": "← अध्याय १ पर लौटें",
+    }
+    for lang, expected in back_labels.items():
+        pg.evaluate(f"setLang('{lang}')")
+        pg.wait_for_timeout(350)
+        actual = pg.eval_on_selector("#crumbs .back-top", "e=>e.textContent.trim()")
+        ok(actual == expected, f"search detour offers a concise Chapter 1 return in {lang} ({actual})")
+    pg.evaluate("setLang('en')")
+    pg.wait_for_timeout(350)
     pg.fill("#searchInput", "")
 
     # On a Devanagari keyboard the danda । sits where the full stop is, so १।१ is
