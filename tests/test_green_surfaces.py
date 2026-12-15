@@ -18,6 +18,15 @@ def contrast(a, b):
 
 
 class GreenSurfacesTest(unittest.TestCase):
+    def test_dark_header_and_card_surfaces_are_visibly_distinct(self):
+        tokens = (ROOT / 'source/css/00-foundation.css').read_text()
+        dark = tokens.split('html[data-theme="dark"]{', 1)[1].split('}', 1)[0]
+        card = re.search(r'--teal-soft:(#[0-9A-Fa-f]{6})', dark).group(1)
+        header_a = re.search(r'--hdr-a:(#[0-9A-Fa-f]{6})', dark).group(1)
+        header_b = re.search(r'--hdr-b:(#[0-9A-Fa-f]{6})', dark).group(1)
+        self.assertGreaterEqual(contrast(card, header_a), 1.4)
+        self.assertGreaterEqual(contrast(card, header_b), 1.4)
+
     def test_dark_card_text_contrast(self):
         tokens = (ROOT / 'source/css/00-foundation.css').read_text()
         dark = tokens.split('html[data-theme="dark"]{', 1)[1].split('}', 1)[0]

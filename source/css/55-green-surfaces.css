@@ -26,7 +26,7 @@
   }
 
   /* Dark mode uses the same hierarchy, with a muted green resting surface
-     and a lighter press. The warm page and verse list remain neutral. */
+     and a subtle deeper shift on hover or press. The warm page and verse list remain neutral. */
   html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
     .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
     background:var(--teal-soft);
