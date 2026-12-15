@@ -13,9 +13,9 @@
     "hi": "ज्ञान, कर्म और फल का त्याग"
   },
   "threads": {
-    "en": "Kṛṣṇa renews the ancient yoga and reveals how divine birth and action remain free from bondage. Of many sacrifices, the sacrifice of knowledge is highest: knowledge burns karma, dispels doubt, and leads the wise to peace.",
-    "ne": "कृष्णले प्राचीन योग पुनः सुनाउँदै आफ्नो दिव्य जन्म र कर्म बन्धनरहित भएको बताउनुहुन्छ। अनेक यज्ञमध्ये ज्ञानयज्ञ श्रेष्ठ छ: ज्ञानले कर्मजन्य बन्धन जलाउँछ, संशय हटाउँछ र शान्तिसाथ कर्म गर्न उठाउँछ।",
-    "hi": "कृष्ण प्राचीन योग फिर सुनाते हुए अपने दिव्य जन्म और कर्म की बन्धनरहित प्रकृति बताते हैं। अनेक यज्ञों में ज्ञानयज्ञ श्रेष्ठ है: ज्ञान कर्मजन्य बन्धन जलाता, संशय मिटाता और शांति से कर्म करने को उठाता है।"
+    "en": "Kṛṣṇa renews the ancient yoga, explaining that his divine birth and action do not bind him. He describes many forms of sacrifice, declares the sacrifice of knowledge superior, and teaches that knowledge burns karma and doubt, brings peace, and leads Arjuna to rise in yoga.",
+    "ne": "कृष्ण प्राचीन योग पुनः सुनाउँदै आफ्नो दिव्य जन्म र कर्मले उहाँलाई बाँध्दैन भन्ने बताउनुहुन्छ। उहाँ अनेक प्रकारका यज्ञ वर्णन गरी ज्ञानयज्ञलाई श्रेष्ठ भन्नुहुन्छ; ज्ञानले कर्म र संशय जलाएर शान्ति दिन्छ, त्यसैले अर्जुनलाई योगमा स्थिर भई उठ्न भन्नुहुन्छ।",
+    "hi": "कृष्ण प्राचीन योग फिर सुनाते हैं और बताते हैं कि उनका दिव्य जन्म और कर्म उन्हें बाँधते नहीं। वे अनेक प्रकार के यज्ञ बताते और ज्ञानयज्ञ को श्रेष्ठ कहते हैं; ज्ञान कर्म और संशय को जलाकर शांति देता है, इसलिए वे अर्जुन से योग में स्थित होकर उठने को कहते हैं।"
   },
   "themes": [
     {
@@ -3169,7 +3169,7 @@
       "range": "4.19–4.23",
       "titles": {
         "en": "Actions free of attachment dissolve",
-        "ne": "आसक्तिरहित कर्म विलीन हुन्छन्",
+        "ne": "आसक्तिरहित कर्म विलीन हुन्छ",
         "hi": "आसक्तिरहित कर्म विलीन हो जाते हैं"
       },
       "descs": {
@@ -5453,8 +5453,8 @@
     {
       "range": "4.33–4.36",
       "titles": {
-        "en": "The sacrifice of knowledge; learn from those who see",
-        "ne": "ज्ञानयज्ञ; तत्त्वदर्शीबाट सिक",
+        "en": "The sacrifice of knowledge; learn from seers of truth",
+        "ne": "ज्ञानयज्ञ; तत्त्वदर्शीहरूबाट सिक",
         "hi": "ज्ञानयज्ञ; तत्त्वदर्शियों से सीखो"
       },
       "descs": {

@@ -13,9 +13,9 @@
     "hi": "ध्यान और मन का नियंत्रण"
   },
   "threads": {
-    "en": "Yoga begins with disciplined action and self-mastery, matures in meditation, and finds joy in the Self. When Arjuna fears the restless mind and asks what becomes of a fallen yogi, Kṛṣṇa teaches practice and dispassion, assures him no sincere effort is lost, and praises devotion.",
-    "ne": "योग अनुशासित कर्म र आत्मसंयमबाट सुरु हुन्छ, ध्यानमा परिपक्व भई आत्मानन्दमा पुग्छ। चञ्चल मन र योगबाट च्युत योगीको गतिबारे अर्जुनले सोध्दा कृष्ण भन्नुहुन्छ: अभ्यास र वैराग्यले मन वशमा हुन्छ, सच्चा प्रयास खेर जाँदैन र भक्तियोगी श्रेष्ठ हुन्छ।",
-    "hi": "योग अनुशासित कर्म और आत्मसंयम से शुरू होकर ध्यान में परिपक्व होता और आत्मानंद में ठहरता है। अर्जुन चंचल मन और योग से च्युत योगी की गति के बारे में पूछते हैं; कृष्ण कहते हैं कि अभ्यास और वैराग्य से मन संयत होता है, कोई सच्चा प्रयास व्यर्थ नहीं जाता और भक्तियोगी श्रेष्ठ है."
+    "en": "Yoga begins with disciplined action and self-mastery, deepens through meditation, and opens into joy in the Self. Arjuna asks how to steady the restless mind and what becomes of one whose practice falls short; Kṛṣṇa teaches practice and dispassion, assures him no sincere effort is lost, and names the devoted yogi supreme.",
+    "ne": "योग अनुशासित कर्म र आत्मसंयमबाट सुरु हुन्छ, ध्यानमा गहिरिँदै आत्मानन्दमा पुग्छ। अर्जुन चञ्चल मनलाई कसरी स्थिर गर्ने र योगसाधना अधुरो रहँदा साधकको गति के हुन्छ भनी सोध्छन्; कृष्ण अभ्यास र वैराग्य सिकाउँदै सच्चा प्रयास खेर नजाने आश्वासन दिनुहुन्छ र भक्तियोगीलाई श्रेष्ठ बताउनुहुन्छ।",
+    "hi": "योग अनुशासित कर्म और आत्मसंयम से शुरू होकर ध्यान में गहराता और आत्मानंद में खिलता है। अर्जुन पूछते हैं कि चंचल मन को कैसे स्थिर करें और साधना अधूरी रह जाने पर साधक की गति क्या होती है; कृष्ण अभ्यास और वैराग्य सिखाते, सच्चे प्रयास के व्यर्थ न जाने का आश्वासन देते और भक्तियोगी को श्रेष्ठ बताते हैं।"
   },
   "themes": [
     {
@@ -3813,9 +3813,9 @@
     {
       "range": "6.24–6.28",
       "titles": {
-        "en": "Bring the wandering mind back; find joy in Brahman",
-        "ne": "भड्किने मनलाई फर्काऊ; ब्रह्ममा आनन्द पाऊ",
-        "hi": "भटकते मन को लौटाओ; ब्रह्म में आनंद पाओ"
+        "en": "Abandon desire; return the wandering mind; find joy in Brahman",
+        "ne": "कामना त्याग; भड्किने मन फर्काऊ; ब्रह्ममा आनन्द पाऊ",
+        "hi": "कामना त्यागो; भटकते मन को लौटाओ; ब्रह्म में आनंद पाओ"
       },
       "descs": {
         "en": "Drop all desires born of resolve and guide the mind slowly to rest. Whenever the restless mind wanders, gently bring it back to the Self; steady practice stills passion and opens endless joy in Brahman.",
@@ -5599,9 +5599,9 @@
     {
       "range": "6.35–6.36",
       "titles": {
-        "en": "The mind is restrained by practice and dispassion",
-        "ne": "अभ्यास र वैराग्यले मन वशमा आउँछ",
-        "hi": "अभ्यास और वैराग्य से मन वश में आता है"
+        "en": "Practice and dispassion steady the mind; self-mastery makes yoga possible",
+        "ne": "अभ्यास र वैराग्यले मन वशमा आउँछ; आत्मसंयमले योग सम्भव हुन्छ",
+        "hi": "अभ्यास और वैराग्य से मन वश में आता है; आत्मसंयम से योग संभव है"
       },
       "descs": {
         "en": "Undoubtedly the mind is hard to curb, yet it yields to steady practice and detachment. Yoga is hard for the unrestrained, but attainable by the self-controlled who strive by the right means.",

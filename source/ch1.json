@@ -13,17 +13,17 @@
     "hi": "रणभूमि में अर्जुन की निराशा"
   },
   "threads": {
-    "en": "On Kurukṣetra, the armies gather and sound their conches. Asked to fight his own kin, teachers, and friends, Arjuna sees only grief and the ruin of family dharma; he lowers his bow.",
-    "ne": "कुरुक्षेत्रमा दुवै सेना आमनेसामने उभिन्छन् र शङ्ख बजाउँछन्। आफ्नै कुटुम्ब, गुरु र मित्रसँग लड्नुपर्ने देखेपछि अर्जुन शोक र कुलधर्म नष्ट हुने भयले धनुष राख्छन्।",
-    "hi": "कुरुक्षेत्र में दोनों सेनाएँ आमने-सामने खड़ी होकर शंख बजाती हैं। अपने ही संबंधियों, गुरुओं और मित्रों से युद्ध करना देखकर अर्जुन शोक और कुलधर्म के नाश की आशंका से धनुष रख देते हैं।"
+    "en": "On Kurukṣetra, the armies gather and sound their conches. Arjuna asks Kṛṣṇa to place his chariot between them; seeing teachers, kin, and friends, he argues that victory bought by their deaths brings sin and destroys family dharma, then lays down his bow in grief.",
+    "ne": "कुरुक्षेत्रमा सेनाहरू आमनेसामने उभिन्छन् र शङ्ख बज्छन्। अर्जुन कृष्णलाई रथ दुई सेनाको बीचमा राख्न भन्छन्; गुरु, आफन्त र मित्र देखेपछि तिनलाई मारेर पाएको विजयले पाप र कुलधर्मको नाश गर्ने तर्क गर्दै उनी शोकमा धनुष राख्छन्।",
+    "hi": "कुरुक्षेत्र में सेनाएँ आमने-सामने खड़ी होकर शंख बजाती हैं। अर्जुन कृष्ण से रथ दोनों सेनाओं के बीच ले चलने को कहते हैं; गुरुजनों, संबंधियों और मित्रों को देखकर वे तर्क करते हैं कि उन्हें मारकर मिली विजय पाप और कुलधर्म का नाश लाएगी, फिर शोक में धनुष रख देते हैं."
   },
   "themes": [
     {
       "range": "1.01–1.03",
       "titles": {
-        "en": "On the field of dharma: Dhṛtarāṣṭra asks; Duryodhana sees the Pāṇḍava army",
-        "ne": "धर्मक्षेत्रमा धृतराष्ट्रको प्रश्न; दुर्योधनले पाण्डव सेना देख्छन्",
-        "hi": "धर्मक्षेत्र में धृतराष्ट्र का प्रश्न; दुर्योधन पांडव सेना देखते हैं"
+        "en": "On the field of dharma: Dhṛtarāṣṭra asks; Duryodhana observes the Pāṇḍava army",
+        "ne": "धर्मक्षेत्रमा धृतराष्ट्रको प्रश्न; दुर्योधनले पाण्डव सेनालाई नियाल्छन्",
+        "hi": "धर्मक्षेत्र में धृतराष्ट्र का प्रश्न; दुर्योधन पांडव सेना का निरीक्षण करते हैं"
       },
       "descs": {
         "en": "Dhṛtarāṣṭra asks what his people and the Pāṇḍavas did at Kurukṣetra. Sañjaya begins with Duryodhana seeing the Pāṇḍava ranks, approaching Droṇa and asking him to behold the army arrayed by his pupil.",
@@ -2199,8 +2199,8 @@
     {
       "range": "1.14–1.19",
       "titles": {
-        "en": "The Pāṇḍava conches shake Kaurava hearts",
-        "ne": "पाण्डवहरूको शङ्खनादले कौरवका हृदय थर्किन्छन्",
+        "en": "The Pāṇḍava conches shatter Kaurava hearts",
+        "ne": "पाण्डवहरूको शङ्खनादले कौरवहरूको हृदय चिरियो",
         "hi": "पांडवों का शंखनाद कौरवों के हृदय विदीर्ण करता है"
       },
       "descs": {
@@ -7295,9 +7295,9 @@
     {
       "range": "1.45–1.47",
       "titles": {
-        "en": "Better killed unarmed; Arjuna lays down his bow in grief",
-        "ne": "निःशस्त्र मारिनु बेस; अर्जुन शोकमा धनुष बिसाउँछन्",
-        "hi": "निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं"
+        "en": "A great sin; better killed unarmed; Arjuna lays down his bow in grief",
+        "ne": "महापाप; निःशस्त्र मारिनु नै बेस; अर्जुन शोकमा धनुष राख्छन्",
+        "hi": "महापाप; निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं"
       },
       "descs": {
         "en": "Arjuna calls the choice a great sin and would rather be killed unarmed; laying down his bow and arrows, he sinks down in grief.",
