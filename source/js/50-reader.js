@@ -349,14 +349,14 @@ function fillModal(){
         ? `<button class="m-random" onclick="App.library.randomVerse()">${ICONS.shuffle}<span>${esc(L('next_random'))}</span></button>`
         : state.mode==='theme'
           ? `<button onclick="navSutra(-1)" ${state.idx>state.pStart?'':'disabled'}>${L('previous')}</button>
-             <span class="m-count">${Lof(state.idx-state.pStart+1, state.pEnd-state.pStart+1)}</span>
+             <span class="m-count"><span aria-hidden="true">${esc(verseCountText(state.idx-state.pStart+1, state.pEnd-state.pStart+1))}</span><span class="sr-only">${esc(verseCountSpoken(state.idx-state.pStart+1, state.pEnd-state.pStart+1))}</span></span>
              <button onclick="navSutra(1)">${esc(themeNextLabel(t))}</button>`
           : state.mode==='book'
           ? `<button onclick="navSutra(-1)" ${state.gpos>0?'':'disabled'}>${L('previous')}</button>
-             <span class="m-count">${Lof(state.gpos+1, App.library.count())}</span>
+             <span class="m-count"><span aria-hidden="true">${esc(verseCountText(state.gpos+1, App.library.count()))}</span><span class="sr-only">${esc(verseCountSpoken(state.gpos+1, App.library.count()))}</span></span>
              <button onclick="navSutra(1)" ${state.gpos<App.library.count()-1?'':'disabled'}>${L('next')}</button>`
           : `<button onclick="navSutra(-1)" ${(state.navIdx||0)>0?'':'disabled'}>${L('previous')}</button>
-             <span class="m-count">${Lof((state.navIdx||0)+1, state.navList?state.navList.length:1)}</span>
+             <span class="m-count"><span aria-hidden="true">${esc(verseCountText((state.navIdx||0)+1, state.navList?state.navList.length:1))}</span><span class="sr-only">${esc(verseCountSpoken((state.navIdx||0)+1, state.navList?state.navList.length:1))}</span></span>
              <button onclick="navSutra(1)" ${(state.navIdx||0) < (state.navList?state.navList.length-1:0)?'':'disabled'}>${L('next')}</button>`}
     </div>`;
   applyReaderSize();

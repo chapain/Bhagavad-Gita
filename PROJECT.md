@@ -11,6 +11,18 @@ the start of every session.
 
 ---
 
+### 2026-12-12 — Progress counters use localized fractions
+
+* **The visible form is label + current/total:** `Theme: 1/10`, `विषय: १/१०`,
+  `Verse: 3/7`, `श्लोक: ३/७`. This avoids the awkward Nepali reverse word order
+  in compact theme and verse navigation counts while retaining native digits.
+  Screen readers hear the full localized count (“Theme 1 of 10”, etc.), not a
+  slash-separated phrase. Ordinary quantities such as “7 verses” are not
+  progress counters and remain unchanged. Browser coverage: 429 checks over
+  http and 420 over `file://`; build and document checks include the localization.
+
+---
+
 ### 2026-12-03 — Play becomes Practice; the two doors stay distinct (owner: "Play feels too childish for the context of the Bhagavad Gītā")
 
 * **The reader-facing name changes, the machinery does not.** The section is
@@ -248,8 +260,8 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 255 UI strings per language, 1032 assertions, 428 browser checks over
-http (419 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
+Current UI/test counts: 255 UI strings per language, 1032 assertions, 429 browser checks over
+http (420 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
 

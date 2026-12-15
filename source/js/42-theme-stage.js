@@ -22,8 +22,12 @@ function stageAnnounce(msg){
   const el = document.getElementById('srStatus');
   if(el) el.textContent = msg;
 }
-/* "Theme 3 of 19" — the same ne/hi word order Lof() uses (१९ मध्ये ३). */
+/* Compact progress stays language-neutral in form; native digits and labels
+   keep it at home in each locale. Assistive text keeps the full spoken order. */
 function themeCountText(cur, total){
+  return `${L('theme_sg')}: ${numL(cur + 1)}/${numL(total)}`;
+}
+function themeCountSpoken(cur, total){
   const c = numL(cur + 1), t = numL(total);
   return ['ne','hi'].includes(state.lang)
     ? `${L('theme_sg')} ${t} ${L('of')} ${c}` : `${L('theme_sg')} ${c} ${L('of')} ${t}`;
@@ -43,7 +47,7 @@ function stageRailHtml(ch, ti){
   const t = ch.themes[ti];
   return `<div class="stage-rail" id="stageRail" role="slider" tabindex="0" aria-orientation="horizontal"` +
     ` aria-label="${esc(L('stage_theme_jump'))}" aria-valuemin="1" aria-valuemax="${ch.themes.length}"` +
-    ` aria-valuenow="${ti + 1}" aria-valuetext="${esc(themeCountText(ti, ch.themes.length) + ' · ' + T(t.titles))}"` +
+    ` aria-valuenow="${ti + 1}" aria-valuetext="${esc(themeCountSpoken(ti, ch.themes.length) + ' · ' + T(t.titles))}"` +
     ` onclick="stageRailJump(event)">` +
     ch.themes.map((th, i) => `<span class="stage-tick${i === ti ? ' on' : ''}" style="--w:${vCount(th)}" data-i="${i}"></span>`).join('') +
     '</div>';
@@ -134,7 +138,7 @@ function showThemeStage(ci, ti, fromToc){
     else if(col) col.remove();
   }
   App.views.persist();
-  stageAnnounce(themeCountText(at, n) + ' · ' + T(ch.themes[at].titles));
+  stageAnnounce(themeCountSpoken(at, n) + ' · ' + T(ch.themes[at].titles));
   if(!GITA_RESTORING && flow && flow.getBoundingClientRect().top < 0)
     flow.scrollIntoView({behavior:'smooth', block:'start'});
 }

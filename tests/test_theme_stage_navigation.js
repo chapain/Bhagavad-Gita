@@ -69,6 +69,7 @@ const stageUi = html.match(/^const UI = (.*);$/m);
 assert(stageUi, 'built UI strings exist');
 ctx.UI = JSON.parse(stageUi[1]);
 ctx.T = text => text[ctx.state.lang] || text.en;
+ctx.numL = n => ['ne','hi'].includes(ctx.state.lang) ? deva(n) : String(n);
 ctx.L = key => {
   const dict = ctx.UI[ctx.state.lang] || ctx.UI.en;
   return dict[key] !== undefined ? dict[key] : key;
@@ -118,8 +119,8 @@ for (const [ci, ch] of DATA.entries()) {
     `chapter ${ch.num}: no theme outline and no verse-card grid remain`);
   assert.equal(ticks(h), n, `chapter ${ch.num}: one rail tick per theme`);
   assert.equal(tocButtons(h), n, `chapter ${ch.num}: the contents list names every theme`);
-  assert(h.includes(`${ctx.UI.en.theme_sg} 1 ${ctx.UI.en.of} ${n}`),
-    `chapter ${ch.num}: the counter says where the reader is (1 of ${n})`);
+  assert(h.includes(`<span class="stage-count" id="stageCount">${ctx.UI.en.theme_sg}: 1/${n}</span>`),
+    `chapter ${ch.num}: the counter uses the compact Theme: current/total form`);
   let row = rowOf(h);
   assert(row && Number(row[1]) === ci && Number(row[2]) === 0,
     `chapter ${ch.num}: a fresh chapter opens on its first theme`);
@@ -139,6 +140,8 @@ for (const [ci, ch] of DATA.entries()) {
       `chapter ${ch.num}: the thread label is localized in ${lang}`);
     assert(localized.includes(`<p class="stage-thread-copy">${ctx.esc(ch.threads[lang])}</p>`),
       `chapter ${ch.num}: the full thread is present in ${lang}`);
+    assert(localized.includes(`<span class="stage-count" id="stageCount">${ctx.UI[lang].theme_sg}: ${ctx.numL(1)}/${ctx.numL(n)}</span>`),
+      `chapter ${ch.num}: theme progress uses localized label and digits in ${lang}`);
   }
   ctx.state.lang = 'en';
   ctx.showChapter(ci, 0);
@@ -157,7 +160,7 @@ for (const [ci, ch] of DATA.entries()) {
     assert(h.includes(`<span class="stage-num" aria-hidden="true">${ctx.UI.en.theme_sg} ${ti + 1}</span>`),
       `chapter ${ch.num} theme ${ti + 1}: the folio reads "Theme N" in the reader's script (Latin in English)`);
     assert(h.includes(`aria-valuenow="${ti + 1}" aria-valuetext="${ctx.UI.en.theme_sg} ${ti + 1} ${ctx.UI.en.of} ${n} · ${ctx.esc(t.titles.en)}"`),
-      `chapter ${ch.num} theme ${ti + 1}: the rail slider says which theme is on`);
+      `chapter ${ch.num} theme ${ti + 1}: the rail keeps a fully spoken accessible count`);
     const hasColophon = (h.match(/class="colophon/g) || []).length;
     assert.equal(hasColophon, ti === n - 1 ? 1 : 0,
       `chapter ${ch.num} theme ${ti + 1}: the colophon closes the chapter — last theme only`);

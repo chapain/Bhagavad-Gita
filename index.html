@@ -1937,9 +1937,10 @@ function colophonHtml(ch){
        + `</div>`;
 }
 function L(k){ const u = UI[state.lang] || UI.en; return (u[k] !== undefined) ? u[k] : k; }
-function Lof(cur,tot){ const rev=['ne','hi'].includes(state.lang);
+function verseCountText(cur,tot){ return `${L('verse')}: ${numL(cur)}/${numL(tot)}`; }
+function verseCountSpoken(cur,tot){ const rev=['ne','hi'].includes(state.lang);
   const c = numL(cur), t = numL(tot);   // numL → Devanagari digits in ne/hi
-  return rev ? `${t} ${L('of')} ${c}` : `${c} ${L('of')} ${t}`; }
+  return rev ? `${L('verse')} ${t} ${L('of')} ${c}` : `${L('verse')} ${c} ${L('of')} ${t}`; }
 const ICONS = {
   home:'<svg class="ic" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>',
   star:'<svg class="ic" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
@@ -4283,6 +4284,9 @@ function stageAnnounce(msg){
   if(el) el.textContent = msg;
 }
 function themeCountText(cur, total){
+  return `${L('theme_sg')}: ${numL(cur + 1)}/${numL(total)}`;
+}
+function themeCountSpoken(cur, total){
   const c = numL(cur + 1), t = numL(total);
   return ['ne','hi'].includes(state.lang)
     ? `${L('theme_sg')} ${t} ${L('of')} ${c}` : `${L('theme_sg')} ${c} ${L('of')} ${t}`;
@@ -4292,7 +4296,7 @@ function stageRailHtml(ch, ti){
   const t = ch.themes[ti];
   return `<div class="stage-rail" id="stageRail" role="slider" tabindex="0" aria-orientation="horizontal"` +
     ` aria-label="${esc(L('stage_theme_jump'))}" aria-valuemin="1" aria-valuemax="${ch.themes.length}"` +
-    ` aria-valuenow="${ti + 1}" aria-valuetext="${esc(themeCountText(ti, ch.themes.length) + ' · ' + T(t.titles))}"` +
+    ` aria-valuenow="${ti + 1}" aria-valuetext="${esc(themeCountSpoken(ti, ch.themes.length) + ' · ' + T(t.titles))}"` +
     ` onclick="stageRailJump(event)">` +
     ch.themes.map((th, i) => `<span class="stage-tick${i === ti ? ' on' : ''}" style="--w:${vCount(th)}" data-i="${i}"></span>`).join('') +
     '</div>';
@@ -4374,7 +4378,7 @@ function showThemeStage(ci, ti, fromToc){
     else if(col) col.remove();
   }
   App.views.persist();
-  stageAnnounce(themeCountText(at, n) + ' · ' + T(ch.themes[at].titles));
+  stageAnnounce(themeCountSpoken(at, n) + ' · ' + T(ch.themes[at].titles));
   if(!GITA_RESTORING && flow && flow.getBoundingClientRect().top < 0)
     flow.scrollIntoView({behavior:'smooth', block:'start'});
 }
@@ -5152,14 +5156,14 @@ function fillModal(){
         ? `<button class="m-random" onclick="App.library.randomVerse()">${ICONS.shuffle}<span>${esc(L('next_random'))}</span></button>`
         : state.mode==='theme'
           ? `<button onclick="navSutra(-1)" ${state.idx>state.pStart?'':'disabled'}>${L('previous')}</button>
-             <span class="m-count">${Lof(state.idx-state.pStart+1, state.pEnd-state.pStart+1)}</span>
+             <span class="m-count"><span aria-hidden="true">${esc(verseCountText(state.idx-state.pStart+1, state.pEnd-state.pStart+1))}</span><span class="sr-only">${esc(verseCountSpoken(state.idx-state.pStart+1, state.pEnd-state.pStart+1))}</span></span>
              <button onclick="navSutra(1)">${esc(themeNextLabel(t))}</button>`
           : state.mode==='book'
           ? `<button onclick="navSutra(-1)" ${state.gpos>0?'':'disabled'}>${L('previous')}</button>
-             <span class="m-count">${Lof(state.gpos+1, App.library.count())}</span>
+             <span class="m-count"><span aria-hidden="true">${esc(verseCountText(state.gpos+1, App.library.count()))}</span><span class="sr-only">${esc(verseCountSpoken(state.gpos+1, App.library.count()))}</span></span>
              <button onclick="navSutra(1)" ${state.gpos<App.library.count()-1?'':'disabled'}>${L('next')}</button>`
           : `<button onclick="navSutra(-1)" ${(state.navIdx||0)>0?'':'disabled'}>${L('previous')}</button>
-             <span class="m-count">${Lof((state.navIdx||0)+1, state.navList?state.navList.length:1)}</span>
+             <span class="m-count"><span aria-hidden="true">${esc(verseCountText((state.navIdx||0)+1, state.navList?state.navList.length:1))}</span><span class="sr-only">${esc(verseCountSpoken((state.navIdx||0)+1, state.navList?state.navList.length:1))}</span></span>
              <button onclick="navSutra(1)" ${(state.navIdx||0) < (state.navList?state.navList.length-1:0)?'':'disabled'}>${L('next')}</button>`}
     </div>`;
   applyReaderSize();
