@@ -1640,7 +1640,7 @@ def run(pw, url, offline_capable=False):
        and progress['held'] == {'5.27': 1},
        "regrouping remaps only retained theme ranges and preserves held verses")
     ok(mp.locator(".lr-chip.ok").count() == 1
-       and mp.locator(".lr-chip.ok .t").inner_text() == "Still the senses, know me as friend, find peace",
+       and mp.locator(".lr-chip.ok .t").inner_text() == "Still the senses; know the friend of all; find peace",
        "the visible learned theme is the retained 5.27–5.29 group, not the old numeric index")
     mp.evaluate("""() => {
         if(window.__previousLearn === null) localStorage.removeItem('gitaLearn');

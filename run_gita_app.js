@@ -12,7 +12,7 @@
 
 const fs = require('fs');
 const TOTAL_ASSERTIONS = 1032;      // The Chapter thread label adds one key and two language-parity assertions.
-const TOTAL_BROWSER_CHECKS = 425;   // browser_checks.py: 425 http / 416 file; Practice leaves Learn progress unchanged
+const TOTAL_BROWSER_CHECKS = 428;   // browser_checks.py: 428 http / 419 file; Practice leaves Learn progress unchanged
 const path = require('path');
 
 const ROOT = __dirname;
