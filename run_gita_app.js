@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1030;      // Theme stage removes next_chapter (-2 parity checks)
+const TOTAL_ASSERTIONS = 1032;      // The Chapter thread label adds one key and two language-parity assertions.
 const TOTAL_BROWSER_CHECKS = 425;   // browser_checks.py: 425 http / 416 file; Practice leaves Learn progress unchanged
 const path = require('path');
 
@@ -174,7 +174,8 @@ const enKeys = Object.keys(UI.en);
 // Recitation adds six localized labels.
 // Recitation review adds five localized messages.
 // The ladder adds two localized strings for the joined original.
-ok(enKeys.length === 254, `UI has 254 keys (got ${enKeys.length})`);
+// Chapter threads add one localized heading inside the collapsed theme outline.
+ok(enKeys.length === 255, `UI has 255 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -263,9 +264,9 @@ ok(ch17Themes.every(t => t.parts.reduce((n, p) => n + p.sutras.length, 0) <= 5),
    'chapter 17 themes contain no more than five verses');
 const ch17Austerity = ch17Themes.find(t => t.range === '17.17–17.19');
 const ch17Asat = ch17Themes.find(t => t.range === '17.28–17.28');
-ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity'
-   && ch17Austerity.titles.ne === 'तपका तीन प्रकार'
-   && ch17Austerity.titles.hi === 'तपस्या के तीन प्रकार'
+ok(ch17Austerity && ch17Austerity.titles.en === 'Austerity without reward, for display, or to harm'
+   && ch17Austerity.titles.ne === 'फलको आशाविना, देखावाका लागि वा हानि पुर्‍याउन गरिने तप'
+   && ch17Austerity.titles.hi === 'फल की इच्छा बिना, दिखावे के लिए, या हानि पहुँचाने के लिए किया गया तप'
    && ch17Asat && ch17Asat.titles.en === 'Without faith, an act counts for nothing'
    && ch17Asat.titles.ne === 'श्रद्धाविनाको कर्मको कुनै मूल्य छैन'
    && ch17Asat.titles.hi === 'श्रद्धा बिना किए कर्म का कोई मूल्य नहीं'
@@ -277,7 +278,7 @@ ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity'
    && ch17Asat.descs.hi.includes('असत्'),
    'chapter 17 reviewed austerity and Asat titles/descriptions stay aligned ×3');
 const ch17Page = fs.readFileSync(path.join(ROOT, 'chapter', '17', 'index.html'), 'utf8');
-ok(ch17Page.includes('Three kinds of austerity') && ch17Page.includes('Without faith, an act counts for nothing'),
+ok(ch17Page.includes('Austerity without reward, for display, or to harm') && ch17Page.includes('Without faith, an act counts for nothing'),
    'chapter 17 landing page carries the reviewed theme titles');
 // Individual pearls are addressed by canonical verse, never an old theme index.
 const reviewedPart = (ch, ref) => DATA[ch-1].themes.flatMap(t=>t.parts)
@@ -373,7 +374,7 @@ ok(ch8Always.titles.en === 'Easily reached by one who remembers me always'
    && ch8Always.titles.ne.includes('सधैँ सम्झने') && ch8Always.titles.hi.includes('सदा मेरा स्मरण')
    && ch8Cycle.descs.en.includes('Even Brahmā’s world is subject to return')
    && ch8Path.descs.ne.includes('उत्तरायण') && ch8Path.descs.hi.includes('दक्षिणायन')
-   && reviewedPage(8).includes('The bright path and the returning path'),
+   && reviewedPage(8).includes(ch8Path.titles.en),
    'chapter 8 separates no-return practice from cosmic return without losing the path facts');
 const ch9Soma = reviewedPart(9,'9.20'), ch9Heaven = reviewedTheme(9,'9.20'), ch9Care = reviewedTheme(9,'9.22');
 ok(ch9Heaven.range === '9.20–9.21' && ch9Care.range === '9.22–9.25' && ch9Soma.titles.en === 'Soma drinkers seek heaven'
@@ -387,7 +388,7 @@ ok(ch10Part.descs.ne.includes('नछोडी बताइदिन')
    && ch10Part.descs.hi.includes('बिना कुछ छोड़े')
    && !ch10Part.descs.ne.includes('हे परम पुरुष, हे परम पुरुष')
    && !ch10Part.descs.hi.includes('हे परम पुरुष, हे परम पुरुष')
-   && reviewedPage(10).includes('Tell me how to recognise and remember you'),
+   && reviewedPage(10).includes(reviewedTheme(10,'10.16').titles.en),
    'chapter 10 preserves its corrected localized request at 10.16');
 const ch11Warriors = reviewedTheme(11,'11.26'), ch11Victims = reviewedPart(11,'11.26');
 const ch11ForgivePart = reviewedPart(11,'11.44');
@@ -395,7 +396,7 @@ ok(ch11Warriors.range === '11.26–11.30' && ch11Warriors.descs.en.includes('War
    && ch11Victims.titles.ne.includes('धृतराष्ट्रका छोराहरू') && ch11Victims.titles.hi.includes('धृतराष्ट्र के पुत्र')
    && ch11ForgivePart.titles.hi === 'पिता, मित्र और प्रेमी जैसे क्षमा करते हैं, मुझे क्षमा कीजिए'
    && ch11ForgivePart.descs.ne.includes('दण्डवत्')
-   && reviewedPage(11).includes('Time’s decree and Arjuna’s task'),
+   && reviewedPage(11).includes(reviewedTheme(11,'11.31').titles.en),
    'chapter 11 places warrior destruction in its own passage before Time’s answer ×3');
 const ch12Close = reviewedPart(12,'12.20');
 ok(ch12Close.titles.en === 'Those following this immortal dharma are dearest to me'

@@ -111,7 +111,7 @@ class TestColophonData(unittest.TestCase):
         for n in range(1, 19):
             d = _load(n)
             self.assertEqual(set(d) - {"colophon"},
-                             {"num", "deva", "verses", "themes", "names", "subs"},
+                             {"num", "deva", "verses", "themes", "names", "subs", "threads"},
                              f"ch{n}: an unexpected top-level key appeared")
             for theme in d["themes"]:
                 for part in theme["parts"]:

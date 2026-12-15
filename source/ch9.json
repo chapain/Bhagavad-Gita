@@ -12,6 +12,11 @@
     "ne": "राजविद्या र राजगुह्य: भक्ति र दिव्य ऐश्वर्य",
     "hi": "राजविद्या और राजगुह्य: भक्ति और दिव्य ऐश्वर्य"
   },
+  "threads": {
+    "en": "Kṛṣṇa unveils the royal secret: all beings rest in him, yet he remains beyond creation. He accepts even a simple offering made with love, cares for his devotees, and welcomes all who take refuge in him.",
+    "ne": "कृष्णले राजविद्या र राजगुह्य खोल्नुहुन्छ: सबै उहाँमा स्थित छन्, तर उहाँ सृष्टिबाट असङ्ग रहनुहुन्छ। उहाँ प्रेमले चढाइएको सानो भेट पनि स्वीकार्नुहुन्छ, भक्तको योगक्षेम वहन गर्नुहुन्छ र निष्ठापूर्वक शरण लिने सबैलाई स्वागत गर्नुहुन्छ।",
+    "hi": "कृष्ण राजविद्या और राजगुह्य प्रकट करते हैं: सब उनमें स्थित हैं, फिर भी वे सृष्टि से असंग रहते हैं। वे प्रेम से अर्पित छोटी भेंट भी स्वीकारते हैं, भक्तों का योगक्षेम वहन करते हैं और निष्ठा से शरण लेने वाले सबको अपनाते हैं।"
+  },
   "themes": [
     {
       "range": "9.01–9.03",
@@ -1554,9 +1559,9 @@
     {
       "range": "9.11–9.12",
       "titles": {
-        "en": "The deluded despise my human form, and live in vain",
-        "ne": "मेरो मानवरूप हेला गर्ने मूढका आशा र कर्म व्यर्थ हुन्छन्",
-        "hi": "मेरे मानवरूप का अनादर करने वालों की आशा और कर्म व्यर्थ हैं"
+        "en": "The deluded despise my human form; their hopes and works are vain",
+        "ne": "मोहितहरूले मेरो मानव रूपलाई तुच्छ ठान्छन्; तिनका आशा र कर्म व्यर्थ छन्",
+        "hi": "मोहित मेरे मानव रूप का तिरस्कार करते हैं; उनकी आशाएँ और कर्म व्यर्थ हैं"
       },
       "descs": {
         "en": "Fools disregard me when I assume a human form, blind to my higher nature as the great Lord of all beings. Clinging to a deluding, demonic nature, their hopes, works, and knowledge all prove vain.",
@@ -2313,9 +2318,9 @@
     {
       "range": "9.16–9.19",
       "titles": {
-        "en": "I am the offering, its goal, and life itself",
-        "ne": "अर्पण, लक्ष्य र जीवन पनि म नै हुँ",
-        "hi": "अर्पण, लक्ष्य और जीवन भी मैं ही हूँ"
+        "en": "I am the offering, the goal, the friend and the seed",
+        "ne": "म नै अर्पण, लक्ष्य, मित्र र बीज हुँ",
+        "hi": "मैं ही अर्पण, लक्ष्य, मित्र और बीज हूँ"
       },
       "descs": {
         "en": "I am the ritual and the oblation, father and mother, witness, refuge, friend, and imperishable seed; I give heat, send and withhold the rain, and am both immortality and death, being and non-being.",
@@ -3390,9 +3395,9 @@
     {
       "range": "9.22–9.25",
       "titles": {
-        "en": "I bear my devotees’ welfare; worship sets the goal",
-        "ne": "भक्तको योगक्षेम म वहन गर्छु; उपासनाअनुसार गति",
-        "hi": "भक्त का योगक्षेम मैं वहन करता हूँ; उपासना से गति"
+        "en": "I care for my devotees; each reaches what they worship",
+        "ne": "म आफ्ना भक्तको योगक्षेम वहन गर्छु; जसलाई पुज्छन् उसैलाई पाउँछन्",
+        "hi": "मैं अपने भक्तों का योगक्षेम वहन करता हूँ; जिसे पूजते हैं उसे पाते हैं"
       },
       "descs": {
         "en": "For steadfast devotees who meditate on me alone, I personally supply what devotees lack and protect what they have. Even worshippers of other gods honour me unknowingly—yet each reaches the object they worship.",

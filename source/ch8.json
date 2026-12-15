@@ -12,6 +12,11 @@
     "ne": "अविनाशी ब्रह्म र प्रस्थानको मार्ग",
     "hi": "अविनाशी ब्रह्म और प्रस्थान का मार्ग"
   },
+  "threads": {
+    "en": "Arjuna asks about Brahman, action, and the paths at death. Kṛṣṇa teaches constant remembrance: the yogi who leaves the body remembering him reaches the imperishable abode and does not return, beyond the cycles of worlds.",
+    "ne": "अर्जुनले ब्रह्म, कर्म र मृत्युका समयका मार्गबारे सोध्छन्। कृष्णको शिक्षा—सधैँ उहाँलाई सम्झ: अन्तिम क्षणमा उहाँको स्मरण गर्ने योगीले अविनाशी परम धाम पाउँछ, फर्कँदैन र लोकहरूको चक्रभन्दा माथि उठ्छ।",
+    "hi": "अर्जुन ब्रह्म, कर्म और मृत्यु के समय के मार्गों के बारे में पूछते हैं। कृष्ण सिखाते हैं—सदा उनका स्मरण करो: अंतिम क्षण में उन्हें याद करने वाला योगी अविनाशी परम धाम पाता है, लौटता नहीं और लोकों के चक्र से परे जाता है।"
+  },
   "themes": [
     {
       "range": "8.01–8.04",
@@ -687,9 +692,9 @@
     {
       "range": "8.05–8.07",
       "titles": {
-        "en": "The final thought guides rebirth: remember me",
-        "ne": "अन्तिम चिन्तनले गति तय गर्छ: मलाई सधैँ सम्झ",
-        "hi": "अंतिम चिंतन गति तय करता है: मुझे सदा स्मरण करो"
+        "en": "The final thought guides one’s course: remember me and fight",
+        "ne": "अन्तिम चिन्तनले गति तय गर्छ: मलाई सम्झ र युद्ध गर",
+        "hi": "अंतिम चिंतन गति तय करता है: मुझे स्मरण करो और युद्ध करो"
       },
       "descs": {
         "en": "Whatever state of being one remembers when leaving the body, that very state one attains. Therefore remember me at all times and fight, with mind and intellect offered to me.",
@@ -1222,9 +1227,9 @@
     {
       "range": "8.08–8.10",
       "titles": {
-        "en": "At death, devotion reaches the supreme Person",
-        "ne": "मृत्युकालमा भक्तियोगले परम पुरुषको प्राप्ति",
-        "hi": "मृत्युकाल में भक्तियोग से परम पुरुष की प्राप्ति"
+        "en": "Through practice and devotion, reach the supreme Person",
+        "ne": "अभ्यास र भक्तिद्वारा परम पुरुषलाई प्राप्त गर",
+        "hi": "अभ्यास और भक्ति से परम पुरुष को प्राप्त करो"
       },
       "descs": {
         "en": "With a mind steadied by practice, meditating on the ancient seer subtler than the subtle, and holding the vital breath between the brows at death with devotion, one reaches the supreme divine Person.",
@@ -2250,9 +2255,9 @@
     {
       "range": "8.14–8.15",
       "titles": {
-        "en": "Constant remembrance frees from rebirth",
-        "ne": "निरन्तर स्मरणले पुनर्जन्मबाट मुक्ति",
-        "hi": "निरंतर स्मरण पुनर्जन्म से मुक्त करता है"
+        "en": "Constant remembrance; reaching me, no return",
+        "ne": "निरन्तर स्मरण; मलाई पाएपछि पुनर्जन्म छैन",
+        "hi": "निरंतर स्मरण; मुझे पाकर पुनर्जन्म नहीं"
       },
       "descs": {
         "en": "I am easily reached by the steadfast yogi who remembers me constantly with an undivided mind. Having reached me, great souls attain supreme perfection and never return to this fleeting abode of sorrow.",
@@ -3694,9 +3699,9 @@
     {
       "range": "8.23–8.26",
       "titles": {
-        "en": "The bright path and the returning path",
-        "ne": "उज्यालो मार्ग र फर्किने मार्ग",
-        "hi": "उज्ज्वल मार्ग और लौटने वाला मार्ग"
+        "en": "The bright and dark paths: no return and return",
+        "ne": "शुक्ल र कृष्ण मार्ग: पुनरावृत्ति नभएको र भएको मार्ग",
+        "hi": "शुक्ल और कृष्ण मार्ग: न लौटने और लौटने के पथ"
       },
       "descs": {
         "en": "Two eternal departure paths unfold: the bright northern path of fire and light leading knowers of Brahman beyond return, and the dark southern path of smoke and night that brings rebirth.",

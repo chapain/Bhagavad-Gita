@@ -12,13 +12,18 @@
     "ne": "भक्तिको मार्ग",
     "hi": "भक्ति का मार्ग"
   },
+  "threads": {
+    "en": "Arjuna asks whether the personal or unmanifest path is better. Kṛṣṇa honors both, yet shows the way of steady devotion: offer work, train the mind, and grow into the compassionate, even-hearted devotee he loves.",
+    "ne": "अर्जुन साकार र अव्यक्त उपासनामध्ये कुन श्रेष्ठ भनी सोध्छन्। कृष्ण दुवै मार्ग स्वीकार्दै, स्थिर भक्तिलाई सुगम ठहराउनुहुन्छ: कर्म अर्पण गर, मनलाई अभ्यासले स्थिर पार र करुणामय, समभावी प्रिय भक्त बन।",
+    "hi": "अर्जुन साकार और अव्यक्त उपासना में कौन श्रेष्ठ है पूछते हैं। कृष्ण दोनों मार्गों को मानते हुए स्थिर भक्ति को सुगम बताते हैं: कर्म अर्पित करो, अभ्यास से मन स्थिर करो और करुणामय, समभावी प्रिय भक्त बनो।"
+  },
   "themes": [
     {
       "range": "12.01–12.02",
       "titles": {
-        "en": "Arjuna asks who excels: devotion wins",
-        "ne": "अर्जुनको प्रश्न—को श्रेष्ठ? श्रद्धापूर्ण भक्ति नै श्रेष्ठ",
-        "hi": "अर्जुन पूछते हैं कौन श्रेष्ठ: श्रद्धापूर्ण भक्ति श्रेष्ठ"
+        "en": "Worship of you or the unmanifest? Kṛṣṇa’s answer",
+        "ne": "तपाईंको उपासना कि अव्यक्तको? कृष्णको उत्तर",
+        "hi": "आपकी उपासना या अव्यक्त की? कृष्ण का उत्तर"
       },
       "descs": {
         "en": "Arjuna asks who is better versed in yoga—steadfast devotees who worship you, or worshippers of the imperishable unmanifest. The Lord answers: those who fix their minds on me and worship me with supreme faith are most united.",
@@ -401,9 +406,9 @@
     {
       "range": "12.03–12.05",
       "titles": {
-        "en": "The unmanifest path reaches me, yet is harder",
-        "ne": "अव्यक्त मार्गले पनि मकहाँ पुर्‍याउँछ, तर कठिन छ",
-        "hi": "अव्यक्त मार्ग भी मुझ तक पहुँचाता है, पर कठिन है"
+        "en": "The unmanifest path also reaches me, but is harder",
+        "ne": "अव्यक्तको मार्गबाट पनि मलाई प्राप्त हुन्छन्, तर त्यो कठिन छ",
+        "hi": "अव्यक्त का मार्ग भी मुझे प्राप्त कराता है, पर कठिन है"
       },
       "descs": {
         "en": "Self-controlled, equal-minded seekers who rejoice in the welfare of all beings and worship the indefinable unmanifest also reach me—yet for embodied beings the toil along the unmanifest path is far greater.",
@@ -852,9 +857,9 @@
     {
       "range": "12.06–12.08",
       "titles": {
-        "en": "Surrender work and fix the heart on me",
-        "ne": "कर्म अर्पेर मन-बुद्धि ममा राख",
-        "hi": "कर्म सौंपकर मन-बुद्धि मुझमें रखो"
+        "en": "Surrender work and fix the mind on me",
+        "ne": "कर्म अर्पण गर र मन ममा लगाऊ",
+        "hi": "कर्म अर्पित करो और मन मुझमें लगाओ"
       },
       "descs": {
         "en": "For those who surrender all actions to me and meditate on me with undivided yoga, I swiftly become the deliverer from the ocean of death and rebirth. Fix your mind and intellect in me alone, and you will live in me without doubt.",
@@ -1953,9 +1958,9 @@
     {
       "range": "12.13–12.16",
       "titles": {
-        "en": "My dear devotee: friendly, harmless, and steady",
-        "ne": "मेरो प्रिय भक्त: मैत्रीपूर्ण, अहिंसक र स्थिर",
-        "hi": "मेरा प्रिय भक्त: मैत्रीपूर्ण, अहिंसक और स्थिर"
+        "en": "My dear devotee: friendly, compassionate and steady",
+        "ne": "मेरा प्रिय भक्त: मैत्रीपूर्ण, करुणामय र स्थिर",
+        "hi": "मेरे प्रिय भक्त: मैत्रीपूर्ण, करुणामय और स्थिर"
       },
       "descs": {
         "en": "Free of malice toward any being, friendly, compassionate, content, and unpossessive, with mind and intellect offered to me, my dear devotee neither troubles the world nor is troubled by it—pure, capable, impartial, and renouncing selfish undertakings.",

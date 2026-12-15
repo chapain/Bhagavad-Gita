@@ -230,6 +230,7 @@ def check_language_map(obj, field, where):
 for ch in data:
     check_language_map(ch, "names", f"chapter {ch['num']}")
     check_language_map(ch, "subs", f"chapter {ch['num']}")
+    check_language_map(ch, "threads", f"chapter {ch['num']}")
     for ti, theme in enumerate(ch["themes"], 1):
         where = f"chapter {ch['num']} theme {ti}"
         check_language_map(theme, "titles", where)

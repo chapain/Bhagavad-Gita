@@ -68,6 +68,7 @@ vm.runInContext(code, ctx);
 const stageUi = html.match(/^const UI = (.*);$/m);
 assert(stageUi, 'built UI strings exist');
 ctx.UI = JSON.parse(stageUi[1]);
+ctx.T = text => text[ctx.state.lang] || text.en;
 ctx.L = key => {
   const dict = ctx.UI[ctx.state.lang] || ctx.UI.en;
   return dict[key] !== undefined ? dict[key] : key;
@@ -123,6 +124,25 @@ for (const [ci, ch] of DATA.entries()) {
   assert(row && Number(row[1]) === ci && Number(row[2]) === 0,
     `chapter ${ch.num}: a fresh chapter opens on its first theme`);
   assert(!h.includes('class="colophon'), `chapter ${ch.num}: the colophon waits for the last theme`);
+  const detailsStart = h.indexOf('<details class="stage-contents" id="stageToc">');
+  const threadStart = h.indexOf('<section class="stage-thread" aria-labelledby="stageThreadHeading">');
+  const themesStart = h.indexOf('<ol class="stage-toc">');
+  assert(detailsStart >= 0 && threadStart > detailsStart && themesStart > threadStart,
+    `chapter ${ch.num}: the thread sits above the full theme list inside its disclosure`);
+  assert(!h.slice(detailsStart, h.indexOf('>', detailsStart)).includes(' open'),
+    `chapter ${ch.num}: the chapter thread remains in the collapsed outline`);
+  for (const lang of ['en','ne','hi']) {
+    ctx.state.lang = lang;
+    ctx.showChapter(ci, 0);
+    const localized = view.innerHTML;
+    assert(localized.includes(`<h4 class="stage-thread-heading" id="stageThreadHeading">${ctx.UI[lang].stage_chapter_thread}</h4>`),
+      `chapter ${ch.num}: the thread label is localized in ${lang}`);
+    assert(localized.includes(`<p class="stage-thread-copy">${ctx.esc(ch.threads[lang])}</p>`),
+      `chapter ${ch.num}: the full thread is present in ${lang}`);
+  }
+  ctx.state.lang = 'en';
+  ctx.showChapter(ci, 0);
+  h = view.innerHTML;
 
   for (let ti = 0; ti < n; ti++) {
     ctx.showChapter(ci, ti);

@@ -12,13 +12,18 @@
     "ne": "क्षेत्र, क्षेत्रज्ञ र विवेक",
     "hi": "क्षेत्र, क्षेत्रज्ञ और विवेक"
   },
+  "threads": {
+    "en": "Kṛṣṇa distinguishes the body as field from its knower, describes the qualities that constitute knowledge, and reveals Brahman within all. Seeing nature act and the same imperishable Lord in every being brings freedom.",
+    "ne": "कृष्ण शरीरलाई क्षेत्र र त्यसलाई जान्नेलाई क्षेत्रज्ञ बताउनुहुन्छ, ज्ञानका गुणहरू र जान्नुपर्ने ब्रह्म खुलाउनुहुन्छ। प्रकृतिले कर्म गर्छ, तर सबैमा समान अविनाशी प्रभुलाई देख्नेले बन्धन काटेर मुक्ति पाउँछ।",
+    "hi": "कृष्ण शरीर को क्षेत्र और उसे जानने वाले को क्षेत्रज्ञ बताते हैं, ज्ञान के गुण और जानने योग्य ब्रह्म प्रकट करते हैं। प्रकृति कर्म करती है, पर सबमें समान अविनाशी प्रभु को देखने वाला बंधन काटकर मुक्ति पाता है।"
+  },
   "themes": [
     {
       "range": "13.01–13.06",
       "titles": {
-        "en": "The body is the field; know me as its knower",
-        "ne": "शरीर क्षेत्र हो; मलाई सबै क्षेत्रको क्षेत्रज्ञ जान",
-        "hi": "शरीर क्षेत्र है; मुझे सब क्षेत्रों का क्षेत्रज्ञ जानो"
+        "en": "The Body Is the Field; I Am the Knower in Every Field",
+        "ne": "यो शरीर क्षेत्र हो; म सबै क्षेत्रमा क्षेत्रज्ञ हुँ",
+        "hi": "यह शरीर क्षेत्र है; मैं सभी क्षेत्रों में क्षेत्रज्ञ हूँ"
       },
       "descs": {
         "en": "This body is called the field, and know me as the knower in every field. Hear in brief what the field is—its elements, senses, intellect, ego, and changing states of desire and aversion, sung by the seers.",
@@ -3939,9 +3944,9 @@
     {
       "range": "13.26–13.28",
       "titles": {
-        "en": "See the same imperishable Lord in every being",
-        "ne": "सबै प्राणीमा एउटै अविनाशी प्रभुलाई देख",
-        "hi": "सब प्राणियों में एक ही अविनाशी प्रभु को देखो"
+        "en": "Field and Knower Unite; See the Imperishable in All",
+        "ne": "क्षेत्र र क्षेत्रज्ञको संयोग; सबैमा अविनाशीलाई देख",
+        "hi": "क्षेत्र और क्षेत्रज्ञ का संयोग; सबमें अविनाशी को देखो"
       },
       "descs": {
         "en": "All beings arise from the union of the field and its knower. Seeing the imperishable Lord abiding equally in every perishing being, one truly sees, does not harm the Self, and reaches the supreme goal.",

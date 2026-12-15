@@ -12,6 +12,11 @@
     "ne": "विश्वरूपको दर्शन",
     "hi": "विश्वरूप का दर्शन"
   },
+  "threads": {
+    "en": "As Arjuna asks to behold the cosmic form, Kṛṣṇa grants divine sight: all worlds appear in him, blazing and devouring as Time. Terrified, Arjuna praises and asks forgiveness; Kṛṣṇa restores his gentle form and teaches devotion.",
+    "ne": "अर्जुन विश्वरूप हेर्न चाहन्छन्; दिव्यदृष्टि पाएर सबै लोक कृष्णमै देख्छन्—तेजस्वी, अनन्त र कालरूपले संहार गर्दै। भयभीत भएर स्तुति र क्षमा मागेपछि कृष्ण सौम्य रूप देखाउनुहुन्छ र अनन्य भक्तिको मार्ग बताउनुहुन्छ।",
+    "hi": "अर्जुन विश्वरूप देखना चाहते हैं; दिव्य दृष्टि पाकर वे सब लोकों को कृष्ण में देखते हैं—तेजस्वी, अनंत और कालरूप में संहार करते हुए। भयभीत होकर स्तुति और क्षमा माँगने पर कृष्ण सौम्य रूप दिखाते और अनन्य भक्ति का मार्ग बताते हैं।"
+  },
   "themes": [
     {
       "range": "11.01–11.04",
@@ -2203,9 +2208,9 @@
     {
       "range": "11.15–11.20",
       "titles": {
-        "en": "Arjuna beholds an endless, blazing universe",
-        "ne": "अर्जुन अनन्त, तेजोमय जगत् देख्छन्",
-        "hi": "अर्जुन अनंत, तेजोमय जगत देखते हैं"
+        "en": "Arjuna beholds the endless, blazing form",
+        "ne": "अर्जुन अनन्त, तेजोमय रूप देख्छन्",
+        "hi": "अर्जुन अनंत, तेजोमय रूप देखते हैं"
       },
       "descs": {
         "en": "Arjuna sees all gods and beings within that boundless form without beginning, middle, or end—blazing with sun-and-moon eyes and fiery radiance while the three worlds tremble.",
@@ -5075,9 +5080,9 @@
     {
       "range": "11.31–11.34",
       "titles": {
-        "en": "Time’s decree and Arjuna’s task",
-        "ne": "कालको घोषणा र अर्जुनको कर्तव्य",
-        "hi": "काल की घोषणा और अर्जुन का कर्तव्य"
+        "en": "“I am Time”: Arjuna must become the instrument",
+        "ne": "“म काल हुँ”: अर्जुन निमित्त बन्नुपर्छ",
+        "hi": "“मैं काल हूँ”: अर्जुन को निमित्त बनना है"
       },
       "descs": {
         "en": "Arjuna asks who this terrible being is. Kṛṣṇa answers: world-destroying Time. These warriors are already slain by him; Arjuna must rise, win glory, and act as his instrument.",
@@ -5914,9 +5919,9 @@
     {
       "range": "11.35–11.40",
       "titles": {
-        "en": "Trembling gives way to a hymn of praise",
-        "ne": "कम्पनबाट स्तुतितिर",
-        "hi": "कंपन से स्तुति की ओर"
+        "en": "Trembling, Arjuna praises the Lord",
+        "ne": "कम्पित अर्जुन भगवान्को स्तुति गर्छन्",
+        "hi": "काँपते हुए अर्जुन भगवान की स्तुति करते हैं"
       },
       "descs": {
         "en": "Trembling with faltering voice, Arjuna bows again and pours out a hymn to the primal God—greater than Brahmā, knower and known, wind and fire, salutations before, behind, and on every side.",
@@ -7144,9 +7149,9 @@
     {
       "range": "11.41–11.44",
       "titles": {
-        "en": "Pardon my familiar words as a father forgives a son",
-        "ne": "पिताले छोरालाई झैँ मेरो धृष्टता क्षमा गर्नुहोस्",
-        "hi": "पिता जैसे पुत्र को, मेरी धृष्टता क्षमा कीजिए"
+        "en": "Arjuna asks forgiveness for his familiarity",
+        "ne": "अर्जुन आफ्नो घनिष्ठ व्यवहारका लागि क्षमा माग्छन्",
+        "hi": "अर्जुन अपने घनिष्ठ व्यवहार के लिए क्षमा माँगते हैं"
       },
       "descs": {
         "en": "Not knowing your greatness, whatever I rashly said calling you “O Kṛṣṇa, O friend,” or whatever disrespect I showed in jest—I bow before you, the father and peerless teacher of the world, imploring you to forgive me as a father forgives a son, a friend a friend, and a lover a beloved.",
@@ -8368,9 +8373,9 @@
     {
       "range": "11.47–11.50",
       "titles": {
-        "en": "By grace, the familiar gentle form returns",
-        "ne": "कृपाले परिचित सौम्य रूप फर्किन्छ",
-        "hi": "कृपा से परिचित सौम्य रूप लौटता है"
+        "en": "The vision given by grace; the gentle form returns",
+        "ne": "कृपाले प्राप्त दर्शन; सौम्य रूप पुनः प्रकट",
+        "hi": "कृपा से दिया दर्शन; सौम्य रूप पुनः प्रकट"
       },
       "descs": {
         "en": "Kṛṣṇa says he showed Arjuna the supreme form by grace, not obtainable through Vedas or austerities. He urges Arjuna not to fear; Vāsudeva then shows his own gentle form and comforts him.",

@@ -12,13 +12,18 @@
     "ne": "त्यागद्वारा मुक्ति — गीताको निष्कर्ष",
     "hi": "त्याग द्वारा मुक्ति — गीता का निष्कर्ष"
   },
+  "threads": {
+    "en": "Arjuna asks about renunciation; Kṛṣṇa teaches giving up the fruits while keeping purifying duties. He guides the seeker through the guṇas, self-knowledge, and devotion, then calls for refuge in him. Arjuna resolves to act; Sañjaya closes with victory where Kṛṣṇa and Arjuna stand.",
+    "ne": "अर्जुन संन्यासबारे सोध्छन्; कृष्ण फलत्याग गर्न तर शुद्धिकारक कर्तव्य नछोड्न सिकाउनुहुन्छ। गुण, आत्मज्ञान र भक्तिमार्गबाट मुक्ति देखाउँदै अन्त्यमा कृष्ण आफ्नै शरणमा आउन आह्वान गर्नुहुन्छ; अर्जुन कर्म गर्न उठ्छन् र सञ्जयले कृष्ण–अर्जुन जहाँ छन् त्यहाँ विजय हुन्छ भनी सुनाउँछन्।",
+    "hi": "अर्जुन संन्यास के बारे में पूछते हैं; कृष्ण फल त्यागने, पर शुद्धिकारक कर्तव्य न छोड़ने की शिक्षा देते हैं। गुणों, आत्मज्ञान और भक्ति से मुक्ति का मार्ग दिखाकर वे अंत में अपनी शरण में आने को कहते हैं; अर्जुन कर्म के लिए उठते हैं और संजय कहते हैं कि जहाँ कृष्ण और अर्जुन हैं, वहीं विजय है।"
+  },
   "themes": [
     {
       "range": "18.01–18.06",
       "titles": {
-        "en": "Sannyāsa and tyāga: never drop purifying duty",
-        "ne": "संन्यास र त्याग: शुद्धिकारक कर्म नछोड",
-        "hi": "संन्यास और त्याग: शुद्धिकारक कर्म मत छोड़ो"
+        "en": "Arjuna asks about sannyāsa and tyāga; Kṛṣṇa says never drop purifying duty",
+        "ne": "अर्जुनले संन्यास र त्यागबारे सोध्छन्; कृष्णले शुद्धिकारक कर्तव्य कहिल्यै नछोड्न भन्नुहुन्छ",
+        "hi": "अर्जुन संन्यास और त्याग के बारे में पूछते हैं; कृष्ण कहते हैं कि शुद्ध करने वाले कर्तव्य कभी न छोड़ें"
       },
       "descs": {
         "en": "Arjuna asks how sannyāsa differs from tyāga. Sannyāsa drops desire-driven acts; tyāga drops all fruits. Sacrifice, giving, and austerity purify the wise—perform them without attachment or craving for results.",
@@ -2786,9 +2791,9 @@
     {
       "range": "18.18–18.22",
       "titles": {
-        "en": "Knowledge under the three guṇas",
-        "ne": "तीन गुणअनुसार ज्ञान",
-        "hi": "तीन गुणों के अनुसार ज्ञान"
+        "en": "Knowledge sees unity, multiplicity, or one fragment as all",
+        "ne": "ज्ञानले एकत्व, अनेकत्व वा एउटै अंशलाई सम्पूर्ण ठान्छ",
+        "hi": "ज्ञान एकत्व, अनेकता या एक अंश को ही पूर्ण मानता है"
       },
       "descs": {
         "en": "Knowledge, the knowable, and the knower impel action; instrument, act, and agent are its threefold basis. Sāttvic knowledge sees one imperishable reality in all beings; rājasic sees separate multiplicities; tāmasic clings blindly to a single fragment as the whole.",
@@ -3572,9 +3577,9 @@
     {
       "range": "18.23–18.25",
       "titles": {
-        "en": "Action under the three guṇas",
-        "ne": "तीन गुणअनुसार कर्म",
-        "hi": "तीन गुणों के अनुसार कर्म"
+        "en": "Duty, desire, or delusion: three kinds of action",
+        "ne": "कर्तव्य, इच्छा वा मोह: कर्मका तीन प्रकार",
+        "hi": "कर्तव्य, इच्छा या मोह: कर्म के तीन प्रकार"
       },
       "descs": {
         "en": "Sāttvic action is prescribed duty without attachment, liking, or hatred; rājasic action is strenuous and driven by desire or ego; tāmasic action begins in delusion, heedless of consequence, loss, harm, or one’s capacity.",
@@ -4030,9 +4035,9 @@
     {
       "range": "18.26–18.28",
       "titles": {
-        "en": "The doer under the three guṇas",
-        "ne": "तीन गुणअनुसार कर्ता",
-        "hi": "तीन गुणों के अनुसार कर्ता"
+        "en": "The agent: steady, driven, or heedless",
+        "ne": "कर्ता: स्थिर, कामनाले प्रेरित वा प्रमादी",
+        "hi": "कर्ता: स्थिर, इच्छाओं से प्रेरित या प्रमादी"
       },
       "descs": {
         "en": "The sāttvic agent is unattached, ego-free, resolute, and steady in success or failure; the rājasic agent is impassioned, greedy, and swayed by joy and grief; the tāmasic agent is unruly, stubborn, deceitful, and slothful.",
@@ -9437,9 +9442,9 @@
     {
       "range": "18.61–18.63",
       "titles": {
-        "en": "Refuge in the heart; now reflect and choose",
-        "ne": "हृदयस्थ प्रभुको शरण; अब विचार गरी छान",
-        "hi": "हृदयस्थ प्रभु की शरण; अब विचार कर चुनो"
+        "en": "The Lord in every heart: take refuge, then choose",
+        "ne": "सबैको हृदयमा प्रभु: शरणमा पर, विचार गर अनि रोज",
+        "hi": "सबके हृदय में प्रभु: शरण लो, सोचो और फिर चुनो"
       },
       "descs": {
         "en": "The Lord abides in every heart, turning all beings as on a wheel through māyā. Take refuge in him with your whole being for supreme peace; then reflect fully on this deepest secret and act as you choose.",
@@ -11265,9 +11270,9 @@
     {
       "range": "18.72–18.73",
       "titles": {
-        "en": "Arjuna has heard; doubt gone, he will act",
-        "ne": "अर्जुनले सुने; संशय हट्यो, अब कर्म गर्नेछन्",
-        "hi": "अर्जुन ने सुना; संशय मिटा, अब कर्म करेंगे"
+        "en": "Kṛṣṇa asks; Arjuna answers, ready to act",
+        "ne": "कृष्ण सोध्नुहुन्छ; अर्जुन कर्म गर्न तत्पर भएर उत्तर दिन्छन्",
+        "hi": "कृष्ण पूछते हैं; अर्जुन कर्म करने को तत्पर होकर उत्तर देते हैं"
       },
       "descs": {
         "en": "Kṛṣṇa asks whether Arjuna listened with one-pointed mind and if his delusion has vanished. Arjuna answers that by grace his delusion is destroyed, memory is restored, doubts are gone—he will act according to his word.",
@@ -11608,9 +11613,9 @@
     {
       "range": "18.74–18.78",
       "titles": {
-        "en": "Sañjaya’s joy and closing assurance",
-        "ne": "सञ्जयको हर्ष र अन्तिम निश्चय",
-        "hi": "संजय का हर्ष और अंतिम निश्चय"
+        "en": "Sañjaya rejoices: where Kṛṣṇa and Arjuna stand, victory abides",
+        "ne": "सञ्जय हर्षित हुन्छन्: जहाँ कृष्ण र अर्जुन छन्, त्यहाँ विजय रहन्छ",
+        "hi": "संजय हर्षित होते हैं: जहाँ कृष्ण और अर्जुन हैं, वहाँ विजय है"
       },
       "descs": {
         "en": "By Vyāsa’s grace Sañjaya heard this wondrous dialogue. Remembering both the words and Hari’s cosmic form fills him with joy; wherever Kṛṣṇa and Arjuna stand, there abide fortune, victory, glory, and firm morality.",

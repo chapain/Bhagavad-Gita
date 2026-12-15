@@ -12,6 +12,11 @@
     "ne": "ईश्वरका दिव्य विभूतिहरू",
     "hi": "ईश्वर की दिव्य विभूतियाँ"
   },
+  "threads": {
+    "en": "Kṛṣṇa reveals himself as the source of all qualities and powers. Arjuna asks how to remember him; hearing of divine glories across life and nature, he praises the boundless source behind them.",
+    "ne": "सबै गुण र विभूतिहरू आफूबाटै उत्पन्न हुन्छन् भनी कृष्ण बताउनुहुन्छ। अर्जुनले उहाँलाई कसरी स्मरण गर्ने भनी सोध्छन्; जीवन, प्रकृति र महान् शक्तिका तेजमा उहाँका विभूति देख्दै अर्जुनले उहाँको असीम स्रोतको स्तुति गर्छन्।",
+    "hi": "कृष्ण बताते हैं कि सभी गुण और विभूतियाँ उन्हीं से आती हैं। अर्जुन पूछते हैं कि उनका स्मरण कैसे करें; जीवन, प्रकृति और महान शक्तियों के वैभव में उनकी विभूतियाँ देखकर अर्जुन उनके असीम स्रोत की स्तुति करते हैं।"
+  },
   "themes": [
     {
       "range": "10.01–10.03",
@@ -1201,9 +1206,9 @@
     {
       "range": "10.08–10.11",
       "titles": {
-        "en": "Loving devotion lights the lamp of wisdom",
-        "ne": "प्रेममय भक्तिले ज्ञानदीप बाल्छ",
-        "hi": "प्रेममय भक्ति ज्ञानदीप जलाती है"
+        "en": "Devotion and the lamp of knowledge",
+        "ne": "भक्ति र ज्ञानको दीप",
+        "hi": "भक्ति और ज्ञान का दीप"
       },
       "descs": {
         "en": "Knowing me as the origin of all, the wise worship me in loving devotion, enlightening one another and rejoicing as they speak of me. To them I give the yoga of discernment and, dwelling within their hearts, dispel ignorance with the shining lamp of knowledge.",
@@ -2487,9 +2492,9 @@
     {
       "range": "10.16–10.18",
       "titles": {
-        "en": "Tell me how to recognise and remember you",
-        "ne": "तपाईंलाई कसरी चिन्ने र सम्झने बताउनुहोस्",
-        "hi": "आपको कैसे पहचानें और स्मरण करें, बताइए"
+        "en": "Tell me your glories; how shall I remember you?",
+        "ne": "आफ्ना विभूतिहरू बताउनुहोस्; म तपाईंलाई कसरी सम्झूँ?",
+        "hi": "अपनी विभूतियाँ बताइए; मैं आपको कैसे स्मरण करूँ?"
       },
       "descs": {
         "en": "Please tell me in full the divine glories by which you pervade these worlds, and the forms in which I should ever meditate on you—for I never tire of hearing your nectar-like words.",
@@ -6209,9 +6214,9 @@
     {
       "range": "10.39–10.42",
       "titles": {
-        "en": "One seed, endless glories; one spark of mine holds the world",
-        "ne": "एउटै बीज, अनन्त विभूति; मेरो एक अंशले जगत् धान्छ",
-        "hi": "एक बीज, अनंत विभूतियाँ; मेरा एक अंश जगत थामता है"
+        "en": "One seed, endless glories; one part sustains the world",
+        "ne": "एउटै बीज, अनन्त विभूति; एक अंशले जगत् धानिन्छ",
+        "hi": "एक बीज, अनंत विभूतियाँ; एक अंश से जगत धरा है"
       },
       "descs": {
         "en": "I am the seed of every being—nothing moving or unmoving exists without me. My divine glories have no end: whatever shines with power, beauty, or majesty springs from a spark of my splendour, and with a single fragment I sustain this entire universe.",

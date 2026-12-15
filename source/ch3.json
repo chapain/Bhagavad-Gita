@@ -12,6 +12,11 @@
     "ne": "निष्काम कर्मको अनुशासन",
     "hi": "निष्काम कर्म का अनुशासन"
   },
+  "threads": {
+    "en": "Arjuna asks why act if wisdom is higher. Kṛṣṇa answers that nature compels action: offer work as sacrifice, serve the world’s welfare without attachment, and master desire and anger, which cloud wisdom.",
+    "ne": "यदि ज्ञान श्रेष्ठ हो भने कर्म किन भन्ने अर्जुनको प्रश्नमा कृष्ण प्रकृतिले सबैलाई कर्ममा लगाउने बताउनुहुन्छ। कर्मलाई यज्ञ ठानी, फलमा नअल्झी लोककल्याणका लागि गर; काम र क्रोधले बुद्धि छोप्न नदेऊ।",
+    "hi": "यदि ज्ञान श्रेष्ठ है तो कर्म क्यों—अर्जुन के इस प्रश्न पर कृष्ण बताते हैं कि प्रकृति सभी को कर्म में लगाती है। कर्म को यज्ञ मानकर, फल में न उलझकर लोककल्याण के लिए करो; काम और क्रोध को बुद्धि ढकने न दो।"
+  },
   "themes": [
     {
       "range": "3.01–3.02",
@@ -1586,9 +1591,9 @@
     {
       "range": "3.10–3.13",
       "titles": {
-        "en": "Sacrifice nourishes all; give back to be freed from sin",
-        "ne": "यज्ञले परस्पर पोषण गर्छ; अर्पेर खाए पापमुक्ति",
-        "hi": "यज्ञ से परस्पर पोषण; अर्पित कर खाने से पापमुक्ति"
+        "en": "Sacrifice and mutual nourishment: give back what you receive",
+        "ne": "यज्ञ र परस्पर पोषण: पाएको अर्पण गर",
+        "hi": "यज्ञ और परस्पर पोषण: जो मिले उसे अर्पित करो"
       },
       "descs": {
         "en": "Prajāpati created beings with sacrifice so gods and mortals nourish one another. Enjoying gifts without giving back is theft; sacrificial remnants free from sin, while cooking for oneself alone eats sin.",
@@ -2785,9 +2790,9 @@
     {
       "range": "3.17–3.21",
       "titles": {
-        "en": "Self-content or not, act unattached for the world’s welfare",
-        "ne": "आत्मतृप्त होऊ वा नहोऊ, लोकहितका लागि अनासक्त कर्म गर",
-        "hi": "आत्मतृप्त हो या न हो, लोकहित के लिए अनासक्त कर्म करो"
+        "en": "Content in the Self; acting for the world’s welfare",
+        "ne": "आत्मामा तृप्ति; लोकहितका लागि कर्म",
+        "hi": "आत्मा में संतोष; लोकहित के लिए कर्म"
       },
       "descs": {
         "en": "One content in the Self has no purpose in action or inaction, yet performing duty unattached leads to the Supreme. Janaka and others attained perfection through action; act for the world’s welfare, for people follow the best.",
@@ -3669,9 +3674,9 @@
     {
       "range": "3.22–3.26",
       "titles": {
-        "en": "Even I act; do not unsettle others",
-        "ne": "म पनि कर्म गर्छु; अरूलाई विचलित नपार",
-        "hi": "मैं भी कर्म करता हूँ; दूसरों को विचलित मत करो"
+        "en": "Kṛṣṇa acts for the world; the wise must not unsettle others",
+        "ne": "कृष्ण लोकहितमा कर्म गर्नुहुन्छ; ज्ञानीले अरूलाई विचलित नपारून्",
+        "hi": "कृष्ण लोकहित में कर्म करते हैं; ज्ञानी दूसरों को विचलित न करें"
       },
       "descs": {
         "en": "I have nothing unattained or left to do in the three worlds, yet I keep acting lest people follow inaction and the worlds perish. Likewise, the wise should act unattached for the maintenance of the world without unsettling attached minds.",
@@ -4504,9 +4509,9 @@
     {
       "range": "3.27–3.30",
       "titles": {
-        "en": "The guṇas act, not ego; offer all work to me",
-        "ne": "गुणले कर्म गर्छन्, अहङ्कारले होइन; कर्म ममा अर्प",
-        "hi": "गुण कर्म करते हैं, अहंकार नहीं; सब कर्म मुझे सौंपो"
+        "en": "Nature’s guṇas act; offer all actions to Kṛṣṇa",
+        "ne": "प्रकृतिका गुणले कर्म गर्छन्; सबै कर्म कृष्णमा अर्पण गर",
+        "hi": "प्रकृति के गुण कर्म करते हैं; सब कर्म कृष्ण को अर्पित करो"
       },
       "descs": {
         "en": "Deluded ego thinks “I am the doer,” while the knower sees nature’s guṇas acting on guṇas and stays unattached. Do not unsettle partial knowers; surrender every action to me and fight free of fever.",
@@ -5140,9 +5145,9 @@
     {
       "range": "3.31–3.32",
       "titles": {
-        "en": "Faith in this teaching frees; fault-finding ruins",
-        "ne": "श्रद्धाले मुक्ति; दोष देख्दा विनाश",
-        "hi": "श्रद्धा से मुक्ति; दोष देखने से विनाश"
+        "en": "Following this teaching frees; rejecting it leads astray",
+        "ne": "यस उपदेशको पालनले मुक्ति; नमान्दा पतन",
+        "hi": "इस उपदेश के पालन से मुक्ति; न मानने से पतन"
       },
       "descs": {
         "en": "Those who steadily follow this teaching with faith, without finding fault, are released even from karma’s bond. Fault-finders who reject it are deluded in all knowledge and lost.",
@@ -5483,9 +5488,9 @@
     {
       "range": "3.33–3.35",
       "titles": {
-        "en": "Follow your own nature and dharma",
-        "ne": "आफ्नै प्रकृति र स्वधर्ममा चल",
-        "hi": "अपनी प्रकृति और स्वधर्म पर चलो"
+        "en": "Nature, attraction and aversion; one’s own dharma",
+        "ne": "प्रकृति, राग र द्वेष; आफ्नो धर्म",
+        "hi": "प्रकृति, राग और द्वेष; अपना धर्म"
       },
       "descs": {
         "en": "Even the wise act according to their own nature; what can restraint accomplish? Do not yield to attraction and aversion regarding the senses—better one’s own imperfect dharma than another’s well performed.",

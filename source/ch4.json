@@ -12,6 +12,11 @@
     "ne": "ज्ञान, कर्म र फलको त्याग",
     "hi": "ज्ञान, कर्म और फल का त्याग"
   },
+  "threads": {
+    "en": "Kṛṣṇa renews the ancient yoga and reveals how divine birth and action remain free from bondage. Of many sacrifices, the sacrifice of knowledge is highest: knowledge burns karma, dispels doubt, and leads the wise to peace.",
+    "ne": "कृष्णले प्राचीन योग पुनः सुनाउँदै आफ्नो दिव्य जन्म र कर्म बन्धनरहित भएको बताउनुहुन्छ। अनेक यज्ञमध्ये ज्ञानयज्ञ श्रेष्ठ छ: ज्ञानले कर्मजन्य बन्धन जलाउँछ, संशय हटाउँछ र शान्तिसाथ कर्म गर्न उठाउँछ।",
+    "hi": "कृष्ण प्राचीन योग फिर सुनाते हुए अपने दिव्य जन्म और कर्म की बन्धनरहित प्रकृति बताते हैं। अनेक यज्ञों में ज्ञानयज्ञ श्रेष्ठ है: ज्ञान कर्मजन्य बन्धन जलाता, संशय मिटाता और शांति से कर्म करने को उठाता है।"
+  },
   "themes": [
     {
       "range": "4.01–4.03",
@@ -558,9 +563,9 @@
     {
       "range": "4.04–4.05",
       "titles": {
-        "en": "Arjuna asks how; I know all our past births",
-        "ne": "अर्जुन ‘कसरी?’ सोध्छन्; म सबै पूर्वजन्म जान्दछु",
-        "hi": "अर्जुन पूछते हैं कैसे; मैं सब पूर्वजन्म जानता हूँ"
+        "en": "Arjuna asks how; Kṛṣṇa knows their past births",
+        "ne": "अर्जुन कसरी भनी सोध्छन्; कृष्ण दुवैका पूर्वजन्म जान्नुहुन्छ",
+        "hi": "अर्जुन पूछते हैं कैसे; कृष्ण दोनों के पूर्वजन्म जानते हैं"
       },
       "descs": {
         "en": "Since Vivasvān was born far earlier, Arjuna asks how this yoga could have been taught to him in the beginning. The answer: many births of mine and yours have passed—I know them all, while you do not.",
@@ -3163,9 +3168,9 @@
     {
       "range": "4.19–4.23",
       "titles": {
-        "en": "Desireless action dissolves without bondage",
-        "ne": "कामनारहित कर्म बन्धनविना विलीन हुन्छ",
-        "hi": "कामनारहित कर्म बिना बंधन विलीन हो जाता है"
+        "en": "Actions free of attachment dissolve",
+        "ne": "आसक्तिरहित कर्म विलीन हुन्छन्",
+        "hi": "आसक्तिरहित कर्म विलीन हो जाते हैं"
       },
       "descs": {
         "en": "Free of craving, resolve, and attachment to results, the wise stay content and even in success or failure. Even while acting they do nothing; offered as sacrifice, their actions dissolve cleanly.",
@@ -4791,9 +4796,9 @@
     {
       "range": "4.29–4.32",
       "titles": {
-        "en": "Breath and diet as sacrifice lead to Brahman and freedom",
-        "ne": "प्राण र आहारसंयम पनि यज्ञ हुन्; यज्ञशेषले मुक्ति दिन्छ",
-        "hi": "प्राण और आहार-संयम भी यज्ञ हैं; यज्ञशेष से मुक्ति मिलती है"
+        "en": "Breath and diet as sacrifice; all sacrifices arise from action",
+        "ne": "प्राण र आहारसंयमको यज्ञ; सबै यज्ञ कर्मबाट उत्पन्न हुन्छन्",
+        "hi": "प्राण और आहार-संयम के यज्ञ; सब यज्ञ कर्म से उत्पन्न होते हैं"
       },
       "descs": {
         "en": "Regulating breath and diet also becomes sacrifice that consumes impurities. Tasting the nectar left from sacrifice leads to Brahman; knowing all sacrifices spring from action brings freedom. Without sacrifice, not even this world is for one.",
@@ -5448,9 +5453,9 @@
     {
       "range": "4.33–4.36",
       "titles": {
-        "en": "Knowledge excels rites; learn from the wise",
-        "ne": "ज्ञानयज्ञ श्रेष्ठ छ; तत्त्वदर्शी गुरुबाट सिक",
-        "hi": "ज्ञानयज्ञ श्रेष्ठ है; तत्त्वदर्शी गुरु से सीखो"
+        "en": "The sacrifice of knowledge; learn from those who see",
+        "ne": "ज्ञानयज्ञ; तत्त्वदर्शीबाट सिक",
+        "hi": "ज्ञानयज्ञ; तत्त्वदर्शियों से सीखो"
       },
       "descs": {
         "en": "Knowledge-sacrifice excels material offering—all action culminates in wisdom. Approach seers of truth with humility, inquiry, and service; the boat of knowledge carries even the worst sinner across.",

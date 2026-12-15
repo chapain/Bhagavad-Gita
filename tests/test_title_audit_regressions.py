@@ -17,9 +17,9 @@ from check_study_structure import TITLE_AUDIT_POINTER, main as study_structure_m
 # JSON so later edits cannot silently undo a reviewed correction.
 CORRECTED_TITLES = {
     "1.01–1.03": {
-        "en": "Dhṛtarāṣṭra asks; Duryodhana surveys the Pāṇḍava ranks",
-        "ne": "धृतराष्ट्रको प्रश्नपछि दुर्योधनले पाण्डव सेना नियाल्छन्",
-        "hi": "धृतराष्ट्र के प्रश्न के बाद दुर्योधन पांडव सेना का निरीक्षण करते हैं",
+        "en": "On the field of dharma: Dhṛtarāṣṭra asks; Duryodhana sees the Pāṇḍava army",
+        "ne": "धर्मक्षेत्रमा धृतराष्ट्रको प्रश्न; दुर्योधनले पाण्डव सेना देख्छन्",
+        "hi": "धर्मक्षेत्र में धृतराष्ट्र का प्रश्न; दुर्योधन पांडव सेना देखते हैं",
     },
     "1.37": {
         "en": "We should not kill our own kin",
@@ -27,9 +27,9 @@ CORRECTED_TITLES = {
         "hi": "अपने कुटुंबियों को नहीं मारना चाहिए",
     },
     "1.45–1.47": {
-        "en": "A great sin—better killed unarmed; Arjuna drops his bow in grief",
-        "ne": "महापाप—निःशस्त्र मारिनु बेस; अर्जुन शोकमा धनुष बिसाउँछन्",
-        "hi": "महापाप—निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं",
+        "en": "Better killed unarmed; Arjuna lays down his bow in grief",
+        "ne": "निःशस्त्र मारिनु बेस; अर्जुन शोकमा धनुष बिसाउँछन्",
+        "hi": "निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं",
     },
     "2.04–2.06": {
         "en": "Arjuna cannot bring himself to fight",
@@ -114,14 +114,14 @@ CORRECTED_TITLES = {
         "hi": "सुख-दुःख, मिट्टी-पत्थर-सोने में समान",
     },
     "18.18–18.22": {
-        "en": "Knowledge under the three guṇas",
-        "ne": "तीन गुणअनुसार ज्ञान",
-        "hi": "तीन गुणों के अनुसार ज्ञान",
+        "en": "Knowledge sees unity, multiplicity, or one fragment as all",
+        "ne": "ज्ञानले एकत्व, अनेकत्व वा एउटै अंशलाई सम्पूर्ण ठान्छ",
+        "hi": "ज्ञान एकत्व, अनेकता या एक अंश को ही पूर्ण मानता है",
     },
     "18.72–18.73": {
-        "en": "Arjuna has heard; doubt gone, he will act",
-        "ne": "अर्जुनले सुने; संशय हट्यो, अब कर्म गर्नेछन्",
-        "hi": "अर्जुन ने सुना; संशय मिटा, अब कर्म करेंगे",
+        "en": "Kṛṣṇa asks; Arjuna answers, ready to act",
+        "ne": "कृष्ण सोध्नुहुन्छ; अर्जुन कर्म गर्न तत्पर भएर उत्तर दिन्छन्",
+        "hi": "कृष्ण पूछते हैं; अर्जुन कर्म करने को तत्पर होकर उत्तर देते हैं",
     },
     "18.17": {
         "en": "Ego-free, he neither kills nor is bound",

@@ -12,13 +12,18 @@
     "ne": "संन्यास र साँचो कर्मयोगी",
     "hi": "संन्यास और सच्चा कर्मयोगी"
   },
+  "threads": {
+    "en": "Renunciation and selfless action both lead to the highest good. The wise act without attachment, see the same Self in all, and find peace through equanimity, self-mastery, and inner joy.",
+    "ne": "संन्यास र अनासक्त कर्म दुवैले परम कल्याण दिन्छन्। ज्ञानी आसक्तिविना कर्म गर्छन्, सबैमा एउटै आत्मा देख्छन् र समता, आत्मसंयम तथा अन्तरानन्दबाट शान्ति पाउँछन्।",
+    "hi": "संन्यास और अनासक्त कर्म दोनों परम कल्याण देते हैं। ज्ञानी आसक्ति बिना कर्म करते हैं, सबमें एक ही आत्मा देखते हैं और समता, आत्मसंयम तथा आंतरिक आनंद से शांति पाते हैं।"
+  },
   "themes": [
     {
       "range": "5.01–5.05",
       "titles": {
-        "en": "Renounce or act? Both reach one goal",
-        "ne": "संन्यास कि कर्मयोग? दुवैको लक्ष्य एउटै",
-        "hi": "संन्यास या कर्मयोग? दोनों का लक्ष्य एक"
+        "en": "Renounce or act? Both lead to the highest good",
+        "ne": "संन्यास कि कर्मयोग? दुवैले परम कल्याणमा पुर्‍याउँछन्",
+        "hi": "संन्यास या कर्मयोग? दोनों परम कल्याण तक पहुँचाते हैं"
       },
       "descs": {
         "en": "Arjuna asks whether renouncing action or practising karma-yoga is better. Both lead to the highest good, karma-yoga excels, and the wise see Sāṅkhya and yoga as one path to the same goal.",
@@ -2466,9 +2471,9 @@
     {
       "range": "5.16–5.18",
       "titles": {
-        "en": "Knowledge shines like the sun, seeing all equally",
-        "ne": "ज्ञान सूर्यझैँ चम्कन्छ र सबैमा समदृष्टि दिन्छ",
-        "hi": "ज्ञान सूर्य की तरह चमकता है और समदृष्टि देता है"
+        "en": "Knowledge shines like the sun; the wise see equally",
+        "ne": "ज्ञान सूर्यझैँ चम्कन्छ; ज्ञानी सबैलाई समान देख्छन्",
+        "hi": "ज्ञान सूर्य की तरह चमकता है; ज्ञानी सबको समान देखते हैं"
       },
       "descs": {
         "en": "When Self-knowledge scatters ignorance, it shines like the sun and frees from return. Thus absorbed in the Supreme, the wise look equally on scholar, cow, elephant, dog, and outcaste alike.",
@@ -4252,9 +4257,9 @@
     {
       "range": "5.27–5.29",
       "titles": {
-        "en": "Still the senses, know me as friend, find peace",
-        "ne": "इन्द्रिय शान्त पार, मलाई मित्र जान र शान्ति पाऊ",
-        "hi": "इंद्रियाँ शांत करो, मुझे मित्र जानो और शांति पाओ"
+        "en": "Still the senses; know the friend of all; find peace",
+        "ne": "इन्द्रिय शान्त पार; सबैका मित्रलाई चिन; शान्ति पाऊ",
+        "hi": "इंद्रियाँ शांत करो; सबके मित्र को जानो; शांति पाओ"
       },
       "descs": {
         "en": "Shutting out external objects, fixing the gaze, balancing the breaths, and freeing the mind of craving, fear, and anger, the sage knows me as enjoyer of sacrifices and friend of all beings—and attains peace.",

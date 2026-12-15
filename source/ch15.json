@@ -12,13 +12,18 @@
     "ne": "पुरुषोत्तम — सबैको मूल",
     "hi": "पुरुषोत्तम — सबका मूल"
   },
+  "threads": {
+    "en": "The upside-down tree points toward the way beyond return; the soul journeys from body to body. Kṛṣṇa is the source of light, nourishment, digestion, memory, and knowledge; the teaching culminates in the Supreme Person.",
+    "ne": "उल्टो वृक्षले पुनरागमन नहुने पदतर्फको मार्ग देखाउँछ; जीव शरीरबाट शरीरमा यात्रा गर्छ। प्रकाश, पोषण, पाचन, स्मृति र ज्ञानका स्रोत कृष्ण हुनुहुन्छ; शिक्षाको अन्त्य पुरुषोत्तमको पहिचानमा हुन्छ।",
+    "hi": "उल्टा वृक्ष उस पद का मार्ग दिखाता है जहाँ से लौटना नहीं; जीव शरीर से शरीर की यात्रा करता है। प्रकाश, पोषण, पाचन, स्मृति और ज्ञान के स्रोत कृष्ण हैं; शिक्षा का चरम पुरुषोत्तम की पहचान है।"
+  },
   "themes": [
     {
       "range": "15.01–15.04",
       "titles": {
-        "en": "Cut the inverted world-tree and seek its source",
-        "ne": "उल्टो संसारवृक्ष काटेर मूल स्रोत खोज",
-        "hi": "उल्टा संसारवृक्ष काटकर मूल स्रोत खोजो"
+        "en": "Cut the upside-down tree; seek the primal Person",
+        "ne": "उल्टो वृक्ष काटेर आदिपुरुषको खोजी गर",
+        "hi": "उल्टे वृक्ष को काटकर आदिपुरुष को खोजो"
       },
       "descs": {
         "en": "The imperishable aśvattha has roots above, branches below and Vedas for leaves. Its branches are nourished by the guṇas; roots bind beings to action. Cut the tree with firm detachment, then seek the primal Person and the goal of no return.",
@@ -1949,9 +1954,9 @@
     {
       "range": "15.12–15.15",
       "titles": {
-        "en": "I sustain world, body, and the heart’s memory",
-        "ne": "जगत्, देह र हृदयको स्मृति म नै धान्छु",
-        "hi": "जगत, देह और हृदय की स्मृति मैं ही थामता हूँ"
+        "en": "Light, nourishment, digestion, and memory—all come from me",
+        "ne": "प्रकाश, पोषण, पाचन र स्मृति—सबै मबाट आउँछन्",
+        "hi": "प्रकाश, पोषण, पाचन और स्मृति—सब मुझसे आते हैं"
       },
       "descs": {
         "en": "The radiance of sun, moon, and fire, earth’s nourishment, digestive fire, and memory, knowledge, and forgetfulness all come from me—seated in every heart as the one to be known through all the Vedas.",
