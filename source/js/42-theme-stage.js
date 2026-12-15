@@ -86,6 +86,10 @@ function stageContentsHtml(ch, ti){
   const ci = DATA.indexOf(ch);
   return `<details class="stage-contents" id="stageToc">
       <summary><span>${esc(L('stage_all_themes').replace('{n}', numL(ch.themes.length)))}</span><span class="stage-chev" aria-hidden="true">▾</span></summary>
+      <section class="stage-thread" aria-labelledby="stageThreadHeading">
+        <h4 class="stage-thread-heading" id="stageThreadHeading">${esc(L('stage_chapter_thread'))}</h4>
+        <p class="stage-thread-copy">${esc(T(ch.threads))}</p>
+      </section>
       <ol class="stage-toc">${ch.themes.map((t, i) =>
         `<li><button type="button" class="stage-toc-btn${i === ti ? ' on' : ''}"${i === ti ? ' aria-current="true"' : ''} onclick="App.views.theme(${ci},${i},true)">` +
         `<span class="toc-rng">${esc(fmtRangeL(t.range))}</span><span class="toc-name">${esc(T(t.titles))}</span></button></li>`).join('')}</ol>

@@ -80,8 +80,11 @@
      no letter-spacing (it has to sit well in Devanagari too), and it lives
      outside the portrait so a step does not re-animate it. */
   .stage-loop{ margin:0; padding-inline:8px; color:var(--ink-soft); font-size:.79rem; line-height:1.55; }
-  /* the escape hatch: every theme by name — one quiet line until asked */
+  /* the escape hatch: chapter thread and every theme by name — one quiet line until asked */
   .stage-contents{ border-top:1px solid var(--line); padding-top:10px; }
+  .stage-thread{ max-width:72ch; margin:10px 2px 14px; padding:0 0 0 12px; border-left:2px solid var(--teal); }
+  .stage-thread-heading{ margin:0 0 4px; color:var(--teal); font:600 .84rem/1.3 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
+  .stage-thread-copy{ margin:0; color:var(--ink-soft); font-family:Georgia,"Noto Serif Devanagari",serif; font-size:.92rem; line-height:1.6; }
   .stage-contents summary{ list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; padding:8px 4px;
                            color:var(--saffron-text); font:600 .86rem/1.25 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
   .stage-contents summary::-webkit-details-marker{ display:none; }

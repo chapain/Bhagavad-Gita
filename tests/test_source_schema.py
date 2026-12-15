@@ -72,6 +72,10 @@ class CanonicalSourceSchemaTests(unittest.TestCase):
                      "chapter 1.names: must contain exactly en/ne/hi")
         self.changed(lambda d: d[0].__setitem__("subs", None),
                      "chapter 1.subs: must be an object with en/ne/hi strings")
+        self.changed(lambda d: d[0]["threads"].pop("hi"),
+                     "chapter 1.threads: must contain exactly en/ne/hi")
+        self.changed(lambda d: d[0]["threads"].__setitem__("ne", " "),
+                     "chapter 1.threads.ne: must be a non-empty string")
         self.changed(lambda d: d[0]["themes"][0]["titles"].__setitem__("hi", " "),
                      "chapter 1 theme 1.titles.hi: must be a non-empty string")
 

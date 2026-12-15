@@ -12,13 +12,18 @@
     "ne": "तीन प्रकारको श्रद्धा",
     "hi": "तीन प्रकार की श्रद्धा"
   },
+  "threads": {
+    "en": "Arjuna asks about worship with faith apart from scripture. Kṛṣṇa shows how faith shapes worship, food, sacrifice, austerity, and giving; Om Tat Sat sanctifies action, while whatever is done without faith is Asat.",
+    "ne": "शास्त्रविधि छोडेर श्रद्धासाथ पूजा गर्नेहरूको गति के हुन्छ भनी अर्जुन सोध्छन्। कृष्ण श्रद्धाले पूजा, भोजन, यज्ञ, तप र दानलाई कसरी आकार दिन्छ बताउनुहुन्छ; ॐ तत् सत्को उच्चारणले कर्म पवित्र हुन्छ, श्रद्धाविनाको कर्म असत् हुन्छ।",
+    "hi": "शास्त्रविधि छोड़कर श्रद्धा से पूजा करने वालों की गति क्या होती है—अर्जुन पूछते हैं। कृष्ण बताते हैं कि श्रद्धा उपासना, भोजन, यज्ञ, तप और दान को कैसे आकार देती है; ॐ तत् सत् कर्म को पवित्र करता है, श्रद्धाहीन कर्म असत् है।"
+  },
   "themes": [
     {
       "range": "17.01–17.03",
       "titles": {
-        "en": "Faith takes three forms, shaped by nature",
-        "ne": "स्वभावअनुसार श्रद्धाका तीन प्रकार",
-        "hi": "स्वभाव के अनुसार श्रद्धा के तीन रूप"
+        "en": "Arjuna asks about faith; Kṛṣṇa explains that it follows one’s nature",
+        "ne": "अर्जुनले श्रद्धाबारे सोध्छन्; कृष्णले यो आफ्नै स्वभावअनुसार हुन्छ भनी बताउनुहुन्छ",
+        "hi": "अर्जुन श्रद्धा के बारे में पूछते हैं; कृष्ण बताते हैं कि यह अपने स्वभाव के अनुसार होती है"
       },
       "descs": {
         "en": "Arjuna asks about those who worship with faith while setting aside scripture’s rule. The reply: faith is threefold—sāttvic, rājasic, or tāmasic—and follows each person’s nature; one is what one’s faith is.",
@@ -2605,9 +2610,9 @@
     {
       "range": "17.17–17.19",
       "titles": {
-        "en": "Three kinds of austerity",
-        "ne": "तपका तीन प्रकार",
-        "hi": "तपस्या के तीन प्रकार"
+        "en": "Austerity without reward, for display, or to harm",
+        "ne": "फलको आशाविना, देखावाका लागि वा हानि पुर्‍याउन गरिने तप",
+        "hi": "फल की इच्छा बिना, दिखावे के लिए, या हानि पहुँचाने के लिए किया गया तप"
       },
       "descs": {
         "en": "Practised with supreme faith and no desire for fruit, austerity is sāttvic; done for honour and display, rājasic; driven by blind obstinacy to harm oneself or another, tāmasic.",
@@ -3084,9 +3089,9 @@
     {
       "range": "17.20–17.22",
       "titles": {
-        "en": "Three kinds of giving",
-        "ne": "दानका तीन प्रकार",
-        "hi": "दान के तीन प्रकार"
+        "en": "Giving without return, for reward, or with contempt",
+        "ne": "प्रतिफल नचाही, फलको आशाले वा तिरस्कारपूर्वक दिइने दान",
+        "hi": "प्रतिफल की अपेक्षा बिना, फल की इच्छा से, या तिरस्कारपूर्वक दिया गया दान"
       },
       "descs": {
         "en": "Sāttvic giving is offered to a worthy recipient at the right time and place expecting nothing back; rājasic giving seeks return or feels reluctant; tāmasic giving is disrespectful and contemptuous.",

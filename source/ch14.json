@@ -12,13 +12,18 @@
     "ne": "तीन गुण र तिनलाई पार गर्ने पुरुष",
     "hi": "तीन गुण और उन्हें पार करने वाला पुरुष"
   },
+  "threads": {
+    "en": "From the great womb, Kṛṣṇa sows the seed of all beings. The three guṇas bind and shape action and destiny, but one who sees beyond them—steady in equanimity and devotion—reaches Brahman.",
+    "ne": "महद्ब्रह्मलाई गर्भ बनाई कृष्ण सबै प्राणीको बीज राख्नुहुन्छ। तीन गुणले आत्मालाई बाँधेर कर्म र गति निर्धारण गर्छन्; तिनलाई पार गरी साक्षीभावमा रहने, समभावी र अनन्य भक्त व्यक्ति ब्रह्म प्राप्त गर्छ।",
+    "hi": "महद्ब्रह्म को गर्भ बनाकर कृष्ण सब प्राणियों का बीज रखते हैं। तीन गुण आत्मा को बाँधकर कर्म और गति तय करते हैं; उनसे परे साक्षीभावी व्यक्ति समता और अनन्य भक्ति से ब्रह्म को प्राप्त होता है।"
+  },
   "themes": [
     {
       "range": "14.01–14.04",
       "titles": {
-        "en": "Supreme knowledge; great Brahman is womb, I give the seed",
-        "ne": "सर्वोच्च ज्ञान; महद्ब्रह्म मेरो गर्भ, म बीजदाता पिता",
-        "hi": "सर्वोच्च ज्ञान; महद्ब्रह्म मेरा गर्भ, मैं बीजदाता पिता"
+        "en": "Supreme knowledge: great Brahman is the womb; I give the seed",
+        "ne": "परम ज्ञान: महद्ब्रह्म गर्भ हो; म बीज राख्छु",
+        "hi": "परम ज्ञान: महद्ब्रह्म गर्भ है; मैं बीज रखता हूँ"
       },
       "descs": {
         "en": "This supreme knowledge leads sages to unity with my being, freed from birth at creation and turmoil at dissolution. Great Brahman is my womb, in which I place the seed—I am the seed-giving father of all forms.",
@@ -3112,9 +3117,9 @@
     {
       "range": "14.21–14.25",
       "titles": {
-        "en": "Arjuna asks; the marks of one beyond the guṇas",
-        "ne": "अर्जुन सोध्छन्; गुणातीतका लक्षण र आचरण",
-        "hi": "अर्जुन पूछते हैं; गुणातीत के लक्षण और आचरण"
+        "en": "Arjuna asks; Kṛṣṇa describes the marks of one beyond the guṇas",
+        "ne": "अर्जुन सोध्छन्; कृष्ण गुणहरूभन्दा पर पुगेको पुरुषका लक्षण बताउनुहुन्छ",
+        "hi": "अर्जुन पूछते हैं; कृष्ण गुणों से परे पुरुष के लक्षण बताते हैं"
       },
       "descs": {
         "en": "Arjuna asks: O Lord, by what marks is one beyond the three guṇas known, how does he act, and how does he cross them? The answer: neither hating nor craving light, activity, or delusion, seated like a witness—equal in joy and pain, gold and stone, praise and blame.",

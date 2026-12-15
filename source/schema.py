@@ -8,7 +8,7 @@ records without running the full site generator.
 import re
 
 LANGS = ("en", "ne", "hi")
-CHAPTER_KEYS = {"num", "deva", "verses", "names", "subs", "themes", "colophon"}
+CHAPTER_KEYS = {"num", "deva", "verses", "names", "subs", "threads", "themes", "colophon"}
 THEME_KEYS = {"range", "titles", "descs", "parts"}
 PART_KEYS = {"range", "titles", "descs", "sutras"}
 VERSE_KEYS = {"n", "d", "t", "flow", "lits", "paras"}
@@ -125,6 +125,7 @@ def validate_chapters(chapters):
         nonempty_text(chapter.get("deva"), f"{where}.deva")
         language_map(chapter.get("names"), f"{where}.names")
         language_map(chapter.get("subs"), f"{where}.subs")
+        language_map(chapter.get("threads"), f"{where}.threads")
 
         colophon = chapter.get("colophon")
         if exact_object(colophon, {"deva", "iast"}, f"{where}.colophon"):

@@ -12,13 +12,18 @@
     "ne": "ध्यान र मनको नियन्त्रण",
     "hi": "ध्यान और मन का नियंत्रण"
   },
+  "threads": {
+    "en": "Yoga begins with disciplined action and self-mastery, matures in meditation, and finds joy in the Self. When Arjuna fears the restless mind and asks what becomes of a fallen yogi, Kṛṣṇa teaches practice and dispassion, assures him no sincere effort is lost, and praises devotion.",
+    "ne": "योग अनुशासित कर्म र आत्मसंयमबाट सुरु हुन्छ, ध्यानमा परिपक्व भई आत्मानन्दमा पुग्छ। चञ्चल मन र योगबाट च्युत योगीको गतिबारे अर्जुनले सोध्दा कृष्ण भन्नुहुन्छ: अभ्यास र वैराग्यले मन वशमा हुन्छ, सच्चा प्रयास खेर जाँदैन र भक्तियोगी श्रेष्ठ हुन्छ।",
+    "hi": "योग अनुशासित कर्म और आत्मसंयम से शुरू होकर ध्यान में परिपक्व होता और आत्मानंद में ठहरता है। अर्जुन चंचल मन और योग से च्युत योगी की गति के बारे में पूछते हैं; कृष्ण कहते हैं कि अभ्यास और वैराग्य से मन संयत होता है, कोई सच्चा प्रयास व्यर्थ नहीं जाता और भक्तियोगी श्रेष्ठ है."
+  },
   "themes": [
     {
       "range": "6.01–6.04",
       "titles": {
-        "en": "Selfless action starts the ascent in yoga",
-        "ne": "निष्काम कर्मले योगको आरोहण सुरु गर्छ",
-        "hi": "निष्काम कर्म योग का आरोहण आरंभ करता है"
+        "en": "Action and renunciation: the ascent in yoga",
+        "ne": "कर्म र संन्यास: योगमा आरोहण",
+        "hi": "कर्म और संन्यास: योग में आरोहण"
       },
       "descs": {
         "en": "Acting without clinging to fruit makes one both renouncer and yogi—true renunciation drops selfish resolve, not mere ritual fire. Action lifts the beginner; serenity sustains one who has climbed.",
@@ -2445,9 +2450,9 @@
     {
       "range": "6.16–6.19",
       "titles": {
-        "en": "Balance in life steadies the windless lamp",
-        "ne": "सन्तुलित जीवन र हावाविनाको स्थिर दीपक",
-        "hi": "संतुलित जीवन और वायुरहित स्थिर दीपक"
+        "en": "Moderation in life; the mind like a windless lamp",
+        "ne": "जीवनमा संयम; मन हावारहित स्थानको दीपकझैँ",
+        "hi": "जीवन में संयम; मन वायुरहित स्थान के दीपक जैसा"
       },
       "descs": {
         "en": "Yoga is not for extremes of eating or fasting, sleeping or waking. Moderation in food, recreation, work, and rest ends sorrow—the trained mind rests in the Self like a lamp sheltered from wind.",
@@ -3808,9 +3813,9 @@
     {
       "range": "6.24–6.28",
       "titles": {
-        "en": "Bring the wandering mind back to bliss in Brahman",
-        "ne": "भड्किने मनलाई बिस्तारै फर्काएर ब्रह्मानन्द पाऊ",
-        "hi": "भटकते मन को धीरे-धीरे लौटाकर ब्रह्मानंद पाओ"
+        "en": "Bring the wandering mind back; find joy in Brahman",
+        "ne": "भड्किने मनलाई फर्काऊ; ब्रह्ममा आनन्द पाऊ",
+        "hi": "भटकते मन को लौटाओ; ब्रह्म में आनंद पाओ"
       },
       "descs": {
         "en": "Drop all desires born of resolve and guide the mind slowly to rest. Whenever the restless mind wanders, gently bring it back to the Self; steady practice stills passion and opens endless joy in Brahman.",
@@ -5594,9 +5599,9 @@
     {
       "range": "6.35–6.36",
       "titles": {
-        "en": "Master the mind through practice and restraint",
-        "ne": "अभ्यास, वैराग्य र आत्मसंयमले मन वशमा",
-        "hi": "अभ्यास, वैराग्य और आत्मसंयम से मन वश में"
+        "en": "The mind is restrained by practice and dispassion",
+        "ne": "अभ्यास र वैराग्यले मन वशमा आउँछ",
+        "hi": "अभ्यास और वैराग्य से मन वश में आता है"
       },
       "descs": {
         "en": "Undoubtedly the mind is hard to curb, yet it yields to steady practice and detachment. Yoga is hard for the unrestrained, but attainable by the self-controlled who strive by the right means.",
@@ -7244,9 +7249,9 @@
     {
       "range": "6.45–6.47",
       "titles": {
-        "en": "Perseverance ripens into wholehearted devotion",
-        "ne": "निरन्तर साधनाबाट पूर्ण भक्तितिर",
-        "hi": "निरंतर साधना से पूर्ण भक्ति की ओर"
+        "en": "Through many births, the yogi perseveres; the devoted yogi excels",
+        "ne": "अनेक जन्मसम्म योगी प्रयत्न गर्छ; भक्तियोगी श्रेष्ठ हुन्छ",
+        "hi": "अनेक जन्मों तक योगी प्रयत्न करता है; भक्तियोगी श्रेष्ठ है"
       },
       "descs": {
         "en": "Striving across many births purifies and perfects the yogi, who surpasses ascetics, scholars, and ritualists. Therefore be a yogi—and highest of all is the one who worships me with faith and an absorbed heart.",

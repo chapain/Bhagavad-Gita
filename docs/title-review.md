@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-13, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-15, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -865,11 +865,14 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (1)
+### name-not-in-verse — first person: the verse is spoken by this person (4)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t2 | Duryodhana names the warriors of both armies | 1.04–1.09 | ☐ | ☐ | ☐ |
+|  | 3.t7 | Kṛṣṇa acts for the world; the wise must not unsettle others | 3.22–3.26 | ☐ | ☐ | ☐ |
+|  | 3.t8 | Nature’s guṇas act; offer all actions to Kṛṣṇa | 3.27–3.30 | ☐ | ☐ | ☐ |
+|  | 11.t9 | Arjuna asks forgiveness for his familiarity | 11.41–11.44 | ☐ | ☐ | ☐ |
 
 ### name-not-in-verse — theme summary across 2 verses: check the scene (1)
 

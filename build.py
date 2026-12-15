@@ -26,7 +26,7 @@ It runs, in order:
     2g. source/check_study_structure.py  approved story maps and verse titles
     2h. tests/  mutation/regression checks for canonical chapter schema, study
         structure and translations (including checker failure proofs)
-    3. run_gita_app.js        1030 assertions on the compact built document (needs node)
+    3. run_gita_app.js        1032 assertions on the compact built document (needs node)
     3a. tests/test_progress_maps.js  saved-learning map migration (needs node)
     3b. tests/test_learn_restore_map.js  a saved learn position is only replayed
         under the theme map it was saved with (needs node)
@@ -36,7 +36,7 @@ It runs, in order:
     3d. tests/test_theme_stage_navigation.js  the chapter's 189 themes render one at a time and loop (needs node)
     3e. tests/test_touch_feedback.js  touch feedback and release (needs node)
     3f. tests/test_reader_tools.js  reader controls and syllable counts (needs node)
-    4. browser_checks.py      425 live-browser checks over http (416 over file://): behaviour
+    4. browser_checks.py      428 live-browser checks over http (419 over file://): behaviour
                               plus per-context error capture and desktop/light-dark axe sweeps (needs playwright)
     5. source/check_artifact_drift.py  that the COMMIT reproduces itself: every
                                generated artifact matches its committed copy, so

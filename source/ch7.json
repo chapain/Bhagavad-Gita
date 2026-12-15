@@ -12,6 +12,11 @@
     "ne": "ईश्वरको ज्ञान र उहाँलाई पाउने मार्ग",
     "hi": "ईश्वर का ज्ञान और उन्हें पाने का मार्ग"
   },
+  "threads": {
+    "en": "Kṛṣṇa reveals his lower and higher natures, the divine thread sustaining all. Few know him truly; those who take refuge cross māyā, and the wise recognize Vāsudeva as all.",
+    "ne": "कृष्णले आफ्नो अपरा र परा प्रकृति तथा सबैलाई धारण गर्ने दिव्य सूत्र बताउनुहुन्छ। थोरैले मात्र उहाँलाई यथार्थ चिन्छन्; शरण लिएर माया तर्ने र वासुदेव नै सबै हुन् भनी जान्ने ज्ञानी उहाँलाई प्रिय छन्।",
+    "hi": "कृष्ण अपनी अपरा और परा प्रकृति तथा सबको धारण करने वाले दिव्य सूत्र को प्रकट करते हैं। बहुत कम लोग उन्हें तत्त्वतः जानते हैं; शरण लेकर माया पार करने वाले और वासुदेव को ही सब जानने वाले ज्ञानी उन्हें प्रिय हैं।"
+  },
   "themes": [
     {
       "range": "7.01–7.03",
@@ -1837,9 +1842,9 @@
     {
       "range": "7.12–7.15",
       "titles": {
-        "en": "Beyond the three guṇas; refuge in me crosses my māyā",
-        "ne": "तीन गुणभन्दा पर म; मेरो शरणले मात्र गुणमयी माया पार हुन्छ",
-        "hi": "तीनों गुणों से परे मैं; मेरी शरण से ही गुणमयी माया पार होती है"
+        "en": "Beyond the three guṇas; taking refuge, one crosses māyā",
+        "ne": "तीन गुणभन्दा पर; शरण लिएर मायालाई पार गरिन्छ",
+        "hi": "तीन गुणों से परे; शरण लेकर माया पार होती है"
       },
       "descs": {
         "en": "The three guṇa-states spring from me, yet delude the world from knowing me beyond them. My divine māyā is hard to cross: those who take refuge in me cross it, while the deluded and evildoers turn away.",
@@ -3207,9 +3212,9 @@
     {
       "range": "7.20–7.23",
       "titles": {
-        "en": "Worship of other gods brings finite fruit; mine reach me",
-        "ne": "अन्य देवताको उपासनाको फल सीमित; मेरा भक्त ममै पुग्छन्",
-        "hi": "अन्य देवताओं की उपासना का फल सीमित; मेरे भक्त मुझको ही पाते हैं"
+        "en": "Other gods, finite fruits; my devotees come to me",
+        "ne": "अन्य देवता, नश्वर फल; मेरा भक्त मलाई प्राप्त हुन्छन्",
+        "hi": "अन्य देवता, नश्वर फल; मेरे भक्त मुझे प्राप्त होते हैं"
       },
       "descs": {
         "en": "Desires pull people toward other deities. I steady their faith and ordain the rewards they seek, yet those fruits are finite—while my devotees come to me.",
@@ -3906,9 +3911,9 @@
     {
       "range": "7.24–7.27",
       "titles": {
-        "en": "Veiled by yoga-māyā and duality, the world knows me not",
-        "ne": "योगमाया र राग-द्वेषको मोहले संसारले अजन्मा मलाई चिन्दैन",
-        "hi": "योगमाया और राग-द्वेष के मोह से संसार अजन्मा मुझे नहीं जानता"
+        "en": "Veiled by yoga-māyā; the world deluded by duality",
+        "ne": "योगमायाले आच्छादित; द्वन्द्वले संसार मोहित",
+        "hi": "योगमाया से आवृत; द्वंद्व से संसार मोहित"
       },
       "descs": {
         "en": "The unwise, not knowing my imperishable higher nature, think of me, the unmanifest, as having become manifest. Veiled by yoga-māyā, I am not manifest to all; desire and aversion delude beings from birth.",
