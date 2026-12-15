@@ -1235,8 +1235,8 @@
           "sutras": [
             {
               "n": "17.08",
-              "d": "आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः । रस्याः स्निग्धाः स्थिरा हृद्याः आहाराः सात्त्विकप्रियाः",
-              "t": "āyuḥsattvabalārogyasukhaprītivivardhanāḥ । rasyāḥ snigdhāḥ sthirā hṛdyāḥ āhārāḥ sāttvikapriyāḥ",
+              "d": "आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः । रस्याः स्निग्धाः स्थिरा हृद्या आहाराः सात्त्विकप्रियाः",
+              "t": "āyuḥsattvabalārogyasukhaprītivivardhanāḥ । rasyāḥ snigdhāḥ sthirā hṛdyā āhārāḥ sāttvikapriyāḥ",
               "flow": [
                 {
                   "k": "p",
@@ -1305,8 +1305,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "रस्याः स्निग्धाः स्थिरा हृद्याः",
-                  "t": "rasyāḥ snigdhāḥ sthirā hṛdyāḥ",
+                  "d": "रस्याः स्निग्धाः स्थिरा हृद्या",
+                  "t": "rasyāḥ snigdhāḥ sthirā hṛdyā",
                   "n": 8,
                   "words": [
                     [
@@ -1392,8 +1392,8 @@
           "sutras": [
             {
               "n": "17.09",
-              "d": "कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः । आहारा राजसस्येष्टाः दुःखशोकामयप्रदाः",
-              "t": "kaṭvamlalavaṇātyuṣṇatīkṣṇarūkṣavidāhinaḥ । āhārā rājasasyeṣṭāḥ duḥkhaśokāmayapradāḥ",
+              "d": "कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः । आहारा राजसस्येष्टा दुःखशोकामयप्रदाः",
+              "t": "kaṭvamlalavaṇātyuṣṇatīkṣṇarūkṣavidāhinaḥ । āhārā rājasasyeṣṭā duḥkhaśokāmayapradāḥ",
               "flow": [
                 {
                   "k": "p",
@@ -1462,8 +1462,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "आहारा राजसस्येष्टाः",
-                  "t": "āhārā rājasasyeṣṭāḥ",
+                  "d": "आहारा राजसस्येष्टा",
+                  "t": "āhārā rājasasyeṣṭā",
                   "n": 8,
                   "words": [
                     [
@@ -3444,13 +3444,13 @@
           "sutras": [
             {
               "n": "17.22",
-              "d": "अदेशकाले यद्दानं अपात्रेभ्यश्च दीयते । असत्कृतमवज्ञातं तत्तामसमुदाहृतम्",
-              "t": "adeśakāle yaddānaṃ apātrebhyaśca dīyate । asatkṛtamavajñātaṃ tattāmasamudāhṛtam",
+              "d": "अदेशकाले यद्दानमपात्रेभ्यश्च दीयते । असत्कृतमवज्ञातं तत्तामसमुदाहृतम्",
+              "t": "adeśakāle yaddānamapātrebhyaśca dīyate । asatkṛtamavajñātaṃ tattāmasamudāhṛtam",
               "flow": [
                 {
                   "k": "p",
-                  "d": "अदेशकाले यद्दानं",
-                  "t": "adeśakāle yaddānaṃ",
+                  "d": "अदेशकाले यद्दानम्",
+                  "t": "adeśakāle yaddānam",
                   "n": 8,
                   "words": [
                     [

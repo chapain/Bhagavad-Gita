@@ -512,8 +512,8 @@
           "sutras": [
             {
               "n": "18.04",
-              "d": "निश्चयं शृणु मे तत्र त्यागे भरतसत्तम । त्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्तितः",
-              "t": "niścayaṃ śṛṇu me tatra tyāge bharatasattama । tyāgo hi puruṣavyāghra trividhaḥ saṃprakīrtitaḥ",
+              "d": "निश्चयं शृणु मे तत्र त्यागे भरतसत्तम । त्यागो हि पुरुषव्याघ्र त्रिविधः सम्प्रकीर्तितः",
+              "t": "niścayaṃ śṛṇu me tatra tyāge bharatasattama । tyāgo hi puruṣavyāghra trividhaḥ samprakīrtitaḥ",
               "flow": [
                 {
                   "k": "p",
@@ -604,8 +604,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "त्रिविधः संप्रकीर्तितः",
-                  "t": "trividhaḥ saṃprakīrtitaḥ",
+                  "d": "त्रिविधः सम्प्रकीर्तितः",
+                  "t": "trividhaḥ samprakīrtitaḥ",
                   "n": 8,
                   "words": [
                     [
@@ -616,8 +616,8 @@
                       "त्रिविध"
                     ],
                     [
-                      "संप्रकीर्तितः",
-                      "saṁprakīrtitaḥ",
+                      "सम्प्रकीर्तितः",
+                      "samprakīrtitaḥ",
                       "is declared",
                       "घोषणा गरिएको",
                       "घोषित"
@@ -1983,8 +1983,8 @@
           "sutras": [
             {
               "n": "18.13",
-              "d": "पञ्चैतानि महाबाहो कारणानि निबोध मे । सांख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम्",
-              "t": "pañcaitāni mahābāho kāraṇāni nibodha me । sāṃkhye kṛtānte proktāni siddhaye sarvakarmaṇām",
+              "d": "पञ्चैतानि महाबाहो कारणानि निबोध मे । साङ्ख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम्",
+              "t": "pañcaitāni mahābāho kāraṇāni nibodha me । sāṅkhye kṛtānte proktāni siddhaye sarvakarmaṇām",
               "flow": [
                 {
                   "k": "p",
@@ -2046,13 +2046,13 @@
                 },
                 {
                   "k": "p",
-                  "d": "सांख्ये कृतान्ते प्रोक्तानि",
-                  "t": "sāṃkhye kṛtānte proktāni",
+                  "d": "साङ्ख्ये कृतान्ते प्रोक्तानि",
+                  "t": "sāṅkhye kṛtānte proktāni",
                   "n": 8,
                   "words": [
                     [
-                      "सांख्ये",
-                      "sāṁkhye",
+                      "साङ्ख्ये",
+                      "sāṅkhye",
                       "in the philosophy",
                       "दर्शनमा",
                       "दर्शन में"
@@ -2611,8 +2611,8 @@
           "sutras": [
             {
               "n": "18.17",
-              "d": "यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते । हत्वापि स इमांल्लोकान्न हन्ति न निबध्यते",
-              "t": "yasya nāhaṃkṛto bhāvo buddhiryasya na lipyate । hatvāpi sa imāṃllokānna hanti na nibadhyate",
+              "d": "यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते । हत्वापि स इमाँल्लोकान्न हन्ति न निबध्यते",
+              "t": "yasya nāhaṃkṛto bhāvo buddhiryasya na lipyate । hatvāpi sa imām̐llokānna hanti na nibadhyate",
               "flow": [
                 {
                   "k": "p",
@@ -2688,8 +2688,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "हत्वापि स इमांल्लोकान्",
-                  "t": "hatvāpi sa imāṃllokān",
+                  "d": "हत्वापि स इमाँल्लोकान्",
+                  "t": "hatvāpi sa imām̐llokān",
                   "n": 8,
                   "words": [
                     [
@@ -2954,8 +2954,8 @@
           "sutras": [
             {
               "n": "18.19",
-              "d": "ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः । प्रोच्यते गुणसंख्याने यथावच्छृणु तान्यपि",
-              "t": "jñānaṃ karma ca kartā ca tridhaiva guṇabhedataḥ । procyate guṇasaṃkhyāne yathāvacchṛṇu tānyapi",
+              "d": "ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः । प्रोच्यते गुणसङ्ख्याने यथावच्छृणु तान्यपि",
+              "t": "jñānaṃ karma ca kartā ca tridhaiva guṇabhedataḥ । procyate guṇasaṅkhyāne yathāvacchṛṇu tānyapi",
               "flow": [
                 {
                   "k": "p",
@@ -3031,8 +3031,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "प्रोच्यते गुणसंख्याने",
-                  "t": "procyate guṇasaṃkhyāne",
+                  "d": "प्रोच्यते गुणसङ्ख्याने",
+                  "t": "procyate guṇasaṅkhyāne",
                   "n": 8,
                   "words": [
                     [
@@ -3043,8 +3043,8 @@
                       "कहा जाता है"
                     ],
                     [
-                      "गुणसंख्याने",
-                      "guṇasaṁkhyāne",
+                      "गुणसङ्ख्याने",
+                      "guṇasaṅkhyāne",
                       "in the enumeration of the guṇas",
                       "गुणको गणनामा",
                       "गुणों की गणना में"
@@ -3733,8 +3733,8 @@
           "sutras": [
             {
               "n": "18.24",
-              "d": "यत्तु कामेप्सुना कर्म साहंकारेण वा पुनः । क्रियते बहुलायासं तद्राजसमुदाहृतम्",
-              "t": "yattu kāmepsunā karma sāhaṃkāreṇa vā punaḥ । kriyate bahulāyāsaṃ tadrājasamudāhṛtam",
+              "d": "यत्तु कामेप्सुना कर्म साहङ्कारेण वा पुनः । क्रियते बहुलायासं तद्राजसमुदाहृतम्",
+              "t": "yattu kāmepsunā karma sāhaṅkāreṇa vā punaḥ । kriyate bahulāyāsaṃ tadrājasamudāhṛtam",
               "flow": [
                 {
                   "k": "p",
@@ -3774,13 +3774,13 @@
                 },
                 {
                   "k": "p",
-                  "d": "साहंकारेण वा पुनः",
-                  "t": "sāhaṃkāreṇa vā punaḥ",
+                  "d": "साहङ्कारेण वा पुनः",
+                  "t": "sāhaṅkāreṇa vā punaḥ",
                   "n": 8,
                   "words": [
                     [
-                      "साहंकारेण",
-                      "sāhaṁkāreṇa",
+                      "साहङ्कारेण",
+                      "sāhaṅkāreṇa",
                       "with ego",
                       "अहंकारसहित",
                       "अहंकार सहित"
@@ -4471,8 +4471,8 @@
           "sutras": [
             {
               "n": "18.29",
-              "d": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु । प्रोच्यमानमशेषेण पृथक्त्वेन धनंजय",
-              "t": "buddherbhedaṃ dhṛteścaiva guṇatastrividhaṃ śṛṇu । procyamānamaśeṣeṇa pṛthaktvena dhanaṃjaya",
+              "d": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु । प्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय",
+              "t": "buddherbhedaṃ dhṛteścaiva guṇatastrividhaṃ śṛṇu । procyamānamaśeṣeṇa pṛthaktvena dhanañjaya",
               "flow": [
                 {
                   "k": "p",
@@ -4570,8 +4570,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "पृथक्त्वेन धनंजय",
-                  "t": "pṛthaktvena dhanaṃjaya",
+                  "d": "पृथक्त्वेन धनञ्जय",
+                  "t": "pṛthaktvena dhanañjaya",
                   "n": 8,
                   "words": [
                     [
@@ -4582,8 +4582,8 @@
                       "पृथक्-पृथक्"
                     ],
                     [
-                      "धनंजय",
-                      "dhanaṁjaya",
+                      "धनञ्जय",
+                      "dhanañjaya",
                       "O Dhanañjaya",
                       "हे धनञ्जय",
                       "हे धनंजय"
@@ -6414,8 +6414,8 @@
           "sutras": [
             {
               "n": "18.41",
-              "d": "ब्राह्मणक्षत्रियविशां शूद्राणां च परंतप । कर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणैः",
-              "t": "brāhmaṇakṣatriyaviśāṃ śūdrāṇāṃ ca paraṃtapa । karmāṇi pravibhaktāni svabhāvaprabhavairguṇaiḥ",
+              "d": "ब्राह्मणक्षत्रियविशां शूद्राणां च परन्तप । कर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणैः",
+              "t": "brāhmaṇakṣatriyaviśāṃ śūdrāṇāṃ ca parantapa । karmāṇi pravibhaktāni svabhāvaprabhavairguṇaiḥ",
               "flow": [
                 {
                   "k": "p",
@@ -6434,8 +6434,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "शूद्राणां च परंतप",
-                  "t": "śūdrāṇāṃ ca paraṃtapa",
+                  "d": "शूद्राणां च परन्तप",
+                  "t": "śūdrāṇāṃ ca parantapa",
                   "n": 8,
                   "words": [
                     [
@@ -6453,8 +6453,8 @@
                       "और"
                     ],
                     [
-                      "परंतप",
-                      "paraṁtapa",
+                      "परन्तप",
+                      "parantapa",
                       "O scorcher of foes",
                       "हे परन्तप",
                       "हे परंतप"
@@ -8195,18 +8195,18 @@
           "sutras": [
             {
               "n": "18.53",
-              "d": "अहंकारं बलं दर्पं कामं क्रोधं परिग्रहम् । विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते",
-              "t": "ahaṃkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ parigraham । vimucya nirmamaḥ śānto brahmabhūyāya kalpate",
+              "d": "अहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहम् । विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते",
+              "t": "ahaṅkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ parigraham । vimucya nirmamaḥ śānto brahmabhūyāya kalpate",
               "flow": [
                 {
                   "k": "p",
-                  "d": "अहंकारं बलं दर्पं",
-                  "t": "ahaṃkāraṃ balaṃ darpaṃ",
+                  "d": "अहङ्कारं बलं दर्पं",
+                  "t": "ahaṅkāraṃ balaṃ darpaṃ",
                   "n": 8,
                   "words": [
                     [
-                      "अहंकारम्",
-                      "ahaṁkāram",
+                      "अहङ्कारम्",
+                      "ahaṅkāram",
                       "ego",
                       "अहंकार",
                       "अहंकार"
@@ -8961,7 +8961,7 @@
           "sutras": [
             {
               "n": "18.58",
-              "d": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि । अथ चेत्त्वमहंकारान्न श्रोष्यसि विनङ्क्ष्यसि",
+              "d": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि । अथ चेत्त्वमहङ्कारान्न श्रोष्यसि विनङ्क्ष्यसि",
               "t": "maccittaḥ sarvadurgāṇi matprasādāttariṣyasi । atha cettvamahaṃkārānna śroṣyasi vinaṅkṣyasi",
               "flow": [
                 {
@@ -9010,7 +9010,7 @@
                 },
                 {
                   "k": "p",
-                  "d": "अथ चेत्त्वमहंकारान्",
+                  "d": "अथ चेत्त्वमहङ्कारान्",
                   "t": "atha cettvamahaṃkārān",
                   "n": 8,
                   "words": [
@@ -9036,7 +9036,7 @@
                       "तू"
                     ],
                     [
-                      "अहंकारात्",
+                      "अहङ्कारात्",
                       "ahaṁkārāt",
                       "from ego",
                       "अहंकारबाट",
@@ -9119,13 +9119,13 @@
           "sutras": [
             {
               "n": "18.59",
-              "d": "यदहंकारमाश्रित्य न योत्स्य इति मन्यसे । मिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति",
-              "t": "yadahaṃkāramāśritya na yotsya iti manyase । mithyaiṣa vyavasāyaste prakṛtistvāṃ niyokṣyati",
+              "d": "यदहङ्कारमाश्रित्य न योत्स्य इति मन्यसे । मिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति",
+              "t": "yadahaṅkāramāśritya na yotsya iti manyase । mithyaiṣa vyavasāyaste prakṛtistvāṃ niyokṣyati",
               "flow": [
                 {
                   "k": "p",
-                  "d": "यदहंकारमाश्रित्य",
-                  "t": "yadahaṃkāramāśritya",
+                  "d": "यदहङ्कारमाश्रित्य",
+                  "t": "yadahaṅkāramāśritya",
                   "n": 8,
                   "words": [
                     [
@@ -9136,8 +9136,8 @@
                       "यदि"
                     ],
                     [
-                      "अहंकारम्",
-                      "ahaṁkāram",
+                      "अहङ्कारम्",
+                      "ahaṅkāram",
                       "on ego",
                       "अहंकार",
                       "अहंकार"

@@ -226,8 +226,8 @@
           "sutras": [
             {
               "n": "12.02",
-              "d": "श्रीभगवानुवाच । मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते । श्रद्धया परयोपेताः ते मे युक्ततमा मताः",
-              "t": "śrībhagavānuvāca । mayyāveśya mano ye māṃ nityayuktā upāsate । śraddhayā parayopetāḥ te me yuktatamā matāḥ",
+              "d": "श्रीभगवानुवाच । मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते । श्रद्धया परयोपेतास्ते मे युक्ततमा मताः",
+              "t": "śrībhagavānuvāca । mayyāveśya mano ye māṃ nityayuktā upāsate । śraddhayā parayopetāste me yuktatamā matāḥ",
               "flow": [
                 {
                   "k": "s",
@@ -317,8 +317,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "श्रद्धया परयोपेताः",
-                  "t": "śraddhayā parayopetāḥ",
+                  "d": "श्रद्धया परयोपेतास्",
+                  "t": "śraddhayā parayopetās",
                   "n": 8,
                   "words": [
                     [
@@ -426,13 +426,13 @@
           "sutras": [
             {
               "n": "12.03",
-              "d": "ये त्वक्षरमनिर्देश्यं अव्यक्तं पर्युपासते । सर्वत्रगमचिन्त्यं च कूटस्थमचलं ध्रुवम्",
-              "t": "ye tvakṣaramanirdeśyaṃ avyaktaṃ paryupāsate । sarvatragamacintyaṃ ca kūṭasthamacalaṃ dhruvam",
+              "d": "ये त्वक्षरमनिर्देश्यमव्यक्तं पर्युपासते । सर्वत्रगमचिन्त्यं च कूटस्थमचलं ध्रुवम्",
+              "t": "ye tvakṣaramanirdeśyamavyaktaṃ paryupāsate । sarvatragamacintyaṃ ca kūṭasthamacalaṃ dhruvam",
               "flow": [
                 {
                   "k": "p",
-                  "d": "ये त्वक्षरमनिर्देश्यं",
-                  "t": "ye tvakṣaramanirdeśyaṃ",
+                  "d": "ये त्वक्षरमनिर्देश्यम्",
+                  "t": "ye tvakṣaramanirdeśyam",
                   "n": 8,
                   "words": [
                     [
@@ -712,13 +712,13 @@
           "sutras": [
             {
               "n": "12.05",
-              "d": "क्लेशोऽधिकतरस्तेषां अव्यक्तासक्तचेतसाम् । अव्यक्ता हि गतिर्दुःखं देहवद्भिरवाप्यते",
-              "t": "kleśo’dhikatarasteṣāṃ avyaktāsaktacetasām । avyaktā hi gatirduḥkhaṃ dehavadbhiravāpyate",
+              "d": "क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम् । अव्यक्ता हि गतिर्दुःखं देहवद्भिरवाप्यते",
+              "t": "kleśo’dhikatarasteṣāmavyaktāsaktacetasām । avyaktā hi gatirduḥkhaṃ dehavadbhiravāpyate",
               "flow": [
                 {
                   "k": "p",
-                  "d": "क्लेशोऽधिकतरस्तेषां",
-                  "t": "kleśo’dhikatarasteṣāṃ",
+                  "d": "क्लेशोऽधिकतरस्तेषाम्",
+                  "t": "kleśo’dhikatarasteṣām",
                   "n": 8,
                   "words": [
                     [
@@ -1813,13 +1813,13 @@
           "sutras": [
             {
               "n": "12.12",
-              "d": "श्रेयो हि ज्ञानमभ्यासात् ज्ञानाद्ध्यानं विशिष्यते । ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्",
-              "t": "śreyo hi jñānamabhyāsāt jñānāddhyānaṃ viśiṣyate । dhyānātkarmaphalatyāgastyāgācchāntiranantaram",
+              "d": "श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं विशिष्यते । ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्",
+              "t": "śreyo hi jñānamabhyāsājjñānāddhyānaṃ viśiṣyate । dhyānātkarmaphalatyāgastyāgācchāntiranantaram",
               "flow": [
                 {
                   "k": "p",
-                  "d": "श्रेयो हि ज्ञानमभ्यासात्",
-                  "t": "śreyo hi jñānamabhyāsāt",
+                  "d": "श्रेयो हि ज्ञानमभ्यासाज्",
+                  "t": "śreyo hi jñānamabhyāsāj",
                   "n": 8,
                   "words": [
                     [
@@ -3106,8 +3106,8 @@
           "sutras": [
             {
               "n": "12.20",
-              "d": "ये तु धर्म्यामृतमिदं यथोक्तं पर्युपासते । श्रद्दधाना मत्परमाः भक्तास्तेऽतीव मे प्रियाः",
-              "t": "ye tu dharmyāmṛtamidaṃ yathoktaṃ paryupāsate । śraddadhānā matparamāḥ bhaktāste’tīva me priyāḥ",
+              "d": "ये तु धर्म्यामृतमिदं यथोक्तं पर्युपासते । श्रद्दधाना मत्परमाभक्तास्तेऽतीव मे प्रियाः",
+              "t": "ye tu dharmyāmṛtamidaṃ yathoktaṃ paryupāsate । śraddadhānā matparamābhaktāste’tīva me priyāḥ",
               "flow": [
                 {
                   "k": "p",
@@ -3176,8 +3176,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "श्रद्दधाना मत्परमाः",
-                  "t": "śraddadhānā matparamāḥ",
+                  "d": "श्रद्दधाना मत्परमा",
+                  "t": "śraddadhānā matparamā",
                   "n": 8,
                   "words": [
                     [

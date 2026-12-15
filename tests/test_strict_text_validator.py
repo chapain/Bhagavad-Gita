@@ -18,6 +18,9 @@ class StrictTextValidatorTests(unittest.TestCase):
     def test_explicit_anusvara_conventions_only(self):
         self.assertEqual(validator.strict_key("saṃgha"), validator.strict_key("saṅgha"))
         self.assertEqual(validator.strict_key("saṁnyāsī"), validator.strict_key("sannyāsī"))
+        self.assertEqual(validator.deva_to_iast("श्रद्धावाँल्लभते"), "śraddhāvām̐llabhate")
+        self.assertEqual(validator.strict_key("śraddhāvām̐llabhate"),
+                         validator.strict_key("śraddhāvāṃllabhate"))
         self.assertNotEqual(validator.strict_key("tāmasa"), validator.strict_key("tamasa"))
         self.assertNotEqual(validator.strict_key("karśayantaḥ"), validator.strict_key("karṣayantaḥ"))
 

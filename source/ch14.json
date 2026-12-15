@@ -2671,8 +2671,8 @@
           "sutras": [
             {
               "n": "14.18",
-              "d": "ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः । जघन्यगुणवृत्तस्था अधो गच्छन्ति तामसाः",
-              "t": "ūrdhvaṃ gacchanti sattvasthā madhye tiṣṭhanti rājasāḥ । jaghanyaguṇavṛttasthā adho gacchanti tāmasāḥ",
+              "d": "ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः । जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः",
+              "t": "ūrdhvaṃ gacchanti sattvasthā madhye tiṣṭhanti rājasāḥ । jaghanyaguṇavṛttisthā adho gacchanti tāmasāḥ",
               "flow": [
                 {
                   "k": "p",
@@ -2734,13 +2734,13 @@
                 },
                 {
                   "k": "p",
-                  "d": "जघन्यगुणवृत्तस्था",
-                  "t": "jaghanyaguṇavṛttasthā",
+                  "d": "जघन्यगुणवृत्तिस्था",
+                  "t": "jaghanyaguṇavṛttisthā",
                   "n": 8,
                   "words": [
                     [
-                      "जघन्यगुणवृत्तस्थाः",
-                      "jaghanyaguṇavṛttasthāḥ",
+                      "जघन्यगुणवृत्तिस्थाः",
+                      "jaghanyaguṇavṛttisthāḥ",
                       "those engaged in the lowest quality",
                       "सबैभन्दा नीच गुणको वृत्तिमा स्थित",
                       "निम्नतम गुण की वृत्ति में स्थित"
@@ -2787,8 +2787,8 @@
                 "ne": "“सत्त्वमा टिकेकाहरू उकालो लाग्छन्; रजोगुणीहरू बीचमै रहन्छन्; तमोगुणमा डुबेकाहरू ओरालो झर्छन्।”",
                 "hi": "“सत्त्वगुणी ऊपर उठते हैं, रजोगुणी बीच में ही अटके रहते हैं, और तमोगुणी नीचे ही गिरते चले जाते हैं।”"
               },
-              "anvaya": "सत्त्वस्थाः ऊर्ध्वं गच्छन्ति, राजसाः मध्ये तिष्ठन्ति, जघन्यगुणवृत्तस्थाः तामसाः अधः गच्छन्ति।",
-              "anvaya_iast": "sattvasthāḥ ūrdhvaṃ gacchanti, rājasāḥ madhye tiṣṭhanti, jaghanyaguṇavṛttasthāḥ tāmasāḥ adhaḥ gacchanti."
+              "anvaya": "सत्त्वस्थाः ऊर्ध्वं गच्छन्ति, राजसाः मध्ये तिष्ठन्ति, जघन्यगुणवृत्तिस्थाः तामसाः अधः गच्छन्ति।",
+              "anvaya_iast": "sattvasthāḥ ūrdhvaṃ gacchanti, rājasāḥ madhye tiṣṭhanti, jaghanyaguṇavṛttisthāḥ tāmasāḥ adhaḥ gacchanti."
             }
           ]
         }

@@ -209,8 +209,8 @@ REVIEWED = json.loads(r'''{
         "buddhiryasya na lipyate"
       ],
       [
-        "हत्वापि स इमांल्लोकान्",
-        "hatvāpi sa imāṃllokān"
+        "हत्वापि स इमाँल्लोकान्",
+        "hatvāpi sa imām̐llokān"
       ],
       [
         "न हन्ति न निबध्यते",

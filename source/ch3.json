@@ -4681,8 +4681,8 @@
               "n": "3.28",
               "anvaya": "महाबाहो! गुणकर्मविभागयोः तत्त्ववित् तु गुणाः गुणेषु वर्तन्ते इति मत्वा न सज्जते।",
               "anvaya_iast": "mahābāho! guṇakarmavibhāgayoḥ tattvavit tu guṇāḥ guṇeṣu vartante iti matvā na sajjate.",
-              "d": "तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः । गुणा गुणेषु वर्तन्ते इति मत्वा न सज्जते",
-              "t": "tattvavittu mahābāho guṇakarmavibhāgayoḥ । guṇā guṇeṣu vartante iti matvā na sajjate",
+              "d": "तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः । गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते",
+              "t": "tattvavittu mahābāho guṇakarmavibhāgayoḥ । guṇā guṇeṣu vartanta iti matvā na sajjate",
               "flow": [
                 {
                   "k": "p",
@@ -4751,8 +4751,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "गुणा गुणेषु वर्तन्ते",
-                  "t": "guṇā guṇeṣu vartante",
+                  "d": "गुणा गुणेषु वर्तन्त",
+                  "t": "guṇā guṇeṣu vartanta",
                   "n": 8,
                   "words": [
                     [
