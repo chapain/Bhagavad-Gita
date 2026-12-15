@@ -941,8 +941,8 @@
               "n": "2.06",
               "anvaya": "एतत् च न विद्मः नः कतरत् गरीयः — यत् वा जयेम, यदि वा नः जयेयुः; यान् एव हत्वा न जिजीविषामः, ते धार्तराष्ट्राः प्रमुखे अवस्थिताः।",
               "anvaya_iast": "etat ca na vidmaḥ naḥ katarat garīyaḥ — yat vā jayema, yadi vā naḥ jayeyuḥ; yān eva hatvā na jijīviṣāmaḥ, te dhārtarāṣṭrāḥ pramukhe avasthitāḥ.",
-              "d": "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः । यानेव हत्वा न जिजीविषामः तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
-              "t": "na caitadvidmaḥ kataranno garīyo yadvā jayema yadi vā no jayeyuḥ । yāneva hatvā na jijīviṣāmaḥ te’vasthitāḥ pramukhe dhārtarāṣṭrāḥ",
+              "d": "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः । यानेव हत्वा न जिजीविषामस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
+              "t": "na caitadvidmaḥ kataranno garīyo yadvā jayema yadi vā no jayeyuḥ । yāneva hatvā na jijīviṣāmaste’vasthitāḥ pramukhe dhārtarāṣṭrāḥ",
               "flow": [
                 {
                   "k": "p",
@@ -1060,8 +1060,8 @@
                 },
                 {
                   "k": "p",
-                  "d": "यानेव हत्वा न जिजीविषामः",
-                  "t": "yāneva hatvā na jijīviṣāmaḥ",
+                  "d": "यानेव हत्वा न जिजीविषामस्",
+                  "t": "yāneva hatvā na jijīviṣāmas",
                   "n": 11,
                   "words": [
                     [

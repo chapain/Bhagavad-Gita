@@ -145,7 +145,7 @@ class AnvayaTests(unittest.TestCase):
         self.assertEqual(len(all_verses), 700)
         self.assertTrue(all(v.get('anvaya') and v.get('anvaya_iast') for v in all_verses))
         by_id = {v['n']: v['anvaya'] for v in all_verses}
-        self.assertIn('जघन्यगुणवृत्तस्थाः', by_id['14.18'])
+        self.assertIn('जघन्यगुणवृत्तिस्थाः', by_id['14.18'])
         self.assertNotIn('किम् इति आहुः', by_id['16.08'])
         self.assertIn('न उ इह', by_id['17.28'])
         self.assertIn('कृषिगौरक्ष्यवाणिज्यं', by_id['18.44'])

@@ -49,6 +49,8 @@ def deva_to_iast(text):
 def strict_key(text):
     """Fold typography and standard anusvāra spelling, but no diacritics."""
     text = unicodedata.normalize("NFC", text).lower()
+    # Before l, candrabindu and anusvāra can mark the same nasalized sandhi.
+    text = text.replace("m̐l", "ṃl")
     text = re.sub(r"[\s।॥|\-'’]", "", text).replace("ṁ", "ṃ").replace("ṃn", "nn")
     # Devanagari anusvāra may be transliterated either as ṃ or as its
     # homorganic nasal (saṃgha/saṅgha). Final -m is conventionally written ṃ
@@ -301,7 +303,7 @@ for ch in range(1, 19):
                     # Full reconstruction permits Sanskrit sandhi but retains the
                     # established broad matcher. A second, strict pass below catches
                     # precisely the diacritic disagreements that matcher can hide.
-                    T = norm1(ptext.replace(" ", ""))
+                    T = norm1(ptext.replace(" ", "").replace("m̐l", "ṃl"))
                     line_strict = strict_key(ptext)
                     line_flat = norm1(line_strict)
                     for word in wl:

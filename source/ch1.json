@@ -564,13 +564,13 @@
               "n": "1.04",
               "anvaya": "अत्र युधि भीमार्जुनसमाः शूराः महेष्वासाः युयुधानः, विराटः च, महारथः द्रुपदः च।",
               "anvaya_iast": "atra yudhi bhīmārjunasamāḥ śūrāḥ maheṣvāsāḥ yuyudhānaḥ, virāṭaḥ ca, mahārathaḥ drupadaḥ ca.",
-              "d": "अत्र शूरा महेष्वासाः भीमार्जुनसमा युधि । युयुधानो विराटश्च द्रुपदश्च महारथः",
-              "t": "atra śūrā maheṣvāsāḥ bhīmārjunasamā yudhi । yuyudhāno virāṭaśca drupadaśca mahārathaḥ",
+              "d": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि । युयुधानो विराटश्च द्रुपदश्च महारथः",
+              "t": "atra śūrā maheṣvāsā bhīmārjunasamā yudhi । yuyudhāno virāṭaśca drupadaśca mahārathaḥ",
               "flow": [
                 {
                   "k": "p",
-                  "d": "अत्र शूरा महेष्वासाः",
-                  "t": "atra śūrā maheṣvāsāḥ",
+                  "d": "अत्र शूरा महेष्वासा",
+                  "t": "atra śūrā maheṣvāsā",
                   "n": 8,
                   "words": [
                     [
@@ -1377,13 +1377,13 @@
               "n": "1.09",
               "anvaya": "मदर्थे त्यक्तजीविताः, नानाशस्त्रप्रहरणाः, सर्वे युद्धविशारदाः अन्ये च बहवः शूराः।",
               "anvaya_iast": "madarthe tyaktajīvitāḥ, nānāśastrapraharaṇāḥ, sarve yuddhaviśāradāḥ anye ca bahavaḥ śūrāḥ.",
-              "d": "अन्ये च बहवः शूराः मदर्थे त्यक्तजीविताः । नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः",
-              "t": "anye ca bahavaḥ śūrāḥ madarthe tyaktajīvitāḥ । nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ",
+              "d": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः । नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः",
+              "t": "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ । nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ",
               "flow": [
                 {
                   "k": "p",
-                  "d": "अन्ये च बहवः शूराः",
-                  "t": "anye ca bahavaḥ śūrāḥ",
+                  "d": "अन्ये च बहवः शूरा",
+                  "t": "anye ca bahavaḥ śūrā",
                   "n": 8,
                   "words": [
                     [
