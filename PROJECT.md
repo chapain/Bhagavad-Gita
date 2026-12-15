@@ -11,6 +11,18 @@ the start of every session.
 
 ---
 
+### 2026-12-12 — Search detours return to the chapter
+
+* When Search or Favorites was opened from a theme, the return button repeated the
+  full theme title. It now says only `Back to chapter 1`, with equivalent Nepali
+  and Hindi labels. The action still restores the remembered theme, but the link
+  names only its enclosing chapter. A dedicated localized chapter-number string
+  keeps the Nepali postposition spaced correctly without changing other back links.
+  Counts: 256 UI strings per language, 1034 document assertions, 432 browser checks
+  over http and 423 over `file://`.
+
+---
+
 ### 2026-12-12 — Progress counters use localized fractions
 
 * **The visible form is label + current/total:** `Theme: 1/10`, `विषय: १/१०`,
@@ -260,8 +272,8 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 255 UI strings per language, 1032 assertions, 429 browser checks over
-http (420 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
+Current UI/test counts: 256 UI strings per language, 1034 assertions, 432 browser checks over
+http (423 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
 

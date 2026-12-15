@@ -11,8 +11,8 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1032;      // The Chapter thread label adds one key and two language-parity assertions.
-const TOTAL_BROWSER_CHECKS = 429;   // browser_checks.py: 429 http / 420 file; fraction counters keep visual and spoken forms aligned
+const TOTAL_ASSERTIONS = 1034;      // The localized chapter-number return label adds two document assertions.
+const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
 const ROOT = __dirname;
@@ -175,7 +175,7 @@ const enKeys = Object.keys(UI.en);
 // Recitation review adds five localized messages.
 // The ladder adds two localized strings for the joined original.
 // Chapter threads add one localized heading inside the collapsed theme outline.
-ok(enKeys.length === 255, `UI has 255 keys (got ${enKeys.length})`);
+ok(enKeys.length === 256, `UI has 256 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
