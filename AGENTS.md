@@ -100,12 +100,13 @@ restore 700 share pages or promise `file://` operation.
   owner 2026-11-30): ONE theme at a time as a portrait — numeral, range, title,
   description, verse contents — under a `role="slider"` rail of ticks, with
   Previous/Next, ←/→ and swipe. Next wraps forward from the last theme to the
-  first; Previous stops at the first. "Theme n of m" is always visible. A verse
-  row opens the sheet at that verse, with the same forward-only wrap.
-  "All themes" stays as a collapsed list; the colophon prints under the last
-  theme only; the chapter remembers the last theme read. Do not restore the
-  all-themes outline, the verse-card grid, cross-theme Next in the sheet, or the
-  retired per-theme / continuous-reading views.
+  first; Previous stops at the first. The visible progress count uses
+  `Theme: current/total` (localized label and native digits); assistive text
+  speaks the full count. A verse row opens the sheet at that verse, with the same
+  forward-only wrap. "All themes" stays as a collapsed list; the colophon prints
+  under the last theme only; the chapter remembers the last theme read. Do not
+  restore the all-themes outline, the verse-card grid, cross-theme Next in the
+  sheet, or the retired per-theme / continuous-reading views.
 - A verse opens as a sheet. Canonical `d`/`t` produces two non-speaker display
   lines; `flow` supplies four pādas, speakers and five-field word rows.
 - Word meanings are disclosed directly below the whole verse, before the

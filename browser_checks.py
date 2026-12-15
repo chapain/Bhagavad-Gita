@@ -393,6 +393,10 @@ def run(pw, url, offline_capable=False):
        "verse theme choice is saved")
     pg.locator("#readerThemeBtn").click()
     expand_verse()
+    cnt = pg.eval_on_selector(".m-count [aria-hidden='true']", "e=>e.textContent")
+    spoken = pg.eval_on_selector(".m-count .sr-only", "e=>e.textContent")
+    ok(cnt.startswith("Verse: ") and "/" in cnt and " of " in spoken,
+       f"English verse progress uses a fraction visually and a spoken count ({cnt}; {spoken})")
     ok(pg.eval_on_selector_all(".pb-num", "e=>e.map(x=>x.textContent.trim())")
        == ["Quarter 1", "Quarter 2", "Quarter 3", "Quarter 4"], "boxes say Quarter 1-4")
     foot = pg.eval_on_selector("#appFooter", "e=>e.textContent")
@@ -416,10 +420,14 @@ def run(pw, url, offline_capable=False):
            and all(item['family'].startswith('"Noto Serif Devanagari"')
                    for item in stacks if item['lang'] in ('ne', 'hi')),
            f"{lang}: headings and every language option use the bundled Devanagari face")
-        cnt = pg.eval_on_selector(".m-count", "e=>e.textContent")
+        cnt = pg.eval_on_selector(".m-count [aria-hidden='true']", "e=>e.textContent")
+        spoken = pg.eval_on_selector(".m-count .sr-only", "e=>e.textContent")
         # NB: '७'.isdigit() is True in Python — test for ASCII 0-9 specifically.
-        ok(("मध्ये" in cnt or "में से" in cnt) and not any(c in "0123456789" for c in cnt),
-           f"{lang}: counter all-Devanagari ({cnt})")
+        relation = "मध्ये" if lang == "ne" else "में से"
+        ok(cnt.startswith("श्लोक: ") and "/" in cnt
+           and not any(c in "0123456789" for c in cnt)
+           and relation in spoken and "श्लोक" in spoken,
+           f"{lang}: localized fraction with full screen-reader wording ({cnt}; {spoken})")
     # no ASCII digits anywhere in ne/hi UI chrome
     for lang in ("ne", "hi"):
         pg.evaluate(f"setLang('{lang}')")

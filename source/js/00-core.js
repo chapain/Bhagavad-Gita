@@ -255,9 +255,10 @@ function colophonHtml(ch){
        + `</div>`;
 }
 function L(k){ const u = UI[state.lang] || UI.en; return (u[k] !== undefined) ? u[k] : k; }
-function Lof(cur,tot){ const rev=['ne','hi'].includes(state.lang);
+function verseCountText(cur,tot){ return `${L('verse')}: ${numL(cur)}/${numL(tot)}`; }
+function verseCountSpoken(cur,tot){ const rev=['ne','hi'].includes(state.lang);
   const c = numL(cur), t = numL(tot);   // numL → Devanagari digits in ne/hi
-  return rev ? `${t} ${L('of')} ${c}` : `${c} ${L('of')} ${t}`; }
+  return rev ? `${L('verse')} ${t} ${L('of')} ${c}` : `${L('verse')} ${c} ${L('of')} ${t}`; }
 /* Inline stroke icons. Emoji in UI chrome render differently on every OS and
    read as dated; currentColor strokes match the type and follow both themes. */
 const ICONS = {

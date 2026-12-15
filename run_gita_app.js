@@ -1219,7 +1219,9 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   const nav = html.slice(html.indexOf('function navSutra(d){'), html.indexOf('function navSutra(d){') + 700);
   ok(nav.includes('if(d < 0 && idx <= pStart) return;') && nav.includes('d > 0 && idx >= pEnd ? pStart') && !nav.includes('theme += 1'),
      'in the sheet Previous stops at the first verse and Next wraps forward within the theme');
-  const mnav = html.slice(html.indexOf("state.mode==='theme'\n"), html.indexOf("state.mode==='theme'\n") + 400);
+  const mnavStart = html.indexOf("state.mode==='theme'\n");
+  const mnavEnd = html.indexOf(": state.mode==='book'", mnavStart);
+  const mnav = html.slice(mnavStart, mnavEnd);
   ok(mnav.includes("state.idx>state.pStart?'':'disabled'") && mnav.includes("themeNextLabel(t)") && html.includes("fmt(L('next_verse_ref'), {v:fmtNL(App.library.entryAt(t, state.pStart).s.n)})") && !mnav.includes('m-back'),
      'the theme sheet disables Previous on its first verse and names the forward wrap');
   ok(!html.includes('function backToTheme(') && !html.includes("L('next_theme'):L('next')"),
