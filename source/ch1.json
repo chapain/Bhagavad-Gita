@@ -21,9 +21,9 @@
     {
       "range": "1.01–1.03",
       "titles": {
-        "en": "On the field of dharma: Dhṛtarāṣṭra asks; Duryodhana sees the Pāṇḍava army",
-        "ne": "धर्मक्षेत्रमा धृतराष्ट्रको प्रश्न; दुर्योधनले पाण्डव सेना देख्छन्",
-        "hi": "धर्मक्षेत्र में धृतराष्ट्र का प्रश्न; दुर्योधन पांडव सेना देखते हैं"
+        "en": "On the field of dharma: Dhṛtarāṣṭra asks; Duryodhana observes the Pāṇḍava army",
+        "ne": "धर्मक्षेत्रमा धृतराष्ट्रको प्रश्न; दुर्योधनले पाण्डव सेनालाई नियाल्छन्",
+        "hi": "धर्मक्षेत्र में धृतराष्ट्र का प्रश्न; दुर्योधन पांडव सेना का निरीक्षण करते हैं"
       },
       "descs": {
         "en": "Dhṛtarāṣṭra asks what his people and the Pāṇḍavas did at Kurukṣetra. Sañjaya begins with Duryodhana seeing the Pāṇḍava ranks, approaching Droṇa and asking him to behold the army arrayed by his pupil.",
@@ -2199,8 +2199,8 @@
     {
       "range": "1.14–1.19",
       "titles": {
-        "en": "The Pāṇḍava conches shake Kaurava hearts",
-        "ne": "पाण्डवहरूको शङ्खनादले कौरवका हृदय थर्किन्छन्",
+        "en": "The Pāṇḍava conches shatter Kaurava hearts",
+        "ne": "पाण्डवहरूको शङ्खनादले कौरवहरूको हृदय चिरियो",
         "hi": "पांडवों का शंखनाद कौरवों के हृदय विदीर्ण करता है"
       },
       "descs": {
@@ -7295,9 +7295,9 @@
     {
       "range": "1.45–1.47",
       "titles": {
-        "en": "Better killed unarmed; Arjuna lays down his bow in grief",
-        "ne": "निःशस्त्र मारिनु बेस; अर्जुन शोकमा धनुष बिसाउँछन्",
-        "hi": "निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं"
+        "en": "A great sin; better killed unarmed; Arjuna lays down his bow in grief",
+        "ne": "महापाप; निःशस्त्र मारिनु नै बेस; अर्जुन शोकमा धनुष राख्छन्",
+        "hi": "महापाप; निहत्थे मारा जाना बेहतर; अर्जुन शोक में धनुष रख देते हैं"
       },
       "descs": {
         "en": "Arjuna calls the choice a great sin and would rather be killed unarmed; laying down his bow and arrows, he sinks down in grief.",
