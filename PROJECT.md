@@ -11,10 +11,10 @@ the start of every session.
 
 ---
 
-### 2026-12-12 — Search detours return to a concise chapter/theme locator
+### 2026-12-12 — Search detours return to the chapter
 
 * When Search or Favorites was opened from a theme, the return button repeated the
-  full theme title. It now says only `Back to Chapter 1`, with equivalent Nepali
+  full theme title. It now says only `Back to chapter 1`, with equivalent Nepali
   and Hindi labels. The action still restores the remembered theme, but the link
   names only its enclosing chapter. A dedicated localized chapter-number string
   keeps the Nepali postposition spaced correctly without changing other back links.

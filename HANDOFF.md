@@ -17,7 +17,7 @@
 
 ## 1. Where we are (concise)
 
-- **Search return label (2026-12-12):** When Search/Favorites is opened from a theme, the back button names only the enclosing chapter (“Back to Chapter 1”), localized for en/ne/hi; the action still restores the remembered theme. Browser coverage now totals 432 http / 423 file checks.
+- **Search return label (2026-12-12):** When Search/Favorites is opened from a theme, the back button names only the enclosing chapter (“Back to chapter 1”), localized for en/ne/hi; the action still restores the remembered theme. Browser coverage now totals 432 http / 423 file checks.
 
 - **Chapter threads (2026-12-12):** All 18 canonical chapters now have a trilingual storyline in `source/ch<N>.json`, shown inside the collapsed “All themes” outline above the theme list. Schema and theme-stage checks cover the three-language content. Current counts: 256 UI strings per language, 1034 document assertions, and 432 http / 423 file browser checks.
 

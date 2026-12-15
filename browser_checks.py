@@ -610,7 +610,7 @@ def run(pw, url, offline_capable=False):
     pg.fill("#searchInput", "1.1")
     pg.wait_for_function("state.view === 'search' && document.querySelector('.mini')", timeout=15000)
     back_labels = {
-        "en": "← Back to Chapter 1",
+        "en": "← Back to chapter 1",
         "ne": "← अध्याय १ मा फर्कनुहोस्",
         "hi": "← अध्याय १ पर लौटें",
     }
