@@ -74,9 +74,9 @@ CORRECTED_TITLES = {
         "hi": "संपर्कजन्य भोग दुःख के स्रोत हैं",
     },
     "6.29–6.32": {
-        "en": "See one Self in all; share their joy and pain",
-        "ne": "सबैमा एउटै आत्मा देख, सुख-दुःख आफ्नै मान",
-        "hi": "सबमें एक आत्मा देखो, सुख-दुःख अपना जानो",
+        "en": "See one Self in all; feel their joy and sorrow as your own",
+        "ne": "सबैमा एउटै आत्मा देख; सबैको सुख-दुःख आफ्नै मान",
+        "hi": "सबमें एक ही आत्मा देखो; सबका सुख-दुःख अपना मानो",
     },
     "7.01–7.03": {
         "en": "Hear knowledge and realization; few know me truly",
@@ -114,9 +114,9 @@ CORRECTED_TITLES = {
         "hi": "सुख-दुःख, मिट्टी-पत्थर-सोने में समान",
     },
     "18.18–18.22": {
-        "en": "Knowledge sees unity, multiplicity, or one fragment as all",
-        "ne": "ज्ञानले एकत्व, अनेकत्व वा एउटै अंशलाई सम्पूर्ण ठान्छ",
-        "hi": "ज्ञान एकत्व, अनेकता या एक अंश को ही पूर्ण मानता है",
+        "en": "Three kinds of knowledge: unity, diversity, or a fragment mistaken for all",
+        "ne": "ज्ञानका तीन प्रकार: एकत्व, अनेकत्व वा अंशलाई सम्पूर्ण ठान्नु",
+        "hi": "ज्ञान के तीन प्रकार: एकत्व, अनेकता या अंश को ही पूर्ण मानना",
     },
     "18.72–18.73": {
         "en": "Kṛṣṇa asks; Arjuna answers, ready to act",
@@ -187,9 +187,9 @@ FOLLOWUP_TITLE_REVISIONS = {
         "hi": "तीन गुणों से जगत मोहित; मेरी शरण लेने वाले माया को पार करते हैं",
     },
     "7.24–7.27": {
-        "en": "Veiled by yoga-māyā, I know all beings; the deluded do not know me",
-        "ne": "योगमायाले छोपिए पनि म सबै प्राणीलाई जान्दछु; मोहितहरूले मलाई चिन्दैनन्",
-        "hi": "योगमाया से ढका होने पर भी मैं सभी प्राणियों को जानता हूँ; मोहित मुझे नहीं जानते",
+        "en": "My supreme nature is veiled by yoga-māyā; the deluded do not know me",
+        "ne": "योगमायाले मेरो परम स्वरूप छोप्छ; मोहितहरूले मलाई चिन्दैनन्",
+        "hi": "योगमाया मेरे परम स्वरूप को ढकती है; मोहित मुझे नहीं जानते",
     },
     "10.08–10.11": {
         "en": "To the devoted I give wisdom; my lamp dispels darkness",
@@ -248,6 +248,95 @@ FOLLOWUP_TITLE_REVISIONS = {
     },
 }
 
+
+OWNER_REVIEWED_THEME_TITLES = {
+    "8.01–8.04": {
+        "en": "Arjuna asks about Brahman, the self, action, and the divine",
+        "ne": "ब्रह्म, अध्यात्म, कर्म र दिव्य तत्त्वबारे अर्जुनका प्रश्न",
+        "hi": "ब्रह्म, अध्यात्म, कर्म और दिव्य तत्त्वों पर अर्जुन के प्रश्न",
+    },
+    "9.01–9.03": {
+        "en": "Royal knowledge and secret: without faith, one cannot reach me",
+        "ne": "राजविद्या र राजगुह्य: श्रद्धाविना मलाई प्राप्त गर्न सकिँदैन",
+        "hi": "राजविद्या और राजगुह्य: श्रद्धा बिना मुझ तक नहीं पहुँचा जा सकता",
+    },
+    "9.04–9.06": {
+        "en": "All beings rest in me; I am not confined to them",
+        "ne": "सबै प्राणी ममा छन्, तर म तिनमा सीमित छैन",
+        "hi": "सब प्राणी मुझमें स्थित हैं, पर मैं उनमें सीमित नहीं हूँ",
+    },
+    "9.07–9.10": {
+        "en": "At dissolution beings return to me; nature creates again under my direction",
+        "ne": "प्रलयमा प्राणी मेरो प्रकृतिमा लीन; मेरै अध्यक्षतामा प्रकृतिले फेरि सृष्टि गर्छ",
+        "hi": "प्रलय में प्राणी मेरी प्रकृति में लीन; मेरी अध्यक्षता में प्रकृति फिर सृष्टि करती है",
+    },
+    "9.26–9.29": {
+        "en": "I accept a leaf offered with devotion; offer all your acts to me",
+        "ne": "भक्तिले चढाएको पात पनि स्वीकार्छु; सबै कर्म मलाई अर्पण गर",
+        "hi": "भक्ति से अर्पित पत्ता भी स्वीकारता हूँ; सब कर्म मुझे अर्पित करो",
+    },
+    "10.01–10.03": {
+        "en": "Hear my supreme word: I am unborn and beginningless",
+        "ne": "मेरो परम वचन सुन: म अजन्मा र अनादि हुँ",
+        "hi": "मेरा परम वचन सुनो: मैं अजन्मा और अनादि हूँ",
+    },
+    "10.19–10.23": {
+        "en": "My chief glories: from the Self within to Meru",
+        "ne": "प्रमुख विभूतिहरू: अन्तरात्मादेखि मेरुसम्म",
+        "hi": "मेरी प्रमुख विभूतियाँ: अंतरात्मा से मेरु तक",
+    },
+    "10.27–10.31": {
+        "en": "I am the foremost among beings and nature’s powers",
+        "ne": "प्राणी र प्रकृतिका श्रेष्ठतम रूप म नै हुँ",
+        "hi": "प्राणियों और प्रकृति के श्रेष्ठतम रूप मैं ही हूँ",
+    },
+    "17.08–17.10": {
+        "en": "Three kinds of food: nourishing, fiery, or stale",
+        "ne": "आहारका तीन प्रकार: पोषक, तीखो वा बासी",
+        "hi": "आहार के तीन प्रकार: पोषक, तीखा या बासी",
+    },
+    "17.11–17.13": {
+        "en": "Three kinds of sacrifice: duty, reward, or disregard for rule",
+        "ne": "यज्ञका तीन प्रकार: कर्तव्य, फलाकाङ्क्षा वा विधिविहीनता",
+        "hi": "यज्ञ के तीन प्रकार: कर्तव्य, फलाकांक्षा या विधिहीनता",
+    },
+    "17.17–17.19": {
+        "en": "Three kinds of austerity: selfless, for display, or harmful",
+        "ne": "तपका तीन प्रकार: फलरहित, देखावटी वा हानिकारक",
+        "hi": "तप के तीन प्रकार: निष्काम, दिखावे के लिए या हानिकारक",
+    },
+    "17.20–17.22": {
+        "en": "Three kinds of giving: selfless, for return, or contemptuous",
+        "ne": "दानका तीन प्रकार: प्रत्युपकाररहित, फलको आशाले वा तिरस्कारपूर्वक",
+        "hi": "दान के तीन प्रकार: निष्काम, फल की इच्छा से या तिरस्कारपूर्वक",
+    },
+    "18.23–18.25": {
+        "en": "Three kinds of action: duty, desire, or delusion",
+        "ne": "कर्मका तीन प्रकार: कर्तव्य, कामना वा मोह",
+        "hi": "कर्म के तीन प्रकार: कर्तव्य, कामना या मोह",
+    },
+    "18.26–18.28": {
+        "en": "Three kinds of agent: detached, impassioned, or heedless",
+        "ne": "कर्ताका तीन प्रकार: अनासक्त, रागयुक्त वा प्रमादी",
+        "hi": "कर्ता के तीन प्रकार: अनासक्त, आसक्त या प्रमादी",
+    },
+    "18.29–18.32": {
+        "en": "Three kinds of intellect: clear, clouded, or inverted",
+        "ne": "बुद्धिका तीन प्रकार: स्पष्ट, भ्रमित वा उल्टो",
+        "hi": "बुद्धि के तीन प्रकार: स्पष्ट, भ्रमित या उलटी",
+    },
+    "18.33–18.35": {
+        "en": "Three kinds of resolve: steady, fruit-bound, or deluded",
+        "ne": "धृतिका तीन प्रकार: योगमा स्थिर, फलमा आसक्त वा मोहग्रस्त",
+        "hi": "धृति के तीन प्रकार: योग में स्थिर, फल में आसक्त या मोहग्रस्त",
+    },
+    "18.36–18.39": {
+        "en": "Three kinds of happiness: ripening to nectar, turning to poison, or deluding",
+        "ne": "सुखका तीन प्रकार: अन्त्यमा अमृत, विष वा मोह",
+        "hi": "सुख के तीन प्रकार: अंत में अमृत, विष या मोह",
+    },
+}
+
 ROW = re.compile(r"^\| (\d+\.\d{2})(?:–(\d+\.\d{2}))? \|")
 
 
@@ -278,6 +367,21 @@ class TitleAuditRegressionTests(unittest.TestCase):
         for ref, titles in FOLLOWUP_TITLE_REVISIONS.items():
             with self.subTest(ref=ref):
                 self.assertEqual(current.get(ref), titles)
+
+    def test_owner_reviewed_theme_titles_remain_pinned_in_all_languages(self):
+        current = source_titles()
+        self.assertEqual(len(OWNER_REVIEWED_THEME_TITLES), 17)
+        for ref, titles in OWNER_REVIEWED_THEME_TITLES.items():
+            with self.subTest(ref=ref):
+                self.assertEqual(current.get(ref), titles)
+
+    def test_chapter_9_cosmic_support_boundary_is_explicit(self):
+        data = json.loads((ROOT / "source" / "ch9.json").read_text(encoding="utf-8"))
+        self.assertEqual(data["themes"][1]["range"], "9.04–9.06")
+        self.assertEqual(data["themes"][2]["range"], "9.07–9.10")
+        verses = lambda theme: [s["n"] for part in theme["parts"] for s in part["sutras"]]
+        self.assertEqual(verses(data["themes"][1]), ["9.04", "9.05", "9.06"])
+        self.assertEqual(verses(data["themes"][2]), ["9.07", "9.08", "9.09", "9.10"])
 
     def test_ledger_covers_every_theme_and_verse_title_through_all_chapters(self):
         ledger = (ROOT / "docs" / "title-audit.md").read_text(encoding="utf-8")
