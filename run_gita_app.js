@@ -264,9 +264,9 @@ ok(ch17Themes.every(t => t.parts.reduce((n, p) => n + p.sutras.length, 0) <= 5),
    'chapter 17 themes contain no more than five verses');
 const ch17Austerity = ch17Themes.find(t => t.range === '17.17–17.19');
 const ch17Asat = ch17Themes.find(t => t.range === '17.28–17.28');
-ok(ch17Austerity && ch17Austerity.titles.en === 'Austerity without reward, for display, or to harm'
-   && ch17Austerity.titles.ne === 'फलको आशाविना, देखावाका लागि वा हानि पुर्‍याउन गरिने तप'
-   && ch17Austerity.titles.hi === 'फल की इच्छा बिना, दिखावे के लिए, या हानि पहुँचाने के लिए किया गया तप'
+ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity: selfless, for display, or harmful'
+   && ch17Austerity.titles.ne === 'तपका तीन प्रकार: फलरहित, देखावटी वा हानिकारक'
+   && ch17Austerity.titles.hi === 'तप के तीन प्रकार: निष्काम, दिखावे के लिए या हानिकारक'
    && ch17Asat && ch17Asat.titles.en === 'Without faith, an act counts for nothing'
    && ch17Asat.titles.ne === 'श्रद्धाविनाको कर्मको कुनै मूल्य छैन'
    && ch17Asat.titles.hi === 'श्रद्धा बिना किए कर्म का कोई मूल्य नहीं'
@@ -278,7 +278,7 @@ ok(ch17Austerity && ch17Austerity.titles.en === 'Austerity without reward, for d
    && ch17Asat.descs.hi.includes('असत्'),
    'chapter 17 reviewed austerity and Asat titles/descriptions stay aligned ×3');
 const ch17Page = fs.readFileSync(path.join(ROOT, 'chapter', '17', 'index.html'), 'utf8');
-ok(ch17Page.includes('Austerity without reward, for display, or to harm') && ch17Page.includes('Without faith, an act counts for nothing'),
+ok(ch17Page.includes('Three kinds of austerity: selfless, for display, or harmful') && ch17Page.includes('Without faith, an act counts for nothing'),
    'chapter 17 landing page carries the reviewed theme titles');
 // Individual pearls are addressed by canonical verse, never an old theme index.
 const reviewedPart = (ch, ref) => DATA[ch-1].themes.flatMap(t=>t.parts)
