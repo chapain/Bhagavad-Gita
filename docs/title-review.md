@@ -865,11 +865,12 @@ all of one class — the summary names a speaker whom the verses address or
 who is speaking, and Sanskrit drops the pronoun — so they are listed here
 once, with the verse range, rather than repeated in the prose below.
 
-### name-not-in-verse — first person: the verse is spoken by this person (4)
+### name-not-in-verse — first person: the verse is spoken by this person (5)
 
 | ☐ | Ref | Title or description | Verses | keep | revise | fix |
 |---|---|---|:-:|:-:|:-:|
 |  | 1.t2 | Duryodhana names the warriors of both armies | 1.04–1.09 | ☐ | ☐ | ☐ |
+|  | 1.t3 | Duryodhana compares the armies and orders Bhīṣma guarded | 1.10–1.11 | ☐ | ☐ | ☐ |
 |  | 3.t7 | Kṛṣṇa acts for the world; the wise must not unsettle others | 3.22–3.26 | ☐ | ☐ | ☐ |
 |  | 3.t8 | Nature’s guṇas act; offer all actions to Kṛṣṇa | 3.27–3.30 | ☐ | ☐ | ☐ |
 |  | 11.t9 | Arjuna asks forgiveness for treating Kṛṣṇa too casually as a friend | 11.41–11.44 | ☐ | ☐ | ☐ |
