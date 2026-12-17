@@ -190,6 +190,39 @@ function gitaBoot(){
   _idle(function(){ loadAllChapters(); });
 }
 
+/* The install action lives in the app chrome. Keep the browser-owned prompt
+   behind its native event; browsers without it get honest platform guidance. */
+(function(){
+  const button = document.getElementById('installBtn');
+  if(!button) return;
+  let deferredPrompt = null;
+  function standalone(){
+    try{ if(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return true; }catch(e){}
+    return navigator.standalone === true;
+  }
+  function syncVisibility(){ button.hidden = standalone(); }
+  syncVisibility();
+  window.addEventListener('beforeinstallprompt', function(event){
+    event.preventDefault();
+    deferredPrompt = event;
+  });
+  window.addEventListener('appinstalled', function(){
+    deferredPrompt = null;
+    button.hidden = true;
+  });
+  async function startInstall(){
+    if(standalone()){ button.hidden = true; return; }
+    const promptEvent = deferredPrompt;
+    if(!promptEvent){ window.alert(L('install_help')); return; }
+    deferredPrompt = null;
+    try{
+      await promptEvent.prompt();
+      await promptEvent.userChoice;
+    }catch(e){ window.alert(L('install_help')); }
+  }
+  App.install = Object.freeze({start:startInstall});
+})();
+
 (function(){
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
   var SEL = '.card,.theme,.mini,.res-card,.w-day,.lr-chip,.pl-mode,.lr-opt,.lr-chip2,.lr-ghost,.lr-cta,.pl-sel,.ms-btn,.wc-link,.pada-box,.tool-btn,.w-due,.stage-part,.stage-summary,.m-whole-verse';

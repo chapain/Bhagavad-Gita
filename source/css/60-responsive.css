@@ -1,6 +1,7 @@
   /* ---- Phase 3.3 bottom tab bar (phones only) ---- */
   .tabbar{ display:none; }
   .m-search{ display:none; }
+  .install-btn[hidden]{ display:none !important; }
   @media (max-width:760px){
     /* ---- slim header: two tight rows.
          Row 1 (flex row): ॐ + title (ellipsis) + dark-mode toggle.
@@ -40,7 +41,8 @@
               background:var(--toolbar); border-bottom:1px solid var(--line);
               box-shadow:0 1px 6px rgba(var(--shadow),.05); }
     .toolbar .tool-btn{ display:none !important; }
-    .toolbar .searchwrap{ flex:1 0 100%; max-width:none; min-width:0; }
+    .toolbar .tool-btn.install-btn{ display:inline-flex !important; flex:0 0 auto; min-height:40px; margin-left:8px; padding:6px 9px; gap:5px; white-space:nowrap; }
+    .toolbar .searchwrap{ flex:1 1 0%; max-width:none; min-width:0; }
     .toolbar input[type=search]{ min-height:40px; font-size:16px; }
     .toolbar .sw-field input[type=search]{ min-height:40px; }  /* shape + ring: .sw-field */
     /* on phones, syncTabs() does NOT move the searchwrap anymore (it

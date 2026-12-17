@@ -284,6 +284,8 @@ function applyStatic(){ $('#appTitle').textContent = L('app_title'); $('#appSub'
   $('#clearBtn').setAttribute('aria-label', L('clear'));
   $('#randLbl').textContent = L('random'); $('#favLbl').textContent = L('favorites');
   $('#homeLbl').textContent = L('home');
+  const installLabel = $('#installLbl'); if(installLabel) installLabel.textContent = L('install_app');
+  const installBtn = $('#installBtn'); if(installBtn) installBtn.setAttribute('aria-label', L('install_app'));
   $('#searchInput').placeholder = L('search_ph');
   $('#searchInput').setAttribute('aria-label', L('search_label'));
   const search = document.querySelector('.searchwrap'); if(search) search.setAttribute('aria-label', L('search_label'));
