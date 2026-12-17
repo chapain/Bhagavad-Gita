@@ -236,6 +236,10 @@ __APP_CSS__
   <button class="tool-btn" onclick="App.library.randomVerse()" id="randomBtn">__ICON_SHUFFLE__<span id="randLbl">Random</span></button>
   <button class="tool-btn" onclick="App.play.show()" id="playBtnTool">__ICON_PLAY__<span id="playLbl">Practice</span></button>
   <button class="tool-btn" onclick="App.library.showFavorites()" id="favBtnTool">__ICON_STAR__<span id="favLbl">Favorites</span></button>
+  <button type="button" class="tool-btn install-btn" id="installBtn" hidden onclick="App.install.start()" aria-label="Install app">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+    <span id="installLbl">Install app</span>
+  </button>
 </div>
 
 <!-- Mobile bottom tab bar: 5 thumb-reachable destinations. Desktop-only
