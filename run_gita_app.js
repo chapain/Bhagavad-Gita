@@ -4,14 +4,14 @@
  * Usage:  node run_gita_app.js          (from the project root)
  *
  * Parses the split app shell and its 18 chapter payloads, then checks the
- * integrity invariants: 18 chapters · 700 verses · 169 themes · 700 parts,
+ * integrity invariants: 18 chapters · 700 verses · 190 themes · 700 parts,
  * trilingual coverage, word-by-word glosses, script purity, Latin-residue
  * checks on Nepali/Hindi fields, and content regression locks.
  */
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1034;      // The localized chapter-number return label adds two document assertions.
+const TOTAL_ASSERTIONS = 1035;      // Includes the localized chapter-number return label assertions.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -235,7 +235,7 @@ for (const c of DATA) {
 ok(redundantFields.length === 0, `compact schema has no duplicate labels or derived verse fields (${redundantFields.slice(0,3).join(',') || 'clean'})`);
 
 const allThemes = DATA.flatMap(c => c.themes);
-ok(allThemes.length === 189, `189 themes (got ${allThemes.length})`);
+ok(allThemes.length === 190, `190 themes (got ${allThemes.length})`);
 const mapContract = JSON.parse(fs.readFileSync(path.join(ROOT, 'source', 'study_map_contract.json'), 'utf8'));
 for (const chapter of DATA) {
   ok(chapter.themes.map(t=>t.range).join('|') === mapContract.approved_maps[chapter.num].join('|'),
@@ -262,11 +262,23 @@ ok(ch17Themes.length === 11 && ch17Themes.map(t => t.range).join('|') === CH17_T
    'chapter 17 retains its reviewed 11-theme verse map');
 ok(ch17Themes.every(t => t.parts.reduce((n, p) => n + p.sutras.length, 0) <= 5),
    'chapter 17 themes contain no more than five verses');
+const ch18Themes = DATA[17].themes;
+ok(ch18Themes.length === 21
+   && ch18Themes[3].range === '18.18–18.18'
+   && ch18Themes[4].range === '18.19–18.22'
+   && ch18Themes[3].titles.en === 'Action: what prompts it and what constitutes it'
+   && ch18Themes[4].titles.en.startsWith('Threefold knowledge:')
+   && ch18Themes.slice(4, 10).every(t => t.titles.en.startsWith('Threefold ')),
+   'chapter 18 separates action’s framework and keeps six guṇa classifications in a threefold sequence');
+const ch17BodyAusterity = ch17Themes.find(t => t.range === '17.14–17.16');
 const ch17Austerity = ch17Themes.find(t => t.range === '17.17–17.19');
 const ch17Asat = ch17Themes.find(t => t.range === '17.28–17.28');
-ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity: selfless, for display, or harmful'
-   && ch17Austerity.titles.ne === 'तपका तीन प्रकार: फलरहित, देखावटी वा हानिकारक'
-   && ch17Austerity.titles.hi === 'तप के तीन प्रकार: निष्काम, दिखावे के लिए या हानिकारक'
+ok(ch17BodyAusterity && ch17BodyAusterity.titles.en === 'Three forms of austerity: bodily, verbal, and mental'
+   && ch17BodyAusterity.titles.ne === 'तपका तीन रूप: शारीरिक, वाचिक र मानसिक'
+   && ch17BodyAusterity.titles.hi === 'तप के तीन रूप: शारीरिक, वाचिक और मानसिक'
+   && ch17Austerity && ch17Austerity.titles.en === 'Three guṇa-based kinds of austerity: without desire for reward, for display, or harmful'
+   && ch17Austerity.titles.ne === 'गुणअनुसार तपका तीन प्रकार: फलको इच्छाविना, देखावाका लागि वा हानिकारक'
+   && ch17Austerity.titles.hi === 'गुणों के अनुसार तप के तीन प्रकार: फल की इच्छा से रहित, दिखावे के लिए या हानिकारक'
    && ch17Asat && ch17Asat.titles.en === 'Without faith, an act counts for nothing'
    && ch17Asat.titles.ne === 'श्रद्धाविनाको कर्मको कुनै मूल्य छैन'
    && ch17Asat.titles.hi === 'श्रद्धा बिना किए कर्म का कोई मूल्य नहीं'
@@ -278,7 +290,7 @@ ok(ch17Austerity && ch17Austerity.titles.en === 'Three kinds of austerity: selfl
    && ch17Asat.descs.hi.includes('असत्'),
    'chapter 17 reviewed austerity and Asat titles/descriptions stay aligned ×3');
 const ch17Page = fs.readFileSync(path.join(ROOT, 'chapter', '17', 'index.html'), 'utf8');
-ok(ch17Page.includes('Three kinds of austerity: selfless, for display, or harmful') && ch17Page.includes('Without faith, an act counts for nothing'),
+ok(ch17Page.includes('Three guṇa-based kinds of austerity: without desire for reward, for display, or harmful') && ch17Page.includes('Without faith, an act counts for nothing'),
    'chapter 17 landing page carries the reviewed theme titles');
 // Individual pearls are addressed by canonical verse, never an old theme index.
 const reviewedPart = (ch, ref) => DATA[ch-1].themes.flatMap(t=>t.parts)
@@ -660,7 +672,7 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
 // liability rather than a help, so the build checks the facts it states.
 {
   const pm = fs.readFileSync(path.join(__dirname, 'PROJECT.md'), 'utf8');
-  ok(/18 chapters · 189 themes · 700 parts · 700 verses/.test(pm),
+  ok(/18 chapters · 190 themes · 700 parts · 700 verses/.test(pm),
      'PROJECT.md states the current totals');
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(pm),
      `PROJECT.md states the current UI key count (${Object.keys(UI.en).length})`);
@@ -1192,7 +1204,7 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   // ---- the theme stage (42-theme-stage.js, owner 2026-11-30) ---------------
   // One theme at a time on the chapter page; the chapter and each theme are
   // forward-only wraps; verse rows open the sheet at the selected verse.
-  // The behaviour is exercised on all 169 themes by tests/test_theme_stage_
+  // The behaviour is exercised on all 190 themes by tests/test_theme_stage_
   // navigation.js and in a browser by browser_checks.py; these lock the wiring
   // so a later edit cannot quietly bring the outline or the crossing back.
   const sc = html.slice(html.indexOf('function showChapter(ci, anchorTi){'), html.indexOf('function showVerses('));

@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-15, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-17, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -795,7 +795,7 @@ want them to survive a regeneration.
 |  | 18.15 | Five causes underlie action of body, speech and mind | Whatever action a man undertakes with body, speech or mind — rightly or wrongly — these five are its causes. | ☐ | ☐ | ☐ |
 |  | 18.16 | Seeing the Self alone as the doer is mistaken | That being so, he who — wrong-minded and with imperfect understanding — sees the Self alone as the agent, does not truly see. | ☐ | ☐ | ☐ |
 |  | 18.17 | Ego-free, he neither kills nor is bound | He whose mind is free from ego, whose intellect is not stained — though he slays these worlds, he slays not, nor is bound. | ☐ | ☐ | ☐ |
-|  | 18.18 | The threefold impulse and threefold basis of action | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action. | ☐ | ☐ | ☐ |
+|  | 18.18 | Action’s prompting factors and constituents | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action. | ☐ | ☐ | ☐ |
 |  | 18.19 | Knowledge, action, agent: threefold by the guṇas | Knowledge, action and agent are declared threefold by the distinction of the guṇas — hear them as they are in the enumeration of the guṇas. | ☐ | ☐ | ☐ |
 |  | 18.20 | Sāttvic knowledge sees the undivided in all beings | That knowledge by which one sees one imperishable being in all beings, undivided in the divided — know that as sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.21 | Rājasic knowledge sees beings as separate | But the knowledge that sees manifold and distinct states of being in all beings — know that as rājasic. | ☐ | ☐ | ☐ |
@@ -872,7 +872,7 @@ once, with the verse range, rather than repeated in the prose below.
 |  | 1.t2 | Duryodhana names the warriors of both armies | 1.04–1.09 | ☐ | ☐ | ☐ |
 |  | 3.t7 | Kṛṣṇa acts for the world; the wise must not unsettle others | 3.22–3.26 | ☐ | ☐ | ☐ |
 |  | 3.t8 | Nature’s guṇas act; offer all actions to Kṛṣṇa | 3.27–3.30 | ☐ | ☐ | ☐ |
-|  | 11.t9 | Arjuna asks forgiveness for his familiarity | 11.41–11.44 | ☐ | ☐ | ☐ |
+|  | 11.t9 | Arjuna asks forgiveness for treating Kṛṣṇa too casually as a friend | 11.41–11.44 | ☐ | ☐ | ☐ |
 
 ### name-not-in-verse — theme summary across 2 verses: check the scene (1)
 

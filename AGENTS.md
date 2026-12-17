@@ -62,7 +62,7 @@ rather than silently rewriting it to fit new glosses.
 - Reviewed maps/progress migration: `source/study_map_contract.json`
 - Build, schema and checks: `source/build_gita.py`, `source/schema.py`,
   `source/check_*.py`
-- The theme stage on all 169 themes: `tests/test_theme_stage_navigation.js`.
+- The theme stage on all 190 themes: `tests/test_theme_stage_navigation.js`.
 - Architecture contracts: `tests/test_source_modules.py`. Update this test with
   an intentional boundary change; do not weaken it merely to admit a shortcut.
   No JS module may exceed **700 lines**: when one nears it, split along a real
