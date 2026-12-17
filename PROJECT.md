@@ -18,7 +18,7 @@ the start of every session.
   and Hindi labels. The action still restores the remembered theme, but the link
   names only its enclosing chapter. A dedicated localized chapter-number string
   keeps the Nepali postposition spaced correctly without changing other back links.
-  Counts: 258 UI strings per language, 1039 document assertions, 432 browser checks
+  Counts: 256 UI strings per language, 1035 document assertions, 432 browser checks
   over http and 423 over `file://`.
 
 ---
@@ -272,7 +272,7 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 258 UI strings per language, 1039 assertions, 432 browser checks over
+Current UI/test counts: 256 UI strings per language, 1035 assertions, 432 browser checks over
 http (423 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
