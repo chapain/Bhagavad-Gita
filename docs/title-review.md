@@ -795,7 +795,7 @@ want them to survive a regeneration.
 |  | 18.15 | Five causes underlie action of body, speech and mind | Whatever action a man undertakes with body, speech or mind — rightly or wrongly — these five are its causes. | ☐ | ☐ | ☐ |
 |  | 18.16 | Seeing the Self alone as the doer is mistaken | That being so, he who — wrong-minded and with imperfect understanding — sees the Self alone as the agent, does not truly see. | ☐ | ☐ | ☐ |
 |  | 18.17 | Ego-free, he neither kills nor is bound | He whose mind is free from ego, whose intellect is not stained — though he slays these worlds, he slays not, nor is bound. | ☐ | ☐ | ☐ |
-|  | 18.18 | Action’s prompting factors and constituents | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action. | ☐ | ☐ | ☐ |
+|  | 18.18 | Action’s prompting factors and constituents | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold aggregate of action. | ☐ | ☐ | ☐ |
 |  | 18.19 | Knowledge, action, agent: threefold by the guṇas | Knowledge, action and agent are declared threefold by the distinction of the guṇas — hear them as they are in the enumeration of the guṇas. | ☐ | ☐ | ☐ |
 |  | 18.20 | Sāttvic knowledge sees the undivided in all beings | That knowledge by which one sees one imperishable being in all beings, undivided in the divided — know that as sāttvic. | ☐ | ☐ | ☐ |
 |  | 18.21 | Rājasic knowledge sees beings as separate | But the knowledge that sees manifold and distinct states of being in all beings — know that as rājasic. | ☐ | ☐ | ☐ |

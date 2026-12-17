@@ -240,8 +240,8 @@ OWNER_REVIEWED_THEME_TITLES = {'8.01–8.04': {'en': 'Arjuna asks; Kṛṣṇa d
                  'ne': 'तपका तीन रूप: शारीरिक, वाचिक र मानसिक',
                  'hi': 'तप के तीन रूप: शारीरिक, वाचिक और मानसिक'},
  '18.18–18.18': {'en': 'Action: what prompts it and what constitutes it',
-                 'ne': 'कर्म: यसलाई प्रेरित गर्ने तत्त्व र यसका घटक',
-                 'hi': 'कर्म: इसे प्रेरित करने वाले तत्त्व और इसके घटक'},
+                 'ne': 'कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक',
+                 'hi': 'कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक'},
  '18.19–18.22': {'en': 'Threefold knowledge: unity, diversity, or a part mistaken for the whole',
                  'ne': 'त्रिविध ज्ञान: एकत्व, अनेकत्व वा अंशलाई सम्पूर्ण ठान्नु',
                  'hi': 'त्रिविध ज्ञान: एकत्व, अनेकता या अंश को ही पूर्ण मानना'},
@@ -302,9 +302,23 @@ class TitleAuditRegressionTests(unittest.TestCase):
         self.assertEqual(knowledge["range"], "18.19–18.22")
         self.assertEqual([p["range"] for p in framework["parts"]], ["18.18–18.18"])
         self.assertEqual([p["range"] for p in knowledge["parts"]], [f"18.{v:02d}–18.{v:02d}" for v in range(19, 23)])
-        self.assertEqual(framework["parts"][0]["titles"]["en"], "Action’s prompting factors and constituents")
+        self.assertEqual(framework["titles"]["ne"], "कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक")
+        self.assertEqual(framework["titles"]["hi"], "कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक")
+        part = framework["parts"][0]
+        self.assertEqual(part["titles"]["en"], "Action’s prompting factors and constituents")
+        self.assertEqual(part["titles"]["ne"], "कर्मका तीन प्रेरक तत्त्व र तीन घटक")
+        self.assertEqual(part["titles"]["hi"], "कर्म के तीन प्रेरक तत्त्व और तीन घटक")
         self.assertIn("factors that prompt action", framework["descs"]["en"])
         self.assertIn("three constituents", framework["descs"]["en"])
+        verse = part["sutras"][0]
+        self.assertTrue(verse["lits"]["en"].endswith("the threefold aggregate of action."))
+        self.assertIn("कर्मको त्रिविध समुच्चय", verse["lits"]["ne"])
+        self.assertIn("कर्म का त्रिविध समुच्चय", verse["lits"]["hi"])
+        self.assertIn("कर्मका तीन घटक हुन्", verse["paras"]["ne"])
+        self.assertIn("कर्म के तीन घटक हैं", verse["paras"]["hi"])
+        final_word = next(w for row in verse["flow"] for w in row.get("words", [])
+                          if w[0] == "कर्मसंग्रहः")
+        self.assertEqual(final_word[2:], ["the aggregate of action", "कर्मको समुच्चय", "कर्म का समुच्चय"])
 
     def test_ledger_covers_every_theme_and_verse_title_through_all_chapters(self):
         ledger = (ROOT / "docs" / "title-audit.md").read_text(encoding="utf-8")
