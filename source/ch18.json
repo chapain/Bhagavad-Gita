@@ -2792,8 +2792,8 @@
       "range": "18.18–18.18",
       "titles": {
         "en": "Action: what prompts it and what constitutes it",
-        "ne": "कर्म: यसलाई प्रेरित गर्ने तत्त्व र यसका घटक",
-        "hi": "कर्म: इसे प्रेरित करने वाले तत्त्व और इसके घटक"
+        "ne": "कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक",
+        "hi": "कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक"
       },
       "descs": {
         "en": "Knowledge, the knowable, and the knower are the three factors that prompt action; instrument, action, and agent are its three constituents.",
@@ -2805,8 +2805,8 @@
           "range": "18.18–18.18",
           "titles": {
             "en": "Action’s prompting factors and constituents",
-            "ne": "कर्मका प्रेरक तत्त्व र घटक",
-            "hi": "कर्म के प्रेरक तत्त्व और घटक"
+            "ne": "कर्मका तीन प्रेरक तत्त्व र तीन घटक",
+            "hi": "कर्म के तीन प्रेरक तत्त्व और तीन घटक"
           },
           "descs": {
             "en": "Knowledge, the knowable, and the knower are the three factors that prompt action; instrument, action, and agent are its three constituents.",
@@ -2922,22 +2922,22 @@
                     [
                       "कर्मसंग्रहः",
                       "karmasaṁgrahaḥ",
-                      "the basis of action",
-                      "कर्मको आधार",
-                      "कर्म का आधार"
+                      "the aggregate of action",
+                      "कर्मको समुच्चय",
+                      "कर्म का समुच्चय"
                     ]
                   ]
                 }
               ],
               "lits": {
-                "en": "Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold basis of action.",
-                "ne": "ज्ञान, ज्ञेय र ज्ञाता — कर्मको त्रिविध प्रेरणा; करण, कर्म र कर्ता — कर्मको त्रिविध आधार।",
-                "hi": "ज्ञान, ज्ञेय और ज्ञाता — कर्म की त्रिविध प्रेरणा; करण, कर्म और कर्ता — कर्म का त्रिविध आधार।"
+                "en": "Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold aggregate of action.",
+                "ne": "ज्ञान, ज्ञेय र ज्ञाता — कर्मलाई प्रेरित गर्ने तीन तत्त्व; करण, कर्म र कर्ता — कर्मको त्रिविध समुच्चय।",
+                "hi": "ज्ञान, ज्ञेय और ज्ञाता — कर्म को प्रेरित करने वाले तीन तत्त्व; करण, कर्म और कर्ता — कर्म का त्रिविध समुच्चय।"
               },
               "paras": {
-                "en": "“Knowledge, the object, and the knower form the threefold spur to action; the instrument, the deed, and the doer are its threefold basis.”",
-                "ne": "“कर्मका तीन प्रेरक हुन्: ज्ञान, ज्ञेय र ज्ञाता। कर्मका तीन आधार हुन्: करण, कर्म र कर्ता।”",
-                "hi": "“कर्म की तीन प्रेरणाएँ हैं: ज्ञान, ज्ञेय और ज्ञाता। कर्म के तीन आधार हैं: करण, कर्म और कर्ता।”"
+                "en": "“Knowledge, the object, and the knower are the three factors that prompt action; the instrument, the deed, and the doer together form the three constituents of action.”",
+                "ne": "“कर्मलाई प्रेरित गर्ने तीन तत्त्व हुन्: ज्ञान, ज्ञेय र ज्ञाता। कर्मका तीन घटक हुन्: करण, कर्म र कर्ता।”",
+                "hi": "“कर्म को प्रेरित करने वाले तीन तत्त्व हैं: ज्ञान, ज्ञेय और ज्ञाता। कर्म के तीन घटक हैं: करण, कर्म और कर्ता।”"
               },
               "anvaya": "ज्ञानं, ज्ञेयं, परिज्ञाता — त्रिविधा कर्मचोदना; करणं, कर्म, कर्ता इति त्रिविधः कर्मसङ्ग्रहः।",
               "anvaya_iast": "jñānaṃ, jñeyaṃ, parijñātā — trividhā karmacodanā; karaṇaṃ, karma, kartā iti trividhaḥ karmasaṅgrahaḥ."
