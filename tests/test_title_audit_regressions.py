@@ -158,7 +158,10 @@ FOLLOWUP_TITLE_REVISIONS = {'1.14–1.19': {'en': 'The Pāṇḍava conches shat
                  'hi': 'संजय हर्षित होते हैं: जहाँ कृष्ण और अर्जुन हैं, वहाँ विजय है'}}
 
 
-OWNER_REVIEWED_THEME_TITLES = {'8.01–8.04': {'en': 'Arjuna asks; Kṛṣṇa defines Brahman, the self, action, and cosmic principles',
+OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares the armies and orders Bhīṣma guarded',
+               'ne': 'दुर्योधन दुवै सेनाको बल तुलना गर्छन् र भीष्मको रक्षा गर्न भन्छन्',
+               'hi': 'दुर्योधन दोनों सेनाओं की तुलना कर भीष्म की रक्षा का आदेश देता है'},
+ '8.01–8.04': {'en': 'Arjuna asks; Kṛṣṇa defines Brahman, the self, action, and cosmic principles',
                'ne': 'अर्जुनका प्रश्न; कृष्ण ब्रह्म, अध्यात्म, कर्म र अन्य तत्त्वको अर्थ '
                      'बताउनुहुन्छ',
                'hi': 'अर्जुन के प्रश्न; कृष्ण ब्रह्म, अध्यात्म, कर्म और अन्य तत्त्वों का अर्थ '
@@ -282,7 +285,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
 
     def test_owner_reviewed_theme_titles_remain_pinned_in_all_languages(self):
         current = source_titles()
-        self.assertEqual(len(OWNER_REVIEWED_THEME_TITLES), 27)
+        self.assertEqual(len(OWNER_REVIEWED_THEME_TITLES), 28)
         for ref, titles in OWNER_REVIEWED_THEME_TITLES.items():
             with self.subTest(ref=ref):
                 self.assertEqual(current.get(ref), titles)

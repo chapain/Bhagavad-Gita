@@ -44,7 +44,7 @@ The 10-turn pilot map is retained; refined on 2026-12-04 for storyline flow and 
 
 1. **1.1–1.3 · On the field of dharma: Dhṛtarāṣṭra asks; Duryodhana observes the Pāṇḍava army** — Sañjaya answers with Duryodhana inspecting the Pāṇḍava ranks.
 2. **1.4–1.9 · Duryodhana names the warriors of both armies** — He first names the Pāṇḍava champions, then his own commanders and fighters.
-3. **1.10–1.11 · Both armies weighed; Bhīṣma must be guarded** — Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma.
+3. **1.10–1.11 · Duryodhana compares the armies and orders Bhīṣma guarded** — Duryodhana compares the forces, then orders every division to hold position and protect Bhīṣma.
 4. **1.12–1.13 · Bhīṣma’s conch and the Kaurava roar** — Bhīṣma’s roar and conch hearten Duryodhana; the Kaurava instruments sound together.
 5. **1.14–1.19 · The Pāṇḍava conches shatter Kaurava hearts** — Kṛṣṇa and Arjuna lead the reply; Bhīma and the other Pāṇḍava heroes sound their conches, and the uproar shatters Kaurava hearts.
 6. **1.20–1.25 · Arjuna asks to see the armies; Kṛṣṇa halts between them** — Raising his bow as battle nears, Arjuna asks to see whom he must fight; Kṛṣṇa places the chariot before Bhīṣma and Droṇa and bids him behold the Kurus.
