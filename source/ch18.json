@@ -2789,29 +2789,29 @@
       ]
     },
     {
-      "range": "18.18–18.22",
+      "range": "18.18–18.18",
       "titles": {
-        "en": "Three kinds of knowledge: unity, diversity, or a fragment mistaken for all",
-        "ne": "ज्ञानका तीन प्रकार: एकत्व, अनेकत्व वा अंशलाई सम्पूर्ण ठान्नु",
-        "hi": "ज्ञान के तीन प्रकार: एकत्व, अनेकता या अंश को ही पूर्ण मानना"
+        "en": "Action: what prompts it and what constitutes it",
+        "ne": "कर्म: यसलाई प्रेरित गर्ने तत्त्व र यसका घटक",
+        "hi": "कर्म: इसे प्रेरित करने वाले तत्त्व और इसके घटक"
       },
       "descs": {
-        "en": "Knowledge, the knowable, and the knower impel action; instrument, act, and agent are its threefold basis. Sāttvic knowledge sees one imperishable reality in all beings; rājasic sees separate multiplicities; tāmasic clings blindly to a single fragment as the whole.",
-        "ne": "ज्ञान, ज्ञेय र ज्ञाता कर्मका त्रिविध प्रेरक हुन्; करण, कर्म र कर्ता कर्मका त्रिविध आधार हुन्। सात्त्विक ज्ञानले सबै प्राणीमा एउटै अविनाशी भाव देख्छ, राजसले छुट्टाछुट्टै नानात्व देख्छ र तामसले बिना कारण एउटै अंशलाई पूर्ण ठान्छ।",
-        "hi": "ज्ञान, ज्ञेय और ज्ञाता कर्म के त्रिविध प्रेरक हैं; करण, कर्म और कर्ता कर्म के त्रिविध आधार हैं। सात्त्विक ज्ञान सब प्राणियों में एक ही अविनाशी भाव देखता है, राजस पृथक्-पृथक् नानात्व देखता है और तामस बिना युक्ति एक ही अंश को सब कुछ मान बैठता है।"
+        "en": "Knowledge, the knowable, and the knower are the three factors that prompt action; instrument, action, and agent are its three constituents.",
+        "ne": "ज्ञान, ज्ञेय र ज्ञाता कर्मलाई प्रेरित गर्ने तीन तत्त्व हुन्; करण, कर्म र कर्ता यसका तीन घटक हुन्।",
+        "hi": "ज्ञान, ज्ञेय और ज्ञाता कर्म को प्रेरित करने वाले तीन तत्त्व हैं; करण, कर्म और कर्ता इसके तीन घटक हैं।"
       },
       "parts": [
         {
           "range": "18.18–18.18",
           "titles": {
-            "en": "The threefold impulse and threefold basis of action",
-            "ne": "कर्मका तीन प्रेरक र तीन आधार",
-            "hi": "कर्म के तीन प्रेरक और तीन आधार"
+            "en": "Action’s prompting factors and constituents",
+            "ne": "कर्मका प्रेरक तत्त्व र घटक",
+            "hi": "कर्म के प्रेरक तत्त्व और घटक"
           },
           "descs": {
-            "en": "Knowledge, the object of knowledge, and the knower are the threefold impulse to action; instrument, act, and agent are the threefold basis of action.",
-            "ne": "ज्ञान, ज्ञेय र ज्ञाता कर्मका त्रिविध प्रेरक हुन्; करण, कर्म र कर्ता कर्मका त्रिविध संग्रह (आधार) हुन्।",
-            "hi": "ज्ञान, ज्ञेय और ज्ञाता कर्म की त्रिविध प्रेरणा हैं; करण, कर्म और कर्ता कर्म के त्रिविध संग्रह (आधार) हैं।"
+            "en": "Knowledge, the knowable, and the knower are the three factors that prompt action; instrument, action, and agent are its three constituents.",
+            "ne": "ज्ञान, ज्ञेय र ज्ञाता कर्मलाई प्रेरित गर्ने तीन तत्त्व हुन्; करण, कर्म र कर्ता यसका तीन घटक हुन्।",
+            "hi": "ज्ञान, ज्ञेय और ज्ञाता कर्म को प्रेरित करने वाले तीन तत्त्व हैं; करण, कर्म और कर्ता इसके तीन घटक हैं।"
           },
           "sutras": [
             {
@@ -2943,7 +2943,22 @@
               "anvaya_iast": "jñānaṃ, jñeyaṃ, parijñātā — trividhā karmacodanā; karaṇaṃ, karma, kartā iti trividhaḥ karmasaṅgrahaḥ."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "range": "18.19–18.22",
+      "titles": {
+        "en": "Threefold knowledge: unity, diversity, or a part mistaken for the whole",
+        "ne": "त्रिविध ज्ञान: एकत्व, अनेकत्व वा अंशलाई सम्पूर्ण ठान्नु",
+        "hi": "त्रिविध ज्ञान: एकत्व, अनेकता या अंश को ही पूर्ण मानना"
+      },
+      "descs": {
+        "en": "Knowledge, action, and the agent are each classified by the guṇas. Sāttvic knowledge sees one imperishable reality in all beings; rājasic knowledge sees beings as separate; tāmasic knowledge clings blindly to a single part as the whole.",
+        "ne": "ज्ञान, कर्म र कर्तालाई गुणअनुसार वर्गीकृत गरिएको छ। सात्त्विक ज्ञानले सबै प्राणीमा एउटै अविनाशी तत्त्व देख्छ; राजस ज्ञानले प्राणीहरूलाई अलग-अलग देख्छ; तामस ज्ञानले एउटै अंशलाई सम्पूर्ण ठानी अन्धो रूपमा त्यसैमा अडिन्छ।",
+        "hi": "ज्ञान, कर्म और कर्ता का गुणों के अनुसार वर्गीकरण किया गया है। सात्त्विक ज्ञान सब प्राणियों में एक अविनाशी तत्त्व देखता है; राजस ज्ञान प्राणियों को अलग-अलग देखता है; तामस ज्ञान एक अंश को ही पूर्ण मानकर उसी में अंधा होकर अटक जाता है।"
+      },
+      "parts": [
         {
           "range": "18.19–18.19",
           "titles": {
@@ -3577,9 +3592,9 @@
     {
       "range": "18.23–18.25",
       "titles": {
-        "en": "Three kinds of action: duty, desire, or delusion",
-        "ne": "कर्मका तीन प्रकार: कर्तव्य, कामना वा मोह",
-        "hi": "कर्म के तीन प्रकार: कर्तव्य, कामना या मोह"
+        "en": "Threefold action: duty, desire, or delusion",
+        "ne": "त्रिविध कर्म: कर्तव्य, कामना वा मोह",
+        "hi": "त्रिविध कर्म: कर्तव्य, कामना या मोह"
       },
       "descs": {
         "en": "Sāttvic action is prescribed duty without attachment, liking, or hatred; rājasic action is strenuous and driven by desire or ego; tāmasic action begins in delusion, heedless of consequence, loss, harm, or one’s capacity.",
@@ -4035,9 +4050,9 @@
     {
       "range": "18.26–18.28",
       "titles": {
-        "en": "Three kinds of agent: detached, impassioned, or heedless",
-        "ne": "कर्ताका तीन प्रकार: अनासक्त, रागयुक्त वा प्रमादी",
-        "hi": "कर्ता के तीन प्रकार: अनासक्त, आसक्त या प्रमादी"
+        "en": "Threefold agent: detached, impassioned, or heedless",
+        "ne": "त्रिविध कर्ता: अनासक्त, रागयुक्त वा प्रमादी",
+        "hi": "त्रिविध कर्ता: अनासक्त, आसक्त या प्रमादी"
       },
       "descs": {
         "en": "The sāttvic agent is unattached, ego-free, resolute, and steady in success or failure; the rājasic agent is impassioned, greedy, and swayed by joy and grief; the tāmasic agent is unruly, stubborn, deceitful, and slothful.",
@@ -4451,9 +4466,9 @@
     {
       "range": "18.29–18.32",
       "titles": {
-        "en": "Three kinds of intellect: clear, clouded, or inverted",
-        "ne": "बुद्धिका तीन प्रकार: स्पष्ट, भ्रमित वा उल्टो",
-        "hi": "बुद्धि के तीन प्रकार: स्पष्ट, भ्रमित या उलटी"
+        "en": "Threefold intellect: clear, clouded, or inverted",
+        "ne": "त्रिविध बुद्धि: स्पष्ट, भ्रमित वा उल्टो",
+        "hi": "त्रिविध बुद्धि: स्पष्ट, भ्रमित या उलटी"
       },
       "descs": {
         "en": "Sāttvic intellect clearly knows action and restraint, duty and fear, bondage and freedom; rājasic intellect judges right and wrong imperfectly; tāmasic intellect, wrapped in darkness, takes wrong for right.",
@@ -5115,9 +5130,9 @@
     {
       "range": "18.33–18.35",
       "titles": {
-        "en": "Three kinds of resolve: steady, fruit-bound, or deluded",
-        "ne": "धृतिका तीन प्रकार: योगमा स्थिर, फलमा आसक्त वा मोहग्रस्त",
-        "hi": "धृति के तीन प्रकार: योग में स्थिर, फल में आसक्त या मोहग्रस्त"
+        "en": "Threefold resolve: steady, fruit-bound, or deluded",
+        "ne": "त्रिविध धृति: योगमा स्थिर, फलमा आसक्त वा मोहग्रस्त",
+        "hi": "त्रिविध धृति: योग में स्थिर, फल में आसक्त या मोहग्रस्त"
       },
       "descs": {
         "en": "Sāttvic fortitude holds mind, breath, and senses steadily in yoga; rājasic fortitude clings to duty, pleasure, and wealth for their fruit; tāmasic fortitude refuses to let go of sleep, fear, grief, and conceit.",
@@ -5587,9 +5602,9 @@
     {
       "range": "18.36–18.39",
       "titles": {
-        "en": "Three kinds of happiness: ripening to nectar, turning to poison, or deluding",
-        "ne": "सुखका तीन प्रकार: अन्त्यमा अमृत, विष वा मोह",
-        "hi": "सुख के तीन प्रकार: अंत में अमृत, विष या मोह"
+        "en": "Threefold happiness: ripening to nectar, turning to poison, or deluding",
+        "ne": "त्रिविध सुख: अन्त्यमा अमृत, विष वा मोह",
+        "hi": "त्रिविध सुख: अंत में अमृत, विष या मोह"
       },
       "descs": {
         "en": "Sāttvic joy tastes like poison at first yet ripens into nectar born of serene clarity; rājasic pleasure begins like nectar from sense contact and turns to poison; tāmasic pleasure deludes through sleep and sloth.",
@@ -6209,9 +6224,9 @@
     {
       "range": "18.40–18.44",
       "titles": {
-        "en": "Nature gives different duties to different lives",
-        "ne": "स्वभावअनुसार फरक कर्तव्य",
-        "hi": "स्वभाव के अनुसार भिन्न कर्तव्य"
+        "en": "Duties of the four orders arise from their nature and qualities",
+        "ne": "चार वर्णका कर्तव्य तिनको स्वभाव र गुणअनुसार हुन्छन्",
+        "hi": "चार वर्णों के कर्तव्य उनके स्वभाव और गुणों के अनुसार होते हैं"
       },
       "descs": {
         "en": "No being on earth or in heaven is free of the three guṇas. The duties of the four orders reflect qualities born of each person’s own nature—wisdom, courage, livelihood, and service.",

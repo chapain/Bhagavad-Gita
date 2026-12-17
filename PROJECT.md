@@ -18,7 +18,7 @@ the start of every session.
   and Hindi labels. The action still restores the remembered theme, but the link
   names only its enclosing chapter. A dedicated localized chapter-number string
   keeps the Nepali postposition spaced correctly without changing other back links.
-  Counts: 256 UI strings per language, 1034 document assertions, 432 browser checks
+  Counts: 256 UI strings per language, 1035 document assertions, 432 browser checks
   over http and 423 over `file://`.
 
 ---
@@ -272,7 +272,7 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 256 UI strings per language, 1034 assertions, 432 browser checks over
+Current UI/test counts: 256 UI strings per language, 1035 assertions, 432 browser checks over
 http (423 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
@@ -1069,11 +1069,13 @@ artifacts are generated from source; never edit the outputs by hand.
 
 Owner: Dhruba Chapain. Licence: none — all rights reserved.
 
-**Content:** 18 chapters · 189 themes · 700 parts · 700 verses, each with
+**Content:** 18 chapters · 190 themes · 700 parts · 700 verses, each with
 Devanagari, IAST, a four-pāda division, word-by-word meanings, a literal
 translation and a paraphrase, in **English, Nepali and Hindi**. All chapter
 content is canonical in `source/ch1.json` … `source/ch18.json`, one compact file
 per chapter; display lines and meter labels are derived from those fields.
+
+**Owner-directed title follow-up (2026-12-12):** The active map has 190 themes after separating the action framework in 18.18 from the knowledge classification in 18.19–18.22. Chapter 17’s austerity themes distinguish body/speech/mind from the guṇa-based classification; Chapter 18’s six successive guṇa classifications use a shared threefold frame.
 
 **Features:** trilingual switching, global search, favourites (orderable, each
 with a private note), random verse, verse popup with 2×2 pāda boxes and
@@ -1233,6 +1235,8 @@ deliberately identical to its part title — see `SAME_TITLE_ALLOWED` in
 `check_study_structure.py`; the whole theme *is* that one doctrine.
 
 **Independent title reading (started 2026-11-05):** The 2026-11-04 pass did not ask, for every entry in all three languages, whether a theme title covers the *whole* span in the terms of its own description or whether each localized verse-title claim is actually in that verse. The durable ledger is [`docs/title-audit.md`](docs/title-audit.md); it records the original and proposed title, verdict, evidence and outcome, with each chapter table preceding its canonical edit. The initial endpoint through Chapter 10 is complete (100/169 themes, 414/700 verse titles); The request was then expanded to Chapters 11–18. The expanded independent title audit is complete: all **169/169 themes and 700/700 verse titles** (869 title records) were read in English, Nepali and Hindi. Twenty-two title records were corrected, always after the relevant verdict table: sixteen in Chapters 1–9, one each in Chapters 12–14, and three in Chapter 18. Chapters 8, 10, 11 and 15–17 passed without edits. Four further retitles followed separately on 2026-11-30, outside this audit’s 22-record count and pinned by the full-book ledger-coverage test: 2.11–2.15 (the heading named the Self’s persistence through 2.11–2.13 but not the endurance of the fleeting pairs in 2.14–2.15) became “The Self outlasts the body; endure the passing pairs”; 2.35–2.38’s English “Honor” became “Disgrace”, matching the verses and the Nepali/Hindi अपयश; 2.59–2.61 now names the sense-restraint of its last two verses (“The taste remains; the senses must be reined in”); and 13.07–13.11 now keeps the verse’s own claim that these qualities “are themselves knowledge”. A boundary revision on the same date re-cut 14.19–14.21 and 14.22–14.25 into 14.19–14.20 and 14.21–14.25: the old fifth theme ended on Arjuna’s question while the sixth theme answered it, so the question moved to its answer. Both theme records and four verse titles were rewritten in all three languages; the chapter still has seven themes and the book still has 169. A style-and-span pass on the same date narrowed 18.18–18.22 to its knowledge-only span, widened 5.24–5.29 to name sense-restraint and peace in the Lord, shortened 4.06–4.10 from 69 to 46 characters, aligned 1.04–1.09, 2.54–2.58, 12.13–12.16 and 18.33–18.35 with their descriptions and parts, made the Nepali 1.31–1.37 a statement like its English and Hindi, and normalised all 20 titles that still used straight apostrophes to typographic ones. Stored progress migrates by verse range, so only those two re-cut themes lose completion; a saved learn-session position is replayed only under the map it was stamped with, and an imported backup’s theme marks are read under the backup’s own map. See §4.12 and the chapter rows in the ledger.
+
+**Owner-directed title follow-up (2026-12-12):** The current approved map has 190 themes after separating Chapter 18’s 18.18 action framework from the 18.19–18.22 knowledge classification. The trilogy was reviewed in English, Nepali and Hindi across the requested title ranges; Chapter 17 distinguishes bodily/verbal/mental austerity from guṇa-classified austerity, and Chapter 18 applies a consistent threefold frame to knowledge, action, agent, intellect, resolve and happiness. `tests/test_title_audit_regressions.py` pins the follow-up titles and the 18.18 boundary; the full build now reports 234 Python tests, 1,035 document assertions and 9,889 study-structure checks. Browser tests remain skipped because Playwright/Chromium is unavailable; Pillow is unavailable for share-art repainting.
 
 The semantic standard is the Sanskrit and this edition’s own Devanagari/IAST plus en/ne/hi literals: a title must not add or contradict a claim absent from its own verse; a neighboring verse cannot supply missing evidence. Theme titles must concisely represent the full span, description and parts. The literal is never changed to make a title fit. Overlap queues prompt a reading only; zero overlap is not a defect, and a title that passes is cleared. No external or AI-corrected dataset was treated as primary authority; generated files were rebuilt from `source/ch<N>.json`, never hand-edited.
 

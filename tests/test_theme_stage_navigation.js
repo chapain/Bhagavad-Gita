@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /* The theme stage (42-theme-stage.js): the chapter view shows one theme at a
-   time. Exercise the BUILT showChapter()/stage helpers against all 169 themes
+   time. Exercise the BUILT showChapter()/stage helpers against all 190 themes
    of the shipped payloads — not a reimplementation. The sheet's DOM effects
    and the stage's partial in-place updates are stubbed; what is checked is
    what the chapter page emits and where its controls lead. */
@@ -268,7 +268,7 @@ for (const [ci, ch] of DATA.entries()) {
   assert(foot.includes(`onclick="showChapters(${Math.ceil(ch.num / 6)})"`), `chapter ${ch.num}: back to its six`);
   assert(!foot.includes('stage-next-ch') && !foot.includes(`showChapter(${ci + 1})`), `chapter ${ch.num}: no next chapter button`);
 }
-assert.equal(themesSeen, 189, 'every theme of the book was put on the stage');
+assert.equal(themesSeen, 190, 'every theme of the book was put on the stage');
 assert.equal(portraitsRead, 18, 'every chapter\'s first row opens its first verse');
 assert.equal(typeof ctx.App.views.theme, 'function', 'the stage is reachable through the frozen App.views');
 assert(ctx.App.views.theme === ctx.showThemeStage && ctx.App.views.themeStep === ctx.themeStep,

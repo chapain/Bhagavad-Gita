@@ -26,14 +26,14 @@ It runs, in order:
     2g. source/check_study_structure.py  approved story maps and verse titles
     2h. tests/  mutation/regression checks for canonical chapter schema, study
         structure and translations (including checker failure proofs)
-    3. run_gita_app.js        1034 assertions on the compact built document (needs node)
+    3. run_gita_app.js        1035 assertions on the compact built document (needs node)
     3a. tests/test_progress_maps.js  saved-learning map migration (needs node)
     3b. tests/test_learn_restore_map.js  a saved learn position is only replayed
         under the theme map it was saved with (needs node)
     3b2. tests/test_recitation.js  canonical recall in all languages (needs node)
     3b3. tests/test_recite_review.js  self-assessed scheduling and backup (needs node)
     3c. tests/test_search.js   search normalization / result-count regressions (needs node)
-    3d. tests/test_theme_stage_navigation.js  the chapter's 189 themes render one at a time and loop (needs node)
+    3d. tests/test_theme_stage_navigation.js  the chapter's 190 themes render one at a time and loop (needs node)
     3e. tests/test_touch_feedback.js  touch feedback and release (needs node)
     3f. tests/test_reader_tools.js  reader controls and syllable counts (needs node)
     4. browser_checks.py      432 live-browser checks over http (423 over file://): behaviour
@@ -150,7 +150,7 @@ def main():
         ok &= run([node, "tests/test_search.js"], ROOT,
                   "search normalization regressions", tail=3)
         ok &= run([node, "tests/test_theme_stage_navigation.js"], ROOT,
-                  "theme stage navigation (189 themes)", tail=3)
+                  "theme stage navigation (190 themes)", tail=3)
         ok &= run([node, "tests/test_touch_feedback.js"], ROOT,
                   "touch feedback", tail=3)
         ok &= run([node, "tests/test_reader_tools.js"], ROOT,
