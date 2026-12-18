@@ -729,7 +729,8 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
      'light mode keeps its pale-sage ground and brand accents');
   // dark mode must not use pure black or pure white — Devanagari shimmers at max contrast
   const darkBlock = (html.match(/html\[data-theme="dark"\]\{[\s\S]*?\}/) || [''])[0];
-  ok(darkBlock.length > 100, 'dark block has content');
+  ok(darkBlock.length > 100 && /--cream:#2E2A23/.test(darkBlock) && /--teal-soft:#2A4438/.test(darkBlock),
+     'dark mode keeps the lifted charcoal ground and deep-green surfaces');
   ok(!/#000\b|#000000|#fff\b|#FFFFFF/i.test(darkBlock), 'dark mode avoids pure black and pure white');
 }
 // ---- language persistence -------------------------------------------------
