@@ -724,9 +724,9 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
   const guarded = (html.match(/try\{[^}]*localStorage\.(get|set)Item\('gitaTheme'/g) || []).length;
   ok(themeCalls > 0 && guarded === themeCalls,
      `every gitaTheme storage call is inside try/catch (${guarded}/${themeCalls})`);
-  // Light mode keeps the warm manuscript ground and the original brand accents.
-  ok(/--cream:#F1F1EB/.test(html) && /--paper:#FAFAF6/.test(html) && /--teal:#1A5648/.test(html) && /--saffron:#E8912C/.test(html),
-     'light mode keeps its warm ground and brand accents');
+  // Light mode uses the selected pale-sage ground and preserves the brand accents.
+  ok(/--cream:#E8EEE9/.test(html) && /--teal-soft:#D2E2D7/.test(html) && /--paper:#FAFAF6/.test(html) && /--teal:#1A5648/.test(html) && /--saffron:#E8912C/.test(html),
+     'light mode keeps its pale-sage ground and brand accents');
   // dark mode must not use pure black or pure white — Devanagari shimmers at max contrast
   const darkBlock = (html.match(/html\[data-theme="dark"\]\{[\s\S]*?\}/) || [''])[0];
   ok(darkBlock.length > 100, 'dark block has content');
