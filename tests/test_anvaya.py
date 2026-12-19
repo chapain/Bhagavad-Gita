@@ -223,8 +223,8 @@ class AnvayaTests(unittest.TestCase):
         sys.path.insert(0, str(ROOT / 'source'))
         from i18n_ui import UI
         self.assertEqual(UI['en']['anvaya'], 'Anvaya')
-        self.assertEqual(UI['ne']['anvaya'], 'अन्वयः')
-        self.assertEqual(UI['hi']['anvaya'], 'अन्वयः')
+        self.assertEqual(UI['ne']['anvaya'], 'अन्वय')
+        self.assertEqual(UI['hi']['anvaya'], 'अन्वय')
         for num in range(1, 19):
             chapter = json.loads((ROOT / f'source/ch{num}.json').read_text(encoding='utf-8'))
             for theme in chapter['themes']:
