@@ -1006,8 +1006,9 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   // favourites and practice local as before, but ship no export/import screen.
   ok(!/App\.data|function dataExport\(|function dataValidateImport|function showData\(/.test(html),
      'data export/import management module is removed');
-  ok(!/footDataLink|gita-backup-|gitaBackupAt|dataFile|#data/.test(html),
-     'no footer entry, backup state, file picker or data route remains');
+  ok(!/footDataLink|gita-backup-|gitaBackupAt|dataFile|#data/.test(html)
+     && /\.footer-links \.foot-link:visited\{[^}]*color:var\(--teal\)/.test(html),
+     'backup entry and route are gone; the visited provenance link stays teal');
   ok(/gitaFavs/.test(html) && /gitaFavNotes/.test(html) && /gitaLearn/.test(html),
      'favourites, notes and Learn progress remain stored locally');
 }
