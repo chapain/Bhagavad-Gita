@@ -811,9 +811,9 @@
     {
       "range": "15.05–15.06",
       "titles": {
-        "en": "Who reaches the supreme abode of no return",
-        "ne": "मान-मोहमुक्त ज्ञानीले पाउने परमधाम",
-        "hi": "मान-मोह से मुक्त ज्ञानी का परमधाम"
+        "en": "Freed from pride, delusion, and attachment, the wise reach the abode of no return",
+        "ne": "मान, मोह र आसक्तिबाट मुक्त ज्ञानी नफर्किने परमधाम पुग्छन्",
+        "hi": "मान, मोह और आसक्ति से मुक्त ज्ञानी न लौटने वाला परमधाम पाते हैं"
       },
       "descs": {
         "en": "Free of pride, delusion, and attachment, ever steady in the Self beyond pleasure and pain, the wise reach that supreme abode—neither sun, moon, nor fire lights it, and none who go there return.",
@@ -2138,7 +2138,7 @@
         {
           "range": "15.13–15.13",
           "titles": {
-            "en": "I sustain earth’s beings and nourish plants",
+            "en": "I sustain earth’s beings; as moon, nourish plants",
             "ne": "पृथ्वीमा प्राणी धारण गर्छु र चन्द्र भई वनस्पति पोषण गर्छु",
             "hi": "पृथ्वी में प्राणी थामता हूँ, चंद्र बन वनस्पति पोषता हूँ"
           },
