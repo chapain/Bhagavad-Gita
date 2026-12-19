@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// Drive the shipped recitation schedule, navigation and backup merge with a fixed clock.
+// Drive the shipped recitation schedule and navigation with a fixed clock.
 const assert = require('node:assert/strict');
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const root = path.join(__dirname, '..'), html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
@@ -25,7 +25,6 @@ const ctx = vm.createContext({DATA, GITA_CH:Object.fromEntries(DATA.map(ch=>[ch.
 });
 vm.runInContext(['lrAll','lrGet','srsToday','srsAddDays','reciteDate','reciteValid','reciteRecord',
   'reciteDue','reciteDueAll','reciteOpenDue','reciteChoose'].map(take).join('\n'),ctx);
-ctx.App.learn.reciteValid = ctx.reciteValid;
 ctx.srsToday = () => '2026-12-02';
 assert(ctx.reciteValid(1,'1.01',{box:1,due:'2026-12-03',last:'2026-12-02'}));
 assert(!ctx.reciteValid(1,'2.01',{box:1,due:'2026-12-03',last:'2026-12-02'}));
@@ -60,30 +59,8 @@ assert.equal(global[0],'recite'); assert.equal(global[1],1); assert.equal(global
 learned['1'].recite['1.02']={box:99,due:'2026-02-30',last:'2026-01-01'};
 store.gitaLearn=JSON.stringify(learned);
 assert(!ctx.lrAll()['1'].recite['1.02']); assert(ctx.lrAll()['1'].recite['1.01']);
-// Exercise the real exported validator and merge with two independent schedules.
-const start=html.indexOf('const DATA_SCHEMA_VERSION = 1;'), end=html.indexOf('function dataHandleImportFile(',start);
-assert(start>=0 && end>start); vm.runInContext(html.slice(start,end),ctx);
-let payload={version:1,data:{learn:{'1':{story:0,themes:{},held:{},
-  recite:{'1.01':{box:2,due:'2026-12-09',last:'2026-12-06'}}}}}};
-assert.equal(ctx.dataValidateImport(payload),null);
-assert(ctx.dataMergeImport(payload).ok);
-let merged=JSON.parse(store.gitaLearn);
-assert.equal(merged['1'].recite['1.01'].box,2, 'newer recitation retained');
-assert.equal(merged['1'].srs['1.01'].box,3, 'quiz schedule is independent');
-assert.equal(merged['1'].held['1.01'],1, 'held state survives');
-payload.data.learn['1'].recite['1.01']={box:1,due:'2026-12-07',last:'2026-12-06'};
-ctx.dataMergeImport(payload); merged=JSON.parse(store.gitaLearn);
-assert.equal(merged['1'].recite['1.01'].box,1, 'same-day conflict keeps safer schedule');
-payload.data.learn['1'].recite['1.01']={box:3,due:'2026-02-30',last:'2026-12-02'};
-assert(ctx.dataValidateImport(payload), 'invalid calendar date rejected');
-payload.data.learn['1'].recite={'2.11':{box:1,due:'2026-12-03',last:'2026-12-02'}};
-assert(ctx.dataValidateImport(payload), 'cross-chapter id rejected');
-// Export/import carries the separate schedule even onto a fresh device.
-const exported = JSON.parse(JSON.stringify(ctx.dataCurrentSnapshot()));
-const expected = exported.learn['1'].recite['1.01'];
-store.gitaLearn = '{}';
-const backup = {version:1, data:exported};
-assert.equal(ctx.dataValidateImport(backup), null);
-assert(ctx.dataMergeImport(backup).ok);
-assert.deepEqual(JSON.parse(store.gitaLearn)['1'].recite['1.01'], expected, 'export/import round trip');
-console.log('recitation review: due/early/missed scheduling, separate quiz state, navigation, storage failure and backup merge passed');
+// Recitation schedules remain validated at the point they are recorded.
+assert(ctx.reciteValid(1,'1.01',{box:2,due:'2026-12-09',last:'2026-12-06'}));
+assert(!ctx.reciteValid(1,'1.01',{box:3,due:'2026-02-30',last:'2026-12-02'}), 'invalid calendar date rejected');
+assert(!ctx.reciteValid(1,'2.11',{box:1,due:'2026-12-03',last:'2026-12-02'}), 'cross-chapter id rejected');
+console.log('recitation review: due/early/missed scheduling, separate quiz state, navigation, storage failure and schedule validation passed');

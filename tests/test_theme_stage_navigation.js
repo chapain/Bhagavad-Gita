@@ -20,7 +20,7 @@ assert(lookupStart >= 0 && lookupEnd > lookupStart && start >= 0 && end > start,
   'built showChapter(), the stage module and sutraAt() must be present');
 const code = html.slice(lookupStart, lookupEnd) + html.slice(start, end);
 assert(code.includes('function showThemeStage(') && code.includes('function stagePortraitHtml('),
-  'the slice must carry 42-theme-stage.js (it sits between 40-views.js and 45-data.js)');
+  'the slice must carry 42-theme-stage.js (between 40-views.js and 48-reader-view.js)');
 
 const DATA = Array.from({length: 18}, (_, ci) => {
   const raw = fs.readFileSync(path.join(ROOT, 'data', `ch${ci + 1}.js`), 'utf8');

@@ -317,13 +317,13 @@ def _read_templates(folder, names):
 HTML = _read_template("app.html")
 APP_CSS_FILES = (
     "00-foundation.css", "10-play.css", "20-learn.css",
-    "30-favorites.css", "32-data.css", "40-welcome.css", "45-theme-stage.css",
+    "30-favorites.css", "40-welcome.css", "45-theme-stage.css",
     "50-reader-shell.css", "51-reading-blocks.css", "55-green-surfaces.css", "60-responsive.css",
 )
 APP_JS_FILES = (
     "00-core.js", "10-library.js", "12-search.js",
     "20-learn.js", "25-learn-session.js", "26-recite-review.js", "27-learn-free.js", "30-play.js",
-    "35-drills.js", "40-views.js", "42-theme-stage.js", "45-data.js", "48-reader-view.js",
+    "35-drills.js", "40-views.js", "42-theme-stage.js", "48-reader-view.js",
     "50-reader.js",
     "60-runtime.js",
 )

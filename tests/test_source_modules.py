@@ -70,7 +70,6 @@ class SourceModuleContractTests(unittest.TestCase):
             "play": "30-play.js",
             "drills": "35-drills.js",
             "views": "40-views.js",
-            "data": "45-data.js",
             "reader": "50-reader.js",
         }
         for feature, owner in owners.items():
@@ -108,11 +107,8 @@ class SourceModuleContractTests(unittest.TestCase):
         import re
         for owner, names in owners.items():
             allowed = {owner}
-            if owner == "10-library.js":
-                allowed.add("45-data.js")
             if owner == "20-learn.js":
                 allowed.add("25-learn-session.js")
-                allowed.add("45-data.js")
             if owner == "27-learn-free.js":
                 # the restoration path rebuilds FP and repaints the mode; the
                 # board itself stays here.

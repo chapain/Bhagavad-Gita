@@ -34,7 +34,7 @@ with sync_playwright() as p:
                 assert page.locator('.welcome .tool-btn.primary').is_visible()
                 assert page.locator('.w-day').is_visible()
                 assert page.locator('.w-foot .foot-link').count() == 0
-                assert page.locator('.footer-links #footDataLink').is_visible()
+                assert page.locator('.footer-links #footDataLink').count() == 0
                 assert page.evaluate("document.querySelector('.footer-links').nextElementSibling.tagName === 'FOOTER'")
                 assert page.evaluate("document.querySelector('footer .credit').textContent.includes('Dhruba Chapain')")
                 if width < 761:

@@ -373,11 +373,9 @@ ok('<a href="#view" class="skip-link" id="skipLink">' in idx and ".skip-link{" i
 # and C3 (the folded second chance, plus its honest "no exact match" line) add
 # 4,799 characters, 350,608 → 355,407. Raised to 370000 — the measured slack,
 # not a round number picked in advance: it leaves ~14.7KB for the next feature.
-# Lazy-loading source/js/45-data.js was the alternative and was rejected on the
-# numbers: the whole module is 13,228 characters of the 355,407 shell, so it
-# would buy less than the bump while changing boot order, the SW precache and
-# the browser suite. If headroom is under 5KB again, split the two largest
-# modules (20-learn.js 34,114 · 10-library.js 33,548) rather than the data one.
+# 2026-12-12: the reader asked to remove the backup/export screen and its
+# reminders. Favourites, notes and practice state remain local to the browser;
+# the export/import module and its tests are no longer shipped.
 # 2026-11-04 (fourth batch): C2 suggestions add 7,086 characters (355,407 →
 # 362,493): a real ARIA combobox, the pure row builders, the listbox CSS. That
 # left 7.5KB of the 370,000 cap — under the 5KB floor this comment set itself,
