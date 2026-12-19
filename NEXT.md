@@ -14,7 +14,7 @@ Verified in source at `2b33495`, not assumed:
 |---|---|---|
 | A1 skip-to-content | `source/app.html:157` | `<a href="#view" class="skip-link" id="skipLink">` |
 | A2 font preload | `source/app.html:22–23` | both WOFF2 files, `as="font" crossorigin` |
-| A5 backup-age badge | `source/js/45-data.js:20` | `dataBackupLine()` → `backupLine` export |
+| A5 backup-age badge | Withdrawn by reader preference | Export/import backup controls and in-app backup reminders were removed; favourites, notes and practice continue to stay in this browser. |
 | B spaced repetition | `source/js/20-learn.js` | `box`/`due`/`reps` validation, `srsDueChapter`, `srsDueAll`, `srsStreakCount` |
 | C1 match highlight | `source/js/12-search.js:39` | `<mark class="srch-hl">` |
 | C2 suggestions | **withdrawn 2026-11-04** | the floating listbox covered the live results and offered the reader's own past queries back; the field is a plain input again and Enter searches. Locks now guard the removal (`run_gita_app.js`, `tests/test_search.js`, 2 browser checks) |

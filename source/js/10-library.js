@@ -333,8 +333,7 @@ function setFavNote(id, text){
 }
 /* A note belongs to the verse, not to the saved list: any verse can carry one,
    written from the reader sheet or from the saved card, and every one of them
-   is listed together. Stored in the same `gitaFavNotes` key the backup schema
-   already ships, so months of notes keep importing. */
+   is listed together. Notes and favourites continue to live in this browser. */
 function noteGet(id){ return FAVNOTE[id] || ''; }
 function noteCount(){ return notesList().length; }
 function notesList(){

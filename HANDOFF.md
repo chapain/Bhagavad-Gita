@@ -19,13 +19,13 @@
 
 - **Search return label (2026-12-12):** When Search/Favorites is opened from a theme, the back button names only the enclosing chapter (“Back to chapter 1”), localized for en/ne/hi; the action still restores the remembered theme. Browser coverage now totals 432 http / 423 file checks.
 
-- **Chapter threads (2026-12-12):** All 18 canonical chapters now have a trilingual storyline in `source/ch<N>.json`, shown inside the collapsed “All themes” outline above the theme list. Schema and theme-stage checks cover the three-language content. Current counts: 256 UI strings per language, 1035 document assertions, and 432 http / 423 file browser checks.
+- **Chapter threads (2026-12-12):** All 18 canonical chapters now have a trilingual storyline in `source/ch<N>.json`, shown inside the collapsed “All themes” outline above the theme list. Schema and theme-stage checks cover the three-language content. Current counts: 231 UI strings per language, 978 document assertions, and 432 http / 423 file browser checks.
 
 - **Shared-origin PWA cache scoping (2026-12-03, `arena/13e21e78-bhagavad-gita`).** This app shares `chapain.github.io` with the Srimad-Bhagavatam and Gurdjieff PWAs. `sw.js` activate now deletes only `gita-*` caches (`k.startsWith('gita-') && k !== CACHE`) instead of every cache on the origin, and every read goes through `caches.open(CACHE)` — no global `caches.match()` — so sibling apps' offline caches survive. The manifest still has no `id` (identity stays the unique `start_url`), and the generator now carries a comment keeping it that way. Regression coverage: `run_gita_app.js` asserts no `caches.match(` and the scoped delete; `tests/test_offline_navigation.js` models sibling caches and fails on global reads or foreign deletes; `browser_checks.py` filters its cache assertion to `gita-*`. Counts: 1030 document assertions. Browser suite skipped here (no Chromium in sandbox); CI owns that proof.
 
 - **Practice rename (2026-12-03, `arena/b5d5e16a-bhagavad-gita`).** The former Play section is now **Practice** in English and **अभ्यास** in Nepali and Hindi, across the desktop toolbar, mobile tab bar, section title, question header and return button. The subtitle calls it quick, whenever-you-like exercise and says Learn by heart progress stays unchanged; the Learn footer says the separate Practice section leaves its progress alone. Internal `play` route/hash, `30-play.js`, `play_*` UI keys and `App.play` are deliberately unchanged so saved sessions and bookmarks survive. No scoring, scheduling or Learn-progress writes were added. Counts: 254 UI strings per language, 1030 document assertions, 425 browser checks over http (416 file://). Full build and focused Practice checks passed at 390/1440 px in en/ne/hi, light/dark.
 
-- **Welcome guide:** four steps, with the thematic-study loop in step 2 and optional Learn by heart in step 4. Shared loop also appears on the theme stage. Learn by heart offers a gradual ladder and self-assessed recitation, with a separate recitation-review schedule. The ladder also offers the joined original in a closed-by-default disclosure. Current checks: 256 UI strings per language, 1035 assertions, 432 browser checks (423 file://). Focused Practice, ladder keyboard and axe checks passed at 390/1440 px in all languages, light/dark. File-mode suite not run.
+- **Welcome guide:** four steps, with the thematic-study loop in step 2 and optional Learn by heart in step 4. Shared loop also appears on the theme stage. Learn by heart offers a gradual ladder and self-assessed recitation, with a separate recitation-review schedule. The ladder also offers the joined original in a closed-by-default disclosure. Current checks: 231 UI strings per language, 978 assertions, 432 browser checks (423 file://). Focused Practice, ladder keyboard and axe checks passed at 390/1440 px in all languages, light/dark. File-mode suite not run.
 
 - **The loop is named at the front door too (2026-12-02, `arena/3ced0661-bhagavad-gita`, PR #113).** The welcome "How to explore" disclosure taught *where* to go but not *how to study*. One static, labelled method line under the `<ol>` — reusing `stage_loop` so the loop is said once, at the door and on the stage. `stage_loop` reworded from "Keep pressing Next …" to the owner's "Hit Next and go through the themes to understand what the chapter is about, and go through the verses to remember what they say — repeat until you remember." Nepali keeps विषय-विषय गरी / श्लोक-श्लोक गरी and याद न भए सम्म; Hindi keeps दर दर and याद आने तक. No new UI key (241 stay); no "storyline"/कथासूत्र. First browser coverage of the welcome guide (opens, visible at 390px, Devanagari in ne/hi, no overflow). Counts: 241 UI keys, 992 assertions, 414 browser checks (405 file://). Shell 374,590 → **374,908** chars, 92 of the 375,000 cap left — the next feature needs a real trim. Browser suite skipped here (no Chromium in sandbox); CI owns that proof.
 
@@ -87,7 +87,7 @@
 
 - **Minor build nits (2026-10-19) — fixed.** ResourceWarnings closed with `with`, icons canonical in `icons/`, manifest/SW/chapter og:image → `icons/`, sitemap stable (last commit date). `og-card.png` 283KB→119KB (Pillow optimize, 57% saving). CI `.github/workflows/ci.yml` now runs full `build.py` + Playwright browser checks, Pillow for share-art.
 
-- **Shell size:** 334,897 (Phase A–E) → 350,392 → 363,141 → 373,731 → **365,940 chars / 388,595 bytes / 105,978 gzip**, cap **375,000** — **9,060 chars of room**. The cap was the binding constraint (1,269 left) until 2026-11-04, when the floating suggestion listbox was withdrawn: it cost 7,852 characters and freed the room again. D1 (rich copy) and D2 (word peek) are what closed it; their long explanations live in `PROJECT.md`, not in the shipped shell. The cap moved twice on 2026-11-04 for real features (A5 + C3, then C2) and then stopped moving: measured, not assumed, the binding constraint is the 700-line module guard, not this number. **Shell headroom item is done (2026-11-04):** the search screen moved into `12-search.js` and free practice into `27-learn-free.js`, so `10-library.js` is 477 lines (was 677) and `20-learn.js` 589 (was 686). The reader got the same split on 2026-11-04 (eighth batch): the presentation half moved to `48-reader-view.js` (184 lines), so `50-reader.js` is 426 and the next tightest is `20-learn.js` (589). Still never lazy-load `45-data.js` (13,228 chars, changes boot order + SW precache for less than the trouble).
+- **Shell size:** 334,897 (Phase A–E) → 350,392 → 363,141 → 373,731 → **365,940 chars / 388,595 bytes / 105,978 gzip**, cap **375,000** — **9,060 chars of room**. The cap was the binding constraint (1,269 left) until 2026-11-04, when the floating suggestion listbox was withdrawn: it cost 7,852 characters and freed the room again. D1 (rich copy) and D2 (word peek) are what closed it; their long explanations live in `PROJECT.md`, not in the shipped shell. The cap moved twice on 2026-11-04 for real features (A5 + C3, then C2) and then stopped moving: measured, not assumed, the binding constraint is the 700-line module guard, not this number. **Shell headroom item is done (2026-11-04):** the search screen moved into `12-search.js` and free practice into `27-learn-free.js`, so `10-library.js` is 477 lines (was 677) and `20-learn.js` 589 (was 686). The reader got the same split on 2026-11-04 (eighth batch): the presentation half moved to `48-reader-view.js` (184 lines), so `50-reader.js` is 426 and the next tightest is `20-learn.js` (589). The backup/export UI and `45-data.js` were later removed at the reader's request; local favourites, notes and practice state remain part of the app.
 
 - **Current build (2026-11-22):** `python3 build.py` passed — 173 Python tests,
   **949 document assertions**, 560 site-health, 10 SEO, 9,658 study, 19
@@ -113,9 +113,8 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 |---|---|
 | Verse text (Deva+IAST) | `source/ch<N>.json` |
 | Word split + glosses | `source/ch<N>.json` flow |
-| UI strings (241 keys ×3) | `source/i18n_ui.py` |
+| UI strings (231 keys ×3) | `source/i18n_ui.py` |
 | App HTML/CSS/JS | `source/app.html`, `source/css/*.css`, `source/js/*.js` (order in `build_gita.py`) |
-| Data backup | `source/js/45-data.js`, `source/css/32-data.css` |
 | Reviewed maps | `source/study_map_contract.json` |
 | Checks | `source/check_*.py`, `tests/test_source_modules.py` |
 | Working docs (not published) | `docs/outreach.md` (E3 kit), `docs/title-review.md` (advisory worksheet) |
@@ -125,10 +124,9 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 The current browser suite has 432 browser checks over http and 423 over file://.
 
 ```bash
-python3 build.py          # build + all checks (234 Python, 1035 doc, 560 health, 9889 study, 20 migration, 15 search, 190-theme stage, recitation, backup, offline, 432 browser)
+python3 build.py          # build + all checks (234 Python, 978 doc, 560 health, 9889 study, 20 migration, 15 search, 190-theme stage, recitation, offline, 432 browser)
 python3 build.py --fast   # build only
-node run_gita_app.js      # 1035 assertions
-node tests/test_data_backup.js
+node run_gita_app.js      # 978 assertions
 ```
 
 Browser checks need Playwright and Chromium. This run used the sandbox's vendored Chromium and passed both origins; report explicitly if either dependency is unavailable in a later sandbox.
@@ -137,7 +135,7 @@ Browser checks need Playwright and Chromium. This run used the sandbox's vendore
 
 - [x] **Phases 1–4:** source modularization, frozen interfaces, session gateway, architecture contracts
 - [x] **Minor build nits (4):** ResourceWarnings, icons canonical, sitemap stable, CI full build
-- [x] **Phase 5.4:** data export/import — favs, notes, Learn progress backup (versioned JSON, #data view, footer+welcome link)
+- [x] **Phase 5.4 (later withdrawn):** data export/import shipped, then the reader asked to remove the backup screen and reminders; local favourites, notes and practice remain.
 - [x] **Shell lean:** cap 295k→320k for 5.4, trimmed 311,813→310,251 chars, og-card 283KB→119KB
 - [x] **#1 Memory files:** archived HANDOFF 329KB→8KB lean (<100KB), yearly slices in `docs/archive/`
 - [x] **PROJECT.md ceiling (2026-11-04):** 190.6 → 83.5 KB; October batches moved to `docs/archive/PROJECT-2026-10.md`; slice when it nears 200 KB again

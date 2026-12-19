@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1035;      // Includes the localized chapter-number return label assertions.
+const TOTAL_ASSERTIONS = 978;       // Includes the localized chapter-number return label assertions.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -175,7 +175,7 @@ const enKeys = Object.keys(UI.en);
 // Recitation review adds five localized messages.
 // The ladder adds two localized strings for the joined original.
 // Chapter threads add one localized heading inside the collapsed theme outline.
-ok(enKeys.length === 256, `UI has 256 keys (got ${enKeys.length})`);
+ok(enKeys.length === 231, `UI has 231 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -1002,19 +1002,14 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   ok(!/Disallow/i.test(rb), 'robots.txt disallows nothing');
   ok(/Sitemap: https?:\/\/\S+\/sitemap\.xml/.test(rb), 'robots.txt points at the sitemap');
 
-  // ---- Phase 5.4: data export / import (localStorage backup) ----
-  ok(/App\.data = Object\.freeze/.test(html) && /function dataExport\(\)/.test(html) && /function dataValidateImport/.test(html),
-     'data export/import module exists with versioned schema');
-  ok(/function showData\(\)/.test(html) && /id="footDataLink"/.test(html) && /#data/.test(html),
-     'data view reachable from footer and #data route');
-  ok(/data_title/.test(html) && /data_export/.test(html) && /data_import/.test(html),
-     'data view uses i18n keys (en/ne/hi)');
-  ok(/gita-backup-/.test(html) && /application\/json/.test(html) && /exportedAt/.test(html),
-     'export creates versioned JSON with timestamp');
+  // The reader explicitly asked to remove backup management. Keep reading,
+  // favourites and practice local as before, but ship no export/import screen.
+  ok(!/App\.data|function dataExport\(|function dataValidateImport|function showData\(/.test(html),
+     'data export/import management module is removed');
+  ok(!/footDataLink|gita-backup-|gitaBackupAt|dataFile|#data/.test(html),
+     'no footer entry, backup state, file picker or data route remains');
   ok(/gitaFavs/.test(html) && /gitaFavNotes/.test(html) && /gitaLearn/.test(html),
-     'export includes favs, notes and Learn progress');
-  ok(/dataClearAll/.test(html) && /data_clear_q/.test(html),
-     'clear-all-data guarded by confirmation');
+     'favourites, notes and Learn progress remain stored locally');
 }
 
 // ---------- what sits behind the sheet, and the promises around it ----------
@@ -1309,17 +1304,9 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'chapter pages carry exactly one og:image:alt');
 }
 
-// ---------- A5 / C3 surfaces ----------
+// ---------- C3 search fallback ----------
 group('learn + search affordances');
 {
-  // A5: the backup state is a real line on the Learn path, not a dangling idea.
-  ok(/function dataBackupLine\(/.test(html) && /backupLine:dataBackupLine/.test(html),
-     'A5 backup line helper is emitted and exported on App.data');
-  ok(/const backupLine = \(App\.data && App\.data\.backupLine\)/.test(html) &&
-     /class="foot-link lr-backup" onclick="App\.data\.show\(\)"/.test(html),
-     'A5 the Learn path shows the backup state and opens the data screen');
-  ok(/backupLine \? `/.test(html),
-     'A5 an empty state renders no backup control at all');
   // C3: the folded second chance is module-scoped so the a11y announcement
   // can carry it, and it is cleared on every search so it never goes stale.
   ok(/let SRCH_NOTE = '';/.test(html) && /SRCH_NOTE = '';/.test(html),
@@ -1328,8 +1315,6 @@ group('learn + search affordances');
      'C3 only a zero-hit search takes the second chance');
   ok(/srch-relaxed/.test(html) && /\.srch-relaxed\{/.test(html),
      'C3 the relaxed-search note is styled');
-  ok(/\.lr-backup\{/.test(html), 'A5 the backup line is styled as a footnote');
-
   // C2, withdrawn 2026-11-04. The combobox was built to be a real ARIA
   // listbox, and it was — but it floated over the live results it was meant to
   // help find, and its first five rows were the reader's own past queries.
