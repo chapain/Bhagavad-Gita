@@ -216,7 +216,7 @@ the start of every session.
   the same numbers so a paraphrase is labelled identically in both places.
 * **Two recorded rules were honoured rather than rediscovered.** (1)
   **No uppercase and no letter-spacing** — two of the three labels are
-  Devanagari for most readers (अन्वयः, शाब्दिक अनुवाद, सरल अर्थमा) and tracking
+  Devanagari for most readers (अन्वय, शाब्दिक अनुवाद, सरल अर्थमा) and tracking
   strains the mātrā flow, the same ruling the breadcrumb chips carry
   (2026-08-30). (2) **`.72rem` is too small for Devanagari** — the doors pass
   had already said so (see the 2026-08-30 choice-page entry); the label is
@@ -251,7 +251,7 @@ real defects worth fixing:
 * **(b) `.72rem` raised to `.8rem`** — the project has already recorded
   `.72rem` as too small for Devanagari.
 * **(c) Uppercase/letter-spacing dropped** — two of the three labels are
-  Devanagari (अन्वयः, शाब्दिक अनुवाद, सरल अर्थमा) and tracking strains the
+  Devanagari (अन्वय, शाब्दिक अनुवाद, सरल अर्थमा) and tracking strains the
   mātrā flow; the same ruling the breadcrumb chips carry (2026-08-30).
 
 One rule governs all three labels (`.m-anvaya-label, .m-line .lb`, with the
