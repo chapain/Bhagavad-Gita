@@ -731,7 +731,8 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
   const darkBlock = (html.match(/html\[data-theme="dark"\]\{[\s\S]*?\}/) || [''])[0];
   ok(darkBlock.length > 100 && /--cream:#28241F/.test(darkBlock) && /--paper:#373229/.test(darkBlock)
      && /--toolbar:#302C25/.test(darkBlock) && /--field:#3A352C/.test(darkBlock)
-     && /--ink-soft:#C8C5BA/.test(darkBlock) && /--teal-soft:#2A4438/.test(darkBlock),
+     && /--ink:#F2EBDD/.test(darkBlock) && /--ink-soft:#D0CDC1/.test(darkBlock)
+     && /--muted:#B9AE98/.test(darkBlock) && /--teal-soft:#2A4438/.test(darkBlock),
      'dark mode keeps unified charcoal surfaces and the deep-green cards');
   ok(!/#000\b|#000000|#fff\b|#FFFFFF/i.test(darkBlock), 'dark mode avoids pure black and pure white');
 }
