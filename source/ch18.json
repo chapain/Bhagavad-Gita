@@ -2791,7 +2791,7 @@
     {
       "range": "18.18–18.18",
       "titles": {
-        "en": "Action: what prompts it and what constitutes it",
+        "en": "Action: three prompting factors and three components",
         "ne": "कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक",
         "hi": "कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक"
       },
@@ -2804,7 +2804,7 @@
         {
           "range": "18.18–18.18",
           "titles": {
-            "en": "Action’s prompting factors and constituents",
+            "en": "Action: three prompting factors and three constituents",
             "ne": "कर्मका तीन प्रेरक तत्त्व र तीन घटक",
             "hi": "कर्म के तीन प्रेरक तत्त्व और तीन घटक"
           },
@@ -4050,8 +4050,8 @@
     {
       "range": "18.26–18.28",
       "titles": {
-        "en": "Threefold agent: detached, impassioned, or heedless",
-        "ne": "त्रिविध कर्ता: अनासक्त, रागयुक्त वा प्रमादी",
+        "en": "Threefold agent: detached, attached, or heedless",
+        "ne": "त्रिविध कर्ता: अनासक्त, आसक्त वा प्रमादी",
         "hi": "त्रिविध कर्ता: अनासक्त, आसक्त या प्रमादी"
       },
       "descs": {
@@ -4971,7 +4971,7 @@
         {
           "range": "18.32–18.32",
           "titles": {
-            "en": "Tāmasic intellect takes wrong for right",
+            "en": "Tāmasic intellect sees wrong as right, all reversed",
             "ne": "तामस बुद्धिले अधर्मलाई धर्म र सबै उल्टो देख्छ",
             "hi": "तामस बुद्धि अधर्म को धर्म और सब उल्टा देखती है"
           },
@@ -5130,7 +5130,7 @@
     {
       "range": "18.33–18.35",
       "titles": {
-        "en": "Threefold resolve: steady, fruit-bound, or deluded",
+        "en": "Threefold resolve: steady in yoga, fruit-bound, or deluded",
         "ne": "त्रिविध धृति: योगमा स्थिर, फलमा आसक्त वा मोहग्रस्त",
         "hi": "त्रिविध धृति: योग में स्थिर, फल में आसक्त या मोहग्रस्त"
       },
@@ -5602,9 +5602,9 @@
     {
       "range": "18.36–18.39",
       "titles": {
-        "en": "Threefold happiness: ripening to nectar, turning to poison, or deluding",
-        "ne": "त्रिविध सुख: अन्त्यमा अमृत, विष वा मोह",
-        "hi": "त्रिविध सुख: अंत में अमृत, विष या मोह"
+        "en": "Threefold happiness: poison to nectar, nectar to poison, or delusion",
+        "ne": "त्रिविध सुख: विषबाट अमृत, अमृतबाट विष, वा मोह",
+        "hi": "त्रिविध सुख: विष से अमृत, अमृत से विष, या मोह"
       },
       "descs": {
         "en": "Sāttvic joy tastes like poison at first yet ripens into nectar born of serene clarity; rājasic pleasure begins like nectar from sense contact and turns to poison; tāmasic pleasure deludes through sleep and sloth.",
@@ -9928,7 +9928,7 @@
         {
           "range": "18.64–18.64",
           "titles": {
-            "en": "Hear my deepest secret—you are dearly loved",
+            "en": "Hear again my deepest secret—you are dearly loved",
             "ne": "मेरो परमगुह्य वचन फेरि सुन—तिमी मलाई अति प्रिय छौ",
             "hi": "मेरा परमगुह्य वचन फिर सुन—तू मुझे अति प्रिय है"
           },
@@ -11805,7 +11805,7 @@
         {
           "range": "18.75–18.75",
           "titles": {
-            "en": "By Vyāsa’s grace I heard this yoga straight from Kṛṣṇa",
+            "en": "By Vyāsa’s grace I heard this secret yoga from Kṛṣṇa",
             "ne": "व्यासकृपाले योगेश्वर कृष्णकै मुखबाट यो गुह्य योग सुनेँ",
             "hi": "व्यासकृपा से योगेश्वर कृष्ण के मुख से यह गुह्य योग सुना"
           },
@@ -12276,9 +12276,9 @@
         {
           "range": "18.78–18.78",
           "titles": {
-            "en": "Where Kṛṣṇa and Arjuna are: prosperity and victory",
-            "ne": "जहाँ कृष्ण र अर्जुन, त्यहाँ श्री, विजय र ध्रुव नीति",
-            "hi": "जहाँ कृष्ण और अर्जुन, वहाँ श्री, विजय और ध्रुव नीति"
+            "en": "Kṛṣṇa and Arjuna: fortune, victory, glory, firm rule",
+            "ne": "जहाँ कृष्ण र अर्जुन छन्: श्री, विजय, विभूति र ध्रुव नीति",
+            "hi": "जहाँ कृष्ण और अर्जुन हैं: श्री, विजय, विभूति और अटल नीति"
           },
           "descs": {
             "en": "Wherever Kṛṣṇa, the Lord of yoga, and Pārtha, the wielder of the bow, are present, there abide fortune, victory, prosperity, and unfailing righteousness—such is my conviction.",

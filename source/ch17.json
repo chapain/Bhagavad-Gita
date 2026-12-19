@@ -1215,7 +1215,7 @@
     {
       "range": "17.08–17.10",
       "titles": {
-        "en": "Threefold food: nourishing, fiery, or stale",
+        "en": "Threefold food: nourishing, spicy, or stale",
         "ne": "त्रिविध आहार: पोषक, तीखो वा बासी",
         "hi": "त्रिविध आहार: पोषक, तीखा या बासी"
       },
@@ -1228,7 +1228,7 @@
         {
           "range": "17.08–17.08",
           "titles": {
-            "en": "Sāttvic people favour food that nourishes health",
+            "en": "Sāttvic favor food that builds health and strength",
             "ne": "सात्त्विकलाई आरोग्य र बल बढाउने आहार प्रिय",
             "hi": "सात्त्विकों को आरोग्य और बल बढ़ाने वाला आहार प्रिय"
           },
@@ -1701,7 +1701,7 @@
     {
       "range": "17.11–17.13",
       "titles": {
-        "en": "Threefold sacrifice: duty, reward, or disregard for rule",
+        "en": "Threefold sacrifice: duty, reward-seeking, or disregard for rule",
         "ne": "त्रिविध यज्ञ: कर्तव्य, फलाकाङ्क्षा वा विधिविहीनता",
         "hi": "त्रिविध यज्ञ: कर्तव्य, फलाकांक्षा या विधिहीनता"
       },
@@ -3089,7 +3089,7 @@
     {
       "range": "17.20–17.22",
       "titles": {
-        "en": "Threefold giving: without return, for reward, or contemptuous",
+        "en": "Threefold giving: without expected return, for reward, or in contempt",
         "ne": "त्रिविध दान: प्रतिफलको अपेक्षाविना, फलको आशाले वा तिरस्कारपूर्वक",
         "hi": "त्रिविध दान: प्रतिफल की अपेक्षा बिना, फल की इच्छा से या तिरस्कारपूर्वक"
       },
@@ -3102,7 +3102,7 @@
         {
           "range": "17.20–17.20",
           "titles": {
-            "en": "A gift without return to a worthy person is sāttvic",
+            "en": "Sāttvic gift: worthy, right time/place, no return",
             "ne": "प्रतिफल नचाहेर उचित पात्र र कालमा दान सात्त्विक",
             "hi": "प्रतिफल न चाह उचित पात्र और काल में दान सात्त्विक"
           },
@@ -3437,9 +3437,9 @@
         {
           "range": "17.22–17.22",
           "titles": {
-            "en": "A disrespectful gift at wrong time or place is tāmasic",
-            "ne": "अनुचित पात्र, काल वा अनादरयुक्त दान तामस",
-            "hi": "अनुचित पात्र, काल या अनादरयुक्त दान तामस"
+            "en": "Tāmasic gift: unworthy, wrong time/place, no respect",
+            "ne": "अयोग्यलाई गलत ठाउँ र समयमा, अनादरपूर्वक दिइएको दान तामस",
+            "hi": "अयोग्य पात्र को गलत स्थान और समय पर अनादरपूर्वक दिया दान तामस है"
           },
           "descs": {
             "en": "The tāmasic gift is given at the wrong time and place, to the unworthy, without respect and with contempt.",

@@ -59,7 +59,7 @@ CORRECTED_TITLES = {'1.01–1.03': {'en': 'On the field of dharma: Dhṛtarāṣ
  '9.25': {'en': 'Each reaches the object they worship',
           'ne': 'जसलाई पुज्यो, त्यही पाउँछ',
           'hi': 'जिसे पूजे, उसी को पाता है'},
- '9.30': {'en': 'Even a grave sinner, if wholly devoted, is righteous',
+ '9.30': {'en': 'Even a grave sinner devoted to me is deemed a saint',
           'ne': 'एकनिष्ठ भक्त भए अति दुराचारी पनि साधु मानिन्छ',
           'hi': 'अनन्य भक्त हो तो अति दुराचारी भी साधु माना जाए'},
  '9.32': {'en': 'All who take refuge reach the supreme goal',
@@ -91,11 +91,11 @@ FOLLOWUP_TITLE_REVISIONS = {'1.14–1.19': {'en': 'The Pāṇḍava conches shat
                'ne': 'अर्जुन शिष्य बनेर कृष्णको शरणमा पर्छन्; कृष्णले उपदेश दिन थाल्नुहुन्छ',
                'hi': 'अर्जुन शिष्य बनकर कृष्ण की शरण लेते हैं; कृष्ण उपदेश देने लगते हैं'},
  '2.14–2.15': {'en': 'Endure pleasure and pain; the steady are fit for immortality',
-               'ne': 'क्षणिक सुख-दुःख सहन गर; सुख-दुःखमा सम रहने धीर अमरत्वका लागि योग्य हुन्छ',
-               'hi': 'क्षणिक सुख-दुःख सहो; सम रहने वाला धीर अमरत्व के योग्य'},
+               'ne': 'क्षणिक सुख-दुःख सहन गर; धीर अमरत्वका लागि योग्य',
+               'hi': 'क्षणिक सुख-दुःख सहो; धीर अमरत्व के योग्य'},
  '2.42–2.46': {'en': 'Rise beyond desire for Vedic rewards',
                'ne': 'वेदमा बताइएका फलको लोभभन्दा माथि उठ',
-               'hi': 'वेदों में बताए गए कर्मफलों के लोभ से ऊपर उठो'},
+               'hi': 'वेदों में बताए गए फलों के लोभ से ऊपर उठो'},
  '2.51–2.53': {'en': 'Renounce action’s fruits; cross delusion and stand firm in samādhi',
                'ne': 'कर्मफल त्याग; मोह पार गर, बुद्धिलाई समाधिमा स्थिर राख',
                'hi': 'कर्मफल त्यागो; मोह पार कर बुद्धि को समाधि में स्थिर रखो'},
@@ -114,7 +114,7 @@ FOLLOWUP_TITLE_REVISIONS = {'1.14–1.19': {'en': 'The Pāṇḍava conches shat
  '6.35–6.36': {'en': 'Practice and dispassion steady the mind; self-mastery makes yoga possible',
                'ne': 'अभ्यास र वैराग्यले मन वशमा आउँछ; आत्मसंयमले योग सम्भव हुन्छ',
                'hi': 'अभ्यास और वैराग्य से मन वश में आता है; आत्मसंयम से योग संभव है'},
- '7.12–7.15': {'en': 'My guṇas delude; refuge crosses māyā, but the deluded turn away',
+ '7.12–7.15': {'en': 'My guṇas delude; refuge crosses māyā, but evildoers turn away',
                'ne': 'तीन गुणले मोहित जगत्; शरण पर्नेले माया तर्छन्, दुष्कर्मी विमुख हुन्छन्',
                'hi': 'तीन गुणों से जगत मोहित; शरणागत माया तरते हैं, दुष्कर्मी विमुख रहते हैं'},
  '7.24–7.27': {'en': 'My supreme nature is veiled by yoga-māyā; the deluded do not know me',
@@ -126,7 +126,7 @@ FOLLOWUP_TITLE_REVISIONS = {'1.14–1.19': {'en': 'The Pāṇḍava conches shat
  '10.39–10.42': {'en': 'One seed, endless glories; I sustain the world with one part',
                  'ne': 'एउटै बीज, अनन्त विभूति; आफ्नै एक अंशले जगत् धान्छु',
                  'hi': 'एक बीज, अनंत विभूतियाँ; अपने एक अंश से जगत को धारण करता हूँ'},
- '11.41–11.44': {'en': 'Arjuna asks forgiveness for treating Kṛṣṇa too casually as a friend',
+ '11.41–11.44': {'en': 'Arjuna asks forgiveness for joking and acting too familiarly with Kṛṣṇa',
                  'ne': 'मित्र ठानेर गरेका ठट्टा र घनिष्ठ व्यवहारका लागि अर्जुन क्षमा माग्छन्',
                  'hi': 'मित्र समझकर किए मज़ाक और घनिष्ठ व्यवहार के लिए अर्जुन क्षमा माँगते हैं'},
  '12.03–12.05': {'en': 'The unmanifest path also leads to me, but is harder',
@@ -158,10 +158,10 @@ FOLLOWUP_TITLE_REVISIONS = {'1.14–1.19': {'en': 'The Pāṇḍava conches shat
                  'hi': 'संजय हर्षित होते हैं: जहाँ कृष्ण और अर्जुन हैं, वहाँ विजय है'}}
 
 
-OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares the armies and orders Bhīṣma guarded',
+OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares army strength and orders Bhīṣma protected',
                'ne': 'दुर्योधन दुवै सेनाको बल तुलना गर्छन् र भीष्मको रक्षा गर्न भन्छन्',
-               'hi': 'दुर्योधन दोनों सेनाओं की तुलना कर भीष्म की रक्षा का आदेश देता है'},
- '8.01–8.04': {'en': 'Arjuna asks; Kṛṣṇa defines Brahman, the self, action, and cosmic principles',
+               'hi': 'दुर्योधन दोनों सेनाओं की शक्ति की तुलना कर भीष्म की रक्षा का आदेश देते हैं'},
+ '8.01–8.04': {'en': 'Arjuna asks; Kṛṣṇa defines Brahman, the self, action, and other principles',
                'ne': 'अर्जुनका प्रश्न; कृष्ण ब्रह्म, अध्यात्म, कर्म र अन्य तत्त्वको अर्थ '
                      'बताउनुहुन्छ',
                'hi': 'अर्जुन के प्रश्न; कृष्ण ब्रह्म, अध्यात्म, कर्म और अन्य तत्त्वों का अर्थ '
@@ -190,10 +190,10 @@ OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares the ar
  '10.27–10.31': {'en': 'Among beings and the powers of nature, I am the foremost',
                  'ne': 'प्राणी र प्रकृतिका शक्तिहरूमध्ये म नै श्रेष्ठ हुँ',
                  'hi': 'प्राणियों और प्रकृति की शक्तियों में मैं ही श्रेष्ठ हूँ'},
- '17.08–17.10': {'en': 'Threefold food: nourishing, fiery, or stale',
+ '17.08–17.10': {'en': 'Threefold food: nourishing, spicy, or stale',
                  'ne': 'त्रिविध आहार: पोषक, तीखो वा बासी',
                  'hi': 'त्रिविध आहार: पोषक, तीखा या बासी'},
- '17.11–17.13': {'en': 'Threefold sacrifice: duty, reward, or disregard for rule',
+ '17.11–17.13': {'en': 'Threefold sacrifice: duty, reward-seeking, or disregard for rule',
                  'ne': 'त्रिविध यज्ञ: कर्तव्य, फलाकाङ्क्षा वा विधिविहीनता',
                  'hi': 'त्रिविध यज्ञ: कर्तव्य, फलाकांक्षा या विधिहीनता'},
  '17.17–17.19': {'en': 'Three guṇa-based kinds of austerity: without desire for reward, for '
@@ -201,37 +201,37 @@ OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares the ar
                  'ne': 'गुणअनुसार तपका तीन प्रकार: फलको इच्छाविना, देखावाका लागि वा हानिकारक',
                  'hi': 'गुणों के अनुसार तप के तीन प्रकार: फल की इच्छा से रहित, दिखावे के लिए या '
                        'हानिकारक'},
- '17.20–17.22': {'en': 'Threefold giving: without return, for reward, or contemptuous',
+ '17.20–17.22': {'en': 'Threefold giving: without expected return, for reward, or in contempt',
                  'ne': 'त्रिविध दान: प्रतिफलको अपेक्षाविना, फलको आशाले वा तिरस्कारपूर्वक',
                  'hi': 'त्रिविध दान: प्रतिफल की अपेक्षा बिना, फल की इच्छा से या तिरस्कारपूर्वक'},
  '18.23–18.25': {'en': 'Threefold action: duty, desire, or delusion',
                  'ne': 'त्रिविध कर्म: कर्तव्य, कामना वा मोह',
                  'hi': 'त्रिविध कर्म: कर्तव्य, कामना या मोह'},
- '18.26–18.28': {'en': 'Threefold agent: detached, impassioned, or heedless',
-                 'ne': 'त्रिविध कर्ता: अनासक्त, रागयुक्त वा प्रमादी',
+ '18.26–18.28': {'en': 'Threefold agent: detached, attached, or heedless',
+                 'ne': 'त्रिविध कर्ता: अनासक्त, आसक्त वा प्रमादी',
                  'hi': 'त्रिविध कर्ता: अनासक्त, आसक्त या प्रमादी'},
  '18.29–18.32': {'en': 'Threefold intellect: clear, clouded, or inverted',
                  'ne': 'त्रिविध बुद्धि: स्पष्ट, भ्रमित वा उल्टो',
                  'hi': 'त्रिविध बुद्धि: स्पष्ट, भ्रमित या उलटी'},
- '18.33–18.35': {'en': 'Threefold resolve: steady, fruit-bound, or deluded',
+ '18.33–18.35': {'en': 'Threefold resolve: steady in yoga, fruit-bound, or deluded',
                  'ne': 'त्रिविध धृति: योगमा स्थिर, फलमा आसक्त वा मोहग्रस्त',
                  'hi': 'त्रिविध धृति: योग में स्थिर, फल में आसक्त या मोहग्रस्त'},
- '18.36–18.39': {'en': 'Threefold happiness: ripening to nectar, turning to poison, or deluding',
-                 'ne': 'त्रिविध सुख: अन्त्यमा अमृत, विष वा मोह',
-                 'hi': 'त्रिविध सुख: अंत में अमृत, विष या मोह'},
+ '18.36–18.39': {'en': 'Threefold happiness: poison to nectar, nectar to poison, or delusion',
+                 'ne': 'त्रिविध सुख: विषबाट अमृत, अमृतबाट विष, वा मोह',
+                 'hi': 'त्रिविध सुख: विष से अमृत, अमृत से विष, या मोह'},
  '4.13–4.14': {'en': 'I formed the fourfold order by qualities and action, yet remain unbound',
                'ne': 'गुण र कर्मअनुसार चार वर्ण रचेँ, तर म अलिप्त छु',
                'hi': 'गुण और कर्म के अनुसार चार वर्ण रचे, फिर भी मैं अलिप्त हूँ'},
- '7.12–7.15': {'en': 'My guṇas delude; refuge crosses māyā, but the deluded turn away',
+ '7.12–7.15': {'en': 'My guṇas delude; refuge crosses māyā, but evildoers turn away',
                'ne': 'तीन गुणले मोहित जगत्; शरण पर्नेले माया तर्छन्, दुष्कर्मी विमुख हुन्छन्',
                'hi': 'तीन गुणों से जगत मोहित; शरणागत माया तरते हैं, दुष्कर्मी विमुख रहते हैं'},
  '9.13–9.15': {'en': 'Great souls worship me; others worship me in many ways',
                'ne': 'महात्माहरू मेरो भजन गर्छन्; अरूले पनि अनेक रूपमा मलाई पुज्छन्',
                'hi': 'महात्मा मेरा भजन करते हैं; दूसरे भी अनेक रूपों में मेरी उपासना करते हैं'},
- '11.41–11.44': {'en': 'Arjuna asks forgiveness for treating Kṛṣṇa too casually as a friend',
+ '11.41–11.44': {'en': 'Arjuna asks forgiveness for joking and acting too familiarly with Kṛṣṇa',
                  'ne': 'मित्र ठानेर गरेका ठट्टा र घनिष्ठ व्यवहारका लागि अर्जुन क्षमा माग्छन्',
                  'hi': 'मित्र समझकर किए मज़ाक और घनिष्ठ व्यवहार के लिए अर्जुन क्षमा माँगते हैं'},
- '13.26–13.28': {'en': 'All beings arise from field and knower; see the imperishable in all',
+ '13.26–13.28': {'en': 'All beings arise from field-knower union; see the imperishable in all',
                  'ne': 'क्षेत्र र क्षेत्रज्ञको संयोगबाट सबै प्राणी उत्पन्न हुन्छन्; सबैमा '
                        'अविनाशीलाई देख',
                  'hi': 'क्षेत्र और क्षेत्रज्ञ के संयोग से सब प्राणी उत्पन्न होते हैं; सबमें '
@@ -242,7 +242,7 @@ OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares the ar
  '17.14–17.16': {'en': 'Three forms of austerity: bodily, verbal, and mental',
                  'ne': 'तपका तीन रूप: शारीरिक, वाचिक र मानसिक',
                  'hi': 'तप के तीन रूप: शारीरिक, वाचिक और मानसिक'},
- '18.18–18.18': {'en': 'Action: what prompts it and what constitutes it',
+ '18.18–18.18': {'en': 'Action: three prompting factors and three components',
                  'ne': 'कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक',
                  'hi': 'कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक'},
  '18.19–18.22': {'en': 'Threefold knowledge: unity, diversity, or a part mistaken for the whole',
@@ -251,6 +251,176 @@ OWNER_REVIEWED_THEME_TITLES = {'1.10–1.11': {'en': 'Duryodhana compares the ar
  '18.40–18.44': {'en': 'Duties of the four orders arise from their nature and qualities',
                  'ne': 'चार वर्णका कर्तव्य तिनको स्वभाव र गुणअनुसार हुन्छन्',
                  'hi': 'चार वर्णों के कर्तव्य उनके स्वभाव और गुणों के अनुसार होते हैं'}}
+
+
+# Full trilingual parity review, 2026-12-12. Corrections are pinned independently
+# from source and also recorded in the audit ledger.
+TRILINGUAL_PARITY_REVISIONS = {'1.10–1.11': {'en': 'Duryodhana compares army strength and orders Bhīṣma protected',
+               'ne': 'दुर्योधन दुवै सेनाको बल तुलना गर्छन् र भीष्मको रक्षा गर्न भन्छन्',
+               'hi': 'दुर्योधन दोनों सेनाओं की शक्ति की तुलना कर भीष्म की रक्षा का आदेश देते हैं'},
+ '1.20–1.25': {'en': 'Arjuna asks whom he must fight; Kṛṣṇa halts before Bhīṣma and Droṇa',
+               'ne': 'अर्जुन आफूले लड्नुपर्नेहरू हेर्न चाहन्छन्; कृष्ण भीष्म-द्रोणसामु रथ '
+                     'रोक्नुहुन्छ',
+               'hi': 'अर्जुन देखना चाहते हैं कि किससे लड़ना है; कृष्ण भीष्म-द्रोण के सामने रथ '
+                     'रोकते हैं'},
+ '2.14–2.15': {'en': 'Endure pleasure and pain; the steady are fit for immortality',
+               'ne': 'क्षणिक सुख-दुःख सहन गर; धीर अमरत्वका लागि योग्य',
+               'hi': 'क्षणिक सुख-दुःख सहो; धीर अमरत्व के योग्य'},
+ '2.31–2.33': {'en': 'A kṣatriya’s duty; abandoning dharma brings sin',
+               'ne': 'क्षत्रियको कर्तव्य र धर्म छाड्दाको पाप',
+               'hi': 'क्षत्रिय का कर्तव्य और धर्म छोड़ने का पाप'},
+ '2.42–2.46': {'en': 'Rise beyond desire for Vedic rewards',
+               'ne': 'वेदमा बताइएका फलको लोभभन्दा माथि उठ',
+               'hi': 'वेदों में बताए गए फलों के लोभ से ऊपर उठो'},
+ '3.14–3.16': {'en': 'The sacrifice wheel sustains life; those who ignore it live in vain',
+               'ne': 'यज्ञचक्रले जीवन धान्छ—नमान्ने व्यर्थ बाँच्छ',
+               'hi': 'यज्ञचक्र जीवन चलाता है—न मानने वाला व्यर्थ जीता है'},
+ '3.31–3.32': {'en': 'Following this teaching frees; rejecting it brings ruin',
+               'ne': 'यस उपदेशको पालनले मुक्ति; नमान्दा पतन',
+               'hi': 'इस उपदेश के पालन से मुक्ति; न मानने से पतन'},
+ '4.29–4.32': {'en': 'Breath and food restraint as sacrifice; all sacrifices arise from action',
+               'ne': 'प्राण र आहारसंयमको यज्ञ; सबै यज्ञ कर्मबाट उत्पन्न हुन्छन्',
+               'hi': 'प्राण और आहार-संयम के यज्ञ; सब यज्ञ कर्म से उत्पन्न होते हैं'},
+ '5.01–5.05': {'en': 'Sannyāsa or karma-yoga? Both lead to the highest good',
+               'ne': 'संन्यास कि कर्मयोग? दुवैले परम कल्याणमा पुर्\u200dयाउँछन्',
+               'hi': 'संन्यास या कर्मयोग? दोनों परम कल्याण तक पहुँचाते हैं'},
+ '5.24–5.26': {'en': 'Inner light, welfare of all, and Brahman-nirvāṇa',
+               'ne': 'भित्री प्रकाश, लोकहित र ब्रह्मनिर्वाण',
+               'hi': 'भीतरी प्रकाश, लोकहित और ब्रह्मनिर्वाण'},
+ '6.07–6.09': {'en': 'Self-mastery: equal in joy and pain, clod, stone, gold, friend, foe',
+               'ne': 'आत्मजयीको समदृष्टि: सुख-दुःख, माटो-ढुङ्गा-सुन र मित्र-शत्रुमा समान',
+               'hi': 'आत्मजयी की समदृष्टि: सुख-दुःख, मिट्टी-पत्थर-सोना और मित्र-शत्रु में सम'},
+ '6.10–6.15': {'en': 'Meditation: solitude, posture, focus, and supreme peace',
+               'ne': 'ध्यानको विधि: एकान्त, आसन, एकाग्रता र परम शान्ति',
+               'hi': 'ध्यान की विधि: एकांत, आसन, एकाग्रता और परम शांति'},
+ '7.08–7.11': {'en': 'Taste in water, sun and moon’s light, all beings’ eternal seed, desire '
+                     'aligned with dharma',
+               'ne': 'जलमा रस, सूर्य-चन्द्रमा प्रभा, सबै प्राणीको सनातन बीज र धर्मअनुकूल कामना',
+               'hi': 'जल में रस, सूर्य-चंद्र में प्रभा, सब प्राणियों का सनातन बीज और धर्म के '
+                     'अनुकूल कामना'},
+ '7.12–7.15': {'en': 'My guṇas delude; refuge crosses māyā, but evildoers turn away',
+               'ne': 'तीन गुणले मोहित जगत्; शरण पर्नेले माया तर्छन्, दुष्कर्मी विमुख हुन्छन्',
+               'hi': 'तीन गुणों से जगत मोहित; शरणागत माया तरते हैं, दुष्कर्मी विमुख रहते हैं'},
+ '7.16–7.19': {'en': 'Four kinds of devotees; the wise who know Vāsudeva is all are dearest to me',
+               'ne': 'चार प्रकारका भक्त; वासुदेव नै सबै हुन् भनी जान्ने ज्ञानी मलाई अति प्रिय छन्',
+               'hi': 'चार प्रकार के भक्त; वासुदेव ही सब हैं यह जानने वाले ज्ञानी मुझे अति प्रिय '
+                     'हैं'},
+ '7.28–7.30': {'en': 'Freed from duality’s delusion, the steadfast know me even at death',
+               'ne': 'द्वन्द्वमोहबाट मुक्त दृढव्रतीले मृत्युकालमा पनि मलाई चिन्छन्',
+               'hi': 'द्वंद्वमोह से मुक्त दृढ़व्रती मृत्यु के समय भी मुझे जानते हैं'},
+ '8.01–8.04': {'en': 'Arjuna asks; Kṛṣṇa defines Brahman, the self, action, and other principles',
+               'ne': 'अर्जुनका प्रश्न; कृष्ण ब्रह्म, अध्यात्म, कर्म र अन्य तत्त्वको अर्थ '
+                     'बताउनुहुन्छ',
+               'hi': 'अर्जुन के प्रश्न; कृष्ण ब्रह्म, अध्यात्म, कर्म और अन्य तत्त्वों का अर्थ '
+                     'बताते हैं'},
+ '9.22–9.25': {'en': 'I bear my devotees’ yoga-kṣema; each reaches whom they worship',
+               'ne': 'म आफ्ना भक्तको योगक्षेम वहन गर्छु; जसलाई पुज्छन् उसैलाई पाउँछन्',
+               'hi': 'मैं अपने भक्तों का योगक्षेम वहन करता हूँ; जिसे पूजते हैं उसे पाते हैं'},
+ '10.24–10.26': {'en': 'Glories among priests, in Om, and in nature',
+                 'ne': 'पुरोहित, ओम् र प्रकृतिमा विभूतिहरू',
+                 'hi': 'पुरोहितों, ओम् और प्रकृति में विभूतियाँ'},
+ '11.01–11.04': {'en': 'Arjuna asks to see the cosmic form',
+                 'ne': 'अर्जुन विश्वरूप देखाउन आग्रह गर्छन्',
+                 'hi': 'अर्जुन विश्वरूप दिखाने का अनुरोध करते हैं'},
+ '11.41–11.44': {'en': 'Arjuna asks forgiveness for joking and acting too familiarly with Kṛṣṇa',
+                 'ne': 'मित्र ठानेर गरेका ठट्टा र घनिष्ठ व्यवहारका लागि अर्जुन क्षमा माग्छन्',
+                 'hi': 'मित्र समझकर किए मज़ाक और घनिष्ठ व्यवहार के लिए अर्जुन क्षमा माँगते हैं'},
+ '13.07–13.11': {'en': 'Conduct and qualities declared to be knowledge',
+                 'ne': 'ज्ञान भनिएका आचरण र गुणहरू',
+                 'hi': 'ज्ञान कहलाने वाले आचरण और गुण'},
+ '13.24–13.25': {'en': 'Paths to realize the Self; faithful listening leads beyond death',
+                 'ne': 'आत्मदर्शनका मार्ग—श्रद्धापूर्वक सुन्दा पनि मृत्यु पार हुन्छ',
+                 'hi': 'आत्मदर्शन के मार्ग—श्रद्धापूर्वक सुनने पर भी मृत्यु पार होती है'},
+ '13.26–13.28': {'en': 'All beings arise from field-knower union; see the imperishable in all',
+                 'ne': 'क्षेत्र र क्षेत्रज्ञको संयोगबाट सबै प्राणी उत्पन्न हुन्छन्; सबैमा '
+                       'अविनाशीलाई देख',
+                 'hi': 'क्षेत्र और क्षेत्रज्ञ के संयोग से सब प्राणी उत्पन्न होते हैं; सबमें '
+                       'अविनाशी को देखो'},
+ '15.05–15.06': {'en': 'Freed from pride, delusion, and attachment, the wise reach the abode of no '
+                       'return',
+                 'ne': 'मान, मोह र आसक्तिबाट मुक्त ज्ञानी नफर्किने परमधाम पुग्छन्',
+                 'hi': 'मान, मोह और आसक्ति से मुक्त ज्ञानी न लौटने वाला परमधाम पाते हैं'},
+ '16.17–16.20': {'en': 'Showy sacrifice and hatred deepen the fall',
+                 'ne': 'दम्भपूर्ण यज्ञ र द्वेषले अधोगति बढ्छ',
+                 'hi': 'दंभपूर्ण यज्ञ और द्वेष अधोगति गहरा करते हैं'},
+ '17.08–17.10': {'en': 'Threefold food: nourishing, spicy, or stale',
+                 'ne': 'त्रिविध आहार: पोषक, तीखो वा बासी',
+                 'hi': 'त्रिविध आहार: पोषक, तीखा या बासी'},
+ '17.11–17.13': {'en': 'Threefold sacrifice: duty, reward-seeking, or disregard for rule',
+                 'ne': 'त्रिविध यज्ञ: कर्तव्य, फलाकाङ्क्षा वा विधिविहीनता',
+                 'hi': 'त्रिविध यज्ञ: कर्तव्य, फलाकांक्षा या विधिहीनता'},
+ '17.20–17.22': {'en': 'Threefold giving: without expected return, for reward, or in contempt',
+                 'ne': 'त्रिविध दान: प्रतिफलको अपेक्षाविना, फलको आशाले वा तिरस्कारपूर्वक',
+                 'hi': 'त्रिविध दान: प्रतिफल की अपेक्षा बिना, फल की इच्छा से या तिरस्कारपूर्वक'},
+ '18.18–18.18': {'en': 'Action: three prompting factors and three components',
+                 'ne': 'कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक',
+                 'hi': 'कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक'},
+ '18.26–18.28': {'en': 'Threefold agent: detached, attached, or heedless',
+                 'ne': 'त्रिविध कर्ता: अनासक्त, आसक्त वा प्रमादी',
+                 'hi': 'त्रिविध कर्ता: अनासक्त, आसक्त या प्रमादी'},
+ '18.33–18.35': {'en': 'Threefold resolve: steady in yoga, fruit-bound, or deluded',
+                 'ne': 'त्रिविध धृति: योगमा स्थिर, फलमा आसक्त वा मोहग्रस्त',
+                 'hi': 'त्रिविध धृति: योग में स्थिर, फल में आसक्त या मोहग्रस्त'},
+ '18.36–18.39': {'en': 'Threefold happiness: poison to nectar, nectar to poison, or delusion',
+                 'ne': 'त्रिविध सुख: विषबाट अमृत, अमृतबाट विष, वा मोह',
+                 'hi': 'त्रिविध सुख: विष से अमृत, अमृत से विष, या मोह'}}
+
+
+# Fresh trilingual verse-title parity review, 2026-12-12.
+TRILINGUAL_PARITY_VERSE_REVISIONS = {'2.67': {'en': 'Wind-driven senses sweep away the mind’s wisdom',
+          'ne': 'इन्द्रिय पछ्याउने मनले बुद्धि हावाले डुङ्गा बगाएझैँ बगाउँछ',
+          'hi': 'इंद्रियों के पीछे मन बुद्धि को हवा से बहती नाव की तरह बहा लेता है'},
+ '4.24': {'en': 'The ladle, oblation, fire and offerer are all Brahman',
+          'ne': 'आहुति-साधन, हवि, अग्नि र आहुति दिने सबै ब्रह्म हुन्',
+          'hi': 'आहुति का साधन, हवि, अग्नि और आहुति देने वाला सब ब्रह्म हैं'},
+ '8.08': {'en': 'Practice and focused mind reach the supreme Person',
+          'ne': 'अभ्यासयुक्त अविचल मनले चिन्तन गरी परम पुरुषलाई पाउँछ',
+          'hi': 'अभ्यास से अविचल मन से चिंतन कर परम पुरुष को पाता है'},
+ '9.15': {'en': 'Knowledge-sacrifice: worship as one, distinct and many',
+          'ne': 'अरूले ज्ञानयज्ञद्वारा मलाई एक, पृथक् र अनेक रूपमा पुज्छन्',
+          'hi': 'अन्य ज्ञानयज्ञ से मुझे एक, पृथक् और अनेक रूपों में पूजते हैं'},
+ '9.30': {'en': 'Even a grave sinner devoted to me is deemed a saint',
+          'ne': 'एकनिष्ठ भक्त भए अति दुराचारी पनि साधु मानिन्छ',
+          'hi': 'अनन्य भक्त हो तो अति दुराचारी भी साधु माना जाए'},
+ '11.27': {'en': 'Warriors rush into mouths; heads crushed by teeth',
+           'ne': 'योद्धा तपाईंका मुखमा पस्छन्; कतिका शिर दाँतमा पिसिन्छन्',
+           'hi': 'योद्धा आपके मुखों में जाते हैं; कुछ के सिर दाँतों में पिसते हैं'},
+ '14.15': {'en': 'Rajas: rebirth among action-bound; tamas among deluded',
+           'ne': 'रजमा मरे कर्मासक्तमा, तममा मरे मूढयोनिमा जन्म हुन्छ',
+           'hi': 'रज में मरने पर कर्मासक्तों में, तम में मूढ़ योनि में जन्म होता है'},
+ '14.18': {'en': 'Sāttvic rise; rājasic stay midway; tāmasic descend',
+           'ne': 'सात्त्विक माथि, राजस बीचमा, तामस तल जान्छन्',
+           'hi': 'सात्त्विक ऊपर, राजस बीच में, तामस नीचे जाता है'},
+ '15.13': {'en': 'I sustain earth’s beings; as moon, nourish plants',
+           'ne': 'पृथ्वीमा प्राणी धारण गर्छु र चन्द्र भई वनस्पति पोषण गर्छु',
+           'hi': 'पृथ्वी में प्राणी थामता हूँ, चंद्र बन वनस्पति पोषता हूँ'},
+ '16.10': {'en': 'Insatiable desire and hypocrisy drive impure resolves',
+           'ne': 'अतृप्त काम र दम्भले उनीहरू अशुद्ध सङ्कल्प गर्छन्',
+           'hi': 'अतृप्त काम और दम्भ से वे अशुद्ध संकल्प करते हैं'},
+ '17.08': {'en': 'Sāttvic favor food that builds health and strength',
+           'ne': 'सात्त्विकलाई आरोग्य र बल बढाउने आहार प्रिय',
+           'hi': 'सात्त्विकों को आरोग्य और बल बढ़ाने वाला आहार प्रिय'},
+ '17.20': {'en': 'Sāttvic gift: worthy, right time/place, no return',
+           'ne': 'प्रतिफल नचाहेर उचित पात्र र कालमा दान सात्त्विक',
+           'hi': 'प्रतिफल न चाह उचित पात्र और काल में दान सात्त्विक'},
+ '17.22': {'en': 'Tāmasic gift: unworthy, wrong time/place, no respect',
+           'ne': 'अयोग्यलाई गलत ठाउँ र समयमा, अनादरपूर्वक दिइएको दान तामस',
+           'hi': 'अयोग्य पात्र को गलत स्थान और समय पर अनादरपूर्वक दिया दान तामस है'},
+ '18.18': {'en': 'Action: three prompting factors and three constituents',
+           'ne': 'कर्मका तीन प्रेरक तत्त्व र तीन घटक',
+           'hi': 'कर्म के तीन प्रेरक तत्त्व और तीन घटक'},
+ '18.32': {'en': 'Tāmasic intellect sees wrong as right, all reversed',
+           'ne': 'तामस बुद्धिले अधर्मलाई धर्म र सबै उल्टो देख्छ',
+           'hi': 'तामस बुद्धि अधर्म को धर्म और सब उल्टा देखती है'},
+ '18.64': {'en': 'Hear again my deepest secret—you are dearly loved',
+           'ne': 'मेरो परमगुह्य वचन फेरि सुन—तिमी मलाई अति प्रिय छौ',
+           'hi': 'मेरा परमगुह्य वचन फिर सुन—तू मुझे अति प्रिय है'},
+ '18.75': {'en': 'By Vyāsa’s grace I heard this secret yoga from Kṛṣṇa',
+           'ne': 'व्यासकृपाले योगेश्वर कृष्णकै मुखबाट यो गुह्य योग सुनेँ',
+           'hi': 'व्यासकृपा से योगेश्वर कृष्ण के मुख से यह गुह्य योग सुना'},
+ '18.78': {'en': 'Kṛṣṇa and Arjuna: fortune, victory, glory, firm rule',
+           'ne': 'जहाँ कृष्ण र अर्जुन छन्: श्री, विजय, विभूति र ध्रुव नीति',
+           'hi': 'जहाँ कृष्ण और अर्जुन हैं: श्री, विजय, विभूति और अटल नीति'}}
 
 ROW = re.compile(r"^\| (\d+\.\d{2})(?:–(\d+\.\d{2}))? \|")
 
@@ -290,6 +460,20 @@ class TitleAuditRegressionTests(unittest.TestCase):
             with self.subTest(ref=ref):
                 self.assertEqual(current.get(ref), titles)
 
+    def test_trilingual_theme_parity_revisions_remain_pinned(self):
+        current = source_titles()
+        self.assertEqual(len(TRILINGUAL_PARITY_REVISIONS), 33)
+        for ref, titles in TRILINGUAL_PARITY_REVISIONS.items():
+            with self.subTest(ref=ref):
+                self.assertEqual(current.get(ref), titles)
+
+    def test_trilingual_verse_parity_revisions_remain_pinned(self):
+        current = source_titles()
+        self.assertEqual(len(TRILINGUAL_PARITY_VERSE_REVISIONS), 18)
+        for ref, titles in TRILINGUAL_PARITY_VERSE_REVISIONS.items():
+            with self.subTest(ref=ref):
+                self.assertEqual(current.get(ref), titles)
+
     def test_chapter_9_cosmic_support_boundary_is_explicit(self):
         data = json.loads((ROOT / "source" / "ch9.json").read_text(encoding="utf-8"))
         self.assertEqual(data["themes"][1]["range"], "9.04–9.06")
@@ -308,7 +492,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
         self.assertEqual(framework["titles"]["ne"], "कर्म: यसका तीन प्रेरक तत्त्व र तीन घटक")
         self.assertEqual(framework["titles"]["hi"], "कर्म: इसके तीन प्रेरक तत्त्व और तीन घटक")
         part = framework["parts"][0]
-        self.assertEqual(part["titles"]["en"], "Action’s prompting factors and constituents")
+        self.assertEqual(part["titles"]["en"], "Action: three prompting factors and three constituents")
         self.assertEqual(part["titles"]["ne"], "कर्मका तीन प्रेरक तत्त्व र तीन घटक")
         self.assertEqual(part["titles"]["hi"], "कर्म के तीन प्रेरक तत्त्व और तीन घटक")
         self.assertIn("factors that prompt action", framework["descs"]["en"])

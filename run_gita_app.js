@@ -266,7 +266,7 @@ const ch18Themes = DATA[17].themes;
 ok(ch18Themes.length === 21
    && ch18Themes[3].range === '18.18–18.18'
    && ch18Themes[4].range === '18.19–18.22'
-   && ch18Themes[3].titles.en === 'Action: what prompts it and what constitutes it'
+   && ch18Themes[3].titles.en === 'Action: three prompting factors and three components'
    && ch18Themes[4].titles.en.startsWith('Threefold knowledge:')
    && ch18Themes.slice(4, 10).every(t => t.titles.en.startsWith('Threefold ')),
    'chapter 18 separates action’s framework and keeps six guṇa classifications in a threefold sequence');
@@ -366,7 +366,7 @@ ok(ch5Verse.titles.en === 'Equanimity conquers the world of birth and death'
    'chapter 5 approved path/equanimity pearls stay trilingual and reachable');
 const ch6Meditation = reviewedTheme(6,'6.10'), ch6Resolve = reviewedPart(6,'6.23');
 const ch6FormerLife = reviewedPart(6,'6.43'), ch6Renunciation = reviewedPart(6,'6.01');
-ok(ch6Meditation.titles.en === 'Meditation: solitude, posture, focus and peace'
+ok(ch6Meditation.titles.en === 'Meditation: solitude, posture, focus, and supreme peace'
    && ch6Renunciation.titles.en === 'The Lord says: selfless doer is renouncer and yogi'
    && ch6Resolve.titles.en === 'Yoga: separation from suffering; practise with resolve'
    && ch6Resolve.descs.ne.includes('निराश नभई') && ch6Resolve.descs.hi.includes('निराश हुए बिना')
@@ -374,7 +374,7 @@ ok(ch6Meditation.titles.en === 'Meditation: solitude, posture, focus and peace'
    && ch6FormerLife.titles.en.length <= 54 && reviewedPage(6).includes(ch6Meditation.titles.en),
    'chapter 6 meditation, resolve and former-life insight retain their correct verses');
 const ch7Closing = reviewedTheme(7,'7.29');
-ok(ch7Closing.range === '7.28–7.30' && ch7Closing.titles.en === 'Freed from delusion, the steadfast know me even at death'
+ok(ch7Closing.range === '7.28–7.30' && ch7Closing.titles.en === 'Freed from duality’s delusion, the steadfast know me even at death'
    && ch7Closing.descs.en.includes('all of adhyātma and action')
    && ch7Closing.descs.ne.includes('सम्पूर्ण अध्यात्म र कर्म')
    && ch7Closing.descs.hi.includes('सम्पूर्ण अध्यात्म और कर्म')

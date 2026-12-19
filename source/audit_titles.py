@@ -253,7 +253,9 @@ def audit():
                             continue
                         if w == "one":
                             continue
-                        if not re.search(r"\b(%s|%d)\b" % (w, n), norm(lit)):
+                        # Count words can be expressed as compounds: 18.18
+                        # describes the threefold impulse and threefold aggregate.
+                        if not re.search(r"\b(%s|%d)(?:fold)?\b" % (w, n), norm(lit)):
                                 flag("number-unsupported", ref,
                                      "title says '%s' but the verse does not" % w,
                                      title, lit[:110])

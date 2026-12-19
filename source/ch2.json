@@ -2487,8 +2487,8 @@
       "range": "2.14–2.15",
       "titles": {
         "en": "Endure pleasure and pain; the steady are fit for immortality",
-        "ne": "क्षणिक सुख-दुःख सहन गर; सुख-दुःखमा सम रहने धीर अमरत्वका लागि योग्य हुन्छ",
-        "hi": "क्षणिक सुख-दुःख सहो; सम रहने वाला धीर अमरत्व के योग्य"
+        "ne": "क्षणिक सुख-दुःख सहन गर; धीर अमरत्वका लागि योग्य",
+        "hi": "क्षणिक सुख-दुःख सहो; धीर अमरत्व के योग्य"
       },
       "descs": {
         "en": "Contacts of the senses with their objects bring fleeting heat and cold, pleasure and pain—endure them. The steady person unshaken by these is fit for immortality.",
@@ -5539,7 +5539,7 @@
     {
       "range": "2.31–2.33",
       "titles": {
-        "en": "A kṣatriya’s duty and the sin of turning away",
+        "en": "A kṣatriya’s duty; abandoning dharma brings sin",
         "ne": "क्षत्रियको कर्तव्य र धर्म छाड्दाको पाप",
         "hi": "क्षत्रिय का कर्तव्य और धर्म छोड़ने का पाप"
       },
@@ -7370,7 +7370,7 @@
       "titles": {
         "en": "Rise beyond desire for Vedic rewards",
         "ne": "वेदमा बताइएका फलको लोभभन्दा माथि उठ",
-        "hi": "वेदों में बताए गए कर्मफलों के लोभ से ऊपर उठो"
+        "hi": "वेदों में बताए गए फलों के लोभ से ऊपर उठो"
       },
       "descs": {
         "en": "The unwise delight in flowery Vedic words, declare “nothing else,” and seek pleasure, power and heaven through rites; their intellect is not steady. Rise beyond the guṇas; to a knower, the Vedas are like a well when water is everywhere.",
@@ -11278,9 +11278,9 @@
         {
           "range": "2.67–2.67",
           "titles": {
-            "en": "The mind carries off wisdom like wind a boat",
-            "ne": "इन्द्रियको पछि लाग्ने मनले बुद्धि डुङ्गाझैँ बगाउँछ",
-            "hi": "इंद्रियों के पीछे मन बुद्धि को नाव की तरह बहाता है"
+            "en": "Wind-driven senses sweep away the mind’s wisdom",
+            "ne": "इन्द्रिय पछ्याउने मनले बुद्धि हावाले डुङ्गा बगाएझैँ बगाउँछ",
+            "hi": "इंद्रियों के पीछे मन बुद्धि को हवा से बहती नाव की तरह बहा लेता है"
           },
           "descs": {
             "en": "A mind that follows the roving senses carries understanding away like wind carrying a boat.",
