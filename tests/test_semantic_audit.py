@@ -99,9 +99,9 @@ REVIEWED = {
             ["गोमुखाः", "gomukhāḥ", "horn-trumpets", "गोमुखहरू", "तुरहियाँ"],
         ],
         "lits": {
-            "en": "Then conches, drums, kettledrums, tabors and horns were suddenly struck together — that sound became tumultuous.",
-            "ne": "त्यसपछि शङ्ख, नगरा, ढोल, मृदङ्ग र गोमुखहरू अचानक बजे — त्यो ध्वनि भयङ्कर बन्यो।",
-            "hi": "तब शंख, नगाड़े, ढोल, मृदंग और तुरहियाँ अचानक बज उठीं — वह ध्वनि भयानक हो गई।",
+            "en": "Then conches, drums, kettledrums, tabors and horns were suddenly struck; that sound became tumultuous.",
+            "ne": "त्यसपछि शङ्ख, नगरा, ढोल, मृदङ्ग र गोमुखहरू अचानक बजे — त्यो ध्वनि कोलाहलपूर्ण बन्यो।",
+            "hi": "तब शंख, नगाड़े, ढोल, मृदंग और तुरहियाँ अचानक बज उठीं — वह ध्वनि कोलाहलमय हो गई।",
         },
     },
     "1.24": {

@@ -30,11 +30,11 @@ class ParaphraseReview(unittest.TestCase):
     def test_key_words_and_relationships(self):
         self.assert_phrases('2.16', ('truth of both', 'दुवैको सत्य', 'दोनों का सत्य'))
         self.assert_phrases('2.40', ('no adverse result', 'न उल्टो फल हुन्छ', 'कोई विपरीत फल नहीं'))
-        self.assert_phrases('2.45', ('acquire and preserve', 'प्राप्ति र रक्षाको', 'प्राप्ति और रक्षा की'))
+        self.assert_phrases('2.45', ('acquisition and preservation', 'प्राप्ति र रक्षाको', 'प्राप्ति और रक्षा की'))
         self.assert_phrases('2.57', ('hateful toward', 'द्वेष गर्दैन', 'द्वेष नहीं करता'))
         self.assert_phrases('12.17', ('nor hates', 'न द्वेष', 'न द्वेष'))
         self.assert_phrases('2.65', ('intellect of the serene', 'बुद्धि छिट्टै स्थिर', 'बुद्धि शीघ्र स्थिर'))
-        self.assertIn('Brahman itself of the Imperishable', verse('3.15')['paras']['en'])
+        self.assertIn('Brahman’s source is the Imperishable', verse('3.15')['paras']['en'])
         self.assert_phrases('5.07', ('self of all beings', 'सबै प्राणीको आत्मा बनेको', 'सब प्राणियों की आत्मा बन गई'))
         self.assert_phrases('6.09', ('those who are hated', 'घृणा गरिएका व्यक्ति', 'जिनसे द्वेष किया जाता है'))
         self.assert_phrases('6.14', ('chaste', 'ब्रह्मचर्यको व्रत', 'ब्रह्मचर्य-व्रत'))

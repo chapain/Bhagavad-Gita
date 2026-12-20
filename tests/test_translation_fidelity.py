@@ -272,7 +272,10 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 18.55 तदनन्तरम् stem तत् glossed "after that" before अनन्तरम् "immediately" (956 → 957).
 # 1.29 जायते lit.en aligned from "runs through my body" to "arises in my body" (matching row gloss; 957 → 956).
 # 18.06 कर्तव्यानि row and lit.en aligned to "must be performed as duty" (955 → 954).
-ROW_LITERAL_CENSUS = 954
+# 2026-12-12: 1.22's "great enterprise" became "undertaking" to remove
+# unsupported "great"; the reviewed synonym no longer matches the English row
+# token "enterprise" (954 → 955).
+ROW_LITERAL_CENSUS = 955
 
 
 def _fold_diacritics(word):
@@ -596,6 +599,115 @@ class LiteralChapter2Regression(unittest.TestCase):
         for term in ("mind", "intellect"):
             self.assertIn(term, v["lits"]["en"])
 
+    def test_250_here_does_not_add_this_world(self):
+        v = load_verse("2.50")
+        self.assertIn("यहीँ सुकृत", v["lits"]["ne"])
+        self.assertNotIn("यस लोकमा", v["lits"]["ne"])
+        self.assertIn("यहीं सुकृत", v["lits"]["hi"])
+        self.assertNotIn("इस लोक में", v["lits"]["hi"])
+
+    def test_259_abstinence_is_from_sense_objects_not_food(self):
+        v = load_verse("2.59")
+        row = next(r for r in rows_of(v) if r[1] == "nirāhārasya")
+        self.assertIn("sense objects", row[2])
+        for lang, phrase in (("en", "abstains from sense objects"),
+                             ("ne", "इन्द्रियविषयबाट विरत"),
+                             ("hi", "इन्द्रिय-विषयों से विरत")):
+            with self.subTest(lang=lang):
+                self.assertIn(phrase, v["lits"][lang])
+        self.assertNotIn("आहार", v["lits"]["ne"] + v["lits"]["hi"])
+
+    def test_264_265_render_serenity_as_calm_not_cheerfulness(self):
+        v64, v65 = load_verse("2.64"), load_verse("2.65")
+        row64 = next(r for r in rows_of(v64) if r[1] == "prasādam")
+        self.assertEqual(row64[3:5], ["चित्तको शान्ति", "चित्त की शान्ति"])
+        row65 = next(r for r in rows_of(v65) if r[1] == "prasannacetasaḥ")
+        self.assertEqual(row65[3:5], ["शान्तचित्तको", "शांतचित्त का"])
+        self.assertIn("शान्तिमा", v65["lits"]["ne"])
+        self.assertIn("शान्ति में", v65["lits"]["hi"])
+
+    def test_263_memory_loss_leads_to_ruin_of_understanding(self):
+        v = load_verse("2.63")
+        self.assertIn("from loss of memory", v["lits"]["en"])
+        self.assertIn("स्मृति गुम्नाले", v["lits"]["ne"])
+        self.assertIn("स्मृति के लोप से", v["lits"]["hi"])
+
+    def test_270_sage_attains_peace_rather_than_merely_remaining_at_peace(self):
+        v = load_verse("2.70")
+        self.assertIn("attains peace", v["lits"]["en"])
+        self.assertIn("not the one who longs for desires", v["lits"]["en"])
+
+
+class ParaphraseChapterOneTwoReview(unittest.TestCase):
+    def test_113_keeps_sudden_sound_without_adding_together(self):
+        p = load_verse("1.13")["paras"]
+        self.assertIn("sudden", p["en"])
+        self.assertIn("tumult", p["en"])
+        self.assertNotIn("together", p["en"])
+        self.assertNotIn("एकैपटक", p["ne"])
+        self.assertNotIn("एक साथ", p["hi"])
+
+    def test_107_keeps_the_twice_born_address(self):
+        p = load_verse("1.07")["paras"]
+        self.assertIn("twice-born", p["en"])
+        self.assertIn("द्विजश्रेष्ठ", p["ne"])
+        self.assertIn("द्विजश्रेष्ठ", p["hi"])
+
+    def test_214_names_sense_object_contact_and_endurance(self):
+        p = load_verse("2.14")["paras"]
+        self.assertIn("senses meet their objects", p["en"])
+        self.assertIn("इन्द्रियले विषय छुन्दा", p["ne"])
+        self.assertIn("विषयों से इन्द्रियों का सामना", p["hi"])
+        self.assertIn("meet them with endurance", p["en"])
+
+    def test_217_preserves_inexhaustible_instead_of_changeless(self):
+        p = load_verse("2.17")["paras"]
+        self.assertIn("inexhaustible", p["en"])
+        self.assertNotIn("changeless", p["en"])
+        self.assertIn("अक्षय", p["ne"])
+        self.assertIn("अक्षय", p["hi"])
+
+    def test_246_preserves_the_well_comparison_and_knowing_brahmana(self):
+        p = load_verse("2.46")["paras"]
+        self.assertIn("well", p["en"])
+        self.assertIn("discerning brāhmaṇa", p["en"])
+        self.assertNotIn("no extra purpose", p["en"])
+        self.assertIn("ब्राह्मण", p["ne"])
+        self.assertIn("ब्राह्मण", p["hi"])
+
+    def test_253_keeps_yoga_attainment_in_the_future(self):
+        p = load_verse("2.53")["paras"]
+        self.assertIn("will attain yoga", p["en"])
+        self.assertIn("प्राप्त गर्नेछौ", p["ne"])
+        self.assertIn("प्राप्त करेगा", p["hi"])
+
+    def test_259_keeps_abstinence_and_taste_distinct_from_fast_and_craving(self):
+        p = load_verse("2.59")["paras"]
+        self.assertIn("sense objects", p["en"])
+        self.assertIn("taste", p["en"])
+        self.assertNotIn("craving", p["en"])
+        self.assertIn("इन्द्रियविषय", p["ne"])
+        self.assertIn("रस", p["ne"])
+        self.assertIn("इन्द्रिय-विषय", p["hi"])
+        self.assertTrue("रस" in p["hi"] or "स्वाद" in p["hi"])
+
+    def test_263_preserves_the_two_memory_steps(self):
+        p = load_verse("2.63")["paras"]
+        self.assertIn("confusion of memory", p["en"])
+        self.assertIn("with memory lost", p["en"])
+        self.assertIn("स्मृतिमा भ्रम", p["ne"])
+        self.assertIn("स्मृतिको नाश", p["ne"])
+        self.assertIn("स्मृति में भ्रम", p["hi"])
+        self.assertIn("स्मृति के नाश", p["hi"])
+
+    def test_270_uses_waters_and_says_attains_peace(self):
+        p = load_verse("2.70")["paras"]
+        self.assertIn("waters", p["en"])
+        self.assertIn("reaches peace", p["en"])
+        self.assertNotIn("rivers", p["en"])
+        self.assertIn("शान्ति पाउँछ", p["ne"])
+        self.assertIn("शान्ति पाता है", p["hi"])
+
 
 class Verse323Literal(unittest.TestCase):
     def test_independent_present_is_not_consequent(self):
@@ -614,7 +726,7 @@ class LiteralReview1234(unittest.TestCase):
             "1.30": {"en": "slips", "ne": "चिप्लिँदैछ", "hi": "फिसलता"},
             "2.01": {"en": "To him", "ne": "उनलाई", "hi": "उसे"},
             "2.02": {"en": "not leading to heaven", "ne": "स्वर्ग नदिने", "hi": "स्वर्ग न देने"},
-            "2.59": {"en": "abstains", "ne": "आहारबाट विरत", "hi": "आहार से विरत"},
+            "2.59": {"en": "abstains from sense objects", "ne": "इन्द्रियविषयबाट विरत", "hi": "इन्द्रिय-विषयों से विरत"},
             "3.04": {"en": "freedom from action", "ne": "कर्मरहित अवस्था", "hi": "कर्मरहित अवस्था"},
             "4.16": {"en": "from evil", "ne": "अशुभबाट", "hi": "अशुभ से"},
         }
@@ -736,6 +848,39 @@ class Verse126Survey(unittest.TestCase):
         self.assertEqual(rows["अपश्यत्"][3], "देखे")
         self.assertIn("उपस्थित देखे", verse["lits"]["ne"])
         self.assertNotIn("खडा", verse["lits"]["ne"])
+
+
+class Verse122And140Parity(unittest.TestCase):
+    def test_war_undertaking_has_no_extra_great_in_any_literal(self):
+        verse = load_verse("1.22")
+        samudyama = next(row for row in rows_of(verse) if row[1] == "samudyame")
+        self.assertEqual(samudyama[2:], ["in the enterprise", "प्रयासमा", "प्रयास में"])
+        self.assertIn("undertaking of war", verse["lits"]["en"])
+        self.assertIn("युद्ध-अभियानमा", verse["lits"]["ne"])
+        self.assertIn("युद्ध-अभियान में", verse["lits"]["hi"])
+        self.assertNotIn("great enterprise", verse["lits"]["en"])
+        self.assertNotIn("महायुद्ध", verse["lits"]["ne"])
+        self.assertNotIn("महायुद्ध", verse["lits"]["hi"])
+
+    def test_overwhelm_gloss_is_not_weakened_or_intensified(self):
+        verse = load_verse("1.40")
+        self.assertIn("adharma overwhelms the whole family", verse["lits"]["en"])
+        self.assertIn("अधर्मले सम्पूर्ण कुललाई दबाउँछ", verse["lits"]["ne"])
+        self.assertIn("अधर्म पूरे कुल को दबा लेता है", verse["lits"]["hi"])
+
+
+class Verse233Literal(unittest.TestCase):
+    """The Nepali literal follows the word-level gloss for अवाप्स्यसि."""
+
+    def test_avapsyasi_and_sin_match_across_all_three_literals(self):
+        verse = load_verse("2.33")
+        rows = {row[0]: row for row in rows_of(verse)}
+        self.assertEqual(rows["अवाप्स्यसि"][2:],
+                         ["you will incur", "प्राप्त गर्नेछौ", "प्राप्त करोगे"])
+        self.assertIn("you will incur sin", verse["lits"]["en"])
+        self.assertIn("तिमीले पाप प्राप्त गर्नेछौ", verse["lits"]["ne"])
+        self.assertIn("पाप प्राप्त करेगा", verse["lits"]["hi"])
+        self.assertNotIn("पापमा फस्नेछौ", verse["lits"]["ne"])
 
 
 class WholeBookFidelity(unittest.TestCase):
@@ -1351,3 +1496,171 @@ def _literal_has_any(literal, words):
 def _row_term(gloss):
     match = PARENTHETICAL.match(gloss or "")
     return (match.group(1) if match else gloss).strip()
+
+
+class ChapterThreeToSixReviewRegressions(unittest.TestCase):
+    def test_202_paraphrase_preserves_the_aryan_quality_and_three_consequences(self):
+        p = load_verse("2.02")["paras"]
+        self.assertIn("noble person", p["en"])
+        self.assertIn("brings no heaven", p["en"])
+        self.assertIn("dishonour", p["en"])
+        self.assertIn("कुलीन व्यक्तिलाई", p["ne"])
+        self.assertIn("स्वर्ग दिलाउँदैन", p["ne"])
+        self.assertIn("बदनामी", p["ne"])
+        self.assertIn("आर्य को", p["hi"])
+        self.assertIn("स्वर्ग नहीं", p["hi"])
+        self.assertIn("अपकीर्ति", p["hi"])
+
+    def test_332_english_keeps_the_full_judgment_and_find_fault_clause(self):
+        en = load_verse("3.32")["paras"]["en"]
+        for phrase in ("find fault", "do not follow", "deluded in all knowledge",
+                       "ruined", "without understanding"):
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, en)
+
+    def test_339_retains_the_insatiable_fire_qualifier(self):
+        p = load_verse("3.39")["paras"]
+        self.assertIn("insatiable fire", p["en"])
+        self.assertIn("तृप्त पार्न नसकिने आगो", p["ne"])
+        self.assertIn("अतृप्त अग्नि", p["hi"])
+
+    def test_342_hindi_keeps_all_four_levels_of_the_hierarchy(self):
+        hi = load_verse("3.42")["paras"]["hi"]
+        for phrase in ("इन्द्रियाँ श्रेष्ठ", "इन्द्रियों से ऊपर मन",
+                       "मन से ऊपर बुद्धि", "बुद्धि से परे वह आत्मा"):
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, hi)
+
+    def test_413_paraphrases_do_not_add_that_the_creator_stands_beyond_the_orders(self):
+        p = load_verse("4.13")["paras"]
+        self.assertIn("imperishable non-doer", p["en"])
+        self.assertNotIn("beyond them all", p["en"])
+        self.assertIn("अविनाशी अकर्ता", p["ne"])
+        self.assertIn("अविनाशी अकर्ता", p["hi"])
+        for lang in LANGUAGES:
+            self.assertNotIn("सबैभन्दा पर", p[lang])
+            self.assertNotIn("सबसे परे", p[lang])
+
+
+class ChapterSevenToTwelveReviewRegressions(unittest.TestCase):
+    def test_812_places_the_breath_at_the_head_instead_of_saying_it_rises(self):
+        p = load_verse("8.12")["paras"]
+        self.assertIn("fix the breath at the crown", p["en"])
+        self.assertNotIn("breath rising", p["en"])
+        self.assertIn("प्राणलाई शिरमा स्थिर राख", p["ne"])
+        self.assertIn("प्राण को सिर पर स्थिर कर", p["hi"])
+
+    def test_904_nepali_keeps_the_unmanifest_form_and_not_in_them_claim(self):
+        ne = load_verse("9.04")["paras"]["ne"]
+        self.assertIn("अप्रकट स्वरूप", ne)
+        self.assertIn("म तिनीहरूमा अवस्थित छैन", ne)
+        self.assertNotIn("सीमित छैन", ne)
+
+    def test_1029_renders_samyamatam_as_those_who_restrain(self):
+        v = load_verse("10.29")
+        row = next(r for r in rows_of(v) if r[0] == "संयमताम्")
+        self.assertEqual(row[2:], ["among those who restrain", "संयम गर्नेहरूमा",
+                                   "संयम करने वालों में"])
+        for lang, literal_phrase, para_phrase in (
+            ("en", "among those who restrain", "among those who discipline"),
+            ("ne", "संयम गर्नेहरूमा", "संयमको जिम्मा लिनेहरूमा यम"),
+            ("hi", "संयम करने वालों में", "संयम करने वालों के यम"),
+        ):
+            with self.subTest(lang=lang):
+                self.assertIn(literal_phrase, v["lits"][lang])
+                self.assertIn(para_phrase, v["paras"][lang])
+
+    def test_1205_does_not_add_an_absolute_to_the_unmanifest_goal(self):
+        p = load_verse("12.05")["paras"]
+        self.assertIn("unmanifest", p["en"])
+        self.assertIn("अव्यक्त", p["ne"])
+        self.assertIn("अव्यक्त", p["hi"])
+        for lang in LANGUAGES:
+            with self.subTest(lang=lang):
+                self.assertNotIn("Absolute", p[lang])
+                self.assertNotIn("परमात्मा", p[lang])
+
+    def test_1217_hindi_does_not_narrow_good_and_evil_to_actions(self):
+        hi = load_verse("12.17")["paras"]["hi"]
+        self.assertIn("शुभ-अशुभ दोनों का त्यागी", hi)
+        self.assertNotIn("दोनों कर्म", hi)
+
+
+class ChapterThirteenToEighteenReviewRegressions(unittest.TestCase):
+    def test_1305_paraphrase_preserves_intellect_and_the_unmanifest(self):
+        p = load_verse("13.05")["paras"]
+        self.assertIn("intellect, the unmanifest", p["en"])
+        self.assertNotIn("reasoning mind", p["en"])
+        self.assertIn("बुद्धि, अव्यक्त", p["ne"])
+        self.assertIn("बुद्धि, अव्यक्त", p["hi"])
+
+    def test_1308_names_sense_objects_not_only_pleasures(self):
+        p = load_verse("13.08")["paras"]
+        self.assertIn("unattached to sense-objects", p["en"])
+        self.assertIn("इन्द्रियविषयमा नटाँसिनु", p["ne"])
+        self.assertIn("इन्द्रिय-विषयों से विरक्त", p["hi"])
+
+    def test_1402_says_unity_of_being_not_unqualified_identity(self):
+        p = load_verse("14.02")["paras"]
+        self.assertIn("share my nature", p["en"])
+        self.assertIn("मेरो समान स्वरूप", p["ne"])
+        self.assertIn("मेरे समान स्वभाव", p["hi"])
+        for lang in LANGUAGES:
+            with self.subTest(lang=lang):
+                self.assertNotIn("become one with me", p[lang])
+
+    def test_1516_does_not_add_self_to_kutastha(self):
+        p = load_verse("15.16")["paras"]
+        self.assertIn("the unchanging is the imperishable", p["en"])
+        self.assertNotIn("unchanging Self", p["en"])
+        self.assertIn("नबदलिने नै अक्षर", p["ne"])
+        self.assertIn("न बदलने वाला ही अक्षर", p["hi"])
+        self.assertNotIn("आत्म-तत्त्व", p["hi"])
+
+    def test_1517_preserves_imperishable_and_entering_the_worlds(self):
+        p = load_verse("15.17")["paras"]
+        self.assertIn("imperishable Lord who enters", p["en"])
+        self.assertIn("अविनाशी स्वामी", p["ne"])
+        self.assertIn("तीनै लोकभित्र पसेर", p["ne"])
+        self.assertIn("अविनाशी स्वामी", p["hi"])
+        self.assertIn("तीनों लोकों में प्रवेश करके", p["hi"])
+        self.assertNotIn("व्याप्त होकर", p["hi"])
+
+    def test_1812_does_not_turn_the_statement_into_an_instruction(self):
+        en = load_verse("18.12")["paras"]["en"]
+        self.assertIn("After death, action yields", en)
+        self.assertIn("for those who have not renounced", en)
+        self.assertIn("renouncers never receive them", en)
+        self.assertNotIn("Cling to results", en)
+
+    def test_1861_does_not_add_a_wheel_or_replace_maya_with_power(self):
+        p = load_verse("18.61")["paras"]
+        self.assertIn("through māyā", p["en"])
+        self.assertNotIn("wheel", p["en"])
+        self.assertIn("माया के माध्यम से", p["hi"])
+        self.assertNotIn("शक्ति के चक्र", p["hi"])
+
+    def test_1864_keeps_again_and_does_not_add_friend_or_final(self):
+        p = load_verse("18.64")["paras"]
+        self.assertIn("Listen once more", p["en"])
+        self.assertNotIn("final", p["en"])
+        self.assertIn("फेरि सुन", p["ne"])
+        self.assertNotIn("मित्र", p["ne"])
+        self.assertIn("फिर से सुन", p["hi"])
+        self.assertNotIn("अन्तिम", p["hi"])
+
+    def test_1866_does_not_add_adharma_or_doership(self):
+        p = load_verse("18.66")["paras"]
+        self.assertIn("Set every dharma aside", p["en"])
+        self.assertNotIn("adharma", p["en"])
+        self.assertNotIn("being the doer", p["en"])
+        self.assertIn("सब धर्म पन्छाएर", p["ne"])
+        self.assertNotIn("अधर्म", p["ne"])
+        self.assertIn("सारे धर्म छोड़कर", p["hi"])
+        self.assertNotIn("अधर्म", p["hi"])
+
+    def test_1330_does_not_invent_a_root_or_branching_metaphor(self):
+        en = load_verse("13.30")["paras"]["en"]
+        self.assertIn("grounded in a single reality and emanating from that alone", en)
+        self.assertNotIn("root", en)
+        self.assertNotIn("branching", en)
