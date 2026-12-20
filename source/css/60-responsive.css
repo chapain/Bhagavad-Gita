@@ -104,24 +104,27 @@
     /* The verse is the next chapter of the welcome, not an afterthought
        following a footer-like signature. The same links remain in the footer. */
     .welcome{ padding:8px 0 8px; }
-    .welcome-hero{ grid-template-columns:1fr; gap:24px; }
+    .welcome-hero{ grid-template-columns:1fr; gap:16px; }
     .welcome-copy{ padding:0 2px; }
-    .w-mark{ margin-bottom:14px; }
+    .w-mark{ margin-bottom:10px; }
     .welcome .w-om{ flex-basis:40px; width:40px; height:40px; font-size:1.3rem; }
     .w-mark-line{ width:38px; }
     .welcome .view-title{ max-width:15ch; font-size:clamp(2.05rem,8.5vw,2.75rem); line-height:1.08; }
     html[lang="ne"] .welcome .view-title, html[lang="hi"] .welcome .view-title{
       max-width:17ch; font-size:clamp(1.85rem,7.5vw,2.5rem); line-height:1.28; }
-    .welcome .view-sub{ margin-top:12px; margin-bottom:0; font-size:.97rem; line-height:1.65; }
-    .w-actions{ align-items:stretch; gap:8px; margin-top:19px; }
+    .welcome .view-sub{ margin-top:8px; margin-bottom:0; font-size:.94rem; line-height:1.5; }
+    .w-actions{ align-items:stretch; gap:8px; margin-top:14px; }
     .welcome .tool-btn.big{ width:100%; padding:14px 18px; font-size:.98rem; min-height:50px; }
     .welcome-guide{ width:100%; }
     .welcome-guide summary{ margin:0 auto; }
     .welcome .w-foot{ display:none; }
-    .welcome-stage{ min-height:0; padding:12px; border-radius:22px; }
+    .welcome-stage{ min-height:0; padding:10px; border-radius:22px; }
     .welcome-wheel{ width:min(96%,350px); right:-20%; opacity:.12; }
-    .welcome .w-day{ padding:17px 16px 13px; border-radius:16px; }
-    .welcome .w-day .padas{ font-size:1.06rem; line-height:1.8; }
+    .welcome .w-day{ padding:14px 14px 11px; border-radius:16px; }
+    .welcome .wd-label{ margin-bottom:9px; padding:5px 12px; }
+    .welcome .w-day .padas{ margin:12px auto 9px; font-size:1.04rem; line-height:1.7; }
+    .welcome .w-day .vhint{ font-size:.82rem; line-height:1.5; }
+    .welcome .wd-open{ margin-top:11px; padding-top:9px; }
     /* ---- verse modal: full-screen sheet ---- */
     .modal-bg{ padding:0; align-items:stretch; }
     .modal{ max-width:none; width:100%; max-height:none; height:100%; border-radius:0; border:none;
