@@ -85,7 +85,7 @@ CORRECTED_TITLES = {'1.01–1.03': {'en': 'On the field of dharma: Dhṛtarāṣ
                  'hi': 'त्रिविध ज्ञान: एकत्व, अनेकता या अंश को ही पूर्ण मानना'}}
 
 FOLLOWUP_TITLE_REVISIONS = {'1.14–1.19': {'en': 'The Pāṇḍava conches shatter Kaurava hearts',
-               'ne': 'पाण्डवहरूको शङ्खनादले कौरवहरूको हृदय चिरियो',
+               'ne': 'पाण्डवहरूको शङ्खनादले कौरवहरूको हृदय चिरिदिन्छ',
                'hi': 'पांडवों का शंखनाद कौरवों के हृदय विदीर्ण करता है'},
  '2.07–2.10': {'en': 'Arjuna takes refuge as Kṛṣṇa’s disciple; Kṛṣṇa begins to teach',
                'ne': 'अर्जुन शिष्य बनेर कृष्णको शरणमा पर्छन्; कृष्णले उपदेश दिन थाल्नुहुन्छ',

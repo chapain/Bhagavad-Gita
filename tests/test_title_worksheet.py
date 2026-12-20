@@ -112,6 +112,13 @@ class TitleWorksheetTests(unittest.TestCase):
             if ROW.match(line):
                 self.assertTrue(line.rstrip().endswith("| ☐ | ☐ | ☐ |"), line)
 
+    def test_conch_theme_title_uses_nepali_historical_present(self):
+        chapter = next(ch for ch in self.chapters if ch["num"] == 1)
+        theme = next(t for t in chapter["themes"]
+                     if t["range"] == "1.14–1.19")
+        self.assertEqual(theme["titles"]["ne"],
+                         "पाण्डवहरूको शङ्खनादले कौरवहरूको हृदय चिरिदिन्छ")
+
     def test_snapshot_is_the_generator_output_not_a_hand_edit(self):
         # The header dates the run, so compare everything except that line —
         # otherwise this test would fail on the first day after a regeneration.
