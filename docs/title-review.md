@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-19, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-20, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -61,7 +61,7 @@ want them to survive a regeneration.
 |  | 1.10 | Bhīṣma guards our army; Bhīma guards theirs | Insufficient is that strength of ours, guarded by Bhīṣma; sufficient is this strength of theirs, guarded by Bhīma. | ☐ | ☐ | ☐ |
 |  | 1.11 | All of you protect Bhīṣma | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
 | ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
-|  | 1.13 | Conches, drums and horns sound together | Then conches, drums, kettledrums, tabors and horns were suddenly struck together — that sound became tumultuous. | ☐ | ☐ | ☐ |
+|  | 1.13 | Conches, drums and horns sound together | Then conches, drums, kettledrums, tabors and horns were suddenly struck; that sound became tumultuous. | ☐ | ☐ | ☐ |
 |  | 1.14 | Kṛṣṇa and Arjuna sound their divine conches | Then, standing in a great chariot yoked with white horses, Mādhava and the son of Pāṇḍu blew their divine conches. | ☐ | ☐ | ☐ |
 |  | 1.15 | Pāñcajanya, Devadatta and Pauṇḍra sound | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, doer of mighty deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
 |  | 1.16 | Yudhiṣṭhira, Nakula and Sahadeva sound their conches | King Yudhiṣṭhira, son of Kuntī, blew Anantavijaya; Nakula and Sahadeva blew Sughoṣa and Maṇipuṣpaka. | ☐ | ☐ | ☐ |
@@ -70,7 +70,7 @@ want them to survive a regeneration.
 |  | 1.19 | The uproar shatters Kaurava hearts | That uproar shattered the hearts of the sons of Dhṛtarāṣṭra, resounding tumultuously through the sky and the earth. | ☐ | ☐ | ☐ |
 |  | 1.20 | Arjuna raises his bow as battle nears | Then the Pāṇḍava, whose banner bore the ape, seeing the Dhārtarāṣṭras stationed in array as the clash of weapons was about to begin, and raising his bow — | ☐ | ☐ | ☐ |
 |  | 1.21 | Arjuna asks: place my chariot between the armies | O lord of the earth, he then spoke this word to Hṛṣīkeśa: “Place my chariot between the two armies, O Acyuta.” | ☐ | ☐ | ☐ |
-|  | 1.22 | Let me see whom I must fight | “So that I may see those standing here eager for battle — with whom I must contend in this great enterprise of war.” | ☐ | ☐ | ☐ |
+|  | 1.22 | Let me see whom I must fight | “So that I may see those standing here eager for battle — with whom I must contend in this undertaking of war.” | ☐ | ☐ | ☐ |
 |  | 1.23 | I wish to see those gathered to please Duryodhana | “I wish to see those who are to fight, who have gathered here — desiring to please the evil-minded son of Dhṛtarāṣṭra in battle.” | ☐ | ☐ | ☐ |
 |  | 1.24 | Sañjaya says: Kṛṣṇa halts the chariot between armies | Sañjaya said: Thus addressed by Guḍākeśa, O descendant of Bharata, Hṛṣīkeśa, having placed that best of chariots between the two armies — | ☐ | ☐ | ☐ |
 | ⚑ | 1.25 | Before Bhīṣma and Droṇa, Kṛṣṇa says: behold the Kurus | Before Bhīṣma, Droṇa, and all the rulers of the earth, he said: “O Pārtha, behold these Kurus assembled here.” | ☐ | ☐ | ☐ |
@@ -129,7 +129,7 @@ want them to survive a regeneration.
 |  | 2.22 | The Self takes new bodies like new clothes | As a man casts off worn-out clothes and puts on new ones, so the embodied Self casts off worn-out bodies and enters new ones. | ☐ | ☐ | ☐ |
 |  | 2.23 | Weapons, fire, water and wind cannot harm the Self | Weapons do not cut it, fire does not burn it, water does not wet it, wind does not dry it. | ☐ | ☐ | ☐ |
 |  | 2.24 | The Self is eternal and unmoving | It cannot be cut, burned, wetted, or dried. Eternal, all-pervading, fixed, immovable, and everlasting is it. | ☐ | ☐ | ☐ |
-|  | 2.25 | The Self is unmanifest and unchanging | It is said to be unmanifest, unthinkable, and unchanging. Knowing it thus, you have no cause to grieve. | ☐ | ☐ | ☐ |
+|  | 2.25 | The Self is unmanifest and unchanging | It is said to be unmanifest, unthinkable, and unchanging. Knowing it thus, you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.26 | Even if the Self is born and dies, do not grieve | But even if you think the Self is perpetually born and perpetually dies, O mighty-armed one, even then you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.27 | Death is certain for the born; birth for the dead | For death is certain for the born, and birth is certain for the dead. Therefore, in an unavoidable matter, you should not grieve. | ☐ | ☐ | ☐ |
 |  | 2.28 | Beings are unmanifest at the beginning and end | All beings are unmanifest in their beginning, manifest in their middle, and unmanifest again in their end. What is there to lament, O Bhārata? | ☐ | ☐ | ☐ |
@@ -163,18 +163,18 @@ want them to survive a regeneration.
 |  | 2.56 | Unmoved in sorrow, desireless in joy: steady sage | One whose mind is untroubled in sorrow and free from longing in joy, from whom passion, fear and anger have departed — that one is the steady-minded sage. | ☐ | ☐ | ☐ |
 |  | 2.57 | Unattached, he neither rejoices nor hates | One who is everywhere free from attachment, who neither rejoices nor hates on meeting good or evil — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
 |  | 2.58 | As a tortoise draws its limbs, he withdraws senses | When, like a tortoise drawing in its limbs from all sides, one withdraws the senses from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
-|  | 2.59 | The taste for objects ends on seeing the Supreme | Sense objects fall away from the embodied one who abstains, except for the taste; when one has seen the Supreme, even that taste departs. | ☐ | ☐ | ☐ |
+|  | 2.59 | The taste for objects ends on seeing the Supreme | For the embodied one who abstains from sense objects, the objects fall away, except for the taste; when one has seen the Supreme, even that taste departs. | ☐ | ☐ | ☐ |
 |  | 2.60 | Turbulent senses carry away even the striving mind | Even for the striving sage, O son of Kuntī, the turbulent senses forcibly carry away the mind. | ☐ | ☐ | ☐ |
 |  | 2.61 | Control the senses and sit intent on me | Having restrained them all, the disciplined one should sit intent on Me; for one whose senses are under control, wisdom is firmly set. | ☐ | ☐ | ☐ |
-|  | 2.62 | Contemplation breeds attachment, desire and anger | Brooding on sense objects breeds attachment to them; from attachment arises desire; from desire arises anger. | ☐ | ☐ | ☐ |
-|  | 2.63 | Anger brings delusion, loss of understanding and ruin | From anger comes delusion; from delusion, confusion of memory; from broken memory, the ruin of understanding; and from that ruin, one is destroyed. | ☐ | ☐ | ☐ |
+|  | 2.62 | Contemplation breeds attachment, desire and anger | Contemplating sense objects gives rise to attachment to them; from attachment arises desire; from desire arises anger. | ☐ | ☐ | ☐ |
+|  | 2.63 | Anger brings delusion, loss of understanding and ruin | From anger comes delusion; from delusion, confusion of memory; from loss of memory, the ruin of understanding; and from that ruin, one is destroyed. | ☐ | ☐ | ☐ |
 |  | 2.64 | Free of love and hate, self-control brings serenity | But one who moves among objects with the senses mastered, free from attraction and aversion, self-controlled — that one attains serenity. | ☐ | ☐ | ☐ |
 |  | 2.65 | In serenity all sorrows cease | In serenity, all sorrows cease for that one; for the intellect of one whose mind is serene quickly becomes steady. | ☐ | ☐ | ☐ |
 |  | 2.66 | Without peace, how can there be happiness? | There is no wisdom for the undisciplined, no meditation for the unsteady; and without meditation there is no peace — how can there be happiness without peace? | ☐ | ☐ | ☐ |
 |  | 2.67 | Wind-driven senses sweep away the mind’s wisdom | For the mind that follows the wandering senses carries away the understanding, as the wind carries a boat on the waters. | ☐ | ☐ | ☐ |
 |  | 2.68 | With senses restrained, wisdom is firmly set | Therefore, O mighty-armed one, one whose senses are wholly withdrawn from their objects — that one's wisdom is firmly set. | ☐ | ☐ | ☐ |
 |  | 2.69 | The disciplined wake where beings see night | In what is night for all beings, the disciplined one is awake; what is waking for beings is night for the sage who sees. | ☐ | ☐ | ☐ |
-|  | 2.70 | Desires enter the steadfast like waters the ocean | As the waters enter the ocean, which remains unmoved though filled from every side, so the sage whom all desires enter remains at peace — not the one who lusts for desires. | ☐ | ☐ | ☐ |
+|  | 2.70 | Desires enter the steadfast like waters the ocean | As waters enter the ocean, which remains unmoved though filled from every side, so the person into whom all desires enter attains peace — not the one who longs for desires. | ☐ | ☐ | ☐ |
 |  | 2.71 | Free of longing and ego, one attains peace | The man who casts off all desires and moves without longing, without possessiveness, without ego — that one attains peace. | ☐ | ☐ | ☐ |
 |  | 2.72 | Brāhmī state: no delusion; Brahman-nirvāṇa at death | This is the Brāhmī state, O Pārtha; attaining it, one is no longer deluded. Resting in it even at the end, one reaches Brahman-nirvāṇa. | ☐ | ☐ | ☐ |
 
@@ -508,7 +508,7 @@ want them to survive a regeneration.
 |  | 10.26 | Among trees I am aśvattha; among divine seers, Nārada | Among all trees I am the aśvattha; among the divine sages, Nārada; among the gandharvas, Citraratha; among the perfected, the sage Kapila. | ☐ | ☐ | ☐ |
 |  | 10.27 | Among horses I am Uccaiḥśravas; elephants, Airāvata | Among horses know me as Uccaiḥśravas, born of nectar; among lordly elephants, Airāvata; among men, the king. | ☐ | ☐ | ☐ |
 |  | 10.28 | Among weapons I am thunderbolt; among cows, Kāmadhuk | Among weapons I am the thunderbolt; among cows I am Kāmadhuk; I am Kandarpa, the procreator; among serpents, Vāsuki. | ☐ | ☐ | ☐ |
-|  | 10.29 | Among nāgas I am Ananta; among water beings, Varuṇa | I am Ananta among nāgas; Varuṇa among aquatic beings; among the ancestors I am Aryaman; among rulers, Yama. | ☐ | ☐ | ☐ |
+|  | 10.29 | Among nāgas I am Ananta; among water beings, Varuṇa | I am Ananta among nāgas; Varuṇa among aquatic beings; among the ancestors I am Aryaman; among those who restrain, Yama. | ☐ | ☐ | ☐ |
 |  | 10.30 | Among demons I am Prahlāda; among beasts, the lion | Among the demons I am Prahlāda; among the calculators, time; among beasts I am the lion; among birds, Garuḍa. | ☐ | ☐ | ☐ |
 |  | 10.31 | Among purifiers I am wind; among rivers, the Ganges | Among purifiers I am the wind; among weapon-bearers I am Rāma; among fishes I am the makara; among streams I am the Ganges. | ☐ | ☐ | ☐ |
 |  | 10.32 | I am the beginning, middle and end of creation | Of creations I am the beginning, the middle, and also the end, O Arjuna; among the sciences I am the science of the Self; among debaters, the argument. | ☐ | ☐ | ☐ |

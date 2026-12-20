@@ -1,5 +1,17 @@
 # Padachheda word meanings against literals — follow-up (2026-11-22)
 
+> **2026-12-12 follow-up:** A renewed parity check corrected 2.33's Nepali
+> literal to match the transitive sense and subject marking of अवाप्स्यसि:
+> “तिमीले पाप प्राप्त गर्नेछौ.” English “you will incur sin” and Hindi “पाप
+> प्राप्त करेगा” already carried the same claim. The 1.13 tumultuous-sound
+> rendering was aligned across the three languages and English “together” was
+> removed because the Sanskrit does not state it. At 1.22, “great” was removed
+> from the war enterprise in all three languages; at 1.40, Nepali “निल्छ” and
+> Hindi “घेर लेता है” were aligned to the Sanskrit/row sense “overwhelms.”
+> These are individual corrections, not completion of a fresh review of all
+> 700 verses. A separate fresh-pass log at `literal-parity-review-2026-12.md`
+> records review coverage through 2.72 (110 of 700 verses).
+
 ## Scope and progress
 
 Dhruba asked for a renewed word-row/literal comparison after the literal review.
