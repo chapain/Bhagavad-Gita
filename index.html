@@ -954,9 +954,9 @@
     display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
   .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
-  .m-context-row{ order:1; flex:0 0 100%; width:100%; box-sizing:border-box;
+  .m-context-row{ width:100%; box-sizing:border-box;
     display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
-    gap:8px 12px; padding-top:8px; border-top:1px solid var(--line); }
+    gap:8px 12px; margin:0 0 6px; padding-top:8px; border-top:1px solid var(--line); }
   .m-context-row .m-part{ min-width:0; margin:0; overflow-wrap:anywhere; }
   .m-lang-switch{ flex:0 0 auto; display:flex; align-items:center; justify-content:flex-end; }
   .m-lang-btn{ flex:0 0 auto; width:44px; min-height:38px; padding:5px 4px;
@@ -4805,11 +4805,11 @@ function fillModal(){
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
       <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
-      <div class="m-context-row">
-        <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
-        <div class="m-lang-switch">
-          <button type="button" class="m-lang-btn m-lang-cycle" aria-label="${esc(langCycleLabel(state.lang))}" title="${esc(langCycleLabel(state.lang))}" onclick="cycleReaderLanguage()">${langShortCode(state.lang)}</button>
-        </div>
+    </div>
+    <div class="m-context-row">
+      <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
+      <div class="m-lang-switch">
+        <button type="button" class="m-lang-btn m-lang-cycle" aria-label="${esc(langCycleLabel(state.lang))}" title="${esc(langCycleLabel(state.lang))}" onclick="cycleReaderLanguage()">${langShortCode(state.lang)}</button>
       </div>
     </div>
     <div class="reader-copy">
