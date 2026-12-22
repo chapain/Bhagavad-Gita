@@ -61,19 +61,22 @@
                    height:38px; border-radius:50%; font-size:18px; cursor:pointer; font-weight:600; margin:-8px -12px 0 0;}
   .modal .m-close:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft);}
 
-  /* Keep the title compact; verse actions sit below the Sanskrit card. */
-  .m-head{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 6px; }
+  /* Keep the reader controls together above a single-line verse identity. */
+  .m-head{ display:flex; flex-direction:column; align-items:stretch; gap:8px; margin:0 0 6px; }
+  .m-toolbar{ display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; }
+  .m-reader-controls{ display:flex; align-items:center; justify-content:flex-end; gap:6px; flex:0 0 auto; }
   .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto; }
-  .m-head .m-title{ margin:0; padding:0; flex:1 1 0; min-width:0;
+  .m-head .m-title{ margin:0; padding:0; flex:0 0 auto; width:100%; min-width:0;
     font-family:Georgia,"Noto Serif Devanagari",serif;
     font-size:1.05rem; color:var(--ink); font-weight:600; line-height:1.3;
-    display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
-  .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
-  .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
-  .m-context-row{ width:100%; box-sizing:border-box;
-    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
-    gap:8px 12px; margin:0 0 6px; padding-top:8px; border-top:1px solid var(--line); }
+    display:flex; align-items:baseline; gap:8px; flex-wrap:nowrap; }
+  .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; flex:0 0 auto; }
+  .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; flex:1 1 auto; min-width:0; overflow-wrap:anywhere; }
+  .m-context-row{ width:100%; box-sizing:border-box; margin:0 0 6px;
+    padding-top:8px; border-top:1px solid var(--line); }
   .m-context-row .m-part{ min-width:0; margin:0; overflow-wrap:anywhere; }
+  .m-context-ref{ color:var(--saffron-text); font-weight:700; }
+  .m-context-title{ color:var(--teal); font-weight:600; }
   .m-lang-switch{ flex:0 0 auto; display:flex; align-items:center; justify-content:flex-end; }
   .m-lang-btn{ flex:0 0 auto; width:44px; min-height:38px; padding:5px 4px;
     border:1px solid var(--line); border-radius:999px; background:var(--paper); color:var(--teal);
@@ -84,6 +87,8 @@
   .reader-theme-btn{ display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
     width:40px; height:40px; border:1px solid var(--line); border-radius:50%;
     background:var(--paper); color:var(--teal); cursor:pointer; }
+  /* Match the home-page theme control: the sun that returns to light mode is saffron on dark surfaces. */
+  html[data-theme="dark"] .reader-theme-btn{ color:var(--hdr-saffron-text); }
   .reader-theme-btn .ic{ width:18px; height:18px; margin:0; vertical-align:middle; }
   .reader-theme-btn:hover{ background:var(--saffron-soft); color:var(--saffron-text); }
   .m-verse-meta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin:4px 0 12px; }
