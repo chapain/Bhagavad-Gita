@@ -274,8 +274,10 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 18.06 कर्तव्यानि row and lit.en aligned to "must be performed as duty" (955 → 954).
 # 2026-12-12: 1.22's "great enterprise" became "undertaking" to remove
 # unsupported "great"; the reviewed synonym no longer matches the English row
-# token "enterprise" (954 → 955).
-ROW_LITERAL_CENSUS = 955
+# token "enterprise" (954 → 955). The completed literal review then aligned
+# wording in 2.34–2.35 and 18.68, and removed the repeated "state" in 8.06
+# at the user's request (955 → 953).
+ROW_LITERAL_CENSUS = 953
 
 
 def _fold_diacritics(word):

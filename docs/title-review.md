@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-20, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-22, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -92,7 +92,7 @@ want them to survive a regeneration.
 |  | 1.41 | Adharma leads to varṇa mixing | “From the rise of adharma, O Kṛṣṇa, the women of the family become corrupted; and from corrupted women, O Vārṣṇeya, arises the mixing of classes.” | ☐ | ☐ | ☐ |
 |  | 1.42 | Varṇa mixing leads to hell; ancestors fall | “This mixing leads to hell for the destroyers of the family and for the family itself; their ancestors fall, deprived of the offerings of rice and water.” | ☐ | ☐ | ☐ |
 |  | 1.43 | Family and social duties are destroyed | “By these faults of the family-destroyers, which cause the mixing of classes, the eternal duties of the community and the family are destroyed.” | ☐ | ☐ | ☐ |
-|  | 1.44 | Lost family dharma leads to hell | “For men whose family-duties are destroyed, O Janārdana, there is said to be a certain abode in hell — thus have we heard.” | ☐ | ☐ | ☐ |
+|  | 1.44 | Lost family dharma leads to hell | “For men whose family-duties are destroyed, O Janārdana, a dwelling in hell is certain — so have we heard.” | ☐ | ☐ | ☐ |
 |  | 1.45 | For kingdom and joy, we are ready to kill our kin | “Alas! What a great sin we have resolved to commit — driven by greed for kingdom and pleasure, we are ready to kill our own kin.” | ☐ | ☐ | ☐ |
 |  | 1.46 | Better to be killed unarmed and unresisting | “If the sons of Dhṛtarāṣṭra, weapons in hand, should kill me in battle — me unarmed and unresisting — that would be better for me.” | ☐ | ☐ | ☐ |
 |  | 1.47 | Sañjaya says: grieving, Arjuna drops his bow and sits | Sañjaya said: Having spoken thus on the battlefield, Arjuna sat down on the seat of the chariot, casting aside his bow and arrows, his mind overwhelmed with grief. | ☐ | ☐ | ☐ |
@@ -138,8 +138,8 @@ want them to survive a regeneration.
 |  | 2.31 | For a kṣatriya, nothing is better than a righteous war | Considering also your own dharma, you should not waver; for a kṣatriya, nothing is better than a righteous war. | ☐ | ☐ | ☐ |
 |  | 2.32 | A righteous war is an open gate to heaven | Happy are the kṣatriyas, O Pārtha, who obtain such a war — come of its own accord, an open door to heaven. | ☐ | ☐ | ☐ |
 |  | 2.33 | Abandoning your duty in battle, you incur sin | But if you do not wage this righteous war, then, abandoning your own dharma and your glory, you will incur sin. | ☐ | ☐ | ☐ |
-|  | 2.34 | For the honoured, disgrace is worse than death | People will speak of your everlasting disgrace; and for one held in honour, disgrace is worse than death. | ☐ | ☐ | ☐ |
-|  | 2.35 | Warriors will mistake retreat for fear | The great warriors will think you fled the battle out of fear; and those who held you in high regard will think little of you. | ☐ | ☐ | ☐ |
+|  | 2.34 | For the honoured, disgrace is worse than death | People will speak of your everlasting disgrace; and for one held in honour, disgrace is greater than death. | ☐ | ☐ | ☐ |
+|  | 2.35 | Warriors will mistake retreat for fear | The great warriors will think you retreated from battle out of fear; and you, once highly regarded by them, will become insignificant. | ☐ | ☐ | ☐ |
 |  | 2.36 | Enemies will mock your strength | Your enemies will speak many unutterable words, slandering your strength. What could be more painful than that? | ☐ | ☐ | ☐ |
 |  | 2.37 | Slain, you gain heaven; victorious, you enjoy earth | Slain, you will win heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntī, resolved to fight. | ☐ | ☐ | ☐ |
 |  | 2.38 | Fight alike in joy, pain, gain, loss, victory, defeat | Making pleasure and pain, gain and loss, victory and defeat the same, then fight — and you will incur no sin. | ☐ | ☐ | ☐ |
@@ -240,7 +240,7 @@ want them to survive a regeneration.
 |  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
 |  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I come into being through my own māyā. | ☐ | ☐ | ☐ |
-|  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I bring myself into being. | ☐ | ☐ | ☐ |
+|  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I manifest myself. | ☐ | ☐ | ☐ |
 |  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good, for the destruction of the evil-doers, for the establishment of dharma, I take birth age after age. | ☐ | ☐ | ☐ |
 |  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he is not born again; he comes to me, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 4.10 | Taking refuge in me, many attained my state | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
@@ -411,7 +411,7 @@ want them to survive a regeneration.
 |  | 8.03 | The Lord says: Brahman, adhyātma, and karma defined | The Blessed Lord said: The imperishable is the supreme Brahman; one's own nature is called adhyātma; the creative impulse that brings forth beings is called karma. | ☐ | ☐ | ☐ |
 |  | 8.04 | The perishable is adhibhūta; I am adhiyajña | Adhibhūta is the perishable nature; the Puruṣa is adhidaivata; I myself am adhiyajña here in the body, O best of the embodied. | ☐ | ☐ | ☐ |
 |  | 8.05 | Remembering me at death, one reaches my being | Whoever, at the end, leaves the body remembering me alone — he attains my being; there is no doubt of this. | ☐ | ☐ | ☐ |
-|  | 8.06 | Whatever one remembers at death, that one reaches | Whatever state one remembers at the end while leaving the body — to that state one goes, O son of Kuntī, ever pervaded by that thought. | ☐ | ☐ | ☐ |
+|  | 8.06 | Whatever one remembers at death, that one reaches | Whatever one remembers at the end while leaving the body — one goes to that, O son of Kuntī, ever pervaded by that thought. | ☐ | ☐ | ☐ |
 |  | 8.07 | Therefore remember me and fight | Therefore, at all times remember me and fight; with mind and intellect offered to me, you will come to me without doubt. | ☐ | ☐ | ☐ |
 |  | 8.08 | Practice and focused mind reach the supreme Person | United with the yoga of practice, with a mind that goes nowhere else, O Pārtha — one reaches the supreme divine Person, contemplating him. | ☐ | ☐ | ☐ |
 |  | 8.09 | Meditate on the ancient seer, subtler than the subtle | He who meditates on the ancient seer, the ruler, subtler than the subtle, the support of all, of inconceivable form, radiant as the sun, beyond darkness — | ☐ | ☐ | ☐ |
@@ -845,7 +845,7 @@ want them to survive a regeneration.
 |  | 18.65 | Fix your mind on me, worship me, and reach me | Fix your mind on me, be my devotee, offer to me, bow to me — you shall surely come to me; I promise you truly, for you are dear to me. | ☐ | ☐ | ☐ |
 |  | 18.66 | Leave all dharmas, seek me alone; I free you from sin | Abandon all dharmas and take refuge in me alone; I will free you from all sins — grieve not. | ☐ | ☐ | ☐ |
 |  | 18.67 | Who should not receive this teaching | This is never to be spoken by you to one without austerity, nor to one without devotion, nor to one who does not serve, nor to one who reviles me. | ☐ | ☐ | ☐ |
-|  | 18.68 | Who teaches this to devotees comes to me alone | He who teaches this supreme secret among my devotees, having offered supreme devotion to me, shall come to me alone, without doubt. | ☐ | ☐ | ☐ |
+|  | 18.68 | Who teaches this to devotees comes to me alone | He who will teach this supreme secret among my devotees, having offered supreme devotion to me, shall come to me alone, without doubt. | ☐ | ☐ | ☐ |
 |  | 18.69 | No one on earth is dearer to me than that teacher | None among men does me greater service than he; and none shall be dearer to me on earth than he. | ☐ | ☐ | ☐ |
 |  | 18.70 | One who studies this dialogue worships me by knowledge | And he who studies this sacred dialogue of ours — by him I am worshipped with the sacrifice of knowledge; so I deem. | ☐ | ☐ | ☐ |
 |  | 18.71 | The faithful listener is freed | Even the man who hears it with faith, without carping — freed, he attains the auspicious worlds of the virtuous. | ☐ | ☐ | ☐ |
