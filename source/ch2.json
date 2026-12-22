@@ -6187,9 +6187,9 @@
                 }
               ],
               "lits": {
-                "en": "People will speak of your everlasting disgrace; and for one held in honour, disgrace is worse than death.",
-                "ne": "मानिसहरूले तिम्रो चिरस्थायी अपकीर्ति बोल्नेछन्; र सम्मानित व्यक्तिका निम्ति अपमान मृत्युभन्दा पनि कठोर हुन्छ।",
-                "hi": "लोग तेरी चिरस्थायी अपकीर्ति की चर्चा करेंगे; और सम्मानित व्यक्ति के लिए अपमान मृत्यु से भी बुरा है।"
+                "en": "People will speak of your everlasting disgrace; and for one held in honour, disgrace is greater than death.",
+                "ne": "मानिसहरूले तिम्रो चिरस्थायी अपकीर्ति बोल्नेछन्; र सम्मानित व्यक्तिका निम्ति अपकीर्ति मृत्युभन्दा पनि बढी हुन्छ।",
+                "hi": "लोग तेरी चिरस्थायी अपकीर्ति की चर्चा करेंगे; और सम्मानित व्यक्ति के लिए अपकीर्ति मृत्यु से भी अधिक है।"
               },
               "paras": {
                 "en": "“The world will spread word of your lasting shame; and for one who has been honoured, dishonour is worse than death.”",
@@ -6344,9 +6344,9 @@
                 }
               ],
               "lits": {
-                "en": "The great warriors will think you fled the battle out of fear; and those who held you in high regard will think little of you.",
-                "ne": "महारथीहरूले तिमी डरले युद्धबाट भागेको ठान्नेछन्; र जसले तिमीलाई उच्च दृष्टिले हेर्थे, तिनीहरू तिमीलाई तुच्छ ठान्नेछन्।",
-                "hi": "महारथी यही समझेंगे कि तू भय से युद्ध से भाग गया; और जो तुझे ऊँची दृष्टि से देखते थे, वे तुझे तुच्छ समझेंगे।"
+                "en": "The great warriors will think you retreated from battle out of fear; and you, once highly regarded by them, will become insignificant.",
+                "ne": "महारथीहरूले तिमी डरले युद्धबाट पछि हटेको ठान्नेछन्; र जसले तिमीलाई उच्च सम्मान गर्थे, तिनकै दृष्टिमा तिमी तुच्छ बन्नेछौ।",
+                "hi": "महारथी यही समझेंगे कि तू भय से युद्ध से पीछे हट गया; और जो तुझे बहुत मानते थे, उनकी दृष्टि में तू तुच्छ हो जाएगा।"
               },
               "paras": {
                 "en": "“The great chariot-warriors will say you retreated from fear; those who once admired you will dismiss you with contempt.”",

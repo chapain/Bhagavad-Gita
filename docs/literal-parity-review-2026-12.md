@@ -20,15 +20,15 @@ side by side. Automated checks are consistency screens, not semantic verdicts.
 
 | Verses | Status in this pass | Outcome |
 |---|---|---|
-| 1.01–1.47 | Read | Corrected the unmarked addition “together” and inaccurate quality wording in 1.13; removed unsupported “great” from all three renderings of 1.22; aligned Nepali/Hindi 1.40 with “overwhelms.” Other wording was retained where the three senses agreed or an idiomatic expression was supported. |
+| 1.01–1.47 | Read | Corrected 1.13, 1.22 and 1.40 as recorded below; revised English 1.44 so “certain” expresses niyatam rather than describing a particular abode. Other wording was retained where the three senses agreed or an idiomatic expression was supported. |
 | 2.01–2.09 | Read | Read Sanskrit, word rows and all three literals. Existing renderings preserve the narrative transitions and vocatives, the three consequences in 2.02, Arjuna's question and confession, the conditional choice in 2.06, and his final refusal in 2.09; no literal correction was supported. |
-| 2.10–2.72 | Read | Read 2.10–2.72 against Sanskrit, word rows and all three literals. Corrections include Hindi 2.12 negation, 2.25 obligation, Hindi 2.34 specificity, Nepali 2.36 pain wording, 2.50 additions, 2.59 abstinence/gloss meaning, 2.62–2.63 wording, 2.64–2.65 serenity glosses, and 2.70 peace/desire wording. See findings below. |
+| 2.10–2.72 | Read | Read 2.10–2.72 against Sanskrit, word rows and all three literals. Corrections include Hindi 2.12 negation, 2.25 obligation, aligned 2.34 “disgrace is greater than death,” and aligned 2.35 retreat/insignificance wording, Nepali 2.36 pain wording, 2.50 additions, 2.59 abstinence/gloss meaning, 2.62–2.63 wording, 2.64–2.65 serenity glosses, and 2.70 peace/desire wording. See findings below. |
 | 3.01–3.43 | Read | Read all three literals against Sanskrit and the word rows. Checked role/number, vocatives, causal and conditional links, action/inaction, the teaching on desire, and the closing hierarchy; no further literal correction was warranted. |
-| 4.01–4.42 | Read | Checked all three literals, including the succession in 4.01–4.02, action terms in 4.16–4.23, sacrifice imagery in 4.24–4.32, and the closing instructions in 4.34–4.42; no supported literal correction identified. |
-| 5.01–5.29 | Read | Checked all three literals for the comparison of renunciation and action, agent/action/result distinctions, sensory examples, equanimity, and the concluding peace; no supported literal correction identified. |
+| 4.01–4.42 | Read | Checked all three literals, including the succession in 4.01–4.02, action terms in 4.16–4.23, sacrifice imagery in 4.24–4.32, and the closing instructions in 4.34–4.42. Changed English 4.07 “bring myself into being” to “manifest myself.” |
+| 5.01–5.29 | Read | Checked all three literals for the comparison of renunciation and action, agent/action/result distinctions, sensory examples, equanimity, and the concluding peace. Revised Hindi 5.01 to ask directly which of the two is श्रेष्ठ. |
 | 6.01–6.47 | Read | Checked all three literals for renunciation, self-control, meditation instructions, equal vision, the fallen-yogi question and answer, and the concluding comparison; no supported literal correction identified. |
 | 7.01–7.30 | Read | Checked the eightfold/higher natures, the divine attributes and qualities, the four worshippers, and the final teaching; no further literal change was supported. |
-| 8.01–8.28 | Read | Checked the definitions, meditation instructions, death-time focus, cosmic cycles and return paths; no literal change was supported. |
+| 8.01–8.28 | Read | Checked the definitions, meditation instructions, death-time focus, cosmic cycles and return paths. At the user's request, removed “state” from English 8.06 while retaining the remembered object and destination. |
 | 9.01–9.34 | Read | Checked the knowledge/realization distinction, unmanifest and manifest relations, worship, offerings, karma and final instruction; no literal change was supported. |
 | 10.01–10.42 | Read | Reviewed all three lists and the surrounding claims. Corrected 10.29 `saṁyamatām` in the glosses and literals from “rulers”/“controllers” to “those who restrain”; regression tests pin the updated terms. |
 | 11.01–11.55 | Read | Checked the request and revelation, descriptions of the vision, Arjuna's response and Kṛṣṇa's instructions; no further literal change was supported. |
@@ -38,12 +38,13 @@ side by side. Automated checks are consistency screens, not semantic verdicts.
 | 15.01–15.20 | Read | Checked the world-tree, the Self's relations to the senses and worlds, and the distinction among the perishable, imperishable and highest Person; no supported literal correction was identified. |
 | 16.01–16.24 | Read | Checked the divine/demonic qualities, their claims and consequences, and the closing instruction; no supported literal correction was identified. |
 | 17.01–17.28 | Read | Checked faith, worship, food, austerity, gifts and Om Tat Sat; no supported literal correction was identified. |
-| 18.01–18.78 | Read | Checked the full teaching and dialogue, including renunciation, action, knowledge, devotion and the closing exchange; no supported literal correction was identified. |
+| 18.01–18.78 | Read | Checked the full teaching and dialogue, including renunciation, action, knowledge, devotion and the closing exchange. Aligned 18.68 across all three languages for future tense and “among my devotees.” |
 | All verses 1.01–18.78 | Complete | All 700 verses in the requested review pass have now been read. |
 
-**Progress:** 700 of 700 verses reviewed in this pass. No Chapter 13–18 literal
-change was supported; confirmed paraphrase-only corrections are recorded in the
-paraphrase review log.
+**Progress:** 700 of 700 verses reviewed in this pass. Chapters 13–17 required no
+literal changes; English 8.06 and trilingual 18.68 were revised in response to
+the review. Confirmed paraphrase-only corrections are recorded in the paraphrase
+review log.
 
 ## Applied findings
 
@@ -77,14 +78,44 @@ sense. Nepali “पापमा फस्नेछौ” was interpretive; the 
 and the row's “प्राप्त गर्नेछौ.” Regression tests pin the glosses and all three
 literal clauses.
 
+### 1.44 — certainty, not a particular abode
+
+`niyatam` is glossed “certainly.” The former English “a certain abode” could
+read as a particular abode; it now says “a dwelling in hell is certain,”
+keeping the certainty attached to the claim.
+
+### 2.34–2.35 — literal comparison and the verb yāsyasi
+
+At 2.34, `atiricyate` means “is greater.” English, Nepali and Hindi now use
+“greater” / “बढी” / “अधिक” rather than recasting the comparison as “worse,”
+“कठोर” or “बुरा.” At 2.35, the first clause now follows the “retreated” gloss
+across the three languages. The second clause preserves `yāsyasi` (“you will go
+to”) by saying Arjuna will become insignificant in the eyes of those who once
+held him in high regard, rather than attributing the whole action to their
+judgment.
+
+### 4.07, 5.01 and 8.06 — lexical precision
+
+English 4.07 now uses “manifest myself” for `sṛjāmi`, avoiding the implication
+that Kṛṣṇa begins to exist. Hindi 5.01 now asks “which is better” with
+“कौन-सा श्रेष्ठ है.” At the user's request, English 8.06 no longer repeats
+“state”; “whatever one remembers” and “one goes to that” retain the remembered
+object and destination.
+
+### 18.68 — future teaching among devotees
+
+`abhidhāsyati` is future, and `madbhakteṣu` is locative (“among my devotees”).
+All three literals now use future wording; Nepali and Hindi also match the
+locative relation rather than making the devotees direct recipients.
+
 ## Verification
 
 Focused semantic-audit, reference-conflict, worksheet, Chapter 1–6 review,
 Chapter 2 literal regressions and translation-fidelity tests pass after these
-edits. The full build passes: 244 Python tests, 560 site-health checks, 9,889
-study-structure checks and 978 document assertions. Browser tests were skipped because Playwright/Chromium are
-unavailable; the artifact-drift check was skipped because source edits remain
-uncommitted.
+edits. The full build passes: 275 Python tests, 560 site-health checks, 9,889
+study-structure checks and 978 document assertions. Browser tests were skipped
+because Playwright/Chromium are unavailable; generated-artifact drift is checked
+after committing the source and generated outputs.
 
 ### 2.12 — future negation
 

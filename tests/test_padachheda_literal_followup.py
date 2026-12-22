@@ -122,6 +122,37 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertEqual(row(verse('18.73'), 'त्वत्प्रसादात्')[4], 'आपकी कृपा से')
         self.assertIn('directly from Kṛṣṇa', verse('18.75')['lits']['en'])
 
+    def test_final_literal_review_corrections_stay_literal_and_trilingual(self):
+        for lang, phrase in (
+            ('en', 'a dwelling in hell is certain'),
+            ('ne', 'निश्चित बास'),
+            ('hi', 'निश्चित रूप से वास'),
+        ):
+            self.assertIn(phrase, verse('1.44')['lits'][lang])
+        self.assertIn('disgrace is greater than death', verse('2.34')['lits']['en'])
+        self.assertIn('अपकीर्ति मृत्युभन्दा पनि बढी हुन्छ', verse('2.34')['lits']['ne'])
+        self.assertIn('अपकीर्ति मृत्यु से भी अधिक है', verse('2.34')['lits']['hi'])
+        for lang, phrase in (
+            ('en', 'you retreated from battle out of fear'),
+            ('ne', 'युद्धबाट पछि हटेको'),
+            ('hi', 'युद्ध से पीछे हट गया'),
+        ):
+            self.assertIn(phrase, verse('2.35')['lits'][lang])
+        self.assertIn('will become insignificant', verse('2.35')['lits']['en'])
+        self.assertIn('तुच्छ बन्नेछौ', verse('2.35')['lits']['ne'])
+        self.assertIn('तुच्छ हो जाएगा', verse('2.35')['lits']['hi'])
+        self.assertIn('I manifest myself', verse('4.07')['lits']['en'])
+        self.assertIn('कौन-सा श्रेष्ठ है', verse('5.01')['lits']['hi'])
+        english_806 = verse('8.06')['lits']['en']
+        self.assertNotIn('state', english_806)
+        self.assertIn('Whatever one remembers', english_806)
+        self.assertIn('will teach this supreme secret among my devotees',
+                      verse('18.68')['lits']['en'])
+        self.assertIn('भक्तहरूका बीच', verse('18.68')['lits']['ne'])
+        self.assertIn('सिकाउनेछ', verse('18.68')['lits']['ne'])
+        self.assertIn('भक्तों के बीच', verse('18.68')['lits']['hi'])
+        self.assertIn('उपदेश देगा', verse('18.68')['lits']['hi'])
+
     def test_cross_verse_absolutives_remain_dependent(self):
         for n, word, following in (('1.20', 'उद्यम्य', '1.21'),
                                    ('1.24', 'स्थापयित्वा', '1.25')):
