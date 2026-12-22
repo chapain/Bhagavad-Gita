@@ -312,11 +312,11 @@ function fillModal(){
         <span class="m-context-meta">${esc(fmtRangeL(t.range))} · ${numL(vCount(t))} ${esc(L('verses'))}</span>
       </div>
     </div>
+    <h2 class="m-title m-verse-title-line" id="modalTitle" tabindex="-1">
+      <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
+      <span class="m-vtitle">${esc(T(part.titles))}</span>
+    </h2>
     <div class="reader-copy">
-      <h2 class="m-title m-verse-title-line" id="modalTitle" tabindex="-1">
-        <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
-        <span class="m-vtitle">${esc(T(part.titles))}</span>
-      </h2>
       <div id="verseContainer" class="m-verse-box-container">
         <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"
              aria-expanded="false"
