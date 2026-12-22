@@ -153,6 +153,40 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertIn('भक्तों के बीच', verse('18.68')['lits']['hi'])
         self.assertIn('उपदेश देगा', verse('18.68')['lits']['hi'])
 
+    def test_242_243_literals_keep_only_sanskrit_supported_claims(self):
+        v42, v43 = verse('2.42'), verse('2.43')
+        self.assertIn('delighting in Vedic discourse', v42['lits']['en'])
+        self.assertIn('proclaim this flowery Vedic speech', v42['lits']['en'])
+        self.assertIn('nothing else exists', v42['lits']['en'])
+        self.assertNotIn('higher', v42['lits']['en'])
+        self.assertIn('वेदका वचनमा रम्ने', v42['lits']['ne'])
+        self.assertIn('वेदकै पुष्पित वाणी बोल्दै', v42['lits']['ne'])
+        self.assertIn('अरू केही छैन', v42['lits']['ne'])
+        self.assertIn('वेद-वचनों में रमने वाले', v42['lits']['hi'])
+        self.assertIn('वेदों की पुष्पित वाणी', v42['lits']['hi'])
+        self.assertIn('और कुछ नहीं है', v42['lits']['hi'])
+        for lang, phrase in (
+            ('en', 'birth and the fruits of action'),
+            ('ne', 'जन्म र कर्मफल'),
+            ('hi', 'जन्म और कर्मफल'),
+        ):
+            self.assertIn(phrase, v43['lits'][lang])
+        for lang, phrase in (
+            ('en', 'many special rites aimed at enjoyment and power'),
+            ('ne', 'भोग र ऐश्वर्यतर्फ लक्षित अनेक विशेष क्रिया'),
+            ('hi', 'भोग और ऐश्वर्य की ओर लक्षित अनेक विशेष कर्म'),
+        ):
+            self.assertIn(phrase, v43['lits'][lang])
+        unsupported = {
+            'en': ('high birth', 'wealth', 'sensual', 'heavenly realms'),
+            'ne': ('उच्च कुल', 'धन', 'इन्द्रियसुख', 'स्वर्गलोक'),
+            'hi': ('उच्च कुल', 'धन', 'इंद्रिय-सुख', 'स्वर्गलोक'),
+        }
+        for lang, phrases in unsupported.items():
+            with self.subTest(language=lang):
+                for phrase in phrases:
+                    self.assertNotIn(phrase, v43['lits'][lang])
+
     def test_cross_verse_absolutives_remain_dependent(self):
         for n, word, following in (('1.20', 'उद्यम्य', '1.21'),
                                    ('1.24', 'स्थापयित्वा', '1.25')):
