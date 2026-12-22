@@ -1088,9 +1088,9 @@
                     [
                       "सम्भवामि",
                       "sambhavāmi",
-                      "I come into being",
-                      "जन्मिन्छु",
-                      "जन्मता हूँ"
+                      "I manifest, appear",
+                      "म प्रकट हुन्छु",
+                      "मैं प्रकट होता हूँ"
                     ],
                     [
                       "आत्म",
@@ -1110,8 +1110,8 @@
                 }
               ],
               "lits": {
-                "en": "Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I come into being through my own māyā.",
-                "ne": "अजन्मा, अविनाशी आत्मा र प्राणीहरूको स्वामी भए पनि — आफ्नै प्रकृतिलाई आश्रय गरेर, आफ्नै मायाद्वारा म उत्पन्न हुन्छु।",
+                "en": "Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I manifest myself through my own māyā.",
+                "ne": "अजन्मा, अविनाशी आत्मा र प्राणीहरूको स्वामी भए पनि — आफ्नै प्रकृतिलाई आश्रय गरेर, आफ्नै मायाद्वारा म प्रकट हुन्छु।",
                 "hi": "यद्यपि मैं अजन्मा हूँ, अविनाशी आत्मा हूँ, प्राणियों का स्वामी हूँ — अपनी प्रकृति का आश्रय लेकर, अपनी माया से मैं प्रकट होता हूँ।"
               },
               "paras": {
@@ -6387,9 +6387,9 @@
                 }
               ],
               "lits": {
-                "en": "Indeed, nothing here is as purifying as knowledge; one perfected in yoga finds it in the Self in time, of himself.",
+                "en": "Indeed, nothing here is as purifying as knowledge; one perfected in yoga finds it in the Self, by himself, in time.",
                 "ne": "निश्चय नै यहाँ ज्ञानजस्तो पवित्र गर्ने अरू केही छैन; समयक्रममा, योगमा सिद्ध व्यक्तिले यसलाई आफैँ, आफ्नै आत्मामा पाउँछ।",
-                "hi": "निश्चय ही यहाँ ज्ञान के समान पवित्र करने वाला और कुछ नहीं है; योग में सिद्ध व्यक्ति उसे समय पर स्वयं, अपनी आत्मा में पाता है।"
+                "hi": "निश्चय ही यहाँ ज्ञान के समान पवित्र करने वाला और कुछ नहीं है; योग में सिद्ध व्यक्ति समय के साथ स्वयं उसे आत्मा में पाता है।"
               },
               "paras": {
                 "en": "“Nothing purifies like wisdom. The yogi perfected in practice finds it arising within himself, in due time.”",
@@ -6816,8 +6816,8 @@
                       "आत्मवन्तम्",
                       "ātmavantam",
                       "self-possessed",
-                      "आत्मायुक्त",
-                      "आत्मा-युक्त"
+                      "आत्मस्थ",
+                      "आत्मस्थ"
                     ],
                     [
                       "न",
@@ -6860,8 +6860,8 @@
               ],
               "lits": {
                 "en": "Actions do not bind him who has renounced actions through yoga, whose doubt is destroyed by knowledge, who is self-possessed, O Dhanañjaya.",
-                "ne": "योगद्वारा कर्म त्यागेको, ज्ञानले सन्देह नष्ट भएको, आत्मायुक्त व्यक्तिलाई कर्मले बाँध्दैन, हे धनञ्जय।",
-                "hi": "योग द्वारा कर्मों का त्याग करने वाले, ज्ञान से सन्देह को नष्ट करने वाले, आत्मा में स्थित पुरुष को कर्म बाँधते नहीं, हे धनंजय।"
+                "ne": "योगद्वारा कर्म त्यागेको, ज्ञानले सन्देह नष्ट भएको, आत्मस्थ व्यक्तिलाई कर्मले बाँध्दैन, हे धनञ्जय।",
+                "hi": "योग द्वारा कर्मों का त्याग करने वाले, ज्ञान से सन्देह को नष्ट करने वाले, आत्मस्थ पुरुष को कर्म बाँधते नहीं, हे धनंजय।"
               },
               "paras": {
                 "en": "“One who has surrendered his karma through yoga, whose doubts are cut by wisdom — action cannot bind him, Arjuna.”",
