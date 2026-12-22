@@ -332,8 +332,18 @@ function tabGoSearch(){
   }
 }
 
-/* @build-omit The parts of a language change that are pure chrome: <html lang>, the three
-   segmented buttons, and the static interface strings. Kept apart from setLang()
+function langShortCode(l){ return ({en:'EN',ne:'NE',hi:'HI'})[l] || 'EN'; }
+function langCycleLabel(l){
+  const i = GITA_LANGS.indexOf(l), next = GITA_LANGS[(i + 1) % GITA_LANGS.length];
+  const names = {en:'English',ne:'Nepali',hi:'Hindi'};
+  return `${langShortCode(l)}. Current language: ${names[l] || names.en}. Activate to switch to ${names[next] || names.en}`;
+}
+function cycleReaderLanguage(){
+  const i = GITA_LANGS.indexOf(state.lang);
+  setLang(GITA_LANGS[(i + 1) % GITA_LANGS.length]);
+}
+/* @build-omit The parts of a language change that are pure chrome: <html lang>,
+   language controls, and the static interface strings. Kept apart from setLang()
    because boot needs exactly this — and none of the view re-rendering below — to
    reflect a language restored from storage before the deep link paints. */
 function syncLang(l){
@@ -343,11 +353,21 @@ function syncLang(l){
     const selected = b.dataset.lang === l; b.classList.toggle('on', selected);
     b.setAttribute('aria-pressed', String(selected));
   });
+  document.querySelectorAll('.m-lang-cycle').forEach(b=>{
+    b.textContent = langShortCode(l);
+    b.setAttribute('aria-label', langCycleLabel(l));
+    b.title = langCycleLabel(l);
+  });
   applyStatic();
   App.library.paintTheme();
 }
 function setLang(l){
-  if(!GITA_LANGS.includes(l)) return;   // ignore a stale bookmark or a bad call
+  if(!GITA_LANGS.includes(l) || l === state.lang) return;   // ignore stale/redundant calls
+  const modalOpen = $('#modalBg').classList.contains('open');
+  let modalSnap = null;
+  if(modalOpen){
+    try{ modalSnap = captureSessionSnapshot().modal; }catch(e){}
+  }
   syncLang(l);
   /* Keep a per-tab copy as well as the site-wide default. A service-worker
      refresh in this tab must not pick up a different language chosen in
@@ -357,7 +377,6 @@ function setLang(l){
   // Remember which verse the modal is showing: App.library.search()/App.library.showFavorites()
   // below null out state.chapter/state.theme while re-rendering the
   // background view, which would otherwise leave the open modal stale.
-  const modalOpen = $('#modalBg').classList.contains('open');
   const mCh = state.chapter, mTh = state.theme, mIdx = state.idx;
   if(state.view === 'welcome'){ App.views.welcome(); }
   else if(state.view === 'sections'){ App.views.sections(); }
@@ -384,6 +403,9 @@ function setLang(l){
   if(modalOpen && mCh != null && mTh != null){
     state.chapter = mCh; state.theme = mTh; state.idx = mIdx;
     App.reader.refresh();
+    if(modalSnap) App.reader.restore(modalSnap);
+    const currentLang = document.querySelector('.m-lang-cycle');
+    if(currentLang) currentLang.focus({preventScroll:true});
   }
   saveSessionSnapshot();
 }

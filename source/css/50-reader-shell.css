@@ -62,7 +62,7 @@
   .modal .m-close:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft);}
 
   /* Keep the title compact; verse actions sit below the Sanskrit card. */
-  .m-head{ display:flex; align-items:center; gap:10px; margin:0 0 6px; }
+  .m-head{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 6px; }
   .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto; }
   .m-head .m-title{ margin:0; padding:0; flex:1 1 0; min-width:0;
     font-family:Georgia,"Noto Serif Devanagari",serif;
@@ -70,6 +70,17 @@
     display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
   .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
+  .m-context-row{ width:100%; box-sizing:border-box;
+    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+    gap:8px 12px; margin:0 0 6px; padding-top:8px; border-top:1px solid var(--line); }
+  .m-context-row .m-part{ min-width:0; margin:0; overflow-wrap:anywhere; }
+  .m-lang-switch{ flex:0 0 auto; display:flex; align-items:center; justify-content:flex-end; }
+  .m-lang-btn{ flex:0 0 auto; width:44px; min-height:38px; padding:5px 4px;
+    border:1px solid var(--line); border-radius:999px; background:var(--paper); color:var(--teal);
+    font:700 .78rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif; letter-spacing:.02em;
+    cursor:pointer; transition:background-color .15s,border-color .15s,color .15s; }
+  .m-lang-btn:hover{ background:var(--teal-soft); border-color:var(--teal); color:var(--teal); }
+  .m-lang-btn:focus-visible{ outline:2px solid var(--saffron); outline-offset:2px; }
   .reader-theme-btn{ display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
     width:40px; height:40px; border:1px solid var(--line); border-radius:50%;
     background:var(--paper); color:var(--teal); cursor:pointer; }
