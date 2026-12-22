@@ -336,7 +336,7 @@ function langShortCode(l){ return ({en:'EN',ne:'NE',hi:'HI'})[l] || 'EN'; }
 function langCycleLabel(l){
   const i = GITA_LANGS.indexOf(l), next = GITA_LANGS[(i + 1) % GITA_LANGS.length];
   const names = {en:'English',ne:'Nepali',hi:'Hindi'};
-  return `Language: ${names[l] || names.en}. Activate to switch to ${names[next] || names.en}`;
+  return `${langShortCode(l)}. Current language: ${names[l] || names.en}. Activate to switch to ${names[next] || names.en}`;
 }
 function cycleReaderLanguage(){
   const i = GITA_LANGS.indexOf(state.lang);
