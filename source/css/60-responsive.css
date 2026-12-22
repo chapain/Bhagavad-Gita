@@ -142,6 +142,8 @@
     .m-head{ position:sticky; top:0; z-index:5; gap:6px;
              margin:-14px -14px 14px; padding:calc(8px + env(safe-area-inset-top,0px)) 10px 10px;
              background:var(--cream); border-bottom:1px solid var(--line); }
+    .m-reader-controls{ gap:4px; }
+    .m-head .size-ctl button{ min-width:36px; min-height:40px; padding:0 7px; font-size:13px; }
     .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto;
                      width:40px; height:40px; font-size:18px;
                      box-shadow:none; border-radius:50%; }
@@ -154,7 +156,7 @@
     /* Phones keep the number on the line, in flow, so the centred block
        includes it: it follows the closing daṇḍa, never the card's edge. */
     .m-whole-verse .gl-tail{ position:static; }
-    .m-context-row{ gap:6px 10px; padding-top:7px; }
+    .m-context-row{ padding-top:7px; }
     .m-context-row .m-part{ margin:0; padding:0; font-size:.72rem; line-height:1.35; overflow-wrap:anywhere; }
     .m-lang-btn{ width:42px; min-height:40px; padding:5px 3px; font-size:.75rem; }
     .fav-btn{ margin-left:0; margin-top:8px; display:inline-block; padding:7px 14px; min-height:36px; }
@@ -236,10 +238,4 @@
     .modal{ max-width:100% !important; max-height:none !important; overflow:visible !important;
             box-shadow:none !important; border:0 !important; padding:0 !important; }
     .ch-verse, .mini, .m-whole-verse, .pada-box, .stage-portrait{ break-inside:avoid; }
-  }
-
-  @media (max-width:480px){
-    .m-head{ flex-wrap:wrap; }
-    .m-head .m-title{ flex:1 1 calc(100% - 46px); }
-    .m-head .size-ctl{ margin-left:auto; }
   }

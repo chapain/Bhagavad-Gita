@@ -946,18 +946,21 @@
   .modal .m-close{ position:sticky; top:0; float:right; background:var(--paper); color:var(--ink-soft); border:1px solid var(--line); width:38px;
                    height:38px; border-radius:50%; font-size:18px; cursor:pointer; font-weight:600; margin:-8px -12px 0 0;}
   .modal .m-close:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft);}
-  .m-head{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 6px; }
+  .m-head{ display:flex; flex-direction:column; align-items:stretch; gap:8px; margin:0 0 6px; }
+  .m-toolbar{ display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; }
+  .m-reader-controls{ display:flex; align-items:center; justify-content:flex-end; gap:6px; flex:0 0 auto; }
   .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto; }
-  .m-head .m-title{ margin:0; padding:0; flex:1 1 0; min-width:0;
+  .m-head .m-title{ margin:0; padding:0; flex:0 0 auto; width:100%; min-width:0;
     font-family:Georgia,"Noto Serif Devanagari",serif;
     font-size:1.05rem; color:var(--ink); font-weight:600; line-height:1.3;
-    display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
-  .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
-  .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; }
-  .m-context-row{ width:100%; box-sizing:border-box;
-    display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
-    gap:8px 12px; margin:0 0 6px; padding-top:8px; border-top:1px solid var(--line); }
+    display:flex; align-items:baseline; gap:8px; flex-wrap:nowrap; }
+  .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; flex:0 0 auto; }
+  .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; flex:1 1 auto; min-width:0; overflow-wrap:anywhere; }
+  .m-context-row{ width:100%; box-sizing:border-box; margin:0 0 6px;
+    padding-top:8px; border-top:1px solid var(--line); }
   .m-context-row .m-part{ min-width:0; margin:0; overflow-wrap:anywhere; }
+  .m-context-ref{ color:var(--saffron-text); font-weight:700; }
+  .m-context-title{ color:var(--teal); font-weight:600; }
   .m-lang-switch{ flex:0 0 auto; display:flex; align-items:center; justify-content:flex-end; }
   .m-lang-btn{ flex:0 0 auto; width:44px; min-height:38px; padding:5px 4px;
     border:1px solid var(--line); border-radius:999px; background:var(--paper); color:var(--teal);
@@ -968,6 +971,7 @@
   .reader-theme-btn{ display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
     width:40px; height:40px; border:1px solid var(--line); border-radius:50%;
     background:var(--paper); color:var(--teal); cursor:pointer; }
+  html[data-theme="dark"] .reader-theme-btn{ color:var(--hdr-saffron-text); }
   .reader-theme-btn .ic{ width:18px; height:18px; margin:0; vertical-align:middle; }
   .reader-theme-btn:hover{ background:var(--saffron-soft); color:var(--saffron-text); }
   .m-verse-meta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin:4px 0 12px; }
@@ -1431,6 +1435,8 @@
     .m-head{ position:sticky; top:0; z-index:5; gap:6px;
              margin:-14px -14px 14px; padding:calc(8px + env(safe-area-inset-top,0px)) 10px 10px;
              background:var(--cream); border-bottom:1px solid var(--line); }
+    .m-reader-controls{ gap:4px; }
+    .m-head .size-ctl button{ min-width:36px; min-height:40px; padding:0 7px; font-size:13px; }
     .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto;
                      width:40px; height:40px; font-size:18px;
                      box-shadow:none; border-radius:50%; }
@@ -1441,7 +1447,7 @@
     .m-head .m-vtitle{ display:block; font-size:.82rem; line-height:1.2;
                        overflow-wrap:anywhere; max-width:100%; }
     .m-whole-verse .gl-tail{ position:static; }
-    .m-context-row{ gap:6px 10px; padding-top:7px; }
+    .m-context-row{ padding-top:7px; }
     .m-context-row .m-part{ margin:0; padding:0; font-size:.72rem; line-height:1.35; overflow-wrap:anywhere; }
     .m-lang-btn{ width:42px; min-height:40px; padding:5px 3px; font-size:.75rem; }
     .fav-btn{ margin-left:0; margin-top:8px; display:inline-block; padding:7px 14px; min-height:36px; }
@@ -1509,11 +1515,6 @@
     .modal{ max-width:100% !important; max-height:none !important; overflow:visible !important;
             box-shadow:none !important; border:0 !important; padding:0 !important; }
     .ch-verse, .mini, .m-whole-verse, .pada-box, .stage-portrait{ break-inside:avoid; }
-  }
-  @media (max-width:480px){
-    .m-head{ flex-wrap:wrap; }
-    .m-head .m-title{ flex:1 1 calc(100% - 46px); }
-    .m-head .size-ctl{ margin-left:auto; }
   }
 </style>
 </head>
@@ -4798,19 +4799,23 @@ function fillModal(){
   verseViewState = { whole: wholeVerseHtml, expanded: padaGridHtml, isExpanded:false };
   $('#modal').innerHTML = `
     <div class="m-head">
-      <button type="button" class="m-close" aria-label="${esc(L('close_verse'))}" title="${esc(L('close_verse'))}" onclick="closeModal()">✕</button>
+      <div class="m-toolbar">
+        <button type="button" class="m-close" aria-label="${esc(L('close_verse'))}" title="${esc(L('close_verse'))}" onclick="closeModal()">✕</button>
+        <div class="m-reader-controls">
+          <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
+          <div class="m-lang-switch">
+            <button type="button" class="m-lang-btn m-lang-cycle" aria-label="${esc(langCycleLabel(state.lang))}" title="${esc(langCycleLabel(state.lang))}" onclick="cycleReaderLanguage()">${langShortCode(state.lang)}</button>
+          </div>
+          <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
+        </div>
+      </div>
       <h2 class="m-title" id="modalTitle" tabindex="-1">
         <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
         <span class="m-vtitle">${esc(T(part.titles))}</span>
       </h2>
-      <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
-      <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
     </div>
     <div class="m-context-row">
-      <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
-      <div class="m-lang-switch">
-        <button type="button" class="m-lang-btn m-lang-cycle" aria-label="${esc(langCycleLabel(state.lang))}" title="${esc(langCycleLabel(state.lang))}" onclick="cycleReaderLanguage()">${langShortCode(state.lang)}</button>
-      </div>
+      <div class="m-part"><span class="m-context-ref">${esc(L('theme_sg'))} ${esc(fmtRangeL(t.range))}</span> · <span class="m-context-title">${esc(T(t.titles))}</span></div>
     </div>
     <div class="reader-copy">
       <div id="verseContainer" class="m-verse-box-container">
