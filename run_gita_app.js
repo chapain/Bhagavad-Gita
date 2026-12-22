@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 978;       // Includes the localized chapter-number return label assertions.
+const TOTAL_ASSERTIONS = 981;       // Includes reader-sheet language switching and localized chapter-number labels.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -760,8 +760,17 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
      'the pre-paint script sets <html lang> before first paint');
   ok(/function syncLang\(l\)\{[\s\S]*?documentElement\.lang = l;[\s\S]*?aria-pressed/.test(html),
      'syncLang() marks <html lang> and the segmented buttons together');
-  ok(/function setLang\(l\)\{\s*if\(!GITA_LANGS\.includes\(l\)\) return;/.test(html),
-     'setLang() ignores an unknown language code');
+  ok(/function setLang\(l\)\{\s*if\(!GITA_LANGS\.includes\(l\) \|\| l === state\.lang\) return;/.test(html),
+     'setLang() ignores unknown and redundant language choices');
+  ok(html.includes('class="m-lang-switch"') && html.includes('class="m-lang-btn m-lang-cycle"')
+     && html.includes('onclick="cycleReaderLanguage()"') && html.includes('langShortCode(state.lang)'),
+     'the verse sheet offers an accessible compact three-language cycle button');
+  ok(/document\.querySelectorAll\('#langbar \.seg \.lang-btn'\)/.test(html)
+     && /document\.querySelectorAll\('\.m-lang-cycle'\)/.test(html),
+     'the global selector and compact verse-sheet button stay in sync');
+  ok(/modalSnap = captureSessionSnapshot\(\)\.modal/.test(html)
+     && /App\.reader\.restore\(modalSnap\)/.test(html),
+     'changing language in the verse sheet restores its expanded content and scroll');
 }
 // Everything on screen must be hand-editable from source/. These assertions pin the
 // mechanisms that make that true, so they cannot be removed by accident.

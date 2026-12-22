@@ -302,8 +302,13 @@ function fillModal(){
       </h2>
       <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" class="sz-val" data-sz="0" onclick="resetReaderSize()"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
       <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
+      <div class="m-context-row">
+        <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
+        <div class="m-lang-switch">
+          <button type="button" class="m-lang-btn m-lang-cycle" aria-label="${esc(langCycleLabel(state.lang))}" title="${esc(langCycleLabel(state.lang))}" onclick="cycleReaderLanguage()">${langShortCode(state.lang)}</button>
+        </div>
+      </div>
     </div>
-    <div class="m-part">${esc(L('theme_sg'))} ${fmtRangeL(t.range)} · ${esc(T(t.titles))}</div>
     <div class="reader-copy">
       <div id="verseContainer" class="m-verse-box-container">
         <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"

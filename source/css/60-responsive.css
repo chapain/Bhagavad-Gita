@@ -3,9 +3,9 @@
   .m-search{ display:none; }
   .install-btn[hidden]{ display:none !important; }
   @media (max-width:760px){
-    /* ---- slim header: two tight rows.
+    /* ---- slim header: compact rows.
          Row 1 (flex row): ॐ + title (ellipsis) + dark-mode toggle.
-         Row 2 (full width): language segmented — three equal pills.
+         Row 2 (full width): language selector with three equal global pills.
          Total ~80px vs ~200px pre-3.3. Desktop keeps the old single-row
          header with tagline (unchanged above 760px). */
     header{ padding:6px 10px 8px;
@@ -154,8 +154,9 @@
     /* Phones keep the number on the line, in flow, so the centred block
        includes it: it follows the closing daṇḍa, never the card's edge. */
     .m-whole-verse .gl-tail{ position:static; }
-    .m-part{ margin:0 0 12px; padding:8px 2px 0; color:var(--ink-soft);
-             font-size:.78rem; line-height:1.5; }
+    .m-context-row{ gap:6px 10px; padding-top:7px; }
+    .m-context-row .m-part{ margin:0; padding:0; font-size:.72rem; line-height:1.35; overflow-wrap:anywhere; }
+    .m-lang-btn{ width:42px; min-height:40px; padding:5px 3px; font-size:.75rem; }
     .fav-btn{ margin-left:0; margin-top:8px; display:inline-block; padding:7px 14px; min-height:36px; }
     .m-verse{ padding:12px 12px; }
     .words-bar .wb-btn{ min-height:34px; padding:6px 14px; }
@@ -228,7 +229,7 @@
   .m-rec-lbl{ color:var(--ink-soft); font-size:.8rem; font-weight:600; }
   @media print{
     .atm, header, .toolbar, .tabbar, .crumbs, .mode-box, .back-foot,
-    .m-close, .m-actions, .size-ctl, .reader-theme-btn, .share-panel, .m-nav, .m-recent, .wpeek,
+    .m-close, .m-actions, .size-ctl, .reader-theme-btn, .m-lang-switch, .share-panel, .m-nav, .m-recent, .wpeek,
     .footer-links{ display:none !important; }
     body, .modal{ background:#FFFFFF !important; color:#000000 !important; }
     .modal-bg.open{ position:static !important; background:transparent !important; padding:0 !important; }
