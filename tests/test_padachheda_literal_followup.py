@@ -122,6 +122,17 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertEqual(row(verse('18.73'), 'त्वत्प्रसादात्')[4], 'आपकी कृपा से')
         self.assertIn('directly from Kṛṣṇa', verse('18.75')['lits']['en'])
 
+    def test_806_uses_bhava_not_state_in_literals(self):
+        v = verse('8.06')
+        self.assertIn('Whatever one remembers', v['lits']['en'])
+        self.assertNotIn('state', v['lits']['en'].lower())
+        self.assertIn('जुन-जुन भाव सम्झिन्छ', v['lits']['ne'])
+        self.assertIn('त्यही भावलाई नै प्राप्त गर्छ', v['lits']['ne'])
+        self.assertNotIn('अवस्था', v['lits']['ne'])
+        self.assertIn('जिस-जिस भाव का स्मरण करता है', v['lits']['hi'])
+        self.assertIn('उसी भाव को प्राप्त होता है', v['lits']['hi'])
+        self.assertNotIn('अवस्था', v['lits']['hi'])
+
     def test_final_literal_review_corrections_stay_literal_and_trilingual(self):
         for lang, phrase in (
             ('en', 'a dwelling in hell is certain'),

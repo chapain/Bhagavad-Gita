@@ -1,4 +1,4 @@
-"""Regression checks for the 2026-11-22 deferred literal review."""
+"""Regression checks for reviewed literal boundaries and approved 2026 corrections."""
 import json
 import unittest
 from pathlib import Path
@@ -58,6 +58,54 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertEqual(len(rows), 2)
         self.assertEqual(rows[1][2:], ['as if', 'झैँ', 'के समान'])
         self.assertEqual(rows[0][3:], ['झैँ', 'के समान'])
+
+    def test_2_58_nepali_uses_natural_withdrawing_image(self):
+        text = self.verses['2.58']['lits']['ne']
+        self.assertIn('अङ्गहरू चारैतिरबाट भित्र समेट्छ', text)
+        self.assertIn('इन्द्रिय-विषयहरूबाट फर्काउँछ', text)
+        self.assertIn('बुद्धि दृढ रूपमा स्थापित हुन्छ', text)
+        self.assertNotIn('सङ्कोच गर्छ', text)
+
+    def test_1_19_nepali_keeps_tumultuous_past_verb(self):
+        text = self.verses['1.19']['lits']['ne']
+        self.assertIn('कोलाहलपूर्ण', text)
+        self.assertIn('हृदय चिरिदियो', text)
+        self.assertNotIn('भयानक घोष', text)
+
+    def test_2_70_nepali_does_not_add_all_directions(self):
+        text = self.verses['2.70']['lits']['ne']
+        self.assertIn('भरिइरहेको', text)
+        self.assertNotIn('चारैतिरबाट', text)
+
+    def test_4_06_manifest_wording_across_languages(self):
+        verse = self.verses['4.06']
+        self.assertIn('manifest myself', verse['lits']['en'])
+        self.assertIn('म प्रकट हुन्छु', verse['lits']['ne'])
+        self.assertIn('मैं प्रकट होता हूँ', verse['lits']['hi'])
+        row = next(r for f in verse['flow'] for r in f['words'] if r[0] == 'सम्भवामि')
+        self.assertEqual(row[2:], ['I manifest, appear', 'म प्रकट हुन्छु', 'मैं प्रकट होता हूँ'])
+
+    def test_4_38_reflexive_and_time_meanings(self):
+        self.assertIn('by himself', self.verses['4.38']['lits']['en'])
+        self.assertIn('समय के साथ', self.verses['4.38']['lits']['hi'])
+
+    def test_4_41_uses_atmastha_not_self_control(self):
+        self.assertIn('आत्मस्थ व्यक्तिलाई', self.verses['4.41']['lits']['ne'])
+        self.assertIn('आत्मस्थ पुरुष को', self.verses['4.41']['lits']['hi'])
+        self.assertIn('आत्मस्थ', next(r for f in self.verses['4.41']['flow'] for r in f['words'] if r[0] == 'आत्मवन्तम्')[3:5])
+        self.assertIn('self-possessed', self.verses['4.41']['lits']['en'])
+
+    def test_6_18_means_well_restrained(self):
+        self.assertIn('well-restrained mind', self.verses['6.18']['lits']['en'])
+        self.assertIn('राम्ररी संयमित मन', self.verses['6.18']['lits']['ne'])
+        self.assertIn('भली-भाँति संयमित मन', self.verses['6.18']['lits']['hi'])
+
+    def test_6_28_means_contact_with_brahman(self):
+        self.assertIn('contact with Brahman', self.verses['6.28']['lits']['en'])
+        self.assertIn('ब्रह्मसँगको सम्पर्क', self.verses['6.28']['lits']['ne'])
+        self.assertIn('ब्रह्म के स्पर्श', self.verses['6.28']['lits']['hi'])
+        for lang in ('en', 'ne', 'hi'):
+            self.assertNotIn('union', self.verses['6.28']['lits'][lang].lower())
 
 
 if __name__ == '__main__':

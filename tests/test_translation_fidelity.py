@@ -275,9 +275,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 2026-12-12: 1.22's "great enterprise" became "undertaking" to remove
 # unsupported "great"; the reviewed synonym no longer matches the English row
 # token "enterprise" (954 → 955). The completed literal review then aligned
-# wording in 2.34–2.35 and 18.68, removed the repeated "state" in 8.06 at
-# the user's request, and clarified 2.42–2.43 (955 → 951).
-ROW_LITERAL_CENSUS = 951
+# wording in 2.34–2.35 and 18.68, removed "state" from English 8.06 at
+# the user's request (Nepali/Hindi later retain भाव), and clarified 2.42–2.43
+# (955 → 951).
+# 4.06 sambhavāmi row/literal now share "manifest" (951 → 950).
+ROW_LITERAL_CENSUS = 950
 
 
 def _fold_diacritics(word):

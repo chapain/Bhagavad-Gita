@@ -239,7 +239,7 @@ want them to survive a regeneration.
 |  | 4.03 | I teach this ancient yoga to you, devotee and friend | This same ancient yoga is declared to you by me today, because you are my devotee and friend — truly, this is the supreme secret. | ☐ | ☐ | ☐ |
 |  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
 |  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
-|  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I come into being through my own māyā. | ☐ | ☐ | ☐ |
+|  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I manifest myself through my own māyā. | ☐ | ☐ | ☐ |
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I manifest myself. | ☐ | ☐ | ☐ |
 |  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good, for the destruction of the evil-doers, for the establishment of dharma, I take birth age after age. | ☐ | ☐ | ☐ |
 |  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he is not born again; he comes to me, O Arjuna. | ☐ | ☐ | ☐ |
@@ -271,7 +271,7 @@ want them to survive a regeneration.
 |  | 4.35 | Through knowledge, see all beings in yourself and me | Knowing that, O son of Pāṇḍu, you will not again fall under delusion; by it you will see all beings without exception in the Self, and also in me. | ☐ | ☐ | ☐ |
 |  | 4.36 | Even the worst sinner crosses evil on knowledge’s boat | Even if you are the most sinful of all sinners, you shall cross all evil by the boat of knowledge alone. | ☐ | ☐ | ☐ |
 |  | 4.37 | As fire burns fuel, knowledge burns all action | As the kindled fire reduces fuel to ashes, O Arjuna, so does the fire of knowledge reduce all actions to ashes. | ☐ | ☐ | ☐ |
-|  | 4.38 | Nothing purifies like knowledge | Indeed, nothing here is as purifying as knowledge; one perfected in yoga finds it in the Self in time, of himself. | ☐ | ☐ | ☐ |
+|  | 4.38 | Nothing purifies like knowledge | Indeed, nothing here is as purifying as knowledge; one perfected in yoga finds it in the Self, by himself, in time. | ☐ | ☐ | ☐ |
 |  | 4.39 | The faithful gain knowledge and supreme peace | The faithful man, intent on it, with senses subdued, attains knowledge; and having attained knowledge, he soon reaches supreme peace. | ☐ | ☐ | ☐ |
 |  | 4.40 | The faithless, doubting person perishes | But the ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness. | ☐ | ☐ | ☐ |
 |  | 4.41 | Actions do not bind one whose doubt is cut | Actions do not bind him who has renounced actions through yoga, whose doubt is destroyed by knowledge, who is self-possessed, O Dhanañjaya. | ☐ | ☐ | ☐ |
@@ -334,7 +334,7 @@ want them to survive a regeneration.
 |  | 6.15 | The yogi attains supreme peace resting in me | Thus disciplining himself always, the yogi of controlled mind attains the peace of supreme nirvāṇa that abides in me. | ☐ | ☐ | ☐ |
 |  | 6.16 | Yoga is not attained through extremes | Verily yoga is not attained by him who eats too much nor by him who does not eat at all, nor by him who sleeps too much nor by him who keeps awake too much, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 6.17 | Moderation makes yoga the destroyer of sorrow | For him who is temperate in food and recreation, temperate in his efforts, temperate in sleep and waking, yoga becomes the destroyer of sorrow. | ☐ | ☐ | ☐ |
-|  | 6.18 | Mind stilled in the Self: one is truly yoked | When the well-trained mind rests in the Self alone, free from longing for all objects of desire — then one is said to be yoked. | ☐ | ☐ | ☐ |
+|  | 6.18 | Mind stilled in the Self: one is truly yoked | When the well-restrained mind rests in the Self alone, free from longing for all desires — then one is said to be yoked. | ☐ | ☐ | ☐ |
 |  | 6.19 | A steady mind is like a lamp sheltered from wind | As a lamp placed in a windless spot does not flicker — this simile is declared of a yogi of controlled mind, practising yoga of the Self. | ☐ | ☐ | ☐ |
 |  | 6.20 | Seeing the Self, one is content in the Self | That in which the mind, restrained by the practice of yoga, comes to rest, and beholding the Self by the self, one is content in the Self alone — | ☐ | ☐ | ☐ |
 |  | 6.21 | The boundless joy is beyond the senses | — that joy, boundless, to be grasped by the intellect, beyond the senses, which one knows; and established in it, this one never moves from the truth — | ☐ | ☐ | ☐ |
@@ -344,7 +344,7 @@ want them to survive a regeneration.
 |  | 6.25 | Slowly quiet the mind; rest in the Self alone | — slowly, gradually, let him come to rest through the intellect held firm by resolve; and fixing the mind on the Self alone, let him think of nothing else. | ☐ | ☐ | ☐ |
 |  | 6.26 | Wherever the mind wanders, bring it back to the Self | Wherever the restless, unsteady mind wanders, let him restrain it from there and bring it under the control of the Self. | ☐ | ☐ | ☐ |
 |  | 6.27 | Supreme bliss comes to the calm, stainless yogi | Supreme bliss verily comes to this yogi whose mind is peaceful, whose passion is stilled, who is become Brahman, free from stain. | ☐ | ☐ | ☐ |
-|  | 6.28 | The stainless yogi easily enjoys Brahman’s bliss | Thus constantly disciplining the self, the yogi, freed from stain, easily attains the endless joy of union with Brahman. | ☐ | ☐ | ☐ |
+|  | 6.28 | The stainless yogi easily enjoys Brahman’s bliss | Thus constantly disciplining the self, the yogi, freed from stain, easily attains the boundless joy of contact with Brahman. | ☐ | ☐ | ☐ |
 |  | 6.29 | The yogi sees the Self in all, and all in the Self | The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self. | ☐ | ☐ | ☐ |
 |  | 6.30 | Seeing me everywhere, we are never lost to each other | He who sees me everywhere and sees everything in me — for him I am not lost, and he is not lost to me. | ☐ | ☐ | ☐ |
 |  | 6.31 | Worshipping me in all beings, he lives in me | The yogi who, established in unity, worships me abiding in all beings lives in me, whatever his way of life. | ☐ | ☐ | ☐ |

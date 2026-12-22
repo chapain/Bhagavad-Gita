@@ -1,12 +1,15 @@
 # Literal-to-Sanskrit review (2026-11-22)
 
-> **Later the same day:** This is the historical literal pass. The subsequent
+> **Later updates:** This is the historical literal pass. The subsequent
 > word-row/literal pass revised the attachment of 6.21's beyond-senses, aligned
 > 6.46 ne/hi with men of action, and rewrote 7.23 while explicitly preserving
 > अपि in all literals. Its 2.16 and other decisions are documented in
 > [the follow-up ledger](padachheda-literal-review-2026-11.md). The 2.05 hold
 > described below was subsequently resolved: Dhruba approved retaining the
-> current reading without edits. Other deliberate-left decisions remain as noted.
+> current reading without edits. On 2026-12-12, at the owner's request, 8.06's
+> Nepali and Hindi literals were also revised to retain **भाव** rather than
+> the less apt word **अवस्था**; English already used “whatever one remembers.”
+> Other deliberate-left decisions remain as noted.
 
 Scope: each verse's printed Sanskrit and all three literals, with word rows as
 an aid, not an independent authority. Do not mark a verse reviewed merely
