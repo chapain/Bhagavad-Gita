@@ -61,22 +61,26 @@
                    height:38px; border-radius:50%; font-size:18px; cursor:pointer; font-weight:600; margin:-8px -12px 0 0;}
   .modal .m-close:hover{ background:var(--saffron-soft); color:var(--saffron-text); border-color:var(--saffron-soft);}
 
-  /* Keep the reader controls together above a single-line verse identity. */
-  .m-head{ display:flex; flex-direction:column; align-items:stretch; gap:8px; margin:0 0 6px; }
+  /* Keep the tools above the context; put the verse heading immediately before its text. */
+  .m-head{ display:block; margin:0 0 6px; }
   .m-toolbar{ display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; }
   .m-reader-controls{ display:flex; align-items:center; justify-content:flex-end; gap:6px; flex:0 0 auto; }
   .modal .m-close{ position:static; float:none; margin:0; flex:0 0 auto; }
-  .m-head .m-title{ margin:0; padding:0; flex:0 0 auto; width:100%; min-width:0;
+  .m-verse-title-line{ margin:0 0 8px; padding:0; width:100%; min-width:0;
     font-family:Georgia,"Noto Serif Devanagari",serif;
     font-size:1.05rem; color:var(--ink); font-weight:600; line-height:1.3;
     display:flex; align-items:baseline; gap:8px; flex-wrap:nowrap; }
-  .m-head .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; flex:0 0 auto; }
-  .m-head .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; flex:1 1 auto; min-width:0; overflow-wrap:anywhere; }
-  .m-context-row{ width:100%; box-sizing:border-box; margin:0 0 6px;
-    padding-top:8px; border-top:1px solid var(--line); }
-  .m-context-row .m-part{ min-width:0; margin:0; overflow-wrap:anywhere; }
-  .m-context-ref{ color:var(--saffron-text); font-weight:700; }
-  .m-context-title{ color:var(--teal); font-weight:600; }
+  .m-verse-title-line .m-num-chit{ color:var(--saffron-text); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; flex:0 0 auto; }
+  .m-verse-title-line .m-vtitle{ color:var(--teal); font-weight:600; font-size:1rem; flex:1 1 auto; min-width:0; overflow-wrap:anywhere; }
+  .m-context-row{ width:100%; box-sizing:border-box; margin:0 0 6px; padding-top:8px; border-top:1px solid var(--line); }
+  .m-context-row::after{ content:""; display:block; width:56px; height:6px; margin:9px auto 0;
+    background:radial-gradient(circle at center, var(--saffron) 0 2px, transparent 2.5px), linear-gradient(90deg, transparent, var(--saffron-line) 28%, var(--saffron-line) 72%, transparent);
+    background-size:100% 100%, 100% 1px; background-position:center,center; background-repeat:no-repeat; }
+  .m-context-row .m-part{ display:flex; align-items:baseline; justify-content:space-between; gap:6px 12px; min-width:0; margin:0; overflow-wrap:anywhere; }
+  .m-context-name{ display:flex; align-items:baseline; gap:6px; flex:1 1 auto; min-width:0; }
+  .m-context-ref{ flex:0 0 auto; color:var(--saffron-text); font:700 .8rem/1.35 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
+  .m-context-title{ min-width:0; color:var(--teal); font-weight:600; overflow-wrap:anywhere; }
+  .m-context-meta{ flex:0 0 auto; margin-left:auto; color:var(--saffron-text); font:700 .8rem/1.35 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-lang-switch{ flex:0 0 auto; display:flex; align-items:center; justify-content:flex-end; }
   .m-lang-btn{ flex:0 0 auto; width:44px; min-height:38px; padding:5px 4px;
     border:1px solid var(--line); border-radius:999px; background:var(--paper); color:var(--teal);
@@ -271,9 +275,9 @@
      edge-to-edge sheet below. */
   @media (min-width:761px) and (max-width:1024px){
     .modal{ max-width:960px; padding:22px 24px 26px; }
-    .m-head{ gap:12px; margin-bottom:12px; }
-    .m-head .m-title{ font-size:1.08rem; }
-    .m-head .m-vtitle{ font-size:.98rem; }
+    .m-head{ margin-bottom:12px; }
+    .m-verse-title-line{ font-size:1.08rem; }
+    .m-verse-title-line .m-vtitle{ font-size:.98rem; }
     .m-part{ margin-bottom:16px; font-size:.82rem; line-height:1.5; }
     .m-whole-verse{ padding:18px 22px; }
     .m-verse .pada-box{ padding:12px 14px; }
@@ -281,9 +285,9 @@
   }
   @media (min-width:1025px){
     .modal{ max-width:1160px; padding:28px 36px 32px; }
-    .m-head{ gap:14px; margin-bottom:14px; }
-    .m-head .m-title{ font-size:1.22rem; line-height:1.35; }
-    .m-head .m-vtitle{ font-size:1.05rem; }
+    .m-head{ margin-bottom:14px; }
+    .m-verse-title-line{ font-size:1.22rem; line-height:1.35; }
+    .m-verse-title-line .m-vtitle{ font-size:1.05rem; }
     .m-part{ margin-bottom:18px; font-size:.86rem; line-height:1.5; }
     .m-whole-verse{ padding:24px 30px; }
     .m-verse .pada-box{ padding:14px 18px; }

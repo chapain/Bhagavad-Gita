@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 982;       // Includes reader-sheet language and context styling assertions.
+const TOTAL_ASSERTIONS = 983;       // Includes reader-sheet language, styling, and hierarchy assertions.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -768,8 +768,14 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
   ok(/document\.querySelectorAll\('#langbar \.seg \.lang-btn'\)/.test(html)
      && /document\.querySelectorAll\('\.m-lang-cycle'\)/.test(html),
      'the global selector and compact verse-sheet button stay in sync');
-  ok(html.includes('class="m-context-ref"') && html.includes('class="m-context-title"'),
-     'the theme label and range are independently styled from the theme title');
+  ok(html.includes('class="m-context-ref"') && html.includes('class="m-context-title"')
+     && html.includes('class="m-context-meta"') && html.includes('vCount(t)'),
+     'the theme title and right-aligned range/count have distinct styling');
+  const themeContextPos = html.indexOf('<div class="m-context-row">');
+  const verseHeadingPos = html.indexOf('<h2 class="m-title m-verse-title-line"');
+  const verseTextPos = html.indexOf('<div id="verseContainer" class="m-verse-box-container">');
+  ok(themeContextPos >= 0 && verseHeadingPos > themeContextPos && verseTextPos > verseHeadingPos,
+     'theme context precedes the verse heading, which sits directly before its text');
   ok(/modalSnap = captureSessionSnapshot\(\)\.modal/.test(html)
      && /App\.reader\.restore\(modalSnap\)/.test(html),
      'changing language in the verse sheet restores its expanded content and scroll');
