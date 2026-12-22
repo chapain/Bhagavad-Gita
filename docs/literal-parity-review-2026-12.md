@@ -22,7 +22,7 @@ side by side. Automated checks are consistency screens, not semantic verdicts.
 |---|---|---|
 | 1.01–1.47 | Read | Corrected 1.13, 1.22 and 1.40 as recorded below; revised English 1.44 so “certain” expresses niyatam rather than describing a particular abode. Other wording was retained where the three senses agreed or an idiomatic expression was supported. |
 | 2.01–2.09 | Read | Read Sanskrit, word rows and all three literals. Existing renderings preserve the narrative transitions and vocatives, the three consequences in 2.02, Arjuna's question and confession, the conditional choice in 2.06, and his final refusal in 2.09; no literal correction was supported. |
-| 2.10–2.72 | Read | Read 2.10–2.72 against Sanskrit, word rows and all three literals. Corrections include Hindi 2.12 negation, 2.25 obligation, aligned 2.34 “disgrace is greater than death,” and aligned 2.35 retreat/insignificance wording, Nepali 2.36 pain wording, 2.50 additions, 2.59 abstinence/gloss meaning, 2.62–2.63 wording, 2.64–2.65 serenity glosses, and 2.70 peace/desire wording. See findings below. |
+| 2.10–2.72 | Read | Read 2.10–2.72 against Sanskrit, word rows and all three literals. Corrections include Hindi 2.12 negation, 2.25 obligation, aligned 2.34 “disgrace is greater than death,” aligned 2.35 retreat/insignificance wording, Nepali 2.36 pain wording, and clarified the syntax of the flowery speech and ritual rewards in 2.42–2.43 without adding unsupported rewards, 2.50 additions, 2.59 abstinence/gloss meaning, 2.62–2.63 wording, 2.64–2.65 serenity glosses, and 2.70 peace/desire wording. See findings below. |
 | 3.01–3.43 | Read | Read all three literals against Sanskrit and the word rows. Checked role/number, vocatives, causal and conditional links, action/inaction, the teaching on desire, and the closing hierarchy; no further literal correction was warranted. |
 | 4.01–4.42 | Read | Checked all three literals, including the succession in 4.01–4.02, action terms in 4.16–4.23, sacrifice imagery in 4.24–4.32, and the closing instructions in 4.34–4.42. Changed English 4.07 “bring myself into being” to “manifest myself.” |
 | 5.01–5.29 | Read | Checked all three literals for the comparison of renunciation and action, agent/action/result distinctions, sensory examples, equanimity, and the concluding peace. Revised Hindi 5.01 to ask directly which of the two is श्रेष्ठ. |
@@ -138,6 +138,18 @@ Hindi 2.34 used “पुरुष” (man) where the Sanskrit is the general �
 honour”; it now says “सम्मानित व्यक्ति.” Nepali 2.36 now renders
 `duḥkhataram` as “more painful” rather than the less exact “harsher,” matching
 the Sanskrit, English and Hindi.
+
+### 2.42–2.43 — flowery Vedic speech and its claims
+
+The three literals now explicitly attach the flowery words to the Vedas and
+preserve “nothing else exists” in 2.42; “higher” was removed because the
+Sanskrit says `nānyad asti` (“there is nothing else”). In
+2.43, the unclear wording that sounded as if the speech itself “gives birth as
+the fruit of action” was recast as speech promising birth and the fruits of
+action, abundant in special rites aimed at enjoyment and power. The versions
+retain desire and heaven-seeking, while omitting added outcomes such as high
+birth, wealth, sensual enjoyment and ascent to heavenly realms, which are not
+stated in this verse's Sanskrit.
 
 ### 2.50 — “here,” not “in this world”
 
