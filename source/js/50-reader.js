@@ -305,14 +305,17 @@ function fillModal(){
           <button type="button" class="reader-theme-btn" id="readerThemeBtn" onclick="toggleTheme()" aria-label="${esc(L(themeIsDark() ? 'theme_light' : 'theme_dark'))}"><span id="readerThemeIcon" aria-hidden="true">${themeIsDark() ? ICONS.sun : ICONS.moon}</span></button>
         </div>
       </div>
-      <h2 class="m-title" id="modalTitle" tabindex="-1">
-        <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
-        <span class="m-vtitle">${esc(T(part.titles))}</span>
-      </h2>
     </div>
     <div class="m-context-row">
-      <div class="m-part"><span class="m-context-ref">${esc(L('theme_sg'))} ${esc(fmtRangeL(t.range))}</span> · <span class="m-context-title">${esc(T(t.titles))}</span></div>
+      <div class="m-part">
+        <span class="m-context-name"><span class="m-context-ref">${esc(L('theme_sg'))}:</span><span class="m-context-title">${esc(T(t.titles))}</span></span>
+        <span class="m-context-meta">${esc(fmtRangeL(t.range))} · ${numL(vCount(t))} ${esc(L('verses'))}</span>
+      </div>
     </div>
+    <h2 class="m-title m-verse-title-line" id="modalTitle" tabindex="-1">
+      <span class="m-num-chit">${esc(L('verse'))} ${fmtNL(s.n)}</span>
+      <span class="m-vtitle">${esc(T(part.titles))}</span>
+    </h2>
     <div class="reader-copy">
       <div id="verseContainer" class="m-verse-box-container">
         <div id="verseContent" class="m-whole-verse" lang="sa" role="button" tabindex="0"
