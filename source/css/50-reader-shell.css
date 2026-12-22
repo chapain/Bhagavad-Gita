@@ -80,7 +80,6 @@
   .m-context-name{ display:flex; align-items:baseline; gap:6px; flex:1 1 auto; min-width:0; }
   .m-context-ref{ flex:0 0 auto; color:var(--saffron-text); font:700 .8rem/1.35 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
   .m-context-title{ min-width:0; color:var(--teal); font-weight:600; overflow-wrap:anywhere; }
-  html[lang="en"] .m-context-title{ font-size:.86rem; }
   .m-context-meta{ flex:0 0 auto; margin-left:auto; color:var(--saffron-text); font:700 .8rem/1.35 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .m-lang-switch{ flex:0 0 auto; display:flex; align-items:center; justify-content:flex-end; }
   .m-lang-btn{ flex:0 0 auto; width:44px; min-height:38px; padding:5px 4px;
