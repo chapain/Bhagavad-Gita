@@ -1156,7 +1156,11 @@ def run(pw, url, offline_capable=False):
       const container = document.querySelector('#modal #verseContainer');
       const content = document.querySelector('#modal #verseContent');
       const anvaya = copy?.querySelector('.m-anvaya');
+      const audio = copy?.querySelector('.m-audio-player');
+      const meta = copy?.querySelector('.m-verse-meta');
       const kids = copy ? [...copy.children] : [];
+      const metaAfterVerse = container?.nextElementSibling?.matches('.m-audio-player')
+        ? container.nextElementSibling.nextElementSibling : container?.nextElementSibling;
       const visible = el => !!(el && el.getClientRects().length
         && getComputedStyle(el).visibility !== 'hidden'
         && getComputedStyle(el).display !== 'none');
@@ -1167,16 +1171,21 @@ def run(pw, url, offline_capable=False):
         '.m-verse-action,.m-words-section,details,summary,.m-pada-hint')]
         .some(el => visible(el) && !el.closest('.m-note'));
       return {
-        order: !!(kids[0] === container && kids[1]?.matches('.m-verse-meta')
-          && kids[1]?.querySelector('.m-meter') && kids[1]?.querySelector('.m-actions')
-          && kids[2]?.matches('.share-panel') && kids[3] === anvaya
-          && kids[4]?.matches('.m-line.lit') && kids[5]?.matches('.m-line.para')),
+        order: !!(kids[0] === container
+          && (audio ? kids[1] === audio && kids[2] === meta : kids[1] === meta)
+          && meta?.querySelector('.m-meter') && meta?.querySelector('.m-actions')
+          && meta.nextElementSibling?.matches('.share-panel')
+          && meta.nextElementSibling.nextElementSibling === anvaya
+          && anvaya.nextElementSibling?.matches('.m-line.lit')
+          && anvaya.nextElementSibling.nextElementSibling?.matches('.m-line.para')),
         soleVisibleChild: !!(container && content && [...container.children].filter(visible).length === 1
           && [...container.children].filter(visible)[0] === content),
         directAnvayaAndLiteral: !!(container && anvaya && visible(anvaya)
-          && container.nextElementSibling?.matches('.m-verse-meta')
-          && container.nextElementSibling?.nextElementSibling?.matches('.share-panel')
-          && container.nextElementSibling?.nextElementSibling?.nextElementSibling === anvaya
+          && (audio ? metaAfterVerse === meta && audio === container.nextElementSibling
+             : metaAfterVerse === container.nextElementSibling)
+          && metaAfterVerse?.matches('.m-verse-meta')
+          && metaAfterVerse.nextElementSibling?.matches('.share-panel')
+          && metaAfterVerse.nextElementSibling.nextElementSibling === anvaya
           && anvaya.nextElementSibling?.matches('.m-line.lit')
           && anvaya.querySelector('[lang="sa"]')?.textContent.trim()
           && !anvaya.querySelector('.m-anvaya-iast')),

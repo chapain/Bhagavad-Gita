@@ -318,7 +318,7 @@ HTML = _read_template("app.html")
 APP_CSS_FILES = (
     "00-foundation.css", "10-play.css", "20-learn.css",
     "30-favorites.css", "40-welcome.css", "45-theme-stage.css",
-    "50-reader-shell.css", "51-reading-blocks.css", "55-green-surfaces.css", "60-responsive.css",
+    "50-reader-shell.css", "51-reading-blocks.css", "52-reader-audio.css", "55-green-surfaces.css", "60-responsive.css",
 )
 APP_JS_FILES = (
     "00-core.js", "10-library.js", "12-search.js",
