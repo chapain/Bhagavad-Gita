@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 983;       // Includes reader-sheet language, styling, and hierarchy assertions.
+const TOTAL_ASSERTIONS = 996;       // Includes reader-sheet language, styling, and hierarchy assertions.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -175,7 +175,7 @@ const enKeys = Object.keys(UI.en);
 // Recitation review adds five localized messages.
 // The ladder adds two localized strings for the joined original.
 // Chapter threads add one localized heading inside the collapsed theme outline.
-ok(enKeys.length === 231, `UI has 231 keys (got ${enKeys.length})`);
+ok(enKeys.length === 236, `UI has 236 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -712,6 +712,21 @@ ok(!/\bcha\b/.test(allV.map(({ v }) => v.t).join(' ')), 'no stray ITRANS "cha" l
   }
   ok(new RegExp(`${Object.keys(UI.en).length} UI strings`).test(rd),
      `README.md states the current UI key count (${Object.keys(UI.en).length})`);
+}
+// ---- verse audio player --------------------------------------------------
+{
+  const renderAt = html.indexOf('const audioFile =');
+  const audioAt = html.indexOf('<div class="m-audio-player"', renderAt);
+  const metaAt = html.indexOf('<div class="m-verse-meta">', renderAt);
+  ok(renderAt >= 0 && audioAt > renderAt && metaAt > audioAt,
+     'the compact audio player follows the verse and precedes meter/actions');
+  ok(/<audio class="m-audio" preload="none" aria-hidden="true" tabindex="-1"/.test(html)
+     && /class="m-audio-toggle"/.test(html) && /class="m-audio-seek"/.test(html)
+     && !/<audio[^>]*\bcontrols\b/.test(html),
+     'audio requires explicit play and uses accessible custom controls without native controls');
+  ok(/audio\.addEventListener\('playing'/.test(html) && /audio\.addEventListener\('error'/.test(html)
+     && /seek\.addEventListener\('input'/.test(html) && /previousAudio\.currentTime = 0/.test(html),
+     'audio exposes playback/progress/error states and resets on verse changes');
 }
 // ---- dark mode ----------------------------------------------------------
 {

@@ -330,10 +330,18 @@ function fillModal(){
           ${wholeVerseHtml}
         </div>
       </div>
+      ${audioFile ? `<div class="m-audio-player" role="group" aria-label="${esc(L('verse') + ' ' + fmtNL(s.n))}">
+        <audio class="m-audio" preload="none" aria-hidden="true" tabindex="-1" src="https://gita-audio.pages.dev/${audioFile}${s.n === '1.01' ? '?v=2' : ''}"></audio>
+        <button type="button" class="m-audio-toggle" aria-label="${esc(L('audio_play'))}"><span class="m-audio-icon" aria-hidden="true">▶</span><span class="m-audio-label">${esc(L('audio_play'))}</span></button>
+        <div class="m-audio-timeline" hidden>
+          <input class="m-audio-seek" type="range" min="0" max="1000" value="0" aria-label="${esc(L('audio_seek'))}" disabled>
+          <output class="m-audio-time" aria-live="off">0:00 / 0:00</output>
+        </div>
+        <div class="m-audio-status" role="status" aria-live="polite"></div>
+      </div>` : ''}
       <div class="m-verse-meta">
         <div class="m-meter">${esc(meterText(s))}</div>
     <div class="m-actions">
-      ${audioFile ? `<audio class="m-audio" controls preload="none" aria-label="${esc(L('verse') + ' ' + fmtNL(s.n))}" src="https://gita-audio.pages.dev/${audioFile}${s.n === '1.01' ? '?v=2' : ''}"></audio>` : ''}
       <button type="button" class="m-action" id="shareBtn" aria-controls="sharePanel" aria-expanded="false" onclick="openSharePanel()">${esc(L('share'))}</button>
       <button type="button" class="m-action${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
     </div>
@@ -377,11 +385,86 @@ function fillModal(){
              <span class="m-count"><span aria-hidden="true">${esc(verseCountText((state.navIdx||0)+1, state.navList?state.navList.length:1))}</span><span class="sr-only">${esc(verseCountSpoken((state.navIdx||0)+1, state.navList?state.navList.length:1))}</span></span>
              <button onclick="navSutra(1)" ${(state.navIdx||0) < (state.navList?state.navList.length-1:0)?'':'disabled'}>${L('next')}</button>`}
     </div>`;
+  setupVerseAudio();
   applyReaderSize();
   setVerseView(false);
   // grow the note box to its saved text, as the saved cards do
   const nt = $('#modal .m-note textarea');
   if(nt && nt.value){ nt.style.height='auto'; nt.style.height=nt.scrollHeight+'px'; }
+}
+
+function setupVerseAudio(){
+  const player = $('#modal .m-audio-player');
+  if(!player) return;
+  const audio = player.querySelector('.m-audio');
+  const toggle = player.querySelector('.m-audio-toggle');
+  const label = player.querySelector('.m-audio-label');
+  const icon = player.querySelector('.m-audio-icon');
+  const timeline = player.querySelector('.m-audio-timeline');
+  const seek = player.querySelector('.m-audio-seek');
+  const time = player.querySelector('.m-audio-time');
+  const status = player.querySelector('.m-audio-status');
+  let hasStarted = false;
+  function fmtTime(value){
+    if(!Number.isFinite(value) || value < 0) value = 0;
+    const seconds = Math.floor(value), mins = Math.floor(seconds / 60), secs = seconds % 60;
+    const hours = Math.floor(mins / 60), remMins = mins % 60;
+    const raw = hours ? `${hours}:${String(remMins).padStart(2,'0')}:${String(secs).padStart(2,'0')}`
+      : `${mins}:${String(secs).padStart(2,'0')}`;
+    return numL(raw);
+  }
+  function renderTime(){
+    const duration = audio.duration;
+    if(Number.isFinite(duration) && duration > 0){
+      seek.disabled = false;
+      seek.value = String(Math.round((audio.currentTime / duration) * 1000));
+    } else seek.disabled = true;
+    const spokenTime = `${fmtTime(audio.currentTime)} / ${fmtTime(duration)}`;
+    seek.setAttribute('aria-valuetext', spokenTime);
+    time.textContent = spokenTime;
+  }
+  function renderPlayback(){
+    const playing = !audio.paused && !audio.ended;
+    const text = L(playing ? 'audio_pause' : 'audio_play');
+    label.textContent = text;
+    toggle.setAttribute('aria-label', text);
+    icon.textContent = playing ? 'Ⅱ' : '▶';
+    player.classList.toggle('is-playing', playing);
+    if(hasStarted) timeline.hidden = false;
+    renderTime();
+  }
+  toggle.addEventListener('click', ()=>{
+    if(!audio.paused){ audio.pause(); return; }
+    if(audio.ended) audio.currentTime = 0;
+    status.textContent = L('audio_loading');
+    let attempt;
+    try{ attempt = audio.play(); }
+    catch(e){ status.textContent = L('audio_error'); return; }
+    if(attempt && typeof attempt.catch === 'function'){
+      attempt.catch(()=>{ status.textContent = L('audio_error'); renderPlayback(); });
+    }
+  });
+  seek.addEventListener('input', ()=>{
+    const duration = audio.duration;
+    if(Number.isFinite(duration) && duration > 0){
+      audio.currentTime = (Number(seek.value) / 1000) * duration;
+      renderTime();
+    }
+  });
+  audio.addEventListener('loadstart', ()=>{ status.textContent = L('audio_loading'); });
+  audio.addEventListener('waiting', ()=>{ status.textContent = L('audio_loading'); });
+  audio.addEventListener('canplay', ()=>{ status.textContent = ''; });
+  audio.addEventListener('playing', ()=>{
+    hasStarted = true; timeline.hidden = false; status.textContent = ''; renderPlayback();
+  });
+  audio.addEventListener('pause', renderPlayback);
+  audio.addEventListener('play', renderPlayback);
+  audio.addEventListener('timeupdate', renderTime);
+  audio.addEventListener('durationchange', renderTime);
+  audio.addEventListener('loadedmetadata', renderTime);
+  audio.addEventListener('ended', ()=>{ status.textContent = ''; renderPlayback(); });
+  audio.addEventListener('error', ()=>{ status.textContent = L('audio_error'); renderPlayback(); });
+  renderPlayback();
 }
 
 function restoreModalSession(modalSnap){

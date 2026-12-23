@@ -1,0 +1,25 @@
+/* Compact, user-initiated verse audio controls. The actual media element stays
+   available to the browser decoder, while the custom controls remain keyboard
+   operable and expose progress only after playback starts. */
+.m-audio-player{ display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; width:100%;
+  margin:12px 0 14px; padding:10px 12px; border:1px solid var(--line); border-radius:14px;
+  background:var(--paper); color:var(--teal); }
+.m-audio{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+  clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.m-audio-toggle{ display:inline-flex; flex:0 0 auto; align-items:center; justify-content:center; gap:8px;
+  min-width:132px; min-height:44px; padding:8px 15px; border:1px solid var(--teal); border-radius:999px;
+  background:var(--teal); color:var(--paper);
+  font:700 .9rem/1.2 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
+  cursor:pointer; transition:background .15s,border-color .15s,transform .15s; }
+.m-audio-toggle:hover{ background:var(--teal-mid); border-color:var(--teal-mid); }
+.m-audio-toggle:active{ transform:scale(.98); }
+.m-audio-toggle:focus-visible, .m-audio-seek:focus-visible{ outline:3px solid var(--saffron); outline-offset:3px; }
+.m-audio-icon{ min-width:1em; font-size:1rem; line-height:1; }
+.m-audio-timeline{ display:flex; align-items:center; flex:1 1 220px; gap:10px; min-width:min(100%,200px); }
+.m-audio-timeline[hidden]{ display:none; }
+.m-audio-seek{ flex:1 1 auto; min-width:80px; height:32px; margin:0; accent-color:var(--saffron); cursor:pointer; }
+.m-audio-seek:disabled{ cursor:wait; opacity:.55; }
+.m-audio-time{ flex:0 0 auto; color:var(--ink-soft);
+  font:600 .78rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.m-audio-status{ flex:1 0 100%; min-height:0; color:var(--ink-soft); font-size:.78rem; line-height:1.35; }
+.m-audio-status:empty{ display:none; }
