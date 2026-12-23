@@ -1157,6 +1157,10 @@ def run(pw, url, offline_capable=False):
       const content = document.querySelector('#modal #verseContent');
       const anvaya = copy?.querySelector('.m-anvaya');
       const audio = copy?.querySelector('.m-audio-player');
+      const audioMedia = audio?.querySelector('.m-audio');
+      const audioToggle = audio?.querySelector('.m-audio-toggle');
+      const audioTimeline = audio?.querySelector('.m-audio-timeline');
+      const audioStatus = audio?.querySelector('.m-audio-status');
       const meta = copy?.querySelector('.m-verse-meta');
       const kids = copy ? [...copy.children] : [];
       const metaAfterVerse = container?.nextElementSibling?.matches('.m-audio-player')
@@ -1178,6 +1182,10 @@ def run(pw, url, offline_capable=False):
           && meta.nextElementSibling.nextElementSibling === anvaya
           && anvaya.nextElementSibling?.matches('.m-line.lit')
           && anvaya.nextElementSibling.nextElementSibling?.matches('.m-line.para')),
+        audioControl: !!(audio && audioMedia?.preload === 'none' && audioMedia.paused
+          && audioToggle?.getAttribute('aria-label') === 'अडियो बजाउनुहोस्'
+          && audio.querySelector('.m-audio-caption')?.textContent.trim() === 'श्लोक सुन्नुहोस्'
+          && audioTimeline?.hidden && !audioStatus?.textContent.trim()),
         soleVisibleChild: !!(container && content && [...container.children].filter(visible).length === 1
           && [...container.children].filter(visible)[0] === content),
         directAnvayaAndLiteral: !!(container && anvaya && visible(anvaya)
@@ -1200,11 +1208,11 @@ def run(pw, url, offline_capable=False):
         noHintCard: !document.querySelector('#modal .m-pada-hint')
       };
     }""")
-    ok(bool(structure and structure["order"] and structure["soleVisibleChild"]
-            and structure["directAnvayaAndLiteral"] and not structure["forbidden"]
+    ok(bool(structure and structure["order"] and structure["audioControl"]
+            and structure["soleVisibleChild"] and structure["directAnvayaAndLiteral"] and not structure["forbidden"]
             and structure["noAction"] and structure["noMeaningDisclosure"]
             and structure["noteField"] and structure["noHintCard"]),
-       f"the single verse card is followed directly by anvaya, literal and paraphrase, with no action/disclosure card ({structure})")
+       f"the verse card may have inline audio before meter/actions, then anvaya, literal and paraphrase ({structure})")
 
     # The whole-verse shape explains itself: a short localized instruction sits
     # INSIDE the clickable card (not a terse "▾ ४ पाद" corner tag, not a sibling

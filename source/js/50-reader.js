@@ -332,7 +332,10 @@ function fillModal(){
       </div>
       ${audioFile ? `<div class="m-audio-player" role="group" aria-label="${esc(L('verse') + ' ' + fmtNL(s.n))}">
         <audio class="m-audio" preload="none" aria-hidden="true" tabindex="-1" src="https://gita-audio.pages.dev/${audioFile}${s.n === '1.01' ? '?v=2' : ''}"></audio>
-        <button type="button" class="m-audio-toggle" aria-label="${esc(L('audio_play'))}"><span class="m-audio-icon" aria-hidden="true">▶</span><span class="m-audio-label">${esc(L('audio_play'))}</span></button>
+        <div class="m-audio-main">
+          <button type="button" class="m-audio-toggle" aria-label="${esc(L('audio_play'))}"><span class="m-audio-icon" aria-hidden="true">▶</span></button>
+          <span class="m-audio-caption">${esc(L('audio_listen'))}</span>
+        </div>
         <div class="m-audio-timeline" hidden>
           <input class="m-audio-seek" type="range" min="0" max="1000" value="0" aria-label="${esc(L('audio_seek'))}" disabled>
           <output class="m-audio-time" aria-live="off">0:00 / 0:00</output>
@@ -398,13 +401,28 @@ function setupVerseAudio(){
   if(!player) return;
   const audio = player.querySelector('.m-audio');
   const toggle = player.querySelector('.m-audio-toggle');
-  const label = player.querySelector('.m-audio-label');
   const icon = player.querySelector('.m-audio-icon');
   const timeline = player.querySelector('.m-audio-timeline');
   const seek = player.querySelector('.m-audio-seek');
   const time = player.querySelector('.m-audio-time');
   const status = player.querySelector('.m-audio-status');
-  let hasStarted = false;
+  let hasStarted = false, playRequested = false, loadingTimer = 0;
+  function clearLoading(){ if(loadingTimer){ clearTimeout(loadingTimer); loadingTimer = 0; } }
+  function clearStatus(){ clearLoading(); status.textContent = ''; }
+  function showLoading(){
+    if(!playRequested || audio.paused) return;
+    if(loadingTimer || status.textContent === L('audio_slow')) return;
+    status.textContent = L('audio_loading');
+    loadingTimer = setTimeout(()=>{
+      loadingTimer = 0;
+      if(playRequested && !audio.paused && status.textContent === L('audio_loading'))
+        status.textContent = L('audio_slow');
+    }, 12000);
+  }
+  function failPlayback(){
+    if(!audio.paused) audio.pause();
+    playRequested = false; clearLoading(); status.textContent = L('audio_error'); renderPlayback();
+  }
   function fmtTime(value){
     if(!Number.isFinite(value) || value < 0) value = 0;
     const seconds = Math.floor(value), mins = Math.floor(seconds / 60), secs = seconds % 60;
@@ -425,9 +443,7 @@ function setupVerseAudio(){
   }
   function renderPlayback(){
     const playing = !audio.paused && !audio.ended;
-    const text = L(playing ? 'audio_pause' : 'audio_play');
-    label.textContent = text;
-    toggle.setAttribute('aria-label', text);
+    toggle.setAttribute('aria-label', L(playing ? 'audio_pause' : 'audio_play'));
     icon.textContent = playing ? 'Ⅱ' : '▶';
     player.classList.toggle('is-playing', playing);
     if(hasStarted) timeline.hidden = false;
@@ -436,13 +452,13 @@ function setupVerseAudio(){
   toggle.addEventListener('click', ()=>{
     if(!audio.paused){ audio.pause(); return; }
     if(audio.ended) audio.currentTime = 0;
-    status.textContent = L('audio_loading');
+    playRequested = true; showLoading();
     let attempt;
     try{ attempt = audio.play(); }
-    catch(e){ status.textContent = L('audio_error'); return; }
-    if(attempt && typeof attempt.catch === 'function'){
-      attempt.catch(()=>{ status.textContent = L('audio_error'); renderPlayback(); });
-    }
+    catch(e){ failPlayback(); return; }
+    if(attempt && typeof attempt.catch === 'function') attempt.catch(error=>{
+      if(playRequested && (!error || error.name !== 'AbortError')) failPlayback();
+    });
   });
   seek.addEventListener('input', ()=>{
     const duration = audio.duration;
@@ -451,19 +467,18 @@ function setupVerseAudio(){
       renderTime();
     }
   });
-  audio.addEventListener('loadstart', ()=>{ status.textContent = L('audio_loading'); });
-  audio.addEventListener('waiting', ()=>{ status.textContent = L('audio_loading'); });
-  audio.addEventListener('canplay', ()=>{ status.textContent = ''; });
+  audio.addEventListener('waiting', showLoading);
+  audio.addEventListener('canplay', ()=>{ if(playRequested) clearStatus(); });
   audio.addEventListener('playing', ()=>{
-    hasStarted = true; timeline.hidden = false; status.textContent = ''; renderPlayback();
+    hasStarted = true; timeline.hidden = false; clearStatus(); renderPlayback();
   });
-  audio.addEventListener('pause', renderPlayback);
+  audio.addEventListener('pause', ()=>{ playRequested = false; clearStatus(); renderPlayback(); });
   audio.addEventListener('play', renderPlayback);
   audio.addEventListener('timeupdate', renderTime);
   audio.addEventListener('durationchange', renderTime);
   audio.addEventListener('loadedmetadata', renderTime);
-  audio.addEventListener('ended', ()=>{ status.textContent = ''; renderPlayback(); });
-  audio.addEventListener('error', ()=>{ status.textContent = L('audio_error'); renderPlayback(); });
+  audio.addEventListener('ended', ()=>{ playRequested = false; clearStatus(); renderPlayback(); });
+  audio.addEventListener('error', failPlayback);
   renderPlayback();
 }
 
