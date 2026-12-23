@@ -980,7 +980,8 @@
   .reader-theme-btn .ic{ width:18px; height:18px; margin:0; vertical-align:middle; }
   .reader-theme-btn:hover{ background:var(--saffron-soft); color:var(--saffron-text); }
   .m-verse-meta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin:4px 0 12px; }
-  .m-actions{ display:flex; flex-wrap:wrap; gap:8px; margin:0; }
+  .m-actions{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0; }
+  .m-audio{ display:block; flex:0 1 280px; width:min(100%,280px); max-width:100%; height:40px; }
   .m-action, .m-verse .wb-btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px;
     min-height:40px; padding:7px 14px; border:1px solid var(--line); border-radius:999px;
     background:var(--paper); color:var(--teal); font:600 .84rem/1.3 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif;
@@ -4611,6 +4612,8 @@ function openModal(ci,ti,si, mode, navIdx, invoker, restoring){
   saveSessionSnapshot();
 }
 function closeModal(){
+  const verseAudio = $('#modal .m-audio');
+  if(verseAudio){ verseAudio.pause(); verseAudio.currentTime = 0; }
   const bg = $('#modalBg');
   const wasOpen = bg.classList.contains('open');
   closeSharePanel(); closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
@@ -4751,9 +4754,12 @@ function themeNextLabel(t){
     : L('next');
 }
 function fillModal(){
+  const previousAudio = $('#modal .m-audio');
+  if(previousAudio){ previousAudio.pause(); previousAudio.currentTime = 0; }
   closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
   const ch = DATA[state.chapter], t = ch.themes[state.theme];
   const {s, part} = App.library.entryAt(t, state.idx);
+  const audioFile = {'1.01':'1.01.m4a', '1.02':'1.02.m4a'}[s.n] || '';
   let partIdx = 0; { let acc = 0;
     for(let pi=0; pi<t.parts.length; pi++){ const len = t.parts[pi].sutras.length;
       if(state.idx >= acc && state.idx < acc+len){ partIdx = pi; break; } acc += len; } }
@@ -4841,6 +4847,7 @@ function fillModal(){
       <div class="m-verse-meta">
         <div class="m-meter">${esc(meterText(s))}</div>
     <div class="m-actions">
+      ${audioFile ? `<audio class="m-audio" controls preload="none" aria-label="${esc(L('verse') + ' ' + fmtNL(s.n))}" src="https://gita-audio.pages.dev/${audioFile}${s.n === '1.01' ? '?v=2' : ''}"></audio>` : ''}
       <button type="button" class="m-action" id="shareBtn" aria-controls="sharePanel" aria-expanded="false" onclick="openSharePanel()">${esc(L('share'))}</button>
       <button type="button" class="m-action${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
     </div>

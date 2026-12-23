@@ -57,6 +57,8 @@ function openModal(ci,ti,si, mode, navIdx, invoker, restoring){
   saveSessionSnapshot();
 }
 function closeModal(){
+  const verseAudio = $('#modal .m-audio');
+  if(verseAudio){ verseAudio.pause(); verseAudio.currentTime = 0; }
   const bg = $('#modalBg');
   const wasOpen = bg.classList.contains('open');
   closeSharePanel(); closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
@@ -225,9 +227,12 @@ function themeNextLabel(t){
     : L('next');
 }
 function fillModal(){
+  const previousAudio = $('#modal .m-audio');
+  if(previousAudio){ previousAudio.pause(); previousAudio.currentTime = 0; }
   closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
   const ch = DATA[state.chapter], t = ch.themes[state.theme];
   const {s, part} = App.library.entryAt(t, state.idx);
+  const audioFile = {'1.01':'1.01.m4a', '1.02':'1.02.m4a'}[s.n] || '';
   let partIdx = 0; { let acc = 0;
     for(let pi=0; pi<t.parts.length; pi++){ const len = t.parts[pi].sutras.length;
       if(state.idx >= acc && state.idx < acc+len){ partIdx = pi; break; } acc += len; } }
@@ -328,6 +333,7 @@ function fillModal(){
       <div class="m-verse-meta">
         <div class="m-meter">${esc(meterText(s))}</div>
     <div class="m-actions">
+      ${audioFile ? `<audio class="m-audio" controls preload="none" aria-label="${esc(L('verse') + ' ' + fmtNL(s.n))}" src="https://gita-audio.pages.dev/${audioFile}${s.n === '1.01' ? '?v=2' : ''}"></audio>` : ''}
       <button type="button" class="m-action" id="shareBtn" aria-controls="sharePanel" aria-expanded="false" onclick="openSharePanel()">${esc(L('share'))}</button>
       <button type="button" class="m-action${isSaved?' saved':''}" id="favBtn" aria-pressed="${isSaved}" onclick="App.library.toggleFavorite('${s.n}')">${isSaved?ICONS.starF:ICONS.star} ${esc(isSaved?L('saved_verse'):L('save_verse'))}</button>
     </div>
