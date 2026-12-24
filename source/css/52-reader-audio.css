@@ -1,7 +1,7 @@
 /* Quiet, user-initiated verse audio controls. The media element remains available
    to the decoder; the compact control row stays keyboard and touch accessible. */
-.m-audio-player{ box-sizing:border-box; display:flex; align-items:center; flex-wrap:wrap; gap:2px 12px;
-  width:min(100%,420px); margin:8px 0 12px; color:var(--teal); }
+.m-audio-player{ box-sizing:border-box; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:2px 12px;
+  width:min(100%,420px); margin:8px auto 12px; color:var(--teal); }
 .m-audio{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
   clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 .m-audio-main{ display:inline-flex; align-items:center; gap:8px; min-height:44px; }
