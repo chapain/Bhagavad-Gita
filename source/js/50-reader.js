@@ -433,10 +433,13 @@ function setupVerseAudio(){
   }
   function renderTime(){
     const duration = audio.duration;
+    let progress = 0;
     if(Number.isFinite(duration) && duration > 0){
       seek.disabled = false;
-      seek.value = String(Math.round((audio.currentTime / duration) * 1000));
+      progress = Math.max(0, Math.min(1, audio.currentTime / duration));
+      seek.value = String(Math.round(progress * 1000));
     } else seek.disabled = true;
+    seek.style.setProperty('--audio-progress', `${Math.round(progress * 100)}%`);
     const spokenTime = `${fmtTime(audio.currentTime)} / ${fmtTime(duration)}`;
     seek.setAttribute('aria-valuetext', spokenTime);
     time.textContent = spokenTime;

@@ -1280,8 +1280,8 @@
   @media (hover:hover){
     .m-anvaya:hover, .m-line:hover{ background:var(--teal-soft); }
   }
-.m-audio-player{ display:flex; align-items:center; flex-wrap:wrap; gap:2px 12px; width:100%;
-  margin:8px 0 12px; color:var(--teal); }
+.m-audio-player{ box-sizing:border-box; display:flex; align-items:center; flex-wrap:wrap; gap:2px 12px;
+  width:min(100%,420px); margin:8px 0 12px; color:var(--teal); }
 .m-audio{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
   clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 .m-audio-main{ display:inline-flex; align-items:center; gap:8px; min-height:44px; }
@@ -1295,8 +1295,17 @@
 .m-audio-caption{ color:var(--ink-soft); font:600 .8rem/1.3 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
 .m-audio-timeline{ display:flex; align-items:center; flex:1 1 220px; gap:10px; min-width:min(100%,200px); }
 .m-audio-timeline[hidden]{ display:none; }
-.m-audio-seek{ flex:1 1 auto; min-width:80px; height:32px; margin:0; accent-color:var(--saffron); cursor:pointer; }
+.m-audio-seek{ --audio-progress:0%; appearance:none; -webkit-appearance:none; flex:1 1 auto; min-width:80px; width:100%; height:28px;
+  margin:0; padding:0; border:0; background:transparent; cursor:pointer; }
 .m-audio-seek:disabled{ cursor:wait; opacity:.55; }
+.m-audio-seek::-webkit-slider-runnable-track{ height:3px; border-radius:999px;
+  background:linear-gradient(90deg,var(--saffron) 0 var(--audio-progress),var(--line) var(--audio-progress) 100%); }
+.m-audio-seek::-moz-range-track{ height:3px; border-radius:999px; background:var(--line); }
+.m-audio-seek::-moz-range-progress{ height:3px; border-radius:999px; background:var(--saffron); }
+.m-audio-seek::-webkit-slider-thumb{ appearance:none; -webkit-appearance:none; width:11px; height:11px; margin-top:-4px;
+  border:2px solid var(--cream); border-radius:50%; background:var(--saffron); box-shadow:0 0 0 1px var(--saffron); }
+.m-audio-seek::-moz-range-thumb{ width:9px; height:9px; border:2px solid var(--cream); border-radius:50%;
+  background:var(--saffron); box-shadow:0 0 0 1px var(--saffron); }
 .m-audio-time{ flex:0 0 auto; color:var(--ink-soft);
   font:600 .78rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .m-audio-status{ flex:1 0 calc(100% - 52px); min-width:0; min-height:0; margin-left:52px; color:var(--ink-soft); font-size:.75rem; line-height:1.35; }
@@ -4966,10 +4975,13 @@ function setupVerseAudio(){
   }
   function renderTime(){
     const duration = audio.duration;
+    let progress = 0;
     if(Number.isFinite(duration) && duration > 0){
       seek.disabled = false;
-      seek.value = String(Math.round((audio.currentTime / duration) * 1000));
+      progress = Math.max(0, Math.min(1, audio.currentTime / duration));
+      seek.value = String(Math.round(progress * 1000));
     } else seek.disabled = true;
+    seek.style.setProperty('--audio-progress', `${Math.round(progress * 100)}%`);
     const spokenTime = `${fmtTime(audio.currentTime)} / ${fmtTime(duration)}`;
     seek.setAttribute('aria-valuetext', spokenTime);
     time.textContent = spokenTime;
