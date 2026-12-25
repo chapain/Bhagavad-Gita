@@ -279,7 +279,9 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # the user's request (Nepali/Hindi later retain भाव), and clarified 2.42–2.43
 # (955 → 951).
 # 4.06 sambhavāmi row/literal now share "manifest" (951 → 950).
-ROW_LITERAL_CENSUS = 950
+# 3.41: the padaccheda now separates हि from प्रजहि; its "indeed" gloss has
+# no separate English-literal token, so the measured ceiling increases by one.
+ROW_LITERAL_CENSUS = 951
 
 
 def _fold_diacritics(word):
