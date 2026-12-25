@@ -178,6 +178,33 @@ class PadachhedaGlossTests(unittest.TestCase):
             ), number)
             self.assertIn("sarva eva", verse["t"])
 
+    def test_341_prajahi_and_hi_are_separate_words(self):
+        chapter = json.loads((ROOT / "source" / "ch3.json").read_text())
+        verse = next(v for theme in chapter["themes"] for part in theme["parts"]
+                     for v in part["sutras"] if v["n"] == "3.41")
+        expected = [
+            ["प्रजहि", "prajahi", "slay, destroy", "नष्ट गर", "नष्ट कर दो"],
+            ["हि", "hi", "indeed", "नै", "ही"],
+            ["एनम्", "enam", "this", "यसलाई", "इसे"],
+        ]
+        self.assertTrue(any(
+            item["words"][i:i + len(expected)] == expected
+            for item in verse["flow"] for i in range(len(item["words"]))
+        ))
+
+    def test_1814_pṛthak_and_ceṣṭā_are_separate_words(self):
+        chapter = json.loads((ROOT / "source" / "ch18.json").read_text())
+        verse = next(v for theme in chapter["themes"] for part in theme["parts"]
+                     for v in part["sutras"] if v["n"] == "18.14")
+        expected = [
+            ["पृथक्", "pṛthak", "separately", "छुट्टाछुट्टै", "अलग-अलग"],
+            ["चेष्टाः", "ceṣṭāḥ", "efforts", "चेष्टाहरू", "प्रयास"],
+        ]
+        self.assertTrue(any(
+            item["words"][i:i + len(expected)] == expected
+            for item in verse["flow"] for i in range(len(item["words"]))
+        ))
+
     def test_no_space_joined_rows_or_tv_fragments(self):
         for path in sorted((ROOT / "source").glob("ch[0-9]*.json")):
             chapter = json.loads(path.read_text())

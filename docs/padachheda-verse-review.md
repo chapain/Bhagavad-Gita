@@ -14,7 +14,7 @@
 **Outcome:** 20 fused-row occurrences split, two missing negatives restored,
 six standalone-form corrections, affecting 27 verses. Final count **9,506**.
 A later Sanskrit reading audit (2026-11-12) corrected fifteen verse readings
-and added one pāda row, so the current total is **9,507 = 9,389 pāda + 118
+and added one pāda row, so the total at that review was **9,507 = 9,389 pāda + 118
 speaker rows**; see [the second pass](padachheda-conflict-resolution.md#second-pass--dhrubas-205-report-then-a-whole-text-sanskrit-audit-2026-11-12).
 The boundary pass left printed Sanskrit and all literals/paraphrases unchanged.
 **Subsequent source-backed conflict resolution:** [decisions, provenance and verification](padachheda-conflict-resolution.md).
@@ -229,7 +229,7 @@ The review deliberately retains lexical conjunctions **yadyapi** (1.38), **tath�
 | 3.38 | No new split: yathā/ādarśaḥ, yathā/ulbena and tena/idam separate. Fire/mirror/embryo analogies agree. |
 | 3.39 | No new split: nitya/vairiṇā, kāma/rūpeṇa and duḥ/pūreṇa separated. analena one lexical word, not a free na. |
 | 3.40 | No new split: asya/adhiṣṭhānam and vimohayati/eṣaḥ separated. Senses/mind/intellect as desire's seats agrees. |
-| 3.41 | No new split: indriyāṇi/ādau, bharata/ṛṣabha and jñāna/vijñāna/nāśanam separate. First restrain senses agrees. |
+| 3.41 | Initial pass kept indriyāṇi/ādau, bharata/ṛṣabha and jñāna/vijñāna/nāśanam separate; later follow-up split prajahi + hi after checking the anvaya. |
 | 3.42 | No new split: indriyāṇi/parāṇi and manasaḥ/tu/parā separate. Sense-mind-intellect-Self hierarchy agrees. |
 | 3.43 | No new split: saṁstabhya/ātmānam/ātmanā and kāma/rūpam/dur/āsadam separated. Slaying desire enemy agrees. |
 | 4.01 | No new split: proktavān/aham, manuḥ/ikṣvākave/abravīt separate. Names stay whole; transmission lineage agrees. |
@@ -766,7 +766,7 @@ These are boundary judgments, not blanket approval of every unchanged translatio
 | 18.11 | Keep dehabhṛtā/karmaphalatyāgī compounds. tyāgī/iti/abhidhīyate separate. |
 | 18.12 | Keep aniṣṭam/atyāginām privative derivatives. bhavati/atyāginām separate; three fruits. |
 | 18.13 | Keep sarvakarmaṇām compound. pañca/etāni separate; five causes. |
-| 18.14 | Keep pṛthagvidham/pṛthakceṣṭāḥ compounds. ca/eva/atra separate; causal list. |
+| 18.14 | Keep pṛthagvidham as a compound; later follow-up split pṛthak + ceṣṭāḥ, matching the anvaya. Keep ca/eva/atra separate; causal list. |
 | 18.15 | Keep śarīravāṅmanobhiḥ dvandva with one instrumental plural ending. pañca/ete separate. |
 | 18.16 | Keep akṛtabuddhitvāt/durmatiḥ compounds. tatra/evam and paśyati/akṛta- separate. |
 | 18.17 | SPLIT nāhaṁkṛto → na/ahaṁkṛtaḥ. Restore negative plus independent adjective, including final visarga. |
@@ -881,4 +881,18 @@ the boundary audit. See [the source-backed resolution report](padachheda-conflic
 for all 16 original flagged passages and the three additional same-term
 occurrences, including the deliberate no-change verdict at 12.19. That later
 pass supersedes the open statuses/owner holds recorded above, not the 700
-boundary verdicts. All 9,506 word rows and all pāda boundaries remain in place.
+boundary verdicts. It left the then-current 9,506 word rows and pāda boundaries
+unchanged.
+
+## Owner-directed word-boundary follow-up (2026-12-12)
+
+After the owner identified 3.41's `prajahi hi` as one combined word row, a
+whole-book screen compared each flow-row IAST with adjacent words in that
+verse's `anvaya_iast`. The 3.41 error was fixed by separating `prajahi` and
+`hi`; the owner then asked to split 18.14 `pṛthak ceṣṭāḥ`, matching the
+anvaya. The 18.14 row now gives `pṛthak` as “separately” and `ceṣṭāḥ` as
+“efforts,” with corresponding Nepali and Hindi glosses. Both new boundaries
+are regression-tested. The screen found no other exact joined-row / adjacent-
+anvaya matches. Current total: **9,509 word rows = 9,391 pāda + 118 speaker
+rows**. This is a targeted boundary follow-up, not a new semantic certification
+of every unchanged gloss.

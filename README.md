@@ -57,7 +57,7 @@ app and works with no internet connection.
 |---|---|
 | Chapters · verses | 18 · 700 |
 | Themes · parts | 190 · 700 |
-| Word-instances glossed | 9,507 — each with English, Nepali **and** Hindi meanings |
+| Word-instances glossed | 9,509 — each with English, Nepali **and** Hindi meanings |
 | Languages | English, नेपाली, हिन्दी (no English fallback anywhere) |
 
 ---
