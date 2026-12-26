@@ -56,7 +56,7 @@ function stageRailJump(ev){
   const tick = ev && ev.target && ev.target.closest ? ev.target.closest('.stage-tick') : null;
   if(tick && state.chapter != null) App.views.theme(state.chapter, Number(tick.getAttribute('data-i')));
 }
-/* @build-omit "Verses in this theme": the theme's parts as a quiet table of contents — number and
+/* @build-omit "Verse Titles": the theme's parts as a quiet table of contents — number and
    title only (the paraphrase is what made the old verse cards heavy), one
    line each, and a click opens the sheet AT that verse, so the list is also a
    jump. Always visible on both mobile and desktop, with the verse-opening hint

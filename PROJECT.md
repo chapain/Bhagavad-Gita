@@ -114,7 +114,7 @@ the start of every session.
   lean on *chapter* or *theme*; "its verses" was kept in the end only because
   the whole clause reads *verse by verse inside a theme* — the nearest noun is
   the theme. Flagged here because it was weighed, not missed.
-* **Two placements were measured, not argued.** Above "Verses in this theme"
+* **Two placements were measured, not argued.** Above "Verse Titles"
   it reads as part of the theme's description and slides in on every step;
   under the arrows it stands still beside the control it explains. Shipped the
   second, aligned to the buttons' 8 px text inset.

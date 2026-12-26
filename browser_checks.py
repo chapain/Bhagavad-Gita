@@ -933,7 +933,7 @@ def run(pw, url, offline_capable=False):
        "the portrait carries this theme's title and description")
     ok(pg.locator(".stage-cta").count() == 0 and pg.locator("#stageParts summary").count() == 0
        and pg.locator(".stage-parts-heading").is_visible()
-       and "Verses in this theme" in pg.locator(".stage-parts-heading").inner_text(),
+       and "Verse Titles" in pg.locator(".stage-parts-heading").inner_text(),
        "the portrait shows an always-open verse list heading, not a collapse toggle or stretched action")
     ok(pg.locator('.stage-parts-hint').is_visible()
        and pg.locator('.stage-parts-hint').inner_text() == 'Click a verse title for the Sanskrit verse'
@@ -2526,7 +2526,7 @@ def run(pw, url, offline_capable=False):
             q.wait_for_timeout(350)
             q.evaluate("showChapter(1)")
             q.wait_for_selector(".way-crumb .wc-link")
-            ok(q.locator('#stageParts summary').count() == 0 and q.locator('.stage-parts-heading').inner_text() == 'Verses in this theme'
+            ok(q.locator('#stageParts summary').count() == 0 and q.locator('.stage-parts-heading').inner_text() == 'Verse Titles'
                and q.locator('.stage-parts-hint').inner_text() == 'Click a verse title for the Sanskrit verse',
                "Desktop: non-interactive heading, open rows and hint")
             q.locator('.stage-part').nth(1).hover()
