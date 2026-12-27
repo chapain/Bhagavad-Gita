@@ -201,6 +201,12 @@ class LiteralReviewBoundaries(unittest.TestCase):
         row = next(r for f in self.verses['17.03']['flow'] for r in f.get('words', []) if r[1] == 'śraddhāmayaḥ')
         self.assertEqual(row[2:], ['made of faith', 'श्रद्धाले बनेको', 'श्रद्धा से बना'])
 
+    def test_1_02_teacher_gloss_matches_the_approach_phrase(self):
+        row = next(r for f in self.verses['1.02']['flow'] for r in f.get('words', []) if r[1] == 'ācāryam')
+        self.assertEqual(row[2:], ['the teacher', 'गुरुकहाँ', 'गुरु के पास'])
+        self.assertIn('गुरुकहाँ पुगे', self.verses['1.02']['lits']['ne'])
+        self.assertIn('गुरु के पास पहुँचे', self.verses['1.02']['lits']['hi'])
+
     def test_case_relations_read_as_the_literals_do(self):
         expected = {
             ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृतिबाट', 'प्रकृति से'],
