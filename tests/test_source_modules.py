@@ -131,7 +131,7 @@ class SourceModuleContractTests(unittest.TestCase):
             self.assertIsNone(match,
                               f"{path.name} must mutate shared state through App.session.update")
 
-    def test_audio_urls_cover_exactly_chapter_one(self):
+    def test_audio_urls_cover_exactly_chapters_one_and_four(self):
         import re
 
         reader = (SOURCE / "js" / "50-reader.js").read_text(encoding="utf-8")
@@ -139,8 +139,11 @@ class SourceModuleContractTests(unittest.TestCase):
         self.assertIsNotNone(match, "reader must declare the supported verse-audio range")
         verse_pattern = re.compile(match.group(1))
         expected = [f"1.{verse:02d}" for verse in range(1, 48)]
-        actual = [f"1.{verse:02d}" for verse in range(0, 50)
-                  if verse_pattern.fullmatch(f"1.{verse:02d}")]
+        expected += [f"4.{verse:02d}" for verse in range(1, 43)]
+        actual = [f"{chapter}.{verse:02d}"
+                  for chapter in range(1, 19)
+                  for verse in range(0, 50)
+                  if verse_pattern.fullmatch(f"{chapter}.{verse:02d}")]
         self.assertEqual(actual, expected)
         self.assertIn("https://gita-audio.pages.dev/${audioFile}", reader)
 
