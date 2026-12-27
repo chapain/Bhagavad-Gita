@@ -24,6 +24,7 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 | 3.22 | `me` | for me / मेरा निम्ति / मेरे लिए | The phrase means there is nothing that needs doing *for me* in the three worlds. The established Nepali `आ`-form before `निम्ति` preserves the case relation naturally. |
 | 3.28 | `matvā` | having understood / बुझेर / समझकर | In context, the knower understands that the guṇas act among the guṇas; “thinking” was less precise. |
 | 3.39 | `pūreṇa` | to satisfy / सन्तुष्ट गर्न / तृप्त करना | With `duḥ` (“hard/difficult”), the compound now reads naturally as “hard to satisfy.” |
+| 4.02 | `imam`, `rājarṣayaḥ` | this / यो / इसे; the royal sages / राजर्षिहरूले / राजर्षियों ने | `rājarṣayaḥ` is the agent of the past-tense transitive `viduḥ` (“knew”); Nepali marks it with `ले` and Hindi with `ने`. Hindi `इसे` preserves `imam` as the object. |
 | 4.06 | `adhiṣṭhāya` | having controlled / वशमा राखेर / वश में करके | Śaṅkara glosses `adhiṣṭhāya` here as `vaśīkṛtya` (“having brought under control”); this fits the verse’s relation to the Lord’s own prakṛti and the established translations. The earlier “resorting to” gloss was too weak for this context. |
 | 4.38 | `pavitram` | purifying / पवित्र गर्ने / पवित्र करने वाला | Knowledge is described as the unsurpassed purifier; these forms complete “nothing here is as purifying as knowledge” naturally in all three languages. |
 | 5.15 | `tena` | thereby / त्यसैले / इसी से | The instrumental demonstrative links knowledge being veiled by ignorance to beings’ delusion; “thereby” preserves that causal connection instead of a bare “that.” |
@@ -58,13 +59,14 @@ These corrections are pinned in `tests/test_title_audit_regressions.py` in all t
 
 The post-audit review compared the affected Sanskrit phrases with attributed translations and traditional commentaries in the [Gita project’s translation dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/translation.json) and [commentary dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/commentary.json). These named renderings were used as corroboration alongside the Sanskrit, not as substitutes for parsing it.
 
-Three corrections were refined after that check:
+Four corrections were refined or made after that check:
 
+- **4.02 `rājarṣayaḥ`:** The verb `viduḥ` is transitive and past-tense (“knew”), so the sages are the marked agent: Nepali `राजर्षिहरूले`, Hindi `राजर्षियों ने`. Swami Tejomayananda’s Hindi translation uses `राजर्षियों ने`; Swami Adidevananda’s English says “the royal sages knew this.” Hindi `imam` is now `इसे` to preserve its object case.
 - **4.06 `adhiṣṭhāya`:** Śaṅkara’s commentary explicitly explains it as `vaśīkṛtya` (“having brought under control”); Swami Tejomayananda similarly renders the phrase as keeping prakṛti under one’s control. The earlier “resorting to” gloss and literal were therefore changed to “having controlled / वशमा राखेर / वश में करके.”
 - **18.17 `ahaṃkṛtaḥ bhāvaḥ`:** Śaṅkara parses `bhāvaḥ` as `bhāvanā/pratyaya` and explains the whole phrase as the notion “I am the doer.” Swami Adidevananda likewise translates “the notion of ‘I am the doer’.” The row split is now `egoistic` + `notion` (`अहंकारयुक्त` + `धारणा` in Nepali and Hindi); the literal makes that sense explicit. The earlier `bhāvaḥ = sense of ego` duplicated the ego meaning and was not the best word-by-word split.
 - **18.43 `īśvarabhāvaḥ`:** Śaṅkara explains it as manifestation of lordly power toward those governed; Rāmānuja describes the capacity to govern. The standard translation records also use “lordliness/regality” and `स्वामीभाव`. The more specific gloss is now “capacity to govern / शासन गर्ने सामर्थ्य / शासन करने का सामर्थ्य,” and the literal translations match it.
 
-The rest of the reviewed corrections were retained after comparison with the Sanskrit context and the cited translation records. The Chapter 18 corrections and these follow-up refinements are regression-pinned; 4.06 now also has literal-level regression coverage.
+The rest of the reviewed corrections were retained after comparison with the Sanskrit context and the cited translation records. The 4.02 agent-marker correction, Chapter 18 corrections, and the 4.06 refinement are regression-pinned; both 4.02 and 4.06 have literal-level regression coverage.
 
 ## Candidate-screen handling
 

@@ -77,6 +77,13 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('भरिइरहेको', text)
         self.assertNotIn('चारैतिरबाट', text)
 
+    def test_4_02_royal_sages_carry_the_agent_marker(self):
+        verse = self.verses['4.02']
+        rows = {r[1]: r[2:] for f in verse['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['rājarṣayaḥ'], ['the royal sages', 'राजर्षिहरूले', 'राजर्षियों ने'])
+        self.assertIn('राजर्षिहरूले जाने', verse['lits']['ne'])
+        self.assertIn('राजर्षियों ने इसे जाना', verse['lits']['hi'])
+
     def test_4_06_manifest_wording_across_languages(self):
         verse = self.verses['4.06']
         self.assertIn('manifest myself', verse['lits']['en'])
