@@ -295,7 +295,9 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # "desires" but the lexical-overlap counter does not recognize it, while 1.40's
 # contextual "when destroyed" no longer overlaps literal "destruction". The
 # net measured census after those changes is unchanged at 958.
-ROW_LITERAL_CENSUS = 958
+# 2026-12-27: 2.03 gamaḥ now says “yield to,” matching the English literal's
+# “Yield”; the measured ceiling is 957 (958 → 957).
+ROW_LITERAL_CENSUS = 957
 
 
 def _fold_diacritics(word):

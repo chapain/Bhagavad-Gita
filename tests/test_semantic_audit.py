@@ -203,7 +203,8 @@ REVIEWED_SAME_GLOSS = {
     # both become an explicit English "I" in their distinct clauses.
     ("1.22", ("अहम्", "मया"), "i"),
     ("1.45", ("अहो", "बत"), "alas"),
-    ("2.03", ("न", "मा"), "not"),
+    # 2.03 mā is now the contextual prohibitive “do not”; it no longer
+    # duplicates na's plain “not”, so the old shared-gloss allowance is removed.
     ("2.05", ("तु", "हि"), "indeed"),
     ("2.05", ("एव", "हि"), "indeed"),
     ("2.09", ("इति", "एवम्"), "thus"),

@@ -104,7 +104,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_reviewed_past_agent_glosses_follow_their_literals(self):
         expected = {
-            '1.02': {'rājā': ('राजाले', 'राजा ने')},
+            # Duryodhana carries the bracketed agent marker; rājā remains a bare appositive.
+            '1.02': {'duryodhanaḥ': ('दुर्योधन (ले)', 'दुर्योधन (ने)')},
             '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्रले', 'पाण्डुपुत्र ने')},
             '1.15': {
                 'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने'),
@@ -210,7 +211,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_03_instrumental_agents_match_both_literals(self):
         rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा', 'पुत्र'])
+        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा (द्वारा)', 'पुत्र (द्वारा)'])
         self.assertEqual(rows['śiṣyeṇa'][2:], ['the disciple', 'शिष्यले', 'शिष्य ने'])
         self.assertIn('छोरा', self.verses['1.03']['lits']['ne'])
         self.assertIn('शिष्यले युद्धका लागि सजाएका', self.verses['1.03']['lits']['ne'])

@@ -30,13 +30,13 @@ This pass seeks missing word boundaries. Existing compound-component rows are no
 
 ## Batch 1 — 1.01–1.20
 
-**New missing splits: 0. Outside-sandhi word-form corrections: 2. Previously fixed split rechecked: 1 (1.18). Open collateral gloss issue: 1 (1.13).**
+**New missing splits: 0. Outside-sandhi word-form corrections: 2. Previously fixed split rechecked: 1 (1.18). The former 1.13 collateral gloss issue was closed by the later semantic audit; the 1.08/1.09 wording notes remain.**
 
 | Verse | Boundary verdict and evidence | Meaning check against the existing literals |
 |---|---|---|
 | 1.01 | No fused independent words. ca/eva and kim/akurvata are already separate. samavetāḥ is a prefixed participle; yuyutsavaḥ a desiderative adjective, not phrases. | dharma + kṣetre and kuru + kṣetre supply the two field expressions; assembled, eager to fight, my people/Pāṇḍu's sons, and the question align in en/ne/hi. Preserve existing compound-component rows. |
 | 1.02 | No new split. pāṇḍava/anīkam, ācāryam/upasaṅgamya and vacanam/abravīt are already separate. duryodhanaḥ is a name; upasaṅgamya one prefixed absolutive. | King rājā remains nominative Duryodhana, not a vocative. The contextual gloss for ācāryam uses `गुरुकहाँ / गुरु के पास` with the approach verb, matching the Nepali/Hindi literals. The Pāṇḍava adjective now reads directly with “army” instead of parenthetical case hints. Seeing the army, approaching the teacher and speaking map to all three literals. |
-| 1.03 | No new split. pāṇḍu/putrāṇām and drupada/putreṇa already separated; vyūḍhām and dhīmatā are single inflected words. | putreṇa and śiṣyeṇa are appositional descriptions of one agent. The glosses mark the agent once per assembled phrase: English “by the son … the disciple,” Nepali `छोरा … शिष्यले`, Hindi `पुत्र … शिष्य ने`, following each literal’s natural construction. Other phrase relationships remain under review. |
+| 1.03 | No new split. pāṇḍu/putrāṇām and drupada/putreṇa already separated; vyūḍhām and dhīmatā are single inflected words. | The compound stems have visible bracketed genitives `पाण्डु (का) / पाण्डु (का)` and `द्रुपद (का) / द्रुपद (का)` (NE / HI), following the explicit `(का)` correction. The independent instrumental `putreṇa` retains `by the son`, with its added localized connector visibly bracketed as `छोरा (द्वारा) / पुत्र (द्वारा)`. The separate `śiṣyeṇa` contextual row is unchanged. Sanskrit, anvaya, literals, and paraphrases are not rewritten. |
 | 1.04 | No new split. mahā/iṣvāsāḥ, bhīma/arjuna/samāḥ and mahā/rathaḥ already have component rows. yuyudhānaḥ is the warrior's name, not independent verb words. | Heroes, great archers, equals of Bhīma and Arjuna, and the three named warriors match en/ne/hi; no new gloss allocation required. |
 | 1.05 | Keep kāśirājaḥ (king of Kāśi) and narapuṅgavaḥ (bull/best among men) as compounds, the personal names as names, vīryavān as one derivative. | A genitive relationship or metaphor in a translated gloss is not a missing Sanskrit boundary. Both epithets and the warrior list agree with all three literals. The printed reading here was later corrected from काशीराजः to काशिराजः (Gita Supersite, GRETIL, all four corpora); the boundary decision is unchanged. |
 | 1.06 | No new split; keep mahārathāḥ, names and patronymic derivatives. **Correct sarva → sarve**, nominative plural before eva. | sarve + eva + mahārathāḥ gives “all great chariot-warriors” / “सबै महारथीहरू” / “सब महारथी”. Same glosses, correct independent form. Printed sarva eva is unchanged. |
@@ -66,8 +66,7 @@ The same-form class was screened across all 700 verses: the other standalone sar
 
 ## Open collateral issues — not silently repaired
 
-- **1.13 paṇava ne/hi glosses:** inspect instrument terminology together with the complete list. Proposed direction is a drum gloss (not trumpet), preserving the literals; no glossary edits made in this boundary batch.
-  - **Closed 2026-11-04** by the semantic audit (`docs/semantic-audit.md`): the Nepali and Hindi rows had already been corrected under `docs/padachheda-conflict-resolution.md`; the **English** rows had not. They now follow the verse's own literal — bherī "drums", paṇava "kettledrums", ānaka "tabors" — and the Hindi horn row follows its literal ("तुरहियाँ"). This entry keeps the original finding; the decision is recorded in the audit ledger.
+- **1.13 paṇava ne/hi glosses — closed 2026-11-04.** The original boundary-batch warning proposed a drum gloss rather than trumpet. The semantic audit (`docs/semantic-audit.md`) and conflict resolution (`docs/padachheda-conflict-resolution.md`) then aligned all three languages with the verse's own instrument list: bherī "drums", paṇava "kettledrums" / ढोलहरू / ढोल, ānaka "tabors" / मृदङ्ग / मृदंग, and gomukhāḥ "horn-trumpets" / गोमुखहरू / तुरहियाँ. The current source and `tests/test_semantic_audit.py` retain that decision; no new boundary or glossary edit was needed in this follow-up.
 - **1.08 samitiñjayaḥ ne/hi:** transliteration rather than an explanatory gloss. Literals contain the correct battle-victory meaning; no word-boundary change needed.
 - **1.09 tyaktajīvitāḥ:** the gloss is a formally literal rendering; the existing literals contextualize the warriors as ready to surrender life. Not a missing split. No change made.
 
@@ -374,13 +373,13 @@ The following are editorial semantic checks, not string-equality tests. A partic
 
 No literals or printed Sanskrit were edited. These observations are **not additional missing-word splits**, and must not be hidden under a blanket “everything correct” claim:
 
-- **2.06:** second naḥ row glosses “we / हामी / हम”; in “they should conquer us”, it is the object. The literal recasts this as “be conquered”. Flag for a separate case/gloss pass, not changed here.
+- **2.06:** the second naḥ row already reads **“us / हामीलाई / हमें”**, the correct object forms in “they should conquer us”; the literal recasts this as “be conquered”. The earlier “we / हामी / हम” note was stale, so no case/gloss edit is needed.
 - **2.09:** parantapa is printed as a vocative but the literals attach the epithet to Arjuna. Do not silently add a nominative visarga to force that interpretation. Flag for separate attribution review.
 - **4.28:** jñāna has its own component row in svādhyāyajñānayajñāḥ; the literals explicitly mention scriptural study but do not separately name knowledge. Requires interpretation/gloss-to-literal review, not another split.
 - **6.09:** pāpeṣu is present in the rows. Nepali literal includes पापी, while English/Hindi end their list at righteous/religious without explicitly naming sinners. Flag; no literal rewritten.
 - **6.19:** canonical text reads yadā, and its row does too; do not silently substitute the frequently encountered yathā reading. No recutting/re-sandhi of text.
 - **6.29:** the additional literal conclusion “attains the Supreme” is an **existing owner hold**, recorded in `docs/archive/HANDOFF-2026-09-10-19.md` (including the batch-19 hold list). All three literals remain untouched. Not a newly discovered authorization to change them.
-- Earlier 1.08/1.09/1.13 collateral observations remain open as recorded above.
+- Earlier 1.08/1.09 wording observations remain open as recorded above. The 1.13 instrument-gloss observation was closed by the 2026-11-04 semantic audit; its current resolution is recorded above.
 - A same-form search across all 700 verses found **tatparam at 11.37**, with a different context (“beyond both”). It is queued for the chapter-11 sequential review, not silently edited in the chapter-1–6 batch.
 
 ### Reconstruction limitation exposed by 4.21

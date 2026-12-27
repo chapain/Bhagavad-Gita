@@ -1,0 +1,189 @@
+"""Focused regressions for the 2026-12-27 Chapter 1 word-row follow-up.
+
+This is a Chapter 1 check, not whole-book semantic certification.  The expected
+rows are editorial decisions read against the Sanskrit flow and each verse's
+trilingual literals; the lexical census remains a separate measured check.
+"""
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CHAPTER = json.loads((ROOT / "source" / "ch1.json").read_text(encoding="utf-8"))
+VERSES = {
+    verse["n"]: verse
+    for theme in CHAPTER["themes"]
+    for part in theme["parts"]
+    for verse in part["sutras"]
+}
+
+
+def rows(ref, iast=None):
+    found = [
+        row
+        for flow in VERSES[ref]["flow"]
+        for row in flow.get("words", [])
+        if iast is None or row[1] == iast
+    ]
+    return found
+
+
+def row(ref, iast):
+    found = rows(ref, iast)
+    if len(found) != 1:
+        raise AssertionError((ref, iast, len(found)))
+    return found[0]
+
+
+class ChapterOneContextualGlosses(unittest.TestCase):
+    def test_1_01_subject_rows_show_the_verb_connection(self):
+        # These are established subject-row forms, not newly supplied markers.
+        self.assertEqual(row("1.01", "māmakāḥ")[2:], [
+            "my people", "मेरा मानिसहरूले", "मेरे लोगों ने",
+        ])
+        self.assertEqual(row("1.01", "pāṇḍavāḥ")[2:], [
+            "the sons of Pāṇḍu", "पाण्डवहरूले", "पाण्डवों ने",
+        ])
+        self.assertEqual(row("1.01", "kim")[2:], ["what", "के", "क्या"])
+        self.assertEqual(row("1.01", "akurvata")[2:], [
+            "did they do", "गरे", "किया",
+        ])
+        self.assertIn("तिनीहरूले के गरे", VERSES["1.01"]["lits"]["ne"])
+        self.assertIn("उन्होंने क्या किया", VERSES["1.01"]["lits"]["hi"])
+
+    def test_1_01_yuyutsava_uses_number_neutral_nepali_gloss(self):
+        gloss = row("1.01", "yuyutsavaḥ")
+        self.assertEqual(gloss[2], "desiring to fight")
+        self.assertEqual(gloss[3], "लड्न उत्सुक")
+
+    def test_1_02_agent_marker_connects_duryodhana_and_raja(self):
+        # The named subject carries the localized agent marker; rājā remains
+        # a separate, bare appositive so the rows can be connected as a sentence.
+        self.assertEqual(row("1.02", "duryodhanaḥ")[2:], [
+            "Duryodhana", "दुर्योधन (ले)", "दुर्योधन (ने)",
+        ])
+        self.assertEqual(row("1.02", "rājā")[2:], [
+            "the king", "राजा", "राजा",
+        ])
+        self.assertIn("Duryodhana went to his teacher", VERSES["1.02"]["paras"]["en"])
+        self.assertIn("दुर्योधन", VERSES["1.02"]["paras"]["ne"])
+        self.assertIn("दुर्योधन", VERSES["1.02"]["paras"]["hi"])
+
+    def test_1_03_compound_case_markers_are_visible(self):
+        # The explicit correction uses (का) in both localized glosses; the
+        # earlier assistant-inferred Hindi (के) is not retained.
+        self.assertEqual(row("1.03", "pāṇḍu")[2:], [
+            "of Pāṇḍu", "पाण्डु (का)", "पाण्डु (का)",
+        ])
+        self.assertEqual(row("1.03", "drupada")[2:], [
+            "of Drupada", "द्रुपद (का)", "द्रुपद (का)",
+        ])
+        self.assertEqual(row("1.03", "vyūḍhām")[2:], [
+            "arrayed", "सजिएको", "सजी हुई",
+        ])
+        # putreṇa keeps its instrumental meaning, but the supplied localized
+        # द्वारा remains visibly bracketed on the unchanged lexical bases.
+        self.assertEqual(row("1.03", "putreṇa")[2:], [
+            "by the son", "छोरा (द्वारा)", "पुत्र (द्वारा)",
+        ])
+        # The separate śiṣyeṇa contextual pin is not changed here.
+        self.assertEqual(row("1.03", "śiṣyeṇa")[2:], [
+            "the disciple", "शिष्यले", "शिष्य ने",
+        ])
+        self.assertIn("पाण्डुका छोराहरूको", VERSES["1.03"]["lits"]["ne"])
+        self.assertIn("द्रुपदका छोरा", VERSES["1.03"]["lits"]["ne"])
+        self.assertIn("द्रुपद के पुत्र", VERSES["1.03"]["lits"]["hi"])
+
+    def test_1_11_direct_command_matches_the_addressee_and_literals(self):
+        self.assertEqual(row("1.11", "abhirakṣantu")[2:], [
+            "protect", "रक्षा गर्नुहोस्", "रक्षा करें",
+        ])
+        self.assertIn("all of you protect Bhīṣma alone",
+                      VERSES["1.11"]["lits"]["en"])
+        self.assertIn("रक्षा गर्नुहोस्", VERSES["1.11"]["lits"]["ne"])
+        self.assertIn("रक्षा करें", VERSES["1.11"]["lits"]["hi"])
+        # The third-person Sanskrit imperative form is not a licence to change
+        # the direct second-person address expressed by bhavantaḥ sarve.
+        self.assertEqual(row("1.11", "bhavantaḥ")[2:],
+                         ["you all", "तपाईंहरू", "आप सब"])
+        self.assertEqual(row("1.11", "sarve")[3:], ["सबैले", "सब"])
+
+    def test_1_21_and_1_28_speaker_rows_keep_the_hindi_agent_marker(self):
+        for ref in ("1.21", "1.28"):
+            with self.subTest(verse=ref):
+                self.assertEqual(row(ref, "arjuna")[2:], [
+                    "Arjuna", "अर्जुनले", "अर्जुन ने",
+                ])
+        self.assertIn("अर्जुन ने कृष्ण से कहा", VERSES["1.21"]["paras"]["hi"])
+        self.assertIn("अर्जुन ने कहा", VERSES["1.28"]["lits"]["hi"])
+
+    def test_remaining_ch1_connectors_follow_the_literal_and_bracket_rule(self):
+        self.assertEqual(row("1.26", "pārthaḥ")[2:], [
+            "Arjuna", "पार्थ (ले)", "पार्थ (ने)",
+        ])
+        self.assertEqual(row("1.40", "dharme")[2:], [
+            "when dharma", "धर्म", "धर्म",
+        ])
+        self.assertEqual(row("1.40", "kulam")[2:], [
+            "the family", "कुल (लाई)", "कुल (को)",
+        ])
+        self.assertEqual(row("1.41", "kula")[2:], [
+            "of the family", "कुल (का)", "कुल (की)",
+        ])
+        self.assertEqual(row("1.45", "rājya")[2:], [
+            "kingdom", "राज्य (र)", "राज्य (और)",
+        ])
+        self.assertEqual(row("1.45", "sukha")[2:], [
+            "pleasure", "सुख (को)", "सुख (के)",
+        ])
+        self.assertIn("अधर्मले सम्पूर्ण कुललाई दबाउँछ", VERSES["1.40"]["lits"]["ne"])
+        self.assertIn("अधर्म पूरे कुल को दबा लेता है", VERSES["1.40"]["lits"]["hi"])
+        self.assertIn("राज्य र सुखको लोभले", VERSES["1.45"]["lits"]["ne"])
+        self.assertIn("राज्य और सुख के लोभ से", VERSES["1.45"]["lits"]["hi"])
+
+    def test_unmarked_subjects_and_existing_pronoun_pins_are_not_normalized(self):
+        # 1.27's saḥ is the subject of the absolutive samīkṣya; 1.47's
+        # arjunaḥ is the subject of upāviśat (“sat down”). Neither literal
+        # supplies an agent marker, so adding ले/ने would change the grammar.
+        self.assertEqual(row("1.27", "saḥ")[2:], ["he", "ऊ", "वह"])
+        self.assertEqual(row("1.47", "arjunaḥ")[2:], ["Arjuna", "अर्जुन", "अर्जुन"])
+        # These localized agent forms are existing contextual pins. In
+        # particular, they are not rewritten merely to make them look bracketed.
+        self.assertEqual(row("1.37", "vayam")[2:], ["we", "हामीले", "हमें"])
+        self.assertEqual(row("1.45", "vayam")[2:], ["we", "हामीले", "हमने"])
+
+    def test_1_35_concession_stays_on_the_separate_api_rows(self):
+        self.assertEqual(row("1.35", "ghnataḥ")[2:], [
+            "while killing", "मार्दा", "मारते हुए",
+        ])
+        api_rows = rows("1.35", "api")
+        self.assertEqual(len(api_rows), 2)
+        for api_row in api_rows:
+            self.assertEqual(api_row[2:], ["even", "पनि", "भी"])
+        self.assertIn("even if they kill me", VERSES["1.35"]["lits"]["en"])
+        self.assertIn("चाहे तिनीहरूले मलाई मारून्", VERSES["1.35"]["lits"]["ne"])
+        self.assertIn("चाहे वे मुझे ही मारें", VERSES["1.35"]["lits"]["hi"])
+
+    def test_1_36_ashrayet_matches_the_localized_literals(self):
+        self.assertEqual(row("1.36", "āśrayet")[2:], [
+            "would take hold of", "लाग्नेछ", "लगेगा",
+        ])
+        self.assertIn("Sin alone would take hold of us",
+                      VERSES["1.36"]["lits"]["en"])
+        self.assertIn("पाप नै हामीलाई लाग्नेछ", VERSES["1.36"]["lits"]["ne"])
+        self.assertIn("पाप ही हमें लगेगा", VERSES["1.36"]["lits"]["hi"])
+
+    def test_archived_1_32_nepali_instrumental_forms_remain_preserved(self):
+        # Spell out the three archived forms explicitly: this is an editorial
+        # pin, not a licence to normalize them to the literal's other wording.
+        for iast, nepali, hindi in (
+            ("rājyena", "राज्यले", "राज्य से"),
+            ("bhogaiḥ", "भोगहरूले", "भोगों से"),
+            ("jīvitena", "जीवनले", "जीवन से"),
+        ):
+            with self.subTest(iast=iast):
+                self.assertEqual(row("1.32", iast)[3:], [nepali, hindi])
+
+
+if __name__ == "__main__":
+    unittest.main()
