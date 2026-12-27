@@ -170,7 +170,8 @@ class PadachhedaGlossTests(unittest.TestCase):
         for number in ("1.06", "1.11"):
             verse = next(v for theme in chapter["themes"] for part in theme["parts"]
                          for v in part["sutras"] if v["n"] == number)
-            sequence = [["सर्वे", "sarve", "all", "सबै", "सब"],
+            nepali_all = "सबैले" if number == "1.11" else "सबै"
+            sequence = [["सर्वे", "sarve", "all", nepali_all, "सब"],
                         ["एव", "eva", "indeed", "नै", "ही"]]
             self.assertTrue(any(
                 item["words"][i:i + 2] == sequence

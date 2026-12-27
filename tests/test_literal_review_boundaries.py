@@ -84,6 +84,102 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('राजर्षिहरूले जाने', verse['lits']['ne'])
         self.assertIn('राजर्षियों ने इसे जाना', verse['lits']['hi'])
 
+    def test_reported_speech_agents_keep_both_language_markers(self):
+        import re
+        labels = ('धृतराष्ट्र', 'संजय', 'श्री\s*भगवान्', 'अर्जुन')
+        for verse in self.verses.values():
+            for match in re.finditer(r'(' + '|'.join(labels) + r')\s+ने कहा', verse['lits']['hi']):
+                speaker = ''.join(match.group(1).split())
+                rows = [r for f in verse['flow'] for r in f.get('words', [])]
+                matches = []
+                for row in rows:
+                    gloss = ''.join(re.sub(r'\s*\([^)]*\)', '', row[4]).split())
+                    if gloss.endswith('ने'):
+                        gloss = gloss[:-2]
+                    if gloss == speaker:
+                        matches.append(row)
+                self.assertEqual(len(matches), 1, (verse['n'], speaker))
+                self.assertTrue(matches[0][3].endswith('ले'), (verse['n'], matches[0]))
+                self.assertTrue(matches[0][4].endswith('ने'), (verse['n'], matches[0]))
+
+    def test_reviewed_past_agent_glosses_follow_their_literals(self):
+        expected = {
+            '1.02': {'rājā': ('राजाले', 'राजा ने')},
+            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्रले', 'पाण्डुपुत्र ने')},
+            '1.15': {
+                'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने'),
+                'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने'),
+                'vṛkodaraḥ': ('वृकोदरले', 'वृकोदर ने'),
+            },
+            '1.16': {
+                'yudhiṣṭhiraḥ': ('युधिष्ठिरले', 'युधिष्ठिर ने'),
+                'sahadevaḥ': ('सहदेवले', 'सहदेव ने'),
+            },
+            '1.19': {'ghoṣaḥ': ('कोलाहलले', 'कोलाहल ने')},
+            '1.37': {'vayam': ('हामीले', 'हमें')},
+            '1.24': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '1.45': {'vayam': ('हामीले', 'हमने')},
+            '2.01': {'madhusūdanaḥ': ('मधुसूदनले', 'मधुसूदन ने')},
+            '2.10': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '3.20': {'janakādayaḥ': ('जनक आदिले', 'जनक आदि ने')},
+            '4.04': {'tvam': ('तपाईंले', 'आपने')},
+            '11.03': {'tvam': ('तपाईंले', 'आपने')},
+            '11.09': {'hariḥ': ('हरिले', 'हरि ने')},
+            '11.14': {'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने')},
+            '11.50': {
+                'vāsudevaḥ': ('वासुदेवले', 'वासुदेव ने'),
+                'mahātmā': ('महात्माले', 'महात्मा ने'),
+            },
+            '18.74': {'aham': ('मैले', 'मैंने')},
+        }
+        for verse_id, forms in expected.items():
+            rows = {r[1]: r for f in self.verses[verse_id]['flow'] for r in f.get('words', [])}
+            for form, (ne, hi) in forms.items():
+                with self.subTest(verse=verse_id, form=form):
+                    self.assertEqual(rows[form][3], ne)
+                    self.assertEqual(rows[form][4], hi)
+
+    def test_context_reviewed_nepali_case_markers_are_pinned(self):
+        reviewed = {
+            '1.11': {'sarve': 1}, '1.37': {'vayam': 1}, '1.38': {'lobha': 1},
+            '1.40': {'adharmaḥ': 1}, '1.42': {'saṅkaraḥ': 1}, '1.47': {'śoka': 1},
+            '2.07': {'doṣa': 1}, '2.21': {'puruṣaḥ': 1}, '2.22': {'naraḥ': 1},
+            '2.26': {'tvam': 1}, '2.27': {'tvam': 1}, '2.29': {'anyaḥ': 2},
+            '2.30': {'tvam': 1}, '2.33': {'tvam': 1}, '2.34': {'bhūtāni': 1},
+            '2.35': {'mahārathāḥ': 1}, '2.36': {'ahitāḥ': 1}, '2.42': {'avipaścitaḥ': 1},
+            '2.43': {'kriyā': 1}, '2.51': {'manīṣiṇaḥ': 1}, '2.58': {'kūrmaḥ': 1},
+            '2.60': {'indriyāṇi': 1}, '2.67': {'manaḥ': 1}, '2.70': {'kāmakāmī': 1},
+            '3.11': {'devāḥ': 1}, '3.12': {'devāḥ': 1, 'yajña': 1}, '3.21': {'janaḥ': 1},
+            '3.25': {'vidvān': 1}, '3.26': {'vidvān': 1}, '3.35': {'dharmaḥ': 1},
+            '4.10': {'bahavaḥ': 1}, '4.26': {'anye': 2}, '4.27': {'jñāna': 1},
+            '4.34': {'tattvadarśinaḥ': 1}, '4.41': {'jñāna': 1},
+            '5.04': {'paṇḍitāḥ': 1}, '5.08': {'tattvavit': 1}, '5.11': {'yoginaḥ': 1},
+            '5.16': {'jñānam': 1}, '5.17': {'jñāna': 1}, '5.18': {'paṇḍitāḥ': 1},
+            '5.24': {'yogī': 1}, '5.25': {'ṛṣayaḥ': 1}, '6.10': {'yogī': 1},
+            '6.15': {'yogī': 1}, '6.28': {'yogī': 1}, '7.21': {'bhaktaḥ': 1},
+            '7.25': {'yogamāyā': 1}, '9.09': {'karmāṇi': 1}, '9.10': {'prakṛtiḥ': 1},
+            '9.24': {'te': 1}, '10.02': {'maharṣayaḥ': 1}, '10.13': {'ṛṣayaḥ': 1},
+            '10.14': {'dānavāḥ': 1}, '10.15': {'svayam': 1}, '11.20': {'ekena': 1},
+            '11.44': {'pitā': 1, 'sakhā': 1, 'priyaḥ': 1}, '11.49': {'prītamanāḥ': 1},
+            '11.52': {'devāḥ': 1}, '13.21': {'puruṣaḥ': 1}, '13.33': {'raviḥ': 1, 'kṣetrī': 1},
+            '14.05': {'guṇāḥ': 1}, '14.09': {'sattvam': 1, 'rajaḥ': 1, 'tamaḥ': 1},
+            '14.14': {'dehabhṛt': 1}, '14.19': {'draṣṭā': 1}, '14.20': {'dehī': 1},
+            '14.23': {'guṇāḥ': 1}, '15.06': {'pāvakaḥ': 1}, '15.07': {'aṁśaḥ': 1},
+            '15.08': {'īśvaraḥ': 1}, '15.10': {'vimūḍhāḥ': 1, 'jñānacakṣuṣaḥ': 1},
+            '15.11': {'yoginaḥ': 1}, '16.05': {'sampat': 1, 'āsurī': 1, 'sampadam': 1},
+            '16.07': {'āsurāḥ': 1}, '16.10': {'mada': 1}, '16.18': {'krodham': 1},
+            '16.22': {'naraḥ': 1}, '16.24': {'śāstram': 1}, '18.10': {'tyāgī': 1},
+            '18.15': {'naraḥ': 1}, '18.16': {'sati': 1}, '18.45': {'naraḥ': 1},
+            '18.46': {'mānavaḥ': 1}, '18.59': {'ahaṅkāram': 1, 'prakṛtiḥ': 1},
+            '18.75': {'svayam': 1},
+        }
+        for verse_id, forms in reviewed.items():
+            rows = [r for f in self.verses[verse_id]['flow'] for r in f.get('words', [])]
+            for form, expected_marked in forms.items():
+                matches = [r for r in rows if r[1] == form]
+                with self.subTest(verse=verse_id, form=form):
+                    self.assertEqual(sum('ले' in r[3] for r in matches), expected_marked)
+
     def test_4_06_manifest_wording_across_languages(self):
         verse = self.verses['4.06']
         self.assertIn('manifest myself', verse['lits']['en'])

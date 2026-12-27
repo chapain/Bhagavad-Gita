@@ -4,7 +4,7 @@
 
 Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be mentally reordered into a natural reading of that verse. Review is contextual: Sanskrit form, phrase grouping, and the complete trilingual literal are evidence; matching strings across verses is not a correctness rule.
 
-**Status: complete.** Chapters 1–18 (700 verses) have now had their word-meaning pairs reviewed in English, Nepali, and Hindi against each verse's Sanskrit phrase groups and full literal translations. Chapters 16–18 were reviewed verse by verse; screening results were treated only as leads, not verdicts. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
+**Status: initial contextual audit and targeted ergative-marker follow-up completed.** Chapters 1–18 (700 verses) received the initial English, Nepali, and Hindi contextual review against Sanskrit phrase groups and full literals. A later cross-check found repeated case-marker omissions in split glosses, so the initial completion statement was too strong. The follow-up checked Nepali `ले` and Hindi `ने` candidate matches across all 700 verses, contextually reviewed the hits, corrected clear omissions, and pinned the corrections. This targeted sweep does not certify that every possible lexical or grammatical issue has been eliminated. Chapters 16–18 were reviewed verse by verse in the initial pass. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
 
 ## Context-verified corrections
 
@@ -24,6 +24,8 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 | 3.22 | `me` | for me / मेरा निम्ति / मेरे लिए | The phrase means there is nothing that needs doing *for me* in the three worlds. The established Nepali `आ`-form before `निम्ति` preserves the case relation naturally. |
 | 3.28 | `matvā` | having understood / बुझेर / समझकर | In context, the knower understands that the guṇas act among the guṇas; “thinking” was less precise. |
 | 3.39 | `pūreṇa` | to satisfy / सन्तुष्ट गर्न / तृप्त करना | With `duḥ` (“hard/difficult”), the compound now reads naturally as “hard to satisfy.” |
+| 1.01–18.74 (55 speech-label rows) | speaker names (`dhṛtarāṣṭra`, `sañjaya`, `śrībhagavān`, `arjuna`) | Hindi speaker glosses now carry `ने` wherever the literal uses it; Nepali speech-label glosses already carried `ले` in this checked set | The literal attributions consistently use ergative-marked speakers with past-tense “said”; the split Hindi glosses had often left the case marker off. A corpus-wide regression checks every matching attribution. |
+| Cross-chapter `ले` / `ने` sweep (188 gloss fields updated: 112 Nepali, 76 Hindi) | agents, instrumental causes, and pronouns | case forms aligned to context in the corresponding split gloss | After excluding substring collisions and checking each candidate against the Sanskrit row and whole literal, clear omissions were corrected across the corpus (including `ghoṣaḥ` in 1.19, `janakādayaḥ` in 3.20, and `svayam` in 18.75). Regression coverage pins the checked Nepali candidates and all reported-speech labels. |
 | 4.02 | `imam`, `rājarṣayaḥ` | this / यो / इसे; the royal sages / राजर्षिहरूले / राजर्षियों ने | `rājarṣayaḥ` is the agent of the past-tense transitive `viduḥ` (“knew”); Nepali marks it with `ले` and Hindi with `ने`. Hindi `इसे` preserves `imam` as the object. |
 | 4.06 | `adhiṣṭhāya` | having controlled / वशमा राखेर / वश में करके | Śaṅkara glosses `adhiṣṭhāya` here as `vaśīkṛtya` (“having brought under control”); this fits the verse’s relation to the Lord’s own prakṛti and the established translations. The earlier “resorting to” gloss was too weak for this context. |
 | 4.38 | `pavitram` | purifying / पवित्र गर्ने / पवित्र करने वाला | Knowledge is described as the unsurpassed purifier; these forms complete “nothing here is as purifying as knowledge” naturally in all three languages. |
@@ -53,7 +55,7 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 | 18.75 | `yogeśvarāt` | from the Lord of yoga / योगेश्वरबाट / योगेश्वर से | The ablative form explicitly means “from”; this aligns its gloss with the neighboring `kṛṣṇāt` (“from Kṛṣṇa”) and the verse's syntax. |
 | 18.78 | `nītiḥ` | prudence / सुनीति / सुनीति | In the closing benediction, the word means sound judgment or right policy/conduct; “wisdom” is too general, while `सुनीति` makes the positive sense explicit. |
 
-These corrections are pinned in `tests/test_title_audit_regressions.py` in all three languages. The completed, verse-specific 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 were reviewed in all three languages, verse by verse, against Sanskrit phrase groups and full literals. Only the context-verified corrections above were applied; other grammatical, context-compatible glosses were retained.
+The original contextual corrections are pinned in `tests/test_title_audit_regressions.py` in all three languages. The completed, verse-specific 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 received a verse-by-verse contextual review in the initial pass. The newly found case-marker issues are tracked separately below; the follow-up sweep is not yet a claim that every grammatical issue in all 700 verses has been eliminated.
 
 ## Source cross-check follow-up
 
@@ -72,6 +74,6 @@ The rest of the reviewed corrections were retained after comparison with the San
 
 `source/audit_pada_literal_candidates.py` scans the whole book for bounded patterns (including final-pāda English “having” forms, selected case/lexeme families, and introductory participles). Its output is a list of leads, not verdicts: many “having” forms correctly join a Sanskrit absolutive to its following action, and polysemy/context creates false positives. Every proposed edit needs the full verse checked in all three languages.
 
-## Completion
+## Completion and follow-up
 
-The complete 18-chapter contextual word-meaning audit is finished. Chapters 1–18 were reviewed across English, Nepali, and Hindi against verse context and Sanskrit phrase grouping. Regression pins cover each contextual correction, and the source has been checked through the project test/build and consistency workflow.
+The initial 18-chapter contextual word-meaning pass is finished, but its results should not be treated as a guarantee that no errors remain. A post-audit case-marker cross-check found 55 Hindi speech-label gloss omissions plus additional clear agent/pronoun omissions in other verses; those findings are being corrected and regression-pinned. The follow-up remains open until the candidate list has been contextually triaged across all three languages.

@@ -52,7 +52,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertEqual(row(verse('13.30'), 'तदा')[2], 'then')
         self.assertEqual(row(verse('11.46'), 'भव')[3:], ['हुनुहोस्', 'हों'])
         self.assertEqual(row(verse('4.04'), 'भवतः')[4], 'आपका')
-        self.assertEqual(row(verse('4.04'), 'त्वम्')[4], 'आप')
+        self.assertEqual(row(verse('4.04'), 'त्वम्')[4], 'आपने')
         self.assertIn('आपने', verse('4.04')['lits']['hi'])
         self.assertEqual(row(verse('12.03'), 'कूटस्थम्')[3:],
                          ['अपरिवर्तनीय', 'अपरिवर्तनीय'])
