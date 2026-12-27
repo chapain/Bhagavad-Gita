@@ -1,0 +1,63 @@
+# Trilingual word-meaning audit
+
+## Scope and status
+
+Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be mentally reordered into a natural reading of that verse. Review is contextual: Sanskrit form, phrase grouping, and the complete trilingual literal are evidence; matching strings across verses is not a correctness rule.
+
+**Status: complete.** Chapters 1–18 (700 verses) have now had their word-meaning pairs reviewed in English, Nepali, and Hindi against each verse's Sanskrit phrase groups and full literal translations. Chapters 16–18 were reviewed verse by verse; screening results were treated only as leads, not verdicts. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
+
+## Context-verified corrections
+
+| Verse(s) | IAST form(s) | Contextual correction (EN / NE / HI) | Why |
+|---|---|---|---|
+| 1.04 | `bhīma`, `samāḥ` | Bhīma / भीम / भीम; equal to / सरह / के समान | Removed the duplicated “equal” from the Hindi name gloss; now the relation is carried by `samāḥ`, so the phrase can be assembled as “equal to Bhīma and Arjuna.” |
+| 1.07 | `bravīmi` | I tell / भन्छु / बताता हूँ | Hindi “बोलता हूँ” meant “I speak”; in this context the verb is “I tell/name them to you.” |
+| 1.21, 1.24, 2.10 | `senayoḥ`, `ubhayoḥ`, `madhye` | of the armies / सेनाको / सेनाओं के; both / दुवै / दोनों; in the midst / बीचमा / बीच | Removed overlapping “of the two armies” + “of both” glosses. The rows now reassemble as “in the midst of both armies” / “दुवै सेनाको बीचमा” / “दोनों सेनाओं के बीच.” |
+| 1.23 | `priya`, `cikīrṣavaḥ` | to please / खुसी पार्न / प्रसन्न करने; desiring / चाहनेहरू / के इच्छुक | Hindi “प्रिय करने चाहने वाले” was awkward; the revised split yields “प्रसन्न करने के इच्छुक.” |
+| 1.27 | `senayoḥ`, `ubhayoḥ` | in the armies / सेनाहरूमा / सेनाओं में; both / दुवै / दोनों | Here the same dual forms mean “in both armies,” not “of both armies.” |
+| 1.30 | `avasthātum` | to stand / उभिन / खड़ा रहना | The Hindi infinitive now fits with “can” to make “cannot stand/remain standing.” |
+| 1.33 | `yeṣām`, `arthe` | for whose / जसका / जिनके; sake / निम्ति / लिए | Distributed the genitive and “sake” across the rows to support the natural phrase “for whose sake” / “जसका निम्ति” / “जिनके लिए.” |
+| 1.46 | `pratīkāram` | resistance / प्रतिरोध / प्रतिरोध | With the preceding “without,” the phrase now reads “without resistance” rather than the less natural “without resisting.” |
+| 2.35 | `yeṣām` | by whom / जसले / जिनके द्वारा | Restored the agent relation in the clause “highly regarded by whom.” |
+| 2.47 | `bhūḥ` | be / बन / बन | With the preceding negative particle, these forms support the natural imperative “do not become / न बन / मत बन.” |
+| 3.01 | `te`, `matā` | by you / तपाईंको दृष्टिमा / आपकी दृष्टि में; considered / मानिएको / मानी गई | Preserved the English by-agent used by the verse’s literal; Nepali and Hindi express the same relation naturally as “in your view.” |
+| 3.22 | `me` | for me / मेरा निम्ति / मेरे लिए | The phrase means there is nothing that needs doing *for me* in the three worlds. Expanded Nepali/Hindi forms make the case relationship explicit. |
+| 3.28 | `matvā` | having understood / बुझेर / समझकर | In context, the knower understands that the guṇas act among the guṇas; “thinking” was less precise. |
+| 3.39 | `pūreṇa` | to satisfy / सन्तुष्ट गर्न / तृप्त करना | With `duḥ` (“hard/difficult”), the compound now reads naturally as “hard to satisfy.” |
+| 4.06 | `adhiṣṭhāya` | resorting to / आश्रय लिएर / आश्रय लेकर | In “resorting to my own prakṛti,” this absolutive marks taking one’s own nature as the basis for manifestation; the trilingual rows and literal now align. |
+| 4.38 | `pavitram` | purifying / पवित्र गर्ने / पवित्र करने वाला | Knowledge is described as the unsurpassed purifier; these forms complete “nothing here is as purifying as knowledge” naturally in all three languages. |
+| 5.15 | `tena` | thereby / त्यसैले / इसी से | The instrumental demonstrative links knowledge being veiled by ignorance to beings’ delusion; “thereby” preserves that causal connection instead of a bare “that.” |
+| 6.14 | `matparaḥ` | devoted to me / मप्रति समर्पित / मुझमें तत्पर | With the preceding “yoked one should sit,” this phrase expresses devotion to the speaker; the Nepali and Hindi glosses now make that relation explicit. |
+| 6.43 | `buddhisaṁyogam` | connection with the intellect / बुद्धिसँगको सम्बन्ध / बुद्धि से जुड़ाव | The compound refers to renewed access to the intellect or understanding gained in a former body. “Intellect” is more precise than “wisdom” in English; Nepali “सम्बन्ध” and Hindi “जुड़ाव” both express the connection naturally in their respective languages. |
+| 7.24 | `vyaktim`, `āpannam` | manifest form / व्यक्त रूप / व्यक्त रूप; having assumed / धारण गरेको / धारण किया हुआ | The compound says the deluded mistake the unmanifest for one who has assumed a manifest form; replaced “having attained” with the clearer verb and kept the manifestation/form distinction explicit. |
+| 8.17 | `sahasrayugaparyantam` | lasting a thousand yugas / हजार युगसम्म रहने / हज़ार युगों तक रहने वाला | This compound gives the duration of Brahmā’s day; “lasting” states the time span directly instead of the ambiguous “ending in.” |
+| 9.08 | `avaṣṭabhya` | controlling / नियन्त्रणमा राखेर / वश में करके | With “my own prakṛti,” the absolutive means controlling it; these glosses make that contextual relation clearer than the overly literal “having taken hold of.” |
+| 9.21 | `kāmakāmāḥ` | seeking pleasures / भोग चाहने / भोग चाहने वाले | In the context of those seeking heaven and its rewards, these natural forms convey the compound’s sense without the awkward literal “desiring desires.” |
+| 10.32 | `sargāṇām` | of creations / सृष्टिहरूका / सृष्टियों का | The genitive identifies the beginning, middle and end *of* creations; Hindi “सृष्टियों में” suggested “among creations,” so the gloss now preserves the genitive relation. |
+| 11.15 | `bhūtaviśeṣasaṅghān` | the hosts of various beings / विविध प्राणीहरूका समूहहरूलाई / विविध प्राणियों के समूहों को | Here `bhūta` means beings, not ghosts; replaced the potentially misleading Nepali/Hindi cognate “भूत” with “प्राणी.” |
+| 11.55 | `matparamaḥ` | holding me as the supreme goal / मलाई परम लक्ष्य मान्ने / मुझे परम लक्ष्य मानने वाला | The following clause describes the devotee coming to Kṛṣṇa; “supreme goal” makes the force of `matparamaḥ` explicit and aligns all three glosses with the verse literals. |
+| 13.07 | `adambhitvam` | absence of pretension / दम्भको अभाव / अदम्भित्व (दम्भ का अभाव) | Distinguishes absence of pretension/show from the preceding `amānitvam` (“humility”); “modesty” blurred the two qualities in English. |
+| 13.17 | `jñānagamyam` | attainable through knowledge / ज्ञानद्वारा प्राप्त गर्न सकिने / ज्ञान से प्राप्त होने योग्य | `Gamya` means reachable or attainable; these glosses preserve the relation “attained through knowledge” rather than making knowledge itself a destination. |
+| 15.02 | `viṣayapravālāḥ` | with sense-objects as shoots / विषयहरू टुसा भएका / विषय-रूपी अंकुरों वाले | The compound uses the tree image: sense-objects are its sprouts. The Hindi gloss now expresses that relation naturally. |
+| 15.09 | `adhiṣṭhāya` | presiding over / अधिकार गरेर / अधिकार रखकर | In context, the embodied self exercises control over the senses and mind; the revised Hindi now matches that sense and the verse literal. |
+| 15.11 | `akṛtātmānaḥ` | the undisciplined / आत्मसंयम नगरेका / आत्म-संयम न करने वाले | Replaced the misleading “uncultivated selves” phrasing with the contextual sense of people who have not disciplined themselves. |
+| 15.15 | `apohanam` | forgetting / विस्मृति / विस्मरण | In the sequence “memory, knowledge and …,” the word denotes forgetting/forgetfulness, not a generic removal. |
+| 9.29 | `me` | to me / मलाई / मुझे | In “none is hateful or dear to me,” the pronoun is the experiencer/recipient. The previous possessives made the phrase awkward when assembled. |
+| 12.02 | `me` | by me / मद्वारा / मेरे द्वारा | In `te me yuktatamā matāḥ`, `me` marks the speaker as the one who deems the devotees most united. Removed an irrelevant alternate gloss that conflicted with the passive `matāḥ` construction. |
+| 18.02 | `kāmyānām` | desire-motivated / कामनाप्रेरित / कामना-प्रेरित | Here the compound describes actions motivated by specific desires, not merely actions someone happens to desire. |
+| 18.17 | `bhāvaḥ` | sense of ego / अहंकारको भाव / अहंकार का भाव | With `ahaṃkṛtaḥ`, it refers to the sense or disposition of ego, not simply “the mind”; the phrase concerns freedom from egoistic agency. |
+| 18.42 | `vijñānam` | realization / अनुभूति / अनुभूति | In the paired list `jñānam, vijñānam`, “realization” conveys experiential or realized knowledge and avoids reading Nepali/Hindi `विज्ञान` as modern science. |
+| 18.43 | `īśvarabhāvaḥ` | leadership / नेतृत्व / नेतृत्व | Among the kṣatriya qualities, this means leadership or command, not ownership (“स्वामित्व”) or a divine state. |
+| 18.48 | `sahajam` | natural / स्वाभाविक / स्वाभाविक | The phrase refers to one's innate/natural work; “born with oneself” was an awkward literal gloss. |
+| 18.75 | `yogeśvarāt` | from the Lord of yoga / योगेश्वरबाट / योगेश्वर से | The ablative form explicitly means “from”; this aligns its gloss with the neighboring `kṛṣṇāt` (“from Kṛṣṇa”) and the verse's syntax. |
+| 18.78 | `nītiḥ` | prudence / सुनीति / सुनीति | In the closing benediction, the word means sound judgment or right policy/conduct; “wisdom” is too general, while `सुनीति` makes the positive sense explicit. |
+
+These corrections are pinned in `tests/test_title_audit_regressions.py` in all three languages. The completed, verse-specific 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 were reviewed in all three languages, verse by verse, against Sanskrit phrase groups and full literals. Only the context-verified corrections above were applied; other grammatical, context-compatible glosses were retained.
+
+## Candidate-screen handling
+
+`source/audit_pada_literal_candidates.py` scans the whole book for bounded patterns (including final-pāda English “having” forms, selected case/lexeme families, and introductory participles). Its output is a list of leads, not verdicts: many “having” forms correctly join a Sanskrit absolutive to its following action, and polysemy/context creates false positives. Every proposed edit needs the full verse checked in all three languages.
+
+## Completion
+
+The complete 18-chapter contextual word-meaning audit is finished. Chapters 1–18 were reviewed across English, Nepali, and Hindi against verse context and Sanskrit phrase grouping. Regression pins cover each contextual correction, and the source has been checked through the project test/build and consistency workflow.

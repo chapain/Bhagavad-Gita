@@ -447,7 +447,9 @@ ok(ch16Scripture.descs.ne.includes('शास्त्रविधि छोड�
 const ch18Teaching = reviewedTheme(18,'18.67'), ch18Listener = reviewedPart(18,'18.71');
 ok(ch18Teaching.descs.en.includes('lacks austerity or devotion')
    && ch18Teaching.descs.ne.includes('सुन्न नचाहने') && ch18Teaching.descs.hi.includes('मुझमें दोष देखने')
-   && ch18Listener.titles.en === 'The faithful listener is freed'
+   && ch18Listener.titles.en === 'Faithful listener, no envy: freed to righteous worlds'
+   && ch18Listener.descs.en.includes('without fault-finding')
+   && ch18Listener.descs.en.includes('worlds of the righteous')
    && reviewedPage(18).includes(ch18Teaching.titles.en),
    'chapter 18 preserves the audience conditions, teacher and faithful listener');
 const allParts = allThemes.flatMap(t => t.parts);

@@ -236,9 +236,9 @@
                     [
                       "काम्यानाम्",
                       "kāmyānām",
-                      "of desired",
-                      "इच्छित",
-                      "इच्छित"
+                      "desire-motivated",
+                      "कामनाप्रेरित",
+                      "कामना-प्रेरित"
                     ],
                     [
                       "कर्मणाम्",
@@ -2656,9 +2656,9 @@
                     [
                       "भावः",
                       "bhāvaḥ",
-                      "the mind",
-                      "भाव",
-                      "भाव"
+                      "sense of ego",
+                      "अहंकारको भाव",
+                      "अहंकार का भाव"
                     ]
                   ]
                 },
@@ -6654,9 +6654,9 @@
                     [
                       "विज्ञानम्",
                       "vijñānam",
-                      "wisdom",
-                      "विज्ञान",
-                      "विज्ञान"
+                      "realization",
+                      "अनुभूति",
+                      "अनुभूति"
                     ],
                     [
                       "आस्तिक्यम्",
@@ -6811,9 +6811,9 @@
                     [
                       "ईश्वरभावः",
                       "īśvarabhāvaḥ",
-                      "lordship",
-                      "ईश्वरत्व",
-                      "ईश्वर-भाव"
+                      "leadership",
+                      "नेतृत्व",
+                      "नेतृत्व"
                     ],
                     [
                       "च",
@@ -7490,9 +7490,9 @@
                     [
                       "सहजम्",
                       "sahajam",
-                      "born with oneself",
-                      "सहज",
-                      "सहज"
+                      "natural",
+                      "स्वाभाविक",
+                      "स्वाभाविक"
                     ],
                     [
                       "कर्म",
@@ -10434,9 +10434,9 @@
         "hi": "यह संवाद कौन पाए, सिखाए और सुने"
       },
       "descs": {
-        "en": "Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with me. Teaching my devotees brings my highest love, studying this dialogue worships me through knowledge, and even the faithful listener is freed.",
-        "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा ममा दोष देख्नेलाई यो उपदेश कहिल्यै नदेऊ। मेरा भक्तलाई यो परमगुह्य सिकाउने मलाई सबैभन्दा प्रिय हुन्छ, अध्ययन ज्ञानयज्ञ हो र श्रद्धावान् श्रोता पनि मुक्त हुन्छ।",
-        "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या मुझमें दोष देखने वाले को यह उपदेश कभी न दो। मेरे भक्तों को सिखाने वाला मुझे सबसे प्रिय है, अध्ययन ज्ञानयज्ञ से मेरी पूजा है, और श्रद्धावान श्रोता भी मुक्त होता है।"
+        "en": "Never share this with one who lacks austerity or devotion, refuses to listen, or finds fault with me. Teaching my devotees brings my highest love, studying this dialogue worships me through knowledge, and even one who listens with faith, without fault-finding, is freed and reaches the worlds of the righteous.",
+        "ne": "तप वा भक्ति नभएका, सुन्न नचाहने वा ममा दोष देख्नेलाई यो उपदेश कहिल्यै नदेऊ। मेरा भक्तलाई यो परमगुह्य सिकाउने मलाई सबैभन्दा प्रिय हुन्छ, अध्ययन ज्ञानयज्ञ हो र श्रद्धाले, दोष नलगाई सुन्ने व्यक्ति पनि मुक्त भई पुण्यकर्मीहरूका शुभ लोकमा पुग्छ।",
+        "hi": "तप या भक्ति से रहित, सुनने से अनिच्छुक या मुझमें दोष देखने वाले को यह उपदेश कभी न दो। मेरे भक्तों को सिखाने वाला मुझे सबसे प्रिय है, अध्ययन ज्ञानयज्ञ से मेरी पूजा है, और श्रद्धा से, दोष न निकालकर सुनने वाला भी मुक्त होकर पुण्यकर्मियों के शुभ लोकों को पाता है।"
       },
       "parts": [
         {
@@ -11126,9 +11126,9 @@
         {
           "range": "18.71–18.71",
           "titles": {
-            "en": "The faithful listener is freed",
-            "ne": "श्रद्धालु श्रोता मुक्त हुन्छ",
-            "hi": "श्रद्धालु श्रोता मुक्त होता है"
+            "en": "Faithful listener, no envy: freed to righteous worlds",
+            "ne": "श्रद्धाले, दोष नलगाई सुन्ने व्यक्ति मुक्त भई पुण्यकर्मीहरूका शुभ लोकमा पुग्छ",
+            "hi": "श्रद्धा से, दोष न निकालकर सुनने वाला मुक्त होकर पुण्यकर्मियों के शुभ लोकों को पाता है"
           },
           "descs": {
             "en": "Even one who only listens, with faith and without fault-finding, is freed and reaches the worlds of the righteous.",
@@ -11305,9 +11305,9 @@
         {
           "range": "18.72–18.72",
           "titles": {
-            "en": "Did you listen attentively? Has your delusion gone?",
-            "ne": "ध्यान दिएर सुन्यौ? तिम्रो मोह हट्यो?",
-            "hi": "एकाग्र होकर सुना? क्या तेरा मोह मिटा?"
+            "en": "Did you listen with focus? Is your delusion gone?",
+            "ne": "एकाग्र चित्तले सुन्यौ? अज्ञानजन्य मोह हट्यो?",
+            "hi": "एकाग्र चित्त से सुना? क्या अज्ञानजन्य मोह मिटा?"
           },
           "descs": {
             "en": "Have you heard this with a one-pointed mind, O Pārtha, and has your delusion born of ignorance been destroyed, O Dhanañjaya?",
@@ -11902,8 +11902,8 @@
                       "योगेश्वरात्",
                       "yogeśvarāt",
                       "from the Lord of yoga",
-                      "योगेश्वर",
-                      "योगेश्वर"
+                      "योगेश्वरबाट",
+                      "योगेश्वर से"
                     ],
                     [
                       "कृष्णात्",
@@ -12408,9 +12408,9 @@
                     [
                       "नीतिः",
                       "nītiḥ",
-                      "wisdom",
-                      "नीति",
-                      "नीति"
+                      "prudence",
+                      "सुनीति",
+                      "सुनीति"
                     ],
                     [
                       "मतिः",

@@ -281,7 +281,14 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # 4.06 sambhavāmi row/literal now share "manifest" (951 → 950).
 # 3.41: the padaccheda now separates हि from प्रजहि; its "indeed" gloss has
 # no separate English-literal token, so the measured ceiling increases by one.
-ROW_LITERAL_CENSUS = 951
+# 2026-12-12, Chapters 7–9: contextual gloss revisions in 7.24, 8.17, 9.08,
+# and 9.21 were reread against their literals; the measured whole-book census
+# is now 954. This remains a lexical-overlap measure, not a verdict on accuracy.
+# Chapters 13–15 revisions in 13.17 and 15.15 use more precise English senses
+# than the existing literal wording; reread the changed rows, measured 956.
+# Chapters 16–18 gloss repairs were reread against the literals; the measured
+# whole-book row-to-literal lexical-overlap census is now 957.
+ROW_LITERAL_CENSUS = 957
 
 
 def _fold_diacritics(word):

@@ -25,9 +25,10 @@ Rules from the audit that are enforced mechanically, because they are checkable:
 1. A word row's gloss must not contradict the verse's own literal (AGENTS.md:
    the literal is the semantic standard). The instrument rows of 1.13 broke
    this and are now pinned.
-2. A row that carries a comparison ("to X") must not be glossed with a
-   preposition of departure in Hindi (`से` = from). 1.04's `भीम` row did
-   exactly that, and it was the only such row in the book.
+2. A compound comparison should place the relation on the comparative row,
+   not duplicate it on a proper-name row. In 1.04 the Hindi `bhīma` gloss
+   included “के समान” while `samāḥ` also meant “equal”; the reviewed split now
+   keeps the names on their rows and the relation on `samāḥ`.
 3. Two *different* Sanskrit words inside one verse may not carry one English
    gloss, because the reader cannot then tell the rows apart - the defect
    1.13 had. The same word may repeat with the same gloss (बलम् twice in
@@ -80,9 +81,9 @@ AUDITED = [verse["n"] for verse in all_verses()]
 REVIEWED = {
     "1.04": {
         "rows": [
-            ["भीम", "bhīma", "to Bhīma", "भीमसँग", "भीम के समान"],
+            ["भीम", "bhīma", "Bhīma", "भीम", "भीम"],
             ["अर्जुन", "arjuna", "and Arjuna", "र अर्जुन", "और अर्जुन"],
-            ["समाः", "samāḥ", "equal", "समान", "समान"],
+            ["समाः", "samāḥ", "equal to", "सरह", "के समान"],
         ],
         "lits": {
             "en": "Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior.",
@@ -129,7 +130,7 @@ REVIEWED = {
         # same privative as the second one, which read "without".
         "rows": [
             ["अ", "a", "without", "बिना", "बिना"],
-            ["प्रतीकारम्", "pratīkāram", "resisting", "रोकथाम", "रोकथाम"],
+            ["प्रतीकारम्", "pratīkāram", "resistance", "प्रतिरोध", "प्रतिरोध"],
             ["अ", "a", "without", "बिना", "बिना"],
             ["शस्त्रम्", "śastram", "weapons (unarmed)", "शस्त्र", "शस्त्र"],
         ],
@@ -239,7 +240,6 @@ REVIEWED_SAME_GLOSS = {
     ("7.14", ("माया", "मायाम्"), "māyā"),
     ("7.18", ("एव", "हि"), "indeed"),
     ("8.15", ("उपेत्य", "गताः"), "having reached"),
-    ("8.17", ("युगसहस्रान्ताम्", "सहस्रयुगपर्यन्तम्"), "ending in a thousand yugas"),
     ("8.19", ("अयम्", "सः"), "this"),
     ("8.23", ("कालम्", "काले"), "time"),
     ("9.05", ("मम", "मे"), "my"),
@@ -687,7 +687,7 @@ class SemanticAuditTests(unittest.TestCase):
             ("18.40", "त्रिभिः", ["three", "तीन", "तीन"]),
             ("18.40", "गुणैः", ["qualities", "गुणहरूबाट", "गुणों से"]),
             ("18.70", "तेन", ["by him", "उसद्वारा", "उससे"]),
-            ("18.75", "योगेश्वरात्", ["from the Lord of yoga", "योगेश्वर", "योगेश्वर"]),
+            ("18.75", "योगेश्वरात्", ["from the Lord of yoga", "योगेश्वरबाट", "योगेश्वर से"]),
         ]
         for ref, word, tail in expected:
             with self.subTest(verse=ref, word=word):

@@ -439,6 +439,139 @@ def source_titles():
 
 
 class TitleAuditRegressionTests(unittest.TestCase):
+    def test_contextual_word_gloss_repairs_remain_trilingual(self):
+        expected = {
+            "1.04": {
+                "bhīma": ["Bhīma", "भीम", "भीम"],
+                "samāḥ": ["equal to", "सरह", "के समान"],
+            },
+            "1.07": {"bravīmi": ["I tell", "भन्छु", "बताता हूँ"]},
+            "1.21": {
+                "senayoḥ": ["of the armies", "सेनाको", "सेनाओं के"],
+                "ubhayoḥ": ["both", "दुवै", "दोनों"],
+                "madhye": ["in the midst", "बीचमा", "बीच"],
+            },
+            "1.23": {
+                "priya": ["to please", "खुसी पार्न", "प्रसन्न करने"],
+                "cikīrṣavaḥ": ["desiring", "चाहनेहरू", "के इच्छुक"],
+            },
+            "1.24": {
+                "senayoḥ": ["of the armies", "सेनाको", "सेनाओं के"],
+                "ubhayoḥ": ["both", "दुवै", "दोनों"],
+                "madhye": ["in the midst", "बीचमा", "बीच"],
+            },
+            "1.27": {
+                "senayoḥ": ["in the armies", "सेनाहरूमा", "सेनाओं में"],
+                "ubhayoḥ": ["both", "दुवै", "दोनों"],
+            },
+            "1.30": {"avasthātum": ["to stand", "उभिन", "खड़ा रहना"]},
+            "1.33": {
+                "yeṣām": ["for whose", "जसका", "जिनके"],
+                "arthe": ["sake", "निम्ति", "लिए"],
+            },
+            "1.46": {"pratīkāram": ["resistance", "प्रतिरोध", "प्रतिरोध"]},
+            "2.10": {
+                "senayoḥ": ["of the armies", "सेनाको", "सेनाओं के"],
+                "ubhayoḥ": ["both", "दुवै", "दोनों"],
+                "madhye": ["in the midst", "बीचमा", "बीच"],
+            },
+            "2.35": {"yeṣām": ["by whom", "जसले", "जिनके द्वारा"]},
+            "2.47": {"bhūḥ": ["be", "बन", "बन"]},
+            "3.01": {
+                "te": ["by you", "तपाईंको दृष्टिमा", "आपकी दृष्टि में"],
+                "matā": ["considered", "मानिएको", "मानी गई"],
+            },
+            "3.22": {"me": ["for me", "मेरा निम्ति", "मेरे लिए"]},
+            "3.28": {"matvā": ["having understood", "बुझेर", "समझकर"]},
+            "3.39": {"pūreṇa": ["to satisfy", "सन्तुष्ट गर्न", "तृप्त करना"]},
+            "4.06": {"adhiṣṭhāya": ["resorting to", "आश्रय लिएर", "आश्रय लेकर"]},
+            "4.38": {"pavitram": ["purifying", "पवित्र गर्ने", "पवित्र करने वाला"]},
+            "5.15": {"tena": ["thereby", "त्यसैले", "इसी से"]},
+            "6.14": {"matparaḥ": ["devoted to me", "मप्रति समर्पित", "मेरे प्रति समर्पित"]},
+            "6.43": {"buddhisaṁyogam": ["connection with the intellect", "बुद्धिसँगको सम्बन्ध", "बुद्धि से जुड़ाव"]},
+            "7.24": {"vyaktim": ["manifest form", "व्यक्त रूप", "व्यक्त रूप"],
+                     "āpannam": ["having assumed", "धारण गरेको", "धारण किया हुआ"]},
+            "8.17": {"sahasrayugaparyantam": ["lasting a thousand yugas", "हजार युगसम्म रहने", "हज़ार युगों तक रहने वाला"]},
+            "9.08": {"avaṣṭabhya": ["controlling", "नियन्त्रणमा राखेर", "वश में करके"]},
+            "9.21": {"kāmakāmāḥ": ["seeking pleasures", "भोग चाहने", "भोग चाहने वाले"]},
+            "10.32": {"sargāṇām": ["of creations", "सृष्टिहरूका", "सृष्टियों का"]},
+            "11.15": {"bhūtaviśeṣasaṅghān": ["the hosts of various beings", "विविध प्राणीहरूका समूहहरूलाई", "विविध प्राणियों के समूहों को"]},
+            "11.55": {"matparamaḥ": ["holding me as the supreme goal", "मलाई परम लक्ष्य मान्ने", "मुझे परम लक्ष्य मानने वाला"]},
+            "13.07": {"adambhitvam": ["absence of pretension", "दम्भको अभाव", "अदम्भित्व (दम्भ का अभाव)"]},
+            "13.17": {"jñānagamyam": ["attainable through knowledge", "ज्ञानद्वारा प्राप्त गर्न सकिने", "ज्ञान से प्राप्त होने योग्य"]},
+            "15.02": {"viṣayapravālāḥ": ["with sense-objects as shoots", "विषयहरू टुसा भएका", "विषय-रूपी अंकुरों वाले"]},
+            "15.09": {"adhiṣṭhāya": ["presiding over", "अधिकार गरेर", "अधिकार रखकर"]},
+            "15.11": {"akṛtātmānaḥ": ["the undisciplined", "आत्मसंयम नगरेका", "आत्म-संयम न करने वाले"]},
+            "15.15": {"apohanam": ["forgetting", "विस्मृति", "विस्मरण"]},
+            "18.02": {"kāmyānām": ["desire-motivated", "कामनाप्रेरित", "कामना-प्रेरित"]},
+            "18.17": {"bhāvaḥ": ["sense of ego", "अहंकारको भाव", "अहंकार का भाव"]},
+            "18.42": {"vijñānam": ["realization", "अनुभूति", "अनुभूति"]},
+            "18.43": {"īśvarabhāvaḥ": ["leadership", "नेतृत्व", "नेतृत्व"]},
+            "18.48": {"sahajam": ["natural", "स्वाभाविक", "स्वाभाविक"]},
+            "18.75": {"yogeśvarāt": ["from the Lord of yoga", "योगेश्वरबाट", "योगेश्वर से"]},
+            "18.78": {"nītiḥ": ["prudence", "सुनीति", "सुनीति"]},
+            "9.29": {"me": ["to me", "मलाई", "मुझे"]},
+            "12.02": {"me": ["by me", "मद्वारा", "मेरे द्वारा"]},
+        }
+        for ref, expected_rows in expected.items():
+            chapter = int(ref.split(".")[0])
+            data = json.loads((ROOT / "source" / f"ch{chapter}.json").read_text(encoding="utf-8"))
+            verse = next(v for theme in data["themes"] for part in theme["parts"]
+                         for v in part["sutras"] if v["n"] == ref)
+            words = {row[1]: row[2:] for phrase in verse["flow"]
+                     for row in phrase.get("words", [])}
+            with self.subTest(verse=ref):
+                for token, glosses in expected_rows.items():
+                    self.assertEqual(words[token], glosses)
+
+    def test_401_title_preserves_the_three_step_transmission_in_all_languages(self):
+        expected = {
+            "en": "I taught Vivasvān; he taught Manu, who taught Ikṣvāku",
+            "ne": "मैले विवस्वान्‌लाई उपदेश दिएको थिएँ; उनले मनुलाई र मनुले इक्ष्वाकुलाई",
+            "hi": "मैंने विवस्वान् को उपदेश दिया था; उन्होंने मनु को और मनु ने इक्ष्वाकु को",
+        }
+        self.assertEqual(source_titles()["4.01"], expected)
+        data = json.loads((ROOT / "source" / "ch4.json").read_text(encoding="utf-8"))
+        verse = next(v for t in data["themes"] for p in t["parts"]
+                     for v in p["sutras"] if v["n"] == "4.01")
+        iast = verse["t"]
+        self.assertIn("vivasvate", iast)
+        self.assertIn("vivasvānmanave prāha", iast)
+        self.assertIn("manurikṣvākave", iast)
+        flow = next(v["flow"] for t in data["themes"] for p in t["parts"]
+                    for v in p["sutras"] if v["n"] == "4.01")
+        words = {word[1]: word[2:] for phrase in flow for word in phrase.get("words", [])}
+        expected_glosses = {
+            "śrībhagavān": ["the Blessed Lord", "श्रीभगवान्ले", "श्रीभगवान् ने"],
+            "uvāca": ["said", "भन्नुभयो", "कहा"],
+            "vivasvate": ["to Vivasvān (the sun-god)", "विवस्वान्‌लाई", "विवस्वान् को"],
+            "proktavān": ["declared, taught", "उपदेश दिएको", "उपदेश दिया"],
+            "aham": ["I", "मैले", "मैंने"],
+            "avyayam": ["imperishable", "अविनाशी", "अविनाशी"],
+            "vivasvān": ["Vivasvān", "विवस्वान्ले", "विवस्वान् ने"],
+            "manave": ["to Manu", "मनुलाई", "मनु को"],
+            "prāha": ["told, communicated", "भने", "बताया"],
+            "manuḥ": ["Manu", "मनुले", "मनु ने"],
+            "ikṣvākave": ["to Ikṣvāku", "इक्ष्वाकुलाई", "इक्ष्वाकु को"],
+            "abravīt": ["proclaimed", "भने", "बताया"],
+        }
+        for token, glosses in expected_glosses.items():
+            with self.subTest(token=token):
+                self.assertEqual(words[token], glosses)
+
+    def test_1871_and_1872_titles_preserve_the_sanskrit_qualifiers(self):
+        current = source_titles()
+        self.assertEqual(current["18.71"], {
+            "en": "Faithful listener, no envy: freed to righteous worlds",
+            "ne": "श्रद्धाले, दोष नलगाई सुन्ने व्यक्ति मुक्त भई पुण्यकर्मीहरूका शुभ लोकमा पुग्छ",
+            "hi": "श्रद्धा से, दोष न निकालकर सुनने वाला मुक्त होकर पुण्यकर्मियों के शुभ लोकों को पाता है",
+        })
+        self.assertEqual(current["18.72"], {
+            "en": "Did you listen with focus? Is your delusion gone?",
+            "ne": "एकाग्र चित्तले सुन्यौ? अज्ञानजन्य मोह हट्यो?",
+            "hi": "एकाग्र चित्त से सुना? क्या अज्ञानजन्य मोह मिटा?",
+        })
+
     def test_corrected_canonical_titles_remain_pinned_in_all_languages(self):
         current = source_titles()
         self.assertEqual(len(CORRECTED_TITLES), 22)
