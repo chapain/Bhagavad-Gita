@@ -77,6 +77,242 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('भरिइरहेको', text)
         self.assertNotIn('चारैतिरबाट', text)
 
+    def test_4_02_royal_sages_carry_the_agent_marker(self):
+        verse = self.verses['4.02']
+        rows = {r[1]: r[2:] for f in verse['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['rājarṣayaḥ'], ['the royal sages', 'राजर्षिहरूले', 'राजर्षियों ने'])
+        self.assertIn('राजर्षिहरूले जाने', verse['lits']['ne'])
+        self.assertIn('राजर्षियों ने इसे जाना', verse['lits']['hi'])
+
+    def test_reported_speech_agents_keep_both_language_markers(self):
+        import re
+        labels = ('धृतराष्ट्र', 'संजय', 'श्री\s*भगवान्', 'अर्जुन')
+        for verse in self.verses.values():
+            for match in re.finditer(r'(' + '|'.join(labels) + r')\s+ने कहा', verse['lits']['hi']):
+                speaker = ''.join(match.group(1).split())
+                rows = [r for f in verse['flow'] for r in f.get('words', [])]
+                matches = []
+                for row in rows:
+                    gloss = ''.join(re.sub(r'\s*\([^)]*\)', '', row[4]).split())
+                    if gloss.endswith('ने'):
+                        gloss = gloss[:-2]
+                    if gloss == speaker:
+                        matches.append(row)
+                self.assertEqual(len(matches), 1, (verse['n'], speaker))
+                self.assertTrue(matches[0][3].endswith('ले'), (verse['n'], matches[0]))
+                self.assertTrue(matches[0][4].endswith('ने'), (verse['n'], matches[0]))
+
+    def test_reviewed_past_agent_glosses_follow_their_literals(self):
+        expected = {
+            '1.02': {'rājā': ('राजाले', 'राजा ने')},
+            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्रले', 'पाण्डुपुत्र ने')},
+            '1.15': {
+                'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने'),
+                'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने'),
+                'vṛkodaraḥ': ('वृकोदरले', 'वृकोदर ने'),
+            },
+            '1.16': {
+                'yudhiṣṭhiraḥ': ('युधिष्ठिरले', 'युधिष्ठिर ने'),
+                'sahadevaḥ': ('सहदेवले', 'सहदेव ने'),
+            },
+            '1.19': {'ghoṣaḥ': ('कोलाहलले', 'कोलाहल ने')},
+            '1.37': {'vayam': ('हामीले', 'हमें')},
+            '1.24': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '1.45': {'vayam': ('हामीले', 'हमने')},
+            '2.01': {'madhusūdanaḥ': ('मधुसूदनले', 'मधुसूदन ने')},
+            '2.10': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '3.20': {'janakādayaḥ': ('जनक आदिले', 'जनक आदि ने')},
+            '4.04': {'tvam': ('तपाईंले', 'आपने')},
+            '11.03': {'tvam': ('तपाईंले', 'आपने')},
+            '11.09': {'hariḥ': ('हरिले', 'हरि ने')},
+            '11.14': {'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने')},
+            '11.50': {
+                'vāsudevaḥ': ('वासुदेवले', 'वासुदेव ने'),
+                'mahātmā': ('महात्माले', 'महात्मा ने'),
+            },
+            '18.74': {'aham': ('मैले', 'मैंने')},
+        }
+        for verse_id, forms in expected.items():
+            rows = {r[1]: r for f in self.verses[verse_id]['flow'] for r in f.get('words', [])}
+            for form, (ne, hi) in forms.items():
+                with self.subTest(verse=verse_id, form=form):
+                    self.assertEqual(rows[form][3], ne)
+                    self.assertEqual(rows[form][4], hi)
+
+    def test_context_reviewed_nepali_case_markers_are_pinned(self):
+        reviewed = {
+            '1.11': {'sarve': 1}, '1.37': {'vayam': 1}, '1.38': {'lobha': 1},
+            '1.40': {'adharmaḥ': 1}, '1.42': {'saṅkaraḥ': 1}, '1.47': {'śoka': 1},
+            '2.07': {'doṣa': 1}, '2.21': {'puruṣaḥ': 1}, '2.22': {'naraḥ': 1},
+            '2.26': {'tvam': 1}, '2.27': {'tvam': 1}, '2.29': {'anyaḥ': 2},
+            '2.30': {'tvam': 1}, '2.33': {'tvam': 1}, '2.34': {'bhūtāni': 1},
+            '2.35': {'mahārathāḥ': 1}, '2.36': {'ahitāḥ': 1}, '2.42': {'avipaścitaḥ': 1},
+            '2.43': {'kriyā': 1}, '2.51': {'manīṣiṇaḥ': 1}, '2.58': {'kūrmaḥ': 1},
+            '2.60': {'indriyāṇi': 1}, '2.67': {'manaḥ': 1}, '2.70': {'kāmakāmī': 1},
+            '3.09': {'karma': 1}, '3.11': {'devāḥ': 1}, '3.12': {'devāḥ': 1, 'yajña': 1},
+            '3.21': {'janaḥ': 1}, '3.25': {'vidvān': 1}, '3.26': {'vidvān': 1},
+            '3.29': {'guṇa': 1}, '3.35': {'dharmaḥ': 1},
+            '4.10': {'bahavaḥ': 1}, '4.26': {'anye': 2}, '4.27': {'jñāna': 1},
+            '4.30': {'yajña': 1}, '4.34': {'tattvadarśinaḥ': 1}, '4.41': {'jñāna': 1},
+            '5.04': {'paṇḍitāḥ': 1}, '5.08': {'tattvavit': 1}, '5.11': {'yoginaḥ': 1},
+            '5.16': {'jñānam': 1}, '5.17': {'jñāna': 1}, '5.18': {'paṇḍitāḥ': 1},
+            '5.24': {'yogī': 1}, '5.25': {'ṛṣayaḥ': 1}, '6.10': {'yogī': 1},
+            '6.15': {'yogī': 1}, '6.28': {'yogī': 1}, '7.21': {'bhaktaḥ': 1},
+            '7.25': {'yogamāyā': 1}, '9.09': {'karmāṇi': 1}, '9.10': {'prakṛtiḥ': 1},
+            '9.24': {'te': 1}, '10.02': {'maharṣayaḥ': 1}, '10.13': {'ṛṣayaḥ': 1},
+            '10.14': {'dānavāḥ': 1}, '10.15': {'svayam': 1}, '11.20': {'ekena': 1},
+            '11.44': {'pitā': 1, 'sakhā': 1, 'priyaḥ': 1}, '11.49': {'prītamanāḥ': 1},
+            '11.52': {'devāḥ': 1}, '13.21': {'puruṣaḥ': 1}, '13.33': {'raviḥ': 1, 'kṣetrī': 1},
+            '14.05': {'guṇāḥ': 1}, '14.09': {'sattvam': 1, 'rajaḥ': 1, 'tamaḥ': 1},
+            '14.14': {'dehabhṛt': 1}, '14.19': {'draṣṭā': 1}, '14.20': {'dehī': 1},
+            '14.23': {'guṇāḥ': 1}, '15.06': {'pāvakaḥ': 1}, '15.07': {'aṁśaḥ': 1},
+            '15.08': {'īśvaraḥ': 1}, '15.10': {'vimūḍhāḥ': 1, 'jñānacakṣuṣaḥ': 1},
+            '15.11': {'yoginaḥ': 1}, '16.05': {'sampat': 1, 'āsurī': 1, 'sampadam': 0},
+            '16.07': {'āsurāḥ': 1}, '16.10': {'mada': 1}, '16.18': {'krodham': 1},
+            '16.22': {'naraḥ': 1}, '16.24': {'śāstram': 1}, '18.10': {'tyāgī': 1},
+            '18.15': {'naraḥ': 1}, '18.16': {'sati': 1}, '18.45': {'naraḥ': 1},
+            '18.46': {'mānavaḥ': 1}, '18.59': {'ahaṅkāram': 1, 'prakṛtiḥ': 1},
+            '18.75': {'svayam': 1},
+        }
+        for verse_id, forms in reviewed.items():
+            rows = [r for f in self.verses[verse_id]['flow'] for r in f.get('words', [])]
+            for form, expected_marked in forms.items():
+                matches = [r for r in rows if r[1] == form]
+                with self.subTest(verse=verse_id, form=form):
+                    self.assertEqual(sum('ले' in r[3] for r in matches), expected_marked)
+
+    def test_4_26_some_and_others_are_distinguished_in_the_glosses(self):
+        rows = [r for f in self.verses['4.26']['flow'] for r in f.get('words', []) if r[1] == 'anye']
+        self.assertEqual([r[2:] for r in rows], [
+            ['some', 'केहीले', 'कुछ'],
+            ['others', 'अरूले', 'अन्य'],
+        ])
+
+    def test_6_08_realization_gloss_uses_the_literal_locative(self):
+        row = next(r for f in self.verses['6.08']['flow'] for r in f.get('words', []) if r[1] == 'vijñāna')
+        self.assertEqual(row[2:], ['and realization', 'साक्षात्कारमा', 'साक्षात्कार में'])
+
+    def test_16_05_second_endowment_is_not_the_ergative_subject(self):
+        row = next(r for f in self.verses['16.05']['flow'] for r in f.get('words', []) if r[1] == 'sampadam')
+        self.assertEqual(row[2:], ['the endowment', 'सम्पत्ति', 'सम्पदा'])
+        self.assertIn('दैवी सम्पत्ति लिएर जन्मेका', self.verses['16.05']['lits']['ne'])
+
+    def test_17_03_faith_compound_matches_its_literal(self):
+        row = next(r for f in self.verses['17.03']['flow'] for r in f.get('words', []) if r[1] == 'śraddhāmayaḥ')
+        self.assertEqual(row[2:], ['made of faith', 'श्रद्धाले बनेको', 'श्रद्धा से बना'])
+
+    def test_1_02_teacher_gloss_matches_the_approach_phrase(self):
+        rows = {r[1]: r for f in self.verses['1.02']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरुकहाँ', 'गुरु के पास'])
+        self.assertEqual(rows['pāṇḍava'][2:], ['of the Pāṇḍavas', 'पाण्डव', 'पांडव'])
+        self.assertIn('गुरुकहाँ पुगे', self.verses['1.02']['lits']['ne'])
+        self.assertIn('गुरु के पास पहुँचे', self.verses['1.02']['lits']['hi'])
+
+    def test_1_03_instrumental_agents_match_both_literals(self):
+        rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा', 'पुत्र'])
+        self.assertEqual(rows['śiṣyeṇa'][2:], ['the disciple', 'शिष्यले', 'शिष्य ने'])
+        self.assertIn('छोरा', self.verses['1.03']['lits']['ne'])
+        self.assertIn('शिष्यले युद्धका लागि सजाएका', self.verses['1.03']['lits']['ne'])
+        self.assertIn('पुत्र', self.verses['1.03']['lits']['hi'])
+        self.assertIn('शिष्य — ने युद्ध के लिए सजाई', self.verses['1.03']['lits']['hi'])
+
+    def test_1_19_patronymic_names_the_sons_in_all_languages(self):
+        row = next(r for f in self.verses['1.19']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrāṇām')
+        self.assertEqual(row[2:], ['of the sons of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराहरूका', 'धृतराष्ट्र के पुत्रों का'])
+        self.assertIn('धृतराष्ट्रका छोराहरूको हृदय', self.verses['1.19']['lits']['ne'])
+
+    def test_1_22_mayā_and_kaiḥ_saha_match_each_language_clause(self):
+        rows = {r[1]: r for f in self.verses['1.22']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['mayā'][2:], ['I', 'मैले', 'मुझे'])
+        self.assertEqual(rows['kaiḥ'][2:], ['whom', 'कस', 'किस'])
+        self.assertEqual(rows['saha'][2:], ['with', 'सँग', 'से'])
+        self.assertIn('मैले कससँग लड्नुपर्छ', self.verses['1.22']['lits']['ne'])
+        self.assertIn('मुझे किससे लड़ना है', self.verses['1.22']['lits']['hi'])
+
+    def test_1_23_dhartarashtra_patronymic_in_nepali(self):
+        row = next(r for f in self.verses['1.23']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrasya')
+        self.assertEqual(row[2:], ['of the son of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराको', 'धृतराष्ट्र के पुत्र का'])
+
+    def test_1_29_possessive_agrees_with_plural_limbs(self):
+        row = next(r for f in self.verses['1.29']['flow'] for r in f.get('words', []) if r[1] == 'mama')
+        self.assertEqual(row[2:], ['my', 'मेरा', 'मेरे'])
+        self.assertIn('मेरा अङ्गहरू', self.verses['1.29']['lits']['ne'])
+
+    def test_1_40_locative_clause_is_read_as_the_literals_do(self):
+        verses = [r for f in self.verses['1.40']['flow'] for r in f.get('words', [])]
+        kula = [r for r in verses if r[1] == 'kula']
+        kṣaye = next(r for r in verses if r[1] == 'kṣaye')
+        self.assertEqual([r[2:] for r in kula], [['family', 'कुल', 'कुल'], ['family', 'कुल', 'कुल']])
+        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाश हुँदा', 'नष्ट होने पर'])
+
+    def test_1_42_people_led_to_hell_take_their_contextual_case(self):
+        rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['ghnānām'][2:], ['destroyers', 'घातीहरूलाई', 'घातियों को'])
+        self.assertEqual(rows['kulasya'][2:], ['the family', 'कुललाई', 'कुल को'])
+        self.assertEqual(rows['narakāya'][2:], ['to hell', 'नरकतर्फ', 'नरक की ओर'])
+        self.assertIn('कुलघातीहरूलाई र कुललाई नै नरकतर्फ', self.verses['1.42']['lits']['ne'])
+        self.assertIn('कुलघातियों को और कुल को ही नरक की ओर', self.verses['1.42']['lits']['hi'])
+
+    def test_1_43_instrumental_cause_uses_bata_not_ergative_le(self):
+        row = next(r for f in self.verses['1.43']['flow'] for r in f.get('words', []) if r[1] == 'doṣaiḥ')
+        self.assertEqual(row[2:], ['by the faults', 'दोषहरूबाट', 'दोषों से'])
+        self.assertIn('दोषहरूबाट', self.verses['1.43']['lits']['ne'])
+
+    def test_2_05_motive_phrase_has_one_postposition(self):
+        rows = {r[1]: r for f in self.verses['2.05']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['artha'][2:], ['for wealth', 'धन', 'धन'])
+        self.assertEqual(rows['kāmān'][2:], ['and desires', 'र कामनाका निम्ति', 'और कामनाओं के लिए'])
+        self.assertIn('धन र कामनाका निम्ति', self.verses['2.05']['lits']['ne'])
+        self.assertIn('धन और कामनाओं के लिए', self.verses['2.05']['lits']['hi'])
+
+    def test_2_06_standing_phrase_matches_the_literals(self):
+        row = next(r for f in self.verses['2.06']['flow'] for r in f.get('words', []) if r[1] == 'avasthitāḥ')
+        self.assertEqual(row[2:], ['standing', 'उभिएका', 'खड़े'])
+
+    def test_2_08_my_senses_drying_up_are_one_phrase(self):
+        rows = {r[1]: r for f in self.verses['2.08']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['mama'][2:], ['my', 'मेरा', 'मेरी'])
+        self.assertEqual(rows['indriyāṇām'][2:], ['senses', 'इन्द्रियहरू', 'इन्द्रियों को'])
+        self.assertEqual(rows['ādhipatyam'][2:], ['sovereignty', 'प्रभुत्व', 'प्रभुत्व'])
+        self.assertIn('मेरा इन्द्रियहरू सुकाउने', self.verses['2.08']['lits']['ne'])
+        self.assertIn('मेरी इन्द्रियों को सुखाने', self.verses['2.08']['lits']['hi'])
+
+    def test_3_02_demonstrative_matches_one_thing(self):
+        row = next(r for f in self.verses['3.02']['flow'] for r in f.get('words', []) if r[1] == 'tat')
+        self.assertEqual(row[2:], ['that', 'त्यो', 'वह'])
+
+    def test_3_06_mind_phrase_matches_literal_locative(self):
+        row = next(r for f in self.verses['3.06']['flow'] for r in f.get('words', []) if r[1] == 'manasā')
+        self.assertEqual(row[2:], ['in mind', 'मनमा', 'मन में'])
+
+    def test_3_10_wish_fulfilling_cow_and_dative_form_one_phrase(self):
+        rows = {r[1]: r for f in self.verses['3.10']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['vaḥ'][2:], ['for you', 'तिमीहरूका लागि', 'तुम्हारे लिए'])
+        self.assertEqual(rows['iṣṭa'][2:], ['wishes', 'इच्छाहरू', 'इच्छाओं को'])
+        self.assertEqual(rows['kāmadhuk'][2:], ['fulfilling cow', 'पूरा गर्ने कामधेनु', 'पूरा करने वाली कामधेनु'])
+        self.assertIn('कामधेनु होस्', self.verses['3.10']['lits']['ne'])
+        self.assertIn('इच्छापूर्ति करने वाली कामधेनु', self.verses['3.10']['lits']['hi'])
+
+    def test_case_relations_read_as_the_literals_do(self):
+        expected = {
+            ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृतिबाट', 'प्रकृति से'],
+            ('3.12', 'yajña', 0): ['by sacrifice', 'यज्ञले', 'यज्ञ से'],
+            ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रियमा', 'इन्द्रियों में'],
+            ('3.17', 'ātma', 0): ['in the Self', 'आत्मामा', 'आत्मा में'],
+            ('3.17', 'ātma', 1): ['with the Self', 'आत्मामा', 'आत्मा में'],
+            ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्पराबाट', 'परम्परा से'],
+            ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
+            ('4.23', 'jñāna', 0): ['in knowledge', 'ज्ञानमा', 'ज्ञान में'],
+            ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग द्वारा'],
+            ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञानबाट', 'अज्ञान से'],
+            ('5.18', 'vidyā', 0): ['learning', 'विद्या र', 'विद्या और'],
+        }
+        for (verse_id, form, occurrence), expected_gloss in expected.items():
+            rows = [r for f in self.verses[verse_id]['flow'] for r in f.get('words', []) if r[1] == form]
+            with self.subTest(verse=verse_id, form=form, occurrence=occurrence):
+                self.assertEqual(rows[occurrence][2:], expected_gloss)
+
     def test_4_06_manifest_wording_across_languages(self):
         verse = self.verses['4.06']
         self.assertIn('manifest myself', verse['lits']['en'])

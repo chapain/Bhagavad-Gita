@@ -50,6 +50,10 @@ redundant modifier/appositive case postpositions in 6.19 (यतचित्त�
 Amended 2026-12-09 by the full-book Nepali alignment sweep: fixed 1sg nasal
 छैनँ in 2.09 literal, ergative -ले in 2.71 literal, and opening/closing
 quotation marks in 18.53 paraphrase.
+
+Amended 2026-12-12 by anvaya-order phrase review: in 2.06, changed the
+contextually locative “stand before us” gloss from स्थित to उभिएका / खड़े,
+matching the complete Nepali/Hindi literals.
 """
 import json
 from pathlib import Path

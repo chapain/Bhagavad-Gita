@@ -290,6 +290,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # whole-book row-to-literal lexical-overlap census is now 957.
 # Source cross-check follow-up: 4.06 now says "having brought under control"
 # and 18.17/18.43 literals echo their corrected row senses (957 → 958).
+# 2026-12-12, anvaya-order checks in 2.08 and 3.02 brought "sovereignty" and
+# "that" into literal alignment; 3.10 "wishes" is a semantic match for literal
+# "desires" but the lexical-overlap counter does not recognize it, while 1.40's
+# contextual "when destroyed" no longer overlaps literal "destruction". The
+# net measured census after those changes is unchanged at 958.
 ROW_LITERAL_CENSUS = 958
 
 

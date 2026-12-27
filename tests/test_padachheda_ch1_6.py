@@ -380,7 +380,7 @@ REVIEWED = json.loads(r'''{
           "अन्ये",
           "anye",
           "others",
-          "अरूहरू",
+          "अरूले",
           "अन्य"
         ]
       ]
