@@ -27,8 +27,8 @@ Changes are selective, principally in Nepali and Hindi:
   guṇas, and destruction of knowledge and discernment. 3.13 आत्म means
   “one's own/self” in the compound आत्मकारणात्; the gloss now reflects that.
 - Existing nuanced readings, including 1.10 and 2.05, remain unchanged.
-  **4.42** is outside this batch; the suggested अज्ञान (बाट) / अज्ञान (से)
-  belongs in the next batch, after checking its full compound and context.
+  A later context check of 4.42 confirmed the instrumental “born of ignorance”
+  in the literal; its Nepali/Hindi glosses now read `अज्ञानबाट / अज्ञान से`.
 
 ## Chapters 4–6
 

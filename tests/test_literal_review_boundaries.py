@@ -149,10 +149,11 @@ class LiteralReviewBoundaries(unittest.TestCase):
             '2.35': {'mahārathāḥ': 1}, '2.36': {'ahitāḥ': 1}, '2.42': {'avipaścitaḥ': 1},
             '2.43': {'kriyā': 1}, '2.51': {'manīṣiṇaḥ': 1}, '2.58': {'kūrmaḥ': 1},
             '2.60': {'indriyāṇi': 1}, '2.67': {'manaḥ': 1}, '2.70': {'kāmakāmī': 1},
-            '3.11': {'devāḥ': 1}, '3.12': {'devāḥ': 1, 'yajña': 1}, '3.21': {'janaḥ': 1},
-            '3.25': {'vidvān': 1}, '3.26': {'vidvān': 1}, '3.35': {'dharmaḥ': 1},
+            '3.09': {'karma': 1}, '3.11': {'devāḥ': 1}, '3.12': {'devāḥ': 1, 'yajña': 1},
+            '3.21': {'janaḥ': 1}, '3.25': {'vidvān': 1}, '3.26': {'vidvān': 1},
+            '3.29': {'guṇa': 1}, '3.35': {'dharmaḥ': 1},
             '4.10': {'bahavaḥ': 1}, '4.26': {'anye': 2}, '4.27': {'jñāna': 1},
-            '4.34': {'tattvadarśinaḥ': 1}, '4.41': {'jñāna': 1},
+            '4.30': {'yajña': 1}, '4.34': {'tattvadarśinaḥ': 1}, '4.41': {'jñāna': 1},
             '5.04': {'paṇḍitāḥ': 1}, '5.08': {'tattvavit': 1}, '5.11': {'yoginaḥ': 1},
             '5.16': {'jñānam': 1}, '5.17': {'jñāna': 1}, '5.18': {'paṇḍitāḥ': 1},
             '5.24': {'yogī': 1}, '5.25': {'ṛṣayaḥ': 1}, '6.10': {'yogī': 1},
@@ -166,7 +167,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
             '14.14': {'dehabhṛt': 1}, '14.19': {'draṣṭā': 1}, '14.20': {'dehī': 1},
             '14.23': {'guṇāḥ': 1}, '15.06': {'pāvakaḥ': 1}, '15.07': {'aṁśaḥ': 1},
             '15.08': {'īśvaraḥ': 1}, '15.10': {'vimūḍhāḥ': 1, 'jñānacakṣuṣaḥ': 1},
-            '15.11': {'yoginaḥ': 1}, '16.05': {'sampat': 1, 'āsurī': 1, 'sampadam': 1},
+            '15.11': {'yoginaḥ': 1}, '16.05': {'sampat': 1, 'āsurī': 1, 'sampadam': 0},
             '16.07': {'āsurāḥ': 1}, '16.10': {'mada': 1}, '16.18': {'krodham': 1},
             '16.22': {'naraḥ': 1}, '16.24': {'śāstram': 1}, '18.10': {'tyāgī': 1},
             '18.15': {'naraḥ': 1}, '18.16': {'sati': 1}, '18.45': {'naraḥ': 1},
@@ -179,6 +180,45 @@ class LiteralReviewBoundaries(unittest.TestCase):
                 matches = [r for r in rows if r[1] == form]
                 with self.subTest(verse=verse_id, form=form):
                     self.assertEqual(sum('ले' in r[3] for r in matches), expected_marked)
+
+    def test_4_26_some_and_others_are_distinguished_in_the_glosses(self):
+        rows = [r for f in self.verses['4.26']['flow'] for r in f.get('words', []) if r[1] == 'anye']
+        self.assertEqual([r[2:] for r in rows], [
+            ['some', 'केहीले', 'कुछ'],
+            ['others', 'अरूले', 'अन्य'],
+        ])
+
+    def test_6_08_realization_gloss_uses_the_literal_locative(self):
+        row = next(r for f in self.verses['6.08']['flow'] for r in f.get('words', []) if r[1] == 'vijñāna')
+        self.assertEqual(row[2:], ['and realization', 'साक्षात्कारमा', 'साक्षात्कार में'])
+
+    def test_16_05_second_endowment_is_not_the_ergative_subject(self):
+        row = next(r for f in self.verses['16.05']['flow'] for r in f.get('words', []) if r[1] == 'sampadam')
+        self.assertEqual(row[2:], ['the endowment', 'सम्पत्ति', 'सम्पदा'])
+        self.assertIn('दैवी सम्पत्ति लिएर जन्मेका', self.verses['16.05']['lits']['ne'])
+
+    def test_17_03_faith_compound_matches_its_literal(self):
+        row = next(r for f in self.verses['17.03']['flow'] for r in f.get('words', []) if r[1] == 'śraddhāmayaḥ')
+        self.assertEqual(row[2:], ['made of faith', 'श्रद्धाले बनेको', 'श्रद्धा से बना'])
+
+    def test_case_relations_read_as_the_literals_do(self):
+        expected = {
+            ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृतिबाट', 'प्रकृति से'],
+            ('3.12', 'yajña', 0): ['by sacrifice', 'यज्ञले', 'यज्ञ से'],
+            ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रियमा', 'इन्द्रियों में'],
+            ('3.17', 'ātma', 0): ['in the Self', 'आत्मामा', 'आत्मा में'],
+            ('3.17', 'ātma', 1): ['with the Self', 'आत्मामा', 'आत्मा में'],
+            ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्पराबाट', 'परम्परा से'],
+            ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
+            ('4.23', 'jñāna', 0): ['in knowledge', 'ज्ञानमा', 'ज्ञान में'],
+            ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग द्वारा'],
+            ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञानबाट', 'अज्ञान से'],
+            ('5.18', 'vidyā', 0): ['learning', 'विद्या र', 'विद्या और'],
+        }
+        for (verse_id, form, occurrence), expected_gloss in expected.items():
+            rows = [r for f in self.verses[verse_id]['flow'] for r in f.get('words', []) if r[1] == form]
+            with self.subTest(verse=verse_id, form=form, occurrence=occurrence):
+                self.assertEqual(rows[occurrence][2:], expected_gloss)
 
     def test_4_06_manifest_wording_across_languages(self):
         verse = self.verses['4.06']
