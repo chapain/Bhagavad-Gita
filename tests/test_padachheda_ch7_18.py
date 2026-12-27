@@ -195,9 +195,9 @@ REVIEWED = json.loads(r'''{
       ]
     ],
     "lits": {
-      "en": "He whose mind is free from ego, whose intellect is not stained — though he slays these worlds, he slays not, nor is bound.",
-      "ne": "जसको मन अहंकाररहित छ, जसको बुद्धि लिप्त छैन — उसले यी लोकहरूलाई मारे पनि, ऊ मार्दैन, न बाँधिन्छ।",
-      "hi": "जिसका मन अहंकार से रहित है, जिसकी बुद्धि लिप्त नहीं है — वह इन लोकों को मारकर भी नहीं मारता, और न बँधता है।"
+      "en": "One whose egoistic notion of “I am the doer” is absent, and whose intellect is unstained — even if he slays these worlds, he does not truly slay, nor is he bound.",
+      "ne": "जसमा ‘म कर्ता हुँ’ भन्ने अहंकारयुक्त धारणा छैन र जसको बुद्धि लिप्त छैन — उसले यी लोकहरूलाई मारे पनि, ऊ वास्तवमा मार्दैन, न बाँधिन्छ।",
+      "hi": "जिसमें ‘मैं कर्ता हूँ’ की अहंकारयुक्त धारणा नहीं है और जिसकी बुद्धि लिप्त नहीं है — वह इन लोकों को मारकर भी वास्तव में नहीं मारता, न बँधता है।"
     },
     "flow_text": [
       [

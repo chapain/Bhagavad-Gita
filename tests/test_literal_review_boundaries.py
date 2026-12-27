@@ -82,6 +82,9 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('manifest myself', verse['lits']['en'])
         self.assertIn('म प्रकट हुन्छु', verse['lits']['ne'])
         self.assertIn('मैं प्रकट होता हूँ', verse['lits']['hi'])
+        self.assertIn('brought my own prakṛti under control', verse['lits']['en'])
+        self.assertIn('प्रकृतिलाई वशमा राखेर', verse['lits']['ne'])
+        self.assertIn('प्रकृति को वश में करके', verse['lits']['hi'])
         row = next(r for f in verse['flow'] for r in f['words'] if r[0] == 'सम्भवामि')
         self.assertEqual(row[2:], ['I manifest, appear', 'म प्रकट हुन्छु', 'मैं प्रकट होता हूँ'])
 
