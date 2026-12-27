@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-26, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-27, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -239,7 +239,7 @@ want them to survive a regeneration.
 |  | 4.03 | I teach this ancient yoga to you, devotee and friend | This same ancient yoga is declared to you by me today, because you are my devotee and friend — truly, this is the supreme secret. | ☐ | ☐ | ☐ |
 |  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
 |  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
-|  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — resorting to my own prakṛti, I manifest myself through my own māyā. | ☐ | ☐ | ☐ |
+|  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — having brought my own prakṛti under control, I manifest myself through my own māyā. | ☐ | ☐ | ☐ |
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I manifest myself. | ☐ | ☐ | ☐ |
 |  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good, for the destruction of the evil-doers, for the establishment of dharma, I take birth age after age. | ☐ | ☐ | ☐ |
 |  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he is not born again; he comes to me, O Arjuna. | ☐ | ☐ | ☐ |
@@ -794,7 +794,7 @@ want them to survive a regeneration.
 |  | 18.14 | Ground, agent, instruments, efforts and providence | — the seat, the agent, the instruments of various kinds, the various separate efforts, and destiny, the fifth. | ☐ | ☐ | ☐ |
 |  | 18.15 | Five causes underlie action of body, speech and mind | Whatever action a man undertakes with body, speech or mind — rightly or wrongly — these five are its causes. | ☐ | ☐ | ☐ |
 |  | 18.16 | Seeing the Self alone as the doer is mistaken | That being so, he who — wrong-minded and with imperfect understanding — sees the Self alone as the agent, does not truly see. | ☐ | ☐ | ☐ |
-|  | 18.17 | Ego-free, he neither kills nor is bound | He whose mind is free from ego, whose intellect is not stained — though he slays these worlds, he slays not, nor is bound. | ☐ | ☐ | ☐ |
+|  | 18.17 | Ego-free, he neither kills nor is bound | One whose egoistic notion of “I am the doer” is absent, and whose intellect is unstained — even if he slays these worlds, he does not truly slay, nor is he bound. | ☐ | ☐ | ☐ |
 |  | 18.18 | Action: three prompting factors and three constituents | Knowledge, the known and the knower — the threefold impulse to action; the instrument, the act and the agent — the threefold aggregate of action. | ☐ | ☐ | ☐ |
 |  | 18.19 | Knowledge, action, agent: threefold by the guṇas | Knowledge, action and agent are declared threefold by the distinction of the guṇas — hear them as they are in the enumeration of the guṇas. | ☐ | ☐ | ☐ |
 |  | 18.20 | Sāttvic knowledge sees the undivided in all beings | That knowledge by which one sees one imperishable being in all beings, undivided in the divided — know that as sāttvic. | ☐ | ☐ | ☐ |
@@ -820,7 +820,7 @@ want them to survive a regeneration.
 |  | 18.40 | No being on earth or among gods is free of guṇas | There is no being on earth, nor among the gods in heaven, free from these three guṇas born of prakṛti. | ☐ | ☐ | ☐ |
 |  | 18.41 | The fourfold duties are divided by innate nature | The duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are divided according to the qualities born of their own nature, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 18.42 | The brāhmaṇa’s duty, born of his nature | Tranquillity, self-control, austerity, purity, patience, uprightness, knowledge, wisdom and faith — the duty of the brāhmaṇa, born of his nature. | ☐ | ☐ | ☐ |
-|  | 18.43 | The kṣatriya’s duty, born of his nature | Valour, splendour, fortitude, skill, not fleeing in battle, generosity and lordship — the duty of the kṣatriya, born of his nature. | ☐ | ☐ | ☐ |
+|  | 18.43 | The kṣatriya’s duty, born of his nature | Valour, splendour, fortitude, skill, not fleeing in battle, generosity, and the capacity to govern — the kṣatriya’s natural duty. | ☐ | ☐ | ☐ |
 |  | 18.44 | Vaiśya: farming, cattle, trade; śūdra: service | Agriculture, cattle-rearing and trade — the duty of the vaiśya, born of his nature; and service — the duty of the śūdra, also born of his nature. | ☐ | ☐ | ☐ |
 |  | 18.45 | Delighting in one’s own duty brings perfection | Devoted to his own duty, a man attains perfection — hear how one who delights in his own work attains perfection. | ☐ | ☐ | ☐ |
 |  | 18.46 | Worship by duty of the all-pervading brings perfection | Worshipping, through his own duty, the source of all beings, by whom all this is pervaded — a man attains perfection. | ☐ | ☐ | ☐ |

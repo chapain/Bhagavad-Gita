@@ -2656,9 +2656,9 @@
                     [
                       "भावः",
                       "bhāvaḥ",
-                      "sense of ego",
-                      "अहंकारको भाव",
-                      "अहंकार का भाव"
+                      "notion",
+                      "धारणा",
+                      "धारणा"
                     ]
                   ]
                 },
@@ -2779,14 +2779,14 @@
                 }
               ],
               "lits": {
-                "en": "He whose mind is free from ego, whose intellect is not stained — though he slays these worlds, he slays not, nor is bound.",
-                "ne": "जसको मन अहंकाररहित छ, जसको बुद्धि लिप्त छैन — उसले यी लोकहरूलाई मारे पनि, ऊ मार्दैन, न बाँधिन्छ।",
-                "hi": "जिसका मन अहंकार से रहित है, जिसकी बुद्धि लिप्त नहीं है — वह इन लोकों को मारकर भी नहीं मारता, और न बँधता है।"
+                "en": "One whose egoistic notion of “I am the doer” is absent, and whose intellect is unstained — even if he slays these worlds, he does not truly slay, nor is he bound.",
+                "ne": "जसमा ‘म कर्ता हुँ’ भन्ने अहंकारयुक्त धारणा छैन र जसको बुद्धि लिप्त छैन — उसले यी लोकहरूलाई मारे पनि, ऊ वास्तवमा मार्दैन, न बाँधिन्छ।",
+                "hi": "जिसमें ‘मैं कर्ता हूँ’ की अहंकारयुक्त धारणा नहीं है और जिसकी बुद्धि लिप्त नहीं है — वह इन लोकों को मारकर भी वास्तव में नहीं मारता, न बँधता है।"
               },
               "paras": {
-                "en": "“One free of ego, with an unstained intellect — even killing these people, he kills nothing and is not bound.”",
-                "ne": "“जो अहंकाररहित छ, जसको बुद्धि निष्कलङ्क छ — यी मानिसहरूलाई मारे पनि, ऊ केही मार्दैन, र बाँधिँदैन।”",
-                "hi": "“जो अहंकार-रहित है, जिसकी बुद्धि निष्कलंक है — इन लोगों को मारकर भी वह कुछ नहीं मारता, और नहीं बँधता।”"
+                "en": "“Free of the notion ‘I am the doer’ and with an unstained intellect — even while killing these beings, he does not truly slay or become bound.”",
+                "ne": "“‘म कर्ता हुँ’ भन्ने अहंकारयुक्त धारणाबाट मुक्त र निष्कलङ्क बुद्धि भएको व्यक्ति — यी प्राणीहरूलाई मारे पनि, वास्तवमा मार्दैन र बाँधिँदैन।”",
+                "hi": "“‘मैं कर्ता हूँ’ की अहंकारयुक्त धारणा से मुक्त और निष्कलंक बुद्धि वाला व्यक्ति — इन प्राणियों को मारकर भी वास्तव में नहीं मारता और बँधता नहीं।”"
               },
               "anvaya": "यस्य अहङ्कृतः भावः न, यस्य बुद्धिः न लिप्यते, सः इमान् लोकान् हत्वा अपि न हन्ति न निबध्यते।",
               "anvaya_iast": "yasya ahaṅkṛtaḥ bhāvaḥ na, yasya buddhiḥ na lipyate, saḥ imān lokān hatvā api na hanti na nibadhyate."
@@ -6713,9 +6713,9 @@
             "hi": "क्षत्रिय का स्वभावजन्य कर्म"
           },
           "descs": {
-            "en": "Valor, splendor, firmness, skill, not fleeing in battle, generosity, and leadership are the natural duties of a kṣatriya.",
-            "ne": "शौर्य, तेज, धैर्य, दक्षता, युद्धमा नभाग्नु, दान र ईश्वरभाव क्षत्रियका स्वभावजन्य कर्म हुन्।",
-            "hi": "शौर्य, तेज, धैर्य, दक्षता, युद्ध में न भागना, दान और ईश्वरभाव क्षत्रिय के स्वभावजन्य कर्म हैं।"
+            "en": "Valor, splendor, firmness, skill, not fleeing in battle, generosity, and the capacity to govern are the natural duties of a kṣatriya.",
+            "ne": "शौर्य, तेज, धैर्य, दक्षता, युद्धमा नभाग्नु, दान र शासन गर्ने सामर्थ्य क्षत्रियका स्वभावजन्य कर्म हुन्।",
+            "hi": "शौर्य, तेज, धैर्य, दक्षता, युद्ध में न भागना, दान और शासन करने का सामर्थ्य क्षत्रिय के स्वभावजन्य कर्म हैं।"
           },
           "sutras": [
             {
@@ -6811,9 +6811,9 @@
                     [
                       "ईश्वरभावः",
                       "īśvarabhāvaḥ",
-                      "leadership",
-                      "नेतृत्व",
-                      "नेतृत्व"
+                      "capacity to govern",
+                      "शासन गर्ने सामर्थ्य",
+                      "शासन करने का सामर्थ्य"
                     ],
                     [
                       "च",
@@ -6855,14 +6855,14 @@
                 }
               ],
               "lits": {
-                "en": "Valour, splendour, fortitude, skill, not fleeing in battle, generosity and lordship — the duty of the kṣatriya, born of his nature.",
-                "ne": "शौर्य, तेज, धैर्य, दक्षता, युद्धमा नभाग्नु, दान र स्वामित्व — स्वभावबाट जन्मेको क्षत्रियको कर्तव्य।",
-                "hi": "शौर्य, तेज, धृति, दाक्ष्य, युद्ध में न भागना, दान और ईश्वर-भाव — स्वभाव से उत्पन्न क्षत्रिय का कर्तव्य।"
+                "en": "Valour, splendour, fortitude, skill, not fleeing in battle, generosity, and the capacity to govern — the kṣatriya’s natural duty.",
+                "ne": "शौर्य, तेज, धैर्य, दक्षता, युद्धमा नभाग्नु, दान र शासन गर्ने सामर्थ्य — क्षत्रियको स्वाभाविक कर्तव्य।",
+                "hi": "शौर्य, तेज, धृति, दक्षता, युद्ध में न भागना, दान और शासन करने का सामर्थ्य — क्षत्रिय का स्वाभाविक कर्तव्य।"
               },
               "paras": {
-                "en": "“Courage, brilliance, firmness, skill, not retreating in battle, generosity, and leadership — these are the natural duties of a warrior.”",
-                "ne": "“साहस, तेज, दृढता, निपुणता, युद्धमा पछि नहट्नु, उदारता र नेतृत्व — यी योद्धाका स्वाभाविक कर्तव्य हुन्।”",
-                "hi": "“साहस, तेज, दृढ़ता, निपुणता, रण में न हटना, उदारता और नेतृत्व — ये योद्धा के स्वाभाविक कर्तव्य हैं।”"
+                "en": "“Valor, brilliance, firmness, skill, not retreating in battle, generosity, and the capacity to govern — these are the natural duties of a kṣatriya.”",
+                "ne": "“साहस, तेज, दृढता, निपुणता, युद्धमा पछि नहट्नु, उदारता र शासन गर्ने सामर्थ्य — यी क्षत्रियका स्वाभाविक कर्तव्य हुन्।”",
+                "hi": "“साहस, तेज, दृढ़ता, निपुणता, रण में न हटना, उदारता और शासन करने का सामर्थ्य — ये क्षत्रिय के स्वाभाविक कर्तव्य हैं।”"
               },
               "anvaya": "शौर्यं, तेजः, धृतिः, दाक्ष्यं, युद्धे च अपि अपलायनं, दानम्, ईश्वरभावः च — स्वभावजं क्षात्रं कर्म।",
               "anvaya_iast": "śauryaṃ, tejaḥ, dhṛtiḥ, dākṣyaṃ, yuddhe ca api apalāyanaṃ, dānam, īśvarabhāvaḥ ca — svabhāvajaṃ kṣātraṃ karma."

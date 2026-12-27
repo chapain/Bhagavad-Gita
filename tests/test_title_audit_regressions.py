@@ -484,7 +484,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "3.22": {"me": ["for me", "मेरा निम्ति", "मेरे लिए"]},
             "3.28": {"matvā": ["having understood", "बुझेर", "समझकर"]},
             "3.39": {"pūreṇa": ["to satisfy", "सन्तुष्ट गर्न", "तृप्त करना"]},
-            "4.06": {"adhiṣṭhāya": ["resorting to", "आश्रय लिएर", "आश्रय लेकर"]},
+            "4.06": {"adhiṣṭhāya": ["having controlled", "वशमा राखेर", "वश में करके"]},
             "4.38": {"pavitram": ["purifying", "पवित्र गर्ने", "पवित्र करने वाला"]},
             "5.15": {"tena": ["thereby", "त्यसैले", "इसी से"]},
             "6.14": {"matparaḥ": ["devoted to me", "मप्रति समर्पित", "मेरे प्रति समर्पित"]},
@@ -504,9 +504,14 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "15.11": {"akṛtātmānaḥ": ["the undisciplined", "आत्मसंयम नगरेका", "आत्म-संयम न करने वाले"]},
             "15.15": {"apohanam": ["forgetting", "विस्मृति", "विस्मरण"]},
             "18.02": {"kāmyānām": ["desire-motivated", "कामनाप्रेरित", "कामना-प्रेरित"]},
-            "18.17": {"bhāvaḥ": ["sense of ego", "अहंकारको भाव", "अहंकार का भाव"]},
+            "18.17": {
+                "ahaṁkṛtaḥ": ["egoistic", "अहंकारयुक्त", "अहंकारयुक्त"],
+                "bhāvaḥ": ["notion", "धारणा", "धारणा"],
+            },
             "18.42": {"vijñānam": ["realization", "अनुभूति", "अनुभूति"]},
-            "18.43": {"īśvarabhāvaḥ": ["leadership", "नेतृत्व", "नेतृत्व"]},
+            "18.43": {
+                "īśvarabhāvaḥ": ["capacity to govern", "शासन गर्ने सामर्थ्य", "शासन करने का सामर्थ्य"]
+            },
             "18.48": {"sahajam": ["natural", "स्वाभाविक", "स्वाभाविक"]},
             "18.75": {"yogeśvarāt": ["from the Lord of yoga", "योगेश्वरबाट", "योगेश्वर से"]},
             "18.78": {"nītiḥ": ["prudence", "सुनीति", "सुनीति"]},

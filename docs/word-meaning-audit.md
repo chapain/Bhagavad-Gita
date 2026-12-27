@@ -21,10 +21,10 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 | 2.35 | `yeṣām` | by whom / जसले / जिनके द्वारा | Restored the agent relation in the clause “highly regarded by whom.” |
 | 2.47 | `bhūḥ` | be / बन / बन | With the preceding negative particle, these forms support the natural imperative “do not become / न बन / मत बन.” |
 | 3.01 | `te`, `matā` | by you / तपाईंको दृष्टिमा / आपकी दृष्टि में; considered / मानिएको / मानी गई | Preserved the English by-agent used by the verse’s literal; Nepali and Hindi express the same relation naturally as “in your view.” |
-| 3.22 | `me` | for me / मेरा निम्ति / मेरे लिए | The phrase means there is nothing that needs doing *for me* in the three worlds. Expanded Nepali/Hindi forms make the case relationship explicit. |
+| 3.22 | `me` | for me / मेरा निम्ति / मेरे लिए | The phrase means there is nothing that needs doing *for me* in the three worlds. The established Nepali `आ`-form before `निम्ति` preserves the case relation naturally. |
 | 3.28 | `matvā` | having understood / बुझेर / समझकर | In context, the knower understands that the guṇas act among the guṇas; “thinking” was less precise. |
 | 3.39 | `pūreṇa` | to satisfy / सन्तुष्ट गर्न / तृप्त करना | With `duḥ` (“hard/difficult”), the compound now reads naturally as “hard to satisfy.” |
-| 4.06 | `adhiṣṭhāya` | resorting to / आश्रय लिएर / आश्रय लेकर | In “resorting to my own prakṛti,” this absolutive marks taking one’s own nature as the basis for manifestation; the trilingual rows and literal now align. |
+| 4.06 | `adhiṣṭhāya` | having controlled / वशमा राखेर / वश में करके | Śaṅkara glosses `adhiṣṭhāya` here as `vaśīkṛtya` (“having brought under control”); this fits the verse’s relation to the Lord’s own prakṛti and the established translations. The earlier “resorting to” gloss was too weak for this context. |
 | 4.38 | `pavitram` | purifying / पवित्र गर्ने / पवित्र करने वाला | Knowledge is described as the unsurpassed purifier; these forms complete “nothing here is as purifying as knowledge” naturally in all three languages. |
 | 5.15 | `tena` | thereby / त्यसैले / इसी से | The instrumental demonstrative links knowledge being veiled by ignorance to beings’ delusion; “thereby” preserves that causal connection instead of a bare “that.” |
 | 6.14 | `matparaḥ` | devoted to me / मप्रति समर्पित / मुझमें तत्पर | With the preceding “yoked one should sit,” this phrase expresses devotion to the speaker; the Nepali and Hindi glosses now make that relation explicit. |
@@ -45,14 +45,26 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 | 9.29 | `me` | to me / मलाई / मुझे | In “none is hateful or dear to me,” the pronoun is the experiencer/recipient. The previous possessives made the phrase awkward when assembled. |
 | 12.02 | `me` | by me / मद्वारा / मेरे द्वारा | In `te me yuktatamā matāḥ`, `me` marks the speaker as the one who deems the devotees most united. Removed an irrelevant alternate gloss that conflicted with the passive `matāḥ` construction. |
 | 18.02 | `kāmyānām` | desire-motivated / कामनाप्रेरित / कामना-प्रेरित | Here the compound describes actions motivated by specific desires, not merely actions someone happens to desire. |
-| 18.17 | `bhāvaḥ` | sense of ego / अहंकारको भाव / अहंकार का भाव | With `ahaṃkṛtaḥ`, it refers to the sense or disposition of ego, not simply “the mind”; the phrase concerns freedom from egoistic agency. |
+| 18.17 | `ahaṃkṛtaḥ`, `bhāvaḥ` | egoistic / अहंकारयुक्त / अहंकारयुक्त; notion / धारणा / धारणा | Śaṅkara explicitly explains the phrase as a `bhāva` or notion characterized by “I am the doer” (`ahaṃ kartā`). Assigning “sense of ego” to `bhāvaḥ` duplicated the ego sense already carried by `ahaṃkṛtaḥ` and obscured the phrase’s doership meaning. |
 | 18.42 | `vijñānam` | realization / अनुभूति / अनुभूति | In the paired list `jñānam, vijñānam`, “realization” conveys experiential or realized knowledge and avoids reading Nepali/Hindi `विज्ञान` as modern science. |
-| 18.43 | `īśvarabhāvaḥ` | leadership / नेतृत्व / नेतृत्व | Among the kṣatriya qualities, this means leadership or command, not ownership (“स्वामित्व”) or a divine state. |
+| 18.43 | `īśvarabhāvaḥ` | capacity to govern / शासन गर्ने सामर्थ्य / शासन करने का सामर्थ्य | Śaṅkara explains this as manifestation of lordly power toward those to be governed; Rāmānuja describes the capacity to govern others. “Leadership” was too broad for this specific quality. |
 | 18.48 | `sahajam` | natural / स्वाभाविक / स्वाभाविक | The phrase refers to one's innate/natural work; “born with oneself” was an awkward literal gloss. |
 | 18.75 | `yogeśvarāt` | from the Lord of yoga / योगेश्वरबाट / योगेश्वर से | The ablative form explicitly means “from”; this aligns its gloss with the neighboring `kṛṣṇāt` (“from Kṛṣṇa”) and the verse's syntax. |
 | 18.78 | `nītiḥ` | prudence / सुनीति / सुनीति | In the closing benediction, the word means sound judgment or right policy/conduct; “wisdom” is too general, while `सुनीति` makes the positive sense explicit. |
 
 These corrections are pinned in `tests/test_title_audit_regressions.py` in all three languages. The completed, verse-specific 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 were reviewed in all three languages, verse by verse, against Sanskrit phrase groups and full literals. Only the context-verified corrections above were applied; other grammatical, context-compatible glosses were retained.
+
+## Source cross-check follow-up
+
+The post-audit review compared the affected Sanskrit phrases with attributed translations and traditional commentaries in the [Gita project’s translation dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/translation.json) and [commentary dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/commentary.json). These named renderings were used as corroboration alongside the Sanskrit, not as substitutes for parsing it.
+
+Three corrections were refined after that check:
+
+- **4.06 `adhiṣṭhāya`:** Śaṅkara’s commentary explicitly explains it as `vaśīkṛtya` (“having brought under control”); Swami Tejomayananda similarly renders the phrase as keeping prakṛti under one’s control. The earlier “resorting to” gloss and literal were therefore changed to “having controlled / वशमा राखेर / वश में करके.”
+- **18.17 `ahaṃkṛtaḥ bhāvaḥ`:** Śaṅkara parses `bhāvaḥ` as `bhāvanā/pratyaya` and explains the whole phrase as the notion “I am the doer.” Swami Adidevananda likewise translates “the notion of ‘I am the doer’.” The row split is now `egoistic` + `notion` (`अहंकारयुक्त` + `धारणा` in Nepali and Hindi); the literal makes that sense explicit. The earlier `bhāvaḥ = sense of ego` duplicated the ego meaning and was not the best word-by-word split.
+- **18.43 `īśvarabhāvaḥ`:** Śaṅkara explains it as manifestation of lordly power toward those governed; Rāmānuja describes the capacity to govern. The standard translation records also use “lordliness/regality” and `स्वामीभाव`. The more specific gloss is now “capacity to govern / शासन गर्ने सामर्थ्य / शासन करने का सामर्थ्य,” and the literal translations match it.
+
+The rest of the reviewed corrections were retained after comparison with the Sanskrit context and the cited translation records. The Chapter 18 corrections and these follow-up refinements are regression-pinned; 4.06 now also has literal-level regression coverage.
 
 ## Candidate-screen handling
 

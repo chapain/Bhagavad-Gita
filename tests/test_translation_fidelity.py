@@ -288,7 +288,9 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # than the existing literal wording; reread the changed rows, measured 956.
 # Chapters 16–18 gloss repairs were reread against the literals; the measured
 # whole-book row-to-literal lexical-overlap census is now 957.
-ROW_LITERAL_CENSUS = 957
+# Source cross-check follow-up: 4.06 now says "having brought under control"
+# and 18.17/18.43 literals echo their corrected row senses (957 → 958).
+ROW_LITERAL_CENSUS = 958
 
 
 def _fold_diacritics(word):
@@ -1645,6 +1647,23 @@ class ChapterThirteenToEighteenReviewRegressions(unittest.TestCase):
         self.assertIn("for those who have not renounced", en)
         self.assertIn("renouncers never receive them", en)
         self.assertNotIn("Cling to results", en)
+
+    def test_1817_names_the_egoistic_notion_of_doership(self):
+        verse = load_verse("18.17")
+        rows = {row[1]: row[2:] for row in rows_of(verse)}
+        self.assertEqual(rows["ahaṁkṛtaḥ"], ["egoistic", "अहंकारयुक्त", "अहंकारयुक्त"])
+        self.assertEqual(rows["bhāvaḥ"], ["notion", "धारणा", "धारणा"])
+        self.assertIn("notion of “I am the doer”", verse["lits"]["en"])
+        self.assertIn("‘म कर्ता हुँ’ भन्ने अहंकारयुक्त धारणा", verse["lits"]["ne"])
+        self.assertIn("‘मैं कर्ता हूँ’ की अहंकारयुक्त धारणा", verse["lits"]["hi"])
+
+    def test_1843_explains_ishvarabhava_as_capacity_to_govern(self):
+        verse = load_verse("18.43")
+        row = next(row for row in rows_of(verse) if row[1] == "īśvarabhāvaḥ")
+        self.assertEqual(row[2:], ["capacity to govern", "शासन गर्ने सामर्थ्य", "शासन करने का सामर्थ्य"])
+        self.assertIn("capacity to govern", verse["lits"]["en"])
+        self.assertIn("शासन गर्ने सामर्थ्य", verse["lits"]["ne"])
+        self.assertIn("शासन करने का सामर्थ्य", verse["lits"]["hi"])
 
     def test_1861_does_not_add_a_wheel_or_replace_maya_with_power(self):
         p = load_verse("18.61")["paras"]
