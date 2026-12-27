@@ -241,8 +241,8 @@ want them to survive a regeneration.
 |  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
 |  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — having brought my own prakṛti under control, I manifest myself through my own māyā. | ☐ | ☐ | ☐ |
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I manifest myself. | ☐ | ☐ | ☐ |
-|  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good, for the destruction of the evil-doers, for the establishment of dharma, I take birth age after age. | ☐ | ☐ | ☐ |
-|  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he is not born again; he comes to me, O Arjuna. | ☐ | ☐ | ☐ |
+|  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good people, for the destruction of the evil-doers, for the establishment of dharma, I manifest myself in every age. | ☐ | ☐ | ☐ |
+|  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he does not attain birth again; he attains me, O Arjuna. | ☐ | ☐ | ☐ |
 |  | 4.10 | Taking refuge in me, many attained my state | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
 |  | 4.11 | As people approach me, so I respond; all walk my path | In whatever way people take refuge in me, in that same way I favour them; people follow my path in every way, O Pārtha. | ☐ | ☐ | ☐ |
 |  | 4.12 | Those who want quick fruit worship gods | Those who desire the success of actions worship the gods here; indeed, in this human world success born of action comes quickly. | ☐ | ☐ | ☐ |

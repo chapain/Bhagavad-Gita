@@ -297,7 +297,12 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # net measured census after those changes is unchanged at 958.
 # 2026-12-27: 2.03 gamaḥ now says “yield to,” matching the English literal's
 # “Yield”; the measured ceiling is 957 (958 → 957).
-ROW_LITERAL_CENSUS = 957
+# 2026-12-27 Chapter 4 review and literal/paraphrase alignment: the 4.08
+# literal now shares “manifest” with sambhavāmi, and both 4.09 literals carry
+# “attain” for the two eti rows. The measured ceiling is therefore 955
+# (958 → 955 after the aligned literal edits); the 4.11 favour wording remains
+# aligned and does not change the count.
+ROW_LITERAL_CENSUS = 955
 
 
 def _fold_diacritics(word):
