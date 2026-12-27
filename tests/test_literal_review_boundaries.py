@@ -202,10 +202,20 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertEqual(row[2:], ['made of faith', 'श्रद्धाले बनेको', 'श्रद्धा से बना'])
 
     def test_1_02_teacher_gloss_matches_the_approach_phrase(self):
-        row = next(r for f in self.verses['1.02']['flow'] for r in f.get('words', []) if r[1] == 'ācāryam')
-        self.assertEqual(row[2:], ['the teacher', 'गुरुकहाँ', 'गुरु के पास'])
+        rows = {r[1]: r for f in self.verses['1.02']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरुकहाँ', 'गुरु के पास'])
+        self.assertEqual(rows['pāṇḍava'][2:], ['of the Pāṇḍavas', 'पाण्डव', 'पांडव'])
         self.assertIn('गुरुकहाँ पुगे', self.verses['1.02']['lits']['ne'])
         self.assertIn('गुरु के पास पहुँचे', self.verses['1.02']['lits']['hi'])
+
+    def test_1_03_instrumental_agents_match_both_literals(self):
+        rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोराले', 'पुत्र ने'])
+        self.assertEqual(rows['śiṣyeṇa'][2:], ['by the disciple', 'शिष्यले', 'शिष्य ने'])
+        self.assertIn('छोरा', self.verses['1.03']['lits']['ne'])
+        self.assertIn('शिष्यले युद्धका लागि सजाएका', self.verses['1.03']['lits']['ne'])
+        self.assertIn('पुत्र', self.verses['1.03']['lits']['hi'])
+        self.assertIn('शिष्य — ने युद्ध के लिए सजाई', self.verses['1.03']['lits']['hi'])
 
     def test_case_relations_read_as_the_literals_do(self):
         expected = {

@@ -4,12 +4,13 @@
 
 Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be mentally reordered into a natural reading of that verse. Review is contextual: Sanskrit form, phrase grouping, and the complete trilingual literal are evidence; matching strings across verses is not a correctness rule.
 
-**Status: initial contextual audit and targeted ergative-marker follow-up completed.** Chapters 1–18 (700 verses) received the initial English, Nepali, and Hindi contextual review against Sanskrit phrase groups and full literals. A later cross-check found repeated case-marker omissions in split glosses, so the initial completion statement was too strong. The follow-up checked Nepali `ले` and Hindi `ने` candidate matches across all 700 verses, contextually reviewed the hits, corrected clear omissions, and pinned the corrections. This targeted sweep does not certify that every possible lexical or grammatical issue has been eliminated. Chapters 16–18 were reviewed verse by verse in the initial pass. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
+**Status: review is ongoing; no corpus-wide completion claim.** An earlier pass recorded initial coverage of all 700 verses, and targeted follow-ups have corrected specific contextual and case-marker issues. Subsequent rechecks—including the teacher phrase in 1.02 and instrumental-agent forms in 1.03—have continued to uncover clear errors, so that earlier coverage is not proof that every row was correctly reviewed. Continue checking each verse's Sanskrit, grouped glosses, and full English, Nepali, and Hindi literals; keep confirmed fixes and open review separate. Passing regression tests verifies only the encoded expectations, not the correctness of every gloss. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
 
 ## Context-verified corrections
 
 | Verse(s) | IAST form(s) | Contextual correction (EN / NE / HI) | Why |
 |---|---|---|---|
+| 1.02–1.03 | `pāṇḍava`; `ācāryam`; `putreṇa`; `śiṣyeṇa` | Pāṇḍava / पाण्डव / पांडव; the teacher / गुरुकहाँ / गुरु के पास; by the son / छोराले / पुत्र ने; by the disciple / शिष्यले / शिष्य ने | Replaced parenthetical case hints for “Pāṇḍava army” with a direct adjective, matched `ācāryam` to the approach phrase in the Nepali/Hindi literals, and used agentive forms for the son and disciple who array the army. This is a further correction found during rechecking, not evidence that Chapter 1 is now fully audited. |
 | 1.04 | `bhīma`, `samāḥ` | Bhīma / भीम / भीम; equal to / सरह / के समान | Removed the duplicated “equal” from the Hindi name gloss; now the relation is carried by `samāḥ`, so the phrase can be assembled as “equal to Bhīma and Arjuna.” |
 | 1.07 | `bravīmi` | I tell / भन्छु / बताता हूँ | Hindi “बोलता हूँ” meant “I speak”; in this context the verb is “I tell/name them to you.” |
 | 1.21, 1.24, 2.10 | `senayoḥ`, `ubhayoḥ`, `madhye` | of the armies / सेनाको / सेनाओं के; both / दुवै / दोनों; in the midst / बीचमा / बीच | Removed overlapping “of the two armies” + “of both” glosses. The rows now reassemble as “in the midst of both armies” / “दुवै सेनाको बीचमा” / “दोनों सेनाओं के बीच.” |
@@ -56,7 +57,7 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 | 18.75 | `yogeśvarāt` | from the Lord of yoga / योगेश्वरबाट / योगेश्वर से | The ablative form explicitly means “from”; this aligns its gloss with the neighboring `kṛṣṇāt` (“from Kṛṣṇa”) and the verse's syntax. |
 | 18.78 | `nītiḥ` | prudence / सुनीति / सुनीति | In the closing benediction, the word means sound judgment or right policy/conduct; “wisdom” is too general, while `सुनीति` makes the positive sense explicit. |
 
-The original contextual corrections are pinned in `tests/test_title_audit_regressions.py` in all three languages. The completed, verse-specific 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 received a verse-by-verse contextual review in the initial pass. The newly found case-marker issues are tracked separately below; the follow-up sweep is not yet a claim that every grammatical issue in all 700 verses has been eliminated.
+Previously recorded contextual corrections are pinned in `tests/test_title_audit_regressions.py` and other focused regression tests. The 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 were included in the earlier pass, but—as the 1.02 and 1.03 rechecks demonstrate—this history does not establish that every row in those chapters or elsewhere is correct. Newly found issues are added as confirmed corrections; review remains open.
 
 ## Source cross-check follow-up
 
