@@ -210,12 +210,89 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_03_instrumental_agents_match_both_literals(self):
         rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोराले', 'पुत्र ने'])
-        self.assertEqual(rows['śiṣyeṇa'][2:], ['by the disciple', 'शिष्यले', 'शिष्य ने'])
+        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा', 'पुत्र'])
+        self.assertEqual(rows['śiṣyeṇa'][2:], ['the disciple', 'शिष्यले', 'शिष्य ने'])
         self.assertIn('छोरा', self.verses['1.03']['lits']['ne'])
         self.assertIn('शिष्यले युद्धका लागि सजाएका', self.verses['1.03']['lits']['ne'])
         self.assertIn('पुत्र', self.verses['1.03']['lits']['hi'])
         self.assertIn('शिष्य — ने युद्ध के लिए सजाई', self.verses['1.03']['lits']['hi'])
+
+    def test_1_19_patronymic_names_the_sons_in_all_languages(self):
+        row = next(r for f in self.verses['1.19']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrāṇām')
+        self.assertEqual(row[2:], ['of the sons of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराहरूका', 'धृतराष्ट्र के पुत्रों का'])
+        self.assertIn('धृतराष्ट्रका छोराहरूको हृदय', self.verses['1.19']['lits']['ne'])
+
+    def test_1_22_mayā_and_kaiḥ_saha_match_each_language_clause(self):
+        rows = {r[1]: r for f in self.verses['1.22']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['mayā'][2:], ['I', 'मैले', 'मुझे'])
+        self.assertEqual(rows['kaiḥ'][2:], ['whom', 'कस', 'किस'])
+        self.assertEqual(rows['saha'][2:], ['with', 'सँग', 'से'])
+        self.assertIn('मैले कससँग लड्नुपर्छ', self.verses['1.22']['lits']['ne'])
+        self.assertIn('मुझे किससे लड़ना है', self.verses['1.22']['lits']['hi'])
+
+    def test_1_23_dhartarashtra_patronymic_in_nepali(self):
+        row = next(r for f in self.verses['1.23']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrasya')
+        self.assertEqual(row[2:], ['of the son of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराको', 'धृतराष्ट्र के पुत्र का'])
+
+    def test_1_29_possessive_agrees_with_plural_limbs(self):
+        row = next(r for f in self.verses['1.29']['flow'] for r in f.get('words', []) if r[1] == 'mama')
+        self.assertEqual(row[2:], ['my', 'मेरा', 'मेरे'])
+        self.assertIn('मेरा अङ्गहरू', self.verses['1.29']['lits']['ne'])
+
+    def test_1_40_locative_clause_is_read_as_the_literals_do(self):
+        verses = [r for f in self.verses['1.40']['flow'] for r in f.get('words', [])]
+        kula = [r for r in verses if r[1] == 'kula']
+        kṣaye = next(r for r in verses if r[1] == 'kṣaye')
+        self.assertEqual([r[2:] for r in kula], [['family', 'कुल', 'कुल'], ['family', 'कुल', 'कुल']])
+        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाश हुँदा', 'नष्ट होने पर'])
+
+    def test_1_42_people_led_to_hell_take_their_contextual_case(self):
+        rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['ghnānām'][2:], ['destroyers', 'घातीहरूलाई', 'घातियों को'])
+        self.assertEqual(rows['kulasya'][2:], ['the family', 'कुललाई', 'कुल को'])
+        self.assertEqual(rows['narakāya'][2:], ['to hell', 'नरकतर्फ', 'नरक की ओर'])
+        self.assertIn('कुलघातीहरूलाई र कुललाई नै नरकतर्फ', self.verses['1.42']['lits']['ne'])
+        self.assertIn('कुलघातियों को और कुल को ही नरक की ओर', self.verses['1.42']['lits']['hi'])
+
+    def test_1_43_instrumental_cause_uses_bata_not_ergative_le(self):
+        row = next(r for f in self.verses['1.43']['flow'] for r in f.get('words', []) if r[1] == 'doṣaiḥ')
+        self.assertEqual(row[2:], ['by the faults', 'दोषहरूबाट', 'दोषों से'])
+        self.assertIn('दोषहरूबाट', self.verses['1.43']['lits']['ne'])
+
+    def test_2_05_motive_phrase_has_one_postposition(self):
+        rows = {r[1]: r for f in self.verses['2.05']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['artha'][2:], ['for wealth', 'धन', 'धन'])
+        self.assertEqual(rows['kāmān'][2:], ['and desires', 'र कामनाका निम्ति', 'और कामनाओं के लिए'])
+        self.assertIn('धन र कामनाका निम्ति', self.verses['2.05']['lits']['ne'])
+        self.assertIn('धन और कामनाओं के लिए', self.verses['2.05']['lits']['hi'])
+
+    def test_2_06_standing_phrase_matches_the_literals(self):
+        row = next(r for f in self.verses['2.06']['flow'] for r in f.get('words', []) if r[1] == 'avasthitāḥ')
+        self.assertEqual(row[2:], ['standing', 'उभिएका', 'खड़े'])
+
+    def test_2_08_my_senses_drying_up_are_one_phrase(self):
+        rows = {r[1]: r for f in self.verses['2.08']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['mama'][2:], ['my', 'मेरा', 'मेरी'])
+        self.assertEqual(rows['indriyāṇām'][2:], ['senses', 'इन्द्रियहरू', 'इन्द्रियों को'])
+        self.assertEqual(rows['ādhipatyam'][2:], ['sovereignty', 'प्रभुत्व', 'प्रभुत्व'])
+        self.assertIn('मेरा इन्द्रियहरू सुकाउने', self.verses['2.08']['lits']['ne'])
+        self.assertIn('मेरी इन्द्रियों को सुखाने', self.verses['2.08']['lits']['hi'])
+
+    def test_3_02_demonstrative_matches_one_thing(self):
+        row = next(r for f in self.verses['3.02']['flow'] for r in f.get('words', []) if r[1] == 'tat')
+        self.assertEqual(row[2:], ['that', 'त्यो', 'वह'])
+
+    def test_3_06_mind_phrase_matches_literal_locative(self):
+        row = next(r for f in self.verses['3.06']['flow'] for r in f.get('words', []) if r[1] == 'manasā')
+        self.assertEqual(row[2:], ['in mind', 'मनमा', 'मन में'])
+
+    def test_3_10_wish_fulfilling_cow_and_dative_form_one_phrase(self):
+        rows = {r[1]: r for f in self.verses['3.10']['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows['vaḥ'][2:], ['for you', 'तिमीहरूका लागि', 'तुम्हारे लिए'])
+        self.assertEqual(rows['iṣṭa'][2:], ['wishes', 'इच्छाहरू', 'इच्छाओं को'])
+        self.assertEqual(rows['kāmadhuk'][2:], ['fulfilling cow', 'पूरा गर्ने कामधेनु', 'पूरा करने वाली कामधेनु'])
+        self.assertIn('कामधेनु होस्', self.verses['3.10']['lits']['ne'])
+        self.assertIn('इच्छापूर्ति करने वाली कामधेनु', self.verses['3.10']['lits']['hi'])
 
     def test_case_relations_read_as_the_literals_do(self):
         expected = {

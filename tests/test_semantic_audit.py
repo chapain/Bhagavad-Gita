@@ -199,7 +199,9 @@ REVIEWED_SAME_GLOSS = {
     ("1.31", ("अनुपश्यामि", "पश्यामि"), "i see"),
     ("1.35", ("कृते", "हेतोः"), "for the sake of"),
     ("1.42", ("एव", "हि"), "indeed"),
-    ("1.42", ("कुल", "कुलस्य"), "of the family"),
+    # 1.22 uses अहम् for seeing and मया for the separate obligation to fight;
+    # both become an explicit English "I" in their distinct clauses.
+    ("1.22", ("अहम्", "मया"), "i"),
     ("1.45", ("अहो", "बत"), "alas"),
     ("2.03", ("न", "मा"), "not"),
     ("2.05", ("तु", "हि"), "indeed"),
