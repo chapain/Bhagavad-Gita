@@ -283,7 +283,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
             ('2.16', 'अन्तः'): 'the truth (conclusion)',
             ('3.29', 'कर्मसु'): 'in actions',
             ('3.39', 'अनलेन'): 'by fire (like fire here)',
-            ('4.11', 'भजामि'): 'I favour, I receive',
+            ('4.11', 'भजामि'): 'I favour',
             ('5.07', 'सर्वभूतात्मभूतात्मा'): 'whose self has become the self of all beings',
             ('6.09', 'सुहृत्'): 'well-wisher',
             ('6.09', 'द्वेष्य'): 'one who is hated',
