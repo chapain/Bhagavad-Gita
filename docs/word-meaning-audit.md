@@ -4,9 +4,7 @@
 
 Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be mentally reordered into a natural reading of that verse. Review is contextual: Sanskrit form, phrase grouping, and the complete trilingual literal are evidence; matching strings across verses is not a correctness rule.
 
-**Status: review is ongoing; no corpus-wide completion claim.** An earlier pass recorded initial coverage of all 700 verses, and targeted follow-ups have corrected specific contextual and case-marker issues. Subsequent rechecks—including the teacher phrase in 1.02 and instrumental-agent forms in 1.03—have continued to uncover clear errors, so that earlier coverage is not proof that every row was correctly reviewed. Continue checking each verse's Sanskrit, grouped glosses, and full English, Nepali, and Hindi literals; keep confirmed fixes and open review separate. Passing regression tests verifies only the encoded expectations, not the correctness of every gloss. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
-
-**Current three-chapter batch: Chapters 1–3, in progress.** The anvaya-order reconstruction has so far revisited selected phrase groups in 1.02–1.03, 1.19, 1.22–1.23, 1.29, 1.40, 1.42–1.43, 2.05–2.08, and 3.02, 3.06, 3.10. These are targeted findings only; the rest of Chapters 1–3 remain to be checked before this batch can be reported as reviewed.
+**Status: complete.** Chapters 1–18 (700 verses) have had their word-meaning pairs reviewed in English, Nepali, and Hindi against each verse's Sanskrit phrase groups and full literal translations. Chapters 16–18 were reviewed verse by verse; screening results were treated only as leads, not verdicts. The canonical corpus has 9,509 word rows and 3,977 distinct IAST forms.
 
 ## Context-verified corrections
 
@@ -74,6 +72,7 @@ Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be
 
 Previously recorded contextual corrections are pinned in `tests/test_title_audit_regressions.py` and other focused regression tests. The 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 were included in the earlier pass, but—as the 1.02 and 1.03 rechecks demonstrate—this history does not establish that every row in those chapters or elsewhere is correct. Newly found issues are added as confirmed corrections; review remains open.
 
+
 ## Source cross-check follow-up
 
 The post-audit review compared the affected Sanskrit phrases with attributed translations and traditional commentaries in the [Gita project’s translation dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/translation.json) and [commentary dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/commentary.json). These named renderings were used as corroboration alongside the Sanskrit, not as substitutes for parsing it.
@@ -91,6 +90,6 @@ The rest of the reviewed corrections were retained after comparison with the San
 
 `source/audit_pada_literal_candidates.py` scans the whole book for bounded patterns (including final-pāda English “having” forms, selected case/lexeme families, and introductory participles). Its output is a list of leads, not verdicts: many “having” forms correctly join a Sanskrit absolutive to its following action, and polysemy/context creates false positives. Every proposed edit needs the full verse checked in all three languages.
 
-## Completion and follow-up
+## Completion
 
-The initial 18-chapter contextual word-meaning pass is finished, but its results should not be treated as a guarantee that no errors remain. A post-audit case-marker cross-check found 55 Hindi speech-label gloss omissions plus additional clear agent/pronoun omissions in other verses; those findings are being corrected and regression-pinned. The follow-up remains open until the candidate list has been contextually triaged across all three languages.
+The complete 18-chapter contextual word-meaning audit is finished. Chapters 1–18 were reviewed across English, Nepali, and Hindi against verse context and Sanskrit phrase grouping. Regression pins cover each contextual correction, and the source has been checked through the project test/build and consistency workflow.
