@@ -773,6 +773,28 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
                 self.assertFalse(VERSES["4.40"]["lits"][lang].startswith(connector))
                 self.assertNotIn(connector, VERSES["4.40"]["paras"][lang])
 
+    def test_4_35_atho_means_and_also(self):
+        # atho is the additive connective in ātmani atho mayi: “in the Self
+        # and also in me,” not a temporal “and then.”
+        self.assertEqual(row("4.35", "atho")[2:], ["and also", "अनि", "और"])
+        self.assertIn("and also in me", VERSES["4.35"]["lits"]["en"])
+
+    def test_4_39_tatpara_refers_to_that_knowledge(self):
+        # tat refers back to jñānam; the paraphrases should not replace that
+        # referent with the broader word “goal.”
+        self.assertEqual(row("4.39", "tatparaḥ")[2:], [
+            "intent on it, devoted to it", "त्यसमा तत्पर", "उसी में तत्पर",
+        ])
+        self.assertEqual(VERSES["4.39"]["paras"], {
+            "en": "“One who has faith, devotion to that knowledge, and mastery of the senses gains wisdom — and soon after gaining wisdom, finds supreme peace.”",
+            "ne": "“जसमा श्रद्धा, ज्ञानप्रति समर्पण, र इन्द्रियमाथि विजय छ — उसले ज्ञान पाउँछ र त्यसपछि छिट्टै परम शान्तिमा पुग्छ।”",
+            "hi": "“जिसमें श्रद्धा, ज्ञान के प्रति समर्पण, और इन्द्रियों पर विजय है — वह ज्ञान पाता है; और ज्ञान पाकर शीघ्र ही परम शान्ति तक पहुँचता है।”",
+        })
+        for lang in ("en", "ne", "hi"):
+            with self.subTest(lang=lang):
+                self.assertNotIn("goal", VERSES["4.39"]["paras"][lang])
+                self.assertNotIn("लक्ष्य", VERSES["4.39"]["paras"][lang])
+
 
 if __name__ == "__main__":
     unittest.main()
