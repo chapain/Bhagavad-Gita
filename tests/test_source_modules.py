@@ -131,7 +131,7 @@ class SourceModuleContractTests(unittest.TestCase):
             self.assertIsNone(match,
                               f"{path.name} must mutate shared state through App.session.update")
 
-    def test_audio_urls_cover_chapters_one_four_and_five(self):
+    def test_audio_urls_cover_chapters_one_three_four_and_five(self):
         import re
 
         reader = (SOURCE / "js" / "50-reader.js").read_text(encoding="utf-8")
@@ -139,6 +139,7 @@ class SourceModuleContractTests(unittest.TestCase):
         self.assertIsNotNone(match, "reader must declare the supported verse-audio range")
         verse_pattern = re.compile(match.group(1))
         expected = [f"1.{verse:02d}" for verse in range(1, 48)]
+        expected += [f"3.{verse:02d}" for verse in range(1, 44)]
         expected += [f"4.{verse:02d}" for verse in range(1, 43)]
         expected += [f"5.{verse:02d}" for verse in range(1, 30)]
         actual = [f"{chapter}.{verse:02d}"

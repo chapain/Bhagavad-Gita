@@ -232,7 +232,7 @@ function fillModal(){
   closeWordPeek(); peekPointerEnd(); PEEK_LONG = false;
   const ch = DATA[state.chapter], t = ch.themes[state.theme];
   const {s, part} = App.library.entryAt(t, state.idx);
-  const audioFile = /^(?:1\.(?:0[1-9]|[1-3]\d|4[0-7])|4\.(?:0[1-9]|[1-3]\d|4[0-2])|5\.(?:0[1-9]|[1-2]\d))$/.test(s.n) ? `${s.n}.m4a` : '';
+  const audioFile = /^(?:1\.(?:0[1-9]|[1-3]\d|4[0-7])|3\.(?:0[1-9]|[1-3]\d|4[0-3])|4\.(?:0[1-9]|[1-3]\d|4[0-2])|5\.(?:0[1-9]|[1-2]\d))$/.test(s.n) ? `${s.n}.m4a` : '';
   let partIdx = 0; { let acc = 0;
     for(let pi=0; pi<t.parts.length; pi++){ const len = t.parts[pi].sutras.length;
       if(state.idx >= acc && state.idx < acc+len){ partIdx = pi; break; } acc += len; } }
