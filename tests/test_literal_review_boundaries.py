@@ -306,8 +306,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
             ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
             ('4.23', 'jñānāvasthita-cetasaḥ', 0): [
                 'of one whose mind/intellect is established in knowledge',
-                'ज्ञानमा स्थिर चित्त (बुद्धि) भएको व्यक्तिको',
-                'ज्ञान में स्थित चित्त वाले (मनुष्य) के',
+                'ज्ञानमा स्थिर चित्त (बुद्धि) भएको',
+                'ज्ञान में स्थित चित्त (बुद्धि) वाला',
             ],
             ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग द्वारा'],
             ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञानबाट', 'अज्ञान से'],
@@ -336,7 +336,10 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_4_41_uses_atmastha_not_self_control(self):
         self.assertIn('आत्मस्थ व्यक्तिलाई', self.verses['4.41']['lits']['ne'])
         self.assertIn('आत्मस्थ पुरुष को', self.verses['4.41']['lits']['hi'])
-        self.assertIn('आत्मस्थ', next(r for f in self.verses['4.41']['flow'] for r in f['words'] if r[0] == 'आत्मवन्तम्')[3:5])
+        self.assertEqual(
+            next(r for f in self.verses['4.41']['flow'] for r in f['words'] if r[0] == 'आत्मवन्तम्')[3:5],
+            ['आत्मस्थ (व्यक्तिलाई)', 'आत्मस्थ (पुरुष को)'],
+        )
         self.assertIn('self-possessed', self.verses['4.41']['lits']['en'])
 
     def test_6_18_means_well_restrained(self):

@@ -307,7 +307,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # The requested 4.23 compound merge removes the old gata row's unmatched
 # "gone/freed" gloss; the other revised glosses are carried by the literal.
 # Expected census: 953 → 952 (the deferred test run must confirm this).
-ROW_LITERAL_CENSUS = 952
+# Latest Chapter 4 corrections: the 4.23 English literal now carries
+# "performs actions" for ācarataḥ, removing that row's unmatched gloss;
+# 4.22's gain/chance overlap shifts without changing the net count.
+# Measured census: 952 → 951.
+ROW_LITERAL_CENSUS = 951
 
 
 def _fold_diacritics(word):

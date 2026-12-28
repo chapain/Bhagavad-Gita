@@ -66,7 +66,8 @@ class AnvayaTests(unittest.TestCase):
         self.assertIn('भक्तः मे सखा च असि इति', verses[2]['anvaya'])
         self.assertEqual(verses[5]['anvaya'].count('अपि'), 2)
         self.assertIn('ज्ञानावस्थितचेतसः', verses[22]['anvaya'])
-        self.assertIn('ब्रह्मार्पणं', verses[23]['anvaya'])
+        self.assertIn('ब्रह्म अर्पणं, ब्रह्म हविः', verses[23]['anvaya'])
+        self.assertIn('brahma arpaṇaṃ, brahma haviḥ', verses[23]['anvaya_iast'])
         self.assertNotIn('सन्ति', verses[27]['anvaya'])
 
     def test_chapter_five_draft_corrections(self):

@@ -194,15 +194,17 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             for w in flow.get("words", []) if w[1] == "yuge"
         ]
         self.assertEqual(len(yuge_rows), 2)
-        self.assertEqual([r[2] for r in yuge_rows], ["in age", "after age"])
+        self.assertEqual([r[2] for r in yuge_rows], ["age after age", "age after age"])
         for yuge_row in yuge_rows:
-            self.assertEqual(yuge_row[3:], ["युगमा", "युग में"])
+            self.assertEqual(yuge_row[3:], ["युग-युगमा", "युग-युग में"])
         # sambhavāmi is manifestation, not physical birth, in both the
         # complete literal and its paraphrase in every language.
         for field in ("lits", "paras"):
-            self.assertIn("manifest myself in every age", VERSES["4.08"][field]["en"])
+            self.assertIn("manifest myself age after age", VERSES["4.08"][field]["en"])
             self.assertIn("प्रकट हुन्छु", VERSES["4.08"][field]["ne"])
             self.assertIn("प्रकट होता हूँ", VERSES["4.08"][field]["hi"])
+            self.assertIn("युग-युगमा", VERSES["4.08"][field]["ne"])
+            self.assertIn("युग-युग में", VERSES["4.08"][field]["hi"])
         self.assertNotIn("I take birth", VERSES["4.08"]["lits"]["en"])
         self.assertNotIn("I am born", VERSES["4.08"]["paras"]["en"])
         self.assertNotIn("जन्म लिन्छु", VERSES["4.08"]["lits"]["ne"])
@@ -519,7 +521,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
     def test_4_17_gahanā_literal_row_and_paraphrase_agree(self):
         self.assertEqual(VERSES["4.17"]["lits"], {
             "en": "Indeed the nature of action must be understood, and of forbidden action too, and of inaction; the course of action is deep and mysterious.",
-            "ne": "निश्चय नै कर्मको स्वरूप बुझ्नुपर्छ, र विकर्मको पनि, र अकर्मको पनि; कर्मको गति गहिरो र रहस्यमय छ।",
+            "ne": "निश्चय नै कर्मको स्वरूप बुझ्नुपर्ने, र विकर्मको पनि, र अकर्मको पनि; कर्मको गति गहिरो र रहस्यमय छ।",
             "hi": "निश्चय ही कर्म का स्वरूप समझना चाहिए, और विकर्म का भी, और अकर्म का भी; कर्म की गति गहन और रहस्यमय है।",
         })
         self.assertEqual(row("4.17", "gahanā")[2:], [
@@ -546,20 +548,58 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "are free from", "रहित (छन्)", "रहित (हैं)",
         ])
         self.assertEqual(row("4.19", "dagdha")[2:], [
-            "are burnt", "जलेको (छन्)", "जले हुए (हैं)",
+            "are burnt",
+            "जलेका (छन्)",
+            "जले हुए (हैं)",
         ])
         self.assertEqual(row("4.19", "karmāṇam")[2:], [
             "whose actions", "जसका कर्महरू", "जिसके कर्म",
         ])
         self.assertIn("actions are burnt", VERSES["4.19"]["lits"]["en"])
         self.assertIn("कर्महरू ज्ञानाग्निले जलेका", VERSES["4.19"]["lits"]["ne"])
-        self.assertIn("कर्म ज्ञानाग्नि से दग्ध", VERSES["4.19"]["lits"]["hi"])
+        self.assertEqual(VERSES["4.19"]["lits"]["hi"], "जिसके सब आरम्भ इच्छा और संकल्प से रहित हैं, और जिसके कर्म ज्ञानाग्नि से जले हुए हैं — उसे ही ज्ञानी पण्डित कहते हैं।")
 
-    def test_4_18_paraphrases_perform_actions_not_complete_them(self):
-        self.assertIn("सबै कर्म गर्छ", VERSES["4.18"]["paras"]["ne"])
-        self.assertIn("सभी कर्म करता है", VERSES["4.18"]["paras"]["hi"])
+    def test_4_18_paraphrases_use_requested_copular_wording(self):
+        expected = {
+            "en": "“Who sees inaction in action, and who sees action in inaction, is wise among men — yoked, he performs every action.”",
+            "ne": "“कर्ममा अकर्म देख्ने, अकर्ममा कर्म देख्ने — ऊ नै ज्ञानी; योगमा युक्त हो र सबै कर्म गर्ने हो।”",
+            "hi": "“कर्म में अकर्म देखे, अकर्म में कर्म देखे — वही ज्ञानी है; योग में युक्त है और सभी कर्म करने वाला है।”",
+        }
+        for lang, value in expected.items():
+            with self.subTest(language=lang):
+                self.assertEqual(VERSES["4.18"]["paras"][lang], value)
+        self.assertIn("युक्त हो", VERSES["4.18"]["paras"]["ne"])
+        self.assertIn("सबै कर्म गर्ने हो", VERSES["4.18"]["paras"]["ne"])
+        self.assertIn("युक्त है", VERSES["4.18"]["paras"]["hi"])
         self.assertNotIn("सम्पन्न गर्छ", VERSES["4.18"]["paras"]["ne"])
         self.assertNotIn("सिद्ध करता है", VERSES["4.18"]["paras"]["hi"])
+
+    def test_latest_chapter_4_localized_glosses(self):
+        expected = {
+            ("4.17", "gatiḥ", 0): ["गति (छ)", "गति (है)"],
+            ("4.18", "yaḥ", 1): ["जो (देख्छ)", "जो (देखता)"],
+            ("4.18", "yuktaḥ", 0): ["युक्त (हो)", "युक्त (है)"],
+            ("4.18", "kṛtsnakarmakṛt", 0): ["सबै कर्म गर्ने (हो)", "सब कर्म करने वाला (है)"],
+            ("4.19", "dagdha", 0): ["जलेका (छन्)", "जले हुए (हैं)"],
+            ("4.22", "yadṛcchā", 0): ["अनायास (इच्छा बिनाको)", "अनायास (इच्छा के बिना)"],
+            ("4.22", "lābha", 0): ["लाभ (मा)", "लाभ (में)"],
+            ("4.22", "santuṣṭaḥ", 0): ["सन्तुष्ट (रहने)", "संतुष्ट (रहना)"],
+            ("4.22", "vimatsaraḥ", 0): ["डाहरहित (व्यक्ति)", "ईर्ष्या-रहित (व्यक्ति)"],
+            ("4.22", "kṛtvā", 0): ["(कर्म) गरेर", "(कर्म) करके"],
+        }
+        for (ref, iast, occurrence), gloss in expected.items():
+            found = [
+                w for flow in VERSES[ref]["flow"]
+                for w in flow.get("words", []) if w[1] == iast
+            ]
+            with self.subTest(verse=ref, form=iast, occurrence=occurrence):
+                self.assertEqual(found[occurrence][3:], gloss)
+        vyaktiko = [
+            w for flow in VERSES["4.23"]["flow"]
+            for w in flow.get("words", []) if "व्यक्तिको" in w[3]
+        ]
+        self.assertEqual(len(vyaktiko), 1)
+        self.assertEqual(vyaktiko[0][1], "ācarataḥ")
 
     def test_4_21_literals_mean_desireless(self):
         self.assertEqual(VERSES["4.21"]["lits"]["ne"],
@@ -737,12 +777,12 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertIn("कापुरुषता को मत अपना", VERSES["2.03"]["lits"]["hi"])
 
     def test_next_participle_rows_remain_supported(self):
-        # These are retention verdicts after reading each complete verse, not
-        # a blanket replacement of absolutives by a different English form.
+        # These are occurrence-specific verb-row decisions after reading each
+        # complete verse; the 4.22 row reflects the latest owner request.
         expected = {
             ("2.03", "tyaktvā"): ["having abandoned", "त्यागेर", "त्यागकर"],
             ("3.20", "sampaśyan"): ["having regard for", "ध्यान राख्दै", "ध्यान रखते हुए"],
-            ("4.22", "kṛtvā"): ["having done", "गरेर", "करके"],
+            ("4.22", "kṛtvā"): ["having done", "(कर्म) गरेर", "(कर्म) करके"],
             ("5.11", "tyaktvā"): ["having abandoned", "त्यागेर", "त्यागकर"],
             ("5.29", "jñātvā"): ["having known", "जानेर", "जानकर"],
         }
@@ -792,7 +832,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "doubting soul", "सन्देही आत्मा", "सन्देही आत्मा",
         ])
         self.assertEqual(row("4.40", "saṁśayātmanaḥ")[2:], [
-            "of the doubting soul", "सन्देही आत्माको", "सन्देही आत्मा का",
+            "of the doubting soul", "सन्देही आत्माको (निम्ति)", "सन्देही आत्मा का (के लिए)",
         ])
         self.assertEqual(VERSES["4.40"]["lits"], {
             "en": "The ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness.",
