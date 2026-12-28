@@ -40,4 +40,12 @@ The translation audit is tracked separately in `literal-review-2026-11.md`; this
 - **Pāṇinian enclitic placement (8.1.18, 8.1.20–24, 8.1.30, 8.1.72):** Moved all clause-initial, post-vocative, and post-comma `हि` (28 occurrences), `चेत्` (`3.01`), `एव` (`3.22`), `एनम्` (`3.37`), and enclitic pronouns `मे`, dat./gen.sg. `ते`, `नः` to non-initial positions.
 - ***mo ’nusvāraḥ* (Pāṇini 8.3.23):** Replaced `-ं` with `-म्` before vowels (`2.20`, `4.17`, `7.29`, `10.21`, `11.15`, `17.28`) and em-dash pauses (`8.24`, `8.25`, `18.42`), and `-म्` with `-ं` before consonants (`1.46`, `2.12`; `17.23 ओम् तत्` retained per convention).
 - **Aligned `flow` padaccheda rows (4):** `11.22` `उष्मपाः` → `ऊष्मपाः` (`ūṣmapāḥ`), `14.27` `एकान्तिकस्य` → `ऐकान्तिकस्य` (`aikāntikasya`), `15.13` `औषधीः` → `ओषधीः` (`oṣadhīḥ`), and `18.35` `दुर्मेधा` → `दुर्मेधाः` (`durmedhāḥ`, restoring dropped visarga before `ध`).
+
+**2026-12-27 finalization addendum — 4.24:** The sequential pass reconciled the
+older compound-retention note with the replacement reference and the existing
+padaccheda.  The canonical printed `d`/`t` and flow remain unchanged; only the
+analytical `anvaya`/`anvaya_iast` now follows the reference's split
+`ब्रह्म अर्पणम्` / `brahma arpaṇam`.  The established ladle/instrument versus
+oblation distinction is unchanged.  See
+[`chapter-4-finalization-2026-12-27.md`](chapter-4-finalization-2026-12-27.md).
 - **Retained intentional variants:** `6.39` `एतं` (grammatical concord with masc. `संशयम्`, matching Śaṅkara's gloss; `d` prints `एतन्मे`); `7.22` `तस्य आराधनम्` (matches `flow`); `10.41` `तेजोंशसम्भवम्` & `13.13` `सर्वतोक्षिशिरोमुखं` (match printed `d`); `13.12` `अनादिमत् परं ब्रह्म` (matches `flow`); optional *parasavarṇa* nasals (`1.47`/`2.04` `संख्ये`, `संन्यास` vs `सन्न्यास`).

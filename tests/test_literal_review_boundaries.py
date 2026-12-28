@@ -336,7 +336,10 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_4_41_uses_atmastha_not_self_control(self):
         self.assertIn('आत्मस्थ व्यक्तिलाई', self.verses['4.41']['lits']['ne'])
         self.assertIn('आत्मस्थ पुरुष को', self.verses['4.41']['lits']['hi'])
-        self.assertIn('आत्मस्थ', next(r for f in self.verses['4.41']['flow'] for r in f['words'] if r[0] == 'आत्मवन्तम्')[3:5])
+        self.assertEqual(
+            next(r for f in self.verses['4.41']['flow'] for r in f['words'] if r[0] == 'आत्मवन्तम्')[3:5],
+            ['आत्मस्थ (व्यक्तिलाई)', 'आत्मस्थ (पुरुष को)'],
+        )
         self.assertIn('self-possessed', self.verses['4.41']['lits']['en'])
 
     def test_6_18_means_well_restrained(self):

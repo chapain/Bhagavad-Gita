@@ -832,7 +832,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "doubting soul", "सन्देही आत्मा", "सन्देही आत्मा",
         ])
         self.assertEqual(row("4.40", "saṁśayātmanaḥ")[2:], [
-            "of the doubting soul", "सन्देही आत्माको", "सन्देही आत्मा का",
+            "of the doubting soul", "सन्देही आत्माको (निम्ति)", "सन्देही आत्मा का (के लिए)",
         ])
         self.assertEqual(VERSES["4.40"]["lits"], {
             "en": "The ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness.",
