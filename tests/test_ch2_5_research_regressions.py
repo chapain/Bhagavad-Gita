@@ -263,9 +263,11 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             self.assertIn("मुझमें शरण", VERSES["4.10"][field]["hi"])
             self.assertNotIn("मेरो शरण", VERSES["4.10"][field]["ne"])
             self.assertNotIn("मेरी शरण", VERSES["4.10"][field]["hi"])
-        # Keep the Hindi paraphrase's plural/ergative construction coherent:
-        # the plural subject is resumed by उन्होंने before शरण ली.
-        self.assertIn("उन्होंने मुझमें शरण ली", VERSES["4.10"]["paras"]["hi"])
+        # Keep the localized paraphrases in the same present tense as the
+        # English paraphrase, with the plural subject resumed naturally.
+        self.assertIn("ममा शरण लिन्छन्", VERSES["4.10"]["paras"]["ne"])
+        self.assertIn("वे मुझमें शरण लेते हैं", VERSES["4.10"]["paras"]["hi"])
+        self.assertIn("मेरा भाव प्राप्त करते हैं", VERSES["4.10"]["paras"]["hi"])
         self.assertIn("taking refuge in me", VERSES["4.10"]["lits"]["en"])
         self.assertIn("seek refuge in me", VERSES["4.10"]["paras"]["en"])
 
@@ -365,7 +367,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.12", "bhavati")[2:], [
             "comes to be", "हुन्छ", "होता है (होती है)",
         ])
-        # The earlier lexical decisions remain intact beneath the helpers.
+        # The other earlier lexical decisions remain intact beneath the genitive helpers.
         self.assertEqual(row("4.12", "mānuṣe")[2:], [
             "in the human", "मानव", "मनुष्य",
         ])
@@ -373,7 +375,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "born of action", "कर्मबाट जन्मेको", "कर्म से उत्पन्न",
         ])
         self.assertEqual(row("4.12", "devatāḥ")[2:], [
-            "the gods", "देवताहरू", "देवता",
+            "the gods", "देवताहरूको", "देवताओं की",
         ])
 
     def test_4_13_anvaya_order_and_bracketed_readability_helpers(self):
@@ -386,7 +388,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "and actions", "कर्म (को)", "कर्म (के)",
         ])
         self.assertEqual(row("4.13", "api")[2:], [
-            "even", "पनि", "भी (यद्यपि)",
+            "even (though)", "(भए) पनि", "भी (यद्यपि)",
         ])
         self.assertEqual(row("4.13", "akartāram")[2:], [
             "as the non-doer", "अकर्ता (र)", "अकर्ता (और)",
@@ -420,9 +422,10 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertNotIn("वह भी", VERSES["4.14"]["lits"]["hi"])
         # The preceding test pins limpanti; paraphrases were not edited.
 
-    def test_4_14_sprha_nepali_uses_kamana(self):
-        # Nepali कामना matches the literal and is less craving-tinged here.
-        self.assertEqual(row("4.14", "spṛhā")[2:], ["longing", "कामना", "लालसा"])
+    def test_4_14_sprha_uses_kamana_in_nepali_and_hindi(self):
+        # कामना matches the Nepali literal and avoids the greed-tinged
+        # लालसा; English longing already carries the same neutral desire sense.
+        self.assertEqual(row("4.14", "spṛhā")[2:], ["longing", "कामना", "कामना"])
 
     def test_2_43_visesha_matches_the_localized_literal(self):
         # Shlokam and Śaṅkara give “specific/special” for viśeṣa; the existing
@@ -473,6 +476,9 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "hi": "क्या कर्म, क्या अकर्म — यहाँ ज्ञानी भी उलझन में हैं; मैं तुझे वह कर्म बताऊँगा, जिसे जानकर तू अशुभ से मुक्त हो जाएगा।",
         })
         self.assertEqual(row("4.16", "yat")[2:], ["which", "जुन (जसलाई)", "जो (जिसे)"])
+        self.assertEqual(row("4.16", "mohitāḥ")[2:], [
+            "are bewildered", "भ्रमित (छन्)", "भ्रमित (हैं)",
+        ])
         self.assertIn("जसलाई जानेर", VERSES["4.16"]["lits"]["ne"])
         self.assertIn("जिसे जानकर", VERSES["4.16"]["lits"]["hi"])
 
@@ -519,8 +525,35 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.17", "gahanā")[2:], [
             "mysterious, deep", "गहिरो (र रहस्यमय)", "गहन (और रहस्यमय)",
         ])
+        karma_rows = [
+            r for flow in VERSES["4.17"]["flow"]
+            for r in flow.get("words", []) if r[1] == "karmaṇaḥ"
+        ]
+        self.assertEqual(karma_rows[0][2:], [
+            "nature of action", "कर्मको (स्वरूप)", "कर्म का (स्वरूप)",
+        ])
+        self.assertEqual(row("4.17", "vikarmaṇaḥ")[2:], [
+            "nature of forbidden action", "विकर्मको (स्वरूप)", "विकर्म का (स्वरूप)",
+        ])
+        self.assertEqual(row("4.17", "akarmaṇaḥ")[2:], [
+            "nature of inaction", "अकर्मको (स्वरूप)", "अकर्म का (स्वरूप)",
+        ])
         self.assertIn("गहिरो", VERSES["4.17"]["paras"]["ne"])
         self.assertIn("गहिरो र बुझ्न गाह्रो", VERSES["4.17"]["paras"]["ne"])
+
+    def test_4_19_finite_rows_match_the_literals(self):
+        self.assertEqual(row("4.19", "varjitāḥ")[2:], [
+            "are free from", "रहित (छन्)", "रहित (हैं)",
+        ])
+        self.assertEqual(row("4.19", "dagdha")[2:], [
+            "are burnt", "जलेको (छन्)", "जले हुए (हैं)",
+        ])
+        self.assertEqual(row("4.19", "karmāṇam")[2:], [
+            "whose actions", "जसका कर्महरू", "जिसके कर्म",
+        ])
+        self.assertIn("actions are burnt", VERSES["4.19"]["lits"]["en"])
+        self.assertIn("कर्महरू ज्ञानाग्निले जलेका", VERSES["4.19"]["lits"]["ne"])
+        self.assertIn("कर्म ज्ञानाग्नि से दग्ध", VERSES["4.19"]["lits"]["hi"])
 
     def test_4_18_paraphrases_perform_actions_not_complete_them(self):
         self.assertIn("सबै कर्म गर्छ", VERSES["4.18"]["paras"]["ne"])

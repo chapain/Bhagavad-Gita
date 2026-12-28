@@ -248,7 +248,8 @@ def aksaras(text):
     return n
 
 def reconstruct(words):
-    words = [w.replace(" ", "") for w in words]
+    # Hyphens are display typography inside a compound, not Sanskrit sandhi.
+    words = [w.replace(" ", "").replace("-", "") for w in words]
     states = {words[0]}
     for w in words[1:]:
         nxt = set()
