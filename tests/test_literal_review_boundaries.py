@@ -304,7 +304,11 @@ class LiteralReviewBoundaries(unittest.TestCase):
             ('3.17', 'ātma', 1): ['with the Self', 'आत्मामा', 'आत्मा में'],
             ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्पराबाट', 'परम्परा से'],
             ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
-            ('4.23', 'jñāna', 0): ['in knowledge', 'ज्ञानमा', 'ज्ञान में'],
+            ('4.23', 'jñānāvasthita-cetasaḥ', 0): [
+                'of one whose mind/intellect is established in knowledge',
+                'ज्ञानमा स्थिर चित्त (बुद्धि) भएको व्यक्तिको',
+                'ज्ञान में स्थित चित्त वाले (मनुष्य) के',
+            ],
             ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग द्वारा'],
             ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञानबाट', 'अज्ञान से'],
             ('5.18', 'vidyā', 0): ['learning', 'विद्या र', 'विद्या और'],

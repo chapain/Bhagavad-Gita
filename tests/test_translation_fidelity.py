@@ -304,7 +304,10 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # aligned and does not change the count. The later approved 4.02 and 4.03
 # literal alignments removed two row/literal overlaps (955 → 953); the
 # remaining Chapter 4 consistency edits do not move the measured census.
-ROW_LITERAL_CENSUS = 953
+# The requested 4.23 compound merge removes the old gata row's unmatched
+# "gone/freed" gloss; the other revised glosses are carried by the literal.
+# Expected census: 953 → 952 (the deferred test run must confirm this).
+ROW_LITERAL_CENSUS = 952
 
 
 def _fold_diacritics(word):
