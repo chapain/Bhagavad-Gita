@@ -267,7 +267,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         # the plural subject is resumed by उन्होंने before शरण ली.
         self.assertIn("उन्होंने मुझमें शरण ली", VERSES["4.10"]["paras"]["hi"])
         self.assertIn("taking refuge in me", VERSES["4.10"]["lits"]["en"])
-        self.assertIn("taking shelter in me", VERSES["4.10"]["paras"]["en"])
+        self.assertIn("seek refuge in me", VERSES["4.10"]["paras"]["en"])
 
     def test_4_09_anvaya_order_literal_readability(self):
         # The vocative and clauses now follow the anvaya while retaining the
