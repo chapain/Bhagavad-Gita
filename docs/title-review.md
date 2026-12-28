@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-27, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-28, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -235,22 +235,22 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 4.01 | I taught Vivasvān; he taught Manu, who taught Ikṣvāku | The Blessed Lord said: I declared this imperishable yoga to Vivasvān; Vivasvān communicated it to Manu; Manu proclaimed it to Ikṣvāku. | ☐ | ☐ | ☐ |
-|  | 4.02 | Received by royal sages, in time this yoga was lost | Thus received in succession, the royal sages came to know it; but in the long course of time, this yoga was lost, O scorcher of foes. | ☐ | ☐ | ☐ |
-|  | 4.03 | I teach this ancient yoga to you, devotee and friend | This same ancient yoga is declared to you by me today, because you are my devotee and friend — truly, this is the supreme secret. | ☐ | ☐ | ☐ |
-|  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning? | ☐ | ☐ | ☐ |
-|  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes. | ☐ | ☐ | ☐ |
+|  | 4.02 | Received by royal sages, in time this yoga was lost | O scorcher of foes! The royal sages knew this yoga, received in succession; but in the long course of time, that yoga was lost here. | ☐ | ☐ | ☐ |
+|  | 4.03 | I teach this ancient yoga to you, devotee and friend | This same ancient yoga is declared to you by me today; because you are my devotee and friend, this indeed is the supreme secret. | ☐ | ☐ | ☐ |
+|  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Your birth is later, and the birth of Vivasvān is earlier; how am I to understand that you taught this in the beginning? | ☐ | ☐ | ☐ |
+|  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: O Arjuna! Many births of mine and yours have passed; O scorcher of foes! I know them all, but you do not know them. | ☐ | ☐ | ☐ |
 |  | 4.06 | I come into being by my own māyā | Though unborn, though the imperishable Self, though the Lord of beings — having brought my own prakṛti under control, I manifest myself through my own māyā. | ☐ | ☐ | ☐ |
 |  | 4.07 | When dharma declines and adharma rises, I appear | Whenever, O Bhārata, there is a decline of dharma and a rise of adharma, then I manifest myself. | ☐ | ☐ | ☐ |
 |  | 4.08 | I appear to protect, destroy evil and restore dharma | For the protection of the good people, for the destruction of the evil-doers, for the establishment of dharma, I manifest myself in every age. | ☐ | ☐ | ☐ |
-|  | 4.09 | Knowing my divine birth and action, one reaches me | He who thus knows in truth my divine birth and action — having abandoned the body, he does not attain birth again; he attains me, O Arjuna. | ☐ | ☐ | ☐ |
-|  | 4.10 | Taking refuge in me, many attained my state | Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state. | ☐ | ☐ | ☐ |
-|  | 4.11 | As people approach me, so I respond; all walk my path | In whatever way people take refuge in me, in that same way I favour them; people follow my path in every way, O Pārtha. | ☐ | ☐ | ☐ |
-|  | 4.12 | Those who want quick fruit worship gods | Those who desire the success of actions worship the gods here; indeed, in this human world success born of action comes quickly. | ☐ | ☐ | ☐ |
-|  | 4.13 | I made the fourfold order, yet I am the non-doer | The fourfold order was created by me according to the distinction of guṇas and actions; though I am its author, know me as the non-doer and imperishable. | ☐ | ☐ | ☐ |
+|  | 4.09 | Knowing my divine birth and action, one reaches me | O Arjuna! He who thus knows my divine birth and action in truth, having abandoned the body, he does not attain birth again; he attains me. | ☐ | ☐ | ☐ |
+|  | 4.10 | Taking refuge in me, many attained my state | Many, free from attachment, fear and anger, absorbed in me and taking refuge in me, purified by the austerity of knowledge, have attained my state. | ☐ | ☐ | ☐ |
+|  | 4.11 | As people approach me, so I respond; all walk my path | O Pārtha! Those who take refuge in me in whatever way, I favour them in the same way; people follow my path in every way. | ☐ | ☐ | ☐ |
+|  | 4.12 | Those who want quick fruit worship gods | Those who desire the success of actions worship the gods here; indeed, in the human world, success born of action comes quickly. | ☐ | ☐ | ☐ |
+|  | 4.13 | I made the fourfold order, yet I am the non-doer | According to the division of guṇas and actions, the fourfold order was created by me; though I am its doer, know me as the non-doer and imperishable. | ☐ | ☐ | ☐ |
 |  | 4.14 | Action does not stain me; the knower is not bound | Actions do not stain me, nor have I any longing for the fruit of action; he who knows me thus is not bound by actions. | ☐ | ☐ | ☐ |
 |  | 4.15 | Act as the ancient seekers of liberation did | Knowing this, the ancient seekers of liberation performed action; therefore you too perform action, as was done before by the ancients. | ☐ | ☐ | ☐ |
 |  | 4.16 | Even the wise are bewildered about action and inaction | What is action, what is inaction — even the wise are bewildered here; I shall declare to you that action, knowing which you will be released from evil. | ☐ | ☐ | ☐ |
-|  | 4.17 | Know action, forbidden action and inaction | Indeed the nature of action must be understood, and of forbidden action too, and of inaction; mysterious is the course of action. | ☐ | ☐ | ☐ |
+|  | 4.17 | Know action, forbidden action and inaction | Indeed the nature of action must be understood, and of forbidden action too, and of inaction; the course of action is deep and mysterious. | ☐ | ☐ | ☐ |
 |  | 4.18 | The wise see inaction in action and action in inaction | He who sees inaction in action, and action in inaction, is intelligent among men; he is engaged in yoga and performs all actions. | ☐ | ☐ | ☐ |
 |  | 4.19 | Knowledge burns the actions of the desireless | Whose undertakings are all free from desire and resolve, and whose actions are burnt by the fire of knowledge — him the wise call a man of learning. | ☐ | ☐ | ☐ |
 |  | 4.20 | Unattached to fruit, though acting he does nothing | Having abandoned attachment to the fruit of action, ever content, without any support — though engaged in action, he verily does nothing. | ☐ | ☐ | ☐ |
@@ -273,7 +273,7 @@ want them to survive a regeneration.
 |  | 4.37 | As fire burns fuel, knowledge burns all action | As the kindled fire reduces fuel to ashes, O Arjuna, so does the fire of knowledge reduce all actions to ashes. | ☐ | ☐ | ☐ |
 |  | 4.38 | Nothing purifies like knowledge | Indeed, nothing here is as purifying as knowledge; one perfected in yoga finds it in the Self, by himself, in time. | ☐ | ☐ | ☐ |
 |  | 4.39 | The faithful gain knowledge and supreme peace | The faithful man, intent on it, with senses subdued, attains knowledge; and having attained knowledge, he soon reaches supreme peace. | ☐ | ☐ | ☐ |
-|  | 4.40 | The faithless, doubting person perishes | But the ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness. | ☐ | ☐ | ☐ |
+|  | 4.40 | The faithless, doubting person perishes | The ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness. | ☐ | ☐ | ☐ |
 |  | 4.41 | Actions do not bind one whose doubt is cut | Actions do not bind him who has renounced actions through yoga, whose doubt is destroyed by knowledge, who is self-possessed, O Dhanañjaya. | ☐ | ☐ | ☐ |
 |  | 4.42 | Cut doubt with knowledge and rise in yoga | Therefore, having cut your doubt, born of ignorance and dwelling in the heart, with the sword of knowledge, take your stand in yoga and arise, O Bhārata! | ☐ | ☐ | ☐ |
 

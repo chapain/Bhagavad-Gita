@@ -485,8 +485,13 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "3.28": {"matvā": ["having understood", "बुझेर", "समझकर"]},
             "3.39": {"pūreṇa": ["to satisfy", "सन्तुष्ट गर्न", "तृप्त करना"]},
             "4.02": {
-                "imam": ["this", "यो", "इसे"],
+                "imam": ["this", "यो", "यह"],
                 "rājarṣayaḥ": ["the royal sages", "राजर्षिहरूले", "राजर्षियों ने"],
+                "saḥ": ["that", "त्यही", "वह"],
+                "kālena": ["in the course of time", "समयको क्रममा", "काल के क्रम में"],
+                "iha": ["here", "यहाँ", "यहाँ"],
+                "mahatā": ["long", "लामो", "दीर्घ"],
+                "naṣṭaḥ": ["lost", "नष्ट (भयो)", "लुप्त (हो गया)"],
             },
             "4.06": {"adhiṣṭhāya": ["having controlled", "वशमा राखेर", "वश में करके"]},
             "4.38": {"pavitram": ["purifying", "पवित्र गर्ने", "पवित्र करने वाला"]},
@@ -554,7 +559,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "śrībhagavān": ["the Blessed Lord", "श्रीभगवान्ले", "श्रीभगवान् ने"],
             "uvāca": ["said", "भन्नुभयो", "कहा"],
             "vivasvate": ["to Vivasvān (the sun-god)", "विवस्वान्‌लाई", "विवस्वान् को"],
-            "proktavān": ["declared, taught", "उपदेश दिएको (हो)", "उपदेश दिया"],
+            "proktavān": ["declared, taught", "उपदेश दिएँ", "उपदेश दिया"],
             "aham": ["I", "मैले", "मैंने"],
             "avyayam": ["imperishable", "अविनाशी", "अविनाशी"],
             "vivasvān": ["Vivasvān", "विवस्वान्ले", "विवस्वान् ने"],
@@ -562,7 +567,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "prāha": ["told, communicated", "भने", "बताया"],
             "manuḥ": ["Manu", "मनुले", "मनु ने"],
             "ikṣvākave": ["to Ikṣvāku", "इक्ष्वाकुलाई", "इक्ष्वाकु को"],
-            "abravīt": ["proclaimed", "भने", "बताया"],
+            "abravīt": ["proclaimed", "घोषणा गरे", "कहा"],
         }
         for token, glosses in expected_glosses.items():
             with self.subTest(token=token):
