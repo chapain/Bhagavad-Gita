@@ -111,7 +111,7 @@
                       "प्रोक्तवान्",
                       "proktavān",
                       "declared, taught",
-                      "उपदेश दिएको (हो)",
+                      "उपदेश दिएँ",
                       "उपदेश दिया"
                     ],
                     [
@@ -183,16 +183,16 @@
                       "अब्रवीत्",
                       "abravīt",
                       "proclaimed",
-                      "भने",
-                      "बताया"
+                      "घोषणा गरे",
+                      "कहा"
                     ]
                   ]
                 }
               ],
               "lits": {
                 "en": "The Blessed Lord said: I declared this imperishable yoga to Vivasvān; Vivasvān communicated it to Manu; Manu proclaimed it to Ikṣvāku.",
-                "ne": "श्रीभगवान्ले भन्नुभयो: यो अविनाशी योग मैले विवस्वान्‌लाई उपदेश दिएको थिएँ; विवस्वान्ले मनुलाई भने; मनुले इक्ष्वाकुलाई भने।",
-                "hi": "श्री भगवान् ने कहा: इस अविनाशी योग को मैंने विवस्वान् से कहा; विवस्वान् ने मनु को बताया; मनु ने इक्ष्वाकु को कहा।"
+                "ne": "श्रीभगवान्ले भन्नुभयो: मैले यो अविनाशी योग विवस्वान्‌लाई उपदेश दिएँ; विवस्वान्ले मनुलाई भने; मनुले इक्ष्वाकुलाई घोषणा गरे।",
+                "hi": "श्रीभगवान् ने कहा: मैंने यह अविनाशी योग विवस्वान् को उपदेश दिया; विवस्वान् ने मनु को बताया; मनु ने इक्ष्वाकु को कहा।"
               },
               "paras": {
                 "en": "Kṛṣṇa said: “Long ago I taught this eternal yoga to the sun-god Vivasvān; he passed it on to Manu, and Manu to King Ikṣvāku.”",
@@ -262,7 +262,7 @@
                       "imam",
                       "this",
                       "यो",
-                      "इसे"
+                      "यह"
                     ],
                     [
                       "राजर्षयः",
@@ -290,20 +290,20 @@
                       "सः",
                       "saḥ",
                       "that",
-                      "त्यो",
+                      "त्यही",
                       "वह"
                     ],
                     [
                       "कालेन",
                       "kālena",
                       "in the course of time",
-                      "समयमा",
-                      "समय से"
+                      "समयको क्रममा",
+                      "काल के क्रम में"
                     ],
                     [
                       "इह",
                       "iha",
-                      "here, in this world",
+                      "here",
                       "यहाँ",
                       "यहाँ"
                     ],
@@ -312,7 +312,7 @@
                       "mahatā",
                       "long",
                       "लामो",
-                      "लम्बे"
+                      "दीर्घ"
                     ]
                   ]
                 },
@@ -334,7 +334,7 @@
                       "naṣṭaḥ",
                       "lost",
                       "नष्ट (भयो)",
-                      "नष्ट (हुआ)"
+                      "लुप्त (हो गया)"
                     ],
                     [
                       "परन्तप",
@@ -347,9 +347,9 @@
                 }
               ],
               "lits": {
-                "en": "Thus received in succession, the royal sages came to know it; but in the long course of time, this yoga was lost, O scorcher of foes.",
-                "ne": "यसरी परम्पराबाट प्राप्त यो योग राजर्षिहरूले जाने; तर लामो समयको क्रममा, हे शत्रुतापक, यो योग लोप भयो।",
-                "hi": "इस प्रकार परम्परा से ग्रहण करके राजर्षियों ने इसे जाना; किन्तु दीर्घ काल के क्रम में, हे परंतप, यह योग लुप्त हो गया।"
+                "en": "O scorcher of foes! The royal sages knew this yoga, received in succession; but in the long course of time, that yoga was lost here.",
+                "ne": "हे परन्तप! परम्पराबाट प्राप्त यो योग राजर्षिहरूले जाने; तर लामो समयको क्रममा, त्यही योग यहाँ नष्ट भयो।",
+                "hi": "हे परंतप! परम्परा से प्राप्त यह योग राजर्षियों ने जाना; किन्तु दीर्घ काल के क्रम में, वह योग यहाँ लुप्त हो गया।"
               },
               "paras": {
                 "en": "“Handed down from teacher to student, the sage-kings knew it — but after a very long time it was lost, Arjuna.”",
@@ -546,9 +546,9 @@
                 }
               ],
               "lits": {
-                "en": "This same ancient yoga is declared to you by me today, because you are my devotee and friend — truly, this is the supreme secret.",
-                "ne": "यही प्राचीन योग आज म तिमीलाई बताउँछु, किनकि तिमी मेरो भक्त र मित्र हौ — साँच्चै, यो परम गोप्य हो।",
-                "hi": "यही प्राचीन योग आज मैं तुझसे कहता हूँ, क्योंकि तू मेरा भक्त और मित्र है — सचमुच, यह परम गुह्य है।"
+                "en": "This same ancient yoga is declared to you by me today; because you are my devotee and friend, this indeed is the supreme secret.",
+                "ne": "यही प्राचीन योग आज मबाट तिमीलाई भनिएको छ; किनकि तिमी मेरो भक्त र मित्र हौ — वास्तवमा, यो उत्तम रहस्य हो।",
+                "hi": "यही प्राचीन योग आज मेरे द्वारा तुझे कहा गया है; क्योंकि तू मेरा भक्त और मित्र है — वास्तव में, यह उत्तम रहस्य है।"
               },
               "paras": {
                 "en": "“That same ancient yoga I now teach to you, because you are my devotee and friend — this is the highest secret.”",
@@ -739,9 +739,9 @@
                 }
               ],
               "lits": {
-                "en": "Arjuna said: Later is your birth, and earlier the birth of Vivasvān; how then am I to understand that you taught it in the beginning?",
-                "ne": "अर्जुनले भने: तपाईंको जन्म पछि, र विवस्वान्को जन्म पहिले; तब तपाईंले सुरुमा यो सिकाउनुभएको भनी म कसरी बुझूँ?",
-                "hi": "अर्जुन ने कहा: आपका जन्म पीछे है, और विवस्वान् का जन्म पहले; तो मैं कैसे समझूँ कि आपने आदि में इसे सिखाया था?"
+                "en": "Arjuna said: Your birth is later, and the birth of Vivasvān is earlier; how am I to understand that you taught this in the beginning?",
+                "ne": "अर्जुनले भने: तपाईंको जन्म पछिको, र विवस्वान्को जन्म पहिलेको; तपाईंले सुरुमा यो सिकाउनुभएको भनी म कसरी बुझूँ?",
+                "hi": "अर्जुन ने कहा: आपका जन्म पीछे का है, और विवस्वान् का जन्म पहले का; मैं कैसे समझूँ कि आपने आदि में इसे सिखाया था?"
               },
               "paras": {
                 "en": "Arjuna asks: “You were born long after the sun-god Vivasvān. How could you have taught him this yoga at the very beginning?”",
@@ -815,9 +815,9 @@
                     [
                       "व्यतीतानि",
                       "vyatītāni",
-                      "passed, gone by",
-                      "बितेका",
-                      "बीते हुए"
+                      "have passed",
+                      "बितिसकेको (भइसकेका) छन्",
+                      "बीत चुके हैं (हो चुके हैं)"
                     ]
                   ]
                 },
@@ -931,9 +931,9 @@
                 }
               ],
               "lits": {
-                "en": "The Blessed Lord said: Many births of mine have passed, and of yours too, O Arjuna; I know them all, but you do not know them, O scorcher of foes.",
-                "ne": "श्रीभगवान्ले भन्नुभयो: मेरा धेरै जन्महरू बितिसकेका छन्, हे अर्जुन, र तिम्रा पनि; म ती सबै जान्दछु, तर तिमी जान्दैनौ, हे शत्रुतापक।",
-                "hi": "श्री भगवान् ने कहा: मेरे अनेक जन्म बीत चुके हैं, हे अर्जुन, और तेरे भी; मैं उन सबको जानता हूँ, किन्तु तू नहीं जानता, हे परंतप।"
+                "en": "The Blessed Lord said: O Arjuna! Many births of mine and yours have passed; O scorcher of foes! I know them all, but you do not know them.",
+                "ne": "श्रीभगवान्ले भन्नुभयो: हे अर्जुन, मेरा र तिम्रा धेरै जन्महरू बितिसकेको छन्; हे परन्तप, म ती सबै जान्दछु, तर तिमी जान्दैनौ।",
+                "hi": "श्रीभगवान् ने कहा: हे अर्जुन, मेरे और तेरे अनेक जन्म बीत चुके हैं; हे परंतप, मैं उन सबको जानता हूँ, किन्तु तू नहीं जानता।"
               },
               "paras": {
                 "en": "Kṛṣṇa said: “Many births of mine and yours have passed, Arjuna. I know them all; you do not.”",
@@ -1246,8 +1246,8 @@
                       "आत्मानम्",
                       "ātmānam",
                       "myself",
-                      "आफूलाई",
-                      "अपने को"
+                      "आफैँलाई",
+                      "अपने आपको"
                     ],
                     [
                       "सृजामि",
@@ -1609,9 +1609,9 @@
                 }
               ],
               "lits": {
-                "en": "He who thus knows in truth my divine birth and action — having abandoned the body, he does not attain birth again; he attains me, O Arjuna.",
-                "ne": "जसले यसरी साँच्चै मेरो दिव्य जन्म र कर्म जान्दछ — शरीर त्यागेर ऊ फेरि जन्म प्राप्त गर्दैन; ऊ मलाई प्राप्त गर्दछ, हे अर्जुन।",
-                "hi": "जो इस प्रकार सचमुच मेरे दिव्य जन्म और कर्म को जानता है — शरीर त्यागकर वह फिर जन्म प्राप्त नहीं करता; वह मुझे प्राप्त करता है, हे अर्जुन।"
+                "en": "O Arjuna! He who thus knows my divine birth and action in truth, having abandoned the body, he does not attain birth again; he attains me.",
+                "ne": "हे अर्जुन! जसले यसरी मेरो दिव्य जन्म र कर्म वास्तवमा जान्दछ, शरीर त्यागेर ऊ फेरि जन्म प्राप्त गर्दैन; ऊ मलाई प्राप्त गर्दछ।",
+                "hi": "हे अर्जुन! जो इस प्रकार मेरे दिव्य जन्म और कर्म को वास्तव में जानता है, शरीर त्यागकर वह फिर जन्म प्राप्त नहीं करता; वह मुझे प्राप्त करता है।"
               },
               "paras": {
                 "en": "“Whoever truly understands my divine birth and deeds does not attain birth again after death — he attains me, Arjuna.”",
@@ -1651,8 +1651,8 @@
                       "वीत",
                       "vīta",
                       "free from",
-                      "रहित",
-                      "रहित"
+                      "रहित (बाट मुक्त)",
+                      "रहित (से मुक्त)"
                     ],
                     [
                       "राग",
@@ -1665,8 +1665,8 @@
                       "भय",
                       "bhaya",
                       "fear",
-                      "भय",
-                      "भय"
+                      "भय (र)",
+                      "भय (और)"
                     ],
                     [
                       "क्रोधाः",
@@ -1687,8 +1687,8 @@
                       "मन्मयाः",
                       "manmayāḥ",
                       "absorbed in me",
-                      "ममा लीन",
-                      "मुझ में लीन"
+                      "ममा लीन (भएका)",
+                      "मुझ में लीन (हुए)"
                     ],
                     [
                       "माम्",
@@ -1701,8 +1701,8 @@
                       "उपाश्रिताः",
                       "upāśritāḥ",
                       "taking refuge",
-                      "आश्रित",
-                      "आश्रित"
+                      "शरण (लिएका)",
+                      "शरण (लिए हुए)"
                     ]
                   ]
                 },
@@ -1717,14 +1717,14 @@
                       "bahavaḥ",
                       "many",
                       "धेरैले",
-                      "अनेक"
+                      "अनेकों"
                     ],
                     [
                       "ज्ञान",
                       "jñāna",
                       "of knowledge",
-                      "ज्ञान",
-                      "ज्ञान"
+                      "ज्ञान (को)",
+                      "ज्ञान (की)"
                     ],
                     [
                       "तपसा",
@@ -1759,16 +1759,16 @@
                       "आगताः",
                       "āgatāḥ",
                       "have reached",
-                      "पुगेका",
-                      "पहुँचे हुए"
+                      "प्राप्त गरेका छन्",
+                      "प्राप्त किया है"
                     ]
                   ]
                 }
               ],
               "lits": {
-                "en": "Free from attachment, fear and anger, absorbed in me, taking refuge in me, many — purified by the austerity of knowledge — have attained my state.",
-                "ne": "आसक्ति, भय र क्रोधबाट मुक्त, ममा लीन भएका, ममा शरण लिएका धेरैले — ज्ञानरूपी तपस्याले शुद्ध भएर — मेरो अवस्था प्राप्त गरेका छन्।",
-                "hi": "आसक्ति, भय और क्रोध से मुक्त, मुझमें मग्न, मुझमें शरण लेने वाले अनेकों — ज्ञान-तप से शुद्ध होकर — मेरी अवस्था को प्राप्त हुए हैं।"
+                "en": "Many, free from attachment, fear and anger, absorbed in me and taking refuge in me, purified by the austerity of knowledge, have attained my state.",
+                "ne": "आसक्ति, भय र क्रोधबाट मुक्त, ममा लीन भएका, ममा शरण लिएका, ज्ञानको तपस्याले शुद्ध भएर धेरैले मेरो भाव प्राप्त गरेका छन्।",
+                "hi": "आसक्ति, भय और क्रोध से मुक्त, मुझ में लीन हुए, मुझमें शरण लिए हुए, ज्ञान की तपस्या से शुद्ध होकर अनेकों ने मेरा भाव प्राप्त किया है।"
               },
               "paras": {
                 "en": "“Many, free of attachment, fear and anger, absorbed in me and taking shelter in me, were purified by the discipline of knowledge and reached my state.”",
@@ -1823,7 +1823,7 @@
                       "ये",
                       "ye",
                       "who",
-                      "जो",
+                      "जसले",
                       "जो"
                     ],
                     [
@@ -1837,8 +1837,8 @@
                       "माम्",
                       "mām",
                       "me",
-                      "मलाई",
-                      "मुझे"
+                      "मलाई (ममा)",
+                      "मुझे (मुझमें)"
                     ],
                     [
                       "प्रपद्यन्ते",
@@ -1860,7 +1860,7 @@
                       "tān",
                       "them",
                       "तिनीहरूलाई",
-                      "उन्हें"
+                      "उन (पर)"
                     ],
                     [
                       "तथा",
@@ -1909,8 +1909,8 @@
                       "वर्त्म",
                       "vartma",
                       "path",
-                      "मार्ग",
-                      "मार्ग"
+                      "मार्ग (को)",
+                      "मार्ग (का)"
                     ],
                     [
                       "अनुवर्तन्ते",
@@ -1952,14 +1952,14 @@
                 }
               ],
               "lits": {
-                "en": "In whatever way people take refuge in me, in that same way I favour them; people follow my path in every way, O Pārtha.",
-                "ne": "मानिसहरू जसरी जसरी मेरो शरण लिन्छन्, त्यसरी नै म उनीहरूलाई अनुग्रह गर्छु; हे पार्थ, मानिसहरू सबै तरिकाले मेरो मार्ग अनुसरण गर्छन्।",
-                "hi": "मनुष्य जिस-जिस प्रकार मेरी शरण लेते हैं, उसी-उसी प्रकार मैं उन पर अनुग्रह करता हूँ; हे पार्थ, लोग सब प्रकार से मेरे ही मार्ग का अनुसरण करते हैं।"
+                "en": "O Pārtha! Those who take refuge in me in whatever way, I favour them in the same way; people follow my path in every way.",
+                "ne": "हे पार्थ! जसले जसरी ममा शरण लिन्छन्, त्यसरी नै म तिनीहरूलाई अनुग्रह गर्छु; मानिसहरू सबै तरिकाले मेरो मार्गको अनुसरण गर्छन्।",
+                "hi": "हे पार्थ! जो जैसे मुझमें शरण लेते हैं, वैसे ही मैं उन पर अनुग्रह करता हूँ; मनुष्य सब प्रकार से मेरे मार्ग का अनुसरण करते हैं।"
               },
               "paras": {
-                "en": "“Whoever comes to me, I welcome them in the very way they approach. People follow my path in every way, Arjuna.”",
-                "ne": "“जो जसरी मकहाँ आउँछ, म उसलाई त्यसरी नै ग्रहण गर्छु। अर्जुन, मानिसहरू सबै प्रकारले मेरै बाटो पछ्याउँछन्।”",
-                "hi": "“जो जिस तरह मेरे पास आता है, मैं उसे उसी तरह स्वीकार करता हूँ। अर्जुन, लोग सब प्रकार से मेरे मार्ग पर चलते हैं।”"
+                "en": "“Those who take refuge in me in any way are favoured by me in return. People follow my path in every way, Arjuna.”",
+                "ne": "“जसले जसरी ममा शरण लिन्छ, म तिनीहरूलाई त्यसरी नै अनुग्रह गर्छु। मानिसहरू सबै प्रकारले मेरै बाटो पछ्याउँछन्।”",
+                "hi": "“जो जैसे मुझमें शरण लेता है, मैं उन्हें उसी तरह अनुग्रह करता हूँ। अर्जुन, लोग सब प्रकार से मेरे मार्ग पर चलते हैं।”"
               }
             }
           ]
@@ -2002,7 +2002,7 @@
                       "karmaṇām",
                       "of actions",
                       "कर्महरूको",
-                      "कर्मों का"
+                      "कर्मों का (की)"
                     ],
                     [
                       "सिद्धिम्",
@@ -2059,8 +2059,8 @@
                       "हि",
                       "hi",
                       "indeed",
-                      "नै",
-                      "ही"
+                      "नै (किनकि)",
+                      "ही (क्योंकि)"
                     ],
                     [
                       "मानुषे",
@@ -2073,8 +2073,8 @@
                       "लोके",
                       "loke",
                       "world",
-                      "संसारमा",
-                      "संसार में"
+                      "संसारमा (लोकमा)",
+                      "संसार में (लोक में)"
                     ]
                   ]
                 },
@@ -2096,7 +2096,7 @@
                       "bhavati",
                       "comes to be",
                       "हुन्छ",
-                      "होता है"
+                      "होता है (होती है)"
                     ],
                     [
                       "कर्मजा",
@@ -2109,14 +2109,14 @@
                 }
               ],
               "lits": {
-                "en": "Those who desire the success of actions worship the gods here; indeed, in this human world success born of action comes quickly.",
-                "ne": "यस संसारमा कर्मको सिद्धि चाहनेहरू देवताहरूको पूजा गर्छन्; किनकि मानव लोकमा कर्मजन्य सिद्धि छिट्टै आउँछ।",
-                "hi": "इस लोक में कर्म की सिद्धि चाहने वाले देवताओं की पूजा करते हैं; क्योंकि मनुष्य-लोक में कर्म-जन्य सिद्धि शीघ्र मिलती है।"
+                "en": "Those who desire the success of actions worship the gods here; indeed, in the human world, success born of action comes quickly.",
+                "ne": "कर्महरूको सिद्धि चाहनेहरू यहाँ देवताहरूको पूजा गर्छन्; किनकि मानव लोकमा कर्मबाट जन्मेको सिद्धि छिट्टै हुन्छ।",
+                "hi": "कर्मों की सिद्धि चाहने वाले यहाँ देवताओं की पूजा करते हैं; क्योंकि मनुष्य-लोक में कर्म से उत्पन्न सिद्धि शीघ्र होती है।"
               },
               "paras": {
                 "en": "“Those seeking success in their actions worship the deities; in the human world, success from action comes quickly.”",
                 "ne": "“कर्ममा सिद्धि चाहनेहरू देवताको पूजा गर्छन्; मानव संसारमा कर्मबाट सिद्धि छिट्टै आउँछ।”",
-                "hi": "“कर्म सफल हो, यही चाहकर लोग देवताओं को पूजते हैं; मनुष्य-लोक में कर्म का फल शीघ्र आता है।”"
+                "hi": "“कर्म की सफलता चाहने वाले लोग देवताओं की पूजा करते हैं; मनुष्य-लोक में कर्म से जन्मी सफलता शीघ्र मिलती है।”"
               }
             }
           ]
@@ -2202,8 +2202,8 @@
                       "कर्म",
                       "karma",
                       "and actions",
-                      "कर्म",
-                      "कर्म"
+                      "कर्म (को)",
+                      "कर्म (के)"
                     ],
                     [
                       "विभागशः",
@@ -2239,7 +2239,7 @@
                       "api",
                       "even",
                       "पनि",
-                      "भी"
+                      "भी (यद्यपि)"
                     ],
                     [
                       "माम्",
@@ -2267,8 +2267,8 @@
                       "अकर्तारम्",
                       "akartāram",
                       "as the non-doer",
-                      "अकर्ता",
-                      "अकर्ता"
+                      "अकर्ता (र)",
+                      "अकर्ता (और)"
                     ],
                     [
                       "अव्ययम्",
@@ -2281,9 +2281,9 @@
                 }
               ],
               "lits": {
-                "en": "The fourfold order was created by me according to the distinction of guṇas and actions; though I am its author, know me as the non-doer and imperishable.",
+                "en": "According to the division of guṇas and actions, the fourfold order was created by me; though I am its doer, know me as the non-doer and imperishable.",
                 "ne": "गुण र कर्मको विभागअनुसार मैले चार वर्ण सृष्टि गरेको हुँ; म यसको कर्ता भए पनि मलाई अकर्ता र अविनाशी जान।",
-                "hi": "गुण और कर्म के विभाग के अनुसार मैंने चार वर्णों की रचना की है; यद्यपि मैं इसका कर्ता हूँ, मुझे अकर्ता और अविनाशी जान।"
+                "hi": "गुण और कर्म के विभाग के अनुसार मैंने चार वर्णों की रचना की है; यद्यपि मैं इसका कर्ता हूँ, मुझे अकर्ता और अविनाशी जानो।"
               },
               "paras": {
                 "en": "“I created the fourfold order according to qualities and actions; yet, though its creator, know me as the imperishable non-doer.”",
@@ -2380,7 +2380,7 @@
                       "स्पृहा",
                       "spṛhā",
                       "longing",
-                      "लालसा",
+                      "कामना",
                       "लालसा"
                     ]
                   ]
@@ -2460,13 +2460,13 @@
               ],
               "lits": {
                 "en": "Actions do not stain me, nor have I any longing for the fruit of action; he who knows me thus is not bound by actions.",
-                "ne": "कर्मले मलाई लिप्त पार्दैन, न मलाई कर्मफलको कामना नै छ; जसले मलाई यसरी जान्दछ, ऊ पनि कर्मले बाँधिँदैन।",
-                "hi": "कर्म मुझे लिप्त नहीं करते, न मुझे कर्म-फल की इच्छा ही है; जो मुझे ऐसा जानता है, वह भी कर्मों से नहीं बँधता।"
+                "ne": "कर्मले मलाई लिप्त पार्दैन, न मलाई कर्मफलको कामना नै छ; जसले मलाई यसरी जान्दछ, ऊ कर्मले बाँधिँदैन।",
+                "hi": "कर्म मुझे लिप्त नहीं करते, न मुझे कर्म-फल की इच्छा ही है; जो मुझे ऐसा जानता है, वह कर्मों से नहीं बँधता।"
               },
               "paras": {
-                "en": "“I crave no results, so actions never touch me. Whoever understands this is equally free.”",
-                "ne": "“म फलको इच्छा गर्दिनँ, त्यसैले कर्मले मलाई कहिल्यै छुँदैन। जसले यो बुझ्छ, ऊ पनि उति नै स्वतन्त्र हुन्छ।”",
-                "hi": "“मैं फल की इच्छा नहीं करता, इसलिए कर्म मुझे कभी छूते नहीं। जो यह समझता है, वह भी उतना ही मुक्त है।”"
+                "en": "“I crave no results; actions do not stain me. Whoever knows me thus is not bound by actions.”",
+                "ne": "“म कर्मफलको कामना गर्दिनँ; कर्मले मलाई लिप्त पार्दैन। जसले मलाई यसरी जान्दछ, ऊ कर्मको बन्धनबाट मुक्त हुन्छ।”",
+                "hi": "“म कर्म-फल की इच्छा नहीं करता; कर्म मुझे लिप्त नहीं करते। जो मुझे ऐसा जानता है, वह कर्म के बंधन से मुक्त होता है।”"
               }
             }
           ]
@@ -2646,7 +2646,7 @@
               ],
               "lits": {
                 "en": "Knowing this, the ancient seekers of liberation performed action; therefore you too perform action, as was done before by the ancients.",
-                "ne": "यो जानेर, प्राचीन मुक्तिकामीहरूले कर्म गरे; त्यसैले तिमी पनि कर्म गर, जसरी पुरातनकालमा गरिएको थियो।",
+                "ne": "यो जानेर, प्राचीन मुक्तिकामीहरूले कर्म गरे; त्यसैले तिमी पनि कर्म गर, जसरी पूर्वजहरूद्वारा पहिले कर्म गरिएको थियो।",
                 "hi": "यह जानकर प्राचीन मुक्तिकामियों ने कर्म किया; इसलिए तू भी कर्म कर, जैसा पूर्वजों ने पहले किया था।"
               },
               "paras": {
@@ -2802,8 +2802,8 @@
                       "यत्",
                       "yat",
                       "which",
-                      "जुन",
-                      "जो"
+                      "जुन (जसलाई)",
+                      "जो (जिसे)"
                     ],
                     [
                       "ज्ञात्वा",
@@ -2966,8 +2966,8 @@
                       "गहना",
                       "gahanā",
                       "mysterious, deep",
-                      "गहिरो",
-                      "गहन"
+                      "गहिरो (र रहस्यमय)",
+                      "गहन (और रहस्यमय)"
                     ],
                     [
                       "कर्मणः",
@@ -2987,13 +2987,13 @@
                 }
               ],
               "lits": {
-                "en": "Indeed the nature of action must be understood, and of forbidden action too, and of inaction; mysterious is the course of action.",
-                "ne": "निश्चय नै कर्मको स्वरूप बुझ्नुपर्छ, र विकर्मको पनि, र अकर्मको पनि; कर्मको गति रहस्यमय छ।",
-                "hi": "निश्चय ही कर्म का स्वरूप समझना चाहिए, और विकर्म का भी, और अकर्म का भी; कर्म की गति गहन है।"
+                "en": "Indeed the nature of action must be understood, and of forbidden action too, and of inaction; the course of action is deep and mysterious.",
+                "ne": "निश्चय नै कर्मको स्वरूप बुझ्नुपर्छ, र विकर्मको पनि, र अकर्मको पनि; कर्मको गति गहिरो र रहस्यमय छ।",
+                "hi": "निश्चय ही कर्म का स्वरूप समझना चाहिए, और विकर्म का भी, और अकर्म का भी; कर्म की गति गहन और रहस्यमय है।"
               },
               "paras": {
                 "en": "“You must understand action, wrong action, and non-action — the ways of karma are deep and hard to fathom.”",
-                "ne": "“तिमीले कर्म, दुष्कर्म, र अकर्म — तीनै बुझ्नुपर्छ; कर्मको गति बुझ्न सजिलो छैन।”",
+                "ne": "“तिमीले कर्म, दुष्कर्म र अकर्म बुझ्नुपर्छ; कर्मको गति गहिरो र बुझ्न गाह्रो छ।”",
                 "hi": "“तुझे कर्म, दुष्कर्म, और अकर्म — तीनों को समझना होगा; कर्म के मार्ग गहरे और अगाध हैं।”"
               }
             }
@@ -3157,8 +3157,8 @@
               },
               "paras": {
                 "en": "“Who sees inaction in action, and action in inaction, is wise among men — yoked, he performs every action.”",
-                "ne": "“काम गर्दैगर्दा पनि त्यसमा अकर्म देख्ने, नगर्दा पनि त्यसमा कर्म देख्ने — ऊ नै ज्ञानी; योगमा स्थित भएर उसले सबै कर्म सम्पन्न गर्छ।”",
-                "hi": "“करते हुए भी उसमें अकर्म देखे, न करते हुए भी उसमें कर्म देखे — वही ज्ञानी है; योगस्थ रहकर वह सभी कर्मों को सिद्ध करता है।”"
+                "ne": "“काम गर्दैगर्दा पनि त्यसमा अकर्म देख्ने, नगर्दा पनि त्यसमा कर्म देख्ने — ऊ नै ज्ञानी; योगमा स्थित भएर उसले सबै कर्म गर्छ।”",
+                "hi": "“करते हुए भी उसमें अकर्म देखे, न करते हुए भी उसमें कर्म देखे — वही ज्ञानी है; योगस्थ रहकर वह सभी कर्म करता है।”"
               }
             }
           ]
@@ -3645,8 +3645,8 @@
               ],
               "lits": {
                 "en": "Free from desire, with the mind and self controlled, having given up all possessions, performing only bodily action, he does not incur sin.",
-                "ne": "आशारहित, मन र आत्मा संयत गरेर, सबै परिग्रह त्यागेर, केवल शारीरिक कर्म गर्दा उसलाई पाप लाग्दैन।",
-                "hi": "आशा से रहित, मन और आत्मा को संयत कर, सब परिग्रह त्यागकर, केवल शारीरिक कर्म करने से वह पाप को नहीं प्राप्त होता।"
+                "ne": "इच्छारहित, मन र आत्मा संयमित, सबै परिग्रह त्यागेर, केवल शारीरिक कर्म गर्दा उसलाई पाप लाग्दैन।",
+                "hi": "इच्छा से रहित, मन और आत्मा संयमित, सब परिग्रह त्यागकर, केवल शारीरिक कर्म करने वाला वह पाप को नहीं प्राप्त होता।"
               },
               "paras": {
                 "en": "“Desireless, self-controlled, owning nothing, he acts only with the body — and no sin touches him.”",
@@ -4784,9 +4784,9 @@
                 "hi": "अन्य लोग द्रव्य-यज्ञ, तपो-यज्ञ, योग-यज्ञ और स्वाध्याय तथा ज्ञान-यज्ञ करते हैं — दृढ़ व्रत वाले तपस्वी।"
               },
               "paras": {
-                "en": "“Some sacrifice by giving wealth, by austerities, by yoga, or through scriptural learning and knowledge — all are seekers steadfast in their vows.”",
-                "ne": "“कोही धन दान गरेर, कोही तपस्या, कोही योग, कोही शास्त्र अध्ययन र ज्ञानद्वारा यज्ञ गर्छन् — यी सबै आफ्नो व्रतमा दृढ साधक हुन्।”",
-                "hi": "“कोई धन-दान से, कोई तप से, कोई योग से, कोई शास्त्र-अध्ययन और ज्ञान से यज्ञ करते हैं — सब अपने व्रत में दृढ़ साधक हैं।”"
+                "en": "“Some sacrifice by giving wealth, by austerities, by yoga, and through scriptural learning and knowledge — all are seekers steadfast in their vows.”",
+                "ne": "“अरूले धन दान गरेर, तपस्या, योग, शास्त्र अध्ययन र ज्ञानद्वारा यज्ञ गर्छन् — यी सबै आफ्नो व्रतमा दृढ साधक हुन्।”",
+                "hi": "“अन्य लोग धन-दान, तप, योग, शास्त्र-अध्ययन और ज्ञान से यज्ञ करते हैं — सब अपने व्रत में दृढ़ साधक हैं।”"
               }
             }
           ]
@@ -5114,7 +5114,7 @@
               },
               "paras": {
                 "en": "“Others, disciplined in what they eat, offer breath into breath. All who understand sacrifice have their sins burnt away by it.”",
-                "ne": "“अरूले खानपानमा संयम राखेर श्वासलाई श्वासमै अर्पण गर्छन्। यज्ञ बुझ्ने सबैका पाप त्यसैले भस्म हुन्छन्।”",
+                "ne": "“अरूले खानपानमा संयम राखेर श्वासलाई श्वासमै अर्पण गर्छन्। यज्ञ बुझ्ने सबैका पाप यज्ञले भस्म हुन्छन्।”",
                 "hi": "“अन्य, आहार में संयम रखकर, श्वास को श्वास में ही अर्पण करते हैं। यज्ञ को समझने वालों के पाप उसी से जल जाते हैं।”"
               }
             }
@@ -5442,8 +5442,8 @@
               },
               "paras": {
                 "en": "“In the mouth of Brahman are set out many kinds of sacrifice. Know that all arise from action — and understanding this sets you free.”",
-                "ne": "“शास्त्रहरूले धेरै किसिमका यज्ञ वर्णन गर्छन्। ती सबै कर्मबाट उठ्छन् भनी जान — र यो बुझेपछि तिमी मुक्त हुन्छौ।”",
-                "hi": "“शास्त्र कई प्रकार के यज्ञ बताते हैं। जान ले कि वे सब कर्म से उठते हैं — और यह समझना तुझे मुक्त कर देता है।”"
+                "ne": "“ब्रह्मको मुखमा अनेक किसिमका यज्ञ फैलिएका छन्। ती सबै कर्मबाट उत्पन्न हुन् भनी जान — र यो बुझेपछि तिमी मुक्त हुन्छौ।”",
+                "hi": "“ब्रह्म के मुख में अनेक प्रकार के यज्ञ बताए गए हैं। जान ले कि वे सब कर्म से उत्पन्न हैं — और यह समझना तुझे मुक्त कर देता है।”"
               }
             }
           ]
@@ -5821,9 +5821,9 @@
                     [
                       "यास्यसि",
                       "yāsyasi",
-                      "you will go, fall",
-                      "जानेछौ",
-                      "जाओगे"
+                      "you will go, fall (into delusion)",
+                      "जानेछौ (मोहमा पर्नेछौ)",
+                      "जाओगे (मोह में पड़ोगे)"
                     ],
                     [
                       "पाण्डव",
@@ -6063,7 +6063,7 @@
                 "hi": "यदि तू सब पापियों में सबसे बड़ा पापी भी हो, तो भी तू ज्ञान-रूप नाव से ही सब पापों को पार कर जाएगा।"
               },
               "paras": {
-                "en": "“Even if you were the worst sinner imaginable, the boat of knowledge would carry you across all your sins.”",
+                "en": "“Even if you are the worst of sinners, the boat of knowledge alone will carry you across all evil.”",
                 "ne": "“यदि तिमी सबैभन्दा घोर पापी भए पनि, ज्ञानको डुङ्गाले तिमीलाई सबै पाप पारि पुर्‍याउनेछ।”",
                 "hi": "“यदि तू सबसे घोर पापी भी हो, तो भी ज्ञान की नाव तुझे तेरे सब पापों के पार उतार देगी।”"
               }
@@ -6392,9 +6392,9 @@
                 "hi": "निश्चय ही यहाँ ज्ञान के समान पवित्र करने वाला और कुछ नहीं है; योग में सिद्ध व्यक्ति समय के साथ स्वयं उसे आत्मा में पाता है।"
               },
               "paras": {
-                "en": "“Nothing purifies like wisdom. The yogi perfected in practice finds it arising within himself, in due time.”",
-                "ne": "“ज्ञानजस्तो पवित्र गर्ने अरू केही छैन। योगमा सिद्ध योगीले समयक्रममा यसलाई आफूभित्रै प्रकट भएको पाउँछ।”",
-                "hi": "“ज्ञान के समान पवित्र करने वाला कुछ नहीं है। योग में सिद्ध योगी उसे समय पर अपने भीतर ही उठता हुआ पाता है।”"
+                "en": "“Nothing purifies like wisdom. One perfected in yoga, by himself and in due time, attains it within the Self.”",
+                "ne": "“ज्ञानजस्तो पवित्र अरू केही छैन। योगमा सिद्ध व्यक्ति समयक्रममा आफ्नै आत्मामा यसलाई आफैँ भेट्टाउँछ।”",
+                "hi": "“ज्ञान से बढ़कर पवित्र कुछ नहीं है। योग में सिद्ध व्यक्ति समय के साथ स्वयं उसे अपने आत्मा में पाता है।”"
               }
             }
           ]
@@ -6622,7 +6622,7 @@
                     [
                       "संशयात्मा",
                       "saṁśayātmā",
-                      "of doubting mind",
+                      "doubting soul",
                       "सन्देही आत्मा",
                       "सन्देही आत्मा"
                     ],
@@ -6716,9 +6716,9 @@
                 }
               ],
               "lits": {
-                "en": "But the ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness.",
-                "ne": "तर अज्ञानी, श्रद्धारहित, सन्देहमा डुबेको मानिस नष्ट हुन्छ; सन्देही आत्माका निम्ति न यो लोक छ, न परलोक, न सुख।",
-                "hi": "किन्तु अज्ञानी, श्रद्धा-रहित, सन्देह से भरा हुआ पुरुष नष्ट होता है; सन्देही आत्मा के लिए न यह लोक है, न परलोक, न सुख।"
+                "en": "The ignorant man without faith, full of doubt, perishes; for the doubting soul there is neither this world, nor the next, nor happiness.",
+                "ne": "अज्ञानी, श्रद्धारहित, सन्देहमा डुबेको मानिस नष्ट हुन्छ; सन्देही आत्माका निम्ति न यो लोक छ, न परलोक, न सुख।",
+                "hi": "अज्ञानी, श्रद्धा-रहित, सन्देह से भरा हुआ पुरुष नष्ट होता है; सन्देही आत्मा के लिए न यह लोक है, न परलोक, न सुख।"
               },
               "paras": {
                 "en": "“The ignorant, faithless doubter perishes; for one full of doubt there is no world here, no world beyond, and no happiness.”",
@@ -6864,9 +6864,9 @@
                 "hi": "योग द्वारा कर्मों का त्याग करने वाले, ज्ञान से सन्देह को नष्ट करने वाले, आत्मस्थ पुरुष को कर्म बाँधते नहीं, हे धनंजय।"
               },
               "paras": {
-                "en": "“One who has surrendered his karma through yoga, whose doubts are cut by wisdom — action cannot bind him, Arjuna.”",
-                "ne": "“जसले योगद्वारा आफ्नो कर्म समर्पण गरेको छ, जसका सन्देह ज्ञानले काटिएका छन् — उसलाई कर्मले बाँध्न सक्दैन, अर्जुन।”",
-                "hi": "“जिसने योग से अपना कर्म समर्पण कर दिया है, जिसके सन्देह ज्ञान से कट गए हैं — उसे कर्म नहीं बाँधते, अर्जुन।”"
+                "en": "“One who has surrendered his karma through yoga, whose doubts are cut by wisdom, and who is self-possessed — action cannot bind him, Arjuna.”",
+                "ne": "“जसले योगद्वारा आफ्नो कर्म समर्पण गरेको छ, जसका सन्देह ज्ञानले काटिएका छन् र जो आत्मस्थ छ — उसलाई कर्मले बाँध्न सक्दैन, अर्जुन।”",
+                "hi": "“जिसने योग से अपना कर्म समर्पण कर दिया है, जिसके सन्देह ज्ञान से कट गए हैं और जो आत्मस्थ है — उसे कर्म नहीं बाँधते, अर्जुन।”"
               }
             }
           ]

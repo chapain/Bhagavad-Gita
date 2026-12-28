@@ -83,38 +83,76 @@ This bounded pass re-read the complete verses at 2.03, 3.20, 4.22, 5.11, and 5.2
 
 The candidate-screen hits were leads only. The focused checks in `tests/test_ch2_5_research_regressions.py` now pin the 2.03 corrections and all five participle retentions; they do not replace the whole-book lexical census or semantic review.
 
-## 4.01 Nepali contextual participle refinement — 2026-12-27
+## 4.01 reviewed natural-sentence alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.01 literals | Applied the reviewed English, Nepali, and Hindi sentences in anvaya clause order. English was already identical; Nepali now uses `मैले यो अविनाशी योग … उपदेश दिएँ`, and Hindi now uses `मैंने यह अविनाशी योग … उपदेश दिया`. | The owner approved the reviewed natural-sentence renderings. Sanskrit, IAST, anvaya, and paraphrases were not changed. |
+| 4.01 `proktavān` | **Updated in Nepali:** `उपदेश दिएको (हो)` → **`उपदेश दिएँ`**. EN remains `declared, taught`; HI remains `उपदेश दिया`. | The approved Nepali sentence uses the finite form `उपदेश दिएँ`. This explicitly supersedes the earlier bracketed-copula refinement; the separate 4.04 `proktavān` row is unchanged. |
+| 4.01 `abravīt` | **Aligned in Nepali and Hindi:** `भने / बताया` → **`घोषणा गरे / कहा`**. EN remains `proclaimed`. | These are the corresponding forms in the approved final clause, `मनुले इक्ष्वाकुलाई घोषणा गरे` / `मनु ने इक्ष्वाकु को कहा`. |
+
+This is a focused 4.01 alignment, not a chapter-wide certification. Any connective words supplied only for readability in later word-row reviews will remain bracketed.
+
+## 4.02 reviewed natural-sentence alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.02 literals | Applied the reviewed draft in all three languages. EN now begins `O scorcher of foes!` and ends `that yoga was lost here.`; NE uses `त्यही योग यहाँ नष्ट भयो`; HI uses `वह योग यहाँ लुप्त हो गया`. | The owner approved the draft after reviewing the current translations and word rows. Sanskrit, IAST, anvaya, flow structure, titles/descriptions, and paraphrases were not changed. |
+| 4.02 `imam`, `saḥ` | Hindi `imam`: `इसे` → `यह`; Nepali `saḥ`: `त्यो` → `त्यही`. | These are the demonstratives used in the approved sentences `यह योग …` and `त्यही योग …`. The earlier `imam = इसे` object-case row is superseded for this occurrence; the `rājarṣayaḥ` agent markers remain unchanged. |
+| 4.02 `kālena`, `iha`, `mahatā` | Aligned the contextual rows: NE `kālena` `समयमा` → `समयको क्रममा`; HI `kālena` `समय से` → `काल के क्रम में`; EN `iha` `here, in this world` → `here`; HI `mahatā` `लम्बे` → `दीर्घ`. | These forms combine with the neighboring rows to match the approved phrases `लामो समयको क्रममा` / `दीर्घ काल के क्रम में` and `यहाँ`. The long-time modifier remains separately represented by `mahatā`. |
+| 4.02 `naṣṭaḥ` | Hindi `नष्ट (हुआ)` → `लुप्त (हो गया)`; Nepali remains `नष्ट (भयो)`; EN remains `lost`. | The approved literals use `नष्ट भयो` and `लुप्त हो गया`. The supplied Nepali and Hindi auxiliaries remain visibly bracketed in the word row as readability aids; they do not add Sanskrit words. |
+
+The earlier localized refinement (`नष्ट (भयो) / नष्ट (हुआ)`, with unchanged complete literals) is superseded by this approved alignment and is retained here only as history. This is a focused 4.02 alignment, not a chapter-wide certification.
+
+## 4.03 anvaya-based literal alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.03 literals | Applied the reviewed anvaya-based EN/NE/HI literals. NE uses `मबाट … भनिएको छ` and `वास्तवमा`; HI uses `मेरे द्वारा … कहा गया है` and `वास्तव में`. | The owner approved the proposal after the `vastavma`/`vastavme` inquiry. The Devanagari forms are translations of `hi` (“indeed/actually”). Sanskrit, IAST, anvaya, flow, titles/descriptions, paraphrases, and word rows were not changed. |
+| 4.03 `iti` | Retained `because, thus / यसरी / इस प्रकार`. | The established loose/contextual row is intentionally unchanged even though the complete literals express the because relation. |
+
+The earlier `asi` copula refinement and paraphrase alignment remain valid; their references to the literals being unchanged are superseded by this later literal-only pass.
+
+## 4.03 earlier Nepali copula alignment — 2026-12-27
 
 | Verse / row | Final gloss or decision | Evidence and scope |
 |---|---|---|
-| 4.01 `proktavān` | **Refined in Nepali only:** `उपदेश दिएको` → **`उपदेश दिएको (हो)`**. EN remains `declared, taught`; HI remains `उपदेश दिया`; the complete Nepali literal remains `उपदेश दिएको थिएँ`. | `proktavān` is a nominative masculine perfect participle agreeing with `aham` (“I, having declared/taught”), not a finite past-tense verb. The bracketed `हो` is a supplied Nepali copula/emphasis marker chosen for readability; it is visibly marked as an added connector and does not change the Sanskrit or the literal. The earlier `सिकाएको` alternative was not retained. Hindi `उपदेश दिया` remains a separate Hindi row and was not mixed into the Nepali gloss. |
+| 4.03 `asi` | **Aligned in Nepali only:** `छौ` → **`हौ`**. EN remains `you are`; HI remains `हो`; at that earlier review, the complete literals were unchanged. | In `bhaktaḥ asi`, the Nepali literal reads `तिमी मेरो भक्त र मित्र हौ`. `हौ` is the natural predicate form with `भक्त` and matches that complete literal. `छौ` can occur in other copular contexts, but it is not the appropriate form for this occurrence. |
 
-This is a single-row Nepali refinement within the 4.01 review, not a chapter-wide certification or a rewrite of the approved Hindi/literal wording.
+This is an occurrence-specific Nepali alignment within the 4.03 review, not a chapter-wide certification. The follow-up also aligned the paraphrase: English now says `my devotee and friend`, Nepali `मेरो भक्त र मित्र हौ`, and Hindi `तू मेरा भक्त और मित्र है`; at that earlier review, the complete literals were not changed. The later anvaya-based alignment above supersedes that literal wording.
 
-## 4.02 localized loss-participle refinement — 2026-12-27
+## 4.04 anvaya-based literal alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.04 literals | Applied the reviewed anvaya-based EN/NE/HI literals. NE uses `पछिको` and `पहिलेको`; HI uses `पीछे का है` and `पहले का`. The extra `then` / `तब` / `तो` connectives were removed. | The owner requested the `ko` forms after reviewing the draft. The forms match the established `aparam` and `param` rows; Sanskrit, IAST, anvaya, flow, titles/descriptions, paraphrases, and word rows were not changed. |
+| 4.04 `proktavān`, `iti` | Retained `taught / सिकाएको / सिखाया` and `that / भनी / कि`. | These are the established occurrence-specific rows and remain distinct from the separate 4.01 and 4.03 decisions. |
+
+The earlier Hindi speaker-form and quotative refinements remain valid; their references to the literals being unchanged describe that earlier pass and are superseded by this literal-only alignment.
+
+## 4.04 earlier Hindi speaker form and quotative `iti` alignment — 2026-12-27
 
 | Verse / row | Final gloss or decision | Evidence and scope |
 |---|---|---|
-| 4.02 `naṣṭaḥ` | **Refined in Nepali and Hindi:** `नष्ट` → **`नष्ट (भयो) / नष्ट (हुआ)`**. EN remains `lost`; the complete literals are unchanged. | `naṣṭaḥ` is “lost/destroyed.” The bracketed `भयो` and `हुआ` are supplied past auxiliaries in their respective languages, making the student-facing reading “the yoga was lost” explicit and matching the existing literals `यो योग लोप भयो` and `यह योग लुप्त हो गया`. They do not add Sanskrit words or change the participle’s meaning. |
-
-This is a localized readability refinement within the 4.02 review, not a chapter-wide certification.
-
-## 4.03 Nepali copula alignment — 2026-12-27
-
-| Verse / row | Final gloss or decision | Evidence and scope |
-|---|---|---|
-| 4.03 `asi` | **Aligned in Nepali only:** `छौ` → **`हौ`**. EN remains `you are`; HI remains `हो`; the complete literals are unchanged. | In `bhaktaḥ asi`, the Nepali literal reads `तिमी मेरो भक्त र मित्र हौ`. `हौ` is the natural predicate form with `भक्त` and matches that complete literal. `छौ` can occur in other copular contexts, but it is not the appropriate form for this occurrence. |
-
-This is an occurrence-specific Nepali alignment within the 4.03 review, not a chapter-wide certification. The follow-up also aligned the paraphrase: English now says `my devotee and friend`, Nepali `मेरो भक्त र मित्र हौ`, and Hindi `तू मेरा भक्त और मित्र है`; the complete literals were not changed.
-
-## 4.04 Hindi speaker form and quotative `iti` alignment — 2026-12-27
-
-| Verse / row | Final gloss or decision | Evidence and scope |
-|---|---|---|
-| 4.04 `uvāca` | **Aligned in Hindi only:** `बोले` → **`कहा`**. EN remains `said`; NE remains `भने`; the complete literals are unchanged. | Both `अर्जुन बोले` and `अर्जुन ने कहा` occur in published Hindi translations. With the established `arjunaḥ = अर्जुन ने` row and the complete Hindi literal `अर्जुन ने कहा`, `कहा` gives the coherent paired gloss. |
-| 4.04 `iti` | **Final:** `that / भनी / कि`. The earlier generic NE/HI `यसरी / इस प्रकार` gloss was replaced; the complete literals are unchanged. | In `tvam ādau proktavān iti`, `iti` marks the reported content of Arjuna's question. The Nepali literal reads `…सिकाउनुभएको भनी म कसरी बुझूँ?`, and the Hindi literal reads `…समझूँ कि आपने…`. A recheck found some generic Hindi word lists giving `इस प्रकार` (“thus”), but the full translations use `समझूँ कि`, and Śaṅkara's commentary renders `iti` as `that`. The occurrence-specific quotative reading is therefore retained. The established `aparam`, `param`, `proktavān`, `tvam`, and `bhavataḥ` rows remain unchanged. |
+| 4.04 `uvāca` | **Aligned in Hindi only:** `बोले` → **`कहा`**. EN remains `said`; NE remains `भने`; at that earlier review, the complete literals were unchanged. | Both `अर्जुन बोले` and `अर्जुन ने कहा` occur in published Hindi translations. With the established `arjunaḥ = अर्जुन ने` row and the complete Hindi literal `अर्जुन ने कहा`, `कहा` gives the coherent paired gloss. |
+| 4.04 `iti` | **Final:** `that / भनी / कि`. The earlier generic NE/HI `यसरी / इस प्रकार` gloss was replaced; at that earlier review, the complete literals were unchanged. | In `tvam ādau proktavān iti`, `iti` marks the reported content of Arjuna's question. The Nepali literal reads `…सिकाउनुभएको भनी म कसरी बुझूँ?`, and the Hindi literal reads `…समझूँ कि आपने…`. A recheck found some generic Hindi word lists giving `इस प्रकार` (“thus”), but the full translations use `समझूँ कि`, and Śaṅkara's commentary renders `iti` as `that`. The occurrence-specific quotative reading is therefore retained. The established `aparam`, `param`, `proktavān`, `tvam`, and `bhavataḥ` rows remain unchanged. |
 
 These are occurrence-specific alignments within the 4.04 review, not a chapter-wide certification.
+
+## 4.05 anvaya-based literal alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.05 literals | Applied the proposed anvaya-based EN/NE/HI literals. EN now begins `The Blessed Lord said: O Arjuna!`; NE uses `हे परन्तप`, and HI uses `श्रीभगवान्`. | The owner directed that proposals are to be treated as the new canonical literals and word rows as work moves forward. Sanskrit, IAST, anvaya, flow, titles/descriptions, paraphrases, and the other established word rows were not changed. |
+| 4.05 `vyatītāni` | Applied the separately supplied perfect-gloss row recorded below. | The row-only alignment and the literal alignment are both part of the same 4.05 revision. |
+
+## 4.05 `vyatītāni` perfect-gloss alignment — 2026-12-27
+
+| Verse / row | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.05 `vyatītāni` | **Owner-supplied row:** `passed, gone by / बितेका / बीते हुए` → **`have passed / बितिसकेको (भइसकेका) छन् / बीत चुके हैं (हो चुके हैं)`**. | `vyatītāni` is the neuter-plural past participle agreeing with `janmāni`; the owner requested the perfect-aspect gloss and supplied the parenthesized variants. At that row-only step, the complete literals were unchanged; the later anvaya-based literal alignment above supersedes that wording. Sanskrit, IAST, anvaya, flow, and other word rows were not changed. |
+
+The parenthesized forms are preserved as supplied. This records the requested row alignment without erasing the earlier participle gloss.
 
 ## 4.05–4.10 focused word-meaning review — 2026-12-27
 
@@ -142,18 +180,26 @@ The review covered **4.05–4.10** against Sanskrit, anvaya/flow, complete liter
 | 4.09 `eti` in `mām eti` | **attains / प्राप्त गर्दछ / प्राप्त करता है** | The literal and paraphrase now say “attains me” / `मलाई प्राप्त गर्दछ` / `मुझे प्राप्त करता है`; the separate negation convention and both requested occurrences are preserved. |
 | 4.10 `pūtāḥ` | **being purified / शुद्ध भएर / शुद्ध होकर** | Owner requested “being purified” and the corresponding participle forms in Nepali and Hindi. |
 
+## 4.07 `ātmānam` readability alignment — 2026-12-27
+
+| Verse / row | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.07 `ātmānam` | **Readability alignment:** `myself / आफूलाई / अपने को` → **`myself / आफैँलाई / अपने आपको`**. | The complete Nepali and Hindi literals use the emphatic reflexive forms `आफैँलाई` and `अपने आपको`; the row now matches them. No literal, Sanskrit, IAST, anvaya, flow, or other word row was changed. |
+
+The repeated `yadā yadā` and `tadā` rows were retained: their separate singular rows correctly assemble the reduplicated literal wording.
+
 ## 4.01–4.10 literal and paraphrase alignment — 2026-12-27
 
 The approved word rows were rechecked against all three literals and paraphrases. Equivalent idiom was retained where it already carried the same claim; only substantive conflicts were changed.
 
 | Verse / text | Alignment decision |
 |---|---|
-| 4.03 paraphrase | Aligned `asi`, `me`, and `sakhā`: English `my devotee and friend`, Nepali `मेरो भक्त र मित्र हौ`, and Hindi `तू मेरा भक्त और मित्र है`. The complete literals were already aligned and were not changed. |
+| 4.03 paraphrase | Aligned `asi`, `me`, and `sakhā`: English `my devotee and friend`, Nepali `मेरो भक्त र मित्र हौ`, and Hindi `तू मेरा भक्त और मित्र है`. At that earlier pass, the complete literals were already aligned and were not changed; the later anvaya-based alignment above supersedes that literal wording. |
 | 4.08 literals and paraphrases | Replaced physical-birth wording with `manifest myself` / `प्रकट हुन्छु` / `प्रकट होता हूँ`; retained the repeated-age wording. This follows the owner-directed `sambhavāmi` row and [Śaṅkara’s “I manifest Myself” reading](https://shlokam.org/gita/gita-4-8.htm). |
 | 4.09 literals and paraphrases | The first clause now says “does not attain birth again” / `फेरि जन्म प्राप्त गर्दैन` / `फिर जन्म प्राप्त नहीं करता`; the second says “attains me” / `मलाई प्राप्त गर्दछ` / `मुझे प्राप्त करता है`. This preserves the separate `na` and aligns both requested `eti` rows; [Śaṅkara distinguishes `na eti` from the affirmative `eti`](https://shlokam.org/gita/gita-4-9.htm). |
 | 4.10 Nepali/Hindi literals and paraphrases | `mām upāśritāḥ` now says `ममा शरण …` / `मुझमें शरण …`, matching `in me` and “taking refuge in me.” English already used that relation. [Shlokam 4.10](https://shlokam.org/gita/gita-4-10.htm) also gives “taking refuge in Me.” |
 
-Retained loose row wording: the pre-existing 4.09 `mām = to me / मलाई / मुझे` is a recipient gloss; the aligned clauses use the direct object form “me” (`मलाई / मुझे`) in “attains me.” That row was not changed in this literals/paraphrases-only pass. The established 4.03 `ceti` row likewise remains `because, thus / यसरी / इस प्रकार`, while the complete texts use the because relation.
+Retained loose row wording: the pre-existing 4.09 `mām = to me / मलाई / मुझे` is a recipient gloss; the aligned clauses use the direct object form “me” (`मलाई / मुझे`) in “attains me.” That row was not changed in this literals/paraphrases-only pass. The established 4.03 `iti` (the `ceti` sandhi row) likewise remains `because, thus / यसरी / इस प्रकार`, while the complete texts use the because relation.
 
 No Sanskrit, anvaya, word row, or generated artifact was changed in this alignment pass. The other 4.01–4.10 renderings were retained where their existing idiom already preserved the approved sense.
 
@@ -205,7 +251,7 @@ This is a focused five-verse review, not a chapter-wide certification. Sanskrit,
 | 1.01–18.74 (55 speech-label rows) | speaker names (`dhṛtarāṣṭra`, `sañjaya`, `śrībhagavān`, `arjuna`) | Hindi speaker glosses now carry `ने` wherever the literal uses it; Nepali speech-label glosses already carried `ले` in this checked set | The literal attributions consistently use ergative-marked speakers with past-tense “said”; the split Hindi glosses had often left the case marker off. A corpus-wide regression checks every matching attribution. |
 | Cross-chapter `ले` / `ने` sweep | agents, instrumental causes, and pronouns | case forms aligned to context in the corresponding split gloss | After excluding substring collisions and checking each candidate against the Sanskrit row and whole literal, clear omissions were corrected across the corpus (including `ghoṣaḥ` in 1.19, `janakādayaḥ` in 3.20, and `svayam` in 18.75). Regression coverage pins the checked Nepali candidates and all reported-speech labels. |
 | Follow-up recheck of those edits | 4.26 `anye`; 6.08 `vijñāna`; 16.05 `sampadam`; 17.03 `śraddhāmayaḥ`; case-marked phrase rows | 4.26 now distinguishes “some” / `केहीले` / `कुछ` from “others” / `अरूले` / `अन्य`; 6.08 uses the locative “साक्षात्कारमा / साक्षात्कार में”; 16.05 keeps accusative `sampadam` unmarked (`सम्पत्ति / सम्पदा`); 17.03 now says `श्रद्धाले बनेको / श्रद्धा से बना` for “made of faith.” Where the literal clearly supplies a case relation, the split gloss now gives a direct, readable form (for example `परम्पराबाट / परम्परा से`, `ज्ञानमा / ज्ञान में`, and `अज्ञानबाट / अज्ञान से`). | A surface marker match is not enough: identical Sanskrit forms can have different clause roles, and the locative in 6.08 must not be mistaken for an instrumental or agent marker. These refinements are pinned by regression tests. |
-| 4.02 | `imam`, `rājarṣayaḥ` | this / यो / इसे; the royal sages / राजर्षिहरूले / राजर्षियों ने | `rājarṣayaḥ` is the agent of the past-tense transitive `viduḥ` (“knew”); Nepali marks it with `ले` and Hindi with `ने`. Hindi `इसे` preserves `imam` as the object. |
+| 4.02 | `imam`, `rājarṣayaḥ` | this / यो / यह; the royal sages / राजर्षिहरूले / राजर्षियों ने | `rājarṣayaḥ` is the agent of the past-tense transitive `viduḥ` (“knew”); Nepali marks it with `ले` and Hindi with `ने`. The later approved natural-sentence alignment uses Hindi `यह` for `imam`, superseding the earlier `इसे` object-case row. |
 | 4.06 | `adhiṣṭhāya` | having controlled / वशमा राखेर / वश में करके | Śaṅkara glosses `adhiṣṭhāya` here as `vaśīkṛtya` (“having brought under control”); this fits the verse’s relation to the Lord’s own prakṛti and the established translations. The earlier “resorting to” gloss was too weak for this context. |
 | 4.38 | `pavitram` | purifying / पवित्र गर्ने / पवित्र करने वाला | Knowledge is described as the unsurpassed purifier; these forms complete “nothing here is as purifying as knowledge” naturally in all three languages. |
 | 5.15 | `tena` | thereby / त्यसैले / इसी से | The instrumental demonstrative links knowledge being veiled by ignorance to beings’ delusion; “thereby” preserves that causal connection instead of a bare “that.” |
@@ -234,7 +280,7 @@ This is a focused five-verse review, not a chapter-wide certification. Sanskrit,
 | 18.75 | `yogeśvarāt` | from the Lord of yoga / योगेश्वरबाट / योगेश्वर से | The ablative form explicitly means “from”; this aligns its gloss with the neighboring `kṛṣṇāt` (“from Kṛṣṇa”) and the verse's syntax. |
 | 18.78 | `nītiḥ` | prudence / सुनीति / सुनीति | In the closing benediction, the word means sound judgment or right policy/conduct; “wisdom” is too general, while `सुनीति` makes the positive sense explicit. |
 
-Previously recorded contextual corrections are pinned in `tests/test_title_audit_regressions.py` and other focused regression tests. The 4.01 transmission-chain correction remains separately pinned and unchanged. Chapters 16–18 were included in the earlier pass, but—as the 1.02 and 1.03 rechecks demonstrate—this history does not establish that every row in those chapters or elsewhere is correct. Newly found issues are added as confirmed corrections; review remains open.
+Previously recorded contextual corrections are pinned in `tests/test_title_audit_regressions.py` and other focused regression tests. The 4.01 transmission-chain title correction remains separately pinned; the later natural-sentence alignment above supersedes the earlier `proktavān` Nepali refinement. Chapters 16–18 were included in the earlier pass, but—as the 1.02 and 1.03 rechecks demonstrate—this history does not establish that every row in those chapters or elsewhere is correct. Newly found issues are added as confirmed corrections; review remains open.
 
 
 ## Source cross-check follow-up
@@ -243,7 +289,7 @@ The post-audit review compared the affected Sanskrit phrases with attributed tra
 
 Four corrections were refined or made after that check:
 
-- **4.02 `rājarṣayaḥ`:** The verb `viduḥ` is transitive and past-tense (“knew”), so the sages are the marked agent: Nepali `राजर्षिहरूले`, Hindi `राजर्षियों ने`. Swami Tejomayananda’s Hindi translation uses `राजर्षियों ने`; Swami Adidevananda’s English says “the royal sages knew this.” Hindi `imam` is now `इसे` to preserve its object case.
+- **4.02 `rājarṣayaḥ`:** The verb `viduḥ` is transitive and past-tense (“knew”), so the sages are the marked agent: Nepali `राजर्षिहरूले`, Hindi `राजर्षियों ने`. Swami Tejomayananda’s Hindi translation uses `राजर्षियों ने`; Swami Adidevananda’s English says “the royal sages knew this.” The earlier object-case row used Hindi `imam = इसे`; the later approved natural-sentence alignment supersedes that row with `यह`.
 - **4.06 `adhiṣṭhāya`:** Śaṅkara’s commentary explicitly explains it as `vaśīkṛtya` (“having brought under control”); Swami Tejomayananda similarly renders the phrase as keeping prakṛti under one’s control. The earlier “resorting to” gloss and literal were therefore changed to “having controlled / वशमा राखेर / वश में करके.”
 - **18.17 `ahaṃkṛtaḥ bhāvaḥ`:** Śaṅkara parses `bhāvaḥ` as `bhāvanā/pratyaya` and explains the whole phrase as the notion “I am the doer.” Swami Adidevananda likewise translates “the notion of ‘I am the doer’.” The row split is now `egoistic` + `notion` (`अहंकारयुक्त` + `धारणा` in Nepali and Hindi); the literal makes that sense explicit. The earlier `bhāvaḥ = sense of ego` duplicated the ego meaning and was not the best word-by-word split.
 - **18.43 `īśvarabhāvaḥ`:** Śaṅkara explains it as manifestation of lordly power toward those governed; Rāmānuja describes the capacity to govern. The standard translation records also use “lordliness/regality” and `स्वामीभाव`. The more specific gloss is now “capacity to govern / शासन गर्ने सामर्थ्य / शासन करने का सामर्थ्य,” and the literal translations match it.
@@ -257,3 +303,141 @@ The rest of the reviewed corrections were retained after comparison with the San
 ## Scope of the current follow-up
 
 The 2026-12-27 Chapter 1 follow-up covers Chapter 1 only. The targeted Chapters 2–5 research batches cover only the five initially adjudicated verses, the three follow-up verses (2.31, 5.13, and 5.20), and the further prohibitive/participle verses (2.03, 3.20, 4.22, 5.11, and 5.29), not the whole 186-verse audit. The earlier historical completion statements do not certify every row in all 18 chapters, and none of these follow-ups makes that claim. Focused regressions pin the corrected rows and the adjacent preserved decisions; further disputed readings require the same verse-by-verse evidence rather than another blanket rewrite.
+
+## 4.09–4.10 anvaya-based readability alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.09 literals | Applied the anvaya-order readability alignment: the vocative `O Arjuna` / `हे अर्जुन` / `हे अर्जुन` comes first; the knowing clause precedes `having abandoned the body` / `शरीर त्यागेर` / `शरीर त्यागकर`; the negative rebirth clause precedes the affirmative `mām eti` clause. The English retains `thus` and `in truth`; Nepali uses `यसरी` and `वास्तवमा`; Hindi uses `इस प्रकार` and `वास्तव में`. | The proposal was derived from `यः मे दिव्यं जन्म कर्म च एवं तत्त्वतः वेत्ति, सः देहं त्यक्त्वा पुनः जन्म न एति, माम् एति।` and checked against all three literals and the existing rows. Paraphrases, Sanskrit, IAST, anvaya, and flow structure were not changed. |
+| 4.09 established rows | Retained `na = not / न / नहीं`, both `eti = attains / प्राप्त गर्दछ / प्राप्त करता है`, and `mām = to me / मलाई / मुझे`. | These are the previously approved occurrence-specific lexical decisions. The new literal supplies the finite negative and affirmative inflection without silently rewriting those rows; no new 4.09 readability helper was added. |
+| 4.10 literals | Applied smoother subject–modifier–verb order in all three languages. EN now begins `Many, free from attachment...`; NE uses `ज्ञानको तपस्याले`, `मेरो भाव`, and `प्राप्त गरेका छन्`; HI uses `ज्ञान की तपस्या से`, `मेरा भाव`, and `अनेकों ने मेरा भाव प्राप्त किया है`. | The literals now follow `vītarāga-bhaya-krodhāḥ manmayāḥ mām upāśritāḥ bahavaḥ jñāna-tapasā pūtāḥ mad-bhāvam āgatāḥ` without the earlier physical/refuge or `अवस्था` substitutions. Paraphrases, Sanskrit, IAST, anvaya, and flow structure were not changed. |
+| 4.10 `vīta`, `bhaya` | Applied `free from / रहित (बाट मुक्त) / रहित (से मुक्त)` and `fear / भय (र) / भय (और)`. | `vīta` carries the shared free-from/ablative reading of the compound; the bracketed Nepali/Hindi phrases and conjunctions are readability helpers, not additional Sanskrit words. |
+| 4.10 `manmayāḥ`, `upāśritāḥ` | Applied `absorbed in me / ममा लीन (भएका) / मुझ में लीन (हुए)` and `taking refuge / शरण (लिएका) / शरण (लिए हुए)`. | The bracketed auxiliaries make the participial readings explicit while preserving the lexical base. The established `mām = in me / ममा / मुझमें` row is unchanged and combines with `upāśritāḥ` to give `ममा शरण लिएका` / `मुझमें शरण लिए हुए`. |
+| 4.10 `jñāna`, `āgatāḥ` | Applied `of knowledge / ज्ञान (को) / ज्ञान (की)` and `have reached / प्राप्त गरेका छन् / प्राप्त किया है`; the Hindi `bahavaḥ` row is now `many / धेरैले / अनेकों`. | `को` and `की` are bracketed connectors for `jñāna-tapasā`; the localized `āgatāḥ` forms match `प्राप्त गरेका छन्` / `प्राप्त किया है` in the literals. Hindi `अनेकों ने` with singular `भाव` gives the coherent `प्राप्त किया है` agreement. The established `tapasā = by austerity / तपस्याले / तपस्या से` row is unchanged. |
+
+The established 4.10 `krodhāḥ = anger / क्रोध / क्रोध` and `pūtāḥ = being purified / शुद्ध भएर / शुद्ध होकर` rows also remain unchanged. Focused regression pins were added for the exact literals and the seven revised 4.10 rows. This is a focused 4.09–4.10 alignment, not a chapter-wide certification; tests, build, regeneration, and delivery remain deferred.
+
+## 4.11 anvaya-based readability alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.11 literals | Applied the approved anvaya-order proposal. EN begins `O Pārtha!` and uses `Those who take refuge in me in whatever way`; NE uses `जसले जसरी ममा शरण लिन्छन्` and `मेरो मार्गको अनुसरण गर्छन्`; HI uses `जो जैसे मुझमें शरण लेते हैं` and `मेरे मार्ग का अनुसरण करते हैं`. | The literals now follow `pārtha! ye yathā mām prapadyante tān tathā eva aham bhajāmi; manuṣyāḥ sarvaśaḥ mama vartma anuvartante.` The proposal deliberately replaces the former reduplicated Nepali/Hindi correlative wording with singular correlative forms. Paraphrases, Sanskrit, IAST, anvaya, and flow structure were not changed. |
+| 4.11 `ye`, `mām`, `tān`, `vartma` | Applied `who / जसले / जो`; `me / मलाई (ममा) / मुझे (मुझमें)`; `them / तिनीहरूलाई / उन (पर)`; and `path / मार्ग (को) / मार्ग (का)`. | The bracketed locative and object/postposition forms are readability helpers. They make `ममा शरण लिन्छन्` / `मुझमें शरण लेते हैं`, `उन पर अनुग्रह`, and `मार्गको / मार्ग का अनुसरण` explicit without adding Sanskrit words. |
+| 4.11 retained rows | Retained `bhajāmi = I favour / अनुग्रह गर्छु / अनुग्रह करता हूँ`, plus the established `yathā`, `tathā`, `eva`, `aham`, `mama`, `anuvartante`, `manuṣyāḥ`, `pārtha`, and `sarvaśaḥ` rows. | The approved proposal preserves the reciprocal “favour” reading and the existing lexical decisions; only the four rows listed above and the three literals changed. |
+
+The earlier 4.11 `जसरी जसरी` validation allowlist entry in `source/check_translations.py` remains as a transition safeguard for the stale generated `data/ch4.js`; after regeneration, the approved singular wording no longer triggers that repetition check. No validator code was changed in this source-only pass. Focused regression pins were added for the exact 4.11 literals and revised rows. Tests, build, regeneration, and delivery remain deferred.
+
+## 4.12 anvaya-based readability alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.12 literals | Applied the approved anvaya-order proposal. EN retains `Those who desire the success of actions worship the gods here` and `success born of action comes quickly`, with `in the human world` following the anvaya. NE now uses `कर्महरूको`, `यहाँ`, and `कर्मबाट जन्मेको`; HI uses `कर्मों की`, `यहाँ`, `कर्म से उत्पन्न`, and `शीघ्र होती है`. | The literals now follow `karmaṇāṃ siddhiṃ kāṅkṣantaḥ iha devatāḥ yajante; mānuṣe loke hi karmajā siddhiḥ kṣipraṃ bhavati.` Paraphrases, Sanskrit, IAST, anvaya, and flow structure were not changed. |
+| 4.12 `karmaṇām`, `hi`, `loke`, `bhavati` | Applied `of actions / कर्महरूको / कर्मों का (की)`; `indeed / नै (किनकि) / ही (क्योंकि)`; `world / संसारमा (लोकमा) / संसार में (लोक में)`; and `comes to be / हुन्छ / होता है (होती है)`. | The brackets make the Hindi agreement marker, causal readability forms, and natural `लोकमा / लोक में` alternatives explicit. The `loke` lexical base `संसारमा / संसार में` is retained; only the surface readability alternatives are added. |
+| 4.12 retained rows | Retained `mānuṣe = in the human / मानव / मनुष्य`, `karmajā = born of action / कर्मबाट जन्मेको / कर्म से उत्पन्न`, and `devatāḥ = the gods / देवताहरू / देवता`, along with the other established rows. | The approved proposal keeps the earlier lexical decisions and equivalent idioms; only the four rows listed above and the three literals changed. |
+
+Focused regression pins were added for the exact 4.12 literals and revised rows. No validator code or generated artifact was changed in this source-only pass. Tests, build, regeneration, and delivery remain deferred.
+
+## 4.13 anvaya-based readability alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.13 literals | Applied the approved anvaya-order proposal. EN now begins `According to the division of guṇas and actions` and uses `doer`; NE is retained because it already follows the anvaya; HI changes only the final `जान` to `जानो`. | The literals follow `guṇakarmavibhāgaśaḥ cāturvarṇyaṃ mayā sṛṣṭam; tasya kartāram api mām avyayam akartāraṃ viddhi.` The corrected Hindi literal ends `मुझे अकर्ता और अविनाशी जानो।`. Paraphrases, Sanskrit, IAST, anvaya, and flow structure were not changed. |
+| 4.13 `karma`, `api`, `akartāram` | Applied `and actions / कर्म (को) / कर्म (के)`; `even / पनि / भी (यद्यपि)`; and `as the non-doer / अकर्ता (र) / अकर्ता (और)`. | The brackets make the case, concessive, and coordinating readability helpers explicit without adding Sanskrit words or replacing the established lexical bases. |
+| 4.13 retained rows | Retained `guṇa = of qualities / गुण र / गुण और`, `mām = me / मलाई / مجھے`, and `viddhi = know / जान / जानो`, along with the other established rows. | The explicit `guṇa` regression pin remains intact. The approved proposal changes the EN and HI literals and the three rows listed above; the NE literal and all other established rows remain unchanged. The paraphrase prohibition on “beyond them all” and equivalents remains unchanged. |
+
+Focused regression pins were added for the exact 4.13 literals and revised rows. No validator code or generated artifact was changed in this source-only pass. Tests, build, regeneration, and delivery remain deferred.
+
+## 4.14 anvaya literal and row correction — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.14 literals | Removed the unsupported NE `पनि` and HI `भी` (“also”) from the final clause; EN is retained. | `saḥ karmabhiḥ na badhyate` has no `api`. The applied before/after literals are recorded in [the new Chapter 4 review](chapter-4-literal-review-2026-12-27.md). |
+| 4.14 `spṛhā` | Changed Nepali `लालसा` → **`कामना`**; retained English `longing` and Hindi `लालसा`. | `कामना` is more idiomatic here and matches the literal's `कर्मफलको कामना`; `लालसा` can sound more like greed or craving. |
+| 4.14 retained rows | Retained `limpanti = cling to, stain / लिप्त पार्दछन् / लिप्त करते हैं`, `me = my / मेरो / मेरा`, and the surrounding `karmaphale` and `iti` rows. | The initial 4.14 literal/row edit did not change paraphrases, Sanskrit, IAST, anvaya, flow structure, or metadata; the later consistency pass recorded below aligned the paraphrases. |
+
+## 4.15 anvaya literal alignment — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.15 literals | Applied the approved Nepali second-clause alignment; EN and HI are retained. | The NE literal now uses `पूर्वजहरूद्वारा पहिले कर्म गरिएको थियो`, restoring the `pūrvaiḥ` agent and making `pūrvataram` and `kṛtaṃ karma` explicit. |
+| 4.15 retained rows | Retained both `pūrvaiḥ` and `kṛtam` rows, plus `pūrvataram = in earlier times / पहिले / पहले`, `api = even / पनि / भी`, and `eva = indeed / नै / ही`. | No word-row, paraphrase, Sanskrit, IAST, anvaya, flow structure, or metadata was changed. |
+
+Focused regressions `test_4_14_sprha_nepali_uses_kamana` and
+`test_4_15_anvaya_literal_restores_ancient_agent` were added.
+
+## 4.16 anvaya readability helper — 2026-12-27
+
+| Verse / text | Applied decision | Evidence and scope |
+|---|---|---|
+| 4.16 literals | Retained all three current literals; they already preserve the action/inaction inquiry, bewilderment, declaration, and release from evil. | The existing `iti`/`atra` decision was not reopened or replaced with a new case analysis. |
+| 4.16 `yat` | Applied `which / जुन (जसलाई) / जो (जिसे)`. | The bracketed forms make the relative-object reading explicit in the existing NE/HI literals while retaining `जुन` / `जो` as the lexical bases. |
+
+The regression `test_4_16_yat_readability_helper_is_bracketed` was added. No
+paraphrase, Sanskrit, IAST, anvaya, flow structure, or metadata was changed.
+
+## 4.17 `gahanā` alignment — applied 2026-12-27
+
+The reviewed final predicate now carries both established senses, “deep” and
+“mysterious,” in EN/NE/HI:
+
+- EN: `the course of action is deep and mysterious`
+- NE: `कर्मको गति गहिरो र रहस्यमय छ`
+- HI: `कर्म की गति गहन और रहस्यमय है`
+
+The Nepali paraphrase also says `कर्मको गति गहिरो र बुझ्न गाह्रो छ`; EN/HI
+paraphrases already carried the corresponding deep/mysterious reading. The row
+is **`gahanā = mysterious, deep / गहिरो (र रहस्यमय) / गहन (और रहस्यमय)`**.
+The brackets are readability helpers, not new Sanskrit words. Sanskrit, IAST,
+anvaya, other rows, flow structure, and metadata are unchanged. The focused
+regression pins the literals, row, and Nepali paraphrase.
+
+## Remaining Chapter 4 literal/paraphrase consistency — 2026-12-27
+
+| Verse | Final decision | Evidence and scope |
+|---|---|---|
+| 4.11 paraphrases | Use taking refuge and reciprocal favour, not “welcome” / `ग्रहण` / “accept” / `स्वीकार`. | This follows the approved `bhajāmi = I favour / अनुग्रह गर्छु / अनुग्रह करता हूँ` row and the reciprocal-response reading. Literals and rows are unchanged. |
+| 4.12 Hindi paraphrase | Use `सफलता` (success), not `कर्म का फल` (fruit of action). | EN/NE already say success; all literals and reviewed rows remain unchanged. |
+| 4.14 paraphrases | Say actions do not stain and knowing me thus frees one from action's bondage; remove `equally free`, `पनि`, and `भी`. | The applied literals, `spṛhā = longing / कामना / लालसा`, and `limpanti` pin remain unchanged. |
+| 4.18 Nepali/Hindi paraphrases | Say the wise person performs all actions, not that he completes/succeeds them. | EN paraphrase and all literals remain unchanged. |
+| 4.21 Nepali/Hindi literals | Use `इच्छारहित` / `इच्छा से रहित` (desireless) and `मन र आत्मा संयमित` / `मन और आत्मा संयमित`. | This matches `nirāśīḥ = free from desire / निःस्पृह / निःस्पृह` and the existing paraphrases; EN and flow structure are unchanged. |
+| 4.28 paraphrases | Keep wealth, austerity, yoga, scriptural study, and knowledge as a cumulative list; remove English `or` and the repeated localized alternatives. | Literals, rows, and the established knowledge-alongside-study decision remain unchanged; the exact reference fixture was synchronized. |
+| 4.32 Nepali/Hindi paraphrases | Say `ब्रह्मको मुखमा` / `ब्रह्म के मुख में` and birth from action, not scriptures. | EN paraphrase, all literals, and the established explanatory `brahmaṇaḥ = of Brahman (the Vedas)` row remain unchanged. |
+| 4.38 paraphrases | Say one perfected in yoga finds it in the Self, by himself, in due time. | This restores `ātmani`, `svayam`, and `kālena`; all literals and the `pavitram` pin remain unchanged. |
+| 4.41 paraphrases | Restore `self-possessed` / `आत्मस्थ`. | This matches the existing literals and `ātmavantam` row; no literal or flow change was made. |
+
+The 4.24 ladle/instrument reading is retained as an established interpretive
+variant, consistently present in its row, literals, paraphrases, and title pin.
+The 4.25 `daivam` and 4.32 `brahmaṇaḥ` explanatory-row decisions are also
+retained. No additional edits were needed for 4.19–4.20, 4.22–4.23, 4.26–4.27,
+4.29–4.31, 4.33–4.37, 4.39–4.40, or 4.42 after the anvaya and trilingual
+renderings were compared. This is a focused Chapter 4 consistency pass, not a
+claim that every historical row in every chapter has been certified.
+
+Focused regressions for these changes are in
+`tests/test_ch2_5_research_regressions.py`; the exact 4.21 and 4.28 fixtures
+were synchronized with the applied values. Sanskrit, IAST, anvaya, flow
+structure, and metadata were not changed by this consistency pass.
+
+## Validation — Chapter 4 completion
+
+The full Python regression suite was run after the Chapter 4 review:
+
+`python3 -m unittest discover -s tests -p 'test_*.py'` — **374 tests, OK**.
+
+A missing conjunct in the already-applied 4.05 Nepali negative verb was corrected
+without changing any other 4.05 wording. The measured row-to-literal census is
+**953**; the earlier approved 4.02 and 4.03 literal alignments account for the
+955 → 953 movement, and the remaining Chapter 4 consistency edits do not move it.
+The census pin and its focused regression were updated with that evidence.
+
+No build, regeneration, push, or merge was run. `data/ch4.js` and
+`chapter/4/index.html` remain stale generated artifacts and were not hand-edited.
+
+## Final Chapter 4 repeat addendum
+
+The subsequent sequential and final-repeat adjudication is recorded in
+[`chapter-4-repeat-review-2026-12-27.md`](chapter-4-repeat-review-2026-12-27.md).
+It supersedes the earlier blanket retention only for the scoped corrections at
+4.14, 4.30, 4.35, 4.36, and 4.40 documented there. The earlier 374-test result
+is historical; the repeat pass’s current result is **378 tests, OK**. No build,
+regeneration, push, or merge was performed.

@@ -82,7 +82,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
         rows = {r[1]: r[2:] for f in verse['flow'] for r in f.get('words', [])}
         self.assertEqual(rows['rājarṣayaḥ'], ['the royal sages', 'राजर्षिहरूले', 'राजर्षियों ने'])
         self.assertIn('राजर्षिहरूले जाने', verse['lits']['ne'])
-        self.assertIn('राजर्षियों ने इसे जाना', verse['lits']['hi'])
+        self.assertIn('राजर्षियों ने जाना', verse['lits']['hi'])
 
     def test_reported_speech_agents_keep_both_language_markers(self):
         import re

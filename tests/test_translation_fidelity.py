@@ -301,8 +301,10 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # literal now shares “manifest” with sambhavāmi, and both 4.09 literals carry
 # “attain” for the two eti rows. The measured ceiling is therefore 955
 # (958 → 955 after the aligned literal edits); the 4.11 favour wording remains
-# aligned and does not change the count.
-ROW_LITERAL_CENSUS = 955
+# aligned and does not change the count. The later approved 4.02 and 4.03
+# literal alignments removed two row/literal overlaps (955 → 953); the
+# remaining Chapter 4 consistency edits do not move the measured census.
+ROW_LITERAL_CENSUS = 953
 
 
 def _fold_diacritics(word):
