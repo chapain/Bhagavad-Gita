@@ -1395,29 +1395,29 @@
                     [
                       "युगे",
                       "yuge",
-                      "in age",
-                      "युगमा",
-                      "युग में"
+                      "age after age",
+                      "युग-युगमा",
+                      "युग-युग में"
                     ],
                     [
                       "युगे",
                       "yuge",
-                      "after age",
-                      "युगमा",
-                      "युग में"
+                      "age after age",
+                      "युग-युगमा",
+                      "युग-युग में"
                     ]
                   ]
                 }
               ],
               "lits": {
-                "en": "For the protection of the good people, for the destruction of the evil-doers, for the establishment of dharma, I manifest myself in every age.",
-                "ne": "असलहरूको रक्षा, दुष्कर्मीहरूको विनाश, र धर्मको स्थापनाका निम्ति म हरेक युगमा प्रकट हुन्छु।",
+                "en": "For the protection of the good people, for the destruction of the evil-doers, for the establishment of dharma, I manifest myself age after age.",
+                "ne": "असलहरूको रक्षा, दुष्कर्मीहरूको विनाश, र धर्मको स्थापनाका निम्ति म युग-युगमा प्रकट हुन्छु।",
                 "hi": "साधुओं की रक्षा, दुष्कर्मियों का विनाश, और धर्म की स्थापना के लिए मैं युग-युग में प्रकट होता हूँ।"
               },
               "paras": {
-                "en": "“To protect the righteous, to destroy the wicked, and to restore righteousness, I manifest myself in every age.”",
-                "ne": "“सज्जनलाई जोगाउन, दुष्टलाई मेटाउन, र धर्मलाई फेरि खडा गर्न — युगैपिच्छे म प्रकट हुन्छु।”",
-                "hi": "“भले लोगों को बचाने, बुरों को मिटाने और धर्म को फिर खड़ा करने — हर युग में मैं प्रकट होता हूँ।”"
+                "en": "“To protect the righteous, to destroy the wicked, and to restore righteousness, I manifest myself age after age.”",
+                "ne": "“सज्जनलाई जोगाउन, दुष्टलाई मेटाउन, र धर्मलाई फेरि खडा गर्न — युग-युगमा म प्रकट हुन्छु।”",
+                "hi": "“भले लोगों को बचाने, बुरों को मिटाने और धर्म को फिर खड़ा करने — युग-युग में मैं प्रकट होता हूँ।”"
               }
             }
           ]
@@ -2980,15 +2980,15 @@
                       "गतिः",
                       "gatiḥ",
                       "the way",
-                      "गति",
-                      "गति"
+                      "गति (छ)",
+                      "गति (है)"
                     ]
                   ]
                 }
               ],
               "lits": {
                 "en": "Indeed the nature of action must be understood, and of forbidden action too, and of inaction; the course of action is deep and mysterious.",
-                "ne": "निश्चय नै कर्मको स्वरूप बुझ्नुपर्छ, र विकर्मको पनि, र अकर्मको पनि; कर्मको गति गहिरो र रहस्यमय छ।",
+                "ne": "निश्चय नै कर्मको स्वरूप बुझ्नुपर्ने, र विकर्मको पनि, र अकर्मको पनि; कर्मको गति गहिरो र रहस्यमय छ।",
                 "hi": "निश्चय ही कर्म का स्वरूप समझना चाहिए, और विकर्म का भी, और अकर्म का भी; कर्म की गति गहन और रहस्यमय है।"
               },
               "paras": {
@@ -3086,8 +3086,8 @@
                       "यः",
                       "yaḥ",
                       "who",
-                      "जो",
-                      "जो"
+                      "जो (देख्छ)",
+                      "जो (देखता)"
                     ]
                   ]
                 },
@@ -3137,28 +3137,28 @@
                       "युक्तः",
                       "yuktaḥ",
                       "engaged (in yoga)",
-                      "युक्त",
-                      "युक्त"
+                      "युक्त (हो)",
+                      "युक्त (है)"
                     ],
                     [
                       "कृत्स्नकर्मकृत्",
                       "kṛtsnakarmakṛt",
                       "performer of all actions",
-                      "सबै कर्म गर्ने",
-                      "सब कर्म करने वाला"
+                      "सबै कर्म गर्ने (हो)",
+                      "सब कर्म करने वाला (है)"
                     ]
                   ]
                 }
               ],
               "lits": {
-                "en": "He who sees inaction in action, and action in inaction, is intelligent among men; he is engaged in yoga and performs all actions.",
-                "ne": "जसले कर्ममा अकर्म देख्छ, र अकर्ममा कर्म देख्छ — ऊ मानिसहरूमा बुद्धिमान् हो; ऊ योगमा संलग्न छ र सबै कर्म गर्छ।",
-                "hi": "जो कर्म में अकर्म देखता है, और अकर्म में कर्म देखता है — वह मनुष्यों में बुद्धिमान है; वह योग में लगा हुआ है और सम्पूर्ण कर्म करता है।"
+                "en": "He who sees inaction in action, and who sees action in inaction, is intelligent among men; he is engaged in yoga and performs all actions.",
+                "ne": "जसले कर्ममा अकर्म देख्छ, र अकर्ममा कर्म जो देख्छ — ऊ मानिसहरूमा बुद्धिमान् हो; ऊ योगमा युक्त हो र सबै कर्म गर्ने हो।",
+                "hi": "जो कर्म में अकर्म देखता है, और जो अकर्म में कर्म देखता है — वह मनुष्यों में बुद्धिमान है; वह योग में युक्त है और सब कर्म करने वाला है।"
               },
               "paras": {
-                "en": "“Who sees inaction in action, and action in inaction, is wise among men — yoked, he performs every action.”",
-                "ne": "“काम गर्दैगर्दा पनि त्यसमा अकर्म देख्ने, नगर्दा पनि त्यसमा कर्म देख्ने — ऊ नै ज्ञानी; योगमा स्थित भएर उसले सबै कर्म गर्छ।”",
-                "hi": "“करते हुए भी उसमें अकर्म देखे, न करते हुए भी उसमें कर्म देखे — वही ज्ञानी है; योगस्थ रहकर वह सभी कर्म करता है।”"
+                "en": "“Who sees inaction in action, and who sees action in inaction, is wise among men — yoked, he performs every action.”",
+                "ne": "“कर्ममा अकर्म देख्ने, अकर्ममा कर्म देख्ने — ऊ नै ज्ञानी; योगमा युक्त हो र सबै कर्म गर्ने हो।”",
+                "hi": "“कर्म में अकर्म देखे, अकर्म में कर्म देखे — वही ज्ञानी है; योग में युक्त है और सभी कर्म करने वाला है।”"
               }
             }
           ]
@@ -3280,7 +3280,7 @@
                       "दग्ध",
                       "dagdha",
                       "are burnt",
-                      "जलेको (छन्)",
+                      "जलेका (छन्)",
                       "जले हुए (हैं)"
                     ],
                     [
@@ -3332,12 +3332,12 @@
               "lits": {
                 "en": "Whose undertakings are all free from desire and resolve, and whose actions are burnt by the fire of knowledge — him the wise call a man of learning.",
                 "ne": "जसका सबै आरम्भहरू इच्छा र सङ्कल्परहित छन्, र जसका कर्महरू ज्ञानाग्निले जलेका छन् — उसलाई नै ज्ञानीहरू पण्डित भन्छन्।",
-                "hi": "जिसके सब आरम्भ इच्छा और संकल्प से रहित हैं, और जिसके कर्म ज्ञानाग्नि से दग्ध हो गए हैं — उसे ही ज्ञानी पण्डित कहते हैं।"
+                "hi": "जिसके सब आरम्भ इच्छा और संकल्प से रहित हैं, और जिसके कर्म ज्ञानाग्नि से जले हुए हैं — उसे ही ज्ञानी पण्डित कहते हैं।"
               },
               "paras": {
-                "en": "“One whose every undertaking is free of desire and of resolve, whose karma is consumed by wisdom — the learned call him truly wise.”",
-                "ne": "“जसको हरेक आरम्भ कामना र सङ्कल्पबाट मुक्त छ, जसको कर्म ज्ञानले भस्म भएको छ — विद्वान्हरू उसैलाई साँच्चै ज्ञानी भन्छन्।”",
-                "hi": "“जिसका हर आरम्भ कामना और संकल्प से मुक्त है, जिसका कर्म ज्ञान से भस्म हो गया है — विद्वान उसी को सच्चा ज्ञानी कहते हैं।”"
+                "en": "“One whose every undertaking is free of desire and of resolve, whose actions are burnt by the fire of knowledge — the learned call him truly wise.”",
+                "ne": "“जसको हरेक आरम्भ कामना र सङ्कल्पबाट मुक्त छ, जसका कर्महरू ज्ञानाग्निले जलेका छन् — विद्वान्हरू उसैलाई साँच्चै ज्ञानी भन्छन्।”",
+                "hi": "“जिसका हर आरम्भ कामना और संकल्प से मुक्त है, जिसके कर्म ज्ञानाग्नि से जले हुए हैं — विद्वान उसी को सच्चा ज्ञानी कहते हैं।”"
               }
             }
           ]
@@ -3686,22 +3686,22 @@
                       "यदृच्छा",
                       "yadṛcchā",
                       "by chance, unsought",
-                      "अनायास",
-                      "अनायास"
+                      "अनायास (इच्छा बिनाको)",
+                      "अनायास (इच्छा के बिना)"
                     ],
                     [
                       "लाभ",
                       "lābha",
                       "gain",
-                      "लाभ",
-                      "लाभ"
+                      "लाभ (मा)",
+                      "लाभ (में)"
                     ],
                     [
                       "सन्तुष्टः",
                       "santuṣṭaḥ",
                       "content",
-                      "सन्तुष्ट",
-                      "संतुष्ट"
+                      "सन्तुष्ट (रहने)",
+                      "संतुष्ट (रहना)"
                     ]
                   ]
                 },
@@ -3729,8 +3729,8 @@
                       "विमत्सरः",
                       "vimatsaraḥ",
                       "free from envy",
-                      "डाहरहित",
-                      "ईर्ष्या-रहित"
+                      "डाहरहित (व्यक्ति)",
+                      "ईर्ष्या-रहित (व्यक्ति)"
                     ]
                   ]
                 },
@@ -3780,8 +3780,8 @@
                       "कृत्वा",
                       "kṛtvā",
                       "having done",
-                      "गरेर",
-                      "करके"
+                      "(कर्म) गरेर",
+                      "(कर्म) करके"
                     ],
                     [
                       "अपि",
@@ -3808,14 +3808,14 @@
                 }
               ],
               "lits": {
-                "en": "Content with what comes unsought, beyond the pairs of opposites, free from envy, equal in success and failure — even acting, he is not bound.",
-                "ne": "अनायास आएको कुरामा सन्तुष्ट, द्वन्द्वभन्दा पर, डाहरहित, सिद्धि-असिद्धिमा समान — कर्म गर्दा पनि ऊ बाँधिँदैन।",
-                "hi": "अनायास प्राप्त में संतुष्ट, द्वन्द्वों से परे, ईर्ष्या से रहित, सिद्धि-असिद्धि में समान — कर्म करते हुए भी वह बँधता नहीं।"
+                "en": "Without desire, content with whatever gain comes, beyond the pairs of opposites, a person free from envy, equal in success and failure — even while performing action, he is not bound.",
+                "ne": "इच्छा बिनाको अनायास आएको लाभमा सन्तुष्ट रहने, द्वन्द्वभन्दा पर, डाहरहित व्यक्ति, सिद्धि-असिद्धिमा समान — कर्म गरेर पनि ऊ बाँधिँदैन।",
+                "hi": "इच्छा के बिना अनायास मिले लाभ में संतुष्ट रहने वाला, द्वन्द्वों से परे, ईर्ष्या-रहित व्यक्ति, सिद्धि-असिद्धि में समान — कर्म करके भी वह बँधता नहीं।"
               },
               "paras": {
-                "en": "“Happy with whatever comes, beyond opposites, free of jealousy, the same in success and failure — his actions never bind him.”",
-                "ne": "“जे आइपर्छ त्यसैमा खुसी, द्वन्द्वभन्दा पर, ईर्ष्यारहित, सफलता र असफलतामा समान — उसका कर्मले उसलाई कहिल्यै बाँध्दैनन्।”",
-                "hi": "“जो कुछ मिले उसी में सुखी, द्वन्द्व से परे, ईर्ष्या-रहित, सफलता और असफलता में समान — उसके कर्म उसे कभी नहीं बाँधते।”"
+                "en": "“Free from desire and envy, one remains unbound while acting, content with what comes and steady in success or failure.”",
+                "ne": "“इच्छा र डाहा नभएको व्यक्ति कर्म गर्दा पनि बाँधिँदैन; जे अनायास आउँछ त्यसमा सन्तुष्ट भएर सफलता र असफलतामा समान रहन्छ।”",
+                "hi": "“इच्छा और ईर्ष्या से मुक्त व्यक्ति कर्म करते हुए भी नहीं बँधता; जो अनायास मिल जाता है उसमें संतुष्ट रहकर वह सफलता और असफलता में समान रहता है।”"
               }
             }
           ]
@@ -3850,15 +3850,15 @@
                       "गतसङ्गस्य",
                       "gata-saṅgasya",
                       "of one free from attachment",
-                      "आसक्ति (मोह) हटेको व्यक्तिको",
-                      "आसक्ति से रहित (मनुष्य) के"
+                      "आसक्ति (मोह) हटेको",
+                      "आसक्ति से रहित"
                     ],
                     [
                       "मुक्तस्य",
                       "muktasya",
                       "of the liberated one",
-                      "मुक्त भएको व्यक्तिको",
-                      "मुक्त हुए (मनुष्य) के"
+                      "मुक्त भएको",
+                      "मुक्त हुए"
                     ]
                   ]
                 },
@@ -3872,8 +3872,8 @@
                       "ज्ञानावस्थितचेतसः",
                       "jñānāvasthita-cetasaḥ",
                       "of one whose mind/intellect is established in knowledge",
-                      "ज्ञानमा स्थिर चित्त (बुद्धि) भएको व्यक्तिको",
-                      "ज्ञान में स्थित चित्त वाले (मनुष्य) के"
+                      "ज्ञानमा स्थिर चित्त (बुद्धि) भएको",
+                      "ज्ञान में स्थित चित्त (बुद्धि) वाला"
                     ]
                   ]
                 },
@@ -3930,14 +3930,14 @@
                 }
               ],
               "lits": {
-                "en": "The actions of one free from attachment, liberated, whose mind is established in knowledge and who acts for sacrifice — they dissolve entirely.",
-                "ne": "आसक्तिरहित, मुक्त, ज्ञानमा स्थित मन भएको, यज्ञका निम्ति कर्म गर्ने व्यक्तिका कर्महरू — ती पूर्ण रूपमा विलीन हुन्छन्।",
-                "hi": "आसक्ति से रहित, मुक्त, ज्ञान में स्थित मन वाले, यज्ञ के लिए कर्म करने वाले के कर्म — वे पूर्णतः विलीन हो जाते हैं।"
+                "en": "The actions of one who is free from attachment, liberated, whose mind is established in knowledge, and who performs actions for sacrifice — they dissolve entirely.",
+                "ne": "आसक्तिरहित, मुक्त, ज्ञानमा स्थित मन भएको, यज्ञका निम्ति आचरण गर्ने व्यक्तिका कर्महरू — ती पूर्ण रूपमा विलीन हुन्छन्।",
+                "hi": "आसक्ति से रहित, मुक्त, ज्ञान में स्थित मन वाले, यज्ञ के लिए आचरण करने वाले के कर्म — वे पूर्णतः विलीन हो जाते हैं।"
               },
               "paras": {
-                "en": "“One who is unattached and free, whose mind rests in wisdom and whose work is an offering — his karma melts away completely.”",
-                "ne": "“जो आसक्तिरहित र स्वतन्त्र छ, जसको मन ज्ञानमा टिक्छ र जसको काम अर्पण हो — उसको कर्म पूरै विलीन हुन्छ।”",
-                "hi": "“जो आसक्ति-रहित और स्वतंत्र है, जिसका मन ज्ञान में टिका है और जिसका काम अर्पण है — उसका कर्म पूरी तरह विलीन हो जाता है।”"
+                "en": "“One who is unattached and free, whose mind rests in wisdom and who acts for sacrifice — his karma melts away completely.”",
+                "ne": "“जो आसक्तिरहित र स्वतन्त्र छ, जसको मन ज्ञानमा टिक्छ र यज्ञका निम्ति आचरण गर्छ — उसको कर्म पूरै विलीन हुन्छ।”",
+                "hi": "“जो आसक्ति-रहित और स्वतंत्र है, जिसका मन ज्ञान में टिका है और यज्ञ के लिए आचरण करता है — उसका कर्म पूरी तरह विलीन हो जाता है।”"
               }
             }
           ]
