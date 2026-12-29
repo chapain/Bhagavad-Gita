@@ -120,8 +120,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
             '1.37': {'vayam': ('हामीले', 'हमें')},
             '1.24': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
             '1.45': {'vayam': ('हामीले', 'हमने')},
-            '2.01': {'madhusūdanaḥ': ('मधुसूदनले', 'मधुसूदन ने')},
-            '2.10': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '2.01': {'madhusūdanaḥ': ('मधुसूदन (ले)', 'मधुसूदन (ने)')},
+            '2.10': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
             '3.20': {'janakādayaḥ': ('जनक आदिले', 'जनक आदि ने')},
             '4.04': {'tvam': ('तपाईंले', 'आपने')},
             '11.03': {'tvam': ('तपाईंले', 'आपने')},
@@ -277,7 +277,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_2_08_my_senses_drying_up_are_one_phrase(self):
         rows = {r[1]: r for f in self.verses['2.08']['flow'] for r in f.get('words', [])}
         self.assertEqual(rows['mama'][2:], ['my', 'मेरा', 'मेरी'])
-        self.assertEqual(rows['indriyāṇām'][2:], ['senses', 'इन्द्रियहरू', 'इन्द्रियों को'])
+        self.assertEqual(rows['indriyāṇām'][2:], ['senses', 'इन्द्रियहरू', 'इन्द्रियों (को)'])
         self.assertEqual(rows['ādhipatyam'][2:], ['sovereignty', 'प्रभुत्व', 'प्रभुत्व'])
         self.assertIn('मेरा इन्द्रियहरू सुकाउने', self.verses['2.08']['lits']['ne'])
         self.assertIn('मेरी इन्द्रियों को सुखाने', self.verses['2.08']['lits']['hi'])

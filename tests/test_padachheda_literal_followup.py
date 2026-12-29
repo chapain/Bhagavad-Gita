@@ -276,7 +276,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertEqual(row(first, 'अव्ययस्य')[3:], ['अक्षयको', 'अक्षय का'])
         self.assertEqual(row(first, 'अविनाशि')[3:], ['अविनाशी', 'अविनाशी'])
         self.assertEqual(row(second, 'अव्ययम्')[4], 'अक्षय')
-        self.assertEqual(row(second, 'अविनाशिनम्')[4], 'अविनाशी को')
+        self.assertEqual(row(second, 'अविनाशिनम्')[4], 'अविनाशी (को)')
 
     def test_contextual_word_glosses(self):
         expected = {
