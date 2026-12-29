@@ -204,7 +204,10 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_02_teacher_gloss_matches_the_approach_phrase(self):
         rows = {r[1]: r for f in self.verses['1.02']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरुकहाँ', 'गुरु के पास'])
+        # Reader review 2026-12-29 (Law 3): ācāryam is simply "the teacher";
+        # कहाँ / के पास are added place-words, so they sit in brackets as
+        # helpers while the joined gloss still matches the approach phrase.
+        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरु (कहाँ)', 'गुरु (के पास)'])
         self.assertEqual(rows['pāṇḍava'][2:], ['of the Pāṇḍavas', 'पाण्डव', 'पांडव'])
         self.assertIn('गुरुकहाँ पुगे', self.verses['1.02']['lits']['ne'])
         self.assertIn('गुरु के पास पहुँचे', self.verses['1.02']['lits']['hi'])
