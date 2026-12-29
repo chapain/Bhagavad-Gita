@@ -556,7 +556,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
                     for v in p["sutras"] if v["n"] == "4.01")
         words = {word[1]: word[2:] for phrase in flow for word in phrase.get("words", [])}
         expected_glosses = {
-            "śrībhagavān": ["the Blessed Lord", "श्रीभगवान् (ले)", "श्रीभगवान् (ने)"],
+            "śrībhagavān": ["the Blessed Lord", "श्रीभगवान्ले", "श्रीभगवान् ने"],
             "uvāca": ["said", "भन्नुभयो", "कहा"],
             "vivasvate": ["to Vivasvān (the sun-god)", "विवस्वान्‌लाई", "विवस्वान् को"],
             "proktavān": ["declared, taught", "उपदेश दिएँ", "उपदेश दिया"],

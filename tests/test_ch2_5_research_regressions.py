@@ -106,7 +106,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.04", "uvāca")[2:], [
             "said", "भने", "कहा",
         ])
-        self.assertEqual(row("4.04", "arjunaḥ")[4], "अर्जुन (ने)")
+        self.assertEqual(row("4.04", "arjunaḥ")[4], "अर्जुन ने")
         self.assertIn("अर्जुन ने कहा", VERSES["4.04"]["lits"]["hi"])
 
     def test_4_04_anvaya_literals_and_case_forms(self):
