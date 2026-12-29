@@ -506,7 +506,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "10.32": {"sargāṇām": ["of creations", "सृष्टिहरूका", "सृष्टियों का"]},
             "11.15": {"bhūtaviśeṣasaṅghān": ["the hosts of various beings", "विविध प्राणीहरूका समूहहरूलाई", "विविध प्राणियों के समूहों को"]},
             "11.55": {"matparamaḥ": ["holding me as the supreme goal", "मलाई परम लक्ष्य मान्ने", "मुझे परम लक्ष्य मानने वाला"]},
-            "13.07": {"adambhitvam": ["absence of pretension", "दम्भको अभाव", "अदम्भित्व (दम्भ का अभाव)"]},
+            "13.07": {"adambhitvam": ["absence of pretension", "दम्भको अभाव", "दम्भ का अभाव, अदम्भित्व"]},
             "13.17": {"jñānagamyam": ["attainable through knowledge", "ज्ञानद्वारा प्राप्त गर्न सकिने", "ज्ञान से प्राप्त होने योग्य"]},
             "15.02": {"viṣayapravālāḥ": ["with sense-objects as shoots", "विषयहरू टुसा भएका", "विषय-रूपी अंकुरों वाले"]},
             "15.09": {"adhiṣṭhāya": ["presiding over", "अधिकार गरेर", "अधिकार रखकर"]},
