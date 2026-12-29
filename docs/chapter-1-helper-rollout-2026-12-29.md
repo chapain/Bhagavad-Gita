@@ -209,3 +209,24 @@ Chapters 1, 2 and 4. Boundary cases checked and kept, with reasons:
 
 387 tests OK; full `python3 build.py` green. Chapters 1, 2 and 4 now follow
 the three laws as classified above; the laws lead the remaining rollouts.
+
+## Addendum 6 (same day): relative-pronoun copulas and vocative placement in split compounds
+
+Reader review of 1.07 found two gloss-pattern defects; a re-check of
+Chapters 1, 2 and 4 confirmed the complete list (12 cells):
+
+- **Copula supplied for nominal relative clauses.** `ye` (1.07) and `yaḥ`
+  (2.57) head clauses whose predicate is a bare adjective — the literal
+  supplies छन्/छ (NE) and हैं/है (HI), so the gloss rows now carry the
+  copula as a bracketed helper: जो (छन्)/जो (हैं), जो (छ)/जो (है). Every
+  other `ye/yaḥ` in 1/2/4 has a finite verb or participle predicate in its
+  clause and correctly keeps bare जो.
+- **Vocative हे fronted within split compounds.** In `dvijottama` (1.07)
+  and `pṛthivīpate` (1.18) the flow splits the compound and हे was fused
+  on the second member (द्विज हे श्रेष्ठ), breaking the compound the
+  literal reads whole (हे द्विजश्रेष्ठ, हे पृथ्वीपति). हे now sits on the
+  first member — हे द्विज + श्रेष्ठ, हे पृथ्वी + पति — in NE and HI; EN
+  rows unchanged. All other हे placements in 1/2/4 sit on the vocative
+  word itself and are correct.
+
+387 tests OK; full `python3 build.py` green.
