@@ -122,7 +122,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
             '1.45': {'vayam': ('हामीले', 'हमने')},
             '2.01': {'madhusūdanaḥ': ('मधुसूदन (ले)', 'मधुसूदन (ने)')},
             '2.10': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
-            '3.20': {'janakādayaḥ': ('जनक आदिले', 'जनक आदि ने')},
+            '3.20': {'janakādayaḥ': ('जनक आदि (ले)', 'जनक आदि (ने)')},
             '4.04': {'tvam': ('तपाईंले', 'आपने')},
             '11.03': {'tvam': ('तपाईंले', 'आपने')},
             '11.09': {'hariḥ': ('हरिले', 'हरि ने')},
@@ -288,23 +288,23 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_3_06_mind_phrase_matches_literal_locative(self):
         row = next(r for f in self.verses['3.06']['flow'] for r in f.get('words', []) if r[1] == 'manasā')
-        self.assertEqual(row[2:], ['in mind', 'मनमा', 'मन में'])
+        self.assertEqual(row[2:], ['in mind', 'मन (मा)', 'मन (में)'])
 
     def test_3_10_wish_fulfilling_cow_and_dative_form_one_phrase(self):
         rows = {r[1]: r for f in self.verses['3.10']['flow'] for r in f.get('words', [])}
         self.assertEqual(rows['vaḥ'][2:], ['for you', 'तिमीहरूका लागि', 'तुम्हारे लिए'])
-        self.assertEqual(rows['iṣṭa'][2:], ['wishes', 'इच्छाहरू', 'इच्छाओं को'])
+        self.assertEqual(rows['iṣṭa'][2:], ['wishes', 'इच्छाहरू', 'इच्छाओं (को)'])
         self.assertEqual(rows['kāmadhuk'][2:], ['fulfilling cow', 'पूरा गर्ने कामधेनु', 'पूरा करने वाली कामधेनु'])
         self.assertIn('कामधेनु होस्', self.verses['3.10']['lits']['ne'])
         self.assertIn('इच्छापूर्ति करने वाली कामधेनु', self.verses['3.10']['lits']['hi'])
 
     def test_case_relations_read_as_the_literals_do(self):
         expected = {
-            ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृतिबाट', 'प्रकृति से'],
-            ('3.12', 'yajña', 0): ['by sacrifice', 'यज्ञले', 'यज्ञ से'],
-            ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रियमा', 'इन्द्रियों में'],
-            ('3.17', 'ātma', 0): ['in the Self', 'आत्मामा', 'आत्मा में'],
-            ('3.17', 'ātma', 1): ['with the Self', 'आत्मामा', 'आत्मा में'],
+            ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृति (बाट)', 'प्रकृति (से)'],
+            ('3.12', 'yajña', 0): ['by sacrifice', 'यज्ञ (ले)', 'यज्ञ (से)'],
+            ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रिय (मा)', 'इन्द्रियों (में)'],
+            ('3.17', 'ātma', 0): ['in the Self', 'आत्मा (मा)', 'आत्मा (में)'],
+            ('3.17', 'ātma', 1): ['with the Self', 'आत्मा (मा)', 'आत्मा (में)'],
             ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्पराबाट', 'परम्परा से'],
             ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
             ('4.23', 'jñānāvasthita-cetasaḥ', 0): [

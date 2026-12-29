@@ -23,7 +23,7 @@ class PadachhedaReadingReview(unittest.TestCase):
         self.assertEqual(row(1, '1.38', 'कृतम्')[3:], ['भएको', 'उत्पन्न'])
 
     def test_305_born_from_nature(self):
-        self.assertEqual(row(3, '3.05', 'प्रकृति')[3:], ['प्रकृतिबाट', 'प्रकृति से'])
+        self.assertEqual(row(3, '3.05', 'प्रकृति')[3:], ['प्रकृति (बाट)', 'प्रकृति (से)'])
 
     def test_337_born_of_rajas_guna(self):
         self.assertEqual(row(3, '3.37', 'गुण')[3:], ['गुण (बाट)', 'गुण (से)'])
