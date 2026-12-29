@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1002;      // Includes reader-sheet language, styling, and hierarchy assertions.
+const TOTAL_ASSERTIONS = 1000;      // Includes reader-sheet language, styling, and hierarchy assertions.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -175,7 +175,9 @@ const enKeys = Object.keys(UI.en);
 // Recitation review adds five localized messages.
 // The ladder adds two localized strings for the joined original.
 // Chapter threads add one localized heading inside the collapsed theme outline.
-ok(enKeys.length === 239, `UI has 239 keys (got ${enKeys.length})`);
+// The bracketed-words helper note was removed from the pada view
+// (word_helper_note dropped in all three languages, 239 -> 238 keys).
+ok(enKeys.length === 238, `UI has 238 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
