@@ -54,6 +54,10 @@ quotation marks in 18.53 paraphrase.
 Amended 2026-12-12 by anvaya-order phrase review: in 2.06, changed the
 contextually locative “stand before us” gloss from स्थित to उभिएका / खड़े,
 matching the complete Nepali/Hindi literals.
+
+Amended 2026-12-29 by the joined-gloss validity audit of chapters 1, 2 and 4:
+at 1.09 the Hindi row for मत् now reads मेरे, agreeing with the possessed
+plural noun it governs (बल/सैन्यम्) — the masc.sg. मेरा was ungrammatical.
 """
 import json
 from pathlib import Path

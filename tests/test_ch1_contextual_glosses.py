@@ -37,12 +37,15 @@ def row(ref, iast):
 
 class ChapterOneContextualGlosses(unittest.TestCase):
     def test_1_01_subject_rows_show_the_verb_connection(self):
-        # These are established subject-row forms, not newly supplied markers.
+        # One agent marking per coupled subject (reader review 2026-12-29,
+        # ch1 ledger Addendum 2 + the ch1/2/4 joined-gloss audit): the literal
+        # marks the pair once (तिनीहरूले/उन्होंने); only the head pāṇḍavāḥ row
+        # carries it, following the 1.03 apposition rule.
         self.assertEqual(row("1.01", "māmakāḥ")[2:], [
-            "my people", "मेरा मानिसहरूले", "मेरे लोगों ने",
+            "my people", "मेरा मानिसहरू", "मेरे लोग",
         ])
         self.assertEqual(row("1.01", "pāṇḍavāḥ")[2:], [
-            "the sons of Pāṇḍu", "पाण्डवहरूले", "पाण्डवों ने",
+            "the sons of Pāṇḍu", "पाण्डुका छोराहरूले", "पांडु के पुत्रों ने",
         ])
         self.assertEqual(row("1.01", "kim")[2:], ["what", "के", "क्या"])
         self.assertEqual(row("1.01", "akurvata")[2:], [
@@ -53,8 +56,8 @@ class ChapterOneContextualGlosses(unittest.TestCase):
 
     def test_1_01_yuyutsava_uses_number_neutral_nepali_gloss(self):
         gloss = row("1.01", "yuyutsavaḥ")
-        self.assertEqual(gloss[2], "desiring to fight")
-        self.assertEqual(gloss[3], "लड्न उत्सुक")
+        self.assertEqual(gloss[2], "desiring to fight, eager for battle")
+        self.assertEqual(gloss[3], "युद्धका लागि उत्सुक")
 
     def test_1_02_agent_marker_connects_duryodhana_and_raja(self):
         # The named subject carries the localized agent marker; rājā remains
@@ -79,16 +82,20 @@ class ChapterOneContextualGlosses(unittest.TestCase):
             "of Drupada", "द्रुपद (का)", "द्रुपद (का)",
         ])
         self.assertEqual(row("1.03", "vyūḍhām")[2:], [
-            "arrayed", "सजिएको", "सजी हुई",
+            "arrayed", "सजाएका (छन्)", "सजाई (है)",
         ])
-        # putreṇa keeps its instrumental meaning, but the supplied localized
-        # द्वारा remains visibly bracketed on the unchanged lexical bases.
+        # putreṇa and śiṣyeṇa are appositive instrumentals forming ONE agent
+        # phrase, so NE/HI mark the agent once, on the head noun śiṣyeṇa
+        # (शिष्यले / शिष्य ने), exactly as both literals do; marking
+        # putreṇa as well would read as two agents and break the sentence.
+        # (Reader-review principle, 2026-12-29: glosses must sum to valid
+        # NE/HI/EN sentences as far as possible.)
         self.assertEqual(row("1.03", "putreṇa")[2:], [
-            "by the son", "छोरा (द्वारा)", "पुत्र (द्वारा)",
+            "by the son", "छोरा", "पुत्र",
         ])
         # The separate śiṣyeṇa contextual pin is not changed here.
         self.assertEqual(row("1.03", "śiṣyeṇa")[2:], [
-            "the disciple", "शिष्यले", "शिष्य ने",
+            "disciple", "शिष्यले", "शिष्य ने",
         ])
         self.assertIn("पाण्डुका छोराहरूको", VERSES["1.03"]["lits"]["ne"])
         self.assertIn("द्रुपदका छोरा", VERSES["1.03"]["lits"]["ne"])

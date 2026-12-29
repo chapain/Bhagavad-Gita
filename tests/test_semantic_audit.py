@@ -83,7 +83,7 @@ REVIEWED = {
         "rows": [
             ["भीम", "bhīma", "Bhīma", "भीम", "भीम"],
             ["अर्जुन", "arjuna", "and Arjuna", "र अर्जुन", "और अर्जुन"],
-            ["समाः", "samāḥ", "equal to", "सरह", "के समान"],
+            ["समाः", "samāḥ", "equal to", "समान", "के समान"],
         ],
         "lits": {
             "en": "Here are heroes, great archers, equals of Bhīma and Arjuna in war: Yuyudhāna, Virāṭa, and Drupada, the great chariot-warrior.",
@@ -95,7 +95,7 @@ REVIEWED = {
         "rows": [
             ["शङ्खाः", "śaṅkhāḥ", "conches", "शङ्खहरू", "शंख"],
             ["भेर्यः", "bheryaḥ", "drums", "नगराहरू", "नगाड़े"],
-            ["पणव", "paṇava", "kettledrums", "ढोलहरू", "ढोल"],
+            ["पणव", "paṇava", "kettledrums", "ढोल", "ढोल"],
             ["आनक", "ānaka", "tabors", "मृदङ्ग", "मृदंग"],
             ["गोमुखाः", "gomukhāḥ", "horn-trumpets", "गोमुखहरू", "तुरहियाँ"],
         ],
@@ -111,7 +111,7 @@ REVIEWED = {
         # 2026-11-22: the literal now leaves स्थापयित्वा dependent on 1.25's
         # उवाच; the address and the placing (not driving) remain intact.
         "rows": [
-            ["भारत", "bhārata", "O descendant of Bharata", "हे भारत", "हे भारत"],
+            ["भारत", "bhārata", "O descendant of Bharata", "हे भरतवंशी", "हे भरतवंशी"],
             ["स्थापयित्वा", "sthāpayitvā", "having placed", "राखेर", "रखकर"],
         ],
         "lits": {
@@ -146,7 +146,7 @@ REVIEWED = {
         "rows": [
             ["प्रहसन्", "prahasan", "smiling", "मुस्कुराउँदै", "मुस्कुराता हुआ"],
             ["इव", "iva", "as if", "झैँ", "मानो"],
-            ["भारत", "bhārata", "O descendant of Bharata", "हे भारत", "हे भारत"],
+            ["भारत", "bhārata", "O descendant of Bharata", "हे भरतवंशी", "हे भरतवंशी"],
         ],
         "lits": {
             "en": "To him, as he grieved between the two armies, Hṛṣīkeśa, as if smiling, spoke these words, O descendant of Bharata.",
@@ -643,7 +643,7 @@ class SemanticAuditTests(unittest.TestCase):
         expected = [
             ("1.36", "एतान्", ["these", "यी", "इन"]),
             ("1.36", "आततायिनः", ["aggressors", "आक्रमणकारीहरूलाई", "आक्रमणकारियों को"]),
-            ("1.37", "बान्धवान्", ["kinsmen", "नातेदार", "बन्धु"]),
+            ("1.37", "बान्धवान्", ["kinsmen", "नातेदार", "कुटुंबी (बन्धु)"]),
             ("3.37", "वैरिणम्", ["as the enemy", "शत्रु", "शत्रु"]),
             ("3.41", "पाप्मानम्", ["evil one", "पापी", "पापी"]),
             ("4.10", "तपसा", ["by austerity", "तपस्याले", "तपस्या से"]),
