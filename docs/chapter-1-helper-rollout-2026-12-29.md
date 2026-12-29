@@ -170,3 +170,42 @@ Pins synced in `test_ch2_5_research_regressions.py` (4.12 devatāḥ) and
 387 tests OK; full `python3 build.py` green. This rule now leads the
 checklist for the remaining chapters (3, 5–18): loyal base, pair
 curtailment, added words bracketed.
+
+## Addendum 5 (same day): three-law sweep — 1.02 ācāryam, and the boundary cases checked
+
+The reader restated the rules as three laws — (1) meaning true/loyal to the
+Sanskrit word; (2) words together may share one form in Sanskrit while
+NE/HI/EN need not repeat it, so curtailment is allowed; (3) anything added
+must be within brackets — and flagged 1.02: does `ācāryam` mean
+ācārya-kahāṁ? It does not: the token is the plain accusative "the teacher"
+(object of `upasaṅgamya`). NE गुरुकहाँ and HI गुरु के पास fused added
+place-words into the base. Fixed: गुरु (कहाँ) / गुरु (के पास) — the joined
+gloss still sums to the literal's approach phrase, and the literal itself
+is unchanged (गुरुकहाँ पुगेर / गुरु के पास पहुँचे). Pin synced in
+`test_literal_review_boundaries.py` with the Law-3 rationale inline.
+
+The full sweep behind this fix (scans for fused कहाँ/पास/रूपी-type lexical
+additions, genitive-ending bases, locative-ending bases on accusative
+tokens, and duplicate-token form asymmetries; every candidate classified
+against its anvaya/literal) found **no other genuine Law-3 violations** in
+Chapters 1, 2 and 4. Boundary cases checked and kept, with reasons:
+
+- **Case endings matching the token's own Sanskrit case/function** are
+  loyal, not additions: क्षेत्रमा for locative `kṣetre`, देवताहरूलाई for
+  accusative `devatāḥ`, genitive को/का on genitive tokens (`dharmasya`,
+  `senayoḥ` …), and subject marking once on the head noun (the reader's
+  own 1.03 rule: शिष्यले; cf. bracketed दुर्योधन (ले) at 1.02).
+- **Whole-compound glosses** keep their analytic rendering — the compound
+  relation is the word's own content (`svargadvāram` स्वर्गको ढोका,
+  `prajñāvādān` ज्ञानीका वचन).
+- **Attributive adjective agreement** (पछिको जन्म for `aparam janma`,
+  प्रकारका for `bahuvidhāḥ`) and **substantivized-participle person-heads**
+  (आचरण गर्ने व्यक्तिको) are established glossing style, reviewed in the
+  merged passes; they add no new lexical content.
+- Duplicate-token differences that remain are contextual (idiom-governed
+  Hindi case at 2.07 `tvām`, gender agreement at 2.36/2.47, the deliberate
+  1.01 pair curtailment) or already bracketed (2.19/2.20 `(Self)`,
+  4.18 `(देख्छ)`, 4.24/4.25 bracket series).
+
+387 tests OK; full `python3 build.py` green. Chapters 1, 2 and 4 now follow
+the three laws as classified above; the laws lead the remaining rollouts.
