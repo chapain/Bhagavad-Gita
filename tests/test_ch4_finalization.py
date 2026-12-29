@@ -157,8 +157,11 @@ class ChapterFourFinalization(unittest.TestCase):
     def test_rows_that_required_no_provisional_rewrite_remain_unchanged(self):
         # These rows were checked during the pass but deliberately retained:
         # the provisional parenthetical forms changed their grammatical relation.
+        # Reader review 2026-12-29 supersedes the 4.29 prāṇa retention: in the
+        # prāṇa-apāna pair the literal marks the genitive once (on apāna), so
+        # prāṇa is curtailed bare under the pair rule.
         cases = [
-            ("4.29", "prāṇa", 0, ["of the breaths", "प्राणका", "प्राणों का"]),
+            ("4.29", "prāṇa", 0, ["of the breaths", "प्राण", "प्राणों"]),
             ("4.29", "gatī", 0, ["the courses", "गतिहरू", "गतियाँ"]),
             ("4.31", "brahma", 0, ["Brahman", "ब्रह्म", "ब्रह्म"]),
             ("4.35", "drakṣyasi", 0, ["you will see", "देख्नेछौ", "देखोगे"]),

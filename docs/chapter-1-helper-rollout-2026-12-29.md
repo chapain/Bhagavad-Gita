@@ -125,3 +125,48 @@ dated amendment note in `test_reference_conflicts.py`). 387 tests OK;
 full `python3 build.py` green; preview curl-verified (old forms absent,
 new forms served). Not pushed — chapters 1, 2 and 4 remain in reader
 review; the same audit joins the checklist for Chapters 3, 5–18.
+
+## Addendum 4 (same day, live-app review): added words are bracketed, pairs curtailed
+
+Reader review of the merged app flagged 1.01: `dharmakṣetre kurukṣetre`
+glossed धर्म क्षेत्रमा / कुरुको क्षेत्रमा — the first member bare, the
+second carrying an added को. The reader's rule, stated plainly: word
+meanings must stay **loyal to the Sanskrit word**; inside pairs/compounds
+**one member may be curtailed** (the literal itself does this:
+धर्मक्षेत्र कुरुक्षेत्रमा); and **anything added that the Sanskrit word
+does not carry goes in brackets**, never fused into the base.
+
+All of Chapters 1, 2 and 4 were re-scanned under that rule (duplicate-token
+asymmetries; compound-stem tokens whose gloss base ends in a fused
+genitive). Each candidate was classified against its anvaya and literal.
+Kept untouched, by the same rule: genitive-case tokens (the relation is
+Sanskrit's own — `dharmasya`, `senayoḥ` …) and glosses of whole compound
+words (the compound relation is the word's own content — `svargadvāram`
+"स्वर्गको ढोका"). 42 cells fixed (`/tmp/fix_added_linkers.py`):
+
+- **Dropped** (literal itself compounds, so the linker is curtailed):
+  1.01 `kuru` कुरु / कुरु and first `kṣetre` → क्षेत्र (pair curtailed,
+  mirroring धर्मक्षेत्र कुरुक्षेत्रमा; EN `dharma` gains "of" to pair with
+  "of the Kurus"); 1.12 `siṁha` सिंह; 1.16 `kuntī` NE कुन्ती (literal
+  कुन्तीपुत्र); 1.18 `pṛthivī` पृथ्वी (पृथ्वीपति); 1.22 `raṇa` युद्ध
+  (युद्ध-अभियान); 1.41 `varṇa` वर्ण (वर्णसङ्कर); 4.29 `prāṇa` प्राण —
+  in the prāṇa–apāna pair the literal marks the genitive once, on apāna.
+- **Bracketed** (literal reads analytically; linker kept as helper,
+  agreeing with its head noun): 1.12 `kuru` कुरु (वंशका); 1.35
+  `trailokya` तीन लोक (को) / तीनों लोकों (के); 2.03 `hṛdaya` हृदय (को) /
+  हृदय (की); 2.47 `karmaphala` कर्मफल (को); 2.53 `śruti` श्रुति (ले)/(से),
+  EN "by scripture"; 2.55 `manogatān` मन (का)/(के); 4.20 `karmaphala`
+  कर्मफल (को) / कर्म-फल (की); 4.27 `prāṇa` प्राण (का), matching the
+  already-bracketed `indriya` (का) in the same verse; 2.07 `kārpaṇya`
+  NE कायरता (रूपी), matching its bracketed HI (का).
+- **Own case restored** (gloss had mirrored a literal paraphrase built
+  around a supplied noun — पूजा/नाम/शरण — against the token's Sanskrit
+  case): 1.07 `tān`#2 → तिनीहरूलाई/उन्हें; 2.07 `tvām`#2 → तपाईंलाई/आपको;
+  2.11 `gatāsūn`/`agatāsūn` NE → मृतकहरूलाई/जीवितहरूलाई; 4.12 `devatāḥ`
+  → देवताहरूलाई/देवताओं को.
+
+Pins synced in `test_ch2_5_research_regressions.py` (4.12 devatāḥ) and
+`test_ch4_finalization.py` (4.29 prāṇa retention superseded, noted inline).
+387 tests OK; full `python3 build.py` green. This rule now leads the
+checklist for the remaining chapters (3, 5–18): loyal base, pair
+curtailment, added words bracketed.
