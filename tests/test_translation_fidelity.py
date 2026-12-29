@@ -311,7 +311,18 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # "performs actions" for ācarataḥ, removing that row's unmatched gloss;
 # 4.22's gain/chance overlap shifts without changing the net count.
 # Measured census: 952 → 951.
-ROW_LITERAL_CENSUS = 951
+# Chapter 4 readability-helper cleanup (pilot): seven English glosses now
+# carry the literal's own word outside the bracket (e.g. gatiḥ "course",
+# bhujaḥ "tasting", bahuvidhāḥ "manifold", tamaḥ "most sinful"), so their
+# terms reach the literal. Measured census: 951 → 944.
+# Chapter 1 rollout (277 gloss cells aligned to their literals): six more
+# English glosses now carry the literal's own word (e.g. yuyutsavaḥ
+# "eager for battle", ghoṣaḥ "uproar", adharmaḥ "adharma (irreligion)").
+# Measured census: 944 → 938.
+# Chapter 2 rollout (315 gloss cells aligned to their literals): two
+# more English glosses now carry the literal's own word (vacaḥ "words" at
+# 2.10, dharmasya "dharma" at 2.40). Measured census: 938 → 936.
+ROW_LITERAL_CENSUS = 936
 
 
 def _fold_diacritics(word):
@@ -890,7 +901,7 @@ class Verse122And140Parity(unittest.TestCase):
     def test_war_undertaking_has_no_extra_great_in_any_literal(self):
         verse = load_verse("1.22")
         samudyama = next(row for row in rows_of(verse) if row[1] == "samudyame")
-        self.assertEqual(samudyama[2:], ["in the enterprise", "प्रयासमा", "प्रयास में"])
+        self.assertEqual(samudyama[2:], ["in the enterprise", "अभियानमा (प्रयासमा)", "अभियान में (प्रयास में)"])
         self.assertIn("undertaking of war", verse["lits"]["en"])
         self.assertIn("युद्ध-अभियानमा", verse["lits"]["ne"])
         self.assertIn("युद्ध-अभियान में", verse["lits"]["hi"])

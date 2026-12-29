@@ -245,12 +245,19 @@ function fillModal(){
   }
   const LI = {en:0, ne:1, hi:2}[state.lang] || 0;
   let speakerId = 0;
+  function wmeanHtml(s){
+    /* Bracketed readability helpers are not the pada's own meaning — they
+       only make the literal read naturally (case, copula, supplied word).
+       Mute them so base and helper are told apart at a glance. Escaping
+       first is safe: parentheses pass through esc() untouched. */
+    return esc(s).replace(/(\([^)]*\))/g, '<span class="whelp">$1</span>');
+  }
   function wordsHtml(it, id){
     const ws = it.words || [];
     /* The glosses ride with the rows as JSON: a verse has several word
        containers (four pādas plus speaker lines), so a global would be
        overwritten by whichever rendered last. */
-    return `<div class="words" id="${id}" data-words="${esc(JSON.stringify(ws))}">${ws.map((w,i)=>`<div class="wrow" role="button" tabindex="0" data-wi="${i}" aria-expanded="false"><span class="wdeva" lang="sa">${w[0]}</span><span class="wiast" lang="sa-Latn">${esc(w[1])}</span><span class="wmean">${esc(w[2+LI] || w[2])}</span></div>`).join('')}</div>`;
+    return `<div class="words" id="${id}" data-words="${esc(JSON.stringify(ws))}">${ws.map((w,i)=>`<div class="wrow" role="button" tabindex="0" data-wi="${i}" aria-expanded="false"><span class="wdeva" lang="sa">${w[0]}</span><span class="wiast" lang="sa-Latn">${esc(w[1])}</span><span class="wmean">${wmeanHtml(w[2+LI] || w[2])}</span></div>`).join('')}</div>`;
   }
   function spkHtml(list){
     return list.map(x=>{
@@ -290,6 +297,7 @@ function fillModal(){
       <span class="sr-only" id="padaHint">${esc(L('click_pada_meanings'))}</span>
       <button type="button" class="m-verse-back" aria-label="${esc(L('back_to_x').replace('{x}', L('verse')))}" title="${esc(L('back_to_x').replace('{x}', L('verse')))}" onclick="event.stopPropagation();App.reader.toggleVerseExpansion(event)">↩</button>
       <p class="pada-meanings-hint">${esc(L('click_pada_meanings'))}</p>
+      <p class="word-helper-note">${esc(L('word_helper_note'))}</p>
       <button type="button" class="wb-btn" id="wbMasterBtn" onclick="toggleAllMeanings(this)" disabled hidden aria-pressed="false">${ICONS.eyeOff}<span>${esc(L('hide_meanings'))}</span></button>
       ${spkHtml(topS)}
       <div class="pada-grid">

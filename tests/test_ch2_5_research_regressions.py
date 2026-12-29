@@ -47,14 +47,10 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.01", "proktavān")[2:], [
             "declared, taught", "उपदेश दिएँ", "उपदेश दिया",
         ])
-        self.assertEqual(row("4.01", "abravīt")[2:], [
-            "proclaimed", "घोषणा गरे", "कहा",
-        ])
+        self.assertEqual(row("4.01", "abravīt")[2:], ["proclaimed (it)", "घोषणा गरे", "कहा"])
         # 4.04 retains its own established sikāeko/sikhāyā gloss; it is not
         # propagated into 4.01.
-        self.assertEqual(row("4.04", "proktavān")[2:], [
-            "taught", "सिकाएको", "सिखाया",
-        ])
+        self.assertEqual(row("4.04", "proktavān")[2:], ["taught", "सिकाएको", "सिखाया (था)"])
         self.assertIn("उपदेश दिएँ", VERSES["4.01"]["lits"]["ne"])
         self.assertIn("घोषणा गरे", VERSES["4.01"]["lits"]["ne"])
         self.assertIn("मैंने यह अविनाशी योग", VERSES["4.01"]["lits"]["hi"])
@@ -63,9 +59,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
     def test_4_02_nashtah_and_reviewed_literals_align(self):
         # The approved natural sentences use नष्ट भयो and लुप्त हो गया.  The
         # word row keeps the supplied auxiliaries visibly bracketed.
-        self.assertEqual(row("4.02", "naṣṭaḥ")[2:], [
-            "lost", "नष्ट (भयो)", "लुप्त (हो गया)",
-        ])
+        self.assertEqual(row("4.02", "naṣṭaḥ")[2:], ["lost (was)", "नष्ट (भयो)", "लुप्त (हो गया)"])
         self.assertIn("त्यही योग यहाँ नष्ट भयो", VERSES["4.02"]["lits"]["ne"])
         self.assertIn("वह योग यहाँ लुप्त हो गया", VERSES["4.02"]["lits"]["hi"])
 
@@ -124,32 +118,22 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         })
         # Keep the established case forms and quotative row aligned with the
         # literals; do not propagate the separate 4.01 proktavān gloss here.
-        self.assertEqual(row("4.04", "aparam")[2:], [
-            "later", "पछिको", "पीछे का",
-        ])
-        self.assertEqual(row("4.04", "param")[2:], [
-            "earlier", "पहिलेको", "पहले का",
-        ])
-        self.assertEqual(row("4.04", "proktavān")[2:], [
-            "taught", "सिकाएको", "सिखाया",
-        ])
+        self.assertEqual(row("4.04", "aparam")[2:], ["later", "पछिको", "पीछे का (है)"])
+        self.assertEqual(row("4.04", "param")[2:], ["earlier", "पहिलेको (र)", "पहले का"])
+        self.assertEqual(row("4.04", "proktavān")[2:], ["taught", "सिकाएको", "सिखाया (था)"])
         self.assertEqual(row("4.04", "iti")[2:], [
             "that", "भनी", "कि",
         ])
 
     def test_4_05_vyatitani_uses_the_reviewed_perfect_gloss(self):
-        self.assertEqual(row("4.05", "vyatītāni")[2:], [
-            "have passed", "बितिसकेको (भइसकेका) छन्", "बीत चुके हैं (हो चुके हैं)",
-        ])
+        self.assertEqual(row("4.05", "vyatītāni")[2:], ["have passed", "बितिसकेको (छन्)", "बीत चुके (हैं)"])
 
     def test_4_05_anvaya_literals_and_established_rows(self):
         # tava modifies plural janmāni: the literals use तिम्रा / तेरे.
         self.assertEqual(row("4.05", "tava")[2:], [
             "your", "तिम्रा", "तेरे",
         ])
-        self.assertEqual(row("4.05", "me")[2:], [
-            "my", "मेरा", "मेरे",
-        ])
+        self.assertEqual(row("4.05", "me")[2:], ["mine", "मेरा", "मेरे"])
         # With śrībhagavān = श्रीभगवान् ने, कहा matches the Hindi literal.
         self.assertEqual(row("4.05", "uvāca")[2:], [
             "said", "भन्नुभयो", "कहा",
@@ -162,9 +146,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
 
     def test_4_06_avyayatma_is_the_imperishable_self(self):
         # avyayātmā is a nominative compound, not a genitive “of” phrase.
-        self.assertEqual(row("4.06", "avyayātmā")[2:], [
-            "imperishable Self", "अविनाशी आत्मा", "अविनाशी आत्मा",
-        ])
+        self.assertEqual(row("4.06", "avyayātmā")[2:], ["imperishable Self", "अविनाशी आत्मा (र)", "अविनाशी आत्मा"])
         self.assertIn("अविनाशी आत्मा", VERSES["4.06"]["lits"]["ne"])
         self.assertIn("अविनाशी आत्मा", VERSES["4.06"]["lits"]["hi"])
         san_rows = [
@@ -183,9 +165,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertIn("अपने आपको", VERSES["4.07"]["lits"]["hi"])
 
     def test_4_08_owner_directed_manifestation_and_time_glosses(self):
-        self.assertEqual(row("4.08", "sādhūnām")[2:], [
-            "of the good people", "सज्जनहरूका", "सज्जनों का",
-        ])
+        self.assertEqual(row("4.08", "sādhūnām")[2:], ["of the good people", "असलहरूको", "साधुओं की"])
         self.assertEqual(row("4.08", "sambhavāmi")[2:], [
             "appear/manifest", "प्रकट हुन्छु", "प्रकट होता हूँ",
         ])
@@ -290,7 +270,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
 
     def test_4_10_readability_helpers_are_bracketed(self):
         expected_rows = {
-            "vīta": ["free from", "रहित (बाट मुक्त)", "रहित (से मुक्त)"],
+            "vīta": ["free from", "बाट मुक्त", "से मुक्त"],
             "bhaya": ["fear", "भय (र)", "भय (और)"],
             "manmayāḥ": [
                 "absorbed in me", "ममा लीन (भएका)", "मुझ में लीन (हुए)",
@@ -363,12 +343,8 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.12", "hi")[2:], [
             "indeed", "नै (किनकि)", "ही (क्योंकि)",
         ])
-        self.assertEqual(row("4.12", "loke")[2:], [
-            "world", "संसारमा (लोकमा)", "संसार में (लोक में)",
-        ])
-        self.assertEqual(row("4.12", "bhavati")[2:], [
-            "comes to be", "हुन्छ", "होता है (होती है)",
-        ])
+        self.assertEqual(row("4.12", "loke")[2:], ["world", "संसारमा, लोकमा", "संसार में, लोक में"])
+        self.assertEqual(row("4.12", "bhavati")[2:], ["comes to be", "हुन्छ", "होती है"])
         # The other earlier lexical decisions remain intact beneath the genitive helpers.
         self.assertEqual(row("4.12", "mānuṣe")[2:], [
             "in the human", "मानव", "मनुष्य",
@@ -427,7 +403,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
     def test_4_14_sprha_uses_kamana_in_nepali_and_hindi(self):
         # कामना matches the Nepali literal and avoids the greed-tinged
         # लालसा; English longing already carries the same neutral desire sense.
-        self.assertEqual(row("4.14", "spṛhā")[2:], ["longing", "कामना", "कामना"])
+        self.assertEqual(row("4.14", "spṛhā")[2:], ["longing", "कामना (नै छ)", "कामना (इच्छा ही है)"])
 
     def test_2_43_visesha_matches_the_localized_literal(self):
         # Shlokam and Śaṅkara give “specific/special” for viśeṣa; the existing
@@ -437,7 +413,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "विशेष", "viśeṣa", "many kinds", "विशेष", "विशेष",
         ])
         self.assertEqual(row("2.43", "bahulām")[2:], [
-            "abundant", "प्रशस्त", "प्रचुर",
+            "abundant", "भरिएका", "भरे (प्रचुर)",
         ])
         self.assertIn("अनेक विशेष क्रिया", VERSES["2.43"]["lits"]["ne"])
         self.assertIn("अनेक विशेष कर्म", VERSES["2.43"]["lits"]["hi"])
@@ -455,7 +431,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual([r[2:] for r in rows("kṛtam")], [["performed", "गरिएको", "किया हुआ"], ["performed", "गरिएको", "किया हुआ"]])
         self.assertEqual(row("4.15", "pūrvataram")[2:], ["in earlier times", "पहिले", "पहले"])
         self.assertEqual(row("4.15", "api")[2:], ["even", "पनि", "भी"])
-        self.assertEqual(row("4.15", "eva")[2:], ["indeed", "नै", "ही"])
+        self.assertEqual(row("4.15", "eva")[2:], ["indeed, too", "पनि", "भी"])
 
     def test_4_16_iti_and_atra_are_not_rewritten_as_a_new_case_analysis(self):
         # Śrīdhara and Śaṅkara explain iti atra as “as to”; other published
@@ -479,7 +455,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         })
         self.assertEqual(row("4.16", "yat")[2:], ["which", "जुन (जसलाई)", "जो (जिसे)"])
         self.assertEqual(row("4.16", "mohitāḥ")[2:], [
-            "are bewildered", "भ्रमित (छन्)", "भ्रमित (हैं)",
+            "bewildered (are)", "अलमलमा परेका, भ्रमित (छन्)", "उलझन में, भ्रमित (हैं)",
         ])
         self.assertIn("जसलाई जानेर", VERSES["4.16"]["lits"]["ne"])
         self.assertIn("जिसे जानकर", VERSES["4.16"]["lits"]["hi"])
@@ -525,7 +501,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "hi": "निश्चय ही कर्म का स्वरूप समझना चाहिए, और विकर्म का भी, और अकर्म का भी; कर्म की गति गहन और रहस्यमय है।",
         })
         self.assertEqual(row("4.17", "gahanā")[2:], [
-            "mysterious, deep", "गहिरो (र रहस्यमय)", "गहन (और रहस्यमय)",
+            "mysterious, deep", "गहिरो, रहस्यमय", "गहन, रहस्यमय",
         ])
         karma_rows = [
             r for flow in VERSES["4.17"]["flow"]
@@ -545,10 +521,10 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
 
     def test_4_19_finite_rows_match_the_literals(self):
         self.assertEqual(row("4.19", "varjitāḥ")[2:], [
-            "are free from", "रहित (छन्)", "रहित (हैं)",
+            "free from (are)", "रहित (छन्)", "रहित (हैं)",
         ])
         self.assertEqual(row("4.19", "dagdha")[2:], [
-            "are burnt",
+            "burnt (are)",
             "जलेका (छन्)",
             "जले हुए (हैं)",
         ])
@@ -578,12 +554,12 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         expected = {
             ("4.17", "gatiḥ", 0): ["गति (छ)", "गति (है)"],
             ("4.18", "yaḥ", 1): ["जो (देख्छ)", "जो (देखता)"],
-            ("4.18", "yuktaḥ", 0): ["युक्त (हो)", "युक्त (है)"],
+            ("4.18", "yuktaḥ", 0): ["युक्त (योगमा हो)", "युक्त (योग में है)"],
             ("4.18", "kṛtsnakarmakṛt", 0): ["सबै कर्म गर्ने (हो)", "सब कर्म करने वाला (है)"],
             ("4.19", "dagdha", 0): ["जलेका (छन्)", "जले हुए (हैं)"],
             ("4.22", "yadṛcchā", 0): ["अनायास (इच्छा बिनाको)", "अनायास (इच्छा के बिना)"],
             ("4.22", "lābha", 0): ["लाभ (मा)", "लाभ (में)"],
-            ("4.22", "santuṣṭaḥ", 0): ["सन्तुष्ट (रहने)", "संतुष्ट (रहना)"],
+            ("4.22", "santuṣṭaḥ", 0): ["सन्तुष्ट (रहने)", "संतुष्ट (रहने वाला)"],
             ("4.22", "vimatsaraḥ", 0): ["डाहरहित (व्यक्ति)", "ईर्ष्या-रहित (व्यक्ति)"],
             ("4.22", "kṛtvā", 0): ["(कर्म) गरेर", "(कर्म) करके"],
         }
@@ -606,9 +582,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
                          "इच्छारहित, मन र आत्मा संयमित, सबै परिग्रह त्यागेर, केवल शारीरिक कर्म गर्दा उसलाई पाप लाग्दैन।")
         self.assertEqual(VERSES["4.21"]["lits"]["hi"],
                          "इच्छा से रहित, मन और आत्मा संयमित, सब परिग्रह त्यागकर, केवल शारीरिक कर्म करने वाला वह पाप को नहीं प्राप्त होता।")
-        self.assertEqual(row("4.21", "nirāśīḥ")[2:], [
-            "free from desire", "निःस्पृह", "निःस्पृह",
-        ])
+        self.assertEqual(row("4.21", "nirāśīḥ")[2:], ["free from desire", "इच्छारहित", "इच्छा से रहित"])
         self.assertNotIn("आशारहित", VERSES["4.21"]["lits"]["ne"])
         self.assertNotIn("आशा से रहित", VERSES["4.21"]["lits"]["hi"])
 
@@ -671,7 +645,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         # The seeing-sage relation is attributive/genitive, not a finite-verb
         # replacement.  The existing loose English and localized rows remain.
         self.assertEqual(row("2.69", "paśyataḥ")[2:], [
-            "for the seeing", "हेर्ने", "देखने वाले",
+            "for the seeing", "देख्ने", "देखने वाले",
         ])
         self.assertEqual(row("2.69", "muneḥ")[2:], [
             "sage", "मुनिको", "मुनि का",
@@ -804,9 +778,9 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
 
     def test_4_35_yāsyasi_localized_readability_is_bracketed(self):
         self.assertEqual(row("4.35", "yāsyasi")[2:], [
-            "you will go, fall (into delusion)",
-            "जानेछौ (मोहमा पर्नेछौ)",
-            "जाओगे (मोह में पड़ोगे)",
+            "you will go, fall (into)",
+            "जानेछौ (पर्नेछौ)",
+            "जाओगे (पड़ोगे)",
         ])
         # The separate na row supplies the negative; the literals already
         # render na punar moham as not falling into delusion again.
@@ -828,9 +802,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
     def test_4_40_nominative_doubting_soul_and_no_added_contrast(self):
         # saṁśayātmā is the nominative subject of vinaśyati, not a genitive
         # “of doubting mind.”  The following saṁśayātmanaḥ is genitive.
-        self.assertEqual(row("4.40", "saṁśayātmā")[2:], [
-            "doubting soul", "सन्देही आत्मा", "सन्देही आत्मा",
-        ])
+        self.assertEqual(row("4.40", "saṁśayātmā")[2:], ["doubting soul", "सन्देही आत्मा, सन्देहमा डुबेको मानिस", "सन्देही आत्मा, सन्देह से भरा हुआ पुरुष"])
         self.assertEqual(row("4.40", "saṁśayātmanaḥ")[2:], [
             "of the doubting soul", "सन्देही आत्माको (निम्ति)", "सन्देही आत्मा का (के लिए)",
         ])

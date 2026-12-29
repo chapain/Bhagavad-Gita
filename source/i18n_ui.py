@@ -241,6 +241,7 @@ UI = {
   "welcome_sub": "The timeless dialogue between Kṛṣṇa and Arjuna on the battlefield of Kurukṣetra — 700 verses through three ways to Mokshya.",
   "welcome_title": "Welcome to the Bhagavad Gita",
   "wip": "A work in progress — still building, still fixing, and dedicated to making the Gītā easier to study.",
+  "word_helper_note": "Words in (brackets) only help the sentence read naturally — the Sanskrit word means the part before them.",
  },
  "ne": {
   "anvaya": "अन्वय",
@@ -481,6 +482,7 @@ UI = {
   "welcome_sub": "कुरुक्षेत्रको युद्धभूमिमा कृष्ण र अर्जुनबीचको कालातीत संवाद — ७०० श्लोक, तीन मार्ग हुँदै मोक्षसम्म।",
   "welcome_title": "भगवद्गीतामा स्वागत छ",
   "wip": "निर्माणाधीन — अझै बन्दै, सुधार्दै; गीताको अध्ययन सजिलो बनाउनु नै लक्ष्य।",
+  "word_helper_note": "कोष्ठकका शब्दहरूले वाक्य स्वाभाविक बनाउन मात्र मद्दत गर्छन् — संस्कृत शब्दको आफ्नै अर्थ अगाडिको भाग हो।",
  },
  "hi": {
   "anvaya": "अन्वय",
@@ -721,5 +723,6 @@ UI = {
   "welcome_sub": "कुरुक्षेत्र के रणक्षेत्र में कृष्ण और अर्जुन का कालातीत संवाद — ७०० श्लोक, तीन मार्गों से होते हुए मोक्ष तक।",
   "welcome_title": "भगवद्गीता में आपका स्वागत है",
   "wip": "निर्माणाधीन — अभी बन रहा है, सुधर रहा है; गीता का अध्ययन सरल बनाना ही ध्येय है।",
+  "word_helper_note": "कोष्ठक के शब्द केवल वाक्य को स्वाभाविक बनाने में मदद करते हैं — संस्कृत शब्द का अपना अर्थ उनके पहले वाला भाग है।",
  },
 }

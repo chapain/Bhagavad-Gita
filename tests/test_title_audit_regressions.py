@@ -443,9 +443,9 @@ class TitleAuditRegressionTests(unittest.TestCase):
         expected = {
             "1.04": {
                 "bhīma": ["Bhīma", "भीम", "भीम"],
-                "samāḥ": ["equal to", "सरह", "के समान"],
+                "samāḥ": ["equal to", "समान", "के समान"],
             },
-            "1.07": {"bravīmi": ["I tell", "भन्छु", "बताता हूँ"]},
+            "1.07": {"bravīmi": ["I tell", "बताउँछु", "बताता हूँ"]},
             "1.21": {
                 "senayoḥ": ["of the armies", "सेनाको", "सेनाओं के"],
                 "ubhayoḥ": ["both", "दुवै", "दोनों"],
@@ -461,13 +461,13 @@ class TitleAuditRegressionTests(unittest.TestCase):
                 "madhye": ["in the midst", "बीचमा", "बीच"],
             },
             "1.27": {
-                "senayoḥ": ["in the armies", "सेनाहरूमा", "सेनाओं में"],
+                "senayoḥ": ["in the armies", "सेनामा", "सेनाओं में"],
                 "ubhayoḥ": ["both", "दुवै", "दोनों"],
             },
-            "1.30": {"avasthātum": ["to stand", "उभिन", "खड़ा रहना"]},
+            "1.30": {"avasthātum": ["to stand", "उभिरहन (उभिन)", "खड़ा रहना"]},
             "1.33": {
                 "yeṣām": ["for whose", "जसका", "जिनके"],
-                "arthe": ["sake", "निम्ति", "लिए"],
+                "arthe": ["sake", "लागि", "लिए"],
             },
             "1.46": {"pratīkāram": ["resistance", "प्रतिरोध", "प्रतिरोध"]},
             "2.10": {
@@ -491,7 +491,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
                 "kālena": ["in the course of time", "समयको क्रममा", "काल के क्रम में"],
                 "iha": ["here", "यहाँ", "यहाँ"],
                 "mahatā": ["long", "लामो", "दीर्घ"],
-                "naṣṭaḥ": ["lost", "नष्ट (भयो)", "लुप्त (हो गया)"],
+                "naṣṭaḥ": ["lost (was)", "नष्ट (भयो)", "लुप्त (हो गया)"],
             },
             "4.06": {"adhiṣṭhāya": ["having controlled", "वशमा राखेर", "वश में करके"]},
             "4.38": {"pavitram": ["purifying", "पवित्र गर्ने", "पवित्र करने वाला"]},
@@ -564,10 +564,10 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "avyayam": ["imperishable", "अविनाशी", "अविनाशी"],
             "vivasvān": ["Vivasvān", "विवस्वान्ले", "विवस्वान् ने"],
             "manave": ["to Manu", "मनुलाई", "मनु को"],
-            "prāha": ["told, communicated", "भने", "बताया"],
+            "prāha": ["told, communicated (it)", "भने", "बताया"],
             "manuḥ": ["Manu", "मनुले", "मनु ने"],
             "ikṣvākave": ["to Ikṣvāku", "इक्ष्वाकुलाई", "इक्ष्वाकु को"],
-            "abravīt": ["proclaimed", "घोषणा गरे", "कहा"],
+            "abravīt": ["proclaimed (it)", "घोषणा गरे", "कहा"],
         }
         for token, glosses in expected_glosses.items():
             with self.subTest(token=token):

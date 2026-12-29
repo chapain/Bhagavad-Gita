@@ -185,7 +185,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_4_26_some_and_others_are_distinguished_in_the_glosses(self):
         rows = [r for f in self.verses['4.26']['flow'] for r in f.get('words', []) if r[1] == 'anye']
         self.assertEqual([r[2:] for r in rows], [
-            ['some', 'केहीले', 'कुछ'],
+            ['some', 'केहीले', 'कुछ (लोग)'],
             ['others', 'अरूले', 'अन्य'],
         ])
 
@@ -211,8 +211,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_03_instrumental_agents_match_both_literals(self):
         rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा (द्वारा)', 'पुत्र (द्वारा)'])
-        self.assertEqual(rows['śiṣyeṇa'][2:], ['the disciple', 'शिष्यले', 'शिष्य ने'])
+        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा', 'पुत्र'])
+        self.assertEqual(rows['śiṣyeṇa'][2:], ['disciple', 'शिष्यले', 'शिष्य ने'])
         self.assertIn('छोरा', self.verses['1.03']['lits']['ne'])
         self.assertIn('शिष्यले युद्धका लागि सजाएका', self.verses['1.03']['lits']['ne'])
         self.assertIn('पुत्र', self.verses['1.03']['lits']['hi'])
@@ -245,7 +245,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
         kula = [r for r in verses if r[1] == 'kula']
         kṣaye = next(r for r in verses if r[1] == 'kṣaye')
         self.assertEqual([r[2:] for r in kula], [['family', 'कुल', 'कुल'], ['family', 'कुल', 'कुल']])
-        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाश हुँदा', 'नष्ट होने पर'])
+        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाश हुँदा, विनाशसँगै', 'नाश से (नष्ट होने पर)'])
 
     def test_1_42_people_led_to_hell_take_their_contextual_case(self):
         rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}
@@ -306,8 +306,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
             ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
             ('4.23', 'jñānāvasthita-cetasaḥ', 0): [
                 'of one whose mind/intellect is established in knowledge',
-                'ज्ञानमा स्थिर चित्त (बुद्धि) भएको',
-                'ज्ञान में स्थित चित्त (बुद्धि) वाला',
+                'ज्ञानमा स्थित मन भएको',
+                'ज्ञान में स्थित मन वाला',
             ],
             ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग द्वारा'],
             ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञानबाट', 'अज्ञान से'],
