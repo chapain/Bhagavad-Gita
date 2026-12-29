@@ -94,7 +94,9 @@ tags (ours print them, dataset does not), sannyāsa/samnyāsa spelling,
 external-sandhi visarga elision, and the variants already adjudicated
 above (5.08 paśyañ, 5.23 prākcharira, 6.11 cailājina, 13.17 viṣṭhitam,
 2.26 naivaṃ, 6.39 etan me, 8.07 asaṃśayaḥ, 18.72 praṇaṣṭaḥ). Three real
-lags found and fixed: 7.11 `t` cāhaṃ -> asmi stream (balavatāmasmi);
-12.14 `t` madbhaktaḥ -> me bhaktaḥ; 18.68 `d`/`t` imaṃ -> idaṃ (anvaya
-and word rows already read idaṃ). All three confirmed against the
+lags found and fixed — at every level (verse line, pāda lines, anvaya,
+and word rows), since the first fixes had aligned only some fields:
+7.11 cāhaṃ -> asmi stream (balavatāmasmi; ca+aham rows merged to the
+asmi row); 12.14 madbhaktaḥ -> me bhaktaḥ (madbhaktaḥ row split to
+me + bhaktaḥ); 18.68 imaṃ -> idaṃ. All three confirmed against the
 dataset's Sanskrit and the vulgate.
