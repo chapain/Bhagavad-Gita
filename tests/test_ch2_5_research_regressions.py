@@ -352,8 +352,11 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.12", "karmajā")[2:], [
             "born of action", "कर्मबाट जन्मेको", "कर्म से उत्पन्न",
         ])
+        # Reader review 2026-12-29: devatāḥ is the accusative object of
+        # yajanti; the older genitive mirrored only the literal's पूजा
+        # paraphrase, so the row now carries its own Sanskrit case.
         self.assertEqual(row("4.12", "devatāḥ")[2:], [
-            "the gods", "देवताहरूको", "देवताओं की",
+            "the gods", "देवताहरूलाई", "देवताओं को",
         ])
 
     def test_4_13_anvaya_order_and_bracketed_readability_helpers(self):
