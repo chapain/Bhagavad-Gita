@@ -1606,8 +1606,8 @@ class ChapterSevenToTwelveReviewRegressions(unittest.TestCase):
     def test_1029_renders_samyamatam_as_those_who_restrain(self):
         v = load_verse("10.29")
         row = next(r for r in rows_of(v) if r[0] == "संयमताम्")
-        self.assertEqual(row[2:], ["among those who restrain", "संयम गर्नेहरूमा",
-                                   "संयम करने वालों में"])
+        self.assertEqual(row[2:], ["among those who restrain", "संयम गर्नेहरू (मा)",
+                                   "संयम करने वालों (में)"])
         for lang, literal_phrase, para_phrase in (
             ("en", "among those who restrain", "among those who discipline"),
             ("ne", "संयम गर्नेहरूमा", "संयमको जिम्मा लिनेहरूमा यम"),

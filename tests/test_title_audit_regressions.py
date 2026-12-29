@@ -486,9 +486,9 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "3.39": {"pūreṇa": ["to satisfy", "सन्तुष्ट गर्न", "तृप्त करना"]},
             "4.02": {
                 "imam": ["this", "यो", "यह"],
-                "rājarṣayaḥ": ["the royal sages", "राजर्षिहरूले", "राजर्षियों ने"],
+                "rājarṣayaḥ": ["the royal sages", "राजर्षिहरू (ले)", "राजर्षियों (ने)"],
                 "saḥ": ["that", "त्यही", "वह"],
-                "kālena": ["in the course of time", "समयको क्रममा", "काल के क्रम में"],
+                "kālena": ["in the course of time", "समयको क्रम (मा)", "काल के क्रम (में)"],
                 "iha": ["here", "यहाँ", "यहाँ"],
                 "mahatā": ["long", "लामो", "दीर्घ"],
                 "naṣṭaḥ": ["lost (was)", "नष्ट (भयो)", "लुप्त (हो गया)"],
@@ -504,7 +504,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "9.08": {"avaṣṭabhya": ["controlling", "नियन्त्रणमा राखेर", "वश में करके"]},
             "9.21": {"kāmakāmāḥ": ["seeking pleasures", "भोग चाहने", "भोग चाहने वाले"]},
             "10.32": {"sargāṇām": ["of creations", "सृष्टिहरूका", "सृष्टियों का"]},
-            "11.15": {"bhūtaviśeṣasaṅghān": ["the hosts of various beings", "विविध प्राणीहरूका समूहहरूलाई", "विविध प्राणियों के समूहों को"]},
+            "11.15": {"bhūtaviśeṣasaṅghān": ["the hosts of various beings", "विविध प्राणीहरूका समूहहरू (लाई)", "विविध प्राणियों के समूहों (को)"]},
             "11.55": {"matparamaḥ": ["holding me as the supreme goal", "मलाई परम लक्ष्य मान्ने", "मुझे परम लक्ष्य मानने वाला"]},
             "13.07": {"adambhitvam": ["absence of pretension", "दम्भको अभाव", "दम्भ का अभाव, अदम्भित्व"]},
             "13.17": {"jñānagamyam": ["attainable through knowledge", "ज्ञानद्वारा प्राप्त गर्न सकिने", "ज्ञान से प्राप्त होने योग्य"]},
@@ -556,16 +556,16 @@ class TitleAuditRegressionTests(unittest.TestCase):
                     for v in p["sutras"] if v["n"] == "4.01")
         words = {word[1]: word[2:] for phrase in flow for word in phrase.get("words", [])}
         expected_glosses = {
-            "śrībhagavān": ["the Blessed Lord", "श्रीभगवान्ले", "श्रीभगवान् ने"],
+            "śrībhagavān": ["the Blessed Lord", "श्रीभगवान् (ले)", "श्रीभगवान् (ने)"],
             "uvāca": ["said", "भन्नुभयो", "कहा"],
             "vivasvate": ["to Vivasvān (the sun-god)", "विवस्वान्‌लाई", "विवस्वान् को"],
             "proktavān": ["declared, taught", "उपदेश दिएँ", "उपदेश दिया"],
             "aham": ["I", "मैले", "मैंने"],
             "avyayam": ["imperishable", "अविनाशी", "अविनाशी"],
-            "vivasvān": ["Vivasvān", "विवस्वान्ले", "विवस्वान् ने"],
+            "vivasvān": ["Vivasvān", "विवस्वान् (ले)", "विवस्वान् (ने)"],
             "manave": ["to Manu", "मनुलाई", "मनु को"],
             "prāha": ["told, communicated (it)", "भने", "बताया"],
-            "manuḥ": ["Manu", "मनुले", "मनु ने"],
+            "manuḥ": ["Manu", "मनु (ले)", "मनु (ने)"],
             "ikṣvākave": ["to Ikṣvāku", "इक्ष्वाकुलाई", "इक्ष्वाकु को"],
             "abravīt": ["proclaimed (it)", "घोषणा गरे", "कहा"],
         }
