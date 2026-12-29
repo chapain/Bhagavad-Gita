@@ -99,26 +99,26 @@ class LiteralReviewBoundaries(unittest.TestCase):
                     if gloss == speaker:
                         matches.append(row)
                 self.assertEqual(len(matches), 1, (verse['n'], speaker))
-                self.assertTrue(matches[0][3].endswith('ले'), (verse['n'], matches[0]))
-                self.assertTrue(matches[0][4].endswith('ने'), (verse['n'], matches[0]))
+                self.assertTrue(matches[0][3].endswith(('ले', '(ले)')), (verse['n'], matches[0]))
+                self.assertTrue(matches[0][4].endswith(('ने', '(ने)')), (verse['n'], matches[0]))
 
     def test_reviewed_past_agent_glosses_follow_their_literals(self):
         expected = {
             # Duryodhana carries the bracketed agent marker; rājā remains a bare appositive.
             '1.02': {'duryodhanaḥ': ('दुर्योधन (ले)', 'दुर्योधन (ने)')},
-            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्रले', 'पाण्डुपुत्र ने')},
+            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्र (ले)', 'पाण्डुपुत्र (ने)')},
             '1.15': {
-                'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने'),
-                'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने'),
-                'vṛkodaraḥ': ('वृकोदरले', 'वृकोदर ने'),
+                'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)'),
+                'dhanañjayaḥ': ('धनञ्जय (ले)', 'धनंजय (ने)'),
+                'vṛkodaraḥ': ('वृकोदर (ले)', 'वृकोदर (ने)'),
             },
             '1.16': {
-                'yudhiṣṭhiraḥ': ('युधिष्ठिरले', 'युधिष्ठिर ने'),
-                'sahadevaḥ': ('सहदेवले', 'सहदेव ने'),
+                'yudhiṣṭhiraḥ': ('युधिष्ठिर (ले)', 'युधिष्ठिर (ने)'),
+                'sahadevaḥ': ('सहदेव (ले)', 'सहदेव (ने)'),
             },
-            '1.19': {'ghoṣaḥ': ('कोलाहलले', 'कोलाहल ने')},
+            '1.19': {'ghoṣaḥ': ('कोलाहल (ले)', 'कोलाहल (ने)')},
             '1.37': {'vayam': ('हामीले', 'हमें')},
-            '1.24': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '1.24': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
             '1.45': {'vayam': ('हामीले', 'हमने')},
             '2.01': {'madhusūdanaḥ': ('मधुसूदनले', 'मधुसूदन ने')},
             '2.10': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
@@ -252,8 +252,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_42_people_led_to_hell_take_their_contextual_case(self):
         rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['ghnānām'][2:], ['destroyers', 'घातीहरूलाई', 'घातियों को'])
-        self.assertEqual(rows['kulasya'][2:], ['the family', 'कुललाई', 'कुल को'])
+        self.assertEqual(rows['ghnānām'][2:], ['destroyers', 'घातीहरू (लाई)', 'घातियों (को)'])
+        self.assertEqual(rows['kulasya'][2:], ['the family', 'कुल (लाई)', 'कुल (को)'])
         self.assertEqual(rows['narakāya'][2:], ['to hell', 'नरकतर्फ', 'नरक की ओर'])
         self.assertIn('कुलघातीहरूलाई र कुललाई नै नरकतर्फ', self.verses['1.42']['lits']['ne'])
         self.assertIn('कुलघातियों को और कुल को ही नरक की ओर', self.verses['1.42']['lits']['hi'])

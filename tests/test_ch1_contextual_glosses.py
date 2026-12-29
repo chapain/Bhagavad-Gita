@@ -45,7 +45,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
             "my people", "मेरा मानिसहरू", "मेरे लोग",
         ])
         self.assertEqual(row("1.01", "pāṇḍavāḥ")[2:], [
-            "the sons of Pāṇḍu", "पाण्डुका छोराहरूले", "पांडु के पुत्रों ने",
+            "the sons of Pāṇḍu", "पाण्डुका छोराहरू (ले)", "पांडु के पुत्रों (ने)",
         ])
         self.assertEqual(row("1.01", "kim")[2:], ["what", "के", "क्या"])
         self.assertEqual(row("1.01", "akurvata")[2:], [
@@ -113,13 +113,13 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         # the direct second-person address expressed by bhavantaḥ sarve.
         self.assertEqual(row("1.11", "bhavantaḥ")[2:],
                          ["you all", "तपाईंहरू", "आप सब"])
-        self.assertEqual(row("1.11", "sarve")[3:], ["सबैले", "सब"])
+        self.assertEqual(row("1.11", "sarve")[3:], ["सबै (ले)", "सब"])
 
     def test_1_21_and_1_28_speaker_rows_keep_the_hindi_agent_marker(self):
         for ref in ("1.21", "1.28"):
             with self.subTest(verse=ref):
                 self.assertEqual(row(ref, "arjuna")[2:], [
-                    "Arjuna", "अर्जुनले", "अर्जुन ने",
+                    "Arjuna", "अर्जुन (ले)", "अर्जुन (ने)",
                 ])
         self.assertIn("अर्जुन ने कृष्ण से कहा", VERSES["1.21"]["paras"]["hi"])
         self.assertIn("अर्जुन ने कहा", VERSES["1.28"]["lits"]["hi"])
