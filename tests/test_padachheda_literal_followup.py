@@ -229,7 +229,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
 
     def test_niyatam_is_context_sensitive(self):
         self.assertEqual(row(verse('1.44'), 'नियतम्')[2:],
-                         ['certainly', 'निश्चित रूपमा', 'निश्चित रूप से'])
+                         ['certainly', 'निश्चित रूप (मा)', 'निश्चित रूप (से)'])
         self.assertEqual(row(verse('3.08'), 'नियतम्')[3:], ['विहित', 'विहित'])
         self.assertIn('निश्चित रूप से', verse('1.44')['lits']['hi'])
 
@@ -276,7 +276,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertEqual(row(first, 'अव्ययस्य')[3:], ['अक्षयको', 'अक्षय का'])
         self.assertEqual(row(first, 'अविनाशि')[3:], ['अविनाशी', 'अविनाशी'])
         self.assertEqual(row(second, 'अव्ययम्')[4], 'अक्षय')
-        self.assertEqual(row(second, 'अविनाशिनम्')[4], 'अविनाशी को')
+        self.assertEqual(row(second, 'अविनाशिनम्')[4], 'अविनाशी (को)')
 
     def test_contextual_word_glosses(self):
         expected = {

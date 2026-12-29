@@ -23,7 +23,7 @@ class PadachhedaReadingReview(unittest.TestCase):
         self.assertEqual(row(1, '1.38', 'कृतम्')[3:], ['भएको', 'उत्पन्न'])
 
     def test_305_born_from_nature(self):
-        self.assertEqual(row(3, '3.05', 'प्रकृति')[3:], ['प्रकृतिबाट', 'प्रकृति से'])
+        self.assertEqual(row(3, '3.05', 'प्रकृति')[3:], ['प्रकृति (बाट)', 'प्रकृति (से)'])
 
     def test_337_born_of_rajas_guna(self):
         self.assertEqual(row(3, '3.37', 'गुण')[3:], ['गुण (बाट)', 'गुण (से)'])
@@ -35,7 +35,7 @@ class PadachhedaReadingReview(unittest.TestCase):
 class ChaptersFourToSixReview(unittest.TestCase):
     def test_442_doubt_born_of_ignorance(self):
         self.assertEqual(row(4, '4.42', 'अज्ञान')[2:],
-                         ['ignorance', 'अज्ञानबाट', 'अज्ञान से'])
+                         ['ignorance', 'अज्ञान (बाट)', 'अज्ञान (से)'])
         self.assertEqual(row(4, '4.42', 'सम्भूतम्')[2:],
                          ['born of', 'जन्मेको', 'उत्पन्न'])
 
@@ -44,7 +44,7 @@ class ChaptersFourToSixReview(unittest.TestCase):
         self.assertEqual(row(5, '5.23', 'विमोक्षणात्')[2:], ['release', 'मुक्ति', 'मुक्ति'])
 
     def test_608_contented_by_knowledge_and_realization(self):
-        self.assertEqual(row(6, '6.08', 'विज्ञान')[3:], ['साक्षात्कारमा', 'साक्षात्कार में'])
+        self.assertEqual(row(6, '6.08', 'विज्ञान')[3:], ['साक्षात्कार (मा)', 'साक्षात्कार (में)'])
         self.assertEqual(row(6, '6.08', 'तृप्तात्मा')[2:],
                          ['whose self is content', 'जसको आत्मा तृप्त छ', 'जिसका आत्मा तृप्त है'])
 
@@ -118,7 +118,7 @@ class ChaptersSixteenToEighteenReview(unittest.TestCase):
     def test_1610_and_1622_pride_arrogance_and_gates_of_darkness(self):
         self.assertEqual(row(16, '16.10', 'मान')[3:], ['मान (र)', 'मान (और)'])
         self.assertEqual(row(16, '16.10', 'मद')[2:],
-                         ['and arrogance', 'अहंकारले', 'अहंकार से'])
+                         ['and arrogance', 'अहंकार (ले)', 'अहंकार (से)'])
         self.assertEqual(row(16, '16.22', 'तमोद्वारैः')[2:],
                          ['the gates of darkness', 'अन्धकारका ढोकाहरूबाट', 'अन्धकार के द्वारों से'])
 

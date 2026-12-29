@@ -106,7 +106,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.04", "uvāca")[2:], [
             "said", "भने", "कहा",
         ])
-        self.assertEqual(row("4.04", "arjunaḥ")[4], "अर्जुन ने")
+        self.assertEqual(row("4.04", "arjunaḥ")[4], "अर्जुन (ने)")
         self.assertIn("अर्जुन ने कहा", VERSES["4.04"]["lits"]["hi"])
 
     def test_4_04_anvaya_literals_and_case_forms(self):
@@ -265,7 +265,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "thus", "यसरी", "इस प्रकार",
         ])
         self.assertEqual(row("4.09", "tattvataḥ")[2:], [
-            "in truth", "वास्तवमा", "वास्तव में",
+            "in truth", "वास्तव (मा)", "वास्तव (में)",
         ])
 
     def test_4_10_readability_helpers_are_bracketed(self):
@@ -279,7 +279,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
                 "taking refuge", "शरण (लिएका)", "शरण (लिए हुए)",
             ],
             "jñāna": ["of knowledge", "ज्ञान (को)", "ज्ञान (की)"],
-            "bahavaḥ": ["many", "धेरैले", "अनेकों"],
+            "bahavaḥ": ["many", "धेरै (ले)", "अनेकों"],
             "āgatāḥ": ["have reached", "प्राप्त गरेका छन्", "प्राप्त किया है"],
         }
         for iast, expected in expected_rows.items():
@@ -356,7 +356,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         # yajanti; the older genitive mirrored only the literal's पूजा
         # paraphrase, so the row now carries its own Sanskrit case.
         self.assertEqual(row("4.12", "devatāḥ")[2:], [
-            "the gods", "देवताहरूलाई", "देवताओं को",
+            "the gods", "देवताहरू (लाई)", "देवताओं (को)",
         ])
 
     def test_4_13_anvaya_order_and_bracketed_readability_helpers(self):
@@ -707,7 +707,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         # compound and its head; the full literals confirm the same construction.
         self.assertEqual(row("5.13", "navadvāre"), [
             "नवद्वारे", "navadvāre", "in the nine-gated",
-            "नौ ढोकाको", "नौ द्वारों वाले",
+            "नौ ढोका (को)", "नौ द्वारों वाले",
         ])
         self.assertEqual(row("5.13", "pure"), [
             "पुरे", "pure", "city", "सहरमा", "नगर में",

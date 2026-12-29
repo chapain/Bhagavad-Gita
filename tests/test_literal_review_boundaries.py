@@ -80,7 +80,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_4_02_royal_sages_carry_the_agent_marker(self):
         verse = self.verses['4.02']
         rows = {r[1]: r[2:] for f in verse['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['rājarṣayaḥ'], ['the royal sages', 'राजर्षिहरूले', 'राजर्षियों ने'])
+        self.assertEqual(rows['rājarṣayaḥ'], ['the royal sages', 'राजर्षिहरू (ले)', 'राजर्षियों (ने)'])
         self.assertIn('राजर्षिहरूले जाने', verse['lits']['ne'])
         self.assertIn('राजर्षियों ने जाना', verse['lits']['hi'])
 
@@ -99,37 +99,37 @@ class LiteralReviewBoundaries(unittest.TestCase):
                     if gloss == speaker:
                         matches.append(row)
                 self.assertEqual(len(matches), 1, (verse['n'], speaker))
-                self.assertTrue(matches[0][3].endswith('ले'), (verse['n'], matches[0]))
-                self.assertTrue(matches[0][4].endswith('ने'), (verse['n'], matches[0]))
+                self.assertTrue(matches[0][3].endswith(('ले', '(ले)')), (verse['n'], matches[0]))
+                self.assertTrue(matches[0][4].endswith(('ने', '(ने)')), (verse['n'], matches[0]))
 
     def test_reviewed_past_agent_glosses_follow_their_literals(self):
         expected = {
             # Duryodhana carries the bracketed agent marker; rājā remains a bare appositive.
             '1.02': {'duryodhanaḥ': ('दुर्योधन (ले)', 'दुर्योधन (ने)')},
-            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्रले', 'पाण्डुपुत्र ने')},
+            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्र (ले)', 'पाण्डुपुत्र (ने)')},
             '1.15': {
-                'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने'),
-                'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने'),
-                'vṛkodaraḥ': ('वृकोदरले', 'वृकोदर ने'),
+                'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)'),
+                'dhanañjayaḥ': ('धनञ्जय (ले)', 'धनंजय (ने)'),
+                'vṛkodaraḥ': ('वृकोदर (ले)', 'वृकोदर (ने)'),
             },
             '1.16': {
-                'yudhiṣṭhiraḥ': ('युधिष्ठिरले', 'युधिष्ठिर ने'),
-                'sahadevaḥ': ('सहदेवले', 'सहदेव ने'),
+                'yudhiṣṭhiraḥ': ('युधिष्ठिर (ले)', 'युधिष्ठिर (ने)'),
+                'sahadevaḥ': ('सहदेव (ले)', 'सहदेव (ने)'),
             },
-            '1.19': {'ghoṣaḥ': ('कोलाहलले', 'कोलाहल ने')},
+            '1.19': {'ghoṣaḥ': ('कोलाहल (ले)', 'कोलाहल (ने)')},
             '1.37': {'vayam': ('हामीले', 'हमें')},
-            '1.24': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
+            '1.24': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
             '1.45': {'vayam': ('हामीले', 'हमने')},
-            '2.01': {'madhusūdanaḥ': ('मधुसूदनले', 'मधुसूदन ने')},
-            '2.10': {'hṛṣīkeśaḥ': ('हृषीकेशले', 'हृषीकेश ने')},
-            '3.20': {'janakādayaḥ': ('जनक आदिले', 'जनक आदि ने')},
+            '2.01': {'madhusūdanaḥ': ('मधुसूदन (ले)', 'मधुसूदन (ने)')},
+            '2.10': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
+            '3.20': {'janakādayaḥ': ('जनक आदि (ले)', 'जनक आदि (ने)')},
             '4.04': {'tvam': ('तपाईंले', 'आपने')},
             '11.03': {'tvam': ('तपाईंले', 'आपने')},
-            '11.09': {'hariḥ': ('हरिले', 'हरि ने')},
-            '11.14': {'dhanañjayaḥ': ('धनञ्जयले', 'धनंजय ने')},
+            '11.09': {'hariḥ': ('हरि (ले)', 'हरि (ने)')},
+            '11.14': {'dhanañjayaḥ': ('धनञ्जय (ले)', 'धनंजय (ने)')},
             '11.50': {
-                'vāsudevaḥ': ('वासुदेवले', 'वासुदेव ने'),
-                'mahātmā': ('महात्माले', 'महात्मा ने'),
+                'vāsudevaḥ': ('वासुदेव (ले)', 'वासुदेव (ने)'),
+                'mahātmā': ('महात्मा (ले)', 'महात्मा (ने)'),
             },
             '18.74': {'aham': ('मैले', 'मैंने')},
         }
@@ -185,13 +185,13 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_4_26_some_and_others_are_distinguished_in_the_glosses(self):
         rows = [r for f in self.verses['4.26']['flow'] for r in f.get('words', []) if r[1] == 'anye']
         self.assertEqual([r[2:] for r in rows], [
-            ['some', 'केहीले', 'कुछ (लोग)'],
-            ['others', 'अरूले', 'अन्य'],
+            ['some', 'केही (ले)', 'कुछ (लोग)'],
+            ['others', 'अरू (ले)', 'अन्य'],
         ])
 
     def test_6_08_realization_gloss_uses_the_literal_locative(self):
         row = next(r for f in self.verses['6.08']['flow'] for r in f.get('words', []) if r[1] == 'vijñāna')
-        self.assertEqual(row[2:], ['and realization', 'साक्षात्कारमा', 'साक्षात्कार में'])
+        self.assertEqual(row[2:], ['and realization', 'साक्षात्कार (मा)', 'साक्षात्कार (में)'])
 
     def test_16_05_second_endowment_is_not_the_ergative_subject(self):
         row = next(r for f in self.verses['16.05']['flow'] for r in f.get('words', []) if r[1] == 'sampadam')
@@ -252,8 +252,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_42_people_led_to_hell_take_their_contextual_case(self):
         rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['ghnānām'][2:], ['destroyers', 'घातीहरूलाई', 'घातियों को'])
-        self.assertEqual(rows['kulasya'][2:], ['the family', 'कुललाई', 'कुल को'])
+        self.assertEqual(rows['ghnānām'][2:], ['destroyers', 'घातीहरू (लाई)', 'घातियों (को)'])
+        self.assertEqual(rows['kulasya'][2:], ['the family', 'कुल (लाई)', 'कुल (को)'])
         self.assertEqual(rows['narakāya'][2:], ['to hell', 'नरकतर्फ', 'नरक की ओर'])
         self.assertIn('कुलघातीहरूलाई र कुललाई नै नरकतर्फ', self.verses['1.42']['lits']['ne'])
         self.assertIn('कुलघातियों को और कुल को ही नरक की ओर', self.verses['1.42']['lits']['hi'])
@@ -277,7 +277,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_2_08_my_senses_drying_up_are_one_phrase(self):
         rows = {r[1]: r for f in self.verses['2.08']['flow'] for r in f.get('words', [])}
         self.assertEqual(rows['mama'][2:], ['my', 'मेरा', 'मेरी'])
-        self.assertEqual(rows['indriyāṇām'][2:], ['senses', 'इन्द्रियहरू', 'इन्द्रियों को'])
+        self.assertEqual(rows['indriyāṇām'][2:], ['senses', 'इन्द्रियहरू', 'इन्द्रियों (को)'])
         self.assertEqual(rows['ādhipatyam'][2:], ['sovereignty', 'प्रभुत्व', 'प्रभुत्व'])
         self.assertIn('मेरा इन्द्रियहरू सुकाउने', self.verses['2.08']['lits']['ne'])
         self.assertIn('मेरी इन्द्रियों को सुखाने', self.verses['2.08']['lits']['hi'])
@@ -288,32 +288,32 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_3_06_mind_phrase_matches_literal_locative(self):
         row = next(r for f in self.verses['3.06']['flow'] for r in f.get('words', []) if r[1] == 'manasā')
-        self.assertEqual(row[2:], ['in mind', 'मनमा', 'मन में'])
+        self.assertEqual(row[2:], ['in mind', 'मन (मा)', 'मन (में)'])
 
     def test_3_10_wish_fulfilling_cow_and_dative_form_one_phrase(self):
         rows = {r[1]: r for f in self.verses['3.10']['flow'] for r in f.get('words', [])}
         self.assertEqual(rows['vaḥ'][2:], ['for you', 'तिमीहरूका लागि', 'तुम्हारे लिए'])
-        self.assertEqual(rows['iṣṭa'][2:], ['wishes', 'इच्छाहरू', 'इच्छाओं को'])
+        self.assertEqual(rows['iṣṭa'][2:], ['wishes', 'इच्छाहरू', 'इच्छाओं (को)'])
         self.assertEqual(rows['kāmadhuk'][2:], ['fulfilling cow', 'पूरा गर्ने कामधेनु', 'पूरा करने वाली कामधेनु'])
         self.assertIn('कामधेनु होस्', self.verses['3.10']['lits']['ne'])
         self.assertIn('इच्छापूर्ति करने वाली कामधेनु', self.verses['3.10']['lits']['hi'])
 
     def test_case_relations_read_as_the_literals_do(self):
         expected = {
-            ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृतिबाट', 'प्रकृति से'],
-            ('3.12', 'yajña', 0): ['by sacrifice', 'यज्ञले', 'यज्ञ से'],
-            ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रियमा', 'इन्द्रियों में'],
-            ('3.17', 'ātma', 0): ['in the Self', 'आत्मामा', 'आत्मा में'],
-            ('3.17', 'ātma', 1): ['with the Self', 'आत्मामा', 'आत्मा में'],
-            ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्पराबाट', 'परम्परा से'],
+            ('3.05', 'prakṛti', 0): ['of nature (prakṛti)', 'प्रकृति (बाट)', 'प्रकृति (से)'],
+            ('3.12', 'yajña', 0): ['by sacrifice', 'यज्ञ (ले)', 'यज्ञ (से)'],
+            ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रिय (मा)', 'इन्द्रियों (में)'],
+            ('3.17', 'ātma', 0): ['in the Self', 'आत्मा (मा)', 'आत्मा (में)'],
+            ('3.17', 'ātma', 1): ['with the Self', 'आत्मा (मा)', 'आत्मा (में)'],
+            ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्परा (बाट)', 'परम्परा (से)'],
             ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
             ('4.23', 'jñānāvasthita-cetasaḥ', 0): [
                 'of one whose mind/intellect is established in knowledge',
                 'ज्ञानमा स्थित मन भएको',
                 'ज्ञान में स्थित मन वाला',
             ],
-            ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग द्वारा'],
-            ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञानबाट', 'अज्ञान से'],
+            ('4.41', 'yoga', 0): ['by yoga', 'योगद्वारा', 'योग (द्वारा)'],
+            ('4.42', 'ajñāna', 0): ['ignorance', 'अज्ञान (बाट)', 'अज्ञान (से)'],
             ('5.18', 'vidyā', 0): ['learning', 'विद्या र', 'विद्या और'],
         }
         for (verse_id, form, occurrence), expected_gloss in expected.items():

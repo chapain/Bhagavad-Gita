@@ -103,7 +103,7 @@ REVIEWED = json.loads(r'''{
         "samyak",
         "rightly",
         "ठीकसँग",
-        "ठीक तरह से"
+        "ठीक तरह (से)"
       ],
       [
         "व्यवसितः",
@@ -170,7 +170,7 @@ class PadachhedaGlossTests(unittest.TestCase):
         for number in ("1.06", "1.11"):
             verse = next(v for theme in chapter["themes"] for part in theme["parts"]
                          for v in part["sutras"] if v["n"] == number)
-            nepali_all = "सबैले" if number == "1.11" else "सबै"
+            nepali_all = "सबै (ले)" if number == "1.11" else "सबै"
             sequence = [["सर्वे", "sarve", "all", nepali_all, "सब"],
                         ["एव", "eva", "indeed", "नै", "ही"]]
             self.assertTrue(any(
