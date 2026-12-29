@@ -10632,13 +10632,13 @@
           "sutras": [
             {
               "n": "18.68",
-              "d": "य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति । भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः",
-              "t": "ya imaṃ paramaṃ guhyaṃ madbhakteṣvabhidhāsyati । bhaktiṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ",
+              "d": "य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति । भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः",
+              "t": "ya idaṃ paramaṃ guhyaṃ madbhakteṣvabhidhāsyati । bhaktiṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ",
               "flow": [
                 {
                   "k": "p",
-                  "d": "य इमं परमं गुह्यं",
-                  "t": "ya imaṃ paramaṃ guhyaṃ",
+                  "d": "य इदं परमं गुह्यं",
+                  "t": "ya idaṃ paramaṃ guhyaṃ",
                   "n": 8,
                   "words": [
                     [
@@ -10649,8 +10649,8 @@
                       "जो"
                     ],
                     [
-                      "इमम्",
-                      "imam",
+                      "इदम्",
+                      "idam",
                       "this",
                       "यो",
                       "यह"
