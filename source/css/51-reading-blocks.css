@@ -40,9 +40,6 @@
   }
   /* Bracketed readability helpers in the word meanings: present but quiet,
      so the pada's own meaning (full ink) and the natural-language glue
-     (soft, italic) read as two different things at a glance. The note
-     under the pāda hint says the same in words. Kept here, with the other
+     (soft, italic) read as two different things at a glance. Kept here, with the other
      reading-block rules, so the shell file stays under its line guard. */
   .m-verse .wrow .wmean .whelp{ color:var(--ink-soft); font-style:italic; }
-  .m-verse .word-helper-note{ margin:-4px 0 10px; padding:0 42px 0 2px; color:var(--ink-soft);
-    font:italic .78rem/1.45 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",serif; text-align:left; }

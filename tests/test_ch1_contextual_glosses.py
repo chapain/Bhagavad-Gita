@@ -119,7 +119,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         for ref in ("1.21", "1.28"):
             with self.subTest(verse=ref):
                 self.assertEqual(row(ref, "arjuna")[2:], [
-                    "Arjuna", "अर्जुन (ले)", "अर्जुन (ने)",
+                    "Arjuna", "अर्जुनले", "अर्जुन ने",
                 ])
         self.assertIn("अर्जुन ने कृष्ण से कहा", VERSES["1.21"]["paras"]["hi"])
         self.assertIn("अर्जुन ने कहा", VERSES["1.28"]["lits"]["hi"])

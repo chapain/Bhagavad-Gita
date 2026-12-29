@@ -297,7 +297,6 @@ function fillModal(){
       <span class="sr-only" id="padaHint">${esc(L('click_pada_meanings'))}</span>
       <button type="button" class="m-verse-back" aria-label="${esc(L('back_to_x').replace('{x}', L('verse')))}" title="${esc(L('back_to_x').replace('{x}', L('verse')))}" onclick="event.stopPropagation();App.reader.toggleVerseExpansion(event)">↩</button>
       <p class="pada-meanings-hint">${esc(L('click_pada_meanings'))}</p>
-      <p class="word-helper-note">${esc(L('word_helper_note'))}</p>
       <button type="button" class="wb-btn" id="wbMasterBtn" onclick="toggleAllMeanings(this)" disabled hidden aria-pressed="false">${ICONS.eyeOff}<span>${esc(L('hide_meanings'))}</span></button>
       ${spkHtml(topS)}
       <div class="pada-grid">
