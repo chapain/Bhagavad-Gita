@@ -203,27 +203,6 @@ function wayName(k){ /* the trail carries the Sanskrit mārga name, as the
   rooted in the tradition, in every language (owner 2026-10-09, HANDOFF §7.1:
   the UI says मार्ग; निष्ठा belongs to the verses — 3.3 is dvividhā, two) */
   return L('sec_'+['','karma','bhakti','jnana'][k]); }
-/* The chapter's three views live in one quiet "View mode" chooser under the
-   breadcrumb (owner, 2026-08-28) — a book folio control, not a strip of pills.
-   Mula is the default because that is what a chapter *is*; the rest are views. */
-/* @build-omit The three ways of receiving a chapter live on the chapter page itself as
-   an iOS-style segmented control — the same grammar as the language pills
-   (owner 2026-08-30: the intermediary choice page "was just making things
-   weirder"). One quiet line above says Choose; the raised segment says
-   where you are. The segment descriptions ride in title/aria, so the
-   control stays quiet but never cryptic. */
-function modeSwitch(ci){
-  /* Two quiet segments share one track; aria-pressed announces the choice. */
-  const m = state.view === 'learn' ? 'learn' : 'chapter';
-  const btn = (mode, lab, fn, tip) =>
-    `<button class="ms-btn${m === mode ? ' on' : ''}" title="${tip}" aria-pressed="${m === mode ? 'true' : 'false'}" onclick="${fn}">${lab}</button>`;
-  return `<div class="mode-box fade-in">
-    <div class="mode-seg" role="group" aria-label="${esc(L('choose_title'))}">
-      ${btn('chapter', esc(L('opt_chapter')), `showChapter(${ci})`, esc(L('opt_chapter_d')))}
-      ${btn('learn',   esc(L('opt_learn_s')), `App.learn.show(${ci})`,   esc(L('opt_learn_d')))}
-    </div>
-  </div>`;
-}
 function chTitle(ch){
   const name = esc(T(ch.names));
   const head = state.lang === 'en'
@@ -256,7 +235,6 @@ function showChapter(ci, anchorTi){
   view.innerHTML = `
     ${wayCrumbs([[L('sections_title'), 'showSections()'], [wayName(Math.ceil(ch.num/6)), `showChapters(${Math.ceil(ch.num/6)})`], [`${L('chapter')} ${numL(ch.num)}`, null]])}
     ${chTitle(ch)}
-    ${modeSwitch(ci)}
     <div class="view-sub fade-in">${esc(T(ch.subs))}</div>
     <div class="ch-flow stage fade-in" id="themeStage">
       <div class="stage-head">
@@ -307,6 +285,5 @@ App.views = Object.freeze({
   themeStep,
   breadcrumbs: wayCrumbs,
   wayName,
-  chapterTitle: chTitle,
-  modeSwitch
+  chapterTitle: chTitle
 });

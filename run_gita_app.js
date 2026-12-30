@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 1000;      // Includes reader-sheet language, styling, and hierarchy assertions.
+const TOTAL_ASSERTIONS = 980;      // Includes reader-sheet language, styling, and hierarchy assertions.
 const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
 const path = require('path');
 
@@ -177,7 +177,10 @@ const enKeys = Object.keys(UI.en);
 // Chapter threads add one localized heading inside the collapsed theme outline.
 // The bracketed-words helper note was removed from the pada view
 // (word_helper_note dropped in all three languages, 239 -> 238 keys).
-ok(enKeys.length === 238, `UI has 238 keys (got ${enKeys.length})`);
+// 2026-12-30: Learn by heart moves into Practice as its second tab and the
+// chapter mode switch retires; the switch strings and the removed Learn
+// free-practice mode drop ten keys (238 -> 228).
+ok(enKeys.length === 228, `UI has 228 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -186,7 +189,7 @@ const uiLatinBad = [];
 for (const l of ['ne', 'hi']) for (const [k, v] of Object.entries(UI[l]))
   if (LATIN.test(stripPlaceholders(v))) uiLatinBad.push(`${l}.${k}`);
 ok(uiLatinBad.length === 0, `UI ne/hi values free of Latin residue (${uiLatinBad.join(', ') || 'clean'})`);
-const CHOOSE_KEYS = ['choose_title','opt_full_d','opt_study_d'];
+const CHOOSE_KEYS = ['opt_full_d','opt_study_d'];
 const copiedNeHi = CHOOSE_KEYS.filter(k => UI.ne[k] === UI.hi[k]);
 ok(copiedNeHi.length === 0, `hi choice strings are genuine Hindi, not copied from \u0928\u0947\u092a\u093e\u0932\u0940 (${copiedNeHi.join(', ') || 'clean'})`);
 
@@ -593,8 +596,8 @@ ok(!allThemes.some(t=>t.titles.en==='The Path Beyond' || t.titles.hi==='पा�
 // ancestors as links, current page last — on every drill-down view
 ok(/function wayCrumbs\(/.test(html) && /wc-link/.test(html) && /wc-cur/.test(html),
    'drill-down views navigate by breadcrumb (links + current)');
-ok((html.match(/App\.views\.breadcrumbs\(\[\[L\('sections_title'\)/g) || []).length >= 4,
-   'all four drill-down views root their breadcrumb at The Three Ways');
+ok((html.match(/App\.views\.breadcrumbs\(\[\[L\('sections_title'\)/g) || []).length >= 3,
+   'the learn path screens root their breadcrumb at The Three Ways');
 // Only 644/700 verses are 4×8 (anuṣṭubh); 51 are triṣṭubh (4×11) and 5 irregular.
 // No blanket "8 syllables each" claim may reappear in the UI copy or the footer.
 ok(!/8 syllables each/.test(html), 'no false "8 syllables each" claim in the document');
@@ -1063,8 +1066,8 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   ok(/setAttribute\('aria-current','page'\)/.test(html)
      && /removeAttribute\('aria-current'\)/.test(html),
      'syncTabs keeps exactly one destination current');
-  ok(/class="mode-seg" role="group"/.test(html),
-     'the read/learn switch is a group, not a tab list without tabs');
+  ok(/class="mode-seg[^"]*" role="group"/.test(html),
+     'the practice/learn switch is a group, not a tab list without tabs');
   // The sheet makes the page inert; the phone tab bar is part of the page.
   ok(/body > \.skip-link, body > header, body > \.toolbar/.test(html)
      && /body > nav\.tabbar, body > \.wrap, body > \.footer-links, body > footer/.test(html),

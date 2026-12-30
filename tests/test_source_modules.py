@@ -100,7 +100,6 @@ class SourceModuleContractTests(unittest.TestCase):
             "10-library.js": ("VERSES", "FAV", "FAVNOTE", "FAV_LIST"),
             "12-search.js": ("SRCH_HITS", "SRCH_NOTE"),
             "20-learn.js": ("LV", "lrTest", "lrOpen"),
-            "27-learn-free.js": ("FP",),
             "30-play.js": ("PL",),
             "35-drills.js": ("LQ", "LQi", "LQmiss", "LQpick"),
         }
@@ -108,10 +107,6 @@ class SourceModuleContractTests(unittest.TestCase):
         for owner, names in owners.items():
             allowed = {owner}
             if owner == "20-learn.js":
-                allowed.add("25-learn-session.js")
-            if owner == "27-learn-free.js":
-                # the restoration path rebuilds FP and repaints the mode; the
-                # board itself stays here.
                 allowed.add("25-learn-session.js")
             for name in names:
                 for filename, text in files.items():

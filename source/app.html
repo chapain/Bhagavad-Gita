@@ -234,7 +234,7 @@ __APP_CSS__
     </div>
   </div>
   <button class="tool-btn" onclick="App.library.randomVerse()" id="randomBtn">__ICON_SHUFFLE__<span id="randLbl">Random</span></button>
-  <button class="tool-btn" onclick="App.play.show()" id="playBtnTool">__ICON_PLAY__<span id="playLbl">Practice</span></button>
+  <button class="tool-btn" onclick="App.play.show('practice')" id="playBtnTool">__ICON_PLAY__<span id="playLbl">Practice</span></button>
   <button class="tool-btn" onclick="App.library.showFavorites()" id="favBtnTool">__ICON_STAR__<span id="favLbl">Favorites</span></button>
 </div>
 
@@ -256,7 +256,7 @@ __APP_CSS__
     __ICON_SHUFFLE__
     <span class="tab-lbl" id="tabRandLbl">Random</span>
   </button>
-  <button class="tab-btn" data-tab="play" onclick="App.play.show()">
+  <button class="tab-btn" data-tab="play" onclick="App.play.show('practice')">
     __ICON_PLAY__
     <span class="tab-lbl" id="tabPlayLbl">Practice</span>
   </button>

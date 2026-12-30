@@ -163,16 +163,13 @@ function learnSessionSnapshot(){
     snap.map = DATA[ci].themes.map(t=>t.range);
   const quiz = App.drills.capture();
   if(quiz) snap.quiz = quiz;
-  if(state.lrAt && state.lrAt.kind === 'free' && FP && FP.v)
-    snap.free = {ci:FP.ci, ti:FP.ti, verse:FP.v.n,
-      deal:Array.isArray(FP.deal) ? FP.deal.slice() : [],
-      picked:Array.isArray(FP.picked) ? FP.picked.slice() : []};
   return snap;
 }
 function restoreLearnSession(snap){
-  if(!snap || snap.view !== 'learn' || !snap.learn || !snap.learn.at) return;
+  if(!snap || snap.view !== 'learn' || !snap.learn) return;
   const ci = Number.isInteger(snap.chapter) ? snap.chapter : null;
   if(ci == null) return;
+  if(!snap.learn.at){ showLearn(ci); return; }
   const at = snap.learn.at;
   /* A saved theme position only means something under the map it was saved
      with. No stamp (a pre-update tab) or a different stamp: start the path
@@ -204,20 +201,6 @@ function restoreLearnSession(snap){
       : (Number.isInteger(at.seed) ? at.seed : null);
     if(at.ti === -1) lrReview(ci, seed);
     else lrDrill(ci, at.ti, thVerses(DATA[ci].themes[at.ti]), seed);
-  }else if(at.kind === 'free' && snap.learn.free){
-    const f = snap.learn.free, loc = App.library.location(f.verse);
-    if(loc && loc.ci === ci){
-      FP.ci = ci; FP.ti = Number.isInteger(f.ti) ? f.ti : -1;
-      FP.v = App.library.verse(loc); FP.order = (FP.v.flow||[]).filter(x=>x.k==='p');
-      const valid = a => Array.isArray(a) && a.length === FP.order.length
-        && a.every(Number.isInteger) && new Set(a).size === a.length
-        && a.every(i=>i >= 0 && i < FP.order.length);
-      FP.deal = valid(f.deal) ? f.deal.slice() : FP.order.map((_,i)=>i);
-      FP.picked = Array.isArray(f.picked) ? f.picked.filter(i=>Number.isInteger(i)
-        && i >= 0 && i < FP.order.length).slice(0,FP.order.length) : [];
-      App.session.update({view:'learn', chapter:ci, theme:FP.ti < 0 ? null : FP.ti,
-        lrAt:{kind:'free', ti:FP.ti}}); lrFreePaint();
-    }
   }else showLearn(ci);
   if(snap.learn.quiz) App.drills.restore(snap.learn.quiz);
 }
