@@ -36,7 +36,7 @@ It runs, in order:
     3d. tests/test_theme_stage_navigation.js  the chapter's 190 themes render one at a time and loop (needs node)
     3e. tests/test_touch_feedback.js  touch feedback and release (needs node)
     3f. tests/test_reader_tools.js  reader controls and syllable counts (needs node)
-    4. browser_checks.py      432 live-browser checks over http (423 over file://): behaviour
+    4. browser_checks.py      436 live-browser checks over http (427 over file://): behaviour
                               plus per-context error capture and desktop/light-dark axe sweeps (needs playwright)
     5. source/check_artifact_drift.py  that the COMMIT reproduces itself: every
                                generated artifact matches its committed copy, so

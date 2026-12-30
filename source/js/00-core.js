@@ -363,6 +363,13 @@ function syncLang(l){
 }
 function setLang(l){
   if(!GITA_LANGS.includes(l) || l === state.lang) return;   // ignore stale/redundant calls
+  /* Stay where the reader is: capture scroll and open disclosures before the
+     re-render below resets them (a refresh restores both from the session
+     snapshot; a language switch should be no ruder). The open-sheet case
+     keeps its own modal snapshot path below. */
+  const keepY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+  const keepView = document.getElementById('view');
+  const keepDetails = sessionOpenDetails(keepView);
   const modalOpen = $('#modalBg').classList.contains('open');
   let modalSnap = null;
   if(modalOpen){
@@ -396,9 +403,12 @@ function setLang(l){
      If no question is open, fall back to the menu. */
   else if(state.view === 'play'){ App.play.relanguage(); }
   else {
-    const ch = state.chapter, th = state.theme;
+    const ch = state.chapter;
     if(ch == null){ if(state.section) App.views.chapters(state.section); else App.views.sections(); }
-    else { App.views.chapter(ch, th == null ? undefined : th); }
+    /* No theme anchor: the stage reopens at its remembered theme and the
+       scroll restore below keeps the reader's place instead of yanking
+       back to the stage head. */
+    else { App.views.chapter(ch); }
   }
   if(modalOpen && mCh != null && mTh != null){
     state.chapter = mCh; state.theme = mTh; state.idx = mIdx;
@@ -406,6 +416,10 @@ function setLang(l){
     if(modalSnap) App.reader.restore(modalSnap);
     const currentLang = document.querySelector('.m-lang-cycle');
     if(currentLang) currentLang.focus({preventScroll:true});
+  }
+  if(!modalOpen){
+    restoreSessionDetails(keepView, keepDetails);
+    window.scrollTo(0, keepY);
   }
   saveSessionSnapshot();
 }
