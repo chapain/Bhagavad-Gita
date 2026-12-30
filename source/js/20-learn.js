@@ -137,7 +137,7 @@ function lrLandingHtml(ci){
   const s1done = !!p.story, s2done = total > 0 && done === total;
   const firstOpen = !s1done ? 1 : (!s2done ? 2 : 0);
   const stepCls = (k, isDone) =>
-    'lr-step' + (isDone ? ' done' : (firstOpen === k ? ' now' : ''));
+    'card lr-step' + (isDone ? ' done' : (firstOpen === k ? ' now' : ''));
 
   return `
     <div class="view-sub">${esc(fmt(L('learn_sub'),{}))}</div>

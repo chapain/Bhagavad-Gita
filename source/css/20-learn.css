@@ -33,10 +33,11 @@
               transition:width .45s cubic-bezier(.2,.8,.2,1);}
   .lr-progl{ font-size:.78rem; color:var(--ink-soft); margin:7px 0 18px;}
 
-  /* matches .card: --paper, 16px radius, the same 1px shadow */
-  .lr-step{ display:flex; gap:14px; padding:15px 17px; border-radius:12px; margin-bottom:10px;
-            background:var(--paper); border:1px solid var(--line);
-            box-shadow:0 1px 2px rgba(var(--shadow),.05); transition:.18s;}
+  /* The steps are house cards: .card (00-foundation.css) supplies the box —
+     paper, 1px line, 16px radius, padding, shadow, hover warmth — exactly as
+     the chapter portrait and section/chapter cards. Learn's own here is only
+     the row layout (badge + body) and the state edges below. */
+  .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; }
   /* Exactly one step is current. It carries the 2px saffron hairline from the
      house idiom ("saffron = something you act on"); a finished step turns
      teal ("something already yours"); a step not yet reached stays quiet.

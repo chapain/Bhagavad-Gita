@@ -130,7 +130,12 @@ for _sel in _SURFACES:
     _body = " ".join(" ".join(m.split()) for m in
         re.findall(r"(?<![\w.-])" + re.escape(_sel) + r"\{[^}]*\}", idx_nofont, re.S))
     ok(_body != "", f"{_sel} must exist")
-    ok(any(f"var({token})" in _body for token in ("--saffron", "--teal", "--paper", "--cream")),
+    _tok_body = _body
+    if _sel == ".lr-step":
+        # .lr-step IS .card now (owner 2026-12-30): its elements carry both
+        # classes, so its palette comes from the .card rule.
+        _tok_body += " ".join(re.findall(r"(?<![\w.-])\.card\{[^}]*\}", idx_nofont, re.S))
+    ok(any(f"var({token})" in _tok_body for token in ("--saffron", "--teal", "--paper", "--cream")),
        f"{_sel} must use a shared palette token")
 # --saffron-soft is too faint to carry a resting edge; it remains fine for fills.
 ok("border-left:2px solid var(--saffron-soft)" not in idx
@@ -249,13 +254,17 @@ ok(_ghost is not None and "color:var(--teal)" in _ghost.group(0),
    ".lr-ghost must use the app's teal, like .tool-btn")
 # .lr-qbox is deliberately --cream so the --paper options read as raised cards
 # on top of it (owner: "all black and white, too bland"). Only .lr-step, which
-# IS a card, must match .card exactly.
+# IS a .card (same class list, owner 2026-12-30), must match .card exactly —
+# by literally wearing it: the paper fill and shadow come from the .card rule.
 for _sel in (r"\.lr-step",):
     _m = re.search(_sel + r"\{[^}]*\}", idx_nofont, re.S)
     ok(_m is not None, f"{_sel} must exist")
     if _m:
-        ok("var(--paper)" in _m.group(0), f"{_sel} must use --paper like .card")
-        ok("box-shadow" in _m.group(0), f"{_sel} must carry .card's shadow")
+        _card = re.search(r"(?<![\w.-])\.card\{[^}]*\}", idx_nofont, re.S)
+        ok(_card is not None and "var(--paper)" in _card.group(0),
+           f"{_sel} must use --paper like .card")
+        ok("'card lr-step'" in idx and _card is not None and "box-shadow" in _card.group(0),
+           f"{_sel} must carry .card's shadow")
 
 
 # --------------------------------------------- verse ranges read as numbers

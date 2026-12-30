@@ -344,9 +344,7 @@
   .lr-prog i{ display:block; height:100%; background:var(--saffron); border-radius:3px;
               transition:width .45s cubic-bezier(.2,.8,.2,1);}
   .lr-progl{ font-size:.78rem; color:var(--ink-soft); margin:7px 0 18px;}
-  .lr-step{ display:flex; gap:14px; padding:15px 17px; border-radius:12px; margin-bottom:10px;
-            background:var(--paper); border:1px solid var(--line);
-            box-shadow:0 1px 2px rgba(var(--shadow),.05); transition:.18s;}
+  .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; }
   .lr-step.now{ border-left:2px solid var(--saffron-line);}
   .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 45%, var(--paper));}
   @media (hover:hover){
@@ -2806,7 +2804,7 @@ function lrLandingHtml(ci){
   const s1done = !!p.story, s2done = total > 0 && done === total;
   const firstOpen = !s1done ? 1 : (!s2done ? 2 : 0);
   const stepCls = (k, isDone) =>
-    'lr-step' + (isDone ? ' done' : (firstOpen === k ? ' now' : ''));
+    'card lr-step' + (isDone ? ' done' : (firstOpen === k ? ' now' : ''));
   return `
     <div class="view-sub">${esc(fmt(L('learn_sub'),{}))}</div>
     <div class="lr-prog"><i style="width:${pct}%"></i></div>

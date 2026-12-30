@@ -1732,7 +1732,7 @@ def run(pw, url, offline_capable=False):
     def step_states():
         return q.evaluate(
             "[...document.querySelectorAll('.lr-step')].map(e => e.className"
-            ".replace('lr-step','').trim())")
+            ".replace(/card|lr-step/g,'').trim())")
     ok(step_states() == ["now", ""],
        f"a fresh chapter has exactly one current stage ({step_states()})")
     q.evaluate("lrStoryDone(1); showLearn(1)")
@@ -1761,8 +1761,8 @@ def run(pw, url, offline_capable=False):
     # The learn landing is Practice's second tab; its heading is the shared
     # .view-title (the Practice title), so measure that element directly.
     learn_title = geom(".view-title")
-    ok(learn_card and chapter_card and chapter_card["r"] == "16px" and learn_card["r"] == "12px",
-       "the chapter portrait is the house .card (16px); learn cards keep the compact 12px grammar (%s / %s)"
+    ok(learn_card and chapter_card and chapter_card["r"] == "16px" and learn_card["r"] == "16px",
+       "learn step cards and the chapter portrait share the house .card grammar (16px) (%s / %s)"
        % (learn_card and learn_card["r"], chapter_card and chapter_card["r"]))
     # 3. one heading voice: the learn title is not UA-bolded
     ok(learn_title and chapter_title and learn_title["w"] == chapter_title["w"],
