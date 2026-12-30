@@ -3,6 +3,7 @@
 import json, os, re, sys, shutil, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_ui import UI
+import palette
 from schema import validate_chapters
 from verify import norm1, syll_iast
 
@@ -539,14 +540,12 @@ CHAPTER_CSS = _ch_font + """
    full --ink, flattening the hierarchy on all 18 pages. Keep the two names
    identical — source/check_site_health.py (CSS-var guard) now fails the build
    if they drift. */
-:root{ --paper:#F1F1EB; --ink:#2A2118; --ink-soft:#5C5142; --accent:#1A5648;
-       --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --card:#FAFAF6; --line:#D9DED5; }
+__PALETTE_LIGHT__
 @media (prefers-color-scheme:dark){
-  :root{ --paper:#16120D; --ink:#E9DCC3; --ink-soft:#A79A80; --accent:#8FBEB0;
-         --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --card:#201A13; --line:#382D20; }
+  __PALETTE_DARK__
 }
 *{ box-sizing:border-box; }
-body{ margin:0; background:var(--paper); color:var(--ink);
+body{ margin:0; background:var(--page); color:var(--ink);
       font:17px/1.65 Georgia,"Noto Serif Devanagari",serif; }
 main{ max-width:680px; margin:0 auto; padding:26px 20px 10px; }
 .crumb{ font-size:.85rem; color:var(--ink-soft); margin:0 0 18px; }
@@ -602,7 +601,7 @@ details.theme[open] > summary.theme-summary{ border-bottom:1px solid var(--line)
 .vrows{ margin-top:6px; }
 a.vrow{ display:block; padding:10px 8px; border-top:1px solid var(--line);
         text-decoration:none; border-radius:8px; }
-a.vrow:hover{ background:var(--paper); }
+a.vrow:hover{ background:var(--page); }
 .vrow .vt{ color:var(--accent); font-weight:700; font-size:.9rem; }
 .vrow .vt b{ color:var(--saffron-text); margin-right:6px; }
 .vrow .vd{ color:var(--ink-soft); font-size:.85rem; margin-top:2px; line-height:1.5; }
@@ -625,6 +624,15 @@ summary{ cursor:pointer; color:var(--saffron-text); font-weight:600; font-size:.
            font-style:italic; font-size:.85rem; line-height:1.6; }
 """
 
+# The palette is not written here. It is written in 00-foundation.css and read
+# back out by source/palette.py, so the chapter pages cannot drift from the app
+# again (they had four papers and three saffrons before, 2026-12-30). The static
+# pages name their colours by role — --page, --card, --accent — instead of
+# borrowing the app's --paper/--cream split, which meant the opposite thing here.
+CHAPTER_CSS = (CHAPTER_CSS
+               .replace("__PALETTE_LIGHT__", palette.page_block("light"))
+               .replace("__PALETTE_DARK__", palette.page_block("dark")))
+
 # ---------------- method/ — how this edition was made (2026-11-04) ----------
 # Provenance, recension, translation method and the pāda/word-split rules, in the
 # three languages of the edition. It is a STATIC page, not an app view, on
@@ -633,7 +641,10 @@ summary{ cursor:pointer; color:var(--saffron-text); font-weight:600; font-size:.
 # sitemap URL (Google fetches a non-slash URL and eats a 301). Everything it
 # claims is checked by method_page_checks() in check_site_health.py against the
 # data and the build — a provenance page that drifts is worse than none.
-METHOD_HTML = _read_template(os.path.join(BASE, "method.html")).replace("%%SITE_BASE%%", SITE_BASE)
+METHOD_HTML = (_read_template(os.path.join(BASE, "method.html"))
+               .replace("%%SITE_BASE%%", SITE_BASE)
+               .replace("%%PALETTE_LIGHT%%", palette.page_block("light"))
+               .replace("%%PALETTE_DARK%%", palette.page_block("dark")))
 _mp_dir = os.path.join(SITE_DIR, "method")
 os.makedirs(_mp_dir, exist_ok=True)
 with open(os.path.join(_mp_dir, "index.html"), "w", encoding="utf-8") as f:
@@ -655,8 +666,22 @@ for _fn in ("noto-deva-regular.woff2", "noto-deva-bold.woff2"):
     if os.path.exists(_fp):
         with open(_fp, "rb") as _fh:
             _font_bytes += _fh.read()
+# The icons are precached BINARIES too, and they were the one ASSETS entry left
+# out of this hash. They are painted from --teal by source/make_icons.py, so a
+# palette change rewrites them — and without this, every installed reader would
+# have kept serving the old badge out of a cache that never expires, while the
+# check that is supposed to catch exactly that stayed green. Fixed 2026-12-30,
+# the day the icon went from the first-draft blue-teal to the app's green.
+_icon_bytes = b""
+for _fn in ("icon-192.png", "icon-512.png", "icon-maskable-512.png",
+            "apple-touch-icon.png", "fav16.png", "fav32.png", "fav48.png"):
+    _fp = os.path.join(ROOT, "icons", _fn)
+    if os.path.exists(_fp):
+        with open(_fp, "rb") as _fh:
+            _icon_bytes += _fh.read()
 CACHE_VER = hashlib.sha256(
-    (out + "".join(data_js) + CHAPTER_CSS + METHOD_HTML).encode("utf-8") + _font_bytes).hexdigest()[:12]
+    (out + "".join(data_js) + CHAPTER_CSS + METHOD_HTML).encode("utf-8")
+    + _font_bytes + _icon_bytes).hexdigest()[:12]
 
 # No "id" key on purpose. This app shares the https://chapain.github.io origin
 # with the Srimad-Bhagavatam and Gurdjieff PWAs; a relative id resolves against
@@ -670,8 +695,11 @@ manifest = {
     "scope": "./",
     "display": "standalone",
     "orientation": "any",
-    "background_color": "#F1F1EB",
-    "theme_color": "#1A5648",
+    # The splash ground must be the ground the app actually paints, or the
+    # install animation ends on a paper that never appears again. It used to
+    # be #F1F1EB — the chapter-page paper — while the app ran on --cream.
+    "background_color": palette.value("--cream"),
+    "theme_color": palette.value("--teal"),
     "lang": "en",
     "dir": "ltr",
     "categories": ["books", "education", "lifestyle"],
@@ -1062,7 +1090,19 @@ if _HAVE_PIL:
     _deva_f  = lambda px: ImageFont.truetype(os.path.join(_FW, "share-deva.ttf"), px)
     _lat_f   = lambda px: ImageFont.truetype(os.path.join(_FW, "share-latin.ttf"), px)
     _latb_f  = lambda px: ImageFont.truetype(os.path.join(_FW, "share-latin-bold.ttf"), px)
-    _CREAM, _INK, _TEAL, _SAF, _SAFD, _SOFTL = "#FFF8EC", "#2A2118", "#1A5648", "#E8912C", "#C97A20", "#5C5142"
+    # Read from the app's tokens, not retyped here. The ground and the text on
+    # the teal band used to share one constant called _CREAM, which is why the
+    # sheet was painted in #FFF8EC — the "text on a dark fill" cream — instead
+    # of the paper token. They are two different roles and now two variables.
+    _PAPER = palette.value("--paper")        # the sheet
+    _CREAM = palette.value("--on-accent")    # text on the teal band
+    _INK   = palette.value("--ink")
+    _TEAL  = palette.value("--teal")
+    _SAF   = palette.value("--saffron")
+    _SAFD  = palette.value("--saffron-dark")
+    _SOFTL = palette.value("--ink-soft")
+    _HSUB  = palette.value("--hdr-sub")      # the small Devanagari under the title
+    _RULE  = palette.value("--line")         # the divider on paper
 
     def _wrap(draw, text, font, maxw):
         words, lines, cur = text.split(), [], ""
@@ -1077,18 +1117,18 @@ if _HAVE_PIL:
 
     _artdir = os.path.join(SITE_DIR, "img")
     os.makedirs(_artdir, exist_ok=True)
-    _a = Image.new("RGB", (1200, 630), _CREAM); _ad = ImageDraw.Draw(_a)
+    _a = Image.new("RGB", (1200, 630), _PAPER); _ad = ImageDraw.Draw(_a)
     _ad.rectangle([28, 28, 1171, 601], outline=_SAF, width=3)
     _ad.rectangle([40, 40, 1159, 150], fill=_TEAL)
     _ad.text((70, 58), "ॐ", font=_deva_f(58), fill=_SAF)
     _ad.text((150, 66), "Bhagavad Gita — an Interactive Study", font=_latb_f(40), fill=_CREAM)
-    _ad.text((150, 112), "श्रीमद्भगवद्गीता · १८ अध्याय · ७०० श्लोक", font=_deva_f(24), fill="#C5DDD4")
+    _ad.text((150, 112), "श्रीमद्भगवद्गीता · १८ अध्याय · ७०० श्लोक", font=_deva_f(24), fill=_HSUB)
     _t = "श्रीमद्भगवद्गीता"; _w = _ad.textlength(_t, font=_deva_f(64))
     _ad.text(((1200 - _w) / 2, 240), _t, font=_deva_f(64), fill=_INK)
     _t = "Every verse in its four quarters, with word-by-word meanings"
     _w = _ad.textlength(_t, font=_lat_f(28))
     _ad.text(((1200 - _w) / 2, 352), _t, font=_lat_f(28), fill=_TEAL)
-    _ad.line([(420, 412), (780, 412)], fill="#E7D9C2", width=2)
+    _ad.line([(420, 412), (780, 412)], fill=_RULE, width=2)
     _t = "Sanskrit · English · Nepali · Hindi"; _w = _ad.textlength(_t, font=_lat_f(26))
     _ad.text(((1200 - _w) / 2, 444), _t, font=_lat_f(26), fill=_SOFTL)
     _t = "chapain.github.io/Bhagavad-Gita"; _w = _ad.textlength(_t, font=_lat_f(24))
@@ -1157,18 +1197,23 @@ NOT_FOUND = f"""<!DOCTYPE html>
 <title>Page not found — Bhagavad Gita</title>
 <link rel="icon" href="{SITE_BASE}/favicon.ico" sizes="any">
 <style>
-  :root{{ --paper:#FFF8EC; --ink:#2A2118; --ink-soft:#6B5D4F; --accent:#1A5648; --saffron:#B45A24; }}
+  /* Palette written by source/build_gita.py from source/palette.py. This page
+     used to paint itself #FFF8EC — the app's "text on a dark fill" cream — and
+     to borrow a #B45A24 saffron that appears on no other page. */
+  {palette.page_block("light")}
   @media (prefers-color-scheme:dark){{
-    :root{{ --paper:#16120D; --ink:#E9DCC3; --ink-soft:#A79A80; --accent:#8FBEB0; --saffron:#E1953A; }}
-    a.cta{{ background:var(--saffron); color:#1A1209; }}
+    {palette.page_block("dark")}
   }}
   body{{ margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-        background:var(--paper); color:var(--ink); text-align:center;
+        background:var(--page); color:var(--ink); text-align:center;
         font:17px/1.65 Georgia,serif; padding:24px; }}
   .om{{ font-size:3rem; color:var(--saffron); margin:0 0 6px; }}
   h1{{ font-size:1.4rem; color:var(--accent); margin:0 0 10px; }}
   p{{ color:var(--ink-soft); margin:0 0 22px; }}
-  a.cta{{ display:inline-block; padding:13px 22px; background:var(--accent); color:#FFF8EC;
+  /* One button, both themes: --accent is dark green in light and pale sage in
+     dark, and --on-accent always contrasts with it. The old dark-only override
+     repainted the CTA saffron so the page had two different buttons. */
+  a.cta{{ display:inline-block; padding:13px 22px; background:var(--accent); color:var(--on-accent);
          border-radius:12px; text-decoration:none; font-weight:700; }}
 </style>
 </head>
@@ -1201,6 +1246,7 @@ NOT_FOUND = f"""<!DOCTYPE html>
 </body>
 </html>
 """
+NOT_FOUND = NOT_FOUND
 with open(os.path.join(SITE_DIR, "404.html"), "w", encoding="utf-8") as f:
     f.write(NOT_FOUND)
 print("404.html: written (recovers #v= / #chapter= from dead links)")

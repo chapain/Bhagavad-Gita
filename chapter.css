@@ -6,14 +6,12 @@
    full --ink, flattening the hierarchy on all 18 pages. Keep the two names
    identical — source/check_site_health.py (CSS-var guard) now fails the build
    if they drift. */
-:root{ --paper:#F1F1EB; --ink:#2A2118; --ink-soft:#5C5142; --accent:#1A5648;
-       --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --card:#FAFAF6; --line:#D9DED5; }
+:root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; }
 @media (prefers-color-scheme:dark){
-  :root{ --paper:#16120D; --ink:#E9DCC3; --ink-soft:#A79A80; --accent:#8FBEB0;
-         --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --card:#201A13; --line:#382D20; }
+  :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; }
 }
 *{ box-sizing:border-box; }
-body{ margin:0; background:var(--paper); color:var(--ink);
+body{ margin:0; background:var(--page); color:var(--ink);
       font:17px/1.65 Georgia,"Noto Serif Devanagari",serif; }
 main{ max-width:680px; margin:0 auto; padding:26px 20px 10px; }
 .crumb{ font-size:.85rem; color:var(--ink-soft); margin:0 0 18px; }
@@ -69,7 +67,7 @@ details.theme[open] > summary.theme-summary{ border-bottom:1px solid var(--line)
 .vrows{ margin-top:6px; }
 a.vrow{ display:block; padding:10px 8px; border-top:1px solid var(--line);
         text-decoration:none; border-radius:8px; }
-a.vrow:hover{ background:var(--paper); }
+a.vrow:hover{ background:var(--page); }
 .vrow .vt{ color:var(--accent); font-weight:700; font-size:.9rem; }
 .vrow .vt b{ color:var(--saffron-text); margin-right:6px; }
 .vrow .vd{ color:var(--ink-soft); font-size:.85rem; margin-top:2px; line-height:1.5; }

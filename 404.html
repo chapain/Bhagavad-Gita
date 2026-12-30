@@ -7,18 +7,23 @@
 <title>Page not found — Bhagavad Gita</title>
 <link rel="icon" href="https://chapain.github.io/Bhagavad-Gita/favicon.ico" sizes="any">
 <style>
-  :root{ --paper:#FFF8EC; --ink:#2A2118; --ink-soft:#6B5D4F; --accent:#1A5648; --saffron:#B45A24; }
+  /* Palette written by source/build_gita.py from source/palette.py. This page
+     used to paint itself #FFF8EC — the app's "text on a dark fill" cream — and
+     to borrow a #B45A24 saffron that appears on no other page. */
+  :root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; }
   @media (prefers-color-scheme:dark){
-    :root{ --paper:#16120D; --ink:#E9DCC3; --ink-soft:#A79A80; --accent:#8FBEB0; --saffron:#E1953A; }
-    a.cta{ background:var(--saffron); color:#1A1209; }
+    :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; }
   }
   body{ margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-        background:var(--paper); color:var(--ink); text-align:center;
+        background:var(--page); color:var(--ink); text-align:center;
         font:17px/1.65 Georgia,serif; padding:24px; }
   .om{ font-size:3rem; color:var(--saffron); margin:0 0 6px; }
   h1{ font-size:1.4rem; color:var(--accent); margin:0 0 10px; }
   p{ color:var(--ink-soft); margin:0 0 22px; }
-  a.cta{ display:inline-block; padding:13px 22px; background:var(--accent); color:#FFF8EC;
+  /* One button, both themes: --accent is dark green in light and pale sage in
+     dark, and --on-accent always contrasts with it. The old dark-only override
+     repainted the CTA saffron so the page had two different buttons. */
+  a.cta{ display:inline-block; padding:13px 22px; background:var(--accent); color:var(--on-accent);
          border-radius:12px; text-decoration:none; font-weight:700; }
 </style>
 </head>

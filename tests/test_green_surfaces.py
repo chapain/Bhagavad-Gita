@@ -33,7 +33,13 @@ class GreenSurfacesTest(unittest.TestCase):
         css = (ROOT / 'source/css/55-green-surfaces.css').read_text()
         resting = re.search(r'--teal-soft:(#[0-9A-Fa-f]{6})', dark).group(1)
         dark_rules = css.split('/* Dark mode uses', 1)[1]
-        hover = re.search(r'background:(#[0-9A-Fa-f]{6})', dark_rules).group(1)
+        # The hover green is --teal-hover now, not a hand-mixed literal, so the
+        # rule must name the token and the token must clear the floor. Asserting
+        # both is stronger than reading a literal out of the rule (2026-12-30).
+        self.assertIn('background:var(--teal-hover)', dark_rules)
+        self.assertNotRegex(dark_rules, r'background:#[0-9A-Fa-f]{6}',
+                            'the hover green must be a token, not a hand-mixed literal')
+        hover = re.search(r'--teal-hover:(#[0-9A-Fa-f]{6})', dark).group(1)
         for token in ('ink', 'ink-soft', 'saffron-text', 'teal'):
             text = re.search(r'--' + token + r':(#[0-9A-Fa-f]{6})', dark).group(1)
             for bg in (resting, hover):

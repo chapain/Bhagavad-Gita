@@ -22,14 +22,21 @@
   .stage-tick.on::before{ height:10px; margin-top:-5px; background:var(--saffron); }
   @media (hover:hover){ .stage-rail:hover .stage-tick::before{ background:var(--saffron-line); }
                         .stage-rail:hover .stage-tick.on::before{ background:var(--saffron); } }
-  /* The introduction and the verse actions respond separately. */
+  /* Owner 2026-12-30: the portrait stops being a white page under a green
+     block. Its own surface is that green, held through the introduction and
+     then faded down into the page, so the card has no edge the eye reads as
+     paper — the verse list below simply arrives on the page. The end stop must
+     stay OPAQUE (--cream, not transparent): the book glow sits at z-index:-1
+     behind this card and would otherwise show through the fade as a saffron
+     wash. The stop positions suit the desktop portrait; they are the only part
+     of this that is a guess. */
   .stage-portrait{ position:relative; overflow:hidden; cursor:default; display:flex; flex-direction:column;
                    padding:clamp(18px,2.6vw,26px) clamp(18px,3vw,30px) clamp(16px,2.4vw,22px);
                    border:1px solid var(--line);
-                   min-height:clamp(240px,38vh,340px); background:var(--paper);
+                   min-height:clamp(240px,38vh,340px); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%);
                    box-shadow:0 1px 2px rgba(var(--shadow),.05);
                    transition:border-color .15s, background .15s, box-shadow .15s; }
-  .card.stage-portrait:hover{ border-color:var(--line); background:var(--paper);
+  .card.stage-portrait:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%);
                                box-shadow:0 1px 2px rgba(var(--shadow),.05); }
   /* book-page glow: the portrait's overflow would clip a layer peeking
      outside it, so the glow sits on the frame instead (owner 2026-12-30) */

@@ -10,19 +10,22 @@
      mirror .tool-btn / .tool-btn.primary exactly — same padding, weight, size
      and hover — so a button here behaves like a button anywhere else. */
   /* Owner 2026-11-30: the filled saffron pill "may go" — Learn by heart now
-     speaks the house button grammar (.back-top / .tool-btn): paper, hairline,
-     teal ink, the door warming to saffron on hover. Saffron stays on numbers
-     and the 2px leading hairline, where the house idiom puts it. */
-  .lr-cta{ background:var(--paper); border:1px solid var(--teal); color:var(--teal);
+     speaks the house button grammar: hairline, teal ink, the door warming on
+     hover; saffron stays on numbers. Owner 2026-12-30: the sheet turned
+     --teal-wash and the "paper" of that grammar became a white island in the
+     green, so a button's fill is the surface behind it and the secondary's
+     edge is transparent at rest (--line on green is 1.1:1) — the .on /
+     :active rules recolour it, and now have a ring to paint into. */
+  .lr-cta{ background:transparent; border:1px solid var(--teal); color:var(--teal);
            font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;
-           transition:.15s; box-shadow:0 1px 2px rgba(var(--shadow),.05);}
+           transition:.15s;}
   @media (hover:hover){
     .lr-cta:hover{ background:var(--teal); border-color:var(--teal); color:var(--on-accent);}
   }
   .lr-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
-  .lr-ghost{ background:var(--paper); border:1px solid var(--line); color:var(--teal);
+  .lr-ghost{ background:transparent; border:1px solid transparent; color:var(--teal);
              font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px;
-             cursor:pointer; transition:.15s; box-shadow:0 1px 2px rgba(var(--shadow),.05);}
+             cursor:pointer; transition:.15s;}
   @media (hover:hover){ .lr-ghost:hover:not(:disabled){ border-color:var(--saffron); background:var(--teal-soft);} }
   .lr-ghost:disabled{ opacity:.35; cursor:default;}
   .lr-ghost:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}

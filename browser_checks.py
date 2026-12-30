@@ -2640,7 +2640,10 @@ def run(pw, url, offline_capable=False):
                     resting_bg = item.evaluate("e => getComputedStyle(e).backgroundColor")
                     item.hover(); q.wait_for_timeout(250)
                     style = item.evaluate("e => { const s = getComputedStyle(e); return {bg:s.backgroundColor, border:s.borderTopColor, outline:s.outlineColor, transform:s.transform}; }")
-                    hover_green = 'rgb(32, 55, 46)' if dark else 'rgb(207, 224, 212)'
+                    # --teal-hover, read from the page: it used to be this literal
+                    # rgb pair, so a palette change would have failed here for the
+                    # wrong reason (owner 2026-12-30).
+                    hover_green = colour('--teal-hover', q)
                     if kind == "button":
                         consistent = style['bg'] == colour('--teal', q) and style['border'] == colour('--teal', q)
                     else:

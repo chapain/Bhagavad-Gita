@@ -60,6 +60,10 @@ rather than silently rewriting it to fit new glosses.
   arrays or working state.
 - Trilingual interface wording: `source/i18n_ui.py`
 - Reviewed maps/progress migration: `source/study_map_contract.json`
+- Colours: `source/css/00-foundation.css` is the ONLY place one is defined
+  (`source/palette.py` parses both token blocks). `source/make_icons.py`
+  repaints the PWA/social art from `--teal`; `source/check_palette.py`
+  fails the build if a page, the manifest or an icon drifts.
 - Build, schema and checks: `source/build_gita.py`, `source/schema.py`,
   `source/check_*.py`
 - The theme stage on all 190 themes: `tests/test_theme_stage_navigation.js`.
@@ -125,6 +129,13 @@ restore 700 share pages or promise `file://` operation.
 - On phones, Search stays in the sticky top bar; the five destinations use the
   bottom tab bar; the verse sheet is full-screen.
 - Dark mode stays warm: no pure `#000` or `#fff`. Keep bundled Devanagari fonts.
+- **One palette** (2026-12-30). Every colour is a token in
+  `00-foundation.css`; a literal outside the `@media print` block fails
+  `check_palette.py`. `chapter.css`, `method/index.html` and `404.html`
+  are generated from `palette.page_block()`, and name colours by role
+  (`--page`, `--card`, `--accent`, `--saffron-text`) — never the app's
+  `--paper`/`--cream`, which swap meaning between the two. Do not
+  hand-write a `:root` in a static page: the build overwrites it.
 - Every UI key and content map must be complete in en/ne/hi; never conceal a
   missing localization with English fallback.
 - Before changing a disputed reading, search both archives for its verse number

@@ -305,8 +305,62 @@ if _lb and _tb:
 ok("background:var(--chip-hover)" in (_tb.group(1) if _tb else ""),
    "the theme button must share the language controls' hover wash")
 # the sun/moon glyph is stroke:currentColor, so its hover foreground must stay explicit
-ok("color:#FFF8EC" in (_tb.group(1) if _tb else ""),
-   "theme-btn hover must set a light foreground for its icon")
+# --hdr-ink is the cream that reads on the header. It is a token now because
+# the header stays dark in BOTH themes; the literal it replaced looked
+# theme-aware (it happens to equal --on-accent in light) but was really the one
+# colour that must not follow the theme (owner 2026-12-30).
+ok("color:var(--hdr-ink)" in (_tb.group(1) if _tb else ""),
+   "theme-btn hover must set the header cream (--hdr-ink) for its icon")
+
+# ---- a control inside the reader sheet owns no surface of its own -----------
+# Two owner reports (2026-12-30, from screenshots) were the SAME fault at two
+# sizes: a --paper block dropped into a green one. The word-gloss peek painted
+# --paper inside the --teal-wash word panel, and the A-/A+ pill painted --paper
+# between two outline-only neighbours in the sheet toolbar. Inside a green
+# surface a disclosure is marked by a rule and by content arriving, and a
+# control is marked by its hairline -- never by a change of surface, which reads
+# as a hole punched in the card.
+_wp = re.search(r"\.wpeek\{([^}]*)\}", idx)
+ok(_wp is not None and "--paper" not in _wp.group(1),
+   "the word-gloss peek must not paint --paper inside the green word panel")
+ok(".modal .size-ctl{ background:transparent; }" in idx,
+   "the sheet's A-/A+ pill must be a ghost control, not a white --paper island")
+
+# ...and the three buttons in that one row must answer a hover the same way.
+# The moon used to hover saffron-soft while the language control hovered
+# teal-soft, two buttons apart in the same row.
+_lang_hov = re.findall(r"\.m-lang-btn:hover\{([^}]*)\}", idx)
+_theme_hov = re.findall(r"\.reader-theme-btn:hover\{([^}]*)\}", idx)
+ok(any("--teal-soft" in h for h in _lang_hov)
+   and any("--teal-soft" in h for h in _theme_hov),
+   "the sheet's language and theme controls must share one hover (--teal-soft)")
+
+# ---- a control owns no surface ---------------------------------------------
+# Owner 2026-12-30, four screenshots, one fault: a --paper pill on a green or
+# cream ground reads as a white sticker. It is invisible where it "works" (a
+# paper pill on a paper ground is the ground) and wrong everywhere else. A
+# control is marked by its hairline, its ink and its hover. A panel nested in a
+# green ground is the same story: the pāda card was the last --paper slab in the
+# verse sheet, a white page lying on a green field with a green well cut into it.
+for _ctl in (".tool-btn", ".lr-cta", ".lr-ghost", ".m-lang-btn",
+             ".reader-theme-btn", ".stage-btn", ".m-verse-back", ".pada-box",
+             ".verse-expand-hint", ".wb-btn", ".mode-seg", ".srch-chip",
+             ".bc-btn", ".size-ctl", ".stage-portrait"):
+    for _rule in re.finditer(r"(?<![\w-])" + re.escape(_ctl) + r"[^{}]*\{([^}]*)\}", idx):
+        ok("background:var(--paper)" not in _rule.group(1),
+           f"{_ctl} must not paint --paper — a paper pill on a green or cream "
+           f"ground is a white sticker")
+
+# The sheet's A-/A+ kept a saffron hover for months because its only hover rule
+# lived in 00-foundation while the row was themed in 50-reader-shell — and the
+# override written to fix it landed inside @media (hover:none), where no mouse
+# can reach it. One row, one hover: every .size-ctl hover rule must be teal, and
+# there must be at least one outside the touch block.
+_size_hover = [m for m in re.finditer(r"\.size-ctl button:hover[^{]*\{([^}]*)\}", idx)]
+ok(_size_hover, "the sheet's A-/A+ pill must declare a hover")
+for _rule in _size_hover:
+    ok("--saffron" not in _rule.group(1),
+       "the sheet's A-/A+ hover must be teal like the rest of its row, not saffron")
 
 # Phase 3.1: the "How would you like to receive this chapter?" caption is
 # removed — with only two modes (Verses / Learn) the tab strip speaks for

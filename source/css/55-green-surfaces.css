@@ -1,6 +1,10 @@
   /* The quiet green previously reserved for hover now belongs to the main
      light-theme surfaces. The page and verse list remain paper, so the green
-     has room to breathe. Dark mode follows with its own muted green. */
+     has room to breathe. Dark mode follows with its own muted green.
+     The deeper hover green is --teal-hover, a real token. It used to be the
+     literal #CFE0D4 here — 1 ΔE from --teal-soft, i.e. an invisible hand-mix
+     that the comment beside it nonetheless quoted a contrast ratio for, and
+     that nobody could find by searching for a token name. */
   html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
     .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
     background:var(--teal-soft);
@@ -10,7 +14,7 @@
   @media (hover:hover){
     html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
       .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
-      background:#CFE0D4;
+      background:var(--teal-hover);
     }
   }
   @media (hover:none){
@@ -21,7 +25,7 @@
     }
     html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
       .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
-      background:#CFE0D4;
+      background:var(--teal-hover);
     }
   }
 
@@ -34,7 +38,7 @@
   @media (hover:hover){
     html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
       .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
-      background:#20372E;
+      background:var(--teal-hover);
     }
   }
   @media (hover:none){
@@ -44,14 +48,14 @@
     }
     html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
       .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
-      background:#20372E;
+      background:var(--teal-hover);
     }
   }
 
   /* The whole śloka is a doorway to its pādas; translations remain on paper.
      Its fill is stable, while the saffron edge signals hover or touch. */
   .m-whole-verse{ background:var(--teal-soft); }
-  .m-whole-verse .verse-expand-hint{ background:var(--paper); }
+  .m-whole-verse .verse-expand-hint{ background:var(--teal-wash); }
   @media (hover:hover){
     .m-whole-verse:hover{ border-color:var(--saffron); background:var(--teal-soft); }
   }

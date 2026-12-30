@@ -23,14 +23,17 @@
   @font-face{ font-family:"Noto Serif Devanagari"; font-style:normal; font-weight:400; font-display:swap;
               src:url("../noto-deva-regular.woff2") format("woff2");
               unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF; }
-  :root{ --paper:#F1F1EB; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#6B5D4F;
-         --accent:#1A5648; --saffron:#B45A24; --line:#E6D8C2; }
+  /* Written by source/build_gita.py from source/palette.py, which reads the
+     app's own tokens in source/css/00-foundation.css. Do not hand-edit a colour
+     here: this page used to carry its own copy and had drifted to a #B45A24
+     saffron, a #1F1A14 ground and a #8A4A1D link colour that appear nowhere
+     else in the edition (audit/colour-audit.html, 2026-12-30). */
+  :root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; }
   @media (prefers-color-scheme:dark){
-    :root{ --paper:#1F1A14; --card:#262019; --ink:#EDE3D0; --ink-soft:#B0A28C;
-           --accent:#8FBEB0; --saffron:#DE8F52; --line:#3A322A; }
+    :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; }
   }
   *{ box-sizing:border-box; }
-  body{ margin:0; background:var(--paper); color:var(--ink);
+  body{ margin:0; background:var(--page); color:var(--ink);
         font:17px/1.7 Georgia,"Noto Serif Devanagari",serif; }
   main{ max-width:38rem; margin:0 auto; padding:28px 20px 8px; }
   h1{ font-size:1.55rem; line-height:1.3; color:var(--accent); margin:6px 0 4px; }
@@ -41,17 +44,17 @@
   .lede{ color:var(--ink-soft); }
   .langnav{ display:flex; gap:14px; flex-wrap:wrap; margin:0 0 22px;
             font-size:.9rem; letter-spacing:.02em; }
-  /* The language links need the darker accent: #8A4A1D on the warm
-     paper is approximately 6.02:1, comfortably above the AA text floor. */
-  .langnav a{ color:#8A4A1D; text-decoration:none; border-bottom:1px solid transparent; }
+  /* The language links take --saffron-text, the token the app already uses for
+     saffron as small text: #875519 on the page is 6.3:1 (was a one-off #8A4A1D,
+     6.0:1, that existed only on this page). The dark value comes with the
+     palette, so the separate dark override is gone. */
+  .langnav a{ color:var(--saffron-text); text-decoration:none; border-bottom:1px solid transparent; }
   .langnav a:hover, .langnav a:focus{ border-bottom-color:currentColor; }
-  /* The dark palette's #DE8F52 on #1F1A14 is 6.7:1 — readable as it stands. */
-  @media (prefers-color-scheme:dark){ .langnav a{ color:var(--saffron); } }
   a{ color:var(--accent); }
   .sa{ font-family:"Noto Serif Devanagari",Georgia,serif; }
   .cta{ display:inline-block; margin:8px 0 4px; padding:11px 18px; border-radius:12px;
-        background:var(--accent); color:var(--paper); text-decoration:none; font-weight:700; }
-  .cta:hover, .cta:focus{ background:var(--saffron); color:#2A2118; }
+        background:var(--accent); color:var(--on-accent); text-decoration:none; font-weight:700; }
+  .cta:hover, .cta:focus{ background:var(--saffron); color:var(--ink); }
   footer{ max-width:38rem; margin:0 auto; padding:18px 20px 40px; color:var(--ink-soft);
           font-size:.86rem; line-height:1.7; border-top:1px solid var(--line); }
   footer a{ color:var(--ink-soft); }

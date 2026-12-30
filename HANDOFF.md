@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Last updated | 2026-12-12 |
-| Updated by | Arena session `arena/49af1cc8-bhagavad-gita` |
+| Last updated | 2026-12-30 |
+| Updated by | Arena session `arena/6ea5d560-bhagavad-gita` |
 | Base commit | `1212c10` on `main` (merge of PR #115) |
 | Owner | Dhruba Chapain, Pokhara |
 | Live site | https://chapain.github.io/Bhagavad-Gita/ |
@@ -16,6 +16,8 @@
 ---
 
 ## 1. Where we are (concise)
+
+- **One palette, and a guard that keeps it one (2026-12-30, `arena/6ea5d560-bhagavad-gita`).** Owner asked how many colours the app used and which were odd. It was 69 distinct hex in code; 19 were not tokens, because the app carried FOUR palettes — the shell, the 18 chapter pages, the method page and the 404 page each had a hand-copied `:root`. They had drifted to four light page grounds, three dark ones, three saffrons (#E8912C / #B45A24 / #DE8F52) and a blue-black scrim from the retired first draft, and the PWA icon was `#0F4C5C` (hue 192°) against the app's `#1A5648` (hue 166°). Now `source/palette.py` parses the two token blocks in `00-foundation.css` and `build_gita.py` writes every satellite `:root` from them, naming colours by role (`--page`, `--card`, `--accent`) so the app's inverted `--paper`/`--cream` split can no longer be crossed by accident; `source/make_icons.py` repaints the icons from `--teal` (idempotent); `source/check_palette.py` fails the build if any surface drifts. Also fixed on the way: `--hdr-c` was dead, `--teal-hover` replaced a hand-mixed `#CFE0D4` 1 ΔE from `--teal-soft`, `--on-danger` was pure `#FFFFFF`, the scrim was `rgba(0,0,0,.78)` in dark, the manifest splash was the chapter paper, and icons were the one precached `ASSETS` entry left out of the service-worker hash. Distinct colours in shipped code: 69 → 51, of which all but the `@media print` black/white are tokens. Audit: `audit/colour-audit.html`. Counts: 981 document assertions; 436 browser checks.
 
 - **Learn step cards join the house `.card` (2026-12-30).** Owner: the Learn by heart landing's two steps (The Story, The Verses) now wear the same `.card` CSS as the chapter portrait and section/chapter cards — paper, 16px radius, padding, shadow, hover — instead of Learn's own compact 12px box. `.lr-step` keeps only the row layout and the now/done state edges; the design check now asserts both grammars at 16px. The resting background is permanent teal-soft — the house hover wash, made resting at the owner's request from their screenshot; a finished step deepens the same wash. The saffron current-step left edge retired at the owner's request (screenshot): no house card carries one; teal remains the resting-edge colour.
 

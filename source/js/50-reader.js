@@ -269,9 +269,8 @@ function fillModal(){
   }
   function boxHtml(pad, idx, total){
     const id = `words-pada-${idx}`;
-    const peek = (pad.words||[]).map(w => w[0] + ' — ' + (w[2+LI] || w[2])).join(' · ');
     return `<div class="pada-box">
-      <button type="button" class="pada-toggle" title="${esc(peek)}" aria-expanded="false" aria-controls="${id}" aria-describedby="padaHint" onclick="toggleWords(this)">
+      <button type="button" class="pada-toggle" aria-expanded="false" aria-controls="${id}" aria-describedby="padaHint" onclick="toggleWords(this)">
         <span class="pb-top"><span class="pb-num">${esc(L('pada_label'))} ${numL(idx+1)}</span></span>
         <span class="pb-deva" lang="sa">${pad.d}${pDanda(idx,total)}</span>
         <span class="pb-iast" lang="sa-Latn">${esc(pad.t)}${pDandaLatn(idx,total)}</span>
@@ -308,7 +307,7 @@ function fillModal(){
   $('#modal').innerHTML = `
     <div class="m-head">
       <div class="m-toolbar">
-        <button type="button" class="m-close" aria-label="${esc(L('close_verse'))}" title="${esc(L('close_verse'))}" onclick="closeModal()">✕</button>
+        <button type="button" class="m-close" aria-label="${esc(L('close_verse'))}" title="${esc(L('close_verse'))}" onclick="closeModal()">${ICONS.close}</button>
         <div class="m-reader-controls">
           <div class="size-ctl" role="group"><button type="button" data-sz="-1" onclick="stepReaderSize(-1)"></button><button type="button" data-sz="1" onclick="stepReaderSize(1)"></button></div>
           <div class="m-lang-switch">
