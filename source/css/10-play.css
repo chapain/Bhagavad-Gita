@@ -1,10 +1,11 @@
   /* ---------- Practice (internal class prefix pl-) ---------- */
   /* The scope row is the same segmented-pill grammar as the chapter chooser:
-     soft pill = an option, gold pill = where you are (PROJECT.md, mode-box). */
+     soft pill = an option, mint pill = where you are — the selected grammar
+     everywhere (mode-seg, drill match buttons; owner 2026-12-30). */
   .pl-scope{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:4px 0 22px;}
   .pl-scope .pl-lb{ font-family:system-ui,"Noto Serif Devanagari",sans-serif; font-size:.78rem; color:var(--ink-soft);}
-  .pl-scope .lr-ghost.on{ background:var(--saffron-soft); border-color:var(--saffron-soft);
-                          color:var(--saffron-text);}
+  .pl-scope .lr-ghost.on{ background:var(--teal-soft); border-color:var(--teal-mid);
+                          color:var(--teal);}
   /* matches .tool-btn geometry so the select sits level with the pills */
   .pl-sel{ padding:8px 16px; border-radius:999px; border:1px solid var(--line);
            background:var(--paper); color:var(--teal); font-family:inherit;
@@ -19,9 +20,10 @@
             font-family:inherit; transition:.18s;}
   .pl-mode:hover{ border-color:var(--saffron); background:var(--teal-soft);
                   box-shadow:0 3px 12px rgba(var(--shadow),.08); }
-  .pl-mode .n{ flex:0 0 30px; height:30px; border-radius:50%; display:grid; place-items:center;
-               background:var(--saffron-soft); color:var(--saffron-text);
-               font-family:system-ui,"Noto Serif Devanagari",sans-serif; font-weight:700; font-size:.85rem;}
+  /* the number is a plain brown numeral, no saffron disc (owner 2026-12-30) */
+  .pl-mode .n{ flex:0 0 30px; height:30px; display:grid; place-items:center;
+               color:var(--saffron-text);
+               font-family:system-ui,"Noto Serif Devanagari",sans-serif; font-weight:700; font-size:.95rem;}
   .pl-mode .b{ flex:1; min-width:0;}
   .pl-mode .b b{ display:block; font-size:1.06rem; font-weight:700; color:var(--ink);
                  margin-bottom:4px;}

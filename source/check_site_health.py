@@ -179,19 +179,22 @@ ok("--danger-soft" in idx and "--on-danger" in idx,
 
 
 # --------------------------------------- the question screen must not be bland
-# Options were --paper on a --paper card, so every boundary vanished and the
-# screen went flat white (owner 2026-09-01). The card is --cream now, the
-# options keep --paper and gain a shadow to lift off it, and the prompt sits in
-# a saffron band. A 1.06:1 fill difference cannot carry this alone.
-_qb = re.search(r"\.lr-qbox\{[^}]*\}", idx_nofont, re.S)
-ok(_qb is not None and "var(--cream)" in _qb.group(0),
-   "the question card must be --cream so --paper options read on top of it")
+# Options were --paper on a --paper card with no band, so every boundary
+# vanished and the screen went flat white (owner 2026-09-01). The card is a
+# white sheet since 2026-12-30 (owner), like the theme stage: paper face,
+# the green prompt band inside it, options keeping --paper with border and
+# shadow to lift off the sheet.
+# Aggregate every .lr-qbox block: the foundation book-pages registry carries
+# a bare ".lr-qbox{ position:relative; }" that a first-match search would hit.
+_qb = " ".join(re.findall(r"\.lr-qbox\{[^}]*\}", idx_nofont, re.S))
+ok(bool(_qb) and "var(--paper)" in _qb,
+   "the question card must be the white sheet under its options")
 _op = re.search(r"\.lr-opt\{[^}]*\}", idx_nofont, re.S)
 ok(_op is not None and "box-shadow" in _op.group(0),
-   "options need a shadow: --paper on --cream is only a 1.06:1 step")
+   "options need a shadow to lift off the question card")
 _ask = re.search(r"\.lr-ask\{[^}]*\}", idx_nofont, re.S)
-ok(_ask is not None and "var(--saffron-soft)" in _ask.group(0),
-   "the prompt must be marked as a prompt, not more prose")
+ok(_ask is not None and "var(--teal-soft)" in _ask.group(0),
+   "the prompt must wear its green band, marked as a prompt (owner 2026-12-30)")
 ok("border-color:var(--danger)" in idx,
    "a wrong answer must read as wrong, not merely as a darker saffron")
 _os = re.search(r"\.lr-opt \.os\{[^}]*\}", idx_nofont, re.S)

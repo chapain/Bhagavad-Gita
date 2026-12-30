@@ -191,7 +191,7 @@ function paintTheme(){
   }
   // colour the phone's status bar / address bar to match
   const mc = document.getElementById('themeColor');
-  if(mc) mc.setAttribute('content', dark ? '#0E2A24' : '#1A5648');
+  if(mc) mc.setAttribute('content', dark ? '#123829' : '#1A5648'); // --hdr-a / --teal values, pinned for meta
 }
 function setTheme(dark, remember){
   if(dark) document.documentElement.setAttribute('data-theme','dark');
@@ -281,7 +281,7 @@ function showFavorites(){
   }
   view.innerHTML = `<div class="res-head fade-in" role="heading" aria-level="2">${esc(L('favorites'))}</div>
     <div class="res-count fade-in">${esc(resultCountLabel(saved.length))}</div>
-    ${saved.map((loc,i)=>{
+    <div class="fav-list">${saved.map((loc,i)=>{
       const ch = DATA[loc.ci], v = verseAt(loc);
       const note = FAVNOTE[v.n] || '';
       return `<div class="res-card" onclick="App.reader.open(${loc.ci},${loc.ti},${loc.si},'fav',${i},this.querySelector('.res-open'))">
@@ -300,7 +300,7 @@ function showFavorites(){
           <textarea id="fav-note-${esc(v.n)}" rows="1" placeholder="${esc(L('fav_note_ph'))}"
             oninput="this.style.height='auto';this.style.height=this.scrollHeight+'px';App.library.setNote('${esc(v.n)}', this.value)">${esc(note)}</textarea>
         </div>
-      </div>`;}).join('')}`
+      </div>`;}).join('')}</div>`
     + notesHtml();
   // grow each note box to fit what is already written
   view.querySelectorAll('.fav-note textarea').forEach(t=>{
@@ -430,17 +430,6 @@ function announceView(){
    same destination, same wording, so there is nothing new to learn. */
 function backFoot(onclick, label){
   return `<div class="back-foot"><button class="back-top" onclick="${onclick}">${esc(label)}</button></div>`;
-}
-
-/* Theme ranges arrive padded (2.01-2.03); humans read 2.1-2.3 (PROJECT.md).
-   The builder has _drange() for the static pages; the app needs it at runtime. */
-function _drangeJS(r){
-  r = String(r||'');
-  r = r.replace(/(\d+)\.0*(\d+)\s*[–-]\s*(\d+)\.0*(\d+)/g, function(m,a,b,c,d){
-    const x = a+'.'+parseInt(b,10), y = c+'.'+parseInt(d,10);
-    return x===y ? x : x+'–'+y;
-  });
-  return r.replace(/(\d+)\.0*(\d+)/g, function(m,a,b){ return a+'.'+parseInt(b,10); });
 }
 
 /* Public Library boundary. Mutable indexes and saved-list navigation stay in
