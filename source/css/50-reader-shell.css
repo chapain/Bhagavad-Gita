@@ -157,9 +157,9 @@
      (owner 2026-12-30); hover only strengthens the border */
   .m-verse-box-container.expanded-mode #verseContent.m-verse{
     position:relative; margin:0 0 10px; padding:12px 18px 16px; cursor:pointer;
-    transition:border-color .15s, background .15s; background:var(--teal-soft); border:1px solid var(--line); }
+    transition:border-color .15s, background .15s; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); border:1px solid var(--line); }
   .m-verse-box-container.expanded-mode #verseContent.m-verse:hover{
-    border-color:var(--teal-mid); background:var(--teal-soft); }
+    border-color:var(--teal-mid); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   .m-verse-back{ position:absolute; z-index:1; top:12px; right:12px; display:grid;
     place-items:center; width:34px; height:32px; padding:0; border:1px solid var(--line);
     border-radius:999px; background:var(--teal-soft); color:var(--teal);

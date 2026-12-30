@@ -230,7 +230,8 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .lr-qbox, .lr-sheet, .lr-msheet{ position:relative; }
   .card::before, .theme::before, .w-day::before, .pl-mode::before,
   .m-whole-verse::before, .res-card::before, .res-passage::before, .mini::before,
-  .stage-frame::before, .lr-qbox::before, .lr-sheet::before, .lr-msheet::before{
+  .stage-frame::before, .lr-qbox::before, .lr-sheet::before, .lr-msheet::before,
+  .m-verse-box-container.expanded-mode #verseContent.m-verse::before{
     content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
     transform:translate(6px, 6px); border-radius:inherit;
     background:linear-gradient(to top left,

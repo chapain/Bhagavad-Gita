@@ -335,6 +335,25 @@ ok(any("--teal-soft" in h for h in _lang_hov)
    and any("--teal-soft" in h for h in _theme_hov),
    "the sheet's language and theme controls must share one hover (--teal-soft)")
 
+# The portal cards fade into the page the way the theme portrait does. A flat
+# green fill is the old look and one edit away in 55-green-surfaces.css, so pin
+# the gradient and, with it, the family the three of them belong to.
+_portal = re.search(r"html \.grid\.sections > \.card, html \.grid\.chapters > \.card, "
+                    r"html \.welcome \.w-day\{([^}]*)\}", idx)
+ok(_portal is not None and "linear-gradient(180deg, var(--teal-soft) 0%, "
+   "var(--teal-soft) 34%, var(--cream) 100%)" in _portal.group(1),
+   "the three ways, the chapter list and the welcome day card must fade into the page")
+# ...and so do the verse sheet's two surfaces, for the same reason.
+for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
+    _rules = re.findall(_sel + r"([^}]*)\}", idx)
+    ok(any("linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, "
+           "var(--cream) 100%)" in r for r in _rules),
+       "the verse sheet's surfaces must fade into the page like the portal cards")
+# The expanded verse box wears the same book glow as every other card; without
+# it the sheet's biggest surface is the only one with a cold edge.
+ok(".m-verse-box-container.expanded-mode #verseContent.m-verse::before" in idx,
+   "the expanded verse box must carry the book glow, like every other card")
+
 # ---- a control owns no surface ---------------------------------------------
 # Owner 2026-12-30, four screenshots, one fault: a --paper pill on a green or
 # cream ground reads as a white sticker. It is invisible where it "works" (a
