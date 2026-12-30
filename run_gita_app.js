@@ -1288,7 +1288,7 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      '←/→ move between the chapter\'s themes');
   ok(html.includes("else if(state.view === 'chapter') App.views.themeStep(dx < 0 ? 1 : -1);"),
      'a horizontal swipe moves between the chapter\'s themes on a phone');
-  ok(/\.stage-portrait\{[^}]*linear-gradient\(180deg, var\(--teal-soft\) 0%, var\(--teal-soft\) 46%, var\(--cream\) 82%\)/.test(html) && !/\.stage-portrait\{[^}]*border-left:/.test(html) && /\.stage-part\{[^}]*border-radius:10px/.test(html) && html.includes('class="stage-parts-heading"') && html.includes('class="stage-parts-hint"'),
+  ok(/\.stage-portrait\{[^}]*linear-gradient\(180deg, var\(--fade-top\) 0%, var\(--fade-top\) 46%, var\(--cream\) 82%\)/.test(html) && !/\.stage-portrait\{[^}]*border-left:/.test(html) && /\.stage-part\{[^}]*border-radius:10px/.test(html) && html.includes('class="stage-parts-heading"') && html.includes('class="stage-parts-hint"'),
      'the portrait wears its own green, faded into the page, with the house border, rounded verse rows, a wide-screen heading and quiet verse hint');
   { const hn = (html.match(/@media \(hover:none\)\{([\s\S]*?)\n  \}/) || [,''])[1];
     ok(/@media \(hover:hover\)\{\s*\.stage-part:hover\{[^}]*var\(--teal-soft\)[^}]*outline:1px solid var\(--saffron\)/.test(html)

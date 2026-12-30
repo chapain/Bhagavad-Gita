@@ -174,6 +174,11 @@
          --toolbar:#E9ECE5; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFF8EC;
          --shadow:42,33,24; --scrim:rgba(18,56,41,.72);
          --lang-selected:#D2E2D7; --chip:rgba(255,248,236,.12); --chip-hover:rgba(255,248,236,.10); --chip-line:rgba(255,248,236,.35); }
+  :root{ --fade-top:var(--teal-soft); --fade-hover:var(--teal-hover); }
+  @media (max-width:760px){
+    html:not([data-theme="dark"]){ --fade-top:color-mix(in srgb, var(--cream) 72%, var(--teal));
+                                   --fade-hover:color-mix(in srgb, var(--cream) 66%, var(--teal)); }
+  }
   html{ color-scheme: light; }
   html[data-theme="dark"]{
     color-scheme: dark;
@@ -822,10 +827,10 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .stage-portrait{ position:relative; overflow:hidden; cursor:default; display:flex; flex-direction:column;
                    padding:clamp(18px,2.6vw,26px) clamp(18px,3vw,30px) clamp(16px,2.4vw,22px);
                    border:1px solid var(--line);
-                   min-height:clamp(240px,38vh,340px); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); background-color:var(--teal-soft);
+                   min-height:clamp(240px,38vh,340px); background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 46%, var(--cream) 82%); background-color:var(--teal-soft);
                    box-shadow:0 1px 2px rgba(var(--shadow),.05);
                    transition:border-color .15s, background .15s, box-shadow .15s; }
-  .card.stage-portrait:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); background-color:var(--teal-soft);
+  .card.stage-portrait:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 46%, var(--cream) 82%); background-color:var(--teal-soft);
                                box-shadow:0 1px 2px rgba(var(--shadow),.05); }
   .stage-frame{ position:relative; isolation:isolate; border-radius:16px; }
   .card.stage-portrait::before{ content:none; }
@@ -1041,9 +1046,9 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .m-verse-box-container{ margin:0 0 2px; }
   .m-verse-box-container.expanded-mode #verseContent.m-verse{
     position:relative; margin:0 0 10px; padding:12px 18px 16px; cursor:pointer;
-    transition:border-color .15s, background .15s; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); border:1px solid var(--line); }
+    transition:border-color .15s, background .15s; background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); border:1px solid var(--line); }
   .m-verse-box-container.expanded-mode #verseContent.m-verse:hover{
-    border-color:var(--teal-mid); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+    border-color:var(--teal-mid); background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   .m-verse-back{ position:absolute; z-index:1; top:12px; right:12px; display:grid;
     place-items:center; width:34px; height:32px; padding:0; border:1px solid var(--line);
     border-radius:999px; background:var(--teal-soft); color:var(--teal);
@@ -1240,7 +1245,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     .pl-scope .lr-ghost.on:hover{ background:var(--teal-soft); border-color:var(--teal); }
     .stage-rail:hover .stage-tick::before{ background:var(--line); } .stage-rail:hover .stage-tick.on::before{ background:var(--saffron); }
     .stage-rail:active .stage-tick::before{ background:var(--saffron-line); } .stage-rail:active .stage-tick.on::before{ background:var(--saffron); }
-    .stage-portrait:hover, .card.stage-portrait:hover, .card.stage-portrait:active, .card.stage-portrait.is-press{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); background-color:var(--teal-soft); border-color:var(--line);
+    .stage-portrait:hover, .card.stage-portrait:hover, .card.stage-portrait:active, .card.stage-portrait.is-press{ background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 46%, var(--cream) 82%); background-color:var(--teal-soft); border-color:var(--line);
                            box-shadow:0 1px 2px rgba(var(--shadow),.05); transform:none; }
     .stage-btn:hover:not(:disabled){ color:var(--teal); background:none; }
     .stage-contents summary:hover{ color:var(--saffron-text); } .stage-contents summary:active{ color:var(--teal); } .back-top:hover{ border-color:var(--teal-mid); }
@@ -1359,30 +1364,30 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   }
   html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
   html .pl-mode, html .th-flow .theme, html .lr-step{
-    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+    background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   @media (hover:hover){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
     html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
-      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
+      background:linear-gradient(180deg, var(--fade-hover) 0%, var(--fade-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
   }
   @media (hover:none){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
     html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
-      background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+      background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
     html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
     html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
     html .th-flow .theme:is(:active,.is-press), html .lr-step:not(.done):is(:active,.is-press){
-      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
+      background:linear-gradient(180deg, var(--fade-hover) 0%, var(--fade-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
   }
   .lr-qbox, .lr-sheet, .lr-msheet{
-    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
-  .m-whole-verse{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+    background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+  .m-whole-verse{ background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   .m-whole-verse .verse-expand-hint{ background:var(--teal-wash); }
   @media (hover:hover){
-    .m-whole-verse:hover{ border-color:var(--saffron); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+    .m-whole-verse:hover{ border-color:var(--saffron); background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   }
   @media (hover:none){
-    .m-whole-verse:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+    .m-whole-verse:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
     .m-whole-verse:is(:active,.is-press){ border-color:var(--saffron); }
   }
   .tabbar{ display:none; }

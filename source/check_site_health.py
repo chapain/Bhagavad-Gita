@@ -184,8 +184,10 @@ ok("--danger-soft" in idx and "--on-danger" in idx,
 
 # --------------------------------------- the question screen must not be bland
 # Options were --paper on a --paper card with no band, so every boundary
-_FADE = ("linear-gradient(180deg, var(--teal-soft) 0%, "
-         "var(--teal-soft) 34%, var(--cream) 100%)")
+# The ramp's top is its own token (--fade-top): the cards deepen on a phone
+# while the flat fills that carry text keep a contrast-legal --teal-soft.
+_FADE = ("linear-gradient(180deg, var(--fade-top) 0%, "
+         "var(--fade-top) 34%, var(--cream) 100%)")
 # Read whole rules: selector and body. A selector declared several times (or
 # sharing a selector list, as .lr-qbox does with the other sheets in
 # 55-green-surfaces) cannot be found by matching "<selector>{" alone.
@@ -396,7 +398,7 @@ ok(_wrow is not None and "display:flex" in _wrow.group(1),
 # ...and so do the verse sheet's two surfaces, for the same reason.
 for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
     _rules = re.findall(_sel + r"([^}]*)\}", idx)
-    ok(any("linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, "
+    ok(any("linear-gradient(180deg, var(--fade-top) 0%, var(--fade-top) 34%, "
            "var(--cream) 100%)" in r for r in _rules),
        "the verse sheet's surfaces must fade into the page like the portal cards")
 # The expanded verse box wears the same book glow as every other card; without
