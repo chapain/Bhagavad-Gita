@@ -17,7 +17,7 @@ function showPlay(tab){
   PL.active = false;
   App.library.rememberOrigin();
   if(PL.tab === 'learn'){
-    if(PL.lch == null) PL.lch = Number.isInteger(state.chapter) ? state.chapter : PL.ch;
+    if(PL.lch == null) PL.lch = 0;
     if(!GITA_CH[PL.lch+1] || !GITA_CH[PL.lch+1].themes){
       loadChapter(PL.lch+1).then(()=>showPlay(tab)).catch(gitaLoadFail); return;
     }
