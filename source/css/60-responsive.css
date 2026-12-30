@@ -92,6 +92,7 @@
     .grid.chapters, .grid.themes, .grid.verses, .grid.sections{ grid-template-columns:1fr; }
     .vcards{ grid-template-columns:1fr; }
     .card{ padding:14px 16px; border-radius:14px; }
+    .lr-qbox, .stage-frame, .lr-sheet, .lr-msheet{ border-radius:14px; }
     .card h3{ font-size:1.08rem; }
     .card.sect h3{ font-size:1.2rem; }
     .mini .padas, .w-day .padas{ font-size:1.06rem; }

@@ -266,9 +266,12 @@ def run(pw, url, offline_capable=False):
     ok(pg.eval_on_selector(".w-day .m-topic", "e=>getComputedStyle(e).color") !=
        pg.eval_on_selector(".w-day .vnum", "e=>getComputedStyle(e).color"),
        "topic line is a different colour than the verse number")
+    # The 6px allowance is the book-glow layer's designed peek past the card
+    # edge (00-foundation) — paint, not content; body overflow-x:clip stops
+    # it scrolling the page, and real content spill exceeds it by a word.
     ok(not pg.evaluate(
         "() => { const e = document.querySelector('.w-day');"
-        " return e.scrollWidth > e.clientWidth; }"), "card does not overflow")
+        " return e.scrollWidth > e.clientWidth + 6; }"), "card does not overflow")
     mobile_tracks = pg.eval_on_selector(".welcome-hero", "e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")
     pg.set_viewport_size({"width": 1440, "height": 900})
     pg.wait_for_timeout(60)
@@ -863,8 +866,8 @@ def run(pw, url, offline_capable=False):
     pg.evaluate("showWelcome()")
     pg.wait_for_timeout(500)
     cta = pg.evaluate("getComputedStyle(document.querySelector('.tool-btn.primary')).color")
-    ok(cta == colour("--on-saffron"),
-       f"saffron grounds carry the lamp-black letter, never cream ({cta})")
+    ok(cta == colour("--saffron-text"),
+       f"the welcome tint grounds carry the brown letter, never cream ({cta})")
 
     # The segmented control (owner 2026-08-30; retargeted 2026-12-30): Practice's
     # tab strip — the raised segment says where you are, and switching
@@ -1193,7 +1196,8 @@ def run(pw, url, offline_capable=False):
           && (audio ? kids[1] === audio && kids[2] === meta : kids[1] === meta)
           && meta?.querySelector('.m-meter') && meta?.querySelector('.m-actions')
           && meta.nextElementSibling?.matches('.share-panel')
-          && meta.nextElementSibling.nextElementSibling === anvaya
+          && meta.nextElementSibling.nextElementSibling?.matches('.m-readings')
+          && anvaya && anvaya.parentElement === meta.nextElementSibling.nextElementSibling
           && anvaya.nextElementSibling?.matches('.m-line.lit')
           && anvaya.nextElementSibling.nextElementSibling?.matches('.m-line.para')),
         audioControl: !!(audio && audioMedia?.preload === 'none' && audioMedia.paused
@@ -1207,7 +1211,8 @@ def run(pw, url, offline_capable=False):
              : metaAfterVerse === container.nextElementSibling)
           && metaAfterVerse?.matches('.m-verse-meta')
           && metaAfterVerse.nextElementSibling?.matches('.share-panel')
-          && metaAfterVerse.nextElementSibling.nextElementSibling === anvaya
+          && metaAfterVerse.nextElementSibling.nextElementSibling?.matches('.m-readings')
+          && anvaya && anvaya.parentElement === metaAfterVerse.nextElementSibling.nextElementSibling
           && anvaya.nextElementSibling?.matches('.m-line.lit')
           && anvaya.querySelector('[lang="sa"]')?.textContent.trim()
           && !anvaya.querySelector('.m-anvaya-iast')),
@@ -1521,7 +1526,9 @@ def run(pw, url, offline_capable=False):
                         / parseFloat(getComputedStyle(lines[lines.length-1]).fontSize),
                     numberInside: !nRect || (nRect.left >= boxRect.left - 1
                         && nRect.right <= boxRect.right + 1),
-                    overflows: box.scrollWidth > box.clientWidth};
+                    /* +6 budgets the glow layer's designed peek past the
+                       box edge (00-foundation); see the .w-day check. */
+                    overflows: box.scrollWidth > box.clientWidth + 6};
         }""")
 
     # Wide viewport: the number is out of the centering measure, visibly to
@@ -2399,12 +2406,18 @@ def run(pw, url, offline_capable=False):
               inside: cards.length > 0 && cards.every(c => {
                 const r = c.getBoundingClientRect();
                 return r.width > 0 && r.left >= -1 && r.right <= vw + 1; }),
+              /* Px the view's scrollable width exceeds its own box: 6 is
+                 the glow layer peeking past an edge-flush card by design
+                 (body overflow-x:clip stops any page scroll); a real
+                 content spill exceeds that by a word or more. */
+              scrollExcess: (() => { const v = document.querySelector('#view');
+                return v.scrollWidth - v.clientWidth; })(),
               overflow: (() => { const v = document.querySelector('#view');
-                return v.scrollWidth <= v.clientWidth + 1; })()};
+                return v.scrollWidth <= v.clientWidth + 7; })()};
         }""", sel)
     nshow("Sankhya")
     geo = inside_view("#view .res-passage")
-    ok(bool(geo and geo["inside"] and geo["overflow"]),
+    ok(bool(geo and geo["inside"] and geo["scrollExcess"] <= 7),
        f"chapter/theme result cards stay inside a 390px viewport ({geo})")
 
     # C2, withdrawn 2026-11-04. The suggestion listbox floated over the live
@@ -2445,8 +2458,9 @@ def run(pw, url, offline_capable=False):
         if(!label || !count) return null;
         const a = label.getBoundingClientRect(), b = count.getBoundingClientRect();
         return {apart: a.right <= b.left + 1, countRight: b.right > a.left,
+          /* +7 budgets the glow peek; see inside_view above. */
           overflow: (() => { const v = document.querySelector('#view');
-            return v.scrollWidth <= v.clientWidth + 1; })()};
+            return v.scrollWidth <= v.clientWidth + 7; })()};
     }""")
     ok(bool(head) and head["apart"] and head["countRight"] and head["overflow"],
        f"the result-group head keeps its label and its count apart ({head})")

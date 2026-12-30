@@ -6,10 +6,10 @@ __FONTS__
      near-cream in both themes because both fills stay dark enough for it.  */
   :root{ --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --saffron-soft:#FBE3C0;
          --saffron-line:#B87F3A; --teal:#1A5648; --teal-mid:#246756;
-         --teal-soft:#D2E2D7; --cream:#E8EEE9; --ink:#2A2118; --ink-soft:#5C5142; --paper:#FAFAF6; --line:#D9DED5;
+         --teal-soft:#D2E2D7; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper)); --cream:#E8EEE9; --ink:#2A2118; --ink-soft:#5C5142; --paper:#FAFAF6; --line:#D9DED5;
          --on-accent:#FFF8EC; --on-saffron:#2A2118; --hdr-a:#123829; --hdr-b:#194532; --hdr-c:#2A806C; --hdr-sub:#CDE2DA; --hdr-saffron-text:#F2B85F;
          --toolbar:#E9ECE5; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFFFFF;
-         --shadow:42,33,24; --scrim:rgba(15,42,52,.72); --fade:232,238,233;
+         --shadow:42,33,24; --scrim:rgba(15,42,52,.72);
          --lang-selected:#D2E2D7; --chip:rgba(255,248,236,.12); --chip-hover:rgba(255,248,236,.10); --chip-line:rgba(255,248,236,.35); }
 
   /* ---- dark theme ----------------------------------------------------
@@ -25,11 +25,10 @@ __FONTS__
        The old #E8912C/#7FD4E8 pair neon'd against the warm black. */
     --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --saffron-soft:#43301A;
     --saffron-line:#8C6431;
-    --teal:#8FBEB0; --teal-mid:#A8D0C4; --teal-soft:#2A4438;
-    --cream:#28241F; --paper:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A;
+    --teal:#8FBEB0; --teal-mid:#A8D0C4; --teal-soft:#2A4438; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper));     --cream:#28241F; --paper:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A;
     --on-accent:#1A1209; --on-saffron:#1A1209; --hdr-a:#0B211D; --hdr-b:#0C2822; --hdr-c:#164338; --hdr-sub:#C5DDD4; --hdr-saffron-text:#F2B85F;
     --toolbar:#302C25; --field:#3A352C; --muted:#B9AE98; --muted-fill:#403A31; --focus:#F2B85F; --danger:#E86B5C; --danger-soft:#3A211C; --on-danger:#1A1209;
-    --shadow:0,0,0; --scrim:rgba(0,0,0,.78); --fade:40,36,31;
+    --shadow:0,0,0; --scrim:rgba(0,0,0,.78);
     --lang-selected:#294B3F; --chip:rgba(242,231,213,.10); --chip-hover:rgba(242,231,213,.20); --chip-line:rgba(242,231,213,.28);
   }
   /* Skip link: keyboard users jump past header/toolbar to the main view. */
@@ -51,7 +50,12 @@ __FONTS__
   #view:focus, #modal:focus, #modalTitle:focus{ outline:none; }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{ font-family:Georgia, "Noto Serif Devanagari", "Times New Roman", serif; color:var(--ink);
-        line-height:1.58; display:flex; flex-direction:column; min-height:100vh;}
+        line-height:1.58; display:flex; flex-direction:column; min-height:100vh;
+        /* clip, not hidden: the book-glow layer (below) peeks 6px past
+           edge-flush cards by design — this keeps that paint from ever
+           scrolling the page, without creating a scroll container
+           (position:sticky keeps working). Fit checks budget the 6px. */
+        overflow-x:clip; }
   /* Chrome stays a UI face; the scripture and its names stay serif. */
   button, input, .seg, .lang-btn, .tool-btn, .wc-chip, .chip, .toolbar,
   .ms-btn, .fav-btn, .lr-cta, .lr-ghost{ font-family:system-ui, -apple-system, "Segoe UI", "Noto Serif Devanagari", sans-serif; }
@@ -178,6 +182,32 @@ __FONTS__
   .card .chip{ align-self:flex-start; background:var(--saffron-soft); color:var(--saffron-text); font-weight:600; font-size:.72rem;
                letter-spacing:.02em; padding:4px 10px; border-radius:999px; margin-bottom:8px;}
   .card .chip.locked{ background:var(--muted-fill); color:var(--muted);}
+  /* Book pages (owner 2026-12-30): a warm layer behind every doorway card,
+     peeking out on the right and bottom only — the fore-edge and foot of a
+     closed book, where the page block shows; the spine side stays bound
+     and clean. Painted in the pale register of the Verse-of-the-Day
+     wash, it runs all along the fore-edge and foot, as a book's page
+     block does — densest at the bottom-right corner a reader lifts to
+     open, melting through a saffron-green middle to the card's green
+     at the far ends. (A corner-pooled elliptical wash was tried first; the
+     owner asked to compare against the full-length block, 2026-12-30.)
+     Each card's container is the stacking anchor (isolation), keeping the
+     layer behind every card face at no layout cost; taps stay off it.
+     Micro-tiles (answer options, chips, word boxes) are excluded — the
+     metaphor belongs to things you open, not things you pick. */
+  .grid.sections, .grid.chapters, .grid.themes, .grid.verses, .grid.passages,
+  .pl-modes, .lr-steps, .fav-list, .stage, .lrn, .m-verse-box-container{ isolation:isolate; }
+  .card, .theme, .w-day, .pl-mode, .m-whole-verse, .res-card, .res-passage, .mini,
+  .lr-qbox, .lr-sheet, .lr-msheet{ position:relative; }
+  .card::before, .theme::before, .w-day::before, .pl-mode::before,
+  .m-whole-verse::before, .res-card::before, .res-passage::before, .mini::before,
+  .stage-frame::before, .lr-qbox::before, .lr-sheet::before, .lr-msheet::before{
+    content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+    transform:translate(6px, 6px); border-radius:inherit;
+    background:linear-gradient(to top left,
+      color-mix(in srgb, var(--saffron) 22%, var(--saffron-soft)) 0%,
+      color-mix(in srgb, var(--saffron-soft) 55%, var(--teal-soft)) 55%,
+      var(--teal-soft) 100%); }
   /* A quiet two-way choice: a raised segment marks the current study mode. */
   .mode-box{ margin:0 0 18px; display:flex; align-items:center; }
   .mode-seg{ display:inline-flex; gap:3px; max-width:100%; padding:3px;
@@ -188,5 +218,5 @@ __FONTS__
                      transition:background .15s, color .15s, border-color .15s, box-shadow .15s; }
   .mode-seg .ms-btn.on{ background:var(--teal-soft); border-color:var(--line); color:var(--teal);
                         box-shadow:0 1px 3px rgba(var(--shadow),.10); }
-  @media (hover:hover){ .mode-seg .ms-btn:not(.on):hover{ background:var(--cream); color:var(--teal); } }
+  @media (hover:hover){ .mode-seg .ms-btn:not(.on):hover{ background:var(--saffron-soft); color:var(--teal); } }
   .mode-seg .ms-btn:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }

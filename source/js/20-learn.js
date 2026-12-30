@@ -147,7 +147,7 @@ function lrLandingHtml(ci){
     ${srsBarHtml(ci)}
     ${reciteBarHtml(ci)}
 
-    <div class="${stepCls(1, s1done)}">
+    <div class="lr-steps"><div class="${stepCls(1, s1done)}">
       <div class="lr-badge">${s1done?'✓':numL(1)}</div>
       <div class="lr-body">
         <h3>${esc(L('learn_s1'))}</h3>
@@ -171,6 +171,7 @@ function lrLandingHtml(ci){
       </div>
     </div>
 
+    </div>
     <div class="lr-foot">
       <span>${esc(L('learn_local'))}</span>
       ${(p.story||done||nh||Object.keys(p.recite||{}).length)?`<button class="lr-ghost sm" onclick="lrReset(${ch.num})">${esc(L('learn_restart'))}</button>`:''}
@@ -198,6 +199,7 @@ function lrRecite(ci, ti, k, revealed, review){
       [`${L('chapter')} ${numL(ch.num)} · ${L('opt_learn_g')}`, `showLearn(${ci})`],
       [T(t.titles), null]])}
     <div class="lrn fade-in">
+    <div class="lr-msheet">
       <h2 class="view-title" id="reciteHeading" tabindex="-1">${esc(L('learn_recite'))}</h2>
       <div class="lr-vnum">${esc(fmtNL(v.n))}</div>
       <div class="lr-qbox">
@@ -213,6 +215,7 @@ function lrRecite(ci, ti, k, revealed, review){
         <p id="reciteError" role="alert"></p>
       </div>
       <div class="lr-nav"><button class="lr-ghost" onclick="lrTheme(${ci},${ti},${k})">${esc(L('learn_meet'))}</button></div>
+      </div>
     </div>`;
   scrollViewTop();
   const heading = document.getElementById('reciteHeading');
@@ -294,6 +297,7 @@ function lrStoryRead(ci, ch, th, k, n){
       [`${L('chapter')} ${numL(ch.num)} · ${L('opt_learn_g')}`, `showLearn(${ci})`],
       [L('learn_s1'), null]])}
     <div class="lrn fade-in">
+    <div class="lr-sheet">
       <div class="lr-k">${esc(fmt(L('learn_step'),{a:numL(k),b:numL(n)}))}</div>
       <h2 class="view-title">${esc(fmt(L('learn_read_h'),{n:numL(ch.num)}))}</h2>
       <div class="view-sub">${esc(L('learn_read_d'))}</div>
@@ -304,7 +308,7 @@ function lrStoryRead(ci, ch, th, k, n){
         const hide = lrTest && !lrOpen[i];
         return `<li><span class="bead">${numL(i+1)}</span>
           <div><b>${esc(T(t.titles))}</b>
-            <span class="rg">${esc(_drangeJS(t.range))}</span>
+            <span class="rg">${esc(fmtRangeL(t.range))}</span>
             ${hide
               ? `<button class="lr-ghost sm" onclick="lrOpen[${i}]=1;lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_reveal'))}</button>`
               : `<p>${esc(T(t.descs))}</p>`}</div></li>`;
@@ -312,18 +316,19 @@ function lrStoryRead(ci, ch, th, k, n){
       <div class="lr-nav">
         <button class="lr-cta" onclick="lrStory(${ci},${lrPlan(ch)[1]})">${esc(L('learn_read_go'))}</button>
       </div>
+      </div>
     </div>` + backFoot(`App.views.chapter(${ci})`, L('back_chapter_one'));
   scrollViewTop();
 }
 function lrStoryDone(ci){
   App.session.update({view:'learn', chapter:ci, lrAt:{kind:'storyDone'}});
   const ch = DATA[ci], p = lrGet(ch.num); p.story = 1; lrPut(ch.num, p);
-  view.innerHTML = `<div class="lrn fade-in"><div class="lr-finis">
+  view.innerHTML = `<div class="lrn fade-in"><div class="lr-msheet"><div class="lr-finis">
       <div class="lr-seal">✓</div>
       <h2>${esc(fmt(L('learn_story_done'),{n:numL(ch.num)}))}</h2>
       <p>${esc(L('learn_story_done_d'))}</p>
       <button class="lr-cta" onclick="showLearn(${ci})">${esc(L('learn_to_verses'))}</button>
-    </div></div>`;
+    </div></div></div>`;
   scrollViewTop();
 }
 
@@ -365,7 +370,7 @@ function lrThemeLand(ci, ti, vs){
   App.session.update({lrAt:{kind:'theme', ti:ti, k:vs.length, stage:'land'}});
   const p = lrGet(ch.num); p.themes[ti] = 1; lrPut(ch.num, p);
   const nxt = ch.themes.findIndex((_,i)=>!lrGet(ch.num).themes[i]);
-  view.innerHTML = `<div class="lrn fade-in"><div class="lr-finis">
+  view.innerHTML = `<div class="lrn fade-in"><div class="lr-msheet"><div class="lr-finis">
       <div class="lr-seal">✓</div>
       <h2>${esc(T(t.titles))}</h2>
       <p>${esc(L('learn_land_d'))}</p>
@@ -373,7 +378,7 @@ function lrThemeLand(ci, ti, vs){
       ${nxt>=0 ? `<button class="lr-cta" onclick="lrTheme(${ci},${nxt},0)">${esc(L('learn_next_theme'))}</button>`
                : `<p class="lr-all">${esc(fmt(L('learn_all_done'),{n:numL(ch.num)}))}</p>`}
       <button class="lr-ghost" onclick="showLearn(${ci})">${esc(L('opt_learn_s'))}</button>
-    </div></div>`;
+    </div></div></div>`;
   scrollViewTop();
 }
 function lrMeet(ci, ti, k, vs){
@@ -396,9 +401,12 @@ function lrMeet(ci, ti, k, vs){
       [`${L('chapter')} ${numL(ch.num)} · ${L('opt_learn_g')}`, `showLearn(${ci})`],
       [T(t.titles), null]])}
     <div class="lrn fade-in">
+    <div class="lr-msheet">
+      <div class="lr-meethead">
       <div class="lr-k">${esc(L('learn_meet'))} · ${numL(k+1)} / ${numL(vs.length)}</div>
       <h2 class="view-title">${esc(T(t.titles))}</h2>
       <div class="lr-vnum">${esc(fmtNL(s.n))}${held?' · '+esc(L('learn_held')):''}</div>
+      </div>
       <div class="lr-ladder">
         <div class="lr-k">${esc(L('learn_ladder'))}</div>
         <div class="lr-lads">${levels.map(([id,a,b])=>`
@@ -437,14 +445,14 @@ function lrMeet(ci, ti, k, vs){
             </div>`).join('')}</div>
         </div>`;
       }).join('')}</div>
-      <details class="lr-original" id="learnOriginal"${originalOpen ? ' open' : ''}>
-        <summary>${esc(L('learn_original'))}</summary>
+      <div class="lr-read"><details class="lr-original" id="learnOriginal"${originalOpen ? ' open' : ''}>
+        <summary><span class="lb">${esc(L('learn_original'))}</span><span class="lr-orig-chev" aria-hidden="true">▾</span></summary>
         <p>${esc(L('learn_original_hint'))}</p>
         <div class="lr-qsub dv" lang="sa">${esc(slokaDeva(s))}
           ${lrIast() ? `<div class="giast" lang="sa-Latn">${esc(slokaIast(s))}</div>` : ''}</div>
       </details>
       <div class="lr-mean"><span class="lb">${esc(L('in_other_words'))}</span>
-        <div>${esc(T(s.paras))}</div></div>
+        <div>${esc(T(s.paras))}</div></div></div>
       <div class="lr-nav"><button class="lr-ghost" onclick="lrRecite(${ci},${ti},${k},false)">${esc(L('learn_recite'))}</button></div>
       ${pReciteNext(ch.num, s.n)}
       <div class="lr-nav">
@@ -452,6 +460,7 @@ function lrMeet(ci, ti, k, vs){
         <button class="lr-ghost" onclick="App.learn.toggleHeld(${ch.num},'${s.n}',${held?0:1})">${esc(held?L('learn_unhold'):L('learn_mark_held'))}</button>
         <button class="lr-cta" onclick="App.learn.themeMove(${ci},${ti},${k+1})">
           ${esc(last?L('learn_read_go'):L('learn_next_verse'))}</button>
+      </div>
       </div>
     </div>` + backFoot(`App.views.chapter(${ci})`, L('back_chapter_one'));
   scrollViewTop();
@@ -596,14 +605,14 @@ function lrDrill(ci, ti, vs, seed){
     if(!t) return srsFinishReview(ci);
     const p = lrGet(ch.num); p.themes[ti] = 1; lrPut(ch.num, p);
     const nxt = ch.themes.findIndex((_,i)=>!lrGet(ch.num).themes[i]);
-    view.innerHTML = `<div class="lrn fade-in"><div class="lr-finis">
+    view.innerHTML = `<div class="lrn fade-in"><div class="lr-msheet"><div class="lr-finis">
         <div class="lr-seal">✓</div>
         <h2>${esc(T(t.titles))}</h2>
         <p>${esc(fmt(L('learn_theme_done_d'),{n:numL(vs.length)+' '+(vs.length===1?L('verse'):L('verses'))}))}</p>
         ${nxt>=0 ? `<button class="lr-cta" onclick="lrTheme(${ci},${nxt},0)">${esc(L('learn_next_theme'))}</button>`
                  : `<p class="lr-all">${esc(fmt(L('learn_all_done'),{n:numL(ch.num)}))}</p>`}
         <button class="lr-ghost" onclick="App.views.chapter(${ci})">${esc(L('back_chapter_one'))}</button>
-      </div></div>`;
+      </div></div></div>`;
     scrollViewTop();
   });
   });

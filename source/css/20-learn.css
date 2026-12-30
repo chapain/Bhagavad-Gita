@@ -41,8 +41,8 @@
      2026-12-30, from the hover state in their screenshot). A finished step
      deepens the same wash. */
   .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; background:var(--teal-soft); }
-  /* Exactly one step is current, marked by its badge and primary button —
-     no edge: the house .card carries no leading edge, and a saffron one here
+  /* Exactly one step is current, marked by its primary button — the badge
+     is just its number. No edge: the house .card carries no leading edge, and a saffron one here
      (owner screenshot) read as a stray yellow stripe that no other card has.
      A finished step keeps the teal edge ("something already yours"), the
      resting-edge colour the app uses for quarter slots and due cards. */
@@ -58,13 +58,12 @@
                    box-shadow:0 3px 12px rgba(var(--shadow),.08); }
     .lr-step.done:hover{ border-color:var(--teal); }
   }
-  /* the badge is a number, so it wears the house number colour (saffron) in
-     an outlined circle — not a filled orange disc; a finished step's turns teal */
-  .lr-badge{ flex:0 0 30px; height:30px; border-radius:50%; display:grid; place-items:center;
-             background:var(--paper); border:1px solid var(--saffron-line); color:var(--saffron-text);
-             font-weight:700; font-size:.84rem; font-variant-numeric:tabular-nums;}
-  .lr-step.now .lr-badge{ background:var(--saffron-soft); border-color:var(--saffron-line); color:var(--saffron-text);}
-  .lr-step.done .lr-badge{ background:var(--paper); border-color:var(--teal); color:var(--teal);}
+  /* the badge is just a number: plain brown numeral, no circle (owner
+     2026-12-30); a finished step's numeral turns teal */
+  .lr-badge{ flex:0 0 30px; height:30px; display:grid; place-items:center;
+             color:var(--saffron-text);
+             font-weight:700; font-size:.95rem; font-variant-numeric:tabular-nums;}
+  .lr-step.done .lr-badge{ color:var(--teal); }
   .lr-body{ flex:1; min-width:0;}
   .lr-body h3{ margin:1px 0 5px; font-size:1.06rem; font-weight:700; color:var(--ink);}
   .lr-body p{ margin:0 0 11px; color:var(--ink-soft); font-size:.88rem; line-height:1.55;}
@@ -88,14 +87,29 @@
   /* A5: muted, but a real button — it opens the data screen. Text, not a pill,
      so it reads as a footnote to the progress meter and not as a fourth step. */
 
+  /* Learn's reading screens sit on sheets (owner 2026-12-30): the story
+     read (text) on chapter-list green, the meet/recite screens (boxes) on
+     white like the question box — one boundary and page glow for all, so
+     nothing in Learn floats on the bare page any longer */
+  .lr-sheet, .lr-msheet{ border:1px solid var(--line); border-radius:16px;
+             padding:18px 20px 20px; }
+  .lr-sheet{ background:var(--teal-wash); } /* full mint was too much green for a long read (owner 2026-12-30) */
+  .lr-msheet{ background:var(--paper); }
+  /* the meet screen's head wears the portrait's green band (owner 2026-12-30):
+     kicker, theme title and verse number on teal-soft, ladder/quarters below */
+  .lr-meethead{ background:var(--teal-soft); border-radius:12px; padding:16px 18px 10px; margin-bottom:14px; }
+  .lr-meethead .lr-vnum{ margin-bottom:4px; }
   .lr-thread{ list-style:none; margin:16px 0 0; padding:0;}
   .lr-thread li{ display:flex; gap:13px; padding:12px 13px; border-radius:13px; position:relative;}
-  .lr-thread li:not(:last-child):after{ content:''; position:absolute; left:28px; top:42px;
+  .lr-thread li:not(:last-child):after{ content:''; position:absolute; left:25px; top:42px;
             bottom:-2px; width:2px; background:var(--line);}
-  .lr-thread .bead{ flex:0 0 26px; height:26px; border-radius:50%; display:grid; place-items:center;
-            background:var(--saffron-soft); color:var(--saffron-text); z-index:1;
-            font-size:.75rem; font-weight:700; font-variant-numeric:tabular-nums;}
-  .lr-thread b{ font-weight:700; font-size:1rem; color:var(--ink);}
+  /* plain brown numerals (owner 2026-12-30): circle beads belong to the
+     interactive quarter rows; a reading sheet reads better without them */
+  .lr-thread .bead{ flex:0 0 26px; height:26px; display:grid; place-items:center;
+            color:var(--saffron-text); font-size:.95rem; font-weight:700; font-variant-numeric:tabular-nums;}
+  /* theme titles go teal on the green sheet (owner 2026-12-30): ink read
+     as black there; teal is the app's heading voice on green */
+  .lr-thread b{ font-weight:700; font-size:1rem; color:var(--teal);}
   .lr-thread .rg{ font-size:.74rem; color:var(--ink-soft); font-weight:400; margin-left:7px;
                   font-variant-numeric:tabular-nums;}
   .lr-thread p{ margin:4px 0 0; color:var(--ink-soft); font-size:.86rem; line-height:1.5;}
@@ -105,13 +119,17 @@
   .lr-quarters{ display:flex; flex-direction:column; gap:9px;}
   .lr-q{ border-radius:12px; background:var(--paper); border:1px solid var(--line);
                   overflow:hidden; transition:.18s;}
-  .lr-q.open{ border-left:2px solid var(--saffron-line); background:var(--cream);}
+  .lr-q.open{ border-left:2px solid var(--saffron-line); background:var(--teal-wash);}
+  /* a closed quarter answers the mouse like a card (owner 2026-12-30);
+     the open quarter keeps its cream + saffron edge, hover untouched */
+  @media (hover:hover){ .lr-q:not(.open):hover{ background:var(--teal-soft); border-color:var(--saffron); } }
   .lr-qh{ display:flex; gap:12px; align-items:center; width:100%; text-align:left;
           padding:14px 16px; background:none; border:none; cursor:pointer; font-family:inherit;}
-  .lr-qh .pip{ flex:0 0 25px; height:25px; border-radius:50%; display:grid; place-items:center;
-          background:var(--saffron-soft); color:var(--saffron-text);
-          font-size:.73rem; font-weight:700; font-variant-numeric:tabular-nums;}
-  .lr-q.open .pip{ background:var(--saffron); color:var(--on-saffron);}
+  /* plain brown numeral (owner 2026-12-30): the open quarter is shown by its
+     wash, saffron edge and turning chevron, not a filled disc */
+  .lr-qh .pip{ flex:0 0 25px; height:25px; display:grid; place-items:center;
+          color:var(--saffron-text);
+          font-size:.8rem; font-weight:700; font-variant-numeric:tabular-nums;}
   .lr-qh{ flex-wrap:nowrap !important; align-items:center; }
   .lr-qh .tx{ flex:1 1 0; min-width:0; max-width:100%; display:flex; flex-direction:row;
               flex-wrap:nowrap !important; align-items:baseline;
@@ -143,39 +161,37 @@
                font-size:1rem; color:var(--teal-mid); -webkit-text-fill-color:var(--teal-mid);}
   .lr-word .i{ display:block; font-size:.71rem; font-style:italic; color:var(--ink-soft); margin:1px 0 3px;}
   .lr-word .m{ display:block; font-size:.84rem; line-height:1.4;}
-  .lr-original{ margin-top:14px; border:1px solid var(--line); border-radius:12px; background:var(--paper); }
-  .lr-original summary{ padding:12px 16px; cursor:pointer; color:var(--teal); font-weight:700; }
-  .lr-original summary::marker{ color:var(--saffron-text); }
-  .lr-original p{ margin:0 16px; color:var(--ink-soft); font-size:.84rem; line-height:1.5; }
-  .lr-original .lr-qsub{ margin:10px 16px 14px; }
-  .lr-mean{ margin-top:14px; padding:14px 16px; border-radius:12px;
-            background:var(--saffron-soft); border:1px solid var(--line);}
-  /* Same three-reading-block label grammar as the verse sheet's .m-line .lb —
-     one soft pill, so a paraphrase is labelled identically wherever it
-     appears. No uppercase and no letter-spacing: the label is
-     "सरल अर्थमा" / "सरल शब्दों में" for most readers, and tracking strains the
-     mātrā flow (same ruling as the breadcrumb chips, 2026-08-30). The
-     saffron-soft fill coincides with this card's own background, so here the
-     pill's shape is carried by its lettering; the grammar stays one rule
-     with the sheet (2026-11-22 reversal). */
-  .lr-mean .lb{ display:inline-block; font-size:.8rem; font-weight:700;
-                line-height:1.4; padding:3px 10px; border-radius:999px;
-                color:var(--saffron-text); background:var(--saffron-soft);
-                margin-bottom:5px;}
+  /* मूल श्लोक and सरल अर्थमा share ONE green panel (owner 2026-12-30): the
+     details toggle and the meaning as sections inside it, brown labels. */
+  .lr-read{ margin-top:14px; border:1px solid var(--line); border-radius:12px; background:var(--teal-soft); padding:2px 0 14px; }
+  .lr-original summary{ list-style:none; cursor:pointer; display:flex; align-items:center; padding:11px 16px; } .lr-original summary::-webkit-details-marker{ display:none; }
+  .lr-original summary:focus-visible{ outline:2px solid var(--focus); outline-offset:-2px; border-radius:12px; }
+  .lr-orig-chev{ margin-left:auto; color:var(--ink-soft); transition:transform .22s; } .lr-original[open] .lr-orig-chev{ transform:rotate(180deg); color:var(--saffron-text); }
+  .lr-original p{ margin:0 16px 2px; color:var(--ink-soft); font-size:.84rem; line-height:1.5; } .lr-original .lr-qsub{ margin:8px 16px 14px; } @media (hover:hover){ .lr-original summary:hover .lr-orig-chev{ color:var(--saffron-text); } }
+  .lr-mean{ margin:8px 0 0; padding:10px 16px 0;
+            border-top:1px solid color-mix(in srgb, var(--teal) 16%, transparent); }
+  /* One label grammar with the verse sheet (owner 2026-12-30): plain brown
+     bold text on the shared green panel — no pill, no tracking (tracking
+     strains the mātrā flow, breadcrumb ruling 2026-08-30). */
+  .lr-mean .lb, .lr-original .lb{ display:block; font-size:.82rem; font-weight:700;
+                line-height:1.4; color:var(--saffron-text); margin-bottom:4px; }
 
   .lr-nav{ display:flex; align-items:center; gap:11px; flex-wrap:wrap; margin-top:20px;}
   .lr-recite-note{ margin:12px 0 0; color:var(--ink-soft); font-size:.82rem; line-height:1.5; }
   .lr-hint{ flex:1; text-align:center; font-size:.78rem; color:var(--ink-soft);}
 
-  /* The question card sits on --cream so the --paper options READ as raised
-     cards on top of it. Both were --paper, so every boundary vanished and the
-     screen went flat white (owner 2026-09-01). */
-  .lr-qbox{ padding:18px; border-radius:14px; background:var(--cream);
+  /* The question card is a white sheet (owner 2026-12-30), like the theme
+     stage: paper face, chapter-card boundary (1px line, 16px radius), the
+     green prompt band inside it, and paper options lifted by border and
+     shadow. It rested on --cream before (owner 2026-09-01), then briefly
+     on chapter-list green — the white sheet won for consistency. */
+  .lr-qbox{ padding:18px; border-radius:16px; background:var(--paper);
             border:1px solid var(--line);}
-  /* the question is the loudest thing on the screen, and saffron-soft under a
-     saffron rule marks it as the prompt rather than more prose */
+  /* the prompt wears the theme portrait's green band (owner 2026-12-30):
+     the loudest thing on the screen, marked as the prompt rather than
+     more prose — saffron-soft before, when the band carried that alone */
   .lr-ask{ font-size:1.04rem; line-height:1.6; margin:-2px -4px 16px; padding:12px 14px;
-           border-radius:10px; background:var(--saffron-soft);
+           border-radius:10px; background:var(--teal-soft);
             color:var(--ink);}
   .pl-head{ margin:6px 0 14px !important; color:var(--saffron-text) !important;
             font-weight:700;}
@@ -207,7 +223,10 @@
            padding:13px 15px; border-radius:12px; background:var(--paper);
            border:1px solid var(--line);            cursor:pointer; font-family:inherit;
            box-shadow:0 1px 3px rgba(var(--shadow),.10); transition:.15s;}
-  .lr-opt:hover:not(:disabled){ border-color:var(--saffron-line); background:var(--cream);}
+  /* hover speaks house (owner 2026-12-30): saffron edge, green fill,
+     card shadow — the same answer every doorway card gives */
+  .lr-opt:hover:not(:disabled){ border-color:var(--saffron); background:var(--teal-soft);
+           box-shadow:0 3px 12px rgba(var(--shadow),.08);}
   .lr-opt:disabled{ cursor:default;}
   .lr-opt .ol{ width:100%; font-size:.96rem; line-height:1.5; color:var(--ink);}
   .lr-opt .ol.dv{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.04rem;
@@ -255,7 +274,8 @@
   /* The match buttons are drill options like .lr-opt/.lr-chip2, so they
      answer hover the same way; a picked or finished button keeps its
      state instead of warming again. */
-  .lr-mbtn:hover:not(:disabled):not(.on):not(.right){ border-color:var(--saffron-line); background:var(--cream);}
+  .lr-mbtn:hover:not(:disabled):not(.on):not(.right){ border-color:var(--saffron);
+            background:var(--teal-soft); box-shadow:0 3px 12px rgba(var(--shadow),.08);}
   .lr-mbtn:disabled{ cursor:default; }
   @media (max-width:640px){ .lr-match{ grid-template-columns:minmax(72px,26%) 1fr; } }
   .lr-chips{ display:flex; flex-wrap:wrap; gap:8px;}
@@ -263,13 +283,13 @@
              border:1px solid var(--line);              cursor:pointer; font-family:inherit; color:var(--ink);
              font-size:.87rem; text-align:left; max-width:100%; transition:.15s;
              min-height:44px;}
-  .lr-chip2:hover:not(:disabled){ border-color:var(--saffron-line); background:var(--cream);}
+  .lr-chip2:hover:not(:disabled){ border-color:var(--saffron); background:var(--teal-soft);}
   .lr-chip2.dv:hover:not(:disabled){ -webkit-text-fill-color:var(--teal); color:var(--teal);}
   .lr-chip2.used{ opacity:.3; cursor:default; border-left-color:var(--teal);}
   /* Quarter chips carry Devanagari and need the Sanskrit face at a readable
      size — the Latin default renders the conjuncts too small to compare. */
   .lr-chip2.dv{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.05rem;
-                line-height:1.75; background:var(--cream); color:var(--teal-mid); }
+                line-height:1.75; background:var(--teal-wash); color:var(--teal-mid); }
   /* iOS paints <button> text in black/system-blue and ignores color on the
      button itself. The letters live in an inner span so WebKit has to honour them.
      --teal-mid (not --teal): #1A5648 on white reads as black on a phone. */
@@ -310,8 +330,9 @@
               background:var(--paper); border:1px solid var(--line); }
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
-           background:var(--cream); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }
-  @media (hover:hover){ .lr-lad:hover:not(.on){ border-color:var(--saffron-line); background:var(--teal-soft); } }
+           background:var(--paper); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }
+  /* paper at rest, teal-soft when chosen, saffron edge on hover (2026-12-30) */
+  @media (hover:hover){ .lr-lad:hover:not(.on){ border-color:var(--saffron); background:var(--teal-soft); } }
   .lr-lad b{ display:block; font-size:.82rem; color:var(--teal); }
   .lr-lad span{ display:block; font-size:.68rem; color:var(--ink-soft); margin-top:2px; }
   .lr-lad.on{ border-color:var(--teal); background:var(--teal-soft); }
@@ -319,7 +340,10 @@
   .lr-gap{ flex:0 0 auto; min-width:2em; padding:2px 10px; margin:0 2px; border-radius:8px;
            background:var(--saffron-soft); color:var(--saffron-text);
            border:1px dashed var(--saffron); font-weight:700; cursor:pointer; font-family:inherit;
-           display:inline-flex; align-items:center; justify-content:center; line-height:1.4; }
+           display:inline-flex; align-items:center; justify-content:center; line-height:1.4;
+           transition:background .15s; }
+  /* the blank deepens its gold under the mouse (owner 2026-12-30) */
+  @media (hover:hover){ .lr-gap:hover{ background:color-mix(in srgb, var(--saffron-soft) 55%, var(--saffron)); } }
   .lr-tokw{ flex:0 0 auto; display:inline-flex; flex-direction:column; align-items:center;
             margin:0 4px; vertical-align:middle; }
   .lr-tokw .d{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.12rem; color:var(--teal); }
@@ -388,7 +412,7 @@
      "Verse topic" prefix, so the Devanagari below stays the star of the card. */
   .mini .m-topic, .w-day .m-topic{ font-family:Georgia,"Noto Serif Devanagari",serif; font-weight:600; color:var(--ink-soft); font-size:.9rem; margin-bottom:7px; line-height:1.35;}
   .mini .mt-lab, .w-day .mt-lab{ font-weight:400; font-style:italic; color:var(--ink-soft); font-size:.8rem; margin-right:2px;}
-  .mini .padas, .w-day .padas{ font-family:"Noto Serif Devanagari", Georgia, serif; color:var(--teal); font-size:1.02rem; line-height:1.5; background:var(--cream); border-radius:8px; padding:7px 9px;}
+  .mini .padas, .w-day .padas{ font-family:"Noto Serif Devanagari", Georgia, serif; color:var(--teal); font-size:1.02rem; line-height:1.5; background:var(--teal-wash); border-radius:8px; padding:7px 9px;}
   .mini .padas .spk, .w-day .padas .spk, .res-deva .spk{ display:block; color:var(--saffron-text); font-size:.82rem; font-style:italic; margin-bottom:2px;}
   .mini .padas, .w-day .padas, .res-deva{ overflow-wrap:anywhere; word-break:normal; }
   .mini .padas .gline, .w-day .padas .gline{ display:block; line-height:1.6;}
@@ -401,7 +425,7 @@
   .mini .padas .gp, .w-day .padas .gp{ display:inline;}
   .mini .vhint, .w-day .vhint{ color:var(--ink-soft); font-size:.78rem; font-style:italic; line-height:1.4; margin-top:6px;}
   .share-panel{ display:none; flex-direction:column; align-items:flex-start; gap:8px; margin:10px 0 0;
-    background:var(--cream); border:1px solid var(--line); border-radius:14px; padding:12px 14px;}
+    background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:12px 14px;}
   .sp-hint{ font-size:.85rem; color:var(--ink-soft); line-height:1.5;}
   .sp-art{ display:block; width:100%; height:auto; border:1px solid var(--line);
     border-radius:10px; background:var(--paper);}
@@ -409,9 +433,9 @@
     border:1px dashed var(--line); border-radius:8px; padding:7px 9px; word-break:break-all;}
   .sp-copy{ background:var(--saffron); color:var(--on-saffron); border:none; border-radius:999px;
     padding:9px 18px; font-weight:700; font-size:.85rem; cursor:pointer;}
-  .back-top{ display:inline-block; margin:4px 0 16px; background:none; border:1px solid var(--teal); color:var(--teal);
-             font-weight:700; padding:8px 18px; border-radius:999px; cursor:pointer; font-size:.9rem;}
-  .back-top:hover{ background:var(--teal); color:var(--on-accent);}
+  .back-top{ display:inline-block; margin:4px 0 16px; background:transparent; border:1px solid var(--teal-mid); color:var(--teal);
+             font-weight:700; padding:8px 18px; border-radius:999px; cursor:pointer; font-size:.9rem; transition:border-color .15s;}
+  @media (hover:hover){ .back-top:hover{ border-color:var(--saffron); } }
   /* the same back button repeated at the end of a long list, so a reader who has
      scrolled to the bottom does not have to scroll all the way up again */
   /* left, not centred: this is the same button as the crumb at the top of the

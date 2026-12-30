@@ -8,7 +8,7 @@
   .fav-note label{ font-size:.74rem; font-weight:600; color:var(--ink-soft);
                    padding-top:7px; flex:0 0 auto;}
   .fav-note textarea{ flex:1; border:1px solid var(--line); border-radius:8px; padding:5px 9px;
-                      font:inherit; font-size:.88rem; background:var(--cream); color:var(--ink);
+                      font:inherit; font-size:.88rem; background:var(--field); color:var(--ink);
                       resize:none; overflow:hidden; min-height:34px;}
   .fav-note textarea:focus{ border-color:var(--saffron); background:var(--paper);}
 
@@ -90,7 +90,7 @@
   .notes-list{ display:grid; gap:10px; }
   .note-card{ background:var(--paper); border:1px solid var(--line); border-left:2px solid var(--saffron);
               border-radius:12px; padding:10px 14px; cursor:pointer; transition:.16s; }
-  .note-card:hover{ border-color:var(--saffron); background:var(--cream); }
+  .note-card:hover{ border-color:var(--saffron); background:var(--teal-soft); }
   .nc-top{ display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
   .nc-num{ font-weight:700; color:var(--saffron-text); font-size:.86rem; }
   .nc-title{ color:var(--ink-soft); font-size:.8rem; }
