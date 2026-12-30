@@ -331,7 +331,7 @@
     .welcome .w-day:hover{ background:var(--paper); border-color:var(--line);
       box-shadow:0 14px 34px rgba(var(--shadow),.1); transform:none; }
     .th-flow .theme:hover{ box-shadow:none; }
-    .lr-chip.ok:hover, .lr-step.done:hover{ border-color:var(--teal); background:var(--teal-soft); } .lr-step.now:hover{ border-left-color:var(--saffron-line); }
+    .lr-chip.ok:hover, .lr-step.done:hover{ border-color:var(--teal); background:var(--teal-soft); }
     .card:active, .mini:active, .res-card:active, .welcome .w-day:active,
     .th-flow .theme:active, .lr-chip:active, .pl-mode:active{
       background:var(--teal-soft); border-color:var(--saffron);
