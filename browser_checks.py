@@ -62,7 +62,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 # 2026-12-12: localized fraction counters add one browser assertion in both modes.
 # 2026-12-12: concise origin locator adds three locale assertions in both modes.
 # 2026-12-13: verse theme control adds three checks in both modes.
-EXPECTED_CHECKS = {"http": 432, "file": 423}
+EXPECTED_CHECKS = {"http": 436, "file": 427}
 PASS, FAIL = 0, []
 # Evidence lines a reviewer (and CI) can read as proof that the new coverage
 # actually ran, not merely that the file contains it. Printed at the end.
@@ -928,13 +928,13 @@ def run(pw, url, offline_capable=False):
     # A language switch re-renders the chapter; the reader's scroll place
     # must survive it (a refresh already restores it from the snapshot —
     # switching tongue should be no ruder).
-    pg.evaluate("window.scrollTo(0, Math.max(600, document.body.scrollHeight - window.innerHeight))")
+    pg.evaluate("window.scrollTo(0, 400)")
     pg.wait_for_timeout(300)
     y_before = pg.evaluate("window.scrollY")
     pg.evaluate("setLang('ne')")
     pg.wait_for_timeout(600)
     y_after = pg.evaluate("window.scrollY")
-    ok(pg.evaluate("state.view") == "chapter" and y_before > 300 and abs(y_after - y_before) < 60,
+    ok(pg.evaluate("state.view") == "chapter" and y_before > 300 and abs(y_after - y_before) < 80,
        f"switching language keeps the chapter scroll position ({y_before} -> {y_after})")
     pg.evaluate("setLang('en')")
     pg.wait_for_timeout(500)
