@@ -72,12 +72,18 @@
   .lr-body p{ margin:0 0 11px; color:var(--ink-soft); font-size:.88rem; line-height:1.55;}
 
   .lr-grid{ display:grid; gap:8px; grid-template-columns:repeat(auto-fill,minmax(196px,1fr));}
+  /* A tile on a green card is a region, not a surface: it takes the card's own
+     green and the hairline marks it. It painted --paper, which made nine white
+     rectangles inside the step's card (owner screenshot 2026-12-30). */
   .lr-chip{ display:flex; align-items:center; gap:9px; text-align:left; padding:10px 12px;
-            border-radius:12px; background:var(--paper); border:1px solid var(--line);
+            border-radius:12px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));
                         cursor:pointer; font-family:inherit; transition:.15s;}
-  @media (hover:hover){ .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-soft);} }
+  @media (hover:hover){ .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-wash);} }
   .lr-chip:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
-  .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal); background:var(--teal-soft);}
+  /* States have to move against the card's green, not match it: hover lifts to
+     --teal-wash, done sinks to a deeper teal. --teal-soft is now the card. */
+  .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal);
+               background:color-mix(in srgb, var(--teal-soft) 70%, var(--teal));}
   .lr-chip .n{ flex:0 0 22px; height:22px; border-radius:50%; display:grid; place-items:center;
                background:var(--saffron-soft); font-size:.72rem;
                color:var(--saffron-text); font-variant-numeric:tabular-nums;}
@@ -202,11 +208,11 @@
             color:var(--ink);}
   .pl-head{ margin:6px 0 14px !important; color:var(--saffron-text) !important;
             font-weight:700;}
-  .lr-qsub{ margin-top:10px; padding:12px 14px; border-radius:10px; background:var(--paper);
+  .lr-qsub{ margin-top:10px; padding:12px 14px; border-radius:10px; background:var(--teal-wash);
             border:1px solid var(--line); color:var(--ink-soft); font-size:.92rem; line-height:1.6;}
   .lr-qsub.dv{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.1rem;
                color:var(--teal-mid); -webkit-text-fill-color:var(--teal-mid);}
-  .lr-split{ margin-top:11px; padding:14px; border-radius:10px; background:var(--paper);
+  .lr-split{ margin-top:11px; padding:14px; border-radius:10px; background:var(--teal-wash);
              border:1px solid var(--line); display:flex; flex-wrap:wrap; gap:7px;
              align-items:center; justify-content:center;}
   .lr-tok{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.1rem;
@@ -286,7 +292,7 @@
   .lr-mbtn:disabled{ cursor:default; }
   @media (max-width:640px){ .lr-match{ grid-template-columns:minmax(72px,26%) 1fr; } }
   .lr-chips{ display:flex; flex-wrap:wrap; gap:8px;}
-  .lr-chip2{ padding:11px 15px; border-radius:12px; background:var(--paper);
+  .lr-chip2{ padding:11px 15px; border-radius:12px; background:transparent;
              border:1px solid var(--line);              cursor:pointer; font-family:inherit; color:var(--ink);
              font-size:.87rem; text-align:left; max-width:100%; transition:.15s;
              min-height:44px;}
@@ -314,7 +320,7 @@
   .lr-fb{ margin-top:14px;}
   .lr-fb .good{ color:var(--teal); font-weight:700; font-size:.92rem;}
   .lr-fb .bad{ color:var(--saffron-text); font-weight:700; font-size:.92rem;}
-  .lr-fb .nt{ margin:10px 0 13px; padding:12px 14px; border-radius:10px; background:var(--paper);
+  .lr-fb .nt{ margin:10px 0 13px; padding:12px 14px; border-radius:10px; background:var(--teal-wash);
               border:1px solid var(--line); color:var(--ink-soft); font-size:.88rem; line-height:1.6;}
 
   /* the seal screen earns a teal wash — this is the one moment of arrival */
@@ -333,8 +339,11 @@
   .lr-finis .lr-cta,.lr-finis .lr-ghost{ margin:5px;}
 
 
+  /* Nested panels inside the fading sheets take --teal-wash, not --paper: it
+     sits between the fade's two stops, so it reads as a panel at the green top
+     and at the page-coloured bottom alike (owner 2026-12-30). */
   .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px;
-              background:var(--paper); border:1px solid var(--line); }
+              background:var(--teal-wash); border:1px solid var(--line); }
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
            background:var(--paper); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }

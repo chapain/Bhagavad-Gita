@@ -135,7 +135,11 @@ for _sel in _SURFACES:
         # .lr-step IS .card now (owner 2026-12-30): its elements carry both
         # classes, so its palette comes from the .card rule.
         _tok_body += " ".join(re.findall(r"(?<![\w.-])\.card\{[^}]*\}", idx_nofont, re.S))
-    ok(any(f"var({token})" in _tok_body for token in ("--saffron", "--teal", "--paper", "--cream")),
+    # A nested region carries no fill of its own — it is marked by the teal-leaning
+    # hairline — so the token list has to cover the tints as well as the surfaces.
+    ok(any(f"var({token})" in _tok_body for token in
+           ("--saffron", "--teal", "--paper", "--cream", "--teal-mid", "--teal-soft",
+            "--teal-wash", "--line", "--saffron-soft")),
        f"{_sel} must use a shared palette token")
 # --saffron-soft is too faint to carry a resting edge; it remains fine for fills.
 ok("border-left:2px solid var(--saffron-soft)" not in idx
@@ -365,6 +369,20 @@ ok(not re.search(r":is\([^)]*\.grid\.sections > \.card", idx),
 _guide = " ".join(re.findall(r"\.welcome-guide\[open\]\{([^}]*)\}", idx))
 ok(bool(_guide) and "var(--paper)" not in _guide,
    "the opened study guide must not paint paper")
+# Nested panels inside those sheets must not paint paper either — a white box
+# on a fading sheet is the same bug in a smaller size. --teal-wash sits between
+# the fade's stops, so it reads as a panel against either end.
+for _p in (".lr-ladder", ".lr-qsub", ".lr-split", ".lr-fb .nt"):
+    _rules = re.findall(re.escape(_p) + r"\{([^}]*)\}", idx)
+    ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
+       f"{_p} is a panel inside a fading sheet, so it must not paint paper")
+# The tiles inside those sheets are regions, not surfaces: they take the card's
+# own green and the hairline marks them. They painted --paper, which put nine
+# white rectangles inside one green card.
+for _t in (".lr-chip", ".lr-chip2"):
+    _rules = re.findall(re.escape(_t) + r"\{([^}]*)\}", idx)
+    ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
+       f"{_t} is a tile on a green card, so it must not paint paper")
 # ...and so do the verse sheet's two surfaces, for the same reason.
 for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
     _rules = re.findall(_sel + r"([^}]*)\}", idx)
