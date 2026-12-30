@@ -1054,7 +1054,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     margin:0 0 10px; padding:0 42px 0 2px; color:var(--ink-soft);
     font:600 .8rem/1.45 system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",serif;
     text-align:left; }
-  .m-verse .pada-meanings-hint + .spk-line{ margin-top:0; }
+  .m-verse .pada-meanings-hint + .spk-box{ margin-top:0; }
   .m-part{ font-family:Georgia,"Noto Serif Devanagari",serif; color:var(--teal); font-size:.95rem; font-weight:600;
            margin:0 52px 8px 0; line-height:1.4;}
   .m-title{ margin:0; padding:0; flex:1 1 auto; min-width:0; color:inherit; font:inherit; }
@@ -1074,7 +1074,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .m-verse tr.pair td.pd{ padding-bottom:4px;}
   .m-verse tr.spkrow td.pd.spk{ font-family:'Noto Serif Devanagari', Georgia, serif; color:var(--saffron-text); font-style:italic; padding:8px 2px 10px; border-bottom:1px dashed var(--line); font-size:calc(1.1rem * var(--reader-scale,1));}
   .m-verse tr.spkrow td.pd.spk .iast{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:calc(.85rem * var(--reader-scale,1)); color:var(--ink-soft); margin-left:10px;}
-  .m-verse .spk-line:hover{ background:var(--teal-wash);}
+  .m-verse .spk-line:hover{ background:var(--teal-soft);}
   .m-verse .words{ display:none; margin-top:6px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); border-radius:8px; padding:8px 12px; min-width:0; max-width:100%;}
   .m-verse .words.open{ display:block;}
   .m-verse .words.mean-off .wmean{ display:none;}
@@ -1107,8 +1107,8 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .m-verse .pada-box .pb-deva{ display:block; font-family:'Noto Serif Devanagari', Georgia, serif; color:var(--teal); font-size:calc(1.3rem * var(--reader-scale,1)); line-height:1.7; overflow-wrap:anywhere; word-break:normal;}
   .m-verse .pada-box:hover{ background:var(--teal-wash); border-color:var(--saffron); box-shadow:0 3px 12px rgba(var(--shadow),.08);}
   .m-verse .pada-box .pb-iast{ display:block; font-style:italic; color:var(--ink-soft); font-size:calc(.88rem * var(--reader-scale,1)); overflow-wrap:anywhere; word-break:normal;}
-  .m-verse .spk-mid{ margin:2px 0;}
-  .m-verse .spk-line{ display:block; width:100%; min-height:32px; margin:6px 0; border:0; background:transparent;
+  .m-verse .spk-mid{ margin:2px 0;} .m-verse .spk-box{ margin:6px 0; padding:6px 12px 8px; background:var(--teal-wash); border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); border-radius:12px; }
+  .m-verse .spk-line{ display:block; width:100%; min-height:32px; margin:0; border:0; background:transparent;
       font-family:'Noto Serif Devanagari', Georgia, serif; color:var(--saffron-text); font-style:italic;
       font-size:calc(1.05rem * var(--reader-scale,1)); cursor:pointer; text-align:left;
       border-radius:6px; padding:4px;}
@@ -1216,7 +1216,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     .m-verse .pada-box:hover, .pada-box:hover{ background:var(--teal-wash); border-color:color-mix(in srgb, var(--teal-mid) 45%, var(--line)); box-shadow:none; }
     .m-verse .pada-box:active, .pada-box:active{ background:var(--teal-wash); border-color:var(--saffron); box-shadow:0 3px 12px rgba(var(--shadow),.08); }
     .m-verse .spk-line:hover{ background:none; }
-    .m-verse .spk-line:active{ background:var(--teal-wash); }
+    .m-verse .spk-line:active{ background:var(--teal-soft); }
     .sw-x:hover{ background:transparent; color:inherit; }
     .sw-x:active{ background:var(--saffron-soft); color:var(--saffron-text); }
     .res-remove:hover{ border-color:var(--line); color:var(--ink-soft); }
@@ -4751,9 +4751,9 @@ function fillModal(){
   function spkHtml(list){
     return list.map(x=>{
       const id = `words-speaker-${speakerId++}`;
-      return `<button type="button" class="spk-line" aria-expanded="false" aria-controls="${id}" aria-describedby="wordsHint" onclick="toggleWords(this)">
+      return `<div class="spk-box"><button type="button" class="spk-line" aria-expanded="false" aria-controls="${id}" aria-describedby="wordsHint" onclick="toggleWords(this)">
         <span class="spk-main" lang="sa">${x.d} <span class="iast" lang="sa-Latn">${esc(x.t)}</span></span>
-      </button>${wordsHtml(x,id)}`;
+      </button>${wordsHtml(x,id)}</div>`;
     }).join('');
   }
   function boxHtml(pad, idx, total){

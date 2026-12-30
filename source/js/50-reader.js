@@ -262,9 +262,12 @@ function fillModal(){
   function spkHtml(list){
     return list.map(x=>{
       const id = `words-speaker-${speakerId++}`;
-      return `<button type="button" class="spk-line" aria-expanded="false" aria-controls="${id}" aria-describedby="wordsHint" onclick="toggleWords(this)">
+      /* One box, like a pada: the Sanskrit line and, when it opens, its word
+         meanings inside it. They used to be a bare line above a floating panel,
+         so a speaker looked nothing like the pada next to it (owner 2026-12-30). */
+      return `<div class="spk-box"><button type="button" class="spk-line" aria-expanded="false" aria-controls="${id}" aria-describedby="wordsHint" onclick="toggleWords(this)">
         <span class="spk-main" lang="sa">${x.d} <span class="iast" lang="sa-Latn">${esc(x.t)}</span></span>
-      </button>${wordsHtml(x,id)}`;
+      </button>${wordsHtml(x,id)}</div>`;
     }).join('');
   }
   function boxHtml(pad, idx, total){

@@ -1312,7 +1312,7 @@ def run(pw, url, offline_capable=False):
         setLang(code);
         const c = expand();
         const hint = c?.querySelector('.pada-meanings-hint');
-        const spk = c?.querySelector(':scope > .spk-line');
+        const spk = c?.querySelector(':scope > .spk-box > .spk-line');
         const g = c?.querySelector('.pada-grid');
         const copy = document.querySelector('#modal .reader-copy');
         hints[code] = hint ? clean(hint) : null;
