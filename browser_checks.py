@@ -2411,7 +2411,9 @@ def run(pw, url, offline_capable=False):
                  (body overflow-x:clip stops any page scroll); a real
                  content spill exceeds that by a word or more. */
               scrollExcess: (() => { const v = document.querySelector('#view');
-                return v.scrollWidth - v.clientWidth; })()};
+                return v.scrollWidth - v.clientWidth; })(),
+              overflow: (() => { const v = document.querySelector('#view');
+                return v.scrollWidth <= v.clientWidth + 7; })()};
         }""", sel)
     nshow("Sankhya")
     geo = inside_view("#view .res-passage")
@@ -2456,8 +2458,9 @@ def run(pw, url, offline_capable=False):
         if(!label || !count) return null;
         const a = label.getBoundingClientRect(), b = count.getBoundingClientRect();
         return {apart: a.right <= b.left + 1, countRight: b.right > a.left,
+          /* +7 budgets the glow peek; see inside_view above. */
           overflow: (() => { const v = document.querySelector('#view');
-            return v.scrollWidth <= v.clientWidth + 1; })()};
+            return v.scrollWidth <= v.clientWidth + 7; })()};
     }""")
     ok(bool(head) and head["apart"] and head["countRight"] and head["overflow"],
        f"the result-group head keeps its label and its count apart ({head})")
