@@ -204,10 +204,10 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_02_teacher_gloss_matches_the_approach_phrase(self):
         rows = {r[1]: r for f in self.verses['1.02']['flow'] for r in f.get('words', [])}
-        # Reader review 2026-12-29 (Law 3): ācāryam is simply "the teacher";
-        # कहाँ / के पास are added place-words, so they sit in brackets as
-        # helpers while the joined gloss still matches the approach phrase.
-        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरु (कहाँ)', 'गुरु (के पास)'])
+        # Owner review: NE reads bare गुरु with upasaṅgamya नजिक पुगेर
+        # ("गुरु नजिक पुगेर"); the earlier गुरु (कहाँ) bracket was removed.
+        # Hindi keeps गुरु (के पास) with पहुँचकर.
+        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरु', 'गुरु (के पास)'])
         self.assertEqual(rows['pāṇḍava'][2:], ['of the Pāṇḍavas', 'पाण्डव', 'पांडव'])
         self.assertIn('गुरुकहाँ पुगे', self.verses['1.02']['lits']['ne'])
         self.assertIn('गुरु के पास पहुँचे', self.verses['1.02']['lits']['hi'])
@@ -216,10 +216,10 @@ class LiteralReviewBoundaries(unittest.TestCase):
         rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
         self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा', 'पुत्र'])
         self.assertEqual(rows['śiṣyeṇa'][2:], ['disciple', 'शिष्यले', 'शिष्य ने'])
-        self.assertIn('छोरा', self.verses['1.03']['lits']['ne'])
-        self.assertIn('शिष्यले युद्धका लागि सजाएका', self.verses['1.03']['lits']['ne'])
+        self.assertIn('पुत्रले सजाएको', self.verses['1.03']['lits']['ne'])
+        self.assertIn('शिष्य द्रुपदपुत्रले सजाएको', self.verses['1.03']['lits']['ne'])
         self.assertIn('पुत्र', self.verses['1.03']['lits']['hi'])
-        self.assertIn('शिष्य — ने युद्ध के लिए सजाई', self.verses['1.03']['lits']['hi'])
+        self.assertIn('शिष्य द्रुपदपुत्र ने सजाई हुई', self.verses['1.03']['lits']['hi'])
 
     def test_1_19_patronymic_names_the_sons_in_all_languages(self):
         row = next(r for f in self.verses['1.19']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrāṇām')
