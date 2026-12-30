@@ -251,6 +251,9 @@ ok(_pls is not None and "color:var(--teal)" in _pls.group(0)
 
 # Learn exits and chapter-return navigation are exercised in browser_checks.py.
 # The drill's chrome must match the app's, or it reads as a bolted-on quiz.
+for _h in re.findall(r"\.lr-cta:hover\{([^}]*)\}", idx):
+    ok("background:var(--teal)" not in _h,
+       "an outlined CTA must not fill solid on hover — that is the pressed state")
 _cta = re.search(r"\.lr-cta\{[^}]*\}", idx_nofont, re.S)
 ok(_cta is not None, ".lr-cta must exist")
 if _cta:
@@ -356,7 +359,8 @@ ok(any(_FADE in body for _, body in _portal),
 _RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
 def _fades(sel):
     return any(_FADE in body and sel in sels for sels, body in _RULE.findall(idx))
-for _g in (".pl-mode", ".th-flow .theme", ".lr-qbox", ".lr-sheet", ".lr-msheet"):
+for _g in (".pl-mode", ".th-flow .theme", ".lr-step", ".lr-qbox", ".lr-sheet",
+           ".lr-msheet"):
     ok(_fades(_g), f"{_g} carries the book glow, so it must fade into the page")
 # ...and they must NOT also sit in the flat-green :is() lists. They did, and
 # :is() takes its strongest argument's specificity, so a 3-class member made the
@@ -383,6 +387,12 @@ for _t in (".lr-chip", ".lr-chip2"):
     _rules = re.findall(re.escape(_t) + r"\{([^}]*)\}", idx)
     ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
        f"{_t} is a tile on a green card, so it must not paint paper")
+# A word and its meaning are one entry and share a line. Stacked, a two-word
+# speaker list filled a wide empty panel while the pada list below it stayed a
+# compact one — the two never looked like the same thing.
+_wrow = re.search(r"\.m-verse \.wrow\{([^}]*)\}", idx)
+ok(_wrow is not None and "display:flex" in _wrow.group(1),
+   "a word and its meaning must share a line")
 # ...and so do the verse sheet's two surfaces, for the same reason.
 for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
     _rules = re.findall(_sel + r"([^}]*)\}", idx)

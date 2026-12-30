@@ -19,9 +19,15 @@
   .lr-cta{ background:transparent; border:1px solid var(--teal); color:var(--teal);
            font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;
            transition:.15s;}
+  /* Hover warms the edge, it does not commit the button. Filling solid teal on
+     hover is the app's PRESSED state everywhere else (.tool-btn, .lr-ghost,
+     .mini, .lr-chip all hover to a tint plus a saffron edge), so an outlined
+     CTA that fills on hover reads as already pressed (owner screenshot
+     2026-12-30). Rest outlined teal, hover saffron, press solid teal. */
   @media (hover:hover){
-    .lr-cta:hover{ background:var(--teal); border-color:var(--teal); color:var(--on-accent);}
+    .lr-cta:hover{ background:var(--saffron-soft); border-color:var(--saffron); }
   }
+  .lr-cta:active{ background:var(--teal); border-color:var(--teal); color:var(--on-accent); }
   .lr-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
   .lr-ghost{ background:transparent; border:1px solid transparent; color:var(--teal);
              font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px;

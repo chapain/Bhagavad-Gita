@@ -55,20 +55,20 @@
      depth — and .stage-summary, which sits inside the portrait's own fade and
      would become a lighter panel on it. */
   html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
-  html .pl-mode, html .th-flow .theme{
+  html .pl-mode, html .th-flow .theme, html .lr-step{
     background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   @media (hover:hover){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
-    html .pl-mode:hover, html .th-flow .theme:hover{
+    html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
   @media (hover:none){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
-    html .pl-mode:hover, html .th-flow .theme:hover{
+    html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
       background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
     html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
     html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
-    html .th-flow .theme:is(:active,.is-press){
+    html .th-flow .theme:is(:active,.is-press), html .lr-step:not(.done):is(:active,.is-press){
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
 

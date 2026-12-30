@@ -345,8 +345,9 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
            font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;
            transition:.15s;}
   @media (hover:hover){
-    .lr-cta:hover{ background:var(--teal); border-color:var(--teal); color:var(--on-accent);}
+    .lr-cta:hover{ background:var(--saffron-soft); border-color:var(--saffron); }
   }
+  .lr-cta:active{ background:var(--teal); border-color:var(--teal); color:var(--on-accent); }
   .lr-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
   .lr-ghost{ background:transparent; border:1px solid transparent; color:var(--teal);
              font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px;
@@ -1084,7 +1085,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .m-verse .words{ display:none; margin-top:6px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); border-radius:8px; padding:8px 12px; min-width:0; max-width:100%;}
   .m-verse .words.open{ display:block;}
   .m-verse .words.mean-off .wmean{ display:none;}
-  .m-verse .wrow{ padding:3px 0; border-bottom:1px dotted var(--line); min-width:0; max-width:100%; cursor:pointer;}
+  .m-verse .wrow{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; padding:3px 0; border-bottom:1px dotted var(--line); min-width:0; max-width:100%; cursor:pointer;}
   .m-verse .wrow:last-child{ border-bottom:none;}
   .m-verse .wrow:focus-visible{ outline:2px solid var(--saffron); outline-offset:2px; border-radius:6px;}
   .wpeek{ display:flex; flex-direction:column; gap:3px; margin:6px 0 10px 14px; padding:8px 10px;
@@ -1096,7 +1097,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .wpeek .wp-line span:last-child{ color:var(--ink); font-size:calc(.9rem * var(--reader-scale,1));}
   .m-verse .wrow .wdeva{ font-family:'Noto Serif Devanagari', Georgia, serif; color:var(--teal); font-size:calc(1.12rem * var(--reader-scale,1)); overflow-wrap:anywhere; word-break:normal;}
   .m-verse .wrow .wiast{ font-style:italic; color:var(--ink-soft); font-size:calc(.88rem * var(--reader-scale,1)); margin-left:10px; overflow-wrap:anywhere; word-break:normal;}
-  .m-verse .wrow .wmean{ display:block; color:var(--ink); font-size:calc(.9rem * var(--reader-scale,1)); margin-left:14px; margin-top:1px; overflow-wrap:anywhere; word-break:normal;}
+  .m-verse .wrow .wmean{ display:block; color:var(--ink); font-size:calc(.9rem * var(--reader-scale,1)); margin-left:0; margin-top:0; overflow-wrap:anywhere; word-break:normal;}
   .words-bar{ display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap;}
   .words-bar .wb-hint{ color:var(--ink-soft); font-size:.78rem; font-style:italic;}
   .words-bar .wb-btn{ background:var(--teal); color:var(--on-accent); border:none; padding:4px 14px; border-radius:999px; cursor:pointer; font-size:.8rem; font-weight:600;}
@@ -1364,20 +1365,20 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     }
   }
   html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
-  html .pl-mode, html .th-flow .theme{
+  html .pl-mode, html .th-flow .theme, html .lr-step{
     background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   @media (hover:hover){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
-    html .pl-mode:hover, html .th-flow .theme:hover{
+    html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
   @media (hover:none){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
-    html .pl-mode:hover, html .th-flow .theme:hover{
+    html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
       background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
     html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
     html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
-    html .th-flow .theme:is(:active,.is-press){
+    html .th-flow .theme:is(:active,.is-press), html .lr-step:not(.done):is(:active,.is-press){
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
   .m-whole-verse{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }

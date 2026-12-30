@@ -198,7 +198,7 @@
   .m-verse .words{ display:none; margin-top:6px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); border-radius:8px; padding:8px 12px; min-width:0; max-width:100%;}
   .m-verse .words.open{ display:block;}
   .m-verse .words.mean-off .wmean{ display:none;}
-  .m-verse .wrow{ padding:3px 0; border-bottom:1px dotted var(--line); min-width:0; max-width:100%; cursor:pointer;}
+  .m-verse .wrow{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; padding:3px 0; border-bottom:1px dotted var(--line); min-width:0; max-width:100%; cursor:pointer;}
   .m-verse .wrow:last-child{ border-bottom:none;}
   .m-verse .wrow:focus-visible{ outline:2px solid var(--saffron); outline-offset:2px; border-radius:6px;}
   /* D2: revealed in flow, not as a floating tooltip — nothing to clip on a phone. It sits INSIDE .words (--teal-wash) and used to paint itself --paper: a white rectangle dropped into the green word panel (owner 2026-12-30: "it should be the same green which is already there"). Neither it nor the panel it sits in paints a fill now; the 2px teal rule marks it as a disclosure. Inside a green surface a disclosure is marked by a rule and by content arriving, not by a change of surface, which reads as a hole punched in the card. */
@@ -211,7 +211,7 @@
   .wpeek .wp-line span:last-child{ color:var(--ink); font-size:calc(.9rem * var(--reader-scale,1));}
   .m-verse .wrow .wdeva{ font-family:'Noto Serif Devanagari', Georgia, serif; color:var(--teal); font-size:calc(1.12rem * var(--reader-scale,1)); overflow-wrap:anywhere; word-break:normal;}
   .m-verse .wrow .wiast{ font-style:italic; color:var(--ink-soft); font-size:calc(.88rem * var(--reader-scale,1)); margin-left:10px; overflow-wrap:anywhere; word-break:normal;}
-  .m-verse .wrow .wmean{ display:block; color:var(--ink); font-size:calc(.9rem * var(--reader-scale,1)); margin-left:14px; margin-top:1px; overflow-wrap:anywhere; word-break:normal;}
+  .m-verse .wrow .wmean{ display:block; color:var(--ink); font-size:calc(.9rem * var(--reader-scale,1)); margin-left:0; margin-top:0; overflow-wrap:anywhere; word-break:normal;}
   .words-bar{ display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap;}
   .words-bar .wb-hint{ color:var(--ink-soft); font-size:.78rem; font-style:italic;}
   .words-bar .wb-btn{ background:var(--teal); color:var(--on-accent); border:none; padding:4px 14px; border-radius:999px; cursor:pointer; font-size:.8rem; font-weight:600;}
