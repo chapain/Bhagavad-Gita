@@ -2637,7 +2637,12 @@ def run(pw, url, offline_capable=False):
                     ("showChapter(1,0)", ".stage-part", "row"),
                     ("showPlay('practice')", ".pl-mode", "card"),
                     ("showLearn(1)", ".lr-chip", "card"),
-                    ("showLearn(1)", ".lr-cta", "button"),
+                    # A .lr-cta was classified as a "button", whose house hover
+                    # filled it solid teal. That is exactly what reads as already
+                    # pressed (owner 2026-12-30): an outlined control warms its
+                    # edge and takes a tint, like every other row and card. The
+                    # solid fill is the press, and lives on :active.
+                    ("showLearn(1)", ".lr-cta", "card"),
                 ]:
                     q.mouse.move(0, 0)
                     q.evaluate(view_js); q.wait_for_selector(selector, timeout=15000)
