@@ -1,30 +1,52 @@
 /* ---------------- Practice ----------------
    A front door onto the drill engine that needs no path, no progress and no
-   commitment: open it from the tool row at any time, pick a scope and a mode,
-   and answer as long as you like. Deliberately UNSCORED and unsaved — Learn by
+   commitment: open it from the tool row at any time, pick a tab — the quick
+   games, or Learn by heart — then a scope and a mode, and answer as long
+   as you like. Deliberately UNSCORED and unsaved — Learn by
    heart is the path with gating and progress; Practice is the quick exercise
    you drop into. If Practice started tracking progress the two would blur
    (owner 2026-09-01; renamed from Play 2026-12-03).
    The internal route/API stay `play` / `App.play` so saved sessions and
    bookmarks keep working; only reader-facing wording changes.
    Everything here reuses lrRun/lrPaint/lrPick/lrChip. */
-var PL = {scope:'all', ch:0, mode:0, run:0, q:null, active:false};
+var PL = {scope:'all', ch:0, mode:0, run:0, q:null, active:false, tab:'practice', lch:null};
 
-function showPlay(){
-  if(!App.library.ready()){ loadAllChapters().then(showPlay); return; }
+function showPlay(tab){
+  if(tab === 'practice' || tab === 'learn') PL.tab = tab;
+  if(!App.library.ready()){ loadAllChapters().then(()=>showPlay(tab)); return; }
   PL.active = false;
   App.library.rememberOrigin();
-  App.session.update({view:'play', chapter:null, theme:null}); App.views.persist(); App.views.renderCrumbs();
+  if(PL.tab === 'learn'){
+    if(PL.lch == null) PL.lch = Number.isInteger(state.chapter) ? state.chapter : PL.ch;
+    if(!GITA_CH[PL.lch+1] || !GITA_CH[PL.lch+1].themes){
+      loadChapter(PL.lch+1).then(()=>showPlay(tab)).catch(gitaLoadFail); return;
+    }
+    App.session.update({view:'learn', chapter:PL.lch, lrAt:null,
+      section:Math.ceil(DATA[PL.lch].num/6), theme:null});
+  } else {
+    App.session.update({view:'play', chapter:null, theme:null});
+  }
+  App.views.persist(); App.views.renderCrumbs();
+  const learn = PL.tab === 'learn';
   view.innerHTML = `
     <div class="lrn fade-in">
       <h2 class="view-title">${esc(L('play_title'))}</h2>
       <div class="view-sub">${esc(L('play_sub'))}</div>
-
+      <div class="mode-seg pl-tabs" role="group" aria-label="${esc(L('play_title'))}">
+        <button class="ms-btn${learn?'':' on'}" aria-pressed="${learn?'false':'true'}" onclick="showPlay('practice')">${esc(L('play_title'))}</button>
+        <button class="ms-btn${learn?' on':''}" aria-pressed="${learn?'true':'false'}" title="${esc(L('opt_learn_d'))}" onclick="showPlay('learn')">${esc(L('opt_learn_s'))}</button>
+      </div>
+      ${learn ? plLearnHtml() : plPracticeHtml()}
+    </div>` + backFoot('App.views.welcome()', L('home_plain'));
+  scrollViewTop();
+}
+function plPracticeHtml(){
+  return `
       <div class="pl-scope">
         <span class="pl-lb">${esc(L('play_scope'))}</span>
         <button class="lr-ghost${PL.scope==='all'?' on':''}" onclick="plScope('all')">${esc(L('play_all'))}</button>
         <button class="lr-ghost${PL.scope==='ch'?' on':''}" onclick="plScope('ch')">${esc(L('play_ch'))}</button>
-        ${PL.scope==='ch' ? `<select class="pl-sel" onchange="App.play.chooseChapter(+this.value)">
+        ${PL.scope==='ch' ? `<select class="pl-sel" aria-label="${esc(L('play_scope'))}" onchange="App.play.chooseChapter(+this.value)">
             ${DATA.map((c,i)=>`<option value="${i}"${i===PL.ch?' selected':''}>${esc(L('chapter'))} ${numL(c.num)} · ${esc(T(c.names))}</option>`).join('')}
           </select>` : ''}
       </div>
@@ -35,10 +57,21 @@ function showPlay(){
             <span class="n">${numL(m)}</span>
             <span class="b"><b>${esc(L(tk))}</b><span>${esc(L(d))}</span></span>
           </button>`).join('')}
-      </div>
-    </div>` + backFoot('App.views.welcome()', L('home_plain'));
-  scrollViewTop();
+      </div>`;
 }
+function plLearnHtml(){
+  const ci = PL.lch;
+  return `<div class="pl-scope">
+        <span class="pl-lb">${esc(L('chapter'))}</span>
+        <select class="pl-sel" aria-label="${esc(L('chapter'))}" onchange="plLearnChapter(+this.value)">
+          ${DATA.map((c,i)=>`<option value="${i}"${i===ci?' selected':''}>${esc(L('chapter'))} ${numL(c.num)} · ${esc(T(c.names))}</option>`).join('')}
+        </select>
+      </div>` + lrLandingHtml(ci);
+}
+function plLearnChapter(ci){ PL.lch = ci; showPlay('learn'); }
+/* The Learn tab's front door: Learn by heart's own screens open Practice
+   on that tab, on their chapter. */
+function plOpenLearn(ci){ PL.tab = 'learn'; PL.lch = ci; showPlay(); }
 function plScope(s){ PL.scope = s; showPlay(); }
 function plChooseChapter(ci){ PL.ch = ci; showPlay(); }
 
@@ -156,7 +189,7 @@ function plNext(keep){
 
 function playSessionSnapshot(){
   const snap = {scope:PL.scope, ch:PL.ch, mode:PL.mode, run:PL.run,
-    q:PL.q || null, active:!!PL.active};
+    tab:PL.tab, lch:PL.lch, q:PL.q || null, active:!!PL.active};
   const quiz = App.drills.capture();
   if(quiz) snap.quiz = quiz;
   return snap;
@@ -168,6 +201,8 @@ function hydratePlaySession(saved){
   PL.mode = Number.isInteger(saved.mode) ? saved.mode : 0;
   PL.run = Number.isInteger(saved.run) ? saved.run : 0;
   PL.q = saved.q || null; PL.active = !!saved.active;
+  PL.tab = saved.tab === 'learn' ? 'learn' : 'practice';
+  PL.lch = Number.isInteger(saved.lch) ? saved.lch : null;
 }
 function restorePlaySession(saved){
   hydratePlaySession(saved);
@@ -181,6 +216,7 @@ function relanguagePlay(){
 }
 App.play = Object.freeze({
   show: showPlay,
+  openLearn: plOpenLearn,
   isActive: () => PL.active,
   chooseChapter: plChooseChapter,
   next: plNext,

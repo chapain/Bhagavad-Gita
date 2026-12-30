@@ -17,6 +17,8 @@
 
 ## 1. Where we are (concise)
 
+- **Practice tabs; Learn by heart moves in (2026-12-30, `arena/cfdf20fb-bhagavad-gita`).** Owner review: the Practice view now opens with two tabs — the quick games (meaning, sequence, rebuilding a śloka) and **Learn by heart**, which leaves the chapter mode switch it used to share with Thematic study. Inside Learn, the duplicated pāda-ordering modes retire (step 3, the theme free practice, and the drill's per-verse reorder items): Learn by heart now only carries the storyline and the verses within each theme — meet/recall with the memory ladder, the theme self-test, and recitation reviews. `27-learn-free.js` is deleted (`lrRecite` moved into `20-learn.js`); saved learn sessions and `#chapter=N&tab=learn` deep links resolve into the Learn tab, and the quick games still never write Learn progress. Ten UI keys retired with the mode switch and free practice. Counts: 228 UI strings per language, 980 document assertions, 432 browser checks.
+
 - **Search return label (2026-12-12):** When Search/Favorites is opened from a theme, the back button names only the enclosing chapter (“Back to chapter 1”), localized for en/ne/hi; the action still restores the remembered theme. Browser coverage now totals 432 http / 423 file checks.
 
 - **Chapter threads (2026-12-12):** All 18 canonical chapters now have a trilingual storyline in `source/ch<N>.json`, shown inside the collapsed “All themes” outline above the theme list. Schema and theme-stage checks cover the three-language content. Current counts: 238 UI strings per language, 1000 document assertions, and 432 http / 423 file browser checks.

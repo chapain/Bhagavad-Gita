@@ -124,81 +124,101 @@ const lrSample = (arr,n) => lrShuffle(arr).slice(0,n);
 function thVerses(t){ const out=[]; t.parts.forEach(p=>p.sutras.forEach(s=>out.push(s))); return out; }
 
 /* ---------------- the path ---------------- */
-function showLearn(ci){
-  if(!GITA_CH[ci+1]||!GITA_CH[ci+1].themes){ loadChapter(ci+1).then(()=>showLearn(ci)).catch(gitaLoadFail); return; }
-  App.library.rememberOrigin();
-  App.session.update({view:'learn', chapter:ci, lrAt:null,
-    section:state.section || Math.ceil(DATA[ci].num/6), theme:null}); App.views.persist(); App.views.renderCrumbs();
+function lrLandingHtml(ci){
   const ch = DATA[ci], p = lrGet(ch.num);
   const total = ch.themes.length, done = Object.keys(p.themes).length;
   const nv = chVerseN(ch), nh = Object.keys(p.held||{}).length;
   const pct = Math.round((p.story + done + nh) / (1 + total + nv) * 100);
-  /* @build-omit Which stage the reader is on. Every step used to render as `.now`, so all
-     three wore the saffron edge at once and the accent meant nothing; the CSS
-     has always defined `.done` and a quiet resting state. Exactly one card is
-     current: the first stage that is not finished. A finished stage is
-     `done`; a stage further along is simply quiet (and stays clickable — this
-     path has never gated the reader). */
-  const s1done = !!p.story, s2done = total > 0 && done === total,
-        s3done = nv > 0 && nh === nv;
-  const firstOpen = !s1done ? 1 : (!s2done ? 2 : (!s3done ? 3 : 0));
+  /* Exactly one card is current: the first stage that is not finished. A
+     finished stage is `done`; a stage further along is simply quiet (and
+     stays clickable — this path has never gated the reader). Rebuilding a
+     śloka pāda by pāda lives on Practice's quick tab, so the path here is
+     just the story, then the verses. */
+  const s1done = !!p.story, s2done = total > 0 && done === total;
+  const firstOpen = !s1done ? 1 : (!s2done ? 2 : 0);
   const stepCls = (k, isDone) =>
     'lr-step' + (isDone ? ' done' : (firstOpen === k ? ' now' : ''));
 
+  return `
+    <div class="view-sub">${esc(fmt(L('learn_sub'),{}))}</div>
+    <div class="lr-prog"><i style="width:${pct}%"></i></div>
+    <div class="lr-progl">${esc(fmt(L('learn_walked'),{p:numL(pct)}))}
+      · ${esc(fmt(L('learn_held_n'),{a:numL(nh),b:numL(nv)}))}</div>
+    ${srsBarHtml(ci)}
+    ${reciteBarHtml(ci)}
+
+    <div class="${stepCls(1, s1done)}">
+      <div class="lr-badge">${s1done?'✓':numL(1)}</div>
+      <div class="lr-body">
+        <h3>${esc(L('learn_s1'))}</h3>
+        <p>${esc(fmt(L('learn_s1_d'),{n:numL(total)}))}</p>
+        <button class="lr-cta" onclick="lrStory(${ci},0)">
+          ${esc(p.story?L('learn_again'):L('learn_begin'))}</button>
+      </div>
+    </div>
+
+    <div class="${stepCls(2, s2done)}">
+      <div class="lr-badge">${s2done?'✓':numL(2)}</div>
+      <div class="lr-body">
+        <h3>${esc(L('learn_s2'))}</h3>
+        <p>${esc(fmt(L('learn_s2_d'),{a:numL(done),b:numL(total)}))}</p>
+        <div class="lr-grid">${ch.themes.map((t,ti)=>`
+          <button class="lr-chip${p.themes[ti]?' ok':''}" onclick="lrTheme(${ci},${ti},0)">
+            <span class="n">${p.themes[ti]?'✓':numL(ti+1)}</span>
+            <span class="t">${esc(T(t.titles))}</span>
+            <span class="v">${numL(vCount(t))}</span>
+          </button>`).join('')}</div>
+      </div>
+    </div>
+
+    <div class="lr-foot">
+      <span>${esc(L('learn_local'))}</span>
+      ${(p.story||done||nh||Object.keys(p.recite||{}).length)?`<button class="lr-ghost sm" onclick="lrReset(${ch.num})">${esc(L('learn_restart'))}</button>`:''}
+    </div>`;
+}
+/* Learn by heart is Practice's second tab now: showLearn opens that tab on
+   this chapter. The path screens (story, themes, recite) still render
+   full-page as before and link back here. */
+function showLearn(ci){
+  if(!GITA_CH[ci+1]||!GITA_CH[ci+1].themes){ loadChapter(ci+1).then(()=>showLearn(ci)).catch(gitaLoadFail); return; }
+  App.play.openLearn(ci);
+}
+
+/* Unaided recitation is self-assessed; it never writes quiz or held state. */
+function lrRecite(ci, ti, k, revealed, review){
+  const ch = DATA[ci], t = ch && ch.themes[ti];
+  const vs = t ? thVerses(t) : [], v = vs[k];
+  review = Number.isInteger(review) ? review : null;
+  if(!v) return showLearn(ci);
+  App.session.update({view:'learn', chapter:ci, theme:ti,
+    lrAt:{kind:'recite', ti:ti, k:k, revealed:!!revealed, review:review}});
+  App.views.persist();
   view.innerHTML = `
     ${App.views.breadcrumbs([[L('sections_title'),'App.views.sections()'],
-      [App.views.wayName(Math.ceil(ch.num/6)), `App.views.chapters(${Math.ceil(ch.num/6)})`],
-      [`${L('chapter')} ${numL(ch.num)} · ${L('opt_learn_g')}`, null]])}
-    ${App.views.chapterTitle(ch)}
-    ${App.views.modeSwitch(ci)}
+      [`${L('chapter')} ${numL(ch.num)} · ${L('opt_learn_g')}`, `showLearn(${ci})`],
+      [T(t.titles), null]])}
     <div class="lrn fade-in">
-      <div class="view-sub">${esc(fmt(L('learn_sub'),{}))}</div>
-      <div class="lr-prog"><i style="width:${pct}%"></i></div>
-      <div class="lr-progl">${esc(fmt(L('learn_walked'),{p:numL(pct)}))}
-        · ${esc(fmt(L('learn_held_n'),{a:numL(nh),b:numL(nv)}))}</div>
-      ${srsBarHtml(ci)}
-      ${reciteBarHtml(ci)}
-
-      <div class="${stepCls(1, s1done)}">
-        <div class="lr-badge">${s1done?'✓':numL(1)}</div>
-        <div class="lr-body">
-          <h3>${esc(L('learn_s1'))}</h3>
-          <p>${esc(fmt(L('learn_s1_d'),{n:numL(total)}))}</p>
-          <button class="lr-cta" onclick="lrStory(${ci},0)">
-            ${esc(p.story?L('learn_again'):L('learn_begin'))}</button>
-        </div>
+      <h2 class="view-title" id="reciteHeading" tabindex="-1">${esc(L('learn_recite'))}</h2>
+      <div class="lr-vnum">${esc(fmtNL(v.n))}</div>
+      <div class="lr-qbox">
+        <div class="lr-ask">${esc(L('learn_recite_prompt'))}</div>
+        <div class="lr-qsub">${esc(T(v.paras))}</div>
+        ${revealed ? `<div class="lr-qsub dv" lang="sa">${esc(slokaDeva(v))}
+          ${lrIast() ? `<div class="giast" lang="sa-Latn">${esc(slokaIast(v))}</div>` : ''}</div>` : ''}
+        <div class="lr-nav">${revealed
+          ? `<button class="lr-ghost" onclick="reciteChoose(${ci},${ti},${k},false,${review})">${esc(L('learn_recite_again'))}</button>
+             <button class="lr-cta" onclick="reciteChoose(${ci},${ti},${k},true,${review})">${esc(L('learn_recite_remembered'))}</button>`
+          : `<button class="lr-cta" onclick="lrRecite(${ci},${ti},${k},true,${review})">${esc(L('learn_recite_reveal'))}</button>`}</div>
+        <p class="lr-recite-note">${esc(L('learn_recite_note'))}</p>
+        <p id="reciteError" role="alert"></p>
       </div>
-
-      <div class="${stepCls(2, s2done)}">
-        <div class="lr-badge">${s2done?'✓':numL(2)}</div>
-        <div class="lr-body">
-          <h3>${esc(L('learn_s2'))}</h3>
-          <p>${esc(fmt(L('learn_s2_d'),{a:numL(done),b:numL(total)}))}</p>
-          <div class="lr-grid">${ch.themes.map((t,ti)=>`
-            <button class="lr-chip${p.themes[ti]?' ok':''}" onclick="lrTheme(${ci},${ti},0)">
-              <span class="n">${p.themes[ti]?'✓':numL(ti+1)}</span>
-              <span class="t">${esc(T(t.titles))}</span>
-              <span class="v">${numL(vCount(t))}</span>
-            </button>`).join('')}</div>
-        </div>
-      </div>
-
-      <div class="${stepCls(3, s3done)}">
-        <div class="lr-badge">${s3done?'✓':numL(3)}</div>
-        <div class="lr-body">
-          <h3>${esc(L('learn_s3'))}</h3>
-          <p>${esc(L('learn_s3_d'))}</p>
-          <button class="lr-ghost" onclick="lrFreeCh(${ci})">${esc(L('learn_free_go'))}</button>
-        </div>
-      </div>
-
-      <div class="lr-foot">
-        <span>${esc(L('learn_local'))}</span>
-        ${(p.story||done||nh||Object.keys(p.recite||{}).length)?`<button class="lr-ghost sm" onclick="lrReset(${ch.num})">${esc(L('learn_restart'))}</button>`:''}
-      </div>
-    </div>` + backFoot(`App.views.chapters(${state.section||0})`, L('back_chapters'));
+      <div class="lr-nav"><button class="lr-ghost" onclick="lrTheme(${ci},${ti},${k})">${esc(L('learn_meet'))}</button></div>
+    </div>`;
   scrollViewTop();
+  const heading = document.getElementById('reciteHeading');
+  if(heading) heading.focus({preventScroll:true});
 }
+
 /* Re-enter the learn path in the new language, as near as possible to where
    the reader was. The current QUESTION is unrecoverable — it was generated
    from the old language's strings — but the theme or the story step is not,
@@ -339,7 +359,6 @@ function lrThemeLand(ci, ti, vs){
       <div class="lr-seal">✓</div>
       <h2>${esc(T(t.titles))}</h2>
       <p>${esc(L('learn_land_d'))}</p>
-      <button class="lr-cta" onclick="lrFree(${ci},${ti})">${esc(L('learn_free_go'))}</button>
       <button class="lr-ghost" onclick="lrDrill(${ci},${ti},thVerses(DATA[${ci}].themes[${ti}]))">${esc(L('learn_recall_opt'))}</button>
       ${nxt>=0 ? `<button class="lr-cta" onclick="lrTheme(${ci},${nxt},0)">${esc(L('learn_next_theme'))}</button>`
                : `<p class="lr-all">${esc(fmt(L('learn_all_done'),{n:numL(ch.num)}))}</p>`}
@@ -563,19 +582,6 @@ function lrDrill(ci, ti, vs, seed){
     chips: vs.map((s,i)=>({id:i, label: T(s.paras).slice(0, 64) + '…'})),
     answer: vs.map((_,i)=>i)});
 
-  /* @build-omit Reorder the four quarters — for EVERY verse of the theme, not a sample.
-     Every verse in the Gītā has exactly four, all textually distinct, so the
-     drill is always fair, and putting a śloka back together pāda by pāda is
-     how it is actually committed to memory. Doing one verse per theme left
-     478 of the 700 never practised this way (owner 2026-09-01). */
-  vs.forEach(qv=>{
-    const qq = (qv.flow||[]).filter(f=>f.k==='p');
-    if(qq.length > 2) items.push({kind:'order', vn:qv.n, qid:'drill:pada-order:'+qv.n,
-      ask: esc(fmt(L('learn_qorder'),{v:fmtNL(qv.n)})),
-      chips: qq.map((q,i)=>({id:i, label:q.d + pDanda(i, qq.length), iast:(q.t||'') + pDandaLatn(i, qq.length), deva:1})),
-      answer: qq.map((_,i)=>i)});
-  });
-
   App.drills.run(ci, lrShuffle(items), t ? T(t.titles) : L('srs_review_btn'), ()=>{
     if(!t) return srsFinishReview(ci);
     const p = lrGet(ch.num); p.themes[ti] = 1; lrPut(ch.num, p);
@@ -586,7 +592,6 @@ function lrDrill(ci, ti, vs, seed){
         <p>${esc(fmt(L('learn_theme_done_d'),{n:numL(vs.length)+' '+(vs.length===1?L('verse'):L('verses'))}))}</p>
         ${nxt>=0 ? `<button class="lr-cta" onclick="lrTheme(${ci},${nxt},0)">${esc(L('learn_next_theme'))}</button>`
                  : `<p class="lr-all">${esc(fmt(L('learn_all_done'),{n:numL(ch.num)}))}</p>`}
-        <button class="lr-ghost" onclick="lrFree(${ci},${ti})">${esc(L('learn_free_go'))}</button>
         <button class="lr-ghost" onclick="App.views.chapter(${ci})">${esc(L('back_chapter_one'))}</button>
       </div></div>`;
     scrollViewTop();
@@ -616,7 +621,6 @@ App.learn = Object.freeze({
   dueChapter: srsDueChapter,
   dueAll: srsDueAll,
   streak: srsStreakCount,
-  freePaint: lrFreePaint,
   snapshot: learnSessionSnapshot,
   restore: restoreLearnSession,
   canNavigate(){ return !!(state.lrAt && state.lrAt.kind === 'theme' && state.lrAt.stage === 'meet' && LV && LV.vs); },

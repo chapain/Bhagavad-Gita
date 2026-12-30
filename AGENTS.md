@@ -117,8 +117,11 @@ restore 700 share pages or promise `file://` operation.
 - The Practice section is labelled **Practice / अभ्यास / अभ्यास**, not Play.
   Its internal route, hash, module and API stay `play` / `#play` / `30-play.js`
   / `App.play` for compatibility; do not rename those identifiers or migrate
-  saved sessions merely to match the reader-facing label. Practice remains
-  quick, unscheduled and unscored, and must not write Learn by heart progress.
+  saved sessions merely to match the reader-facing label. The Practice
+  view's quick tab remains quick, unscheduled and unscored and must not
+  write Learn by heart progress; its Learn by heart tab is the only place
+  that writes it. Learn by heart is not offered on the chapter page — it
+  lives in Practice (2026-12-30).
 - On phones, Search stays in the sticky top bar; the five destinations use the
   bottom tab bar; the verse sheet is full-screen.
 - Dark mode stays warm: no pure `#000` or `#fff`. Keep bundled Devanagari fonts.

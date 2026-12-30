@@ -155,7 +155,7 @@ function gitaBoot(){
         else { App.views.chapter(ci); }  /* full/mula/study/chapter all merge into the one chapter view */
       }).catch(function(){ gitaLoadFail(); }); return; }
     var h = location.hash || '';
-    if(h === '#play'){ App.play.show(); return; }
+    if(h === '#play'){ App.play.show('practice'); return; }
     if(h === '#favorites'){ App.library.showFavorites(); return; }
     if(h === '#search'){ App.library.search(); return; }
     if(h === '#ways'){ App.views.sections(); return; }
@@ -163,7 +163,7 @@ function gitaBoot(){
     if(wy){ App.views.chapters(+wy[1]); return; }
     var stay = '';
     try{ stay = sessionStorage.getItem('gita.route')||''; }catch(e){}
-    if(stay==='#play'){ App.play.show(); return; }
+    if(stay==='#play'){ App.play.show('practice'); return; }
     if(stay==='#favorites'){ App.library.showFavorites(); return; }
     if(stay==='#search'){ App.library.search(); return; }
     if(stay==='#ways'){ App.views.sections(); return; }

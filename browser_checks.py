@@ -371,8 +371,8 @@ def run(pw, url, offline_capable=False):
     pg.locator(".back-foot .back-top").first.click()
     pg.wait_for_timeout(800)
     ok(pg.evaluate("state.view") == "chapter" and pg.locator(".stage-portrait").count() == 1
-       and pg.locator(".mode-seg .ms-btn.on").inner_text().strip() == "Thematic study",
-       "back to chapter lands on the chapter stage, not the retired reading page")
+       and pg.locator(".mode-seg .ms-btn").count() == 0,
+       "back to chapter lands on the chapter stage, switch-free (Learn by heart lives in Practice)")
     ok(pg.evaluate("!document.querySelector('.rd-v') && !document.querySelector('.reading')"),
        "the retired reading/theme markup is rendered nowhere")
     ok(pg.evaluate("['welcome','sections','chapters','chapter','learn','play',"
@@ -816,9 +816,10 @@ def run(pw, url, offline_capable=False):
     pg.locator(".card").first.click()
     pg.wait_for_timeout(700)
     # Phase 3.1: chapter opens into the unified 'chapter' view (themes as
-    # headings, verses as tap targets). Mode switch now has 2 pills: Thematic study + Learn by heart.
-    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".mode-seg .ms-btn").count() == 2,
-       "a chapter opens straight into its verse list; Study + Learn tabs ride along")
+    # headings, verses as tap targets). 2026-12-30: the mode switch retired —
+    # Learn by heart is Practice's second tab now, so the chapter carries none.
+    ok(pg.evaluate("state.view") == "chapter" and pg.locator(".mode-seg .ms-btn").count() == 0,
+       "a chapter opens straight into its stage; no mode switch rides along")
     for js, label in [("showChapters(2)", "inside a way"), ("showChapter(8)", "a chapter")]:
         pg.evaluate(js)
         pg.wait_for_timeout(500)
@@ -865,15 +866,15 @@ def run(pw, url, offline_capable=False):
     ok(cta == colour("--on-saffron"),
        f"saffron grounds carry the lamp-black letter, never cream ({cta})")
 
-    # The segmented control (owner 2026-08-30, final form): one quiet line
-    # says Choose, the raised segment says where you are, and switching
+    # The segmented control (owner 2026-08-30; retargeted 2026-12-30): Practice's
+    # tab strip — the raised segment says where you are, and switching
     # language never moves the reader.
-    pg.evaluate("showChapter(1)")
+    pg.evaluate("showPlay('practice')")
     pg.wait_for_timeout(600)
     ok(pg.locator(".mode-seg .ms-btn").count() == 2
        and pg.locator(".mode-seg .ms-btn.on").count() == 1,
-       "the chapter page carries Thematic study + Learn as one tab strip, exactly one active")
-    ok(pg.locator(".mode-box .mode-seg").count() == 1
+       "Practice carries quick games + Learn by heart as one tab strip, exactly one active")
+    ok(pg.locator(".pl-tabs.mode-seg").count() == 1
        and pg.locator(".mode-lbl").count() == 0,
        "the control is a label-less tab strip (no 'how would you like' card)")
     # The raised green segment and pressed state make the current choice clear.
@@ -905,10 +906,12 @@ def run(pw, url, offline_capable=False):
     pg.wait_for_timeout(300)
     pg.mouse.move(2,2)
     pg.wait_for_timeout(250)
-    # Phase 3.1: two pills — Verses (unified chapter view) + Learn by heart.
+    # Practice's two tabs — quick games + Learn by heart.
     lbls = pg.eval_on_selector_all(".mode-seg .ms-btn", "e=>e.map(x=>x.textContent.trim())")
-    ok(lbls == ["Thematic study", "Learn by heart"],
-       f"the segments are Thematic study + Learn in the current language ({lbls})")
+    ok(lbls == ["Practice", "Learn by heart"],
+       f"the segments are Practice + Learn by heart in the current language ({lbls})")
+    pg.evaluate("showChapter(1, 0)")
+    pg.wait_for_timeout(400)
     cr = pg.eval_on_selector_all(".way-crumb > *", "e=>e.map(x=>x.textContent.trim())")
     ok(cr[-1].startswith("Chapter 2"), f"retired study/full/mula routes all land on the unified chapter view ({cr})")
     # The chapter view is the theme stage (owner 2026-11-30): one portrait at a
@@ -920,8 +923,8 @@ def run(pw, url, offline_capable=False):
     ok(pg.evaluate("state.view") == "chapter" and pg.locator(".stage-portrait").count() == 1
        and pg.locator(".stage-rail .stage-tick").count() == n_th
        and pg.locator(".stage-toc-btn").count() == n_th
-       and pg.eval_on_selector(".mode-seg .ms-btn.on", "e=>e.textContent").strip() == "Thematic study",
-       f"chapter opens with the Study tab raised, one theme portrait and {n_th} rail ticks")
+       and pg.locator(".mode-seg .ms-btn").count() == 0,
+       f"chapter opens switch-free on its stage, one theme portrait and {n_th} rail ticks")
     ok(pg.locator("#view .mini").count() == 0 and pg.locator("#view .ch-theme").count() == 0,
        "no verse cards and no theme outline are printed on the chapter page")
     order = pg.eval_on_selector(".stage-portrait",
@@ -1071,11 +1074,9 @@ def run(pw, url, offline_capable=False):
     pg.evaluate("setLang('ne')")
     pg.wait_for_timeout(600)
     ok(pg.evaluate("state.view") == "chapter"
-       and pg.locator(".mode-seg .ms-btn").count() == 2,
+       and pg.locator(".mode-seg .ms-btn").count() == 0,
        "changing language never moves the reader off the chapter")
-    pg.evaluate("setLang('en')")
-    pg.wait_for_timeout(500)
-    pg.locator(".mode-seg .ms-btn").first.click()
+    pg.evaluate("setLang('en'); showChapter(1)")
     pg.wait_for_timeout(600)
 
     # The breadcrumb sits at the top; on long list pages the same parent is
@@ -1581,12 +1582,13 @@ def run(pw, url, offline_capable=False):
     pg.wait_for_timeout(400)
 
     # The retired mula/full/study routes remain compatible — they all land on
-    # the unified chapter view (Study tab raised), beside Learn by heart.
+    # the unified chapter view. The mode switch retired 2026-12-30: Learn by
+    # heart is Practice's second tab, so the chapter page carries neither.
     pg.evaluate("showChapter(0)")
     pg.wait_for_timeout(500)
     opts = pg.eval_on_selector_all(".mode-seg .ms-btn", "e=>e.map(x=>x.textContent.trim())")
-    ok(len(opts) == 2 and pg.eval_on_selector(".mode-seg .ms-btn.on", "e=>e.textContent").strip() == opts[0],
-       f"the chapter page offers Study + Learn, Study selected ({opts})")
+    ok(len(opts) == 0,
+       f"the chapter page offers no mode switch any more ({opts})")
     pg.wait_for_timeout(200)
     ok(pg.evaluate("state.view") == "chapter" and pg.locator(".stage-rail .stage-tick").count() == 10,
        "the chapter view maps all 10 themes of chapter 1")
@@ -1718,11 +1720,11 @@ def run(pw, url, offline_capable=False):
         return q.evaluate(
             "[...document.querySelectorAll('.lr-step')].map(e => e.className"
             ".replace('lr-step','').trim())")
-    ok(step_states() == ["now", "", ""],
+    ok(step_states() == ["now", ""],
        f"a fresh chapter has exactly one current stage ({step_states()})")
     q.evaluate("lrStoryDone(1); showLearn(1)")
     q.wait_for_timeout(500)
-    ok(step_states() == ["done", "now", ""],
+    ok(step_states() == ["done", "now"],
        f"finishing the story moves the current stage on ({step_states()})")
     q.evaluate("localStorage.removeItem('gitaLearn'); showLearn(1)")
     q.wait_for_timeout(400)
@@ -1743,8 +1745,8 @@ def run(pw, url, offline_capable=False):
     chapter_title = geom(".view-title")
     q.evaluate("showLearn(1)"); q.wait_for_selector(".view-title", timeout=15000)
     q.wait_for_timeout(250)
-    # The learn screens share the chapter's chapter-title element (chTitle()
-    # renders it outside .lrn), so measure that, not a descendant of .lrn.
+    # The learn landing is Practice's second tab; its heading is the shared
+    # .view-title (the Practice title), so measure that element directly.
     learn_title = geom(".view-title")
     ok(learn_card and chapter_card and chapter_card["r"] == "16px" and learn_card["r"] == "12px",
        "the chapter portrait is the house .card (16px); learn cards keep the compact 12px grammar (%s / %s)"
@@ -1783,11 +1785,13 @@ def run(pw, url, offline_capable=False):
     lp.wait_for_function("DATA && VERSES.length === 700", timeout=30000)
     lp.evaluate("loadAllChapters()")
     lp.evaluate("setLang('en'); showChapter(0)")
-    lp.locator(".mode-seg .ms-btn").nth(1).click()
-    lp.wait_for_selector(".lr-chip")
-    ok(lp.evaluate("state.view === 'learn' && document.querySelectorAll('.lr-step').length === 3"
+    lp.locator('.tab-btn[data-tab="play"]').click()
+    lp.wait_for_selector(".pl-tabs .ms-btn", timeout=15000)
+    lp.locator(".pl-tabs .ms-btn").nth(1).click()
+    lp.wait_for_selector(".lr-chip", timeout=15000)
+    ok(lp.evaluate("state.view === 'learn' && document.querySelectorAll('.lr-step').length === 2"
                    " && document.querySelectorAll('.lr-chip').length === DATA[0].themes.length"),
-       "Learn opens with its three stages and one chip for each chapter theme")
+       "the Learn by heart tab opens with its two stages and one chip for each chapter theme")
 
     lp.locator(".lr-step").first.locator(".lr-cta").click()
     lp.wait_for_selector(".lr-thread li")
@@ -1854,7 +1858,7 @@ def run(pw, url, offline_capable=False):
     lp.get_by_role("button", name="I remembered").click()
     reviewed = lp.evaluate("JSON.parse(localStorage.getItem('gitaLearn'))['1'].recite['1.01']")
     ok(reviewed["box"] == 2 and reviewed["due"] == lp.evaluate("srsAddDays(srsToday(), 3)")
-       and lp.locator(".lr-step").count() == 3,
+       and lp.locator(".lr-step").count() == 2,
        "a due recitation advances its own schedule and returns to Learn")
     # This is a test-only schedule; leave subsequent Learn assertions as before.
     lp.evaluate("v => { if(v === null) localStorage.removeItem('gitaLearn'); else localStorage.setItem('gitaLearn',v); lrTheme(0,0,0); }", before_recite)
@@ -1972,28 +1976,27 @@ def run(pw, url, offline_capable=False):
     ok(wrong_after == wrong_before,
        "refresh preserves a missed Learn question, its requeued position and correction")
 
-    lp.evaluate("lrFree(0,0)")
-    lp.wait_for_selector("#fpChips .lr-chip2")
-    free_state = lp.evaluate("({verse:FP.v.n, deal:FP.deal.slice(), count:FP.order.length})")
-    free_wrong = next(ix for ix in free_state["deal"] if ix != 0)
-    lp.locator(f'#fpChips .lr-chip2[onclick="lrFreeTap({free_wrong})"]').click()
-    free_correction = lp.locator("#fpFb .bad").count() == 1
-    lp.locator('#fpChips .lr-chip2[onclick="lrFreeTap(0)"]').click()
-    free_right = (lp.locator("#fpFb .bad").count() == 0
-                  and lp.locator("#fpSlots .lr-slot").count() == 1)
-    free_before = lp.evaluate("({verse:FP.v.n, deal:FP.deal.slice(), picked:FP.picked.slice()})")
-    lp.reload(wait_until="load")
-    lp.wait_for_function("state.view==='learn' && document.querySelector('#fpChips') && FP.picked.length===1",
-                         timeout=30000)
-    free_after = lp.evaluate("({verse:FP.v.n, deal:FP.deal.slice(), picked:FP.picked.slice()})")
-    free_resume = free_after == free_before
-    lp.locator(".lr-nav button").first.click()
-    free_shuffle = lp.evaluate("previous => FP.v.n !== previous", free_state["verse"])
-    ok(free_state["count"] == 4
-       and sorted(free_state["deal"]) == [0,1,2,3]
-       and free_state["deal"] != [0,1,2,3]
-       and free_correction and free_right and free_resume and free_shuffle,
-       "free practice shuffles, corrects, survives refresh with its partial order, and deals again")
+    # Free pāda practice retired with 27-learn-free.js (2026-12-30): Learn's
+    # landing carries no such entry any more, and rebuilding a śloka from its
+    # quarters lives only in Practice's third quick mode.
+    lp.evaluate("showLearn(0)")
+    lp.wait_for_selector(".lr-step", timeout=15000)
+    learn_clean = lp.evaluate("""() => document.querySelectorAll('.lr-step').length === 2
+      && ![...document.querySelectorAll('button')].some(
+        b => (b.getAttribute('onclick') || '').includes('lrFree'))""")
+    lp.evaluate("showPlay('practice')")
+    lp.wait_for_selector(".pl-mode", timeout=15000)
+    lp.locator(".pl-mode").nth(2).click()
+    lp.wait_for_selector(".lr-chip2[data-lr-chip]", timeout=15000)
+    deal = lp.evaluate("LQ[LQi].chips.map(c=>c.id)")
+    answer = lp.evaluate("LQ[LQi].answer.slice()")
+    for cid in answer:
+        lp.locator(f'.lr-chip2[data-lr-chip="{cid}"]').click()
+        lp.wait_for_timeout(150)
+    lp.wait_for_timeout(700)
+    dealt_next = lp.evaluate("PL.mode === 3 && !!LQ[LQi]")
+    ok(learn_clean and len(deal) == 4 and sorted(answer) == [0, 1, 2, 3] and dealt_next,
+       "Learn has no free pāda practice; Practice's third mode deals four quarters to rebuild")
 
     lp.evaluate("showWelcome()")
     lp.locator('.tab-btn[data-tab="play"]').click()
@@ -2131,7 +2134,7 @@ def run(pw, url, offline_capable=False):
       }
       const orderOK=!!order&&order.chips.every((c,i)=>c.id===i
         &&c.label===T(verses[i].paras).slice(0,64)+'…');
-      const quarterOK=expected.every(set=>actual.some(got=>JSON.stringify(got)===JSON.stringify(set)));
+      const quarterOK=!LQ.some(it=>String(it.qid||'').startsWith('drill:pada-order'));
       return {wordOK,verseOK,orderOK,quarterOK};
     }""")
     learn_drill_ok = all(learn_drill.values())
@@ -2142,7 +2145,7 @@ def run(pw, url, offline_capable=False):
                 and retry_before["qid"] in retry_after["queued"]
                 and stale_feedback == 0)
     ok(retry_ok and learn_drill_ok,
-       "Practice retry advances to a fresh fair question, keeps the missed one queued and clears the feedback; Learn recall emits fair blanks, full verses, theme order and every quarter"
+       "Practice retry advances to a fresh fair question, keeps the missed one queued and clears the feedback; Learn recall emits fair blanks, full verses and theme order, with no pāda-reorder items"
        + ("" if retry_ok and learn_drill_ok else
           f" [retry_ok={retry_ok} wrong_mark={wrong_mark} retry_label={retry_label}"
           f" opts={len(after_retry)} unique={len({o['label'] for o in after_retry})}"
@@ -2469,6 +2472,8 @@ def run(pw, url, offline_capable=False):
     group("what is behind the sheet")
     np_.evaluate("showChapter(0)")
     np_.wait_for_timeout(500)
+    np_.evaluate("showPlay('practice')")
+    np_.wait_for_timeout(450)
     a11y = np_.evaluate("""() => {
         const orphan = [...document.querySelectorAll('[role="tablist"]')]
           .filter(t => !t.querySelector('[role="tab"]')).length;
@@ -2485,7 +2490,7 @@ def run(pw, url, offline_capable=False):
        and a11y["barRole"] is None and a11y["current"] == 1 and a11y["selected"] == 0,
        f"the bottom bar is a nav with one aria-current item, not a tab list ({a11y})")
     ok(bool(a11y) and a11y["segRole"] == "group" and a11y["segPressed"] == 2,
-       f"read/learn is a group of pressed buttons, not a tab list ({a11y})")
+       f"the practice/learn tabs are a group of pressed buttons, not a tab list ({a11y})")
 
     np_.evaluate("App.reader.open(0,0,0,'theme')")
     np_.wait_for_timeout(600)
@@ -2548,6 +2553,8 @@ def run(pw, url, offline_capable=False):
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".way-crumb .wc-link", "e=>getComputedStyle(e).backgroundColor")
                == colour("--teal-soft", q), "Desktop: a mouse hover highlights the ancestor crumb")
+            q.evaluate("showPlay('practice')")
+            q.wait_for_timeout(450)
             q.locator(".mode-seg .ms-btn:not(.on)").first.hover()
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".mode-seg .ms-btn:not(.on)", "e=>getComputedStyle(e).color")
@@ -2561,7 +2568,7 @@ def run(pw, url, offline_capable=False):
                     ("showSections()", ".card.sect", "card"),
                     ("showChapters(1)", ".grid.chapters .card", "card"),
                     ("showChapter(1,0)", ".stage-part", "row"),
-                    ("showPlay()", ".pl-mode", "card"),
+                    ("showPlay('practice')", ".pl-mode", "card"),
                     ("showLearn(1)", ".lr-chip", "card"),
                     ("showLearn(1)", ".lr-cta", "button"),
                 ]:
@@ -2645,8 +2652,8 @@ def run(pw, url, offline_capable=False):
     watch(q, deep_errors)
     q.goto(base_dl + "#chapter=2", wait_until="load", timeout=90000)
     q.wait_for_timeout(1200)
-    ok(q.evaluate("state.view") == "chapter" and q.locator(".mode-seg .ms-btn").count() == 2,
-       "a bare #chapter=2 deep link opens the unified chapter view")
+    ok(q.evaluate("state.view") == "chapter" and q.locator(".mode-seg .ms-btn").count() == 0,
+       "a bare #chapter=2 deep link opens the unified chapter view, switch-free")
     assert_clean(q, deep_errors,
                  "a bare #chapter=2 deep link completes without JS/network errors")
     c.close()
@@ -2658,8 +2665,8 @@ def run(pw, url, offline_capable=False):
     q.wait_for_timeout(1200)
     ok(q.inner_text(".way-crumb .wc-cur").strip().startswith("Chapter 2")
        and q.locator(".stage-portrait").count() == 1
-       and q.locator(".mode-seg .ms-btn.on").inner_text().strip() == "Thematic study",
-       "#chapter=2&tab=study lands on the chapter stage (SEO CTA kept compatible)")
+       and q.locator(".mode-seg .ms-btn").count() == 0,
+       "#chapter=2&tab=study lands on the chapter stage, switch-free (SEO CTA kept compatible)")
     assert_clean(q, study_errors,
                  "#chapter=2&tab=study completes without JS/network errors")
     c.close()
