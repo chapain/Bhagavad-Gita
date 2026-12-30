@@ -1858,7 +1858,7 @@ def run(pw, url, offline_capable=False):
     lp.get_by_role("button", name="I remembered").click()
     reviewed = lp.evaluate("JSON.parse(localStorage.getItem('gitaLearn'))['1'].recite['1.01']")
     ok(reviewed["box"] == 2 and reviewed["due"] == lp.evaluate("srsAddDays(srsToday(), 3)")
-       and lp.locator(".lr-step").count() == 3,
+       and lp.locator(".lr-step").count() == 2,
        "a due recitation advances its own schedule and returns to Learn")
     # This is a test-only schedule; leave subsequent Learn assertions as before.
     lp.evaluate("v => { if(v === null) localStorage.removeItem('gitaLearn'); else localStorage.setItem('gitaLearn',v); lrTheme(0,0,0); }", before_recite)
@@ -2134,7 +2134,7 @@ def run(pw, url, offline_capable=False):
       }
       const orderOK=!!order&&order.chips.every((c,i)=>c.id===i
         &&c.label===T(verses[i].paras).slice(0,64)+'…');
-      const quarterOK=expected.every(set=>actual.some(got=>JSON.stringify(got)===JSON.stringify(set)));
+      const quarterOK=!LQ.some(it=>String(it.qid||'').startsWith('drill:pada-order'));
       return {wordOK,verseOK,orderOK,quarterOK};
     }""")
     learn_drill_ok = all(learn_drill.values())
@@ -2145,7 +2145,7 @@ def run(pw, url, offline_capable=False):
                 and retry_before["qid"] in retry_after["queued"]
                 and stale_feedback == 0)
     ok(retry_ok and learn_drill_ok,
-       "Practice retry advances to a fresh fair question, keeps the missed one queued and clears the feedback; Learn recall emits fair blanks, full verses, theme order and every quarter"
+       "Practice retry advances to a fresh fair question, keeps the missed one queued and clears the feedback; Learn recall emits fair blanks, full verses and theme order, with no pāda-reorder items"
        + ("" if retry_ok and learn_drill_ok else
           f" [retry_ok={retry_ok} wrong_mark={wrong_mark} retry_label={retry_label}"
           f" opts={len(after_retry)} unique={len({o['label'] for o in after_retry})}"
@@ -2472,6 +2472,8 @@ def run(pw, url, offline_capable=False):
     group("what is behind the sheet")
     np_.evaluate("showChapter(0)")
     np_.wait_for_timeout(500)
+    np_.evaluate("showPlay('practice')")
+    np_.wait_for_timeout(450)
     a11y = np_.evaluate("""() => {
         const orphan = [...document.querySelectorAll('[role="tablist"]')]
           .filter(t => !t.querySelector('[role="tab"]')).length;
@@ -2488,7 +2490,7 @@ def run(pw, url, offline_capable=False):
        and a11y["barRole"] is None and a11y["current"] == 1 and a11y["selected"] == 0,
        f"the bottom bar is a nav with one aria-current item, not a tab list ({a11y})")
     ok(bool(a11y) and a11y["segRole"] == "group" and a11y["segPressed"] == 2,
-       f"read/learn is a group of pressed buttons, not a tab list ({a11y})")
+       f"the practice/learn tabs are a group of pressed buttons, not a tab list ({a11y})")
 
     np_.evaluate("App.reader.open(0,0,0,'theme')")
     np_.wait_for_timeout(600)
@@ -2551,6 +2553,8 @@ def run(pw, url, offline_capable=False):
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".way-crumb .wc-link", "e=>getComputedStyle(e).backgroundColor")
                == colour("--teal-soft", q), "Desktop: a mouse hover highlights the ancestor crumb")
+            q.evaluate("showPlay('practice')")
+            q.wait_for_timeout(450)
             q.locator(".mode-seg .ms-btn:not(.on)").first.hover()
             q.wait_for_timeout(250)
             ok(q.eval_on_selector(".mode-seg .ms-btn:not(.on)", "e=>getComputedStyle(e).color")
@@ -2564,7 +2568,7 @@ def run(pw, url, offline_capable=False):
                     ("showSections()", ".card.sect", "card"),
                     ("showChapters(1)", ".grid.chapters .card", "card"),
                     ("showChapter(1,0)", ".stage-part", "row"),
-                    ("showPlay()", ".pl-mode", "card"),
+                    ("showPlay('practice')", ".pl-mode", "card"),
                     ("showLearn(1)", ".lr-chip", "card"),
                     ("showLearn(1)", ".lr-cta", "button"),
                 ]:
@@ -2648,8 +2652,8 @@ def run(pw, url, offline_capable=False):
     watch(q, deep_errors)
     q.goto(base_dl + "#chapter=2", wait_until="load", timeout=90000)
     q.wait_for_timeout(1200)
-    ok(q.evaluate("state.view") == "chapter" and q.locator(".mode-seg .ms-btn").count() == 2,
-       "a bare #chapter=2 deep link opens the unified chapter view")
+    ok(q.evaluate("state.view") == "chapter" and q.locator(".mode-seg .ms-btn").count() == 0,
+       "a bare #chapter=2 deep link opens the unified chapter view, switch-free")
     assert_clean(q, deep_errors,
                  "a bare #chapter=2 deep link completes without JS/network errors")
     c.close()
@@ -2661,8 +2665,8 @@ def run(pw, url, offline_capable=False):
     q.wait_for_timeout(1200)
     ok(q.inner_text(".way-crumb .wc-cur").strip().startswith("Chapter 2")
        and q.locator(".stage-portrait").count() == 1
-       and q.locator(".mode-seg .ms-btn.on").inner_text().strip() == "Thematic study",
-       "#chapter=2&tab=study lands on the chapter stage (SEO CTA kept compatible)")
+       and q.locator(".mode-seg .ms-btn").count() == 0,
+       "#chapter=2&tab=study lands on the chapter stage, switch-free (SEO CTA kept compatible)")
     assert_clean(q, study_errors,
                  "#chapter=2&tab=study completes without JS/network errors")
     c.close()
