@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-29, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-30, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -57,7 +57,7 @@ want them to survive a regeneration.
 |  | 1.06 | Here are Subhadrā’s son and Draupadī’s sons | The mighty Yudhāmanyu and the valiant Uttamaujas, the son of Subhadrā, and the sons of Draupadī — all great chariot-warriors. | ☐ | ☐ | ☐ |
 |  | 1.07 | Know the distinguished leaders of my army | But know, O best of the twice-born, those who are distinguished among us — the leaders of my army; I name them to you for your information. | ☐ | ☐ | ☐ |
 |  | 1.08 | You, Bhīṣma, Karṇa, Kṛpa, Aśvatthāmā and others | You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well. | ☐ | ☐ | ☐ |
-|  | 1.09 | Many heroes are ready to give their lives for me | And many other heroes, ready to give up their lives for my sake, armed with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
+|  | 1.09 | Many heroes are ready to give their lives for me | And many other heroes, ready to give up their lives for my sake, equipped with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
 |  | 1.10 | Bhīṣma guards our army; Bhīma guards theirs | Insufficient is that strength of ours, guarded by Bhīṣma; sufficient is this strength of theirs, guarded by Bhīma. | ☐ | ☐ | ☐ |
 |  | 1.11 | All of you protect Bhīṣma | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
 | ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
