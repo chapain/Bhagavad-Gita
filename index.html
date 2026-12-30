@@ -345,12 +345,10 @@
               transition:width .45s cubic-bezier(.2,.8,.2,1);}
   .lr-progl{ font-size:.78rem; color:var(--ink-soft); margin:7px 0 18px;}
   .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; background:var(--teal-soft); }
-  .lr-step.now{ border-left:2px solid var(--saffron-line);}
   .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 72%, var(--teal));}
   @media (hover:hover){
     .lr-step:hover{ border-color:var(--saffron);
                    box-shadow:0 3px 12px rgba(var(--shadow),.08); }
-    .lr-step.now:hover{ border-left-color:var(--saffron-line); }
     .lr-step.done:hover{ border-color:var(--teal); }
   }
   .lr-badge{ flex:0 0 30px; height:30px; border-radius:50%; display:grid; place-items:center;
@@ -1167,7 +1165,7 @@
     .welcome .w-day:hover{ background:var(--paper); border-color:var(--line);
       box-shadow:0 14px 34px rgba(var(--shadow),.1); transform:none; }
     .th-flow .theme:hover{ box-shadow:none; }
-    .lr-chip.ok:hover, .lr-step.done:hover{ border-color:var(--teal); background:var(--teal-soft); } .lr-step.now:hover{ border-left-color:var(--saffron-line); }
+    .lr-chip.ok:hover, .lr-step.done:hover{ border-color:var(--teal); background:var(--teal-soft); }
     .card:active, .mini:active, .res-card:active, .welcome .w-day:active,
     .th-flow .theme:active, .lr-chip:active, .pl-mode:active{
       background:var(--teal-soft); border-color:var(--saffron);
