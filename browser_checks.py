@@ -983,7 +983,7 @@ def run(pw, url, offline_capable=False):
       return {row:e.classList.contains('is-press'), bg:s.backgroundColor, outline:s.outlineColor,
               portrait:ps.backgroundColor, transform:ps.transform, arrow:getComputedStyle(e.querySelector('.part-arrow')).opacity}; }""")
     ok(pressed['row'] and pressed['bg'] == colour('--teal-soft') and pressed['outline'] == colour('--saffron')
-       and pressed['portrait'] == colour('--paper') and pressed['transform'] == 'none' and pressed['arrow'] == '1',
+       and pressed['portrait'] == colour('--teal-soft') and pressed['transform'] == 'none' and pressed['arrow'] == '1',
        f"phone: pressing a verse highlights the row, not its theme card ({pressed})")
     touch.send('Input.dispatchTouchEvent', {'type':'touchCancel', 'touchPoints':[]}); pg.wait_for_timeout(250)
     ok(not row.evaluate("e => e.classList.contains('is-press') || e.closest('.stage-portrait').classList.contains('is-press')")
@@ -2659,8 +2659,12 @@ def run(pw, url, offline_capable=False):
                         summary_rest = summary.evaluate('e => getComputedStyle(e).backgroundColor')
                         summary.hover(); q.wait_for_timeout(250)
                         summary_hover = summary.evaluate('e => getComputedStyle(e).backgroundColor')
-                        ok(portrait['bg'] == colour('--paper', q) and portrait['cursor'] == 'default'
-                           and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--paper', q)
+                        # The portrait used to be a --paper card; it fades from
+                        # --teal-soft into --cream now (owner 2026-12-30), so its
+                        # base colour is teal-soft. Neutral still means "a verse
+                        # press must not recolour it".
+                        ok(portrait['bg'] == colour('--teal-soft', q) and portrait['cursor'] == 'default'
+                           and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--teal-soft', q)
                            and summary_rest == colour('--teal-soft', q) and summary_hover == hover_green,
                            f"{'dark' if dark else 'light'} portrait stays neutral; theme and verse respond independently")
         assert_clean(q, responsive_errors,

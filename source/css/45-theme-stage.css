@@ -33,10 +33,10 @@
   .stage-portrait{ position:relative; overflow:hidden; cursor:default; display:flex; flex-direction:column;
                    padding:clamp(18px,2.6vw,26px) clamp(18px,3vw,30px) clamp(16px,2.4vw,22px);
                    border:1px solid var(--line);
-                   min-height:clamp(240px,38vh,340px); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%);
+                   min-height:clamp(240px,38vh,340px); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); background-color:var(--teal-soft);
                    box-shadow:0 1px 2px rgba(var(--shadow),.05);
                    transition:border-color .15s, background .15s, box-shadow .15s; }
-  .card.stage-portrait:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%);
+  .card.stage-portrait:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); background-color:var(--teal-soft);
                                box-shadow:0 1px 2px rgba(var(--shadow),.05); }
   /* book-page glow: the portrait's overflow would clip a layer peeking
      outside it, so the glow sits on the frame instead (owner 2026-12-30) */

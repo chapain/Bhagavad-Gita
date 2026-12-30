@@ -16,17 +16,10 @@
      green, so a button's fill is the surface behind it and the secondary's
      edge is transparent at rest (--line on green is 1.1:1) — the .on /
      :active rules recolour it, and now have a ring to paint into. */
-  .lr-cta{ background:transparent; border:1px solid var(--teal); color:var(--teal);
-           font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;
-           transition:.15s;}
-  /* Hover warms the edge, it does not commit the button. Filling solid teal on
-     hover is the app's PRESSED state everywhere else (.tool-btn, .lr-ghost,
-     .mini, .lr-chip all hover to a tint plus a saffron edge), so an outlined
-     CTA that fills on hover reads as already pressed (owner screenshot
-     2026-12-30). Rest outlined teal, hover saffron, press solid teal. */
-  @media (hover:hover){
-    .lr-cta:hover{ background:var(--saffron-soft); border-color:var(--saffron); }
-  }
+  .lr-cta{ background:transparent; border:1px solid var(--teal); color:var(--teal); transition:.15s;
+           font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;}
+  /* Hover warms the edge; filling solid is the PRESSED state everywhere else. */
+  @media (hover:hover){ .lr-cta:hover{ background:var(--saffron-soft); border-color:var(--saffron); } }
   .lr-cta:active{ background:var(--teal); border-color:var(--teal); color:var(--on-accent); }
   .lr-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
   .lr-ghost{ background:transparent; border:1px solid transparent; color:var(--teal);
@@ -78,18 +71,15 @@
   .lr-body p{ margin:0 0 11px; color:var(--ink-soft); font-size:.88rem; line-height:1.55;}
 
   .lr-grid{ display:grid; gap:8px; grid-template-columns:repeat(auto-fill,minmax(196px,1fr));}
-  /* A tile on a green card is a region, not a surface: it takes the card's own
-     green and the hairline marks it. It painted --paper, which made nine white
-     rectangles inside the step's card (owner screenshot 2026-12-30). */
+  /* A tile on a green card is a region, not a surface: it takes the card's green
+     and the hairline marks it (it painted --paper, nine white rectangles). */
   .lr-chip{ display:flex; align-items:center; gap:9px; text-align:left; padding:10px 12px;
-            border-radius:12px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));
-                        cursor:pointer; font-family:inherit; transition:.15s;}
+            border-radius:12px; background:transparent; cursor:pointer; font-family:inherit;
+            border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); transition:.15s;}
   @media (hover:hover){ .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-wash);} }
   .lr-chip:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
-  /* States have to move against the card's green, not match it: hover lifts to
-     --teal-wash, done sinks to a deeper teal. --teal-soft is now the card. */
-  .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal);
-               background:color-mix(in srgb, var(--teal-soft) 70%, var(--teal));}
+  /* States move against the card's green: hover lifts, done sinks. */
+  .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal); background:color-mix(in srgb, var(--teal-soft) 70%, var(--teal));}
   .lr-chip .n{ flex:0 0 22px; height:22px; border-radius:50%; display:grid; place-items:center;
                background:var(--saffron-soft); font-size:.72rem;
                color:var(--saffron-text); font-variant-numeric:tabular-nums;}
@@ -108,12 +98,6 @@
      nothing in Learn floats on the bare page any longer */
   .lr-sheet, .lr-msheet{ border:1px solid var(--line); border-radius:16px;
              padding:18px 20px 20px; }
-  /* Every box that carries the book glow outside carries the fade inside
-     (owner 2026-12-30). The recite sheet was a flat --teal-wash because full
-     mint was too much green for a long read; a fade answers that better than
-     a plate — green under the head, page colour at the end of the scroll. */
-  .lr-sheet{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
-  .lr-msheet{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   /* the meet screen's head wears the portrait's green band (owner 2026-12-30):
      kicker, theme title and verse number on teal-soft, ladder/quarters below */
   .lr-meethead{ background:var(--teal-soft); border-radius:12px; padding:16px 18px 10px; margin-bottom:14px; }
@@ -204,7 +188,7 @@
      green prompt band inside it, and paper options lifted by border and
      shadow. It rested on --cream before (owner 2026-09-01), then briefly
      on chapter-list green — the white sheet won for consistency. */
-  .lr-qbox{ padding:18px; border-radius:16px; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%);
+  .lr-qbox{ padding:18px; border-radius:16px;
             border:1px solid var(--line);}
   /* the prompt wears the theme portrait's green band (owner 2026-12-30):
      the loudest thing on the screen, marked as the prompt rather than
@@ -344,12 +328,9 @@
   .lr-finis .lr-all{ color:var(--saffron-text); font-weight:700;}
   .lr-finis .lr-cta,.lr-finis .lr-ghost{ margin:5px;}
 
-
-  /* Nested panels inside the fading sheets take --teal-wash, not --paper: it
-     sits between the fade's two stops, so it reads as a panel at the green top
-     and at the page-coloured bottom alike (owner 2026-12-30). */
-  .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px;
-              background:var(--teal-wash); border:1px solid var(--line); }
+  /* Nested panels take --teal-wash: between the fade's stops, so it reads as a
+     panel against the green top and the page-coloured bottom alike. */
+  .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px; background:var(--teal-wash); border:1px solid var(--line); }
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
            background:var(--paper); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }

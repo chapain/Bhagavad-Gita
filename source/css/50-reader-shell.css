@@ -157,9 +157,9 @@
      (owner 2026-12-30); hover only strengthens the border */
   .m-verse-box-container.expanded-mode #verseContent.m-verse{
     position:relative; margin:0 0 10px; padding:12px 18px 16px; cursor:pointer;
-    transition:border-color .15s, background .15s; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); border:1px solid var(--line); }
+    transition:border-color .15s, background .15s; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); border:1px solid var(--line); }
   .m-verse-box-container.expanded-mode #verseContent.m-verse:hover{
-    border-color:var(--teal-mid); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+    border-color:var(--teal-mid); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   .m-verse-back{ position:absolute; z-index:1; top:12px; right:12px; display:grid;
     place-items:center; width:34px; height:32px; padding:0; border:1px solid var(--line);
     border-radius:999px; background:var(--teal-soft); color:var(--teal);
@@ -392,7 +392,7 @@
     /* the theme stage: the same touch contract as every card */
     .stage-rail:hover .stage-tick::before{ background:var(--line); } .stage-rail:hover .stage-tick.on::before{ background:var(--saffron); }
     .stage-rail:active .stage-tick::before{ background:var(--saffron-line); } .stage-rail:active .stage-tick.on::before{ background:var(--saffron); }
-    .stage-portrait:hover, .card.stage-portrait:hover, .card.stage-portrait:active, .card.stage-portrait.is-press{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); border-color:var(--line);
+    .stage-portrait:hover, .card.stage-portrait:hover, .card.stage-portrait:active, .card.stage-portrait.is-press{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 46%, var(--cream) 82%); background-color:var(--teal-soft); border-color:var(--line);
                            box-shadow:0 1px 2px rgba(var(--shadow),.05); transform:none; }
     .stage-btn:hover:not(:disabled){ color:var(--teal); background:none; }
     .stage-contents summary:hover{ color:var(--saffron-text); } .stage-contents summary:active{ color:var(--teal); } .back-top:hover{ border-color:var(--teal-mid); }

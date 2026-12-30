@@ -184,15 +184,22 @@ ok("--danger-soft" in idx and "--on-danger" in idx,
 
 # --------------------------------------- the question screen must not be bland
 # Options were --paper on a --paper card with no band, so every boundary
+_FADE = ("linear-gradient(180deg, var(--teal-soft) 0%, "
+         "var(--teal-soft) 34%, var(--cream) 100%)")
+# Read whole rules: selector and body. A selector declared several times (or
+# sharing a selector list, as .lr-qbox does with the other sheets in
+# 55-green-surfaces) cannot be found by matching "<selector>{" alone.
+_RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
+def _fades(sel):
+    return any(_FADE in body and sel in sels for sels, body in _RULE.findall(idx))
+
 # vanished and the screen went flat (owner 2026-09-01). It was a white sheet
 # for a while; it carries the book glow outside, so since 2026-12-30 (owner) it
 # fades into the page inside like every other glowing box. Options keep --paper
 # with border and shadow to lift off it.
 # Aggregate every .lr-qbox block: the foundation book-pages registry carries
 # a bare ".lr-qbox{ position:relative; }" that a first-match search would hit.
-_qb = " ".join(re.findall(r"\.lr-qbox\{[^}]*\}", idx_nofont, re.S))
-ok(bool(_qb) and "var(--paper)" not in _qb and "linear-gradient" in _qb,
-   "the question card must fade into the page, not paint paper")
+ok(_fades(".lr-qbox"), "the question card must fade into the page, not paint paper")
 _op = re.search(r"\.lr-opt\{[^}]*\}", idx_nofont, re.S)
 ok(_op is not None and "box-shadow" in _op.group(0),
    "options need a shadow to lift off the question card")
@@ -345,8 +352,6 @@ ok(any("--teal-soft" in h for h in _lang_hov)
 # The portal cards fade into the page the way the theme portrait does. A flat
 # green fill is the old look and one edit away in 55-green-surfaces.css, so pin
 # the gradient and, with it, the family the three of them belong to.
-_FADE = ("linear-gradient(180deg, var(--teal-soft) 0%, "
-         "var(--teal-soft) 34%, var(--cream) 100%)")
 _portal = re.findall(r"([^{}]*html \.grid\.sections > \.card[^{}]*)\{([^}]*)\}", idx)
 ok(any(_FADE in body for _, body in _portal),
    "the three ways, the chapter list and the welcome day card must fade into the page")
@@ -354,11 +359,6 @@ ok(any(_FADE in body for _, body in _portal),
 # follows it: practice modes, the way's theme cards and the three learning
 # sheets. Repeated rows (.res-card, .res-passage, .mini) stay flat on purpose —
 # a gradient repeated down a column reads as a stripe, not as depth.
-# Read whole rules, selector and body: these share one selector list with the
-# portal cards, so a per-selector regex finds no ".pl-mode{" to match at all.
-_RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
-def _fades(sel):
-    return any(_FADE in body and sel in sels for sels, body in _RULE.findall(idx))
 for _g in (".pl-mode", ".th-flow .theme", ".lr-step", ".lr-qbox", ".lr-sheet",
            ".lr-msheet"):
     ok(_fades(_g), f"{_g} carries the book glow, so it must fade into the page")

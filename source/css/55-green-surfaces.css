@@ -50,37 +50,43 @@
      reads as one family rather than as plates. The end stop is opaque (--cream)
      because the book glow sits at z-index:-1 behind every .card and would
      otherwise show through the fade.
-     Deliberately NOT here: repeated list rows (.res-card search results, .mini
-     verse cards) — a gradient repeated down a column reads as a stripe, not as
-     depth — and .stage-summary, which sits inside the portrait's own fade and
-     would become a lighter panel on it. */
+     Deliberately NOT here: repeated list rows — search results and the small
+     verse cards — because a gradient repeated down a column reads as a stripe,
+     not as depth; and the portrait's own summary strip, which sits inside that
+     card's fade and would become a lighter panel on it. */
   html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
   html .pl-mode, html .th-flow .theme, html .lr-step{
-    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   @media (hover:hover){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
     html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
-      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
+      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
   }
   @media (hover:none){
     html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
     html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
-      background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+      background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
     html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
     html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
     html .th-flow .theme:is(:active,.is-press), html .lr-step:not(.done):is(:active,.is-press){
-      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
+      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
   }
+
+  /* The learn and practise sheets carry the book glow, so they carry the fade
+     (owner 2026-12-30). The recite sheet was flat --teal-wash because full mint
+     was too much green for a long read; a fade answers that better than a plate. */
+  .lr-qbox, .lr-sheet, .lr-msheet{
+    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
 
   /* The whole śloka is a doorway to its pādas; translations remain on paper.
      Its fill is stable, while the saffron edge signals hover or touch. */
   /* The verse sheet's two surfaces take the same fade (owner 2026-12-30). */
-  .m-whole-verse{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+  .m-whole-verse{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   .m-whole-verse .verse-expand-hint{ background:var(--teal-wash); }
   @media (hover:hover){
-    .m-whole-verse:hover{ border-color:var(--saffron); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+    .m-whole-verse:hover{ border-color:var(--saffron); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   }
   @media (hover:none){
-    .m-whole-verse:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+    .m-whole-verse:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
     .m-whole-verse:is(:active,.is-press){ border-color:var(--saffron); }
   }
