@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 980;      // Includes reader-sheet language, styling, and hierarchy assertions.
+const TOTAL_ASSERTIONS = 981;      // Includes reader-sheet language, styling, and hierarchy assertions.
 const TOTAL_BROWSER_CHECKS = 436;   // browser_checks.py: 436 http / 427 file; localized progress and return labels
 const path = require('path');
 
@@ -977,7 +977,7 @@ ok(/<link rel="canonical" href="https?:\/\/[^"]+\/">/.test(html), 'canonical lin
 }
 // author credit — must survive language switches, so it lives outside #appFooter
 ok(/<meta name="author" content="Dhruba Chapain">/.test(html), 'author meta tag');
-ok(/<div class="credit">Created by <b>Dhruba Chapain<\/b>, Pokhara, Nepal\.<\/div>/.test(html), 'footer credit names the author');
+ok(/<div class="credit">© 2026 <b>Dhruba Chapain<\/b>, Pokhara, Nepal\.<\/div>/.test(html), 'footer credit names the author and the year');
 {
   const lic = fs.readFileSync(path.join(__dirname, 'LICENSE.md'), 'utf8');
   ok(/## AI disclosure/i.test(lic), 'LICENSE.md carries the AI disclosure');
@@ -1235,8 +1235,13 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   const f404 = fs.readFileSync(path.join(__dirname, '404.html'), 'utf8');
   ok(f404.includes("('0' + m[2]).slice(-2)"),
      '404.html zero-pads single-digit legacy verse links to the #vN.NN anchors');
-  ok(/prefers-color-scheme:dark[\s\S]*a\.cta\{[^}]*color:#1A1209/.test(f404),
-     '404.html dark-mode CTA uses readable dark ink on saffron rather than cream on sage');
+  // The CTA is one button in both themes: --accent fill, --on-accent text, both
+  // written by source/palette.py from the app tokens. It used to repaint itself
+  // saffron in dark mode, so the 404 page had two different buttons.
+  ok(/a\.cta\{[^}]*background:var\(--accent\)[^}]*color:var\(--on-accent\)/.test(f404),
+     '404.html CTA is themed through --accent/--on-accent, not a dark-mode override');
+  ok(!/a\.cta\{[^}]*#1A1209/.test(f404),
+     '404.html CTA no longer hard-codes its dark-mode ink');
   ok((html.slice(html.indexOf('function notesList()'), html.indexOf('function notesList()') + 180)).includes('/^\\d{1,2}\\.\\d{1,2}$/'),
      'notesList accepts the same verse-id regex as favLoad and data backup');
   ok(/function srchAnnounced\(\)\{[\s\S]{0,100}SRCH_TOTAL/.test(html),
@@ -1283,8 +1288,8 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      '←/→ move between the chapter\'s themes');
   ok(html.includes("else if(state.view === 'chapter') App.views.themeStep(dx < 0 ? 1 : -1);"),
      'a horizontal swipe moves between the chapter\'s themes on a phone');
-  ok(/\.stage-portrait\{[^}]*var\(--paper\)/.test(html) && !/\.stage-portrait\{[^}]*border-left:/.test(html) && /\.stage-part\{[^}]*border-radius:10px/.test(html) && html.includes('class="stage-parts-heading"') && html.includes('class="stage-parts-hint"'),
-     'the paper portrait uses the house border, rounded verse rows, a wide-screen heading and quiet verse hint');
+  ok(/\.stage-portrait\{[^}]*linear-gradient\(180deg, var\(--teal-soft\) 0%, var\(--teal-soft\) 46%, var\(--cream\) 82%\)/.test(html) && !/\.stage-portrait\{[^}]*border-left:/.test(html) && /\.stage-part\{[^}]*border-radius:10px/.test(html) && html.includes('class="stage-parts-heading"') && html.includes('class="stage-parts-hint"'),
+     'the portrait wears its own green, faded into the page, with the house border, rounded verse rows, a wide-screen heading and quiet verse hint');
   { const hn = (html.match(/@media \(hover:none\)\{([\s\S]*?)\n  \}/) || [,''])[1];
     ok(/@media \(hover:hover\)\{\s*\.stage-part:hover\{[^}]*var\(--teal-soft\)[^}]*outline:1px solid var\(--saffron\)/.test(html)
        && html.includes('.stage-part:hover .part-arrow{ opacity:1; transform:translateX(0); }')

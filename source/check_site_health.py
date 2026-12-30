@@ -135,7 +135,11 @@ for _sel in _SURFACES:
         # .lr-step IS .card now (owner 2026-12-30): its elements carry both
         # classes, so its palette comes from the .card rule.
         _tok_body += " ".join(re.findall(r"(?<![\w.-])\.card\{[^}]*\}", idx_nofont, re.S))
-    ok(any(f"var({token})" in _tok_body for token in ("--saffron", "--teal", "--paper", "--cream")),
+    # A nested region carries no fill of its own — it is marked by the teal-leaning
+    # hairline — so the token list has to cover the tints as well as the surfaces.
+    ok(any(f"var({token})" in _tok_body for token in
+           ("--saffron", "--teal", "--paper", "--cream", "--teal-mid", "--teal-soft",
+            "--teal-wash", "--line", "--saffron-soft")),
        f"{_sel} must use a shared palette token")
 # --saffron-soft is too faint to carry a resting edge; it remains fine for fills.
 ok("border-left:2px solid var(--saffron-soft)" not in idx
@@ -180,15 +184,22 @@ ok("--danger-soft" in idx and "--on-danger" in idx,
 
 # --------------------------------------- the question screen must not be bland
 # Options were --paper on a --paper card with no band, so every boundary
-# vanished and the screen went flat white (owner 2026-09-01). The card is a
-# white sheet since 2026-12-30 (owner), like the theme stage: paper face,
-# the green prompt band inside it, options keeping --paper with border and
-# shadow to lift off the sheet.
+_FADE = ("linear-gradient(180deg, var(--teal-soft) 0%, "
+         "var(--teal-soft) 34%, var(--cream) 100%)")
+# Read whole rules: selector and body. A selector declared several times (or
+# sharing a selector list, as .lr-qbox does with the other sheets in
+# 55-green-surfaces) cannot be found by matching "<selector>{" alone.
+_RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
+def _fades(sel):
+    return any(_FADE in body and sel in sels for sels, body in _RULE.findall(idx))
+
+# vanished and the screen went flat (owner 2026-09-01). It was a white sheet
+# for a while; it carries the book glow outside, so since 2026-12-30 (owner) it
+# fades into the page inside like every other glowing box. Options keep --paper
+# with border and shadow to lift off it.
 # Aggregate every .lr-qbox block: the foundation book-pages registry carries
 # a bare ".lr-qbox{ position:relative; }" that a first-match search would hit.
-_qb = " ".join(re.findall(r"\.lr-qbox\{[^}]*\}", idx_nofont, re.S))
-ok(bool(_qb) and "var(--paper)" in _qb,
-   "the question card must be the white sheet under its options")
+ok(_fades(".lr-qbox"), "the question card must fade into the page, not paint paper")
 _op = re.search(r"\.lr-opt\{[^}]*\}", idx_nofont, re.S)
 ok(_op is not None and "box-shadow" in _op.group(0),
    "options need a shadow to lift off the question card")
@@ -247,6 +258,9 @@ ok(_pls is not None and "color:var(--teal)" in _pls.group(0)
 
 # Learn exits and chapter-return navigation are exercised in browser_checks.py.
 # The drill's chrome must match the app's, or it reads as a bolted-on quiz.
+for _h in re.findall(r"\.lr-cta:hover\{([^}]*)\}", idx):
+    ok("background:var(--teal)" not in _h,
+       "an outlined CTA must not fill solid on hover — that is the pressed state")
 _cta = re.search(r"\.lr-cta\{[^}]*\}", idx_nofont, re.S)
 ok(_cta is not None, ".lr-cta must exist")
 if _cta:
@@ -305,8 +319,117 @@ if _lb and _tb:
 ok("background:var(--chip-hover)" in (_tb.group(1) if _tb else ""),
    "the theme button must share the language controls' hover wash")
 # the sun/moon glyph is stroke:currentColor, so its hover foreground must stay explicit
-ok("color:#FFF8EC" in (_tb.group(1) if _tb else ""),
-   "theme-btn hover must set a light foreground for its icon")
+# --hdr-ink is the cream that reads on the header. It is a token now because
+# the header stays dark in BOTH themes; the literal it replaced looked
+# theme-aware (it happens to equal --on-accent in light) but was really the one
+# colour that must not follow the theme (owner 2026-12-30).
+ok("color:var(--hdr-ink)" in (_tb.group(1) if _tb else ""),
+   "theme-btn hover must set the header cream (--hdr-ink) for its icon")
+
+# ---- a control inside the reader sheet owns no surface of its own -----------
+# Two owner reports (2026-12-30, from screenshots) were the SAME fault at two
+# sizes: a --paper block dropped into a green one. The word-gloss peek painted
+# --paper inside the --teal-wash word panel, and the A-/A+ pill painted --paper
+# between two outline-only neighbours in the sheet toolbar. Inside a green
+# surface a disclosure is marked by a rule and by content arriving, and a
+# control is marked by its hairline -- never by a change of surface, which reads
+# as a hole punched in the card.
+_wp = re.search(r"\.wpeek\{([^}]*)\}", idx)
+ok(_wp is not None and "--paper" not in _wp.group(1),
+   "the word-gloss peek must not paint --paper inside the green word panel")
+ok(".modal .size-ctl{ background:transparent; }" in idx,
+   "the sheet's A-/A+ pill must be a ghost control, not a white --paper island")
+
+# ...and the three buttons in that one row must answer a hover the same way.
+# The moon used to hover saffron-soft while the language control hovered
+# teal-soft, two buttons apart in the same row.
+_lang_hov = re.findall(r"\.m-lang-btn:hover\{([^}]*)\}", idx)
+_theme_hov = re.findall(r"\.reader-theme-btn:hover\{([^}]*)\}", idx)
+ok(any("--teal-soft" in h for h in _lang_hov)
+   and any("--teal-soft" in h for h in _theme_hov),
+   "the sheet's language and theme controls must share one hover (--teal-soft)")
+
+# The portal cards fade into the page the way the theme portrait does. A flat
+# green fill is the old look and one edit away in 55-green-surfaces.css, so pin
+# the gradient and, with it, the family the three of them belong to.
+_portal = re.findall(r"([^{}]*html \.grid\.sections > \.card[^{}]*)\{([^}]*)\}", idx)
+ok(any(_FADE in body for _, body in _portal),
+   "the three ways, the chapter list and the welcome day card must fade into the page")
+# The glow outside is what makes a box one of the family, so the fade inside
+# follows it: practice modes, the way's theme cards and the three learning
+# sheets. Repeated rows (.res-card, .res-passage, .mini) stay flat on purpose —
+# a gradient repeated down a column reads as a stripe, not as depth.
+for _g in (".pl-mode", ".th-flow .theme", ".lr-step", ".lr-qbox", ".lr-sheet",
+           ".lr-msheet"):
+    ok(_fades(_g), f"{_g} carries the book glow, so it must fade into the page")
+# ...and they must NOT also sit in the flat-green :is() lists. They did, and
+# :is() takes its strongest argument's specificity, so a 3-class member made the
+# whole rule beat the gradient while a 2-class member (.welcome .w-day) lost.
+# Presence is the invariant; specificity decides silently otherwise.
+ok(not re.search(r":is\([^)]*\.grid\.sections > \.card", idx),
+   "the portal cards must not also be in the flat-green :is() list")
+# The opened study guide is a disclosure, not a card: it takes a tint of the
+# surface it opens on. It painted --paper, i.e. a white sheet on the welcome page.
+_guide = " ".join(re.findall(r"\.welcome-guide\[open\]\{([^}]*)\}", idx))
+ok(bool(_guide) and "var(--paper)" not in _guide,
+   "the opened study guide must not paint paper")
+# Nested panels inside those sheets must not paint paper either — a white box
+# on a fading sheet is the same bug in a smaller size. --teal-wash sits between
+# the fade's stops, so it reads as a panel against either end.
+for _p in (".lr-ladder", ".lr-qsub", ".lr-split", ".lr-fb .nt"):
+    _rules = re.findall(re.escape(_p) + r"\{([^}]*)\}", idx)
+    ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
+       f"{_p} is a panel inside a fading sheet, so it must not paint paper")
+# The tiles inside those sheets are regions, not surfaces: they take the card's
+# own green and the hairline marks them. They painted --paper, which put nine
+# white rectangles inside one green card.
+for _t in (".lr-chip", ".lr-chip2"):
+    _rules = re.findall(re.escape(_t) + r"\{([^}]*)\}", idx)
+    ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
+       f"{_t} is a tile on a green card, so it must not paint paper")
+# A word and its meaning are one entry and share a line. Stacked, a two-word
+# speaker list filled a wide empty panel while the pada list below it stayed a
+# compact one — the two never looked like the same thing.
+_wrow = re.search(r"\.m-verse \.wrow\{([^}]*)\}", idx)
+ok(_wrow is not None and "display:flex" in _wrow.group(1),
+   "a word and its meaning must share a line")
+# ...and so do the verse sheet's two surfaces, for the same reason.
+for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
+    _rules = re.findall(_sel + r"([^}]*)\}", idx)
+    ok(any("linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, "
+           "var(--cream) 100%)" in r for r in _rules),
+       "the verse sheet's surfaces must fade into the page like the portal cards")
+# The expanded verse box wears the same book glow as every other card; without
+# it the sheet's biggest surface is the only one with a cold edge.
+ok(".m-verse-box-container.expanded-mode #verseContent.m-verse::before" in idx,
+   "the expanded verse box must carry the book glow, like every other card")
+
+# ---- a control owns no surface ---------------------------------------------
+# Owner 2026-12-30, four screenshots, one fault: a --paper pill on a green or
+# cream ground reads as a white sticker. It is invisible where it "works" (a
+# paper pill on a paper ground is the ground) and wrong everywhere else. A
+# control is marked by its hairline, its ink and its hover. A panel nested in a
+# green ground is the same story: the pāda card was the last --paper slab in the
+# verse sheet, a white page lying on a green field with a green well cut into it.
+for _ctl in (".tool-btn", ".lr-cta", ".lr-ghost", ".m-lang-btn",
+             ".reader-theme-btn", ".stage-btn", ".m-verse-back", ".pada-box",
+             ".verse-expand-hint", ".wb-btn", ".mode-seg", ".srch-chip",
+             ".bc-btn", ".size-ctl", ".stage-portrait"):
+    for _rule in re.finditer(r"(?<![\w-])" + re.escape(_ctl) + r"[^{}]*\{([^}]*)\}", idx):
+        ok("background:var(--paper)" not in _rule.group(1),
+           f"{_ctl} must not paint --paper — a paper pill on a green or cream "
+           f"ground is a white sticker")
+
+# The sheet's A-/A+ kept a saffron hover for months because its only hover rule
+# lived in 00-foundation while the row was themed in 50-reader-shell — and the
+# override written to fix it landed inside @media (hover:none), where no mouse
+# can reach it. One row, one hover: every .size-ctl hover rule must be teal, and
+# there must be at least one outside the touch block.
+_size_hover = [m for m in re.finditer(r"\.size-ctl button:hover[^{]*\{([^}]*)\}", idx)]
+ok(_size_hover, "the sheet's A-/A+ pill must declare a hover")
+for _rule in _size_hover:
+    ok("--saffron" not in _rule.group(1),
+       "the sheet's A-/A+ hover must be teal like the rest of its row, not saffron")
 
 # Phase 3.1: the "How would you like to receive this chapter?" caption is
 # removed — with only two modes (Verses / Learn) the tab strip speaks for

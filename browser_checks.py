@@ -983,7 +983,7 @@ def run(pw, url, offline_capable=False):
       return {row:e.classList.contains('is-press'), bg:s.backgroundColor, outline:s.outlineColor,
               portrait:ps.backgroundColor, transform:ps.transform, arrow:getComputedStyle(e.querySelector('.part-arrow')).opacity}; }""")
     ok(pressed['row'] and pressed['bg'] == colour('--teal-soft') and pressed['outline'] == colour('--saffron')
-       and pressed['portrait'] == colour('--paper') and pressed['transform'] == 'none' and pressed['arrow'] == '1',
+       and pressed['portrait'] == colour('--teal-soft') and pressed['transform'] == 'none' and pressed['arrow'] == '1',
        f"phone: pressing a verse highlights the row, not its theme card ({pressed})")
     touch.send('Input.dispatchTouchEvent', {'type':'touchCancel', 'touchPoints':[]}); pg.wait_for_timeout(250)
     ok(not row.evaluate("e => e.classList.contains('is-press') || e.closest('.stage-portrait').classList.contains('is-press')")
@@ -1312,7 +1312,7 @@ def run(pw, url, offline_capable=False):
         setLang(code);
         const c = expand();
         const hint = c?.querySelector('.pada-meanings-hint');
-        const spk = c?.querySelector(':scope > .spk-line');
+        const spk = c?.querySelector(':scope > .spk-box > .spk-line');
         const g = c?.querySelector('.pada-grid');
         const copy = document.querySelector('#modal .reader-copy');
         hints[code] = hint ? clean(hint) : null;
@@ -1980,7 +1980,19 @@ def run(pw, url, offline_capable=False):
        "refresh restores the Learn story quiz queue, chip order and partial answer")
 
     lp.evaluate("lrStory(0,2)")
-    lp.wait_for_selector(".lr-opt")
+    # Report what the page actually holds instead of dying on a bare timeout:
+    # the log is the only channel this suite has on a CI runner.
+    try:
+        lp.wait_for_selector(".lr-opt", timeout=30000)
+    except Exception:
+        diag = lp.evaluate("""() => ({view: (typeof state!=='undefined' ? state.view : null),
+          lrAt: (typeof state!=='undefined' ? JSON.stringify(state.lrAt||null) : null),
+          queue: (typeof LQ!=='undefined' && LQ ? LQ.length : null),
+          opts: document.querySelectorAll('.lr-opt').length,
+          qbox: !!document.querySelector('.lr-qbox'),
+          text: (document.querySelector('#view, .lrn') || document.body).innerText.slice(0,140)})""")
+        ok(False, f"the story quiz renders its options ({diag})")
+        raise
     lp.evaluate("(()=>{const i=LQ[LQi].opts.findIndex(o=>!o.ok);document.querySelectorAll('.lr-opt')[i].click()})()")
     lp.wait_for_selector(".lr-opt.wrong")
     wrong_before = lp.evaluate("""() => ({queue:LQ.map(x=>x.qid), index:LQi, misses:LQmiss,
@@ -2625,7 +2637,12 @@ def run(pw, url, offline_capable=False):
                     ("showChapter(1,0)", ".stage-part", "row"),
                     ("showPlay('practice')", ".pl-mode", "card"),
                     ("showLearn(1)", ".lr-chip", "card"),
-                    ("showLearn(1)", ".lr-cta", "button"),
+                    # A .lr-cta was classified as a "button", whose house hover
+                    # filled it solid teal. That is exactly what reads as already
+                    # pressed (owner 2026-12-30): an outlined control warms its
+                    # edge and takes a tint, like every other row and card. The
+                    # solid fill is the press, and lives on :active.
+                    ("showLearn(1)", ".lr-cta", "card"),
                 ]:
                     q.mouse.move(0, 0)
                     q.evaluate(view_js); q.wait_for_selector(selector, timeout=15000)
@@ -2640,7 +2657,10 @@ def run(pw, url, offline_capable=False):
                     resting_bg = item.evaluate("e => getComputedStyle(e).backgroundColor")
                     item.hover(); q.wait_for_timeout(250)
                     style = item.evaluate("e => { const s = getComputedStyle(e); return {bg:s.backgroundColor, border:s.borderTopColor, outline:s.outlineColor, transform:s.transform}; }")
-                    hover_green = 'rgb(32, 55, 46)' if dark else 'rgb(207, 224, 212)'
+                    # --teal-hover, read from the page: it used to be this literal
+                    # rgb pair, so a palette change would have failed here for the
+                    # wrong reason (owner 2026-12-30).
+                    hover_green = colour('--teal-hover', q)
                     if kind == "button":
                         consistent = style['bg'] == colour('--teal', q) and style['border'] == colour('--teal', q)
                     else:
@@ -2656,8 +2676,12 @@ def run(pw, url, offline_capable=False):
                         summary_rest = summary.evaluate('e => getComputedStyle(e).backgroundColor')
                         summary.hover(); q.wait_for_timeout(250)
                         summary_hover = summary.evaluate('e => getComputedStyle(e).backgroundColor')
-                        ok(portrait['bg'] == colour('--paper', q) and portrait['cursor'] == 'default'
-                           and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--paper', q)
+                        # The portrait used to be a --paper card; it fades from
+                        # --teal-soft into --cream now (owner 2026-12-30), so its
+                        # base colour is teal-soft. Neutral still means "a verse
+                        # press must not recolour it".
+                        ok(portrait['bg'] == colour('--teal-soft', q) and portrait['cursor'] == 'default'
+                           and idle['left'] == idle['top'] == colour('--line', q) and idle['width'] == '1px' and idle['bg'] == colour('--teal-soft', q)
                            and summary_rest == colour('--teal-soft', q) and summary_hover == hover_green,
                            f"{'dark' if dark else 'light'} portrait stays neutral; theme and verse respond independently")
         assert_clean(q, responsive_errors,

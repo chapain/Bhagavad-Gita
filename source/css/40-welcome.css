@@ -39,7 +39,7 @@
     font-weight:700; cursor:pointer; }
   .welcome-guide summary::marker{ color:var(--saffron-text); }
   @media (hover:hover){ .welcome-guide summary:hover{ background:var(--teal-soft); } }
-  .welcome-guide[open]{ padding:4px 16px 12px; background:var(--paper); text-align:left;
+  .welcome-guide[open]{ padding:4px 16px 12px; background:var(--teal-wash); text-align:left;
     border:1px solid var(--line); border-radius:12px; }
   .welcome-guide[open] summary{ margin:0; }
   .welcome-guide ol{ margin:6px 0 0; padding-left:24px; color:var(--ink-soft);

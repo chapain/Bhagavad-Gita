@@ -1,61 +1,92 @@
   /* The quiet green previously reserved for hover now belongs to the main
      light-theme surfaces. The page and verse list remain paper, so the green
-     has room to breathe. Dark mode follows with its own muted green. */
-  html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
-    .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+     has room to breathe. Dark mode follows with its own muted green.
+     The deeper hover green is --teal-hover, a real token. It used to be the
+     literal #CFE0D4 here — 1 ΔE from --teal-soft, i.e. an invisible hand-mix
+     that the comment beside it nonetheless quoted a contrast ratio for, and
+     that nobody could find by searching for a token name. */
+  html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini){
     background:var(--teal-soft);
   }
   /* A small deepening plus the saffron edge is enough to signal interaction;
      the chosen green retains 4.56:1 contrast with the small saffron text. */
   @media (hover:hover){
-    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
-      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
-      background:#CFE0D4;
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):hover{
+      background:var(--teal-hover);
     }
   }
   @media (hover:none){
     /* Neutralize sticky simulated hover before applying the live press. */
-    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
-      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-soft);
     }
-    html:not([data-theme="dark"]) :is(.grid.sections > .card, .grid.chapters > .card,
-      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
-      background:#CFE0D4;
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):is(:active,.is-press){
+      background:var(--teal-hover);
     }
   }
 
   /* Dark mode uses the same hierarchy, with a muted green resting surface
      and a subtle deeper shift on hover or press. The warm page and verse list remain neutral. */
-  html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
-    .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+  html[data-theme="dark"] :is(.stage-summary, .res-card, .mini){
     background:var(--teal-soft);
   }
   @media (hover:hover){
-    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
-      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
-      background:#20372E;
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):hover{
+      background:var(--teal-hover);
     }
   }
   @media (hover:none){
-    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
-      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-soft);
     }
-    html[data-theme="dark"] :is(.grid.sections > .card, .grid.chapters > .card,
-      .welcome .w-day, .stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
-      background:#20372E;
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):is(:active,.is-press){
+      background:var(--teal-hover);
     }
   }
 
-  /* The whole śloka is a doorway to its pādas; translations remain on paper.
-     Its fill is stable, while the saffron edge signals hover or touch. */
-  .m-whole-verse{ background:var(--teal-soft); }
-  .m-whole-verse .verse-expand-hint{ background:var(--paper); }
+  /* Owner 2026-12-30: the portal cards — the three ways, the chapter list and
+     the welcome day card — take the theme portrait's treatment: green held over
+     the heading, then faded into the page by the bottom, so a column of them
+     reads as one family rather than as plates. The end stop is opaque (--cream)
+     because the book glow sits at z-index:-1 behind every .card and would
+     otherwise show through the fade.
+     Deliberately NOT here: repeated list rows — search results and the small
+     verse cards — because a gradient repeated down a column reads as a stripe,
+     not as depth; and the portrait's own summary strip, which sits inside that
+     card's fade and would become a lighter panel on it. */
+  html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
+  html .pl-mode, html .th-flow .theme, html .lr-step{
+    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
   @media (hover:hover){
-    .m-whole-verse:hover{ border-color:var(--saffron); background:var(--teal-soft); }
+    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
+    html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
+      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
   }
   @media (hover:none){
-    .m-whole-verse:hover{ border-color:var(--line); background:var(--teal-soft); }
+    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
+    html .pl-mode:hover, html .th-flow .theme:hover, html .lr-step:not(.done):hover{
+      background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+    html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
+    html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
+    html .th-flow .theme:is(:active,.is-press), html .lr-step:not(.done):is(:active,.is-press){
+      background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); background-color:var(--teal-hover); }
+  }
+
+  /* The learn and practise sheets carry the book glow, so they carry the fade
+     (owner 2026-12-30). The recite sheet was flat --teal-wash because full mint
+     was too much green for a long read; a fade answers that better than a plate. */
+  .lr-qbox, .lr-sheet, .lr-msheet{
+    background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+
+  /* The whole śloka is a doorway to its pādas; translations remain on paper.
+     Its fill is stable, while the saffron edge signals hover or touch. */
+  /* The verse sheet's two surfaces take the same fade (owner 2026-12-30). */
+  .m-whole-verse{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+  .m-whole-verse .verse-expand-hint{ background:var(--teal-wash); }
+  @media (hover:hover){
+    .m-whole-verse:hover{ border-color:var(--saffron); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
+  }
+  @media (hover:none){
+    .m-whole-verse:hover{ border-color:var(--line); background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); background-color:var(--teal-soft); }
     .m-whole-verse:is(:active,.is-press){ border-color:var(--saffron); }
   }

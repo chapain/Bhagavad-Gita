@@ -22,11 +22,12 @@ It runs, in order:
         and words printed twice in a row; आ-form advice printed, never blocking
     2d. source/check_seo.py   sitemap + robots proof (local; add --live to fetch the site)
     2e. source/check_site_health.py  chapter pages, CSS vars, og tags, SW, a11y
+    2e2. source/check_palette.py  one palette: app, static pages, manifest, icons
     2f. source/audit_titles.py  every title/desc against its own verse
     2g. source/check_study_structure.py  approved story maps and verse titles
     2h. tests/  mutation/regression checks for canonical chapter schema, study
         structure and translations (including checker failure proofs)
-    3. run_gita_app.js        980 assertions on the compact built document (needs node)
+    3. run_gita_app.js        981 assertions on the compact built document (needs node)
     3a. tests/test_progress_maps.js  saved-learning map migration (needs node)
     3b. tests/test_learn_restore_map.js  a saved learn position is only replayed
         under the theme map it was saved with (needs node)
@@ -124,6 +125,12 @@ def main():
     # The generated CHAPTER pages, the CSS and the <head> block — the parts no
     # other suite reads. Every assertion here is a fault that actually shipped.
     ok &= run([PY, "check_site_health.py"], SRC, "site health", tail=6)
+
+    # ONE PALETTE. The app, the 18 chapter pages, the method page, the 404 page,
+    # the manifest, the meta theme-color and the PWA icons must all resolve to the
+    # tokens in source/css/00-foundation.css. Before this existed they were four
+    # hand-maintained palettes, and the icon was a different colour from the app.
+    ok &= run([PY, "check_palette.py"], SRC, "one palette", tail=8)
 
     # Titles and descriptions read against the verses they represent. Blocks
     # only on possessive inversion (the 1.10 class, zero false positives);

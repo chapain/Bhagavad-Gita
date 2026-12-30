@@ -10,19 +10,21 @@
      mirror .tool-btn / .tool-btn.primary exactly — same padding, weight, size
      and hover — so a button here behaves like a button anywhere else. */
   /* Owner 2026-11-30: the filled saffron pill "may go" — Learn by heart now
-     speaks the house button grammar (.back-top / .tool-btn): paper, hairline,
-     teal ink, the door warming to saffron on hover. Saffron stays on numbers
-     and the 2px leading hairline, where the house idiom puts it. */
-  .lr-cta{ background:var(--paper); border:1px solid var(--teal); color:var(--teal);
-           font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;
-           transition:.15s; box-shadow:0 1px 2px rgba(var(--shadow),.05);}
-  @media (hover:hover){
-    .lr-cta:hover{ background:var(--teal); border-color:var(--teal); color:var(--on-accent);}
-  }
+     speaks the house button grammar: hairline, teal ink, the door warming on
+     hover; saffron stays on numbers. Owner 2026-12-30: the sheet turned
+     --teal-wash and the "paper" of that grammar became a white island in the
+     green, so a button's fill is the surface behind it and the secondary's
+     edge is transparent at rest (--line on green is 1.1:1) — the .on /
+     :active rules recolour it, and now have a ring to paint into. */
+  .lr-cta{ background:transparent; border:1px solid var(--teal); color:var(--teal); transition:.15s;
+           font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px; cursor:pointer;}
+  /* Hover warms the edge; filling solid is the PRESSED state everywhere else. */
+  @media (hover:hover){ .lr-cta:hover{ background:var(--teal-soft); border-color:var(--saffron); } }
+  .lr-cta:active{ background:var(--teal); border-color:var(--teal); color:var(--on-accent); }
   .lr-cta:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
-  .lr-ghost{ background:var(--paper); border:1px solid var(--line); color:var(--teal);
+  .lr-ghost{ background:transparent; border:1px solid transparent; color:var(--teal);
              font-weight:700; font-size:.85rem; padding:8px 16px; border-radius:999px;
-             cursor:pointer; transition:.15s; box-shadow:0 1px 2px rgba(var(--shadow),.05);}
+             cursor:pointer; transition:.15s;}
   @media (hover:hover){ .lr-ghost:hover:not(:disabled){ border-color:var(--saffron); background:var(--teal-soft);} }
   .lr-ghost:disabled{ opacity:.35; cursor:default;}
   .lr-ghost:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
@@ -69,12 +71,16 @@
   .lr-body p{ margin:0 0 11px; color:var(--ink-soft); font-size:.88rem; line-height:1.55;}
 
   .lr-grid{ display:grid; gap:8px; grid-template-columns:repeat(auto-fill,minmax(196px,1fr));}
+  /* A tile on a green card is a region, not a surface: it takes the card's green
+     and the hairline marks it (it painted --paper, nine white rectangles). */
   .lr-chip{ display:flex; align-items:center; gap:9px; text-align:left; padding:10px 12px;
-            border-radius:12px; background:var(--paper); border:1px solid var(--line);
-                        cursor:pointer; font-family:inherit; transition:.15s;}
+            border-radius:12px; background:transparent; cursor:pointer; font-family:inherit;
+            border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); transition:.15s;}
   @media (hover:hover){ .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-soft);} }
   .lr-chip:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
-  .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal); background:var(--teal-soft);}
+  /* Hover is the house hover (--teal-soft behind a saffron edge); done sinks
+     to a deeper teal so a finished tile still reads on the card's green. */
+  .lr-chip.ok{ border-color:var(--teal); border-left-color:var(--teal); background:color-mix(in srgb, var(--teal-soft) 70%, var(--teal));}
   .lr-chip .n{ flex:0 0 22px; height:22px; border-radius:50%; display:grid; place-items:center;
                background:var(--saffron-soft); font-size:.72rem;
                color:var(--saffron-text); font-variant-numeric:tabular-nums;}
@@ -93,8 +99,6 @@
      nothing in Learn floats on the bare page any longer */
   .lr-sheet, .lr-msheet{ border:1px solid var(--line); border-radius:16px;
              padding:18px 20px 20px; }
-  .lr-sheet{ background:var(--teal-wash); } /* full mint was too much green for a long read (owner 2026-12-30) */
-  .lr-msheet{ background:var(--paper); }
   /* the meet screen's head wears the portrait's green band (owner 2026-12-30):
      kicker, theme title and verse number on teal-soft, ladder/quarters below */
   .lr-meethead{ background:var(--teal-soft); border-radius:12px; padding:16px 18px 10px; margin-bottom:14px; }
@@ -185,7 +189,7 @@
      green prompt band inside it, and paper options lifted by border and
      shadow. It rested on --cream before (owner 2026-09-01), then briefly
      on chapter-list green — the white sheet won for consistency. */
-  .lr-qbox{ padding:18px; border-radius:16px; background:var(--paper);
+  .lr-qbox{ padding:18px; border-radius:16px;
             border:1px solid var(--line);}
   /* the prompt wears the theme portrait's green band (owner 2026-12-30):
      the loudest thing on the screen, marked as the prompt rather than
@@ -195,11 +199,11 @@
             color:var(--ink);}
   .pl-head{ margin:6px 0 14px !important; color:var(--saffron-text) !important;
             font-weight:700;}
-  .lr-qsub{ margin-top:10px; padding:12px 14px; border-radius:10px; background:var(--paper);
+  .lr-qsub{ margin-top:10px; padding:12px 14px; border-radius:10px; background:var(--teal-wash);
             border:1px solid var(--line); color:var(--ink-soft); font-size:.92rem; line-height:1.6;}
   .lr-qsub.dv{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.1rem;
                color:var(--teal-mid); -webkit-text-fill-color:var(--teal-mid);}
-  .lr-split{ margin-top:11px; padding:14px; border-radius:10px; background:var(--paper);
+  .lr-split{ margin-top:11px; padding:14px; border-radius:10px; background:var(--teal-wash);
              border:1px solid var(--line); display:flex; flex-wrap:wrap; gap:7px;
              align-items:center; justify-content:center;}
   .lr-tok{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.1rem;
@@ -279,7 +283,7 @@
   .lr-mbtn:disabled{ cursor:default; }
   @media (max-width:640px){ .lr-match{ grid-template-columns:minmax(72px,26%) 1fr; } }
   .lr-chips{ display:flex; flex-wrap:wrap; gap:8px;}
-  .lr-chip2{ padding:11px 15px; border-radius:12px; background:var(--paper);
+  .lr-chip2{ padding:11px 15px; border-radius:12px; background:transparent;
              border:1px solid var(--line);              cursor:pointer; font-family:inherit; color:var(--ink);
              font-size:.87rem; text-align:left; max-width:100%; transition:.15s;
              min-height:44px;}
@@ -307,7 +311,7 @@
   .lr-fb{ margin-top:14px;}
   .lr-fb .good{ color:var(--teal); font-weight:700; font-size:.92rem;}
   .lr-fb .bad{ color:var(--saffron-text); font-weight:700; font-size:.92rem;}
-  .lr-fb .nt{ margin:10px 0 13px; padding:12px 14px; border-radius:10px; background:var(--paper);
+  .lr-fb .nt{ margin:10px 0 13px; padding:12px 14px; border-radius:10px; background:var(--teal-wash);
               border:1px solid var(--line); color:var(--ink-soft); font-size:.88rem; line-height:1.6;}
 
   /* the seal screen earns a teal wash — this is the one moment of arrival */
@@ -325,9 +329,9 @@
   .lr-finis .lr-all{ color:var(--saffron-text); font-weight:700;}
   .lr-finis .lr-cta,.lr-finis .lr-ghost{ margin:5px;}
 
-
-  .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px;
-              background:var(--paper); border:1px solid var(--line); }
+  /* Nested panels take --teal-wash: between the fade's stops, so it reads as a
+     panel against the green top and the page-coloured bottom alike. */
+  .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px; background:var(--teal-wash); border:1px solid var(--line); }
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
            background:var(--paper); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }

@@ -1,0 +1,420 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colour audit — Bhagavad Gita study edition</title>
+<style>
+
+:root{--paper:#FAFAF6;--page:#E8EEE9;--ink:#2A2118;--soft:#5C5142;--line:#D9DED5;
+  --teal:#1A5648;--saffron:#E8912C;--stext:#875519;--ssoft:#FBE3C0;--flag:#9E2B1E;--flagbg:#FBEDEA;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif;
+  -webkit-font-smoothing:antialiased;padding:0 0 80px}
+.lay{max-width:1000px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(115deg,#123829,#194532);color:#CDE2DA;padding:34px 0 30px;
+  border-bottom:2px solid #B87F3A}
+header .lay{display:block}
+.om{color:#F2B85F;font-size:1.5rem;line-height:1}
+h1{font-size:1.7rem;font-weight:400;color:#FFF8EC;margin:8px 0 6px}
+header p{color:#CDE2DA;font-size:.92rem;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:26px 0 8px}
+.stat{background:var(--paper);padding:16px 18px}
+.stat b{display:block;font:700 1.9rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--teal);
+  font-variant-numeric:tabular-nums}
+.stat.bad b{color:var(--flag)}
+.stat span{display:block;margin-top:6px;font:600 .72rem/1.35 system-ui,sans-serif;color:var(--soft);
+  text-transform:uppercase;letter-spacing:.06em}
+h2{font:400 1.35rem/1.3 Georgia,serif;color:var(--teal);margin:52px 0 4px;padding-top:22px;
+  border-top:1px solid var(--line)}
+h2 small{display:block;font:400 .85rem/1.5 system-ui,sans-serif;color:var(--soft);margin-top:6px;letter-spacing:0}
+h3{font:700 .78rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--stext);
+  margin:26px 0 10px}
+table{width:100%;border-collapse:collapse;font:400 .82rem/1.4 system-ui,sans-serif;background:var(--paper);
+  border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font:700 .68rem/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--soft);
+  background:#E9ECE5}
+tr:last-child td{border-bottom:0}
+td code{font:600 .76rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--soft);
+  font-variant-numeric:tabular-nums}
+td.none{color:#A79A80;text-align:center}
+.sw{display:inline-block;width:20px;height:20px;border-radius:5px;vertical-align:-6px;margin-right:7px;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.16)}
+.chip{display:inline-flex;align-items:center;gap:0;padding:4px 10px 4px 5px;border-radius:8px;
+  border:1px solid transparent;font:600 .74rem/1 ui-monospace,Menlo,monospace;letter-spacing:.02em;
+  min-width:82px;justify-content:center}
+.chip i{display:block;width:0}
+.tokgrid{display:grid;grid-template-columns:1fr;gap:0;background:var(--paper);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden}
+.tokrow{display:grid;grid-template-columns:190px 1fr 1fr 1fr;gap:10px;align-items:center;
+  padding:7px 12px;border-bottom:1px solid var(--line)}
+.tokrow:last-child{border-bottom:0}
+.tokrow.head{background:#E9ECE5}
+.tokrow.head span{font:700 .66rem/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;
+  color:var(--soft)}
+.tokname{font:600 .78rem/1.3 ui-monospace,Menlo,monospace;color:var(--teal)}
+.tokname.dead{color:var(--flag);text-decoration:line-through}
+.toknote{font:400 .74rem/1.35 system-ui,sans-serif;color:var(--soft)}
+.dash{color:#B4A992;font-size:.8rem;padding-left:6px}
+.dup{display:inline-block;margin-left:6px;font:700 .6rem/1 system-ui,sans-serif;color:var(--flag);
+  background:var(--flagbg);border-radius:4px;padding:2px 4px;vertical-align:2px;letter-spacing:.04em}
+.cards{display:grid;gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--line);
+  border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:64px 1fr;gap:16px}
+.card.high{border-left-color:var(--flag)}
+.card.med{border-left-color:var(--saffron)}
+.card.low{border-left-color:#B87F3A}
+.big{width:64px;height:64px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.card h4{font:600 1.02rem/1.35 Georgia,serif;color:var(--ink);margin:0 0 4px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}
+.meta code{font:700 .78rem/1 ui-monospace,Menlo,monospace;background:#EBE7E1;border-radius:5px;padding:4px 6px;
+  color:var(--ink)}
+.de{font:700 .72rem/1 system-ui,sans-serif;color:var(--flag);background:var(--flagbg);border-radius:5px;
+  padding:4px 6px}
+.hue{font:600 .72rem/1 system-ui,sans-serif;color:var(--soft)}
+.card p{font:.88rem/1.6 system-ui,sans-serif;color:var(--ink);margin:0 0 6px}
+.card p.where{font:400 .74rem/1.5 ui-monospace,Menlo,monospace;color:var(--soft);margin:0}
+ul.plain{list-style:none;display:grid;gap:8px;font:.86rem/1.55 system-ui,sans-serif;color:var(--ink)}
+ul.plain li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 14px}
+ul.plain code{font:600 .78rem/1 ui-monospace,Menlo,monospace;color:var(--stext);background:var(--ssoft);
+  padding:2px 5px;border-radius:4px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font:600 .72rem/1 system-ui,sans-serif;color:var(--soft);
+  margin:14px 0 0}
+.legend b{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:0}
+.note{font:.8rem/1.6 system-ui,sans-serif;color:var(--soft);margin-top:14px;max-width:78ch}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);font:.76rem/1.6 system-ui,sans-serif;
+  color:var(--soft)}
+@media(max-width:720px){
+ .tokrow{grid-template-columns:1fr 1fr;row-gap:2px}
+ .tokrow .toknote{grid-column:1/-1}
+ .tokrow.head{display:none}
+ .card{grid-template-columns:1fr}
+ table{font-size:.74rem}
+ th,td{padding:6px 7px}
+}
+
+
+.tag-tok{font:600 .62rem/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--teal);background:#D2E2D7;border-radius:4px;padding:3px 5px;white-space:nowrap}
+.tag-de{font:700 .66rem/1 system-ui,sans-serif;color:var(--flag);background:var(--flagbg);
+  border-radius:4px;padding:3px 5px;white-space:nowrap}
+td.arrow{color:#B4A992;text-align:center;padding:0}
+code.tok{color:var(--teal);background:#E9ECE5;padding:2px 5px;border-radius:4px}
+td.small{font-size:.72rem;color:var(--soft);line-height:1.4}
+.resolved{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--teal);
+  border-radius:12px;padding:14px 18px;margin:0 0 18px}
+.resolved p{font:.86rem/1.65 system-ui,sans-serif;color:var(--ink)}
+.resolved code{font:600 .78rem/1 ui-monospace,Menlo,monospace;color:var(--teal);background:#E9ECE5;
+  padding:2px 5px;border-radius:4px}
+table.chg th{width:24%}
+#fixed{border-top:0;padding-top:0}
+</style></head><body>
+<header><div class="lay"><div class="om">ॐ</div><h1>Colour audit</h1>
+<p>Every colour literal in the shipped site, resolved against the palette it is supposed to belong to. Measured in CIEDE2000-free ΔE76 (Lab Euclidean) — under ~2 is invisible, over ~10 is a different colour.</p></div></header>
+<div class="lay">
+<div class="stats">
+<div class="stat"><b>29</b><span>named tokens</span></div>
+<div class="stat"><b>50</b><span>token values · both themes</span></div>
+<div class="stat"><b>69</b><span>distinct colours in code</span></div>
+<div class="stat bad"><b>19</b><span>of those, outside the tokens</span></div>
+<div class="stat bad"><b>4</b><span>separate page palettes</span></div>
+<div class="stat bad"><b>+1</b><span>in the icons only</span></div>
+</div>
+<div class="legend"><span><b style="background:#E8912C"></b>saffron family</span><span><b style="background:#1A5648"></b>teal family</span><span><b style="background:#5C5142"></b>neutral / ink</span><span><b style="background:#9E2B1E"></b>flagged</span></div>
+
+<h2 id="fixed">0 · Fixed — 2026-12-30<small>Every item below is now generated from
+<code>source/css/00-foundation.css</code> and asserted by <code>source/check_palette.py</code>,
+which fails the build if any surface drifts again.</small></h2>
+<div class="resolved">
+  <p><b>The single palette is real now.</b> <code>source/palette.py</code> parses the two token
+  blocks and <code>build_gita.py</code> writes the <code>:root</code> of <code>chapter.css</code>,
+  <code>method/index.html</code> and <code>404.html</code> from them. The static pages name their
+  colours by <em>role</em> (<code>--page</code>, <code>--card</code>, <code>--accent</code>) instead
+  of borrowing the app's <code>--paper</code>/<code>--cream</code> split, which meant the opposite
+  thing on each side. The PWA icons are recoloured from <code>--teal</code> by
+  <code>source/make_icons.py</code>, which is idempotent.</p>
+</div>
+<table class="chg">
+  <thead><tr><th>what</th><th>before</th><th></th><th>after</th><th>now</th><th>note</th><th></th></tr></thead>
+  <tbody>
+<tr>
+      <th scope="row">App icon ground</th>
+      <td><span class="sw" style="background:#0F4C5C"></span><code>#0F4C5C</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#1A5648"></span><code>#1A5648</code></td>
+      <td><code class="tok">--teal</code></td>
+      <td class="small">all 8 icons + the OG card gradient</td>
+      <td><span class="tag-de">ΔE 20</span></td>
+    </tr>
+<tr>
+      <th scope="row">OG card ground</th>
+      <td><span class="sw" style="background:#145265"></span><code>#145265</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#1A5648"></span><code>#1A5648</code></td>
+      <td><code class="tok">--teal</code></td>
+      <td class="small">gradient kept, recoloured onto the family</td>
+      <td><span class="tag-de">ΔE 22</span></td>
+    </tr>
+<tr>
+      <th scope="row">404 page ground</th>
+      <td><span class="sw" style="background:#FFF8EC"></span><code>#FFF8EC</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#E8EEE9"></span><code>#E8EEE9</code></td>
+      <td><code class="tok">--cream</code></td>
+      <td class="small">was the "text on a dark fill" cream</td>
+      <td><span class="tag-de">ΔE 7</span></td>
+    </tr>
+<tr>
+      <th scope="row">404 + method saffron</th>
+      <td><span class="sw" style="background:#B45A24"></span><code>#B45A24</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#E8912C"></span><code>#E8912C</code></td>
+      <td><code class="tok">--saffron</code></td>
+      <td class="small">two pages had their own orange</td>
+      <td><span class="tag-de">ΔE 27</span></td>
+    </tr>
+<tr>
+      <th scope="row">method dark saffron</th>
+      <td><span class="sw" style="background:#DE8F52"></span><code>#DE8F52</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#E1953A"></span><code>#E1953A</code></td>
+      <td><code class="tok">dark --saffron</code></td>
+      <td class="small">third saffron retired</td>
+      <td><span class="tag-de">ΔE 14</span></td>
+    </tr>
+<tr>
+      <th scope="row">chapter + method page ground</th>
+      <td><span class="sw" style="background:#F1F1EB"></span><code>#F1F1EB</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#E8EEE9"></span><code>#E8EEE9</code></td>
+      <td><code class="tok">--cream</code></td>
+      <td class="small">no separate paper</td>
+      <td><span class="tag-de">ΔE 3</span></td>
+    </tr>
+<tr>
+      <th scope="row">chapter dark ground</th>
+      <td><span class="sw" style="background:#16120D"></span><code>#16120D</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#28241F"></span><code>#28241F</code></td>
+      <td><code class="tok">dark --cream</code></td>
+      <td class="small">dark mode no longer changes temperature</td>
+      <td><span class="tag-de">ΔE 9</span></td>
+    </tr>
+<tr>
+      <th scope="row">method dark ground</th>
+      <td><span class="sw" style="background:#1F1A14"></span><code>#1F1A14</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#28241F"></span><code>#28241F</code></td>
+      <td><code class="tok">dark --cream</code></td>
+      <td class="small"></td>
+      <td><span class="tag-de">ΔE 5</span></td>
+    </tr>
+<tr>
+      <th scope="row">chapter dark card</th>
+      <td><span class="sw" style="background:#201A13"></span><code>#201A13</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#373229"></span><code>#373229</code></td>
+      <td><code class="tok">dark --paper</code></td>
+      <td class="small"></td>
+      <td><span class="tag-de">ΔE 11</span></td>
+    </tr>
+<tr>
+      <th scope="row">method dark card</th>
+      <td><span class="sw" style="background:#262019"></span><code>#262019</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#373229"></span><code>#373229</code></td>
+      <td><code class="tok">dark --paper</code></td>
+      <td class="small"></td>
+      <td><span class="tag-de">ΔE 8</span></td>
+    </tr>
+<tr>
+      <th scope="row">method + 404 muted ink</th>
+      <td><span class="sw" style="background:#6B5D4F"></span><code>#6B5D4F</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#5C5142"></span><code>#5C5142</code></td>
+      <td><code class="tok">--ink-soft</code></td>
+      <td class="small">one secondary text colour</td>
+      <td><span class="tag-de">ΔE 6</span></td>
+    </tr>
+<tr>
+      <th scope="row">method page rule</th>
+      <td><span class="sw" style="background:#E6D8C2"></span><code>#E6D8C2</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#D9DED5"></span><code>#D9DED5</code></td>
+      <td><code class="tok">--line</code></td>
+      <td class="small"></td>
+      <td><span class="tag-de">ΔE 10</span></td>
+    </tr>
+<tr>
+      <th scope="row">method link colour</th>
+      <td><span class="sw" style="background:#8A4A1D"></span><code>#8A4A1D</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#875519"></span><code>#875519</code></td>
+      <td><code class="tok">--saffron-text</code></td>
+      <td class="small"></td>
+      <td><span class="tag-de">ΔE 9</span></td>
+    </tr>
+<tr>
+      <th scope="row">hover green (light)</th>
+      <td><span class="sw" style="background:#CFE0D4"></span><code>#CFE0D4</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#CFE0D4"></span><code>#CFE0D4</code></td>
+      <td><code class="tok">--teal-hover</code></td>
+      <td class="small">same value, now a findable token</td>
+      <td><span class="tag-tok">tokenised</span></td>
+    </tr>
+<tr>
+      <th scope="row">hover green (dark)</th>
+      <td><span class="sw" style="background:#20372E"></span><code>#20372E</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#20372E"></span><code>#20372E</code></td>
+      <td><code class="tok">dark --teal-hover</code></td>
+      <td class="small">same value, now a findable token</td>
+      <td><span class="tag-tok">tokenised</span></td>
+    </tr>
+<tr>
+      <th scope="row">modal scrim (light)</th>
+      <td><span class="sw" style="background:#0F2A34"></span><code>#0F2A34</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#123829"></span><code>#123829</code></td>
+      <td><code class="tok">--hdr-a family</code></td>
+      <td class="small">blue-black → warm green-black</td>
+      <td><span class="tag-de">ΔE 19</span></td>
+    </tr>
+<tr>
+      <th scope="row">modal scrim (dark)</th>
+      <td><span class="sw" style="background:#000000"></span><code>#000000</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#140F0C"></span><code>#140F0C</code></td>
+      <td><code class="tok">warm black</code></td>
+      <td class="small">no pure black</td>
+      <td><span class="tag-de">ΔE 5</span></td>
+    </tr>
+<tr>
+      <th scope="row">text on the wrong-answer red</th>
+      <td><span class="sw" style="background:#FFFFFF"></span><code>#FFFFFF</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#FFF8EC"></span><code>#FFF8EC</code></td>
+      <td><code class="tok">--on-danger</code></td>
+      <td class="small">no pure white</td>
+      <td><span class="tag-de">ΔE 7</span></td>
+    </tr>
+<tr>
+      <th scope="row">manifest splash ground</th>
+      <td><span class="sw" style="background:#F1F1EB"></span><code>#F1F1EB</code></td>
+      <td class="arrow">→</td>
+      <td><span class="sw" style="background:#E8EEE9"></span><code>#E8EEE9</code></td>
+      <td><code class="tok">--cream</code></td>
+      <td class="small">the ground the app actually paints</td>
+      <td><span class="tag-de">ΔE 3</span></td>
+    </tr>
+  </tbody>
+</table>
+<p class="note">Five new guards, all of which would have caught the original drift:
+a generated page must equal <code>palette.page_block()</code>; no hex may appear in a static
+page or an app stylesheet unless it <em>is</em> a token value (the <code>@media print</code>
+black/white pair is the one documented exception); every token must be referenced by a
+<code>var()</code> (that is how <code>--hdr-c</code> was found); the manifest and the
+<code>meta theme-color</code> mirror must equal their tokens; and every icon's modal ground
+must land on <code>--teal</code>.</p>
+
+<h2>1 · The system<small>29 tokens in <code>source/css/00-foundation.css</code>. This part is disciplined — one name per idea, overridden wholesale for dark.</small></h2>
+<div class="tokgrid"><div class="tokrow head"><span>token</span><span>light</span><span>dark</span><span>role</span></div>
+<div class="tokrow"><span class="tokname">--saffron</span><span><span class="chip" style="background:#E8912C;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#E8912C</span></span><span><span class="chip" style="background:#E1953A;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#E1953A</span></span><span class="toknote">brand orange: what you act on</span></div>
+<div class="tokrow"><span class="tokname">--saffron-dark</span><span><span class="chip" style="background:#C97A20;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#C97A20</span></span><span><span class="chip" style="background:#C8862F;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#C8862F</span></span><span class="toknote">pressed saffron</span></div>
+<div class="tokrow"><span class="tokname">--saffron-text</span><span><span class="chip" style="background:#875519;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#875519</span></span><span><span class="chip" style="background:#D0AA70;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#D0AA70</span></span><span class="toknote">saffron as small text</span></div>
+<div class="tokrow"><span class="tokname">--saffron-soft</span><span><span class="chip" style="background:#FBE3C0;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#FBE3C0</span></span><span><span class="chip" style="background:#43301A;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#43301A</span></span><span class="toknote">saffron wash / fill</span></div>
+<div class="tokrow"><span class="tokname">--saffron-line</span><span><span class="chip" style="background:#B87F3A;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#B87F3A</span></span><span><span class="chip" style="background:#8C6431;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#8C6431</span></span><span class="toknote">saffron hairline (header rule)</span></div>
+<div class="tokrow"><span class="tokname">--teal</span><span><span class="chip" style="background:#1A5648;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#1A5648</span></span><span><span class="chip" style="background:#8FBEB0;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#8FBEB0</span></span><span class="toknote">brand teal: what is already yours</span></div>
+<div class="tokrow"><span class="tokname">--teal-mid</span><span><span class="chip" style="background:#246756;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#246756</span></span><span><span class="chip" style="background:#A8D0C4;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#A8D0C4</span></span><span class="toknote">mid teal (player, progress)</span></div>
+<div class="tokrow"><span class="tokname">--teal-soft</span><span><span class="chip" style="background:#D2E2D7;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#D2E2D7</span></span><span><span class="chip" style="background:#2A4438;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#2A4438</span></span><span class="toknote">quiet green surface</span></div>
+<div class="tokrow"><span class="tokname">--teal-wash</span><span><span class="toknote">mixed from teal-soft</span></span><span><span class="toknote">mixed from teal-soft</span></span><span class="toknote">teal-soft thinned onto paper</span></div>
+<div class="tokrow"><span class="tokname">--cream</span><span><span class="chip" style="background:#E8EEE9;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#E8EEE9</span></span><span><span class="chip" style="background:#28241F;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#28241F</span></span><span class="toknote">THE PAGE GROUND</span></div>
+<div class="tokrow"><span class="tokname">--ink</span><span><span class="chip" style="background:#2A2118;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#2A2118</span></span><span><span class="chip" style="background:#F2EBDD;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#F2EBDD</span></span><span class="toknote">body text</span></div>
+<div class="tokrow"><span class="tokname">--ink-soft</span><span><span class="chip" style="background:#5C5142;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#5C5142</span></span><span><span class="chip" style="background:#D0CDC1;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#D0CDC1</span></span><span class="toknote">secondary text</span></div>
+<div class="tokrow"><span class="tokname">--paper</span><span><span class="chip" style="background:#FAFAF6;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#FAFAF6</span></span><span><span class="chip" style="background:#373229;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#373229</span></span><span class="toknote">THE CARD / SHEET</span></div>
+<div class="tokrow"><span class="tokname">--line</span><span><span class="chip" style="background:#D9DED5;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#D9DED5</span></span><span><span class="chip" style="background:#4A443A;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#4A443A</span></span><span class="toknote">hairline rule, borders</span></div>
+<div class="tokrow"><span class="tokname">--on-accent</span><span><span class="chip" style="background:#FFF8EC;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#FFF8EC</span></span><span><span class="chip" style="background:#1A1209;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#1A1209</span></span><span class="toknote">text on saffron/teal fills</span></div>
+<div class="tokrow"><span class="tokname">--on-saffron</span><span><span class="chip" style="background:#2A2118;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#2A2118</span></span><span><span class="chip" style="background:#1A1209;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#1A1209</span></span><span class="toknote">text on saffron</span></div>
+<div class="tokrow"><span class="tokname">--on-danger<span class="dup">PURE #FFF</span></span><span><span class="chip" style="background:#FFFFFF;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#FFFFFF</span></span><span><span class="chip" style="background:#1A1209;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#1A1209</span></span><span class="toknote">text on the wrong-answer red</span></div>
+<div class="tokrow"><span class="tokname">--hdr-a</span><span><span class="chip" style="background:#123829;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#123829</span></span><span><span class="chip" style="background:#0B211D;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#0B211D</span></span><span class="toknote">header gradient start</span></div>
+<div class="tokrow"><span class="tokname">--hdr-b</span><span><span class="chip" style="background:#194532;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#194532</span></span><span><span class="chip" style="background:#0C2822;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#0C2822</span></span><span class="toknote">header gradient end</span></div>
+<div class="tokrow"><span class="tokname dead">--hdr-c<span class="dup">DEAD</span></span><span><span class="chip" style="background:#2A806C;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#2A806C</span></span><span><span class="chip" style="background:#164338;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#164338</span></span><span class="toknote">DEAD — never referenced</span></div>
+<div class="tokrow"><span class="tokname">--hdr-sub</span><span><span class="chip" style="background:#CDE2DA;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#CDE2DA</span></span><span><span class="chip" style="background:#C5DDD4;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#C5DDD4</span></span><span class="toknote">header secondary text</span></div>
+<div class="tokrow"><span class="tokname">--hdr-saffron-text</span><span><span class="chip" style="background:#F2B85F;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#F2B85F</span></span><span><span class="chip" style="background:#F2B85F;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#F2B85F</span></span><span class="toknote">header saffron (ॐ, tag)</span></div>
+<div class="tokrow"><span class="tokname">--toolbar</span><span><span class="chip" style="background:#E9ECE5;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#E9ECE5</span></span><span><span class="chip" style="background:#302C25;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#302C25</span></span><span class="toknote">search bar ground</span></div>
+<div class="tokrow"><span class="tokname">--field</span><span><span class="chip" style="background:#FAFAF6;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#FAFAF6</span></span><span><span class="chip" style="background:#3A352C;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#3A352C</span></span><span class="toknote">input ground</span></div>
+<div class="tokrow"><span class="tokname">--muted</span><span><span class="chip" style="background:#6B6258;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#6B6258</span></span><span><span class="chip" style="background:#B9AE98;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#B9AE98</span></span><span class="toknote">muted label</span></div>
+<div class="tokrow"><span class="tokname">--muted-fill</span><span><span class="chip" style="background:#EBE7E1;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#EBE7E1</span></span><span><span class="chip" style="background:#403A31;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#403A31</span></span><span class="toknote">muted chip fill</span></div>
+<div class="tokrow"><span class="tokname">--focus</span><span><span class="chip" style="background:#875519;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#875519</span></span><span><span class="chip" style="background:#F2B85F;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#F2B85F</span></span><span class="toknote">focus ring</span></div>
+<div class="tokrow"><span class="tokname">--danger</span><span><span class="chip" style="background:#C0392B;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#C0392B</span></span><span><span class="chip" style="background:#E86B5C;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#E86B5C</span></span><span class="toknote">wrong answer</span></div>
+<div class="tokrow"><span class="tokname">--danger-soft</span><span><span class="chip" style="background:#FBE6E3;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#FBE6E3</span></span><span><span class="chip" style="background:#3A211C;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#3A211C</span></span><span class="toknote">wrong answer fill</span></div>
+<div class="tokrow"><span class="tokname">--lang-selected</span><span><span class="chip" style="background:#D2E2D7;color:#2A2118;border-color:rgba(0,0,0,.14)"><i></i>#D2E2D7</span></span><span><span class="chip" style="background:#294B3F;color:#FFF8EC;border-color:rgba(0,0,0,.14)"><i></i>#294B3F</span></span><span class="toknote">chosen language pill</span></div>
+</div>
+<p class="note"><b>50 values for 29 names.</b> Five names carry a value another name already owns: <code>--ink</code>=<code>--on-saffron</code> and <code>--teal-soft</code>=<code>--lang-selected</code> and <code>--paper</code>=<code>--field</code> in light; in dark <code>--on-accent</code>=<code>--on-saffron</code>=<code>--on-danger</code>. Not wrong, but it means a change to one lands in places its name does not admit.</p>
+<h2>2 · Same role, four surfaces<small>The app shell, the 18 crawler-facing chapter pages, the method page and the 404 page each keep their own copy of the palette. Here is the same role read across all four.</small></h2>
+<h3>Light</h3><table><thead><tr><th>role</th><th>app shell</th><th>chapter pages</th><th>method page</th><th>404</th></tr></thead><tbody>
+<tr><th scope="row">Page ground</th><td><span class="sw" style="background:#E8EEE9"></span><code>#E8EEE9</code></td><td><span class="sw" style="background:#F1F1EB"></span><code>#F1F1EB</code></td><td><span class="sw" style="background:#F1F1EB"></span><code>#F1F1EB</code></td><td><span class="sw" style="background:#FFF8EC"></span><code>#FFF8EC</code></td></tr>
+<tr><th scope="row">Card / sheet</th><td><span class="sw" style="background:#FAFAF6"></span><code>#FAFAF6</code></td><td><span class="sw" style="background:#FAFAF6"></span><code>#FAFAF6</code></td><td><span class="sw" style="background:#FAFAF6"></span><code>#FAFAF6</code></td><td class="none">—</td></tr>
+<tr><th scope="row">Body ink</th><td><span class="sw" style="background:#2A2118"></span><code>#2A2118</code></td><td><span class="sw" style="background:#2A2118"></span><code>#2A2118</code></td><td><span class="sw" style="background:#2A2118"></span><code>#2A2118</code></td><td><span class="sw" style="background:#2A2118"></span><code>#2A2118</code></td></tr>
+<tr><th scope="row">Muted ink</th><td><span class="sw" style="background:#5C5142"></span><code>#5C5142</code></td><td><span class="sw" style="background:#5C5142"></span><code>#5C5142</code></td><td><span class="sw" style="background:#6B5D4F"></span><code>#6B5D4F</code></td><td><span class="sw" style="background:#6B5D4F"></span><code>#6B5D4F</code></td></tr>
+<tr><th scope="row">Hairline</th><td><span class="sw" style="background:#D9DED5"></span><code>#D9DED5</code></td><td><span class="sw" style="background:#D9DED5"></span><code>#D9DED5</code></td><td><span class="sw" style="background:#E6D8C2"></span><code>#E6D8C2</code></td><td class="none">—</td></tr>
+<tr><th scope="row">Teal accent</th><td><span class="sw" style="background:#1A5648"></span><code>#1A5648</code></td><td><span class="sw" style="background:#1A5648"></span><code>#1A5648</code></td><td><span class="sw" style="background:#1A5648"></span><code>#1A5648</code></td><td><span class="sw" style="background:#1A5648"></span><code>#1A5648</code></td></tr>
+<tr><th scope="row">Saffron</th><td><span class="sw" style="background:#E8912C"></span><code>#E8912C</code></td><td><span class="sw" style="background:#E8912C"></span><code>#E8912C</code></td><td><span class="sw" style="background:#B45A24"></span><code>#B45A24</code></td><td><span class="sw" style="background:#B45A24"></span><code>#B45A24</code></td></tr>
+</tbody></table>
+<h3>Dark</h3><table><thead><tr><th>role</th><th>app shell</th><th>chapter pages</th><th>method page</th><th>404</th></tr></thead><tbody>
+<tr><th scope="row">Page ground</th><td><span class="sw" style="background:#28241F"></span><code>#28241F</code></td><td><span class="sw" style="background:#16120D"></span><code>#16120D</code></td><td><span class="sw" style="background:#1F1A14"></span><code>#1F1A14</code></td><td><span class="sw" style="background:#16120D"></span><code>#16120D</code></td></tr>
+<tr><th scope="row">Card / sheet</th><td><span class="sw" style="background:#373229"></span><code>#373229</code></td><td><span class="sw" style="background:#201A13"></span><code>#201A13</code></td><td><span class="sw" style="background:#262019"></span><code>#262019</code></td><td class="none">—</td></tr>
+<tr><th scope="row">Body ink</th><td><span class="sw" style="background:#F2EBDD"></span><code>#F2EBDD</code></td><td><span class="sw" style="background:#E9DCC3"></span><code>#E9DCC3</code></td><td><span class="sw" style="background:#EDE3D0"></span><code>#EDE3D0</code></td><td><span class="sw" style="background:#E9DCC3"></span><code>#E9DCC3</code></td></tr>
+<tr><th scope="row">Muted ink</th><td><span class="sw" style="background:#D0CDC1"></span><code>#D0CDC1</code></td><td><span class="sw" style="background:#A79A80"></span><code>#A79A80</code></td><td><span class="sw" style="background:#B0A28C"></span><code>#B0A28C</code></td><td><span class="sw" style="background:#A79A80"></span><code>#A79A80</code></td></tr>
+<tr><th scope="row">Hairline</th><td><span class="sw" style="background:#4A443A"></span><code>#4A443A</code></td><td><span class="sw" style="background:#382D20"></span><code>#382D20</code></td><td><span class="sw" style="background:#3A322A"></span><code>#3A322A</code></td><td class="none">—</td></tr>
+<tr><th scope="row">Teal accent</th><td><span class="sw" style="background:#8FBEB0"></span><code>#8FBEB0</code></td><td><span class="sw" style="background:#8FBEB0"></span><code>#8FBEB0</code></td><td><span class="sw" style="background:#8FBEB0"></span><code>#8FBEB0</code></td><td><span class="sw" style="background:#8FBEB0"></span><code>#8FBEB0</code></td></tr>
+<tr><th scope="row">Saffron</th><td><span class="sw" style="background:#E1953A"></span><code>#E1953A</code></td><td><span class="sw" style="background:#E1953A"></span><code>#E1953A</code></td><td><span class="sw" style="background:#DE8F52"></span><code>#DE8F52</code></td><td><span class="sw" style="background:#E1953A"></span><code>#E1953A</code></td></tr>
+</tbody></table>
+<p class="note">Read the “page ground” row downward: <b>four different papers</b> in light, <b>three</b> in dark, and the app’s own <code>--paper</code> is not among them — in the app, <code>--paper</code> is the card and <code>--cream</code> is the page. In <code>chapter.css</code> the same two names mean the opposite thing. That inverted naming is the root cause; every other drift here is downstream of it.</p>
+<p class="note"><b>Knock-on:</b> <code>manifest.webmanifest</code> sets <code>background_color:#F1F1EB</code> — the chapter-page ground — so the installed app’s splash screen flashes a paper the running app never shows.</p>
+<h2>3 · The odd ones<small>Ordered by how much they cost you. Rank 1 is the one a stranger sees first.</small></h2>
+<div class="cards">
+<div class="card high"><div class="big" style="background:#0F4C5C"></div><div>
+<div class="meta"><code>#0F4C5C</code><span class="de">ΔE 20.5 vs --teal #1A5648</span><span class="hue">hue 192° vs 166°</span></div>
+<h4>1. The app icon is blue, the app is green</h4><p>Hue 192° against the system's 166°. This is the first-draft blue-teal, still on every home screen, task switcher and install prompt. The social card keeps the same family (#125062 → #17566B).</p><p class="where">icons/icon-512.png, icon-maskable-512.png, apple-touch-icon.png, og-card.png</p>
+</div></div>
+<div class="card high"><div class="big" style="background:#B45A24"></div><div>
+<div class="meta"><code>#B45A24</code><span class="de">ΔE 26.8 vs --saffron #E8912C</span><span class="hue">hue 22° vs 32°</span></div>
+<h4>2. The method page and 404 use a different saffron</h4><p>Hue 22° burnt umber, not a shade of the brand orange but another colour. It is the loudest thing on the ॐ of the 404 page.</p><p class="where">source/method.html --saffron · 404.html --saffron</p>
+</div></div>
+<div class="card med"><div class="big" style="background:#DE8F52"></div><div>
+<div class="meta"><code>#DE8F52</code><span class="de">ΔE 13.5 vs dark --saffron #E1953A</span><span class="hue">hue 26° vs 33°</span></div>
+<h4>3. …and a third saffron in their dark mode</h4><p>The app lifts to #E1953A; the method page lifts further and redder. Two dark saffrons for one brand.</p><p class="where">source/method.html dark --saffron</p>
+</div></div>
+<div class="card high"><div class="big" style="background:#16120D"></div><div>
+<div class="meta"><code>#16120D</code><span class="de">ΔE 15.7 vs dark --paper #373229</span><span class="hue">hue 33° vs 39°</span></div>
+<h4>4. Four different dark grounds</h4><p>Chapter pages and 404 sit on #16120D, the method page on #1F1A14, the app card on #373229 and its page on #28241F. Dark mode changes temperature when you leave the app shell.</p><p class="where">chapter.css · source/method.html · 404.html</p>
+</div></div>
+<div class="card med"><div class="big" style="background:#FFF8EC"></div><div>
+<div class="meta"><code>#FFF8EC</code><span class="de">ΔE 7.2 vs --cream #E8EEE9</span><span class="hue">hue 38° vs 130°</span></div>
+<h4>5. 404 paper is the app’s "text on teal" cream</h4><p>The 404 page paints its whole ground with the exact value the app reserves for text sitting on a dark fill. Brightest paper on the site.</p><p class="where">404.html --paper</p>
+</div></div>
+<div class="card med"><div class="big" style="background:#CFE0D4"></div><div>
+<div class="meta"><code>#CFE0D4</code><span class="de">ΔE 1.0 vs --teal-soft #D2E2D7</span><span class="hue">hue 138° vs 139°</span></div>
+<h4>6. A hand-mixed green that is 1 ΔE from the token</h4><p>Four occurrences of a hover green nobody can distinguish from --teal-soft. The comment beside it even quotes a contrast ratio for the token value. Should be a token, not a literal.</p><p class="where">source/css/55-green-surfaces.css ×4</p>
+</div></div>
+<div class="card low"><div class="big" style="background:#20372E"></div><div>
+<div class="meta"><code>#20372E</code><span class="de">ΔE 5.9 vs dark --teal-soft #2A4438</span><span class="hue">hue 157° vs 152°</span></div>
+<h4>7. …and its dark twin</h4><p>Same story: the dark hover green is mixed by hand, 6 ΔE off the resting token.</p><p class="where">source/css/55-green-surfaces.css ×4</p>
+</div></div>
+<div class="card med"><div class="big" style="background:#0F2A34"></div><div>
+<div class="meta"><code>#0F2A34</code><span class="de">ΔE 19.4 vs --hdr-a #123829</span><span class="hue">hue 196° vs 156°</span></div>
+<h4>8. The modal scrim goes blue — and black</h4><p>rgba(15,42,52,.72) is a blue-black, from the same family as the icon. In dark mode it switches to rgba(0,0,0,.78) — pure black, which the design contract forbids.</p><p class="where">source/css/00-foundation.css:12 and :31 (--scrim)</p>
+</div></div>
+</div>
+<h2>4 · Small print<small>Things that are not a colour decision, just drift.</small></h2>
+<ul class="plain">
+<li><b><code>#FFF8EC</code> written raw five times</b> in <code>00-foundation.css</code> (lines 103, 113, 116, 134, 142) instead of <code>var(--on-accent)</code>. Same value today; a copy tomorrow.</li>
+<li><b>Pure <code>#FFFFFF</code></b> is <code>--on-danger</code> in light mode, and <b>pure <code>#000000</code>/<code>#FFFFFF</code></b> appear in the <code>@media print</code> block. The print pair is defensible; <code>--on-danger</code> is not — it contradicts the “never pure white” rule the dark theme was written to honour.</li>
+<li><b><code>--hdr-c</code></b> (<code>#2A806C</code> / <code>#164338</code>) is defined and never referenced. The header gradient uses only <code>--hdr-a</code> and <code>--hdr-b</code>.</li>
+<li><b><code>rgba(0,0,0,.28)</code></b> on the chosen-language pill shadow is the one shadow that does not use the warm <code>--shadow</code> triplet, so it reads cold next to every other shadow in the app.</li>
+<li><b>Ink-soft split:</b> <code>#5C5142</code> in the app and chapter pages, <code>#6B5D4F</code> on method and 404 (ΔE 5.5 — small, but it is a second value for the second most-used text colour).</li>
+<li><b>The meta theme-color mirror</b> in <code>10-library.js</code> hard-codes <code>#123829</code>/<code>#1A5648</code>. Correct today and commented as pinned — but it is a fourth place the header green lives.</li>
+</ul>
+<footer>Method: every <code>#hex</code>, <code>rgb()</code> and <code>rgba()</code> in <code>source/css/*</code>, <code>source/js/*</code>, <code>source/app.html</code>, <code>source/method.html</code>, <code>chapter.css</code> and <code>404.html</code>, with comments stripped; icons sampled from the PNGs directly. ΔE is Lab Euclidean (ΔE76) — a rough but honest “is this the same colour” measure.</footer>
+</div></body></html>

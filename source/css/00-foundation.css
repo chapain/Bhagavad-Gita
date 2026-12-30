@@ -3,13 +3,23 @@ __FONTS__
      Light is the default. The dark theme below overrides these same names,
      so every rule keeps using var(--x) and nothing else has to change.
      --on-accent is the text colour that sits on saffron/teal fills; it stays
-     near-cream in both themes because both fills stay dark enough for it.  */
+     near-cream in both themes because both fills stay dark enough for it.
+
+     THIS BLOCK IS THE ONE PLACE A COLOUR IS DEFINED (owner 2026-12-30).
+     chapter.css, method/index.html and 404.html are separate documents on
+     separate URLs, so they cannot inherit these variables — they used to carry
+     hand-copied palettes and had drifted into four papers and three saffrons.
+     source/palette.py now PARSES the two blocks below and source/build_gita.py
+     writes the satellite :root blocks from them, so a value changed here
+     reaches every page. source/check_palette.py fails the build if any
+     generated page disagrees. See audit/colour-audit.html for the audit that
+     prompted this.*/
   :root{ --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --saffron-soft:#FBE3C0;
          --saffron-line:#B87F3A; --teal:#1A5648; --teal-mid:#246756;
-         --teal-soft:#D2E2D7; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper)); --cream:#E8EEE9; --ink:#2A2118; --ink-soft:#5C5142; --paper:#FAFAF6; --line:#D9DED5;
-         --on-accent:#FFF8EC; --on-saffron:#2A2118; --hdr-a:#123829; --hdr-b:#194532; --hdr-c:#2A806C; --hdr-sub:#CDE2DA; --hdr-saffron-text:#F2B85F;
-         --toolbar:#E9ECE5; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFFFFF;
-         --shadow:42,33,24; --scrim:rgba(15,42,52,.72);
+         --teal-soft:#D2E2D7; --teal-hover:#CFE0D4; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper)); --cream:#E8EEE9; --ink:#2A2118; --ink-soft:#5C5142; --paper:#FAFAF6; --line:#D9DED5;
+         --on-accent:#FFF8EC; --on-saffron:#2A2118; --hdr-a:#123829; --hdr-b:#194532; --hdr-sub:#CDE2DA; --hdr-saffron-text:#F2B85F; --hdr-ink:#FFF8EC;
+         --toolbar:#E9ECE5; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFF8EC;
+         --shadow:42,33,24; --scrim:rgba(18,56,41,.72);
          --lang-selected:#D2E2D7; --chip:rgba(255,248,236,.12); --chip-hover:rgba(255,248,236,.10); --chip-line:rgba(255,248,236,.35); }
 
   /* ---- dark theme ----------------------------------------------------
@@ -25,10 +35,14 @@ __FONTS__
        The old #E8912C/#7FD4E8 pair neon'd against the warm black. */
     --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --saffron-soft:#43301A;
     --saffron-line:#8C6431;
-    --teal:#8FBEB0; --teal-mid:#A8D0C4; --teal-soft:#2A4438; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper));     --cream:#28241F; --paper:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A;
-    --on-accent:#1A1209; --on-saffron:#1A1209; --hdr-a:#0B211D; --hdr-b:#0C2822; --hdr-c:#164338; --hdr-sub:#C5DDD4; --hdr-saffron-text:#F2B85F;
+    --teal:#8FBEB0; --teal-mid:#A8D0C4; --teal-soft:#2A4438; --teal-hover:#20372E; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper));     --cream:#28241F; --paper:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A;
+    --on-accent:#1A1209; --on-saffron:#1A1209; --hdr-a:#0B211D; --hdr-b:#0C2822; --hdr-sub:#C5DDD4; --hdr-saffron-text:#F2B85F; --hdr-ink:#FFF8EC;
     --toolbar:#302C25; --field:#3A352C; --muted:#B9AE98; --muted-fill:#403A31; --focus:#F2B85F; --danger:#E86B5C; --danger-soft:#3A211C; --on-danger:#1A1209;
-    --shadow:0,0,0; --scrim:rgba(0,0,0,.78);
+    /* The scrim is the page going dark behind a sheet. Pure black here read as
+       a hole punched in a warm room; a warm brown-black keeps the manuscript
+       feel, and the light theme's scrim follows --hdr-a instead of the old
+       blue-black (#0F2A34) that came from the retired first-draft palette. */
+    --shadow:0,0,0; --scrim:rgba(20,15,10,.78);
     --lang-selected:#294B3F; --chip:rgba(242,231,213,.10); --chip-hover:rgba(242,231,213,.20); --chip-line:rgba(242,231,213,.28);
   }
   /* Skip link: keyboard users jump past header/toolbar to the main view. */
@@ -100,7 +114,7 @@ __FONTS__
           border-bottom:2px solid var(--saffron-line); padding:24px 20px; }
   .header-inner{ max-width:1180px; margin:0 auto; display:flex; align-items:center; gap:16px; flex-wrap:wrap;}
   .header-inner .om{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:1.7rem; color:var(--hdr-saffron-text);}
-  .header-inner h1{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:1.4rem; color:#FFF8EC; font-weight:normal;}
+  .header-inner h1{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:1.4rem; color:var(--hdr-ink); font-weight:normal;}
   .hdr-copy{ flex:1 1 200px; min-width:0; }
   .header-inner .tag{ display:block; color:var(--hdr-sub); font-size:.82rem;
                       margin:4px 0 0; text-align:left; }
@@ -110,20 +124,29 @@ __FONTS__
   /* Native-script language labels must not depend on a system UI font. */
   .lang-btn[lang="ne"], .lang-btn[lang="hi"]{ font-family:"Noto Serif Devanagari",Georgia,serif; }
   .seg .lang-btn{ background:transparent; border:none; color:var(--hdr-sub); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background-color .15s, color .15s; }
-  .seg .lang-btn:hover{ background:var(--chip-hover); color:#FFF8EC; }
-  .seg .lang-btn.on{ background:var(--lang-selected); color:var(--ink); font-weight:700; box-shadow:inset 0 0 0 1px var(--teal), 0 1px 3px rgba(0,0,0,.28); }
+  .seg .lang-btn:hover{ background:var(--chip-hover); color:var(--hdr-ink); }
+  .seg .lang-btn.on{ background:var(--lang-selected); color:var(--ink); font-weight:700; box-shadow:inset 0 0 0 1px var(--teal), 0 1px 3px rgba(var(--shadow),.28); }
   .lang-btn{ background:var(--chip); color:var(--hdr-sub); border:1px solid var(--chip-line); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background-color .15s, color .15s;}
-  .lang-btn:hover{ background:var(--chip-hover); color:#FFF8EC;}
+  .lang-btn:hover{ background:var(--chip-hover); color:var(--hdr-ink);}
   /* the theme toggle lives in the language bar; it must not stretch like the
      language buttons do on mobile, so it opts out of flex:1 and stays square */
-  .theme-btn{ flex:0 0 auto !important; min-width:40px; padding:6px 12px; font-size:17px; line-height:1; color:var(--hdr-saffron-text); border-color:var(--chip-line);}
+  .theme-btn{ flex:0 0 auto !important; min-width:40px; padding:6px 12px; font-size:17px; line-height:1; color:var(--hdr-sub); border-color:var(--chip-line);}
+/* Owner 2026-12-30: the glyph says which way the door opens, so it carries the
+   colour too — a cool moon means "dark mode is over there", the warm saffron is
+   the sun you get back. --hdr-sub is the palette's own pale mint, legible on the
+   always-dark header; the sheet wears --teal / --hdr-saffron-text for the same
+   rule on its light ground. */
+html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   /* Compact text-size pill (A−/A+ in English, क−/क+ in Nepali & Hindi), shared
      by the main header and the verse sheet header. Fixed px font keeps the
      buttons steady under the pointer/thumb while html font-size scales. */
   .size-ctl,.size-ctl button{display:inline-flex;align-items:center;border-radius:999px}
-  .size-ctl{flex:0 0 auto;gap:1px;padding:2px;border:1px solid var(--line);background:var(--paper)}
+  .size-ctl{flex:0 0 auto;gap:1px;padding:2px;border:1px solid var(--line);background:transparent}
   .size-ctl button{justify-content:center;border:0;background:none;color:var(--teal);cursor:pointer;font-size:13px;font-weight:700;line-height:1;min-width:34px;min-height:32px;padding:0 8px;transition:.15s;white-space:nowrap}
-  .size-ctl button:hover:not(:disabled){background:var(--saffron-soft);color:var(--saffron-text)}
+  /* The sheet pill shares its row with the language and moon buttons, so it
+     shares their hover: teal, not saffron (owner 2026-12-30). The header
+     pill keeps the chip hover at .hdr-size below. */
+  .size-ctl button:hover:not(:disabled){background:var(--teal-soft);color:var(--teal)}
   .size-ctl button:disabled{opacity:.42;cursor:default}
   .size-ctl .sz-val{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--saffron-text);background:var(--saffron-soft);min-width:42px;padding:0 7px}
   .size-ctl .sz-val:disabled{background:none;color:var(--ink-soft);opacity:.82}
@@ -131,15 +154,21 @@ __FONTS__
   :is(html[lang="ne"],html[lang="hi"]) .size-ctl .sz-val{font-size:12.5px}
   .hdr-size{background:var(--chip);border-color:var(--chip-line);padding:3px}
   .hdr-size button{color:var(--hdr-sub);min-height:30px}
-  .hdr-size button:hover:not(:disabled),.hdr-size .sz-val{background:var(--chip-hover);color:#FFF8EC}
+  .hdr-size button:hover:not(:disabled),.hdr-size .sz-val{background:var(--chip-hover);color:var(--hdr-ink)}
   .hdr-size .sz-val:disabled{background:none;color:var(--hdr-sub);opacity:.78}
+  /* --hdr-ink is the cream that reads on the header. The header stays dark in
+     BOTH themes, so this is one of the two tokens that must NOT follow the
+     theme (--hdr-saffron-text is the other). Before it existed the header's
+     five cream foregrounds were the literal #FFF8EC — the same value as
+     --on-accent in light mode, which made it look theme-aware and hid the
+     fact that dark mode needs a different answer. */
   /* Owner 2026-09-01: the theme toggle must hover exactly like the language
      buttons. It used to get a faint --chip-hover wash and keep its saffron
      text colour, so the icon sat saffron-on-saffron and the button felt dead
      next to its neighbours. Inheriting .lang-btn:hover gives it the same
      --saffron-dark fill; --on-saffron drives the icon too, because .ic is
      stroke:currentColor. Only the resting colour stays saffron. */
-  .theme-btn:hover{ background:var(--chip-hover); color:#FFF8EC;}
+  .theme-btn:hover{ background:var(--chip-hover); color:var(--hdr-ink);}
   @media (max-width:640px){ .langbar{ width:100%; justify-content:center; margin-left:0;} .seg{ flex:1; } .seg .lang-btn{ flex:1; text-align:center;} }
   .header-inner .tag b{ color:var(--hdr-saffron-text); font-family:Georgia,"Noto Serif Devanagari",serif; font-size:1.15rem;}
   .wrap{ max-width:1180px; margin:0 auto; padding:22px 20px 60px; width:100%; flex:1;}
@@ -201,7 +230,8 @@ __FONTS__
   .lr-qbox, .lr-sheet, .lr-msheet{ position:relative; }
   .card::before, .theme::before, .w-day::before, .pl-mode::before,
   .m-whole-verse::before, .res-card::before, .res-passage::before, .mini::before,
-  .stage-frame::before, .lr-qbox::before, .lr-sheet::before, .lr-msheet::before{
+  .stage-frame::before, .lr-qbox::before, .lr-sheet::before, .lr-msheet::before,
+  .m-verse-box-container.expanded-mode #verseContent.m-verse::before{
     content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
     transform:translate(6px, 6px); border-radius:inherit;
     background:linear-gradient(to top left,
@@ -211,7 +241,7 @@ __FONTS__
   /* A quiet two-way choice: a raised segment marks the current study mode. */
   .mode-box{ margin:0 0 18px; display:flex; align-items:center; }
   .mode-seg{ display:inline-flex; gap:3px; max-width:100%; padding:3px;
-             background:var(--paper); border:1px solid var(--line); border-radius:14px; }
+             background:transparent; border:1px solid var(--line); border-radius:14px; }
   .mode-seg .ms-btn{ min-width:0; min-height:40px; padding:8px 16px; border:1px solid transparent;
                      border-radius:10px; background:transparent; color:var(--ink-soft);
                      font-size:.9rem; font-weight:600; line-height:1.3; cursor:pointer;
