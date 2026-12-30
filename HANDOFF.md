@@ -17,6 +17,8 @@
 
 ## 1. Where we are (concise)
 
+- **Refresh/language carpet audit (2026-12-30, `arena/cfdf20fb-bhagavad-gita`).** Owner asked that every state survive both a refresh and a language switch. The audit found refresh already sound in every view (session snapshot: view/chapter/theme, scroll, open disclosures, sheet state, Learn position + seeds, Practice question/tab/scope, search query). The gaps were language switches: story quizzes restarted at step 1, and the story-seal, theme-drill and due-review screens dropped to the Learn landing. `lrRelang` now rebuilds those exact screens from their stored seeds, and `setLang` preserves scroll position + open disclosures across every re-render (the chapter branch no longer anchors back to the stage head). Four browser checks pin the rebuilt screens and the scroll. Counts: 436 browser checks (427 file://); 228 UI strings, 980 document assertions unchanged.
+
 - **Practice tabs; Learn by heart moves in (2026-12-30, `arena/cfdf20fb-bhagavad-gita`).** Owner review: the Practice view now opens with two tabs — the quick games (meaning, sequence, rebuilding a śloka) and **Learn by heart**, which leaves the chapter mode switch it used to share with Thematic study. Inside Learn, the duplicated pāda-ordering modes retire (step 3, the theme free practice, and the drill's per-verse reorder items): Learn by heart now only carries the storyline and the verses within each theme — meet/recall with the memory ladder, the theme self-test, and recitation reviews. `27-learn-free.js` is deleted (`lrRecite` moved into `20-learn.js`); saved learn sessions and `#chapter=N&tab=learn` deep links resolve into the Learn tab, and the quick games still never write Learn progress. Ten UI keys retired with the mode switch and free practice. Counts: 228 UI strings per language, 980 document assertions, 432 browser checks.
 
 - **Search return label (2026-12-12):** When Search/Favorites is opened from a theme, the back button names only the enclosing chapter (“Back to chapter 1”), localized for en/ne/hi; the action still restores the remembered theme. Browser coverage now totals 432 http / 423 file checks.
@@ -123,7 +125,7 @@ Everything browser loads is **generated** by `source/build_gita.py`. Never hand-
 
 ## 4. Build and test
 
-The current browser suite has 432 browser checks over http and 423 over file://.
+The current browser suite has 436 browser checks over http and 427 over file://.
 
 ```bash
 python3 build.py          # build + all checks (234 Python, 978 doc, 560 health, 9889 study, 20 migration, 15 search, 190-theme stage, recitation, offline, 432 browser)

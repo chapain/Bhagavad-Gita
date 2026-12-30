@@ -227,7 +227,17 @@ function lrRelang(ci){
   const at = state.lrAt;
   if(at && at.kind === 'recite') return lrRecite(ci, at.ti, at.k, !!at.revealed, at.review);
   if(at && at.kind === 'theme' && DATA[ci] && DATA[ci].themes[at.ti]) return lrTheme(ci, at.ti, Number.isInteger(at.k) ? at.k : 0);
-  if(at && at.kind === 'story') return lrStory(ci, 0);
+  /* Story quizzes and drills are rebuilt from their stored seeds, so a
+     language switch mid-quiz re-deals the same step in the new language
+     instead of dropping the reader back to the landing. */
+  if(at && at.kind === 'story') return lrStory(ci, Number.isInteger(at.step) ? at.step : 0,
+    Number.isInteger(at.seed) ? at.seed : undefined);
+  if(at && at.kind === 'storyDone') return lrStoryDone(ci);
+  if(at && at.kind === 'drill' && DATA[ci]){
+    const seed = Number.isInteger(at.seed) ? at.seed : undefined;
+    if(at.ti === -1) return lrReview(ci, seed);
+    if(DATA[ci].themes[at.ti]) return lrDrill(ci, at.ti, thVerses(DATA[ci].themes[at.ti]), seed);
+  }
   showLearn(ci);
 }
 

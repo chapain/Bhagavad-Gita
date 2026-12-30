@@ -12,7 +12,7 @@
 
 const fs = require('fs');
 const TOTAL_ASSERTIONS = 980;      // Includes reader-sheet language, styling, and hierarchy assertions.
-const TOTAL_BROWSER_CHECKS = 432;   // browser_checks.py: 432 http / 423 file; localized progress and return labels
+const TOTAL_BROWSER_CHECKS = 436;   // browser_checks.py: 436 http / 427 file; localized progress and return labels
 const path = require('path');
 
 const ROOT = __dirname;

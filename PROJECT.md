@@ -18,7 +18,7 @@ the start of every session.
   and Hindi labels. The action still restores the remembered theme, but the link
   names only its enclosing chapter. A dedicated localized chapter-number string
   keeps the Nepali postposition spaced correctly without changing other back links.
-  Counts: 228 UI strings per language, 980 document assertions, 432 browser checks
+  Counts: 228 UI strings per language, 980 document assertions, 436 browser checks
   over http and 423 over `file://`.
 
 ---
@@ -81,7 +81,7 @@ the start of every session.
   the quick tab is still unscheduled, unscored and writes no Learn
   progress; saved sessions and `#chapter=N&tab=learn` links resolve into
   the Learn tab. Ten UI keys retire with the switch and free practice
-  (228 per language; 980 document assertions).
+  (228 per language; 980 document assertions). A carpet audit the same day pinned refresh + language-switch position for every state: story/drill screens rebuild from their seeds on `setLang`, and scroll + open disclosures survive the switch.
 
 ### 2026-12-01 (late) — one purpose: a study edition, not a reading app (owner: "they can read gita wherever they want to … my purpose is deliberate, to make it a study app for any sincere student. i don't want casual visitors.")
 
@@ -287,7 +287,7 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 228 UI strings per language, 980 assertions, 432 browser checks over
+Current UI/test counts: 228 UI strings per language, 980 assertions, 436 browser checks over
 http (423 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.

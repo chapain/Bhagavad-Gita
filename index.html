@@ -2063,6 +2063,9 @@ function syncLang(l){
 }
 function setLang(l){
   if(!GITA_LANGS.includes(l) || l === state.lang) return;   // ignore stale/redundant calls
+  const keepY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+  const keepView = document.getElementById('view');
+  const keepDetails = sessionOpenDetails(keepView);
   const modalOpen = $('#modalBg').classList.contains('open');
   let modalSnap = null;
   if(modalOpen){
@@ -2082,9 +2085,9 @@ function setLang(l){
   else if(state.view === 'learn'){ App.learn.relanguage(state.chapter); }
   else if(state.view === 'play'){ App.play.relanguage(); }
   else {
-    const ch = state.chapter, th = state.theme;
+    const ch = state.chapter;
     if(ch == null){ if(state.section) App.views.chapters(state.section); else App.views.sections(); }
-    else { App.views.chapter(ch, th == null ? undefined : th); }
+    else { App.views.chapter(ch); }
   }
   if(modalOpen && mCh != null && mTh != null){
     state.chapter = mCh; state.theme = mTh; state.idx = mIdx;
@@ -2092,6 +2095,10 @@ function setLang(l){
     if(modalSnap) App.reader.restore(modalSnap);
     const currentLang = document.querySelector('.m-lang-cycle');
     if(currentLang) currentLang.focus({preventScroll:true});
+  }
+  if(!modalOpen){
+    restoreSessionDetails(keepView, keepDetails);
+    window.scrollTo(0, keepY);
   }
   saveSessionSnapshot();
 }
@@ -2875,7 +2882,14 @@ function lrRelang(ci){
   const at = state.lrAt;
   if(at && at.kind === 'recite') return lrRecite(ci, at.ti, at.k, !!at.revealed, at.review);
   if(at && at.kind === 'theme' && DATA[ci] && DATA[ci].themes[at.ti]) return lrTheme(ci, at.ti, Number.isInteger(at.k) ? at.k : 0);
-  if(at && at.kind === 'story') return lrStory(ci, 0);
+  if(at && at.kind === 'story') return lrStory(ci, Number.isInteger(at.step) ? at.step : 0,
+    Number.isInteger(at.seed) ? at.seed : undefined);
+  if(at && at.kind === 'storyDone') return lrStoryDone(ci);
+  if(at && at.kind === 'drill' && DATA[ci]){
+    const seed = Number.isInteger(at.seed) ? at.seed : undefined;
+    if(at.ti === -1) return lrReview(ci, seed);
+    if(DATA[ci].themes[at.ti]) return lrDrill(ci, at.ti, thVerses(DATA[ci].themes[at.ti]), seed);
+  }
   showLearn(ci);
 }
 function lrPlan(ch){ return ch.themes.length >= 10 ? [0,1,2,3] : [0,3]; }
