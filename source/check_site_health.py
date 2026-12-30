@@ -343,6 +343,12 @@ _portal = re.search(r"html \.grid\.sections > \.card, html \.grid\.chapters > \.
 ok(_portal is not None and "linear-gradient(180deg, var(--teal-soft) 0%, "
    "var(--teal-soft) 34%, var(--cream) 100%)" in _portal.group(1),
    "the three ways, the chapter list and the welcome day card must fade into the page")
+# ...and they must NOT also sit in the flat-green :is() lists. They did, and
+# :is() takes its strongest argument's specificity, so a 3-class member made the
+# whole rule beat the gradient while a 2-class member (.welcome .w-day) lost.
+# Presence is the invariant; specificity decides silently otherwise.
+ok(not re.search(r":is\([^)]*\.grid\.sections > \.card", idx),
+   "the portal cards must not also be in the flat-green :is() list")
 # ...and so do the verse sheet's two surfaces, for the same reason.
 for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
     _rules = re.findall(_sel + r"([^}]*)\}", idx)

@@ -195,15 +195,15 @@
   .m-verse tr.spkrow td.pd.spk{ font-family:'Noto Serif Devanagari', Georgia, serif; color:var(--saffron-text); font-style:italic; padding:8px 2px 10px; border-bottom:1px dashed var(--line); font-size:calc(1.1rem * var(--reader-scale,1));}
   .m-verse tr.spkrow td.pd.spk .iast{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:calc(.85rem * var(--reader-scale,1)); color:var(--ink-soft); margin-left:10px;}
   .m-verse .spk-line:hover{ background:var(--teal-wash);}
-  .m-verse .words{ display:none; margin-top:6px; background:var(--teal-wash); border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); border-radius:8px; padding:8px 12px; min-width:0; max-width:100%;}
+  .m-verse .words{ display:none; margin-top:6px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); border-radius:8px; padding:8px 12px; min-width:0; max-width:100%;}
   .m-verse .words.open{ display:block;}
   .m-verse .words.mean-off .wmean{ display:none;}
   .m-verse .wrow{ padding:3px 0; border-bottom:1px dotted var(--line); min-width:0; max-width:100%; cursor:pointer;}
   .m-verse .wrow:last-child{ border-bottom:none;}
   .m-verse .wrow:focus-visible{ outline:2px solid var(--saffron); outline-offset:2px; border-radius:6px;}
-  /* D2: revealed in flow, not as a floating tooltip — nothing to clip on a phone. It sits INSIDE .words (--teal-wash) and used to paint itself --paper: a white rectangle dropped into the green word panel (owner 2026-12-30: "it should be the same green which is already there"). It shares the panel's fill now; the 2px teal rule marks it as a disclosure. Inside a green surface a disclosure is marked by a rule and by content arriving, not by a change of surface, which reads as a hole punched in the card. */
+  /* D2: revealed in flow, not as a floating tooltip — nothing to clip on a phone. It sits INSIDE .words (--teal-wash) and used to paint itself --paper: a white rectangle dropped into the green word panel (owner 2026-12-30: "it should be the same green which is already there"). Neither it nor the panel it sits in paints a fill now; the 2px teal rule marks it as a disclosure. Inside a green surface a disclosure is marked by a rule and by content arriving, not by a change of surface, which reads as a hole punched in the card. */
   .wpeek{ display:flex; flex-direction:column; gap:3px; margin:6px 0 10px 14px; padding:8px 10px;
-          border-left:2px solid var(--teal-mid); border-radius:0 8px 8px 0; background:var(--teal-wash);}
+          border-left:2px solid var(--teal-mid); border-radius:0 8px 8px 0; background:transparent;}
   .wpeek .wp-iast{ font-style:italic; color:var(--ink-soft); font-size:.82rem; margin-bottom:2px;}
   .wpeek .wp-line{ display:flex; gap:10px; align-items:baseline;}
   .wpeek .wp-lang{ min-width:62px; color:var(--ink-soft); font-size:.7rem; font-weight:700;
