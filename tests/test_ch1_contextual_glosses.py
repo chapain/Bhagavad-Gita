@@ -82,7 +82,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
             "of Drupada", "द्रुपद (का)", "द्रुपद (का)",
         ])
         self.assertEqual(row("1.03", "vyūḍhām")[2:], [
-            "arrayed", "सजाएका (छन्)", "सजाई (है)",
+            "arrayed", "सजाएको", "सजाई हुई",
         ])
         # putreṇa and śiṣyeṇa are appositive instrumentals forming ONE agent
         # phrase, so NE/HI mark the agent once, on the head noun śiṣyeṇa
@@ -97,9 +97,9 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         self.assertEqual(row("1.03", "śiṣyeṇa")[2:], [
             "disciple", "शिष्यले", "शिष्य ने",
         ])
-        self.assertIn("पाण्डुका छोराहरूको", VERSES["1.03"]["lits"]["ne"])
-        self.assertIn("द्रुपदका छोरा", VERSES["1.03"]["lits"]["ne"])
-        self.assertIn("द्रुपद के पुत्र", VERSES["1.03"]["lits"]["hi"])
+        self.assertIn("पाण्डुपुत्रहरूको", VERSES["1.03"]["lits"]["ne"])
+        self.assertIn("द्रुपदपुत्रले", VERSES["1.03"]["lits"]["ne"])
+        self.assertIn("द्रुपदपुत्र ने", VERSES["1.03"]["lits"]["hi"])
 
     def test_1_11_direct_command_matches_the_addressee_and_literals(self):
         self.assertEqual(row("1.11", "abhirakṣantu")[2:], [
