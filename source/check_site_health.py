@@ -180,15 +180,15 @@ ok("--danger-soft" in idx and "--on-danger" in idx,
 
 # --------------------------------------- the question screen must not be bland
 # Options were --paper on a --paper card with no band, so every boundary
-# vanished and the screen went flat white (owner 2026-09-01). The card is a
-# white sheet since 2026-12-30 (owner), like the theme stage: paper face,
-# the green prompt band inside it, options keeping --paper with border and
-# shadow to lift off the sheet.
+# vanished and the screen went flat (owner 2026-09-01). It was a white sheet
+# for a while; it carries the book glow outside, so since 2026-12-30 (owner) it
+# fades into the page inside like every other glowing box. Options keep --paper
+# with border and shadow to lift off it.
 # Aggregate every .lr-qbox block: the foundation book-pages registry carries
 # a bare ".lr-qbox{ position:relative; }" that a first-match search would hit.
 _qb = " ".join(re.findall(r"\.lr-qbox\{[^}]*\}", idx_nofont, re.S))
-ok(bool(_qb) and "var(--paper)" in _qb,
-   "the question card must be the white sheet under its options")
+ok(bool(_qb) and "var(--paper)" not in _qb and "linear-gradient" in _qb,
+   "the question card must fade into the page, not paint paper")
 _op = re.search(r"\.lr-opt\{[^}]*\}", idx_nofont, re.S)
 ok(_op is not None and "box-shadow" in _op.group(0),
    "options need a shadow to lift off the question card")
@@ -338,17 +338,33 @@ ok(any("--teal-soft" in h for h in _lang_hov)
 # The portal cards fade into the page the way the theme portrait does. A flat
 # green fill is the old look and one edit away in 55-green-surfaces.css, so pin
 # the gradient and, with it, the family the three of them belong to.
-_portal = re.search(r"html \.grid\.sections > \.card, html \.grid\.chapters > \.card, "
-                    r"html \.welcome \.w-day\{([^}]*)\}", idx)
-ok(_portal is not None and "linear-gradient(180deg, var(--teal-soft) 0%, "
-   "var(--teal-soft) 34%, var(--cream) 100%)" in _portal.group(1),
+_FADE = ("linear-gradient(180deg, var(--teal-soft) 0%, "
+         "var(--teal-soft) 34%, var(--cream) 100%)")
+_portal = re.findall(r"([^{}]*html \.grid\.sections > \.card[^{}]*)\{([^}]*)\}", idx)
+ok(any(_FADE in body for _, body in _portal),
    "the three ways, the chapter list and the welcome day card must fade into the page")
+# The glow outside is what makes a box one of the family, so the fade inside
+# follows it: practice modes, the way's theme cards and the three learning
+# sheets. Repeated rows (.res-card, .res-passage, .mini) stay flat on purpose —
+# a gradient repeated down a column reads as a stripe, not as depth.
+# Read whole rules, selector and body: these share one selector list with the
+# portal cards, so a per-selector regex finds no ".pl-mode{" to match at all.
+_RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
+def _fades(sel):
+    return any(_FADE in body and sel in sels for sels, body in _RULE.findall(idx))
+for _g in (".pl-mode", ".th-flow .theme", ".lr-qbox", ".lr-sheet", ".lr-msheet"):
+    ok(_fades(_g), f"{_g} carries the book glow, so it must fade into the page")
 # ...and they must NOT also sit in the flat-green :is() lists. They did, and
 # :is() takes its strongest argument's specificity, so a 3-class member made the
 # whole rule beat the gradient while a 2-class member (.welcome .w-day) lost.
 # Presence is the invariant; specificity decides silently otherwise.
 ok(not re.search(r":is\([^)]*\.grid\.sections > \.card", idx),
    "the portal cards must not also be in the flat-green :is() list")
+# The opened study guide is a disclosure, not a card: it takes a tint of the
+# surface it opens on. It painted --paper, i.e. a white sheet on the welcome page.
+_guide = " ".join(re.findall(r"\.welcome-guide\[open\]\{([^}]*)\}", idx))
+ok(bool(_guide) and "var(--paper)" not in _guide,
+   "the opened study guide must not paint paper")
 # ...and so do the verse sheet's two surfaces, for the same reason.
 for _sel in (r"\.m-whole-verse\{", r"\.m-verse-box-container\.expanded-mode #verseContent\.m-verse\{"):
     _rules = re.findall(_sel + r"([^}]*)\}", idx)

@@ -5,41 +5,41 @@
      literal #CFE0D4 here — 1 ΔE from --teal-soft, i.e. an invisible hand-mix
      that the comment beside it nonetheless quoted a contrast ratio for, and
      that nobody could find by searching for a token name. */
-  html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+  html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini){
     background:var(--teal-soft);
   }
   /* A small deepening plus the saffron edge is enough to signal interaction;
      the chosen green retains 4.56:1 contrast with the small saffron text. */
   @media (hover:hover){
-    html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-hover);
     }
   }
   @media (hover:none){
     /* Neutralize sticky simulated hover before applying the live press. */
-    html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-soft);
     }
-    html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):is(:active,.is-press){
       background:var(--teal-hover);
     }
   }
 
   /* Dark mode uses the same hierarchy, with a muted green resting surface
      and a subtle deeper shift on hover or press. The warm page and verse list remain neutral. */
-  html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+  html[data-theme="dark"] :is(.stage-summary, .res-card, .mini){
     background:var(--teal-soft);
   }
   @media (hover:hover){
-    html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-hover);
     }
   }
   @media (hover:none){
-    html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-soft);
     }
-    html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):is(:active,.is-press){
       background:var(--teal-hover);
     }
   }
@@ -54,17 +54,21 @@
      verse cards) — a gradient repeated down a column reads as a stripe, not as
      depth — and .stage-summary, which sits inside the portrait's own fade and
      would become a lighter panel on it. */
-  html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day{
+  html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
+  html .pl-mode, html .th-flow .theme{
     background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   @media (hover:hover){
-    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover{
+    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
+    html .pl-mode:hover, html .th-flow .theme:hover{
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
   @media (hover:none){
-    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover{
+    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
+    html .pl-mode:hover, html .th-flow .theme:hover{
       background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
     html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
-    html .welcome .w-day:is(:active,.is-press){
+    html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
+    html .th-flow .theme:is(:active,.is-press){
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
 

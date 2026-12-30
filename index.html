@@ -390,8 +390,8 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
             font-size:.76rem; color:var(--ink-soft);}
   .lr-sheet, .lr-msheet{ border:1px solid var(--line); border-radius:16px;
              padding:18px 20px 20px; }
-  .lr-sheet{ background:var(--teal-wash); } 
-  .lr-msheet{ background:var(--paper); }
+  .lr-sheet{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+  .lr-msheet{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   .lr-meethead{ background:var(--teal-soft); border-radius:12px; padding:16px 18px 10px; margin-bottom:14px; }
   .lr-meethead .lr-vnum{ margin-bottom:4px; }
   .lr-thread{ list-style:none; margin:16px 0 0; padding:0;}
@@ -456,7 +456,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .lr-nav{ display:flex; align-items:center; gap:11px; flex-wrap:wrap; margin-top:20px;}
   .lr-recite-note{ margin:12px 0 0; color:var(--ink-soft); font-size:.82rem; line-height:1.5; }
   .lr-hint{ flex:1; text-align:center; font-size:.78rem; color:var(--ink-soft);}
-  .lr-qbox{ padding:18px; border-radius:16px; background:var(--paper);
+  .lr-qbox{ padding:18px; border-radius:16px; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%);
             border:1px solid var(--line);}
   .lr-ask{ font-size:1.04rem; line-height:1.6; margin:-2px -4px 16px; padding:12px 14px;
            border-radius:10px; background:var(--teal-soft);
@@ -763,7 +763,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     font-weight:700; cursor:pointer; }
   .welcome-guide summary::marker{ color:var(--saffron-text); }
   @media (hover:hover){ .welcome-guide summary:hover{ background:var(--teal-soft); } }
-  .welcome-guide[open]{ padding:4px 16px 12px; background:var(--paper); text-align:left;
+  .welcome-guide[open]{ padding:4px 16px 12px; background:var(--teal-wash); text-align:left;
     border:1px solid var(--line); border-radius:12px; }
   .welcome-guide[open] summary{ margin:0; }
   .welcome-guide ol{ margin:6px 0 0; padding-left:24px; color:var(--ink-soft);
@@ -1330,49 +1330,53 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   font:600 .78rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .m-audio-status{ flex:1 0 calc(100% - 52px); min-width:0; min-height:0; margin-left:52px; color:var(--ink-soft); font-size:.75rem; line-height:1.35; }
 .m-audio-status:empty{ display:none; }
-  html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+  html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini){
     background:var(--teal-soft);
   }
   @media (hover:hover){
-    html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-hover);
     }
   }
   @media (hover:none){
-    html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-soft);
     }
-    html:not([data-theme="dark"]) :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+    html:not([data-theme="dark"]) :is(.stage-summary, .res-card, .mini):is(:active,.is-press){
       background:var(--teal-hover);
     }
   }
-  html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme){
+  html[data-theme="dark"] :is(.stage-summary, .res-card, .mini){
     background:var(--teal-soft);
   }
   @media (hover:hover){
-    html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-hover);
     }
   }
   @media (hover:none){
-    html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):hover{
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):hover{
       background:var(--teal-soft);
     }
-    html[data-theme="dark"] :is(.stage-summary, .pl-mode, .res-card, .mini, .th-flow .theme):is(:active,.is-press){
+    html[data-theme="dark"] :is(.stage-summary, .res-card, .mini):is(:active,.is-press){
       background:var(--teal-hover);
     }
   }
-  html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day{
+  html .grid.sections > .card, html .grid.chapters > .card, html .welcome .w-day,
+  html .pl-mode, html .th-flow .theme{
     background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   @media (hover:hover){
-    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover{
+    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
+    html .pl-mode:hover, html .th-flow .theme:hover{
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
   @media (hover:none){
-    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover{
+    html .grid.sections > .card:hover, html .grid.chapters > .card:hover, html .welcome .w-day:hover,
+    html .pl-mode:hover, html .th-flow .theme:hover{
       background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
     html .grid.sections > .card:is(:active,.is-press), html .grid.chapters > .card:is(:active,.is-press),
-    html .welcome .w-day:is(:active,.is-press){
+    html .welcome .w-day:is(:active,.is-press), html .pl-mode:is(:active,.is-press),
+    html .th-flow .theme:is(:active,.is-press){
       background:linear-gradient(180deg, var(--teal-hover) 0%, var(--teal-hover) 34%, var(--cream) 100%); }
   }
   .m-whole-verse{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }

@@ -96,8 +96,12 @@
      nothing in Learn floats on the bare page any longer */
   .lr-sheet, .lr-msheet{ border:1px solid var(--line); border-radius:16px;
              padding:18px 20px 20px; }
-  .lr-sheet{ background:var(--teal-wash); } /* full mint was too much green for a long read (owner 2026-12-30) */
-  .lr-msheet{ background:var(--paper); }
+  /* Every box that carries the book glow outside carries the fade inside
+     (owner 2026-12-30). The recite sheet was a flat --teal-wash because full
+     mint was too much green for a long read; a fade answers that better than
+     a plate — green under the head, page colour at the end of the scroll. */
+  .lr-sheet{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
+  .lr-msheet{ background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%); }
   /* the meet screen's head wears the portrait's green band (owner 2026-12-30):
      kicker, theme title and verse number on teal-soft, ladder/quarters below */
   .lr-meethead{ background:var(--teal-soft); border-radius:12px; padding:16px 18px 10px; margin-bottom:14px; }
@@ -188,7 +192,7 @@
      green prompt band inside it, and paper options lifted by border and
      shadow. It rested on --cream before (owner 2026-09-01), then briefly
      on chapter-list green — the white sheet won for consistency. */
-  .lr-qbox{ padding:18px; border-radius:16px; background:var(--paper);
+  .lr-qbox{ padding:18px; border-radius:16px; background:linear-gradient(180deg, var(--teal-soft) 0%, var(--teal-soft) 34%, var(--cream) 100%);
             border:1px solid var(--line);}
   /* the prompt wears the theme portrait's green band (owner 2026-12-30):
      the loudest thing on the screen, marked as the prompt rather than
