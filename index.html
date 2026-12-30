@@ -3520,7 +3520,7 @@ function plPracticeHtml(){
         <span class="pl-lb">${esc(L('play_scope'))}</span>
         <button class="lr-ghost${PL.scope==='all'?' on':''}" onclick="plScope('all')">${esc(L('play_all'))}</button>
         <button class="lr-ghost${PL.scope==='ch'?' on':''}" onclick="plScope('ch')">${esc(L('play_ch'))}</button>
-        ${PL.scope==='ch' ? `<select class="pl-sel" onchange="App.play.chooseChapter(+this.value)">
+        ${PL.scope==='ch' ? `<select class="pl-sel" aria-label="${esc(L('play_scope'))}" onchange="App.play.chooseChapter(+this.value)">
             ${DATA.map((c,i)=>`<option value="${i}"${i===PL.ch?' selected':''}>${esc(L('chapter'))} ${numL(c.num)} · ${esc(T(c.names))}</option>`).join('')}
           </select>` : ''}
       </div>
@@ -3536,7 +3536,7 @@ function plLearnHtml(){
   const ci = PL.lch;
   return `<div class="pl-scope">
         <span class="pl-lb">${esc(L('chapter'))}</span>
-        <select class="pl-sel" onchange="plLearnChapter(+this.value)">
+        <select class="pl-sel" aria-label="${esc(L('chapter'))}" onchange="plLearnChapter(+this.value)">
           ${DATA.map((c,i)=>`<option value="${i}"${i===ci?' selected':''}>${esc(L('chapter'))} ${numL(c.num)} · ${esc(T(c.names))}</option>`).join('')}
         </select>
       </div>` + lrLandingHtml(ci);
