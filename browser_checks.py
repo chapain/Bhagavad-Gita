@@ -1980,7 +1980,19 @@ def run(pw, url, offline_capable=False):
        "refresh restores the Learn story quiz queue, chip order and partial answer")
 
     lp.evaluate("lrStory(0,2)")
-    lp.wait_for_selector(".lr-opt")
+    # Report what the page actually holds instead of dying on a bare timeout:
+    # the log is the only channel this suite has on a CI runner.
+    try:
+        lp.wait_for_selector(".lr-opt", timeout=30000)
+    except Exception:
+        diag = lp.evaluate("""() => ({view: (typeof state!=='undefined' ? state.view : null),
+          lrAt: (typeof state!=='undefined' ? JSON.stringify(state.lrAt||null) : null),
+          queue: (typeof LQ!=='undefined' && LQ ? LQ.length : null),
+          opts: document.querySelectorAll('.lr-opt').length,
+          qbox: !!document.querySelector('.lr-qbox'),
+          text: (document.querySelector('#view, .lrn') || document.body).innerText.slice(0,140)})""")
+        ok(False, f"the story quiz renders its options ({diag})")
+        raise
     lp.evaluate("(()=>{const i=LQ[LQi].opts.findIndex(o=>!o.ok);document.querySelectorAll('.lr-opt')[i].click()})()")
     lp.wait_for_selector(".lr-opt.wrong")
     wrong_before = lp.evaluate("""() => ({queue:LQ.map(x=>x.qid), index:LQi, misses:LQmiss,
