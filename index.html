@@ -344,11 +344,11 @@
   .lr-prog i{ display:block; height:100%; background:var(--saffron); border-radius:3px;
               transition:width .45s cubic-bezier(.2,.8,.2,1);}
   .lr-progl{ font-size:.78rem; color:var(--ink-soft); margin:7px 0 18px;}
-  .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; }
+  .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; background:var(--teal-soft); }
   .lr-step.now{ border-left:2px solid var(--saffron-line);}
-  .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 45%, var(--paper));}
+  .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 72%, var(--teal));}
   @media (hover:hover){
-    .lr-step:hover{ border-color:var(--saffron); background:var(--teal-soft);
+    .lr-step:hover{ border-color:var(--saffron);
                    box-shadow:0 3px 12px rgba(var(--shadow),.08); }
     .lr-step.now:hover{ border-left-color:var(--saffron-line); }
     .lr-step.done:hover{ border-color:var(--teal); }

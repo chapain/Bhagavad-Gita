@@ -255,7 +255,8 @@ ok(_ghost is not None and "color:var(--teal)" in _ghost.group(0),
 # .lr-qbox is deliberately --cream so the --paper options read as raised cards
 # on top of it (owner: "all black and white, too bland"). Only .lr-step, which
 # IS a .card (same class list, owner 2026-12-30), must match .card exactly —
-# by literally wearing it: the paper fill and shadow come from the .card rule.
+# by literally wearing it: the paper fill and shadow come from the .card rule
+# (.lr-step then lays its permanent teal-soft resting wash over the paper).
 for _sel in (r"\.lr-step",):
     _m = re.search(_sel + r"\{[^}]*\}", idx_nofont, re.S)
     ok(_m is not None, f"{_sel} must exist")

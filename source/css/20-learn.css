@@ -34,17 +34,20 @@
   .lr-progl{ font-size:.78rem; color:var(--ink-soft); margin:7px 0 18px;}
 
   /* The steps are house cards: .card (00-foundation.css) supplies the box —
-     paper, 1px line, 16px radius, padding, shadow, hover warmth — exactly as
-     the chapter portrait and section/chapter cards. Learn's own here is only
-     the row layout (badge + body) and the state edges below. */
-  .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; }
+     1px line, 16px radius, padding, shadow, hover warmth — exactly as the
+     chapter portrait and section/chapter cards. Learn's own here is the row
+     layout (badge + body), the state edges below, and the resting wash: the
+     teal-soft green other cards only show on hover, permanent here (owner
+     2026-12-30, from the hover state in their screenshot). A finished step
+     deepens the same wash. */
+  .lr-step{ flex-direction:row; gap:14px; margin-bottom:10px; background:var(--teal-soft); }
   /* Exactly one step is current. It carries the 2px saffron hairline from the
      house idiom ("saffron = something you act on"); a finished step turns
      teal ("something already yours"); a step not yet reached stays quiet.
      Before this, all three rendered as .now at once and the accent said
      nothing. */
   .lr-step.now{ border-left:2px solid var(--saffron-line);}
-  .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 45%, var(--paper));}
+  .lr-step.done{ border-left:2px solid var(--teal); background:color-mix(in srgb, var(--teal-soft) 72%, var(--teal));}
   /* The steps are cards like every other card in the app (.card, .mini,
      .th-flow .theme, .stage-portrait), so they warm like one on hover:
      saffron edge, teal-soft wash, the same lift. The leading edge keeps
@@ -52,7 +55,7 @@
      the way .lr-chip.ok keeps teal on hover; hover warms the other three
      sides and the wash, it does not overwrite what the edge means. */
   @media (hover:hover){
-    .lr-step:hover{ border-color:var(--saffron); background:var(--teal-soft);
+    .lr-step:hover{ border-color:var(--saffron);
                    box-shadow:0 3px 12px rgba(var(--shadow),.08); }
     .lr-step.now:hover{ border-left-color:var(--saffron-line); }
     .lr-step.done:hover{ border-color:var(--teal); }
