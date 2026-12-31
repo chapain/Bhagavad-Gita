@@ -629,6 +629,9 @@ class SemanticAuditTests(unittest.TestCase):
         2. Demonstratives/quantifiers/adjectives modifying an already case-marked
            noun drop duplicate postpositions; nouns carry the case marker rather
            than having demonstratives baked into nouns (3.41, 6.39, 7.14, 9.10).
+        4. 2026-12-30 (owner): the marker follows the literal, not the
+           vibhakti. 18.34 reads "धर्म, काम र अर्थमा ... टाँसिन्छ", so the row
+           is (मा)/(में) where it used to mirror the accusative धर्मकामार्थान्.
         3. Missing postpositions/typos (हरु -> हरू in 1.20/1.36/1.37, 4.10 तपसा,
            12.05 अव्यक्त, 17.27 तपसि) match the literals and sibling padas."""
         # Zero short-u 'हरु' typos anywhere in word-row Nepali glosses
@@ -685,7 +688,7 @@ class SemanticAuditTests(unittest.TestCase):
             ("17.27", "तपसि", ["in austerity", "तपस्यामा", "तपस्या में"]),
             ("18.17", "इमान्", ["these", "यी", "इन"]),
             ("18.17", "लोकान्", ["worlds", "लोकहरू (लाई)", "लोकों (को)"]),
-            ("18.34", "धर्मकामार्थान्", ["duty, pleasure and wealth", "धर्म, काम र अर्थ (लाई)", "धर्म, काम और अर्थ (को)"]),
+            ("18.34", "धर्मकामार्थान्", ["duty, pleasure and wealth", "धर्म, काम र अर्थ (मा)", "धर्म, काम और अर्थ (में)"]),
             ("18.40", "एभिः", ["from these", "यी", "इन"]),
             ("18.40", "त्रिभिः", ["three", "तीन", "तीन"]),
             ("18.40", "गुणैः", ["qualities", "गुणहरूबाट", "गुणों से"]),

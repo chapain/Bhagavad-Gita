@@ -19,7 +19,7 @@ def row(chapter, number, sanskrit):
 
 class PadachhedaReadingReview(unittest.TestCase):
     def test_138_family_destruction_is_cause(self):
-        self.assertEqual(row(1, '1.38', 'कुलक्षय')[3:], ['कुलको विनाश (बाट)', 'कुल के विनाश (से)'])
+        self.assertEqual(row(1, '1.38', 'कुलक्षय')[3:], ['कुलको विनाश (मा)', 'कुल के विनाश (से)'])
         self.assertEqual(row(1, '1.38', 'कृतम्')[3:], ['भएको', 'उत्पन्न'])
 
     def test_305_born_from_nature(self):
@@ -97,7 +97,7 @@ class ChaptersTenToTwelveReview(unittest.TestCase):
 class ChaptersThirteenToFifteenReview(unittest.TestCase):
     def test_1321_births_in_good_and_evil_wombs(self):
         self.assertEqual(row(13, '13.21', 'सत्')[3:], ['असल (र)', 'शुभ (और)'])
-        self.assertEqual(row(13, '13.21', 'योनि')[3:], ['योनि (का)', 'योनियों (के)'])
+        self.assertEqual(row(13, '13.21', 'योनि')[3:], ['योनि (मा)', 'योनियों (में)'])
 
     def test_1417_and_1419_ablative_and_comparative(self):
         self.assertEqual(row(14, '14.17', 'तमसः')[2:],
