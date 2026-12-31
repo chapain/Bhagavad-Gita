@@ -557,47 +557,91 @@
     },
     "2.62": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V62 bhashya_blocks). English gloss changed: dhyāyataḥ \"of one brooding\" → \"of one contemplating\" — Śaṅkara glosses dhyāyataḥ as cintayataḥ/ālocayataḥ, and the Dec literal-parity review already rejected \"brooding\" shrinking dhyāyataḥ in the English literal (now \"Contemplating\"); Nepali/Hindi glosses (चिन्तन गर्दा / चिन्तन करने से) already match their literals.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.63": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V63 bhashya_blocks). English gloss changed: smṛtibhraṁśāt \"from broken memory\" → \"from loss of memory\" — the Dec literal-parity review made the English literal \"from loss of memory\"; the gloss now carries the literal's own word, as in Nepali/Hindi (स्मृति गुम्ना (ले) / स्मृति के लोप से).",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.64": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V64 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.65": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V65 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.66": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V66 bhashya_blocks). English gloss changed: kutaḥ \"where\" → \"how\" — Śaṅkara reads \"aśāntasya kutaḥ sukham\" rhetorically (how could there be happiness?), the English literal asks \"how can there be happiness without peace?\", and the Nepali/Hindi glosses already say कसरी/कैसे (cf. kutaḥ \"how then\" at 4.31, 11.43).",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.67": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V67 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.68": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V68 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.69": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V69 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.70": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V70 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.71": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V71 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "2.72": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V72 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "3.01": {
       "sanskrit_read": "2026-12-30",
