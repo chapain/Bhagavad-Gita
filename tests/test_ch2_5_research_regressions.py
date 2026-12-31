@@ -470,8 +470,8 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         # The approved row is bhajāmi = I favour, not “welcome” or “accept.”
         expected = {
             "en": "“Those who take refuge in me in any way are favoured by me in return. People follow my path in every way, Arjuna.”",
-            "ne": "“जसले जसरी ममा शरण लिन्छ, म तिनीहरूलाई त्यसरी नै अनुग्रह गर्छु। मानिसहरू सबै प्रकारले मेरै बाटो पछ्याउँछन्।”",
-            "hi": "“जो जैसे मुझमें शरण लेता है, मैं उन्हें उसी तरह अनुग्रह करता हूँ। अर्जुन, लोग सब प्रकार से मेरे मार्ग पर चलते हैं।”",
+            "ne": "“जसले जसरी ममा शरण लिन्छन्, म तिनीहरूलाई त्यसरी नै अनुग्रह गर्छु। मानिसहरू सबै प्रकारले मेरै बाटो पछ्याउँछन्।”",
+            "hi": "“जो जैसे मुझमें शरण लेते हैं, मैं उन्हें उसी तरह अनुग्रह करता हूँ। अर्जुन, लोग सब प्रकार से मेरे मार्ग पर चलते हैं।”",
         }
         for lang, text in expected.items():
             self.assertEqual(VERSES["4.11"]["paras"][lang], text)
