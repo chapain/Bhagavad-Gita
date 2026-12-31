@@ -2563,8 +2563,10 @@ def run(pw, url, offline_capable=False):
     np_.wait_for_timeout(600)
     behind = np_.evaluate("""() => [...document.querySelectorAll(
         'body > .skip-link, body > header, body > .toolbar, body > nav.tabbar,'
-        + ' body > .wrap, body > .footer-links, body > footer')].map(e => !!e.inert)""")
-    ok(len(behind) == 7 and all(behind),
+        + ' body > .wrap, body > footer')].map(e => !!e.inert)""")
+    # 2026-12-31: the provenance footer row (.footer-links) left the shell with
+    # the method/ link, so six regions sit behind the sheet, not seven.
+    ok(len(behind) == 6 and all(behind),
        f"every page region behind the sheet is inert, tab bar included ({behind})")
     np_.evaluate("closeModal()")
     np_.wait_for_timeout(400)
@@ -2781,8 +2783,10 @@ def run(pw, url, offline_capable=False):
     ok(q.evaluate("location.hash") == "#v=2.19", "opening a verse writes the #v= deep link")
     q.evaluate("openSharePanel()")
     q.wait_for_timeout(200)
-    ok("/chapter/2/#v2.19" in q.inner_text("#spLink"),
-       "share panel offers the verse's chapter anchor for copying")
+    # 2026-12-31: a share opens the study edition itself (#v=N.NN), never a
+    # static chapter page — those are for crawlers and links already in the world.
+    ok(q.inner_text("#spLink").rstrip("/").endswith("/#v=2.19"),
+       "share panel offers the app's #v= deep link for copying")
     q.click("#shCp")   # a real click on "Copy verse link"
     q.wait_for_timeout(300)
     ok(q.evaluate("getComputedStyle(document.querySelector('#sharePanel')).display") == "none",
@@ -2821,8 +2825,8 @@ def run(pw, url, offline_capable=False):
     q.evaluate("loadAllChapters()")
     q.evaluate("(() => {const v=verseLoc('2.19'); openModal(v.ci,v.ti,v.si);})()")
     q.wait_for_timeout(200)
-    ok(q.evaluate("shareUrl()") == "https://chapain.github.io/Bhagavad-Gita/chapter/2/#v2.19",
-       "from a downloaded copy, the share link points at the live verse anchor")
+    ok(q.evaluate("shareUrl()") == "https://chapain.github.io/Bhagavad-Gita/#v=2.19",
+       "from a downloaded copy, the share link points at the live app on the verse")
     assert_clean(q, local_errors,
                  "a downloaded (file://) copy completes without JS/network errors")
     c.close()
