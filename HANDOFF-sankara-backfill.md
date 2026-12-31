@@ -36,7 +36,14 @@ Ch6 6.01–6.47 done 2026-12-31 (commit 3b46935): no change at all; shankara-bha
 for all 47 (BG_C06 has blocks for 47/47). 6.11's pre-existing multi-witness entry
 (shankara-bhashya + ramanuja-bhashya + jnaneshwari, the reversed-layering note) was preserved
 and extended with that day's re-read, not overwritten.
-Resume at ch7 (30). Then ch8 (26 of 28), ch9 (34), ch10 (42).
+Ch7 7.01–7.30 done 2026-12-31 (commit dbd15fb): no change; shankara-bhashya recorded for all
+30 (BG_C07 30/30 blocks). SK's tanmātra decomposition at 7.04 and its exception at 7.26 are
+gloss-level extensions, not the verse wording.
+Ch8 8.01–8.28 done 2026-12-31 (commit a34a2d8): no change; shankara-bhashya recorded for the
+26 verses with blocks. Bare 8.01/8.02 carry "no bhāṣya text in this witness" notes and claim
+no witness (read against the Sanskrit verse itself; no change found).
+Resume at ch9 (34). Then ch10 (42). NOTE: PR #289 is open at 2c6ab7b; dbd15fb and a34a2d8
+were deliberately NOT pushed (user: hold push until told) — push when ordered, then update PR.
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
 verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
