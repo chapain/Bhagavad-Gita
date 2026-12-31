@@ -57,6 +57,11 @@ neighbouring-block grounds, taking direct attestations to 643/700. That is the c
 Śaṅkara commented on nothing before 2.11, so ch1 (47) and 2.01–2.10 (10) have no bhāṣya
 in existence; they were read against the Sanskrit only. Do NOT chase 700/700 against
 Śaṅkara — it would require fabrication.
+Outside-witness completion (2026-12-31): those same 57 verses minus already-witnessed 1.11
+(56 verses) were then compared with Besant (1922) and recorded besant-1922; the build now
+reports read-vs-Sanskrit 700/700 AND outside witness 700/700, while shankara-bhashya stays
+643/700. Keep the two metrics distinct in every report: 700/700 = Sanskrit + a public-domain
+translation for every verse; 643/700 = Śaṅkara's own bhāṣya (maximum possible).
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
 verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
