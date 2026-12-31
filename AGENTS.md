@@ -153,8 +153,20 @@ restore 700 share pages or promise `file://` operation.
   standard: a paraphrase may reword, it may not change the sense or contradict
   the literal it explains. Record each checked verse in
   `source/verifications.json` with the witnesses used; the health report prints
-  the count. `source/show_verse.py <ref> --rows` lays the whole record on one
+  the count. The two claims are counted separately — `sanskrit_read` for verses
+  read against the Sanskrit in all three languages, `witnesses` for verses also
+  compared with an outside translation — because reading the verse and checking
+  a second translator are different proofs. `source/show_verse.py <ref> --rows` lays the whole record on one
   screen for the comparison.
+- **No change to a verse is made before a public-domain source has been
+  consulted** (2026-12-30). Reading the Sanskrit and deciding from it alone is
+  how the 6.11 `चैलाजिनकुशोत्तरम्` blunder happened: the compound reads "cloth,
+  skin, kuśa, one over the other", but Śaṅkara and Rāmānuja both say the real
+  layering is the reverse (kuśa on the ground, then skin, then cloth on top).
+  Before editing any verse, look up how at least one public-domain witness
+  glosses that exact word, record it in `source/verifications.json`, and only
+  then edit — printing the before/after tuple. A plausible reading of the
+  Sanskrit is not evidence; a witness is.
 - A literal may add connecting words to read naturally, but no word that shifts
   the meaning. Word rows must account for the literal — `source/
   audit_literal_coverage.py` measures the holes in all three languages, and its
