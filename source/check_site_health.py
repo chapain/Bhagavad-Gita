@@ -992,6 +992,16 @@ print(f"case markers: {_case.get('exact',0)} exact, {_case.get('shared',0)} shar
       f"{_case.get('bare',0)} bare, {_case.get('absent',0)} absent "
       f"(worklist: audit/case-markers.md)")
 
+# ---------------------------------- and do the rows add up to the sentence?
+# The second half of the owner's rule: a row is meaning + (helper), so the rows
+# together should account for the literal. This is a long editorial climb, not
+# a gate — the number only has to go up. Worklist: audit/literal-coverage.md.
+from audit_literal_coverage import summary as _coverage_summary  # noqa: E402
+_hit, _tok, _pairs, _clean = _coverage_summary()
+print(f"literal coverage: {_hit}/{_tok} content words answered by a row "
+      f"({100.0*_hit/_tok:.1f}%), {_clean}/{_pairs} verse/language pairs complete "
+      f"(worklist: audit/literal-coverage.md)")
+
 print(f"site-health checks: {checks}")
 print(f"failures:           {len(errors)}")
 for e in errors:
