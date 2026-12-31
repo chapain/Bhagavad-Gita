@@ -96,8 +96,9 @@ function verseLines(s){
   if(ds.length !== ts.length) return [];
   return ds.map((d,i)=>({k:ts[i].endsWith('uvāca')?'s':'l', d, t:ts[i]}));
 }
-/* Broad family classification following the verse list attributed to Swami
-   Ramsukhdas's Sadhaka Sanjivani (see the method page). This is an editorial
+/* Broad family label, carried in the data and read from the printed syllable
+   counts: 8/8/8/8 is anustubh, 11/11/11/11 trishtubh, and the five verses whose
+   counts are irregular are assigned by family. This is an editorial
    classification, not an inference that syllable totals prove the metre. */
 function meterText(s){
   if(!s) return '';

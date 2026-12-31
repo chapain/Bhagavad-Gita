@@ -11,7 +11,7 @@
 'use strict';
 
 const fs = require('fs');
-const TOTAL_ASSERTIONS = 981;      // Includes reader-sheet language, styling, and hierarchy assertions.
+const TOTAL_ASSERTIONS = 979;      // Includes reader-sheet language, styling, and hierarchy assertions.
 const TOTAL_BROWSER_CHECKS = 436;   // browser_checks.py: 436 http / 427 file; localized progress and return labels
 const path = require('path');
 
@@ -180,7 +180,7 @@ const enKeys = Object.keys(UI.en);
 // 2026-12-30: Learn by heart moves into Practice as its second tab and the
 // chapter mode switch retires; the switch strings and the removed Learn
 // free-practice mode drop ten keys (238 -> 228).
-ok(enKeys.length === 228, `UI has 228 keys (got ${enKeys.length})`);
+ok(enKeys.length === 227, `UI has 227 keys (got ${enKeys.length})`);
 for (const k of enKeys) ok(k in UI.ne, `UI key '${k}' present in नेपाली`);
 for (const k of enKeys) ok(k in UI.hi, `UI key '${k}' present in हिन्दी`);
 const LATIN = /[A-Za-zÀ-ɏḀ-ỿ]/;
@@ -1046,9 +1046,11 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   // favourites and practice local as before, but ship no export/import screen.
   ok(!/App\.data|function dataExport\(|function dataValidateImport|function showData\(/.test(html),
      'data export/import management module is removed');
-  ok(!/footDataLink|gita-backup-|gitaBackupAt|dataFile|#data/.test(html)
-     && /\.footer-links \.foot-link:visited\{[^}]*color:var\(--teal\)/.test(html),
-     'backup entry and route are gone; the visited provenance link stays teal');
+  // 2026-12-31: the provenance link left the reader's path entirely, so the
+  // footer row it lived in and the visited-link colour rule that guarded it went
+  // with it. Nothing named here may come back into the shell.
+  ok(!/footDataLink|gita-backup-|gitaBackupAt|dataFile|#data|footer-links|footMethodLink|foot-link/.test(html),
+     'backup entry, route and the provenance footer row are gone');
   ok(/gitaFavs/.test(html) && /gitaFavNotes/.test(html) && /gitaLearn/.test(html),
      'favourites, notes and Learn progress remain stored locally');
 }
@@ -1070,8 +1072,8 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
      'the practice/learn switch is a group, not a tab list without tabs');
   // The sheet makes the page inert; the phone tab bar is part of the page.
   ok(/body > \.skip-link, body > header, body > \.toolbar/.test(html)
-     && /body > nav\.tabbar, body > \.wrap, body > \.footer-links, body > footer/.test(html),
-     'opening the sheet takes the skip link, bottom bar and utility links out of the tab order');
+     && /body > nav\.tabbar, body > \.wrap, body > footer/.test(html),
+     'opening the sheet takes the skip link, bottom bar and page out of the tab order');
 }
 
 // ---------- the painted share art earns its place ----------
@@ -1188,11 +1190,12 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   ok(c2.includes('index.html#v=2.47'), 'chapter pages link each verse into the app');
   /* The 700 per-verse v/ pages were retired 2026-09-01: GitHub's web uploader
      refuses more than 100 files at a time, so republishing them meant seven
-     manual drag-and-drops. A shared verse now points at its anchor on the
-     chapter page, which already carries the full verse and is already indexed. */
+     manual drag-and-drops. Since 2026-12-31 a shared verse points at the app
+     itself (#v=N.NN), never at a static chapter page — those are for crawlers
+     and for links already out in the world. */
   ok(!fs.existsSync(path.join(__dirname, 'v')), 'the v/ share pages stay retired');
-  ok(/root \+ '\/chapter\/' \+ n\.split/.test(html),
-     'the share button builds /chapter/N/#vN.NN links');
+  ok(/root \+ '\/#v=' \+ n/.test(html),
+     'the share button builds #v=N.NN deep links into the app');
   ok(!html.includes("root + '/v/'"), 'the app builds no /v/ links any more');
   ok(c2.includes('id="v2.47"'), 'the shared verse has an anchor on its chapter page');
   ok(c2.includes('d.open = true') && c2.includes('id="det-'),
@@ -1207,7 +1210,7 @@ ok(!/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*href="\//.test(html),
   ok(/function openSharePanel\(/.test(html) && /function copyVerseLink\(/.test(html),
      'the share button opens a copy-link panel (no native share, no crash path)');
   ok(/const root = \(og \? og\.content/.test(html) && /meta\[property="og:url"\]/.test(html)
-     && html.includes("'/chapter/' +"),
+     && html.includes("'/#v=' + n"),
      'shares always derive from the live og:url, never a file:// path');
   ok(html.includes('/^#chapter=([1-9]|1[0-8])(&tab=(mula|full|study|chapter|learn))?$/') && html.includes("tb === 'learn'") && html.includes("App.views.chapter(ci)"),
      'the app routes #chapter=N deep links, with an optional tab');

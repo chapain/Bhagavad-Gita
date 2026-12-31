@@ -267,6 +267,10 @@ for (const [ci, ch] of DATA.entries()) {
   const foot = view.innerHTML.slice(view.innerHTML.indexOf('class="back-foot stage-foot"'));
   assert(foot.includes(`onclick="showChapters(${Math.ceil(ch.num / 6)})"`), `chapter ${ch.num}: back to its six`);
   assert(!foot.includes('stage-next-ch') && !foot.includes(`showChapter(${ci + 1})`), `chapter ${ch.num}: no next chapter button`);
+  /* Owner 2026-12-31: the chapter pages are for search engines and old links,
+     never for the reader — nothing in the app may link to /chapter/N/. */
+  assert(!foot.includes('chapter/') && !view.innerHTML.includes('href="chapter/'),
+    `chapter ${ch.num}: the chapter view must not link to the static chapter page`);
 }
 assert.equal(themesSeen, 190, 'every theme of the book was put on the stage');
 assert.equal(portraitsRead, 18, 'every chapter\'s first row opens its first verse');

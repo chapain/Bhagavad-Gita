@@ -502,6 +502,17 @@ for _ch, _js in zip(data, data_js):
 print(f"written: {len(data_js)} chapter data files under {_datadir}/")
 
 # ---------------- web-app files (published alongside index.html) ----------------
+# The reader's theme choice is the one piece of app state a static page has to
+# honour: 10-library.js stores 'gitaTheme' as 'dark' or 'light' and marks <html>
+# with data-theme. A chapter page opened from the app used to paint from
+# prefers-color-scheme alone, so a reader studying in light mode was dropped into
+# a dark page (owner, 2026-12-31). This runs before the stylesheet, so there is
+# no flash of the wrong theme; with nothing stored, the system still decides.
+THEME_BOOT = (
+    "<script>try{var t=localStorage.getItem('gitaTheme');"
+    "if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}"
+    "catch(e){}</script>\n")
+
 SITE_DIR = GITA_DIR          # in this repo the root *is* the published site
 os.makedirs(SITE_DIR, exist_ok=True)
 
@@ -544,6 +555,14 @@ __PALETTE_LIGHT__
 @media (prefers-color-scheme:dark){
   __PALETTE_DARK__
 }
+/* …and the reader's own choice, made with the app's sun/moon, outranks the
+   phone's: 10-library.js writes localStorage.gitaTheme and the boot script in
+   each page's <head> turns it into this attribute before the first paint. An
+   attribute selector outranks :root, so the same preference carries the reader
+   from the app onto every static page instead of dropping them into whichever
+   theme the device happened to be in. */
+__PALETTE_LIGHT_ATTR__
+__PALETTE_DARK_ATTR__
 *{ box-sizing:border-box; }
 body{ margin:0; background:var(--page); color:var(--ink);
       font:17px/1.65 Georgia,"Noto Serif Devanagari",serif; }
@@ -565,8 +584,14 @@ ol.themes{ margin:0; padding-left:22px; }
 ol.themes li{ margin:6px 0; }
 ol.themes .rng{ color:var(--ink-soft); font-weight:500; font-size:.8rem; white-space:nowrap; }
 .cta{ display:inline-block; margin:18px 0 10px; padding:10px 22px;
-      background:var(--saffron); color:#2A2118; border-radius:999px;
-      text-decoration:none; font-weight:700; font-size:.92rem; }
+      background:var(--saffron); color:var(--on-saffron); border-radius:999px;
+      text-decoration:none; font-weight:700; font-size:.92rem;
+      font-family:system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
+/* the app's primary button: saffron fill, --on-saffron label, deeper saffron on
+   hover — one control idiom across the app and the static pages */
+@media (hover:hover){ .cta:hover{ background:var(--saffron-dark); } }
+.cta:active{ background:var(--saffron-dark); }
+.cta:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
 footer{ max-width:680px; margin:0 auto; padding:20px 20px 34px;
         font-size:.85rem; color:var(--ink-soft); }
 footer a{ color:var(--accent); text-decoration:none; }
@@ -593,7 +618,6 @@ h2.th .rng{ color:var(--saffron-text); font-weight:700; font-size:.82rem; margin
 .viast{ font-style:italic; color:var(--ink-soft); font-size:.85rem; margin:0 0 7px; }
 .vtr{ margin:4px 0; font-size:.95rem; }
 .vtr .para{ display:block; color:var(--ink-soft); font-size:.9rem; margin-top:2px; }
-@media (prefers-color-scheme:dark){ .cta{ color:#1A1209; background:var(--saffron); } }
 /* Chapter pages begin with theme titles and ranges; details reveal summaries. */
 .np{ color:var(--ink-soft); font-size:.9rem; margin:0 0 6px; }
 details.theme[open] > summary.theme-summary{ border-bottom:1px solid var(--line); }
@@ -631,7 +655,9 @@ summary{ cursor:pointer; color:var(--saffron-text); font-weight:600; font-size:.
 # borrowing the app's --paper/--cream split, which meant the opposite thing here.
 CHAPTER_CSS = (CHAPTER_CSS
                .replace("__PALETTE_LIGHT__", palette.page_block("light"))
-               .replace("__PALETTE_DARK__", palette.page_block("dark")))
+               .replace("__PALETTE_DARK__", palette.page_block("dark"))
+               .replace("__PALETTE_LIGHT_ATTR__", palette.page_block("light", 'html[data-theme="light"]'))
+               .replace("__PALETTE_DARK_ATTR__", palette.page_block("dark", 'html[data-theme="dark"]')))
 
 # ---------------- method/ — how this edition was made (2026-11-04) ----------
 # Provenance, recension, translation method and the pāda/word-split rules, in the
@@ -980,7 +1006,7 @@ for _ch in data:
 <meta name="twitter:image" content="{SITE_BASE}/icons/og-card.png">
 <meta name="twitter:image:alt" content="Bhagavad Gita Chapter {_n} — {_h.escape(_en)}">
 <link rel="icon" href="../../favicon.ico" sizes="any">
-<link rel="stylesheet" href="../../chapter.css">
+{THEME_BOOT}<link rel="stylesheet" href="../../chapter.css">
 <script type="application/ld+json">
 {_ld}
 </script>
@@ -1002,8 +1028,7 @@ for _ch in data:
 <footer>
   <a href="../../">← Bhagavad Gita — an Interactive Study</a><br>
   Sanskrit text: public domain · Translations © 2026 Dhruba Chapain<br>
-  Created by <b>Dhruba Chapain</b>, Pokhara, Nepal ·
-  <a href="../../method/">How this edition was made</a>
+  Created by <b>Dhruba Chapain</b>, Pokhara, Nepal
 </footer>
 <script>
 /* Shared verse links land inside two collapsed disclosures: the theme, and
@@ -1196,7 +1221,7 @@ NOT_FOUND = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, follow">
 <title>Page not found — Bhagavad Gita</title>
 <link rel="icon" href="{SITE_BASE}/favicon.ico" sizes="any">
-<style>
+{THEME_BOOT}<style>
   /* Palette written by source/build_gita.py from source/palette.py. This page
      used to paint itself #FFF8EC — the app's "text on a dark fill" cream — and
      to borrow a #B45A24 saffron that appears on no other page. */
@@ -1204,6 +1229,9 @@ NOT_FOUND = f"""<!DOCTYPE html>
   @media (prefers-color-scheme:dark){{
     {palette.page_block("dark")}
   }}
+  /* the reader's own choice, as on every other static page */
+  {palette.page_block("light", 'html[data-theme="light"]')}
+  {palette.page_block("dark", 'html[data-theme="dark"]')}
   body{{ margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
         background:var(--page); color:var(--ink); text-align:center;
         font:17px/1.65 Georgia,serif; padding:24px; }}

@@ -18,7 +18,7 @@ the start of every session.
   and Hindi labels. The action still restores the remembered theme, but the link
   names only its enclosing chapter. A dedicated localized chapter-number string
   keeps the Nepali postposition spaced correctly without changing other back links.
-  Counts: 228 UI strings per language, 981 document assertions, 436 browser checks
+  Counts: 227 UI strings per language, 979 document assertions, 436 browser checks
   over http and 423 over `file://`.
 
 ---
@@ -287,7 +287,7 @@ carried by its lettering — the grammar is still one rule with the sheet.)
 
 For a brand-new session: read §1–§10, then this box, then build.
 
-Current UI/test counts: 228 UI strings per language, 981 assertions, 436 browser checks over
+Current UI/test counts: 227 UI strings per language, 979 assertions, 436 browser checks over
 http (423 over file://), 560 site-health checks. Axe covers the 390x844 light app views and
 1440x900 light plus app-toggle dark coverage on welcome/chapter/search/reader/favorites; the
 method page is checked at 1440x900 with prefers-color-scheme: dark.
@@ -733,6 +733,15 @@ method page is checked at 1440x900 with prefers-color-scheme: dark.
   `tests/test_offline_navigation.js` now runs `install` against a fake cache and proves
   the four cases: precached page opens offline, visited page opens offline, unvisited
   chapter 504s, unknown page 504s.
+* **It left the reader's path (2026-12-31).** The owner's call: a provenance page is not
+  something to put in front of a reader. The 18 chapter footers were the first to go —
+  they had been there for the *crawl surface*, which is a reason that belongs to a
+  crawler, not to the person reading chapter 6 — then the footer row on the welcome
+  screen, so no rendered page links to the page any more. It keeps its URL, its sitemap
+  entry and its precache entry: documentation for whoever goes looking, not furniture.
+  The health checks were inverted to assert the absence, and the credit to a modern
+  copyrighted edition (*Sādhaka Sañjīvanī*) came out at the same time — the metre split it
+  was credited for is computed here, from the printed syllable counts.
 * **What is not proven here.** The 302 browser checks cannot run in this sandbox, and two
   of them are PR #68's offline navigations, which now sit beside changed worker code. The
   simulated worker test is the local evidence; CI is the real proof. Also unverified

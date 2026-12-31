@@ -74,6 +74,26 @@ for i, blk in enumerate(blocks):
 ok("--ink-soft" in defined, "chapter.css must define --ink-soft (not --soft)")
 ok("--soft:" not in css_nofont, "chapter.css must not reintroduce the --soft alias")
 
+# 2026-12-31 — a reader who chose a theme in the app was dropped into whichever
+# theme the device was in as soon as they opened a chapter page (the owner hit
+# this: light in the app, dark on the page). Each static page now publishes the
+# palette a second time on html[data-theme], which outranks :root, and reads the
+# stored choice before the sheet paints. Check both halves, on every page.
+_theme_blocks = re.findall(r'html\[data-theme="(light|dark)"\]\{([^}]*)\}', css_nofont)
+ok(len(_theme_blocks) == 2, "chapter.css must publish both html[data-theme] palettes")
+for _theme, _blk in _theme_blocks:
+    _missing = sorted(used - set(re.findall(r"(--[a-z0-9-]+)\s*:", _blk)))
+    ok(not _missing,
+       f'chapter.css html[data-theme="{_theme}"] palette is missing {_missing}')
+for _n in range(1, 19):
+    _page = read("chapter", str(_n), "index.html")
+    ok("getItem('gitaTheme')" in _page,
+       f"chapter/{_n} must open in the reader's stored theme, not the device's")
+ok(all(read("chapter", str(_n), "index.html").index("getItem('gitaTheme')")
+       < read("chapter", str(_n), "index.html").index('href="../../chapter.css"')
+       for _n in range(1, 19)),
+   "the theme boot must run before chapter.css, or the page flashes the wrong theme")
+
 # same audit on the app shell
 idx = read("index.html")
 idx_nofont = strip_noise(idx)
@@ -912,17 +932,39 @@ ok(any(_avagr_a in x for x in _p820) and any(x.strip().startswith(_avagr_b) for 
 ok(_avagr_a in _blocks["en"] and _avagr_b in _blocks["en"],
    "method page (en) must quote the 8.20 avagraha across the pāda break")
 
-# --- it must be reachable: footer, chapter pages, precache, sitemap ----------
-ok('href="method/"' in read("index.html") and 'id="footMethodLink"' in read("index.html"),
-   "the app footer must link to method/ (how this edition was made)")
-ok("L('method_link')" in read("index.html"),
-   "the footer link's label must come from the UI strings, not a hard-coded English word")
-ok('href="../../method/"' in read("chapter", "1", "index.html"),
-   "chapter pages must link to the method page (they are the crawl surface)")
+# --- the page still exists and still reads; it is simply not in the reader's
+# way. Owner (2026-12-31): "it's not a normal trend to show this to the user."
+# The footer link went first, then the 18 chapter footers, then the front door.
+# The page keeps its URL, its sitemap entry and its precache entry — it is
+# documentation for whoever goes looking, not furniture in the reading path.
+# What must stay true is the inverse of what this block used to assert: no
+# rendered page hands the reader a link to it.
+_ui_html = read("index.html")
+ok('method/' not in _ui_html,
+   "the app must not link to the method page (it left the reader's path on 2026-12-31)")
+ok('footMethodLink' not in _ui_html and "method_link" not in _ui_html,
+   "the retired footer link must not come back through the UI strings")
+ok('method/' not in read("chapter", "1", "index.html"),
+   "chapter pages must not link to the method page (they are for reading, not provenance)")
+
+# 2026-12-31 (owner): the 18 static chapter pages are for search engines and for
+# share links already out in the world — never for the reader. Nothing in the app
+# may name one, and a share must open the study edition on the verse (#v=N.NN),
+# which lands the receiver on the welcome page with that verse as an invitation.
+# (matched as a quoted path, so a code comment like "state.chapter/state.theme"
+# is not a link and does not trip this)
+_static_ch = re.findall(r"""["'](?:\.\./\.\./)?chapter/""", _ui_html)
+ok(not _static_ch,
+   f"the app must not link to a static chapter page (owner 2026-12-31): {_static_ch}")
+_sh = re.search(r"function shareUrl\(\)\{[\s\S]*?\n\}", _ui_html)
+ok(_sh is not None and "'/#v=' + n" in _sh.group(0),
+   "a shared verse must open the app on #v=N.NN, not a chapter page")
+ok(_sh is not None and "/chapter/" not in _sh.group(0),
+   "shareUrl() must not build a /chapter/N/ link")
 ok("'./method/'" in read("sw.js"),
    "sw.js must precache './method/' or the page is a 504 the first time it is opened offline")
 ok("%s/method/" % SITE_BASE in read("sitemap.xml"),
-   "sitemap.xml must list the method page (it is for readers, not just crawlers)")
+   "sitemap.xml must list the method page (it is documentation, not a dead URL)")
 
 # --------------------------------- 11. structured data (JSON-LD) -------------
 # Nothing used to read these blocks. That is how `"numberOfPages": 18` — the

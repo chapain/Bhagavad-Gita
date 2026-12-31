@@ -28,10 +28,11 @@
      here: this page used to carry its own copy and had drifted to a #B45A24
      saffron, a #1F1A14 ground and a #8A4A1D link colour that appear nowhere
      else in the edition (audit/colour-audit.html, 2026-12-30). */
-  :root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; }
+  :root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; --on-saffron:#2A2118; }
   @media (prefers-color-scheme:dark){
-    :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; }
+    :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; --on-saffron:#1A1209; }
   }
+
   *{ box-sizing:border-box; }
   body{ margin:0; background:var(--page); color:var(--ink);
         font:17px/1.7 Georgia,"Noto Serif Devanagari",serif; }
@@ -102,10 +103,10 @@
     <section>
       <h2>The four quarters and the word splits</h2>
       <p>The reader shows broad metre families alongside the syllable counts of the pādas as printed.
-        Following a <a href="https://myriadpatterns.medium.com/anushtup-chandas-eeafebb712f9">published verse list attributed to Swami Ramsukhdas’s <i>Sādhaka Sañjīvanī</i></a>,
-        645 verses are grouped as anuṣṭubh and 55 as triṣṭubh, including the upajāti forms.
-        Five verses have printed counts that differ from the usual 8/8/8/8 or 11/11/11/11:
-        11.1 belongs to the former group; 2.6, 2.29, 8.10 and 15.3 to the latter.
+        The family is read from the counts as printed: 644 verses measure 8/8/8/8 and 51 measure
+        11/11/11/11. Five verses have printed counts that differ from those patterns — 11.1 belongs
+        to the anuṣṭubh group, and 2.6, 2.29, 8.10 and 15.3 to the triṣṭubh group — so 645 verses are
+        grouped as anuṣṭubh and 55 as triṣṭubh, including the upajāti forms.
         Family labels are not a full analysis of each syllable’s weight.</p>
       <p>A pāda prints the words as the verse runs, with sandhi applied, while the word list
         gives each word in the form it has outside the compound: 4.33's first pāda ends
@@ -181,11 +182,10 @@
     <section>
       <h2>चार पाद र शब्द-विभाजन</h2>
       <p>श्लोकमा छन्दको व्यापक वर्गसँगै मुद्रित पादका अक्षर-सङ्ख्या देखाइन्छन्।
-        स्वामी रामसुखदासको <i>साधक सञ्जीवनी</i>मा आधारित
-        <a href="https://myriadpatterns.medium.com/anushtup-chandas-eeafebb712f9">प्रकाशित सूची</a> अनुसार
-        ६४५ श्लोक अनुष्टुप् र ५५ त्रिष्टुप् वर्गमा पर्छन्; उपजाति पनि त्रिष्टुप् वर्गमा छ।
-        पाँच श्लोकका मुद्रित सङ्ख्या सामान्य ढाँचा (८/८/८/८ वा ११/११/११/११) भन्दा फरक छन्:
-        ११.१ अनुष्टुप् र २.६, २.२९, ८.१०, १५.३ त्रिष्टुप् वर्गमा छन्।
+        वर्ग मुद्रित अक्षर-सङ्ख्याबाट पढिन्छ: ६४४ श्लोक ८/८/८/८ र ५१ श्लोक ११/११/११/११ नापिन्छन्।
+        पाँच श्लोकका मुद्रित सङ्ख्या यी ढाँचाभन्दा फरक छन् — ११.१ अनुष्टुप् वर्गमा, र २.६, २.२९,
+        ८.१०, १५.३ त्रिष्टुप् वर्गमा — त्यसैले ६४५ श्लोक अनुष्टुप् र ५५ त्रिष्टुप् वर्गमा पर्छन्;
+        उपजाति पनि त्रिष्टुप् वर्गमा छ।
         यी वर्गनाम प्रत्येक अक्षरको लघु–गुरुको पूर्ण विश्लेषण होइनन्।</p>
       <p>पादमा श्लोकजस्तै सन्धि लागेको रूप पढिन्छ, तर शब्दार्थमा हरेक शब्द सन्धिअघिको
         रूपमा दिइन्छ: ४.३३ को पहिलो पाद <span class="sa">…यज्ञाज्</span>मा टुङ्गिन्छ,
@@ -257,11 +257,10 @@
     <section>
       <h2>चार पाद और शब्द-विभाजन</h2>
       <p>श्लोक में छन्द के व्यापक वर्ग के साथ मुद्रित पादों की अक्षर-संख्या दिखाई जाती है।
-        स्वामी रामसुखदास की <i>साधक संजीवनी</i> पर आधारित
-        <a href="https://myriadpatterns.medium.com/anushtup-chandas-eeafebb712f9">प्रकाशित सूची</a> के अनुसार
-        ६४५ श्लोक अनुष्टुप् और ५५ त्रिष्टुप् वर्ग में हैं; उपजाति भी त्रिष्टुप् वर्ग में है।
-        पाँच श्लोकों की मुद्रित संख्या सामान्य ढाँचे (८/८/८/८ या ११/११/११/११) से अलग है:
-        ११.१ अनुष्टुप् और २.६, २.२९, ८.१०, १५.३ त्रिष्टुप् वर्ग में हैं।
+        वर्ग मुद्रित अक्षर-संख्या से पढ़ा जाता है: ६४४ श्लोक ८/८/८/८ और ५१ श्लोक ११/११/११/११ नापते हैं।
+        पाँच श्लोकों की मुद्रित संख्या इन ढाँचों से अलग है — ११.१ अनुष्टुप् वर्ग में, और २.६, २.२९,
+        ८.१०, १५.३ त्रिष्टुप् वर्ग में — इसलिए ६४५ श्लोक अनुष्टुप् और ५५ त्रिष्टुप् वर्ग में हैं;
+        उपजाति भी त्रिष्टुप् वर्ग में है।
         ये वर्गनाम हर अक्षर के लघु–गुरु का पूरा विश्लेषण नहीं हैं।</p>
       <p>पाद में संधि लगा रूप पढ़ा जाता है, पर शब्दार्थ में हर शब्द संधि से पहले के रूप में
         दिया जाता है: ४.३३ का पहला पाद <span class="sa">…यज्ञाज्</span> पर पूरा होता है,

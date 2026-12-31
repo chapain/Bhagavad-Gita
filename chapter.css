@@ -6,10 +6,18 @@
    full --ink, flattening the hierarchy on all 18 pages. Keep the two names
    identical — source/check_site_health.py (CSS-var guard) now fails the build
    if they drift. */
-:root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; }
+:root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; --on-saffron:#2A2118; }
 @media (prefers-color-scheme:dark){
-  :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; }
+  :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; --on-saffron:#1A1209; }
 }
+/* …and the reader's own choice, made with the app's sun/moon, outranks the
+   phone's: 10-library.js writes localStorage.gitaTheme and the boot script in
+   each page's <head> turns it into this attribute before the first paint. An
+   attribute selector outranks :root, so the same preference carries the reader
+   from the app onto every static page instead of dropping them into whichever
+   theme the device happened to be in. */
+html[data-theme="light"]{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; --on-saffron:#2A2118; }
+html[data-theme="dark"]{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; --on-saffron:#1A1209; }
 *{ box-sizing:border-box; }
 body{ margin:0; background:var(--page); color:var(--ink);
       font:17px/1.65 Georgia,"Noto Serif Devanagari",serif; }
@@ -31,8 +39,14 @@ ol.themes{ margin:0; padding-left:22px; }
 ol.themes li{ margin:6px 0; }
 ol.themes .rng{ color:var(--ink-soft); font-weight:500; font-size:.8rem; white-space:nowrap; }
 .cta{ display:inline-block; margin:18px 0 10px; padding:10px 22px;
-      background:var(--saffron); color:#2A2118; border-radius:999px;
-      text-decoration:none; font-weight:700; font-size:.92rem; }
+      background:var(--saffron); color:var(--on-saffron); border-radius:999px;
+      text-decoration:none; font-weight:700; font-size:.92rem;
+      font-family:system-ui,-apple-system,"Segoe UI","Noto Serif Devanagari",sans-serif; }
+/* the app's primary button: saffron fill, --on-saffron label, deeper saffron on
+   hover — one control idiom across the app and the static pages */
+@media (hover:hover){ .cta:hover{ background:var(--saffron-dark); } }
+.cta:active{ background:var(--saffron-dark); }
+.cta:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
 footer{ max-width:680px; margin:0 auto; padding:20px 20px 34px;
         font-size:.85rem; color:var(--ink-soft); }
 footer a{ color:var(--accent); text-decoration:none; }
@@ -59,7 +73,6 @@ h2.th .rng{ color:var(--saffron-text); font-weight:700; font-size:.82rem; margin
 .viast{ font-style:italic; color:var(--ink-soft); font-size:.85rem; margin:0 0 7px; }
 .vtr{ margin:4px 0; font-size:.95rem; }
 .vtr .para{ display:block; color:var(--ink-soft); font-size:.9rem; margin-top:2px; }
-@media (prefers-color-scheme:dark){ .cta{ color:#1A1209; background:var(--saffron); } }
 /* Chapter pages begin with theme titles and ranges; details reveal summaries. */
 .np{ color:var(--ink-soft); font-size:.9rem; margin:0 0 6px; }
 details.theme[open] > summary.theme-summary{ border-bottom:1px solid var(--line); }
