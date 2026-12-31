@@ -14,7 +14,15 @@ chapter, English→Nepali→Hindi or all three together; each language idiomatic
 PROGRESS: ch2 2.01–2.34 done (fixes: 2.14 mātrā=the senses per SK
 "मात्राः आभिः मीयन्ते शब्दादय इति श्रोत्रादीनि इन्द्रियाणि"; 2.18 anta not antya;
 2.19/2.20/2.22/2.26 Hindi agreed ātman as feminine — it is masculine; 2.33 kariṣyasi finite future).
-Resume at 2.35. Then ch3 (43), ch4 (42), ch5 (27 of 29), ch6 (47), ch7 (30), ch8 (26 of 28),
+2.35–2.72 done 2026-12-31 (commits 70f3a3f, 289f7cb, 5e19816): no literal/paraphrase
+change in 2.35–2.72; three English gloss fixes, each a word the Dec parity review had
+already removed from the literal — 2.62 dhyāyataḥ "of one brooding"→"of one contemplating"
+(SK cintayataḥ), 2.63 smṛtibhraṁśāt "from broken memory"→"from loss of memory",
+2.66 kutaḥ "where"→"how". Census pin 933→932. verifications.json now carries
+shankara-bhashya for 2.35–2.72 only (38 verses; 2.11–2.34 entries were left generic by
+the earlier session and were NOT rechecked/reclaimed in this sitting — recheck them
+before claiming their witness rows). _shankara_witness_coverage records ch1 zero blocks.
+Resume at ch3. Then ch3 (43), ch4 (42), ch5 (27 of 29), ch6 (47), ch7 (30), ch8 (26 of 28),
 ch9 (34), ch10 (42).
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
@@ -39,13 +47,16 @@ do not manufacture changes; pinned decisions outrank local grammar reasoning. Pu
 the user's command.
 ```
 
-Recreate the helpers:
+Recreate the helpers (two corrections found 2026-12-31: v2.py must format the
+chapter as %02d — 'BG_C%s' yields BG_C2_V35 and silently prints SK:(none); and
+fix.py's save() indent=1 reformats source/ch2.json wholesale — the canonical
+chapters are indent=2, so dump with indent=2 or the diff becomes the whole file):
 
 ```python
 # /tmp/fix.py
 import json
 def load(p): return json.load(open(p))
-def save(p,d): json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
+def save(p,d): json.dump(d,open(p,'w'),ensure_ascii=False,indent=2)
 def verses(d):
     out={}
     for t in d['themes']:
@@ -81,5 +92,5 @@ for t in d['themes']:
       print(f"\n== {v['n']}  {v['d']}")
       print('   '+' | '.join(f"{w[1]}: {w[2]} / {w[3]} / {w[4]}" for f in v['flow'] for w in f['words'] if isinstance(w,list) and len(w)>4))
       for k in ('en','ne','hi'): print(f"   {k}:{v['lits'][k]}")
-      print(f"   SK:{' '.join(blocks(W_,'BG_C%s_V%02d'%(int(ch),n)))[:W] or '(none)'}")
+      print(f"   SK:{' '.join(blocks(W_,'BG_C%02d_V%02d'%(int(ch),n)))[:W] or '(none)'}")
 ```
