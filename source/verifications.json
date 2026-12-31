@@ -8,7 +8,7 @@
     "ramanuja-bhashya": "Ramanuja's Gita-bhashya, public-domain English translation (early 20th c.)",
     "jnaneshwari": "Jnaneshvari (Bhavartha-Dipika), 13th-c. Marathi commentary, public-domain English translation"
   },
-  "_shankara_witness_coverage": "Chapter 1: .cache/witness/shankara/BG_C01.json has zero bhashya_blocks for all 47 verses — no bhāṣya text in this witness for chapter 1, so no chapter-1 verse claims the shankara-bhashya witness. Chapter 2: BG_C02.json has bhashya_blocks for 62 of 72 verses; 2.01–2.10 have none — no bhāṣya text in this witness for those verses. Chapter 3: BG_C03.json has bhashya_blocks for 43 of 43 verses. Chapter 4: BG_C04.json has bhashya_blocks for 42 of 42 verses. Chapter 5: BG_C05.json has bhashya_blocks for 27 of 29 verses; 5.08 and 5.27 have none — no bhāṣya text in this witness for those verses. Chapter 6: BG_C06.json has bhashya_blocks for 47 of 47 verses. Chapter 7: BG_C07.json has bhashya_blocks for 30 of 30 verses.",
+  "_shankara_witness_coverage": "Chapter 1: .cache/witness/shankara/BG_C01.json has zero bhashya_blocks for all 47 verses — no bhāṣya text in this witness for chapter 1, so no chapter-1 verse claims the shankara-bhashya witness. Chapter 2: BG_C02.json has bhashya_blocks for 62 of 72 verses; 2.01–2.10 have none — no bhāṣya text in this witness for those verses. Chapter 3: BG_C03.json has bhashya_blocks for 43 of 43 verses. Chapter 4: BG_C04.json has bhashya_blocks for 42 of 42 verses. Chapter 5: BG_C05.json has bhashya_blocks for 27 of 29 verses; 5.08 and 5.27 have none — no bhāṣya text in this witness for those verses. Chapter 6: BG_C06.json has bhashya_blocks for 47 of 47 verses. Chapter 7: BG_C07.json has bhashya_blocks for 30 of 30 verses. Chapter 8: BG_C08.json has bhashya_blocks for 26 of 28 verses; 8.01 and 8.02 have none — no bhāṣya text in this witness for those verses, read against the Sanskrit verse itself with no witness claimed.",
   "checked": {
     "1.01": {
       "sanskrit_read": "2026-12-30",
@@ -2167,115 +2167,221 @@
     },
     "8.01": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found. No bhashya text in this witness (BG_C08_V01/V02 bhashya_blocks empty) - no witness claimed. Re-read against the Sanskrit verse on 2026-12-31; no change.",
+      "date": "2026-12-31"
     },
     "8.02": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found. No bhashya text in this witness (BG_C08_V01/V02 bhashya_blocks empty) - no witness claimed. Re-read against the Sanskrit verse on 2026-12-31; no change.",
+      "date": "2026-12-31"
     },
     "8.03": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V03 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.04": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V04 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.05": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V05 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.06": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V06 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.07": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V07 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.08": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V08 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.09": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V09 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.10": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V10 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.11": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V11 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.12": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V12 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.13": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V13 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.14": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V14 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.15": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V15 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.16": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V16 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.17": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V17 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.18": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V18 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.19": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V19 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.20": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V20 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.21": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V21 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.22": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V22 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.23": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V23 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.24": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V24 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.25": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V25 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.26": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V26 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.27": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V27 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "8.28": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V28 bhashya_blocks). No change.",
+      "date": "2026-12-31",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "9.01": {
       "sanskrit_read": "2026-12-30",
