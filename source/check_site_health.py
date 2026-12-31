@@ -1001,9 +1001,14 @@ from audit_literal_coverage import summary as _coverage_summary  # noqa: E402
 _hit, _tok, _pairs, _clean = _coverage_summary()
 _ver = _json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                         'verifications.json'), encoding='utf-8'))
-_checked = len(_ver.get('checked') or {})
-print(f"outside witness:   {_checked}/700 verses read against a public-domain "
-      f"translation (log: source/verifications.json)")
+_entries = (_ver.get('checked') or {}).values()
+_checked = len(list(_entries))
+_sanskrit = sum(1 for v in (_ver.get('checked') or {}).values() if v.get('sanskrit_read'))
+_witness = sum(1 for v in (_ver.get('checked') or {}).values() if v.get('witnesses'))
+print(f"read vs Sanskrit:  {_sanskrit}/700 verses — literals read in all three "
+      f"languages against the verse (log: source/verifications.json)")
+print(f"outside witness:   {_witness}/700 verses also compared with a "
+      f"public-domain translation")
 
 print(f"literal coverage: {_hit}/{_tok} content words answered by a row "
       f"({100.0*_hit/_tok:.1f}%), {_clean}/{_pairs} verse/language pairs complete "

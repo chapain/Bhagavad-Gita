@@ -322,7 +322,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # Chapter 2 rollout (315 gloss cells aligned to their literals): two
 # more English glosses now carry the literal's own word (vacaḥ "words" at
 # 2.10, dharmasya "dharma" at 2.40). Measured census: 938 → 936.
-ROW_LITERAL_CENSUS = 935
+# 6.11 (2026-12-30): the English literal was corrected to "layered with kusa
+# grass, a deer-skin and cloth, one above the other", which now carries the
+# uttaram row's own gloss "layered"; that row stops being uncarried.
+# Measured census: 935 → 934.
+ROW_LITERAL_CENSUS = 934
 
 
 def _fold_diacritics(word):
