@@ -32,7 +32,11 @@ decisions; verifications.json now carries shankara-bhashya for 4.01–4.42 (42/4
 Ch5 5.01–5.29 done 2026-12-31 (commit 1500124): no change; shankara-bhashya recorded for the
 27 verses with blocks. Bare 5.08/5.27 carry "no bhāṣya text in this witness" notes and claim
 no witness (read against the Sanskrit verse itself; no change found).
-Resume at ch6 (47). Then ch7 (30), ch8 (26 of 28), ch9 (34), ch10 (42).
+Ch6 6.01–6.47 done 2026-12-31 (commit 3b46935): no change at all; shankara-bhashya recorded
+for all 47 (BG_C06 has blocks for 47/47). 6.11's pre-existing multi-witness entry
+(shankara-bhashya + ramanuja-bhashya + jnaneshwari, the reversed-layering note) was preserved
+and extended with that day's re-read, not overwritten.
+Resume at ch7 (30). Then ch8 (26 of 28), ch9 (34), ch10 (42).
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
 verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
