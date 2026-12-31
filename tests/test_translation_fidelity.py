@@ -326,7 +326,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # grass, a deer-skin and cloth, one above the other", which now carries the
 # uttaram row's own gloss "layered"; that row stops being uncarried.
 # Measured census: 935 → 934.
-ROW_LITERAL_CENSUS = 933
+# Śaṅkara backfill 2.62 (2026-12-31): dhyāyataḥ gloss "of one brooding" →
+# "of one contemplating" now carries the literal's own "Contemplating"
+# (2.63/2.66 gloss alignments were already carried / stemless, so the
+# census does not move for them). Measured census: 933 → 932.
+ROW_LITERAL_CENSUS = 932
 
 
 def _fold_diacritics(word):
