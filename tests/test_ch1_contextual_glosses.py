@@ -84,18 +84,17 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         self.assertEqual(row("1.03", "vyūḍhām")[2:], [
             "arrayed", "सजाएको", "सजाई हुई",
         ])
-        # putreṇa and śiṣyeṇa are appositive instrumentals forming ONE agent
-        # phrase, so NE/HI mark the agent once, on the head noun śiṣyeṇa
-        # (शिष्यले / शिष्य ने), exactly as both literals do; marking
-        # putreṇa as well would read as two agents and break the sentence.
-        # (Reader-review principle, 2026-12-29: glosses must sum to valid
-        # NE/HI/EN sentences as far as possible.)
+        # Owner, 2026-12-31: the agent marker belongs where the literals put
+        # it — on द्रुपदपुत्र (putreṇa), not on शिष्य. Both literals read
+        # "विद्वान् शिष्य द्रुपदपुत्रले सजाएको" / "विद्वान् शिष्य द्रुपदपुत्र ने
+        # सजाई हुई", so śiṣyeṇa is bare and putreṇa carries ले / (ने).
+        # The 2026-12-29 note called śiṣya the head of the agent phrase and
+        # marked it there; it is the apposition — Dhṛṣṭadyumna is the agent.
         self.assertEqual(row("1.03", "putreṇa")[2:], [
-            "by the son", "छोरा", "पुत्र",
+            "by the son", "पुत्रले", "पुत्र (ने)",
         ])
-        # The separate śiṣyeṇa contextual pin is not changed here.
         self.assertEqual(row("1.03", "śiṣyeṇa")[2:], [
-            "disciple", "शिष्यले", "शिष्य ने",
+            "disciple", "शिष्य", "शिष्य",
         ])
         self.assertIn("पाण्डुपुत्रहरूको", VERSES["1.03"]["lits"]["ne"])
         self.assertIn("द्रुपदपुत्रले", VERSES["1.03"]["lits"]["ne"])
