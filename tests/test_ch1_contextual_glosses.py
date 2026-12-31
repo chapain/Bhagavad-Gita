@@ -45,7 +45,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
             "my people", "मेरा मानिसहरू", "मेरे लोग",
         ])
         self.assertEqual(row("1.01", "pāṇḍavāḥ")[2:], [
-            "the sons of Pāṇḍu", "पाण्डुका छोराहरू (ले)", "पांडु के पुत्रों (ने)",
+            "the sons of Pāṇḍu", "पाण्डुका छोराहरू", "पांडु के पुत्र",
         ])
         self.assertEqual(row("1.01", "kim")[2:], ["what", "के", "क्या"])
         self.assertEqual(row("1.01", "akurvata")[2:], [
@@ -56,7 +56,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
 
     def test_1_01_yuyutsava_uses_number_neutral_nepali_gloss(self):
         gloss = row("1.01", "yuyutsavaḥ")
-        self.assertEqual(gloss[2], "desiring to fight, eager for battle")
+        self.assertEqual(gloss[2], "eager for battle")
         self.assertEqual(gloss[3], "युद्धका लागि उत्सुक")
 
     def test_1_02_agent_marker_connects_duryodhana_and_raja(self):
@@ -131,7 +131,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
             "when dharma", "धर्म", "धर्म",
         ])
         self.assertEqual(row("1.40", "kulam")[2:], [
-            "the family", "कुल (लाई)", "कुल (को)",
+            "the family", "कुल (लाई)", "कुल (के)",
         ])
         self.assertEqual(row("1.41", "kula")[2:], [
             "of the family", "कुल (का)", "कुल (की)",

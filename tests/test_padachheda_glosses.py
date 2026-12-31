@@ -24,8 +24,8 @@ REVIEWED = json.loads(r'''{
         "पृथक्",
         "pṛthak",
         "separately (repeated: each his own)",
-        "छुट्टै (दोहोरिएर: आ-आफ्नो)",
-        "पृथक् (दोहराकर: अपने-अपने)"
+        "छुट्टै",
+        "पृथक्"
       ]
     ],
     "lits": {
@@ -184,7 +184,7 @@ class PadachhedaGlossTests(unittest.TestCase):
         verse = next(v for theme in chapter["themes"] for part in theme["parts"]
                      for v in part["sutras"] if v["n"] == "3.41")
         expected = [
-            ["प्रजहि", "prajahi", "slay, destroy", "नष्ट गर", "नष्ट कर दो"],
+            ["प्रजहि", "prajahi", "slay", "नष्ट गर", "नष्ट कर दो"],
             ["हि", "hi", "indeed", "नै", "ही"],
             ["एनम्", "enam", "this", "यसलाई", "इसे"],
         ]

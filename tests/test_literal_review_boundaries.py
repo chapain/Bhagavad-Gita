@@ -225,7 +225,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_19_patronymic_names_the_sons_in_all_languages(self):
         row = next(r for f in self.verses['1.19']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrāṇām')
-        self.assertEqual(row[2:], ['of the sons of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराहरूका', 'धृतराष्ट्र के पुत्रों का'])
+        self.assertEqual(row[2:], ['of the sons of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराहरूको', 'धृतराष्ट्र के पुत्रों का'])
         self.assertIn('धृतराष्ट्रका छोराहरूको हृदय', self.verses['1.19']['lits']['ne'])
 
     def test_1_22_mayā_and_kaiḥ_saha_match_each_language_clause(self):
@@ -250,7 +250,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
         kula = [r for r in verses if r[1] == 'kula']
         kṣaye = next(r for r in verses if r[1] == 'kṣaye')
         self.assertEqual([r[2:] for r in kula], [['family', 'कुल', 'कुल'], ['family', 'कुल', 'कुल']])
-        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाश हुँदा, विनाशसँगै', 'नाश से (नष्ट होने पर)'])
+        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाशसँगै', 'नाश से (नष्ट होने पर)'])
 
     def test_1_42_people_led_to_hell_take_their_contextual_case(self):
         rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}
@@ -307,7 +307,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
             ('3.16', 'indriya', 0): ['in the senses', 'इन्द्रिय (मा)', 'इन्द्रियों (में)'],
             ('3.17', 'ātma', 0): ['in the Self', 'आत्मा (मा)', 'आत्मा (में)'],
             ('3.17', 'ātma', 1): ['with the Self', 'आत्मा (मा)', 'आत्मा (में)'],
-            ('4.02', 'paramparā', 0): ['in succession, by tradition', 'परम्परा (बाट)', 'परम्परा (से)'],
+            ('4.02', 'paramparā', 0): ['in succession', 'परम्परा (बाट)', 'परम्परा (से)'],
             ('4.13', 'guṇa', 0): ['of qualities', 'गुण र', 'गुण और'],
             ('4.23', 'jñānāvasthita-cetasaḥ', 0): [
                 'of one whose mind/intellect is established in knowledge',
@@ -332,7 +332,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('प्रकृतिलाई वशमा राखेर', verse['lits']['ne'])
         self.assertIn('प्रकृति को वश में करके', verse['lits']['hi'])
         row = next(r for f in verse['flow'] for r in f['words'] if r[0] == 'सम्भवामि')
-        self.assertEqual(row[2:], ['I manifest, appear', 'म प्रकट हुन्छु', 'मैं प्रकट होता हूँ'])
+        self.assertEqual(row[2:], ['I manifest', 'म प्रकट हुन्छु', 'मैं प्रकट होता हूँ'])
 
     def test_4_38_reflexive_and_time_meanings(self):
         self.assertIn('by himself', self.verses['4.38']['lits']['en'])

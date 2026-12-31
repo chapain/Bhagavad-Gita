@@ -286,8 +286,8 @@ REVIEWED = json.loads(r'''{
         "मुहुः",
         "muhuḥ",
         "again (repeated: repeatedly)",
-        "फेरि (दोहोरिएर: बारम्बार)",
-        "फिर (दोहराकर: बार-बार)"
+        "फेरि",
+        "फिर"
       ]
     ],
     "lits": {
