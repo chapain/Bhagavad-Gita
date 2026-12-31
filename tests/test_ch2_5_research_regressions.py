@@ -352,11 +352,14 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         self.assertEqual(row("4.12", "karmajā")[2:], [
             "born of action", "कर्मबाट जन्मेको", "कर्म से उत्पन्न",
         ])
-        # Reader review 2026-12-29: devatāḥ is the accusative object of
-        # yajanti; the older genitive mirrored only the literal's पूजा
-        # paraphrase, so the row now carries its own Sanskrit case.
+        # Owner, 2026-12-30: a gloss must read natural in its own language.
+        # This row briefly carried the Sanskrit case instead (devatāḥ is the
+        # accusative object of yajanti, so "देवताहरू (लाई)"), but Nepali and
+        # Hindi both say the object of पूजा/रक्षा/चिन्तन in the genitive:
+        # "देवताहरूको पूजा", "देवताओं की पूजा". The marker follows the
+        # sentence the app prints, not the vibhakti on its own.
         self.assertEqual(row("4.12", "devatāḥ")[2:], [
-            "the gods", "देवताहरू (लाई)", "देवताओं (को)",
+            "the gods", "देवताहरू (को)", "देवताओं (की)",
         ])
 
     def test_4_13_anvaya_order_and_bracketed_readability_helpers(self):
