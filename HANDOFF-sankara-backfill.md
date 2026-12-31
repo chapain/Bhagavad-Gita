@@ -47,11 +47,16 @@ Ch9 9.01–9.34 done 2026-12-31 (commit 4d28c01): no change; shankara-bhashya re
 34 (BG_C09 34/34 blocks).
 Ch10 10.01–10.42 done 2026-12-31 (commit cae63f9): no change; shankara-bhashya recorded for all
 42 (BG_C10 42/42 blocks), appended alongside the preserved besant-1922 witnesses (10.31 gains
-its first witness). Direct shankara-bhashya attestations then 615 (639 after the 2.11–2.34 reclaim, commit ee8b845).
+its first witness). Direct shankara-bhashya attestations then 615 (639 after the 2.11–2.34 reclaim, commit ee8b845; 643 after the final four, see below).
 BACKFILL COMPLETE 2026-12-31: every ch2–ch10 verse with a witness block has been read against
 Śaṅkara and recorded (ch2 2.11–2.72; the bare verses — ch2's 2.01–2.10, 5.08, 5.27, 8.01, 8.02 —
 carry no-witness notes). Direct shankara-bhashya attestations: 639 of 700 (ch1's 47 have no
-blocks in this witness at all). PR #289 carries the whole backfill.
+blocks in this witness at all). PR #289 carries the whole backfill (merged 2026-12-31, merge commit 841f0f2).
+Final attestation (commit after 841f0f2): 5.08, 5.27, 8.01, 8.02 attested on transparent
+neighbouring-block grounds, taking direct attestations to 643/700. That is the ceiling:
+Śaṅkara commented on nothing before 2.11, so ch1 (47) and 2.01–2.10 (10) have no bhāṣya
+in existence; they were read against the Sanskrit only. Do NOT chase 700/700 against
+Śaṅkara — it would require fabrication.
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
 verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
