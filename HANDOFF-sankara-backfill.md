@@ -1,0 +1,85 @@
+# Handoff — ch2–10 read against Śaṅkara
+
+Paste the fenced block below into the next session.
+
+```
+Continue the Śaṅkara backfill in /home/user/Bhagavad-Gita on the current arena branch.
+
+TARGET: for every verse of ch2–ch10, the three literals (lits.en/ne/hi) and the three
+paraphrases (paras.en/ne/hi) must be correct against the verse AND against Śaṅkara, then the
+rows' word meanings must be loyal to the Sanskrit, with bracketed words added inside a gloss
+where needed for readability. Anvaya first, then literals/paras, then glosses. Chapter by
+chapter, English→Nepali→Hindi or all three together; each language idiomatic, same meaning.
+
+PROGRESS: ch2 2.01–2.34 done (fixes: 2.14 mātrā=the senses per SK
+"मात्राः आभिः मीयन्ते शब्दादय इति श्रोत्रादीनि इन्द्रियाणि"; 2.18 anta not antya;
+2.19/2.20/2.22/2.26 Hindi agreed ātman as feminine — it is masculine; 2.33 kariṣyasi finite future).
+Resume at 2.35. Then ch3 (43), ch4 (42), ch5 (27 of 29), ch6 (47), ch7 (30), ch8 (26 of 28),
+ch9 (34), ch10 (42).
+
+WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
+verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
+ch2 has 62/72 (2.01–2.05 and five others bare), ch5 bare at 5.08 and 5.27, ch8 bare at 8.01/8.02.
+Where no block exists, record "no bhāṣya text in this witness" in source/verifications.json.
+
+TOOLS: /tmp is wiped — recreate helpers first (see below). Bulk-edit only via those helpers,
+never by hand-editing generated files (index.html, data/ch*.js, chapter/*/index.html, method/,
+chapter.css, sw.js, docs/title-review.md). /tmp/w.py dumps verses; /tmp/fix.py does
+load/save/verses/setrow where row index 2=en 3=ne 4=hi, and setrow asserts exactly one match
+(18.76 has a pinned duplicate muhuḥ — do not touch it).
+
+GATES after any edit: python3 source/build_gita.py && python3 -m unittest discover -s tests
+(387 tests, expect OK) && python3 source/audit_titles.py --markdown > docs/title-review.md &&
+python3 build.py. Pinned reviewed verses (2.19, 2.20, 9.24, 16.10, 16.22, 17.14, 17.18, 18.30,
+18.55, 18.66, 18.76) carry duplicate strings in tests/ — patch the same string in tests/ when a
+pin legitimately changes. Commit each batch with the verse range and the reason.
+
+HONESTY RULES: never claim coverage before the check is done; a clean chapter is a real result,
+do not manufacture changes; pinned decisions outrank local grammar reasoning. Push/merge only on
+the user's command.
+```
+
+Recreate the helpers:
+
+```python
+# /tmp/fix.py
+import json
+def load(p): return json.load(open(p))
+def save(p,d): json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
+def verses(d):
+    out={}
+    for t in d['themes']:
+        for pt in t['parts']:
+            for v in pt['sutras']: out[v['n']]=v
+    return out
+def setrow(v,iast,i,val):
+    hits=[w for f in v['flow'] for w in f['words'] if isinstance(w,list) and len(w)>4 and w[1]==iast]
+    assert len(hits)==1,(v['n'],iast,len(hits))
+    hits[0][i]=val
+```
+
+```python
+# /tmp/v2.py  usage: v2.py <ch> <lo> <hi> [sk_chars]
+import json,sys
+def walk(o,vid):
+    if isinstance(o,list):
+        for x in o: yield from walk(x,vid)
+    elif isinstance(o,dict):
+        if o.get('verse_id')==vid: yield o
+        for x in o.values(): yield from walk(x,vid)
+def blocks(o,vid):
+    for b in walk(o,vid):
+        for blk in b.get('bhashya_blocks',[]) or []:
+            yield blk if isinstance(blk,str) else blk.get('text','')
+ch=str(int(sys.argv[1])); lo,hi=int(sys.argv[2]),int(sys.argv[3]); W=int(sys.argv[4]) if len(sys.argv)>4 else 200
+d=json.load(open(f'source/ch{ch}.json')); W_=json.load(open(f'.cache/witness/shankara/BG_C{int(ch):02d}.json'))
+for t in d['themes']:
+  for pt in t['parts']:
+    for v in pt['sutras']:
+      n=int(v['n'].split('.')[1])
+      if not lo<=n<=hi: continue
+      print(f"\n== {v['n']}  {v['d']}")
+      print('   '+' | '.join(f"{w[1]}: {w[2]} / {w[3]} / {w[4]}" for f in v['flow'] for w in f['words'] if isinstance(w,list) and len(w)>4))
+      for k in ('en','ne','hi'): print(f"   {k}:{v['lits'][k]}")
+      print(f"   SK:{' '.join(blocks(W_,'BG_C%s_V%02d'%(int(ch),n)))[:W] or '(none)'}")
+```

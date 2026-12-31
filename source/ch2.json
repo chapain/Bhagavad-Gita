@@ -2525,9 +2525,9 @@
                     [
                       "मात्रा",
                       "mātrā",
-                      "sense-objects",
-                      "विषयहरू",
-                      "विषय"
+                      "the senses",
+                      "इन्द्रियहरू",
+                      "इन्द्रियाँ"
                     ],
                     [
                       "स्पर्शाः",
@@ -3218,7 +3218,7 @@
                       "अन्तवन्तः",
                       "antavantaḥ",
                       "having an end",
-                      "अन्त्य हुने",
+                      "अन्त हुने",
                       "अन्त वाले"
                     ],
                     [
@@ -3528,7 +3528,7 @@
               "lits": {
                 "en": "Whoever regards this as the killer, and whoever thinks it is killed — both of them do not know: it does not kill, nor is it killed.",
                 "ne": "जसले आत्माले मार्छ भनी ठान्छ र जसले आत्मा मारिन्छ भनी ठान्छ — दुवै साँच्चै बुझ्दैनन्: यो न मार्छ न मारिन्छ।",
-                "hi": "जो आत्मा को मारने वाला समझता है, और जो इसे मरा हुआ मानता है — दोनों सचमुच नहीं जानते: यह न मारती है, न मारी जाती है।"
+                "hi": "जो आत्मा को मारने वाला समझता है, और जो इसे मरा हुआ मानता है — दोनों सचमुच नहीं जानते: यह न मारता है, न मारा जाता है।"
               },
               "paras": {
                 "en": "“One who thinks the Self can kill, and one who thinks it can be killed, are both mistaken: the Self neither kills nor is killed.”",
@@ -3741,7 +3741,7 @@
               "lits": {
                 "en": "It is never born, never dies; having been, it will never again cease to be. Unborn, eternal, everlasting and ancient — it is not slain when the body is slain.",
                 "ne": "यो कहिल्यै जन्मँदैन, कहिल्यै मर्दैन; भएपछि यो फेरि कहिल्यै नहुने होइन। अजन्मा, नित्य, शाश्वत र पुरातन — शरीर मारिए पनि यो मारिँदैन।",
-                "hi": "यह कभी जन्मती नहीं, कभी मरती नहीं; होकर यह फिर कभी न होने वाली नहीं है। अजन्मा, नित्य, शाश्वत और पुरातन — शरीर मारे जाने पर भी यह नहीं मारी जाती।"
+                "hi": "यह कभी जन्मता नहीं, कभी मरता नहीं; होकर यह फिर कभी न होने वाला नहीं है। अजन्मा, नित्य, शाश्वत और पुरातन — शरीर मारे जाने पर भी यह नहीं मारा जाता।"
               },
               "paras": {
                 "en": "“The Self is never born and never dies. Once it is, it never stops being. Unborn, eternal, ancient — it is not killed when the body is killed.”",
@@ -4105,7 +4105,7 @@
               "lits": {
                 "en": "As a man casts off worn-out clothes and puts on new ones, so the embodied Self casts off worn-out bodies and enters new ones.",
                 "ne": "जसरी मानिसले जीर्ण लुगा फालेर नयाँ लुगा लगाउँछ, त्यसरी नै देहधारी आत्माले जीर्ण शरीर त्यागेर नयाँ शरीर प्राप्त गर्छ।",
-                "hi": "जैसे मनुष्य जीर्ण वस्त्र त्यागकर नए वस्त्र धारण करता है, वैसे ही देहधारी आत्मा जीर्ण शरीर त्यागकर नए शरीर में प्रवेश करती है।"
+                "hi": "जैसे मनुष्य जीर्ण वस्त्र त्यागकर नए वस्त्र धारण करता है, वैसे ही देहधारी आत्मा जीर्ण शरीर त्यागकर नए शरीर में प्रवेश करता है।"
               },
               "paras": {
                 "en": "“Just as a person sheds old garments and takes up fresh ones, so the Self sheds its worn-out bodies and takes on new ones.”",
@@ -4688,7 +4688,7 @@
                       "nityajātam",
                       "ever-born",
                       "सधैँ जन्मिने",
-                      "सदा जन्मने वाली"
+                      "सदा जन्मने वाला"
                     ]
                   ]
                 },
@@ -4724,7 +4724,7 @@
                       "mṛtam",
                       "dead",
                       "मर्ने",
-                      "मरने वाली"
+                      "मरने वाला"
                     ]
                   ]
                 },
@@ -5951,7 +5951,7 @@
                       "kariṣyasi",
                       "you will wage",
                       "लड्नेछौ",
-                      "करता"
+                      "करेगा"
                     ]
                   ]
                 },
