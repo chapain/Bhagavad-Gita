@@ -22,7 +22,11 @@ already removed from the literal — 2.62 dhyāyataḥ "of one brooding"→"of o
 shankara-bhashya for 2.35–2.72 only (38 verses; 2.11–2.34 entries were left generic by
 the earlier session and were NOT rechecked/reclaimed in this sitting — recheck them
 before claiming their witness rows). _shankara_witness_coverage records ch1 zero blocks.
-Resume at ch3. Then ch3 (43), ch4 (42), ch5 (27 of 29), ch6 (47), ch7 (30), ch8 (26 of 28),
+Ch3 3.01–3.43 done 2026-12-31 (commit e5f3291): no literal/paraphrase change; one
+Nepali/Hindi gloss fix — 3.01 kim के/क्या→किन/क्यों (Śaṅkara: tat kiṃ kasmāt; English
+gloss/literals already why/किन/क्यों). ROW_LITERAL_CENSUS unchanged (English-only measure).
+Witness has blocks for 43/43 ch3 verses; verifications.json now carries shankara-bhashya
+for 3.01–3.43. Resume at ch4 (42). Then ch5 (27 of 29), ch6 (47), ch7 (30), ch8 (26 of 28),
 ch9 (34), ch10 (42).
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
