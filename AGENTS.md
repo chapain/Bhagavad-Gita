@@ -145,6 +145,21 @@ restore 700 share pages or promise `file://` operation.
   takes `का`. `source/audit_case_markers.py` classifies every row against its
   sentence, the build fails on a `changed` row, and the remaining
   `bare`/`absent` rows are worked down from `audit/case-markers.md`.
+- **Every literal is checked in three languages, against two witnesses**
+  (2026-12-30). English, Nepali and Hindi are all checked — never one as a spot
+  check for the others. Each literal is tested against the Sanskrit verse itself
+  *and* against an outside public-domain translation (Besant 1922, Telang 1882,
+  Arnold 1885 — never a copyrighted one), and the paraphrase is held to the same
+  standard: a paraphrase may reword, it may not change the sense or contradict
+  the literal it explains. Record each checked verse in
+  `source/verifications.json` with the witnesses used; the health report prints
+  the count. `source/show_verse.py <ref> --rows` lays the whole record on one
+  screen for the comparison.
+- A literal may add connecting words to read naturally, but no word that shifts
+  the meaning. Word rows must account for the literal — `source/
+  audit_literal_coverage.py` measures the holes in all three languages, and its
+  complement (row words the sentence never uses) is measured too. Holes are
+  defects to work down, not a permanent condition.
 - Every UI key and content map must be complete in en/ne/hi; never conceal a
   missing localization with English fallback.
 - Before changing a disputed reading, search both archives for its verse number

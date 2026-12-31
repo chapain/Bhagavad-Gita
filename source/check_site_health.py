@@ -10,6 +10,7 @@ Run:  python3 source/check_site_health.py      (from anywhere)
 Exit code 1 on any failure, so build.py / rebuild.sh can gate on it.
 """
 import glob
+import io
 import os
 import re
 import sys
@@ -998,6 +999,12 @@ print(f"case markers: {_case.get('exact',0)} exact, {_case.get('shared',0)} shar
 # a gate — the number only has to go up. Worklist: audit/literal-coverage.md.
 from audit_literal_coverage import summary as _coverage_summary  # noqa: E402
 _hit, _tok, _pairs, _clean = _coverage_summary()
+_ver = _json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                        'verifications.json'), encoding='utf-8'))
+_checked = len(_ver.get('checked') or {})
+print(f"outside witness:   {_checked}/700 verses read against a public-domain "
+      f"translation (log: source/verifications.json)")
+
 print(f"literal coverage: {_hit}/{_tok} content words answered by a row "
       f"({100.0*_hit/_tok:.1f}%), {_clean}/{_pairs} verse/language pairs complete "
       f"(worklist: audit/literal-coverage.md)")
