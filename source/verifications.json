@@ -8,7 +8,7 @@
     "ramanuja-bhashya": "Ramanuja's Gita-bhashya, public-domain English translation (early 20th c.)",
     "jnaneshwari": "Jnaneshvari (Bhavartha-Dipika), 13th-c. Marathi commentary, public-domain English translation"
   },
-  "_shankara_witness_coverage": "Chapter 1: .cache/witness/shankara/BG_C01.json has zero bhashya_blocks for all 47 verses — no bhāṣya text in this witness for chapter 1, so no chapter-1 verse claims the shankara-bhashya witness. Chapter 2: BG_C02.json has bhashya_blocks for 62 of 72 verses; 2.01–2.10 have none — no bhāṣya text in this witness for those verses. Chapter 3: BG_C03.json has bhashya_blocks for 43 of 43 verses. Chapter 4: BG_C04.json has bhashya_blocks for 42 of 42 verses. Chapter 5: BG_C05.json has bhashya_blocks for 27 of 29 verses; 5.08 and 5.27 have none — no bhāṣya text in this witness for those verses. Chapter 6: BG_C06.json has bhashya_blocks for 47 of 47 verses. Chapter 7: BG_C07.json has bhashya_blocks for 30 of 30 verses. Chapter 8: BG_C08.json has bhashya_blocks for 26 of 28 verses; 8.01 and 8.02 have none — no bhāṣya text in this witness for those verses, read against the Sanskrit verse itself with no witness claimed. Chapter 9: BG_C09.json has bhashya_blocks for 34 of 34 verses.",
+  "_shankara_witness_coverage": "Chapter 1: .cache/witness/shankara/BG_C01.json has zero bhashya_blocks for all 47 verses — no bhāṣya text in this witness for chapter 1, so no chapter-1 verse claims the shankara-bhashya witness. Chapter 2: BG_C02.json has bhashya_blocks for 62 of 72 verses; 2.01–2.10 have none — no bhāṣya text in this witness for those verses. Chapter 3: BG_C03.json has bhashya_blocks for 43 of 43 verses. Chapter 4: BG_C04.json has bhashya_blocks for 42 of 42 verses. Chapter 5: BG_C05.json has bhashya_blocks for 27 of 29 verses; 5.08 and 5.27 have none — no bhāṣya text in this witness for those verses. Chapter 6: BG_C06.json has bhashya_blocks for 47 of 47 verses. Chapter 7: BG_C07.json has bhashya_blocks for 30 of 30 verses. Chapter 8: BG_C08.json has bhashya_blocks for 26 of 28 verses; 8.01 and 8.02 have none — no bhāṣya text in this witness for those verses, read against the Sanskrit verse itself with no witness claimed. Chapter 9: BG_C09.json has bhashya_blocks for 34 of 34 verses. Chapter 10: BG_C10.json has bhashya_blocks for 42 of 42 verses. Chapters 2-10 backfill complete 2026-12-31 subject to the bare-verse exceptions recorded above (2.01-2.10 and five others in ch2, 5.08, 5.27, 8.01, 8.02) and the unreclaimed 2.11-2.34 generic entries.",
   "checked": {
     "1.01": {
       "sanskrit_read": "2026-12-30",
@@ -2657,335 +2657,379 @@
     },
     "10.01": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant (1922): \"hear thou My supreme word ... to thee who art beloved\". Rows, literal and paraphrase agree in all three languages; the paraphrase's \"out of love\" is prīyamāṇāya / hita-kāmyayā, not drift.",
+      "note": "Besant (1922): \"hear thou My supreme word ... to thee who art beloved\". Rows, literal and paraphrase agree in all three languages; the paraphrase's \"out of love\" is prīyamāṇāya / hita-kāmyayā, not drift. Re-read against Śaṅkara's bhāṣya (BG_C10_V01 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.02": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"know not my forthcoming ... I am the beginning of all the Shining Ones\". Literal, paraphrase and rows agree; no change.",
+      "note": "Besant: \"know not my forthcoming ... I am the beginning of all the Shining Ones\". Literal, paraphrase and rows agree; no change. Re-read against Śaṅkara's bhāṣya (BG_C10_V02 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.03": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"he among mortals without delusion, is liberated from all sin\". All three literals agree; paraphrase faithful; no change.",
+      "note": "Besant: \"he among mortals without delusion, is liberated from all sin\". All three literals agree; paraphrase faithful; no change. Re-read against Śaṅkara's bhāṣya (BG_C10_V03 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.04": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness\". Row change: damaḥ/śamaḥ now संयम / शांति in Hindi too — \"दम\" alone reads as breath, not restraint.",
+      "note": "Besant: \"Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness\". Row change: damaḥ/śamaḥ now संयम / शांति in Hindi too — \"दम\" alone reads as breath, not restraint. Re-read against Śaṅkara's bhāṣya (BG_C10_V04 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.05": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy ... issuing from Me\". Literal and paraphrase agree; no change.",
+      "note": "Besant: \"Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy ... issuing from Me\". Literal and paraphrase agree; no change. Re-read against Śaṅkara's bhāṣya (BG_C10_V05 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.06": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"The seven great Rishis, the ancient Four, and also the Manus ... of them this race was generated\". Row change: yeṣām is \"of whom\" — the bracketed second gloss removed.",
+      "note": "Besant: \"The seven great Rishis, the ancient Four, and also the Manus ... of them this race was generated\". Row change: yeṣām is \"of whom\" — the bracketed second gloss removed. Re-read against Śaṅkara's bhāṣya (BG_C10_V06 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.07": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"He who knows in essence that sovereignty and yoga of Mine\". Literal and paraphrase agree; no change.",
+      "note": "Besant: \"He who knows in essence that sovereignty and yoga of Mine\". Literal and paraphrase agree; no change. Re-read against Śaṅkara's bhāṣya (BG_C10_V07 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.08": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"I am the Generator of all; all evolves from Me ... the wise adore Me in rapt emotion\". No change.",
+      "note": "Besant: \"I am the Generator of all; all evolves from Me ... the wise adore Me in rapt emotion\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V08 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.09": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"illumining each other, ever conversing about Me\". Row change: with a speech verb mām takes the genitive — \"मेरो चर्चा\" / \"मेरी चर्चा\", as the literals already read.",
+      "note": "Besant: \"illumining each other, ever conversing about Me\". Row change: with a speech verb mām takes the genitive — \"मेरो चर्चा\" / \"मेरी चर्चा\", as the literals already read. Re-read against Śaṅkara's bhāṣya (BG_C10_V09 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.10": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"I give the yoga of discrimination by which they come unto Me\". Paraphrase \"सधैँ एक भएर\" renders satata-yukta; not drift. No change.",
+      "note": "Besant: \"I give the yoga of discrimination by which they come unto Me\". Paraphrase \"सधैँ एक भएर\" renders satata-yukta; not drift. No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V10 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.11": {
       "sanskrit_read": "2026-12-30",
-      "note": "Besant: \"dwelling within their Self, I destroy the ignorance-born darkness\". Row change: this tamas is the darkness of ignorance, not the guṇa the other rows name — अन्धकार.",
+      "note": "Besant: \"dwelling within their Self, I destroy the ignorance-born darkness\". Row change: this tamas is the darkness of ignorance, not the guṇa the other rows name — अन्धकार. Re-read against Śaṅkara's bhāṣya (BG_C10_V11 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "10.12": {
-      "note": "Besant: \"supreme Abode, the supreme Purity, eternal divine man, primeval Deity\". Literal, paraphrase and rows agree; no change.",
+      "note": "Besant: \"supreme Abode, the supreme Purity, eternal divine man, primeval Deity\". Literal, paraphrase and rows agree; no change. Re-read against Śaṅkara's bhāṣya (BG_C10_V12 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.13": {
-      "note": "Besant: \"All the Rishis have thus acclaimed Thee ... and now Thou Thyself tellest it me\". No change.",
+      "note": "Besant: \"All the Rishis have thus acclaimed Thee ... and now Thou Thyself tellest it me\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V13 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.14": {
-      "note": "Besant: \"Thy manifestation ... neither Shining Ones nor Danavas comprehend\". No change.",
+      "note": "Besant: \"Thy manifestation ... neither Shining Ones nor Danavas comprehend\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V14 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.15": {
-      "note": "Besant: \"Thyself indeed knowest Thyself by Thyself\". The paraphrase's \"only you\" is the sense 10.14 already established; not drift. No change.",
+      "note": "Besant: \"Thyself indeed knowest Thyself by Thyself\". The paraphrase's \"only you\" is the sense 10.14 already established; not drift. No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V15 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.16": {
-      "note": "Besant: \"Deign to tell without reserve of Thine own divine glories\". Row change: arhasi is \"you ought to\" — the bracketed instruction repeated vaktum's verb and was removed.",
+      "note": "Besant: \"Deign to tell without reserve of Thine own divine glories\". Row change: arhasi is \"you ought to\" — the bracketed instruction repeated vaktum's verb and was removed. Re-read against Śaṅkara's bhāṣya (BG_C10_V16 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.17": {
-      "note": "Besant: \"In what, in what aspects art Thou to be thought of by me\". No change.",
+      "note": "Besant: \"In what, in what aspects art Thou to be thought of by me\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V17 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.18": {
-      "note": "Besant: \"for me there is never satiety in hearing\". yogam is glossed \"power\" as in 10.07; paraphrase consistent. No change.",
+      "note": "Besant: \"for me there is never satiety in hearing\". yogam is glossed \"power\" as in 10.07; paraphrase consistent. No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V18 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.19": {
-      "note": "Besant: \"there is no end to details of Me\". No change.",
+      "note": "Besant: \"there is no end to details of Me\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V19 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.20": {
-      "note": "Besant: \"I am the Self, seated in the heart of all beings\". No change.",
+      "note": "Besant: \"I am the Self, seated in the heart of all beings\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V20 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.21": {
-      "note": "Besant: \"of radiances the glorious sun; I am Marichi of the Maruts\". No change.",
+      "note": "Besant: \"of radiances the glorious sun; I am Marichi of the Maruts\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V21 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.22": {
-      "note": "Besant: \"of living beings the intelligence\". No change.",
+      "note": "Besant: \"of living beings the intelligence\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V22 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.23": {
-      "note": "Besant: \"Vittesha of the Yakshas and Rakshasas; ... of the Vasus I am Pavaka\". The bracketed \"कुबेर\" is a name aid and matches the paraphrase. No change.",
+      "note": "Besant: \"Vittesha of the Yakshas and Rakshasas; ... of the Vasus I am Pavaka\". The bracketed \"कुबेर\" is a name aid and matches the paraphrase. No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V23 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.24": {
-      "note": "Besant: \"of household priests the chief, Brihaspati ... of lakes I am the ocean\". No change.",
+      "note": "Besant: \"of household priests the chief, Brihaspati ... of lakes I am the ocean\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V24 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.25": {
-      "note": "Besant: \"of speech I am the one syllable\". No change.",
+      "note": "Besant: \"of speech I am the one syllable\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V25 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.26": {
-      "note": "Besant: \"Asvattha of all tree; and of divine Rishis Narada\". No change.",
+      "note": "Besant: \"Asvattha of all tree; and of divine Rishis Narada\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V26 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.27": {
-      "note": "Besant: \"Uchchaishravas of horses know me, nectar-born\". No change.",
+      "note": "Besant: \"Uchchaishravas of horses know me, nectar-born\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V27 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.28": {
-      "note": "Besant: \"I am Kandarpa of the progenitors\". No change.",
+      "note": "Besant: \"I am Kandarpa of the progenitors\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V28 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.29": {
-      "note": "Besant: \"Ananta of Nagas, Varuna of sea-dwellers\". The Nepali and Hindi paraphrases restate the list as \"these are my glories\" — same content, accepted. No change.",
+      "note": "Besant: \"Ananta of Nagas, Varuna of sea-dwellers\". The Nepali and Hindi paraphrases restate the list as \"these are my glories\" — same content, accepted. No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V29 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.30": {
-      "note": "Besant: \"I am Prahlada of Daityas; of calculators Time am I\". Paraphrase change: the Hindi called Prahlada \"भक्त\", which the verse does not say.",
+      "note": "Besant: \"I am Prahlada of Daityas; of calculators Time am I\". Paraphrase change: the Hindi called Prahlada \"भक्त\", which the verse does not say. Re-read against Śaṅkara's bhāṣya (BG_C10_V30 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.31": {
-      "note": "Besant's text for this verse is missing from the Wikisource export (a known extraction gap), so this one is compared against the Sanskrit only. No change.",
-      "date": "2026-12-30",
-      "sanskrit_read": "2026-12-30"
+      "note": "Besant's text for this verse is missing from the Wikisource export (a known extraction gap), so this one is compared against the Sanskrit only. No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V31 bhashya_blocks) on 2026-12-31; no change.",
+      "date": "2026-12-31",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "10.32": {
-      "note": "Besant: \"Of sciences the science concerning the Self; the speech of orators\". No change.",
+      "note": "Besant: \"Of sciences the science concerning the Self; the speech of orators\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V32 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.33": {
-      "note": "Besant: \"Of letters the letter A I am, and the duality of a compound\". Row change: sāmāsikasya carried two meanings — \"समासहरूमा (समासको)\" — now one.",
+      "note": "Besant: \"Of letters the letter A I am, and the duality of a compound\". Row change: sāmāsikasya carried two meanings — \"समासहरूमा (समासको)\" — now one. Re-read against Śaṅkara's bhāṣya (BG_C10_V33 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.34": {
-      "note": "Besant: \"of feminine qualities, fame, prosperity, speech, memory, intelligence, constancy, forgiveness\". No change; dhṛti was considered for स्थिरता and left as the tatsama its literal uses.",
+      "note": "Besant: \"of feminine qualities, fame, prosperity, speech, memory, intelligence, constancy, forgiveness\". No change; dhṛti was considered for स्थिरता and left as the tatsama its literal uses. Re-read against Śaṅkara's bhāṣya (BG_C10_V34 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.35": {
-      "note": "Besant: \"Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery\". No change.",
+      "note": "Besant: \"Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V35 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.36": {
-      "note": "Besant: \"I am victory, I am determination, and the truth of the truthful I\". Row change: sattvavatām was \"असलहरूका\", which is not a Nepali form — सज्जनहरूका / सत्पुरुषों का, the words the sentences use.",
+      "note": "Besant: \"I am victory, I am determination, and the truth of the truthful I\". Row change: sattvavatām was \"असलहरूका\", which is not a Nepali form — सज्जनहरूका / सत्पुरुषों का, the words the sentences use. Re-read against Śaṅkara's bhāṣya (BG_C10_V36 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.37": {
-      "note": "Besant: \"Of the Vrishnis Vasudeva am I; of the Pandavas Dhananjaya\". No change.",
+      "note": "Besant: \"Of the Vrishnis Vasudeva am I; of the Pandavas Dhananjaya\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V37 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.38": {
-      "note": "Besant: \"of rulers I am the sceptre; of those that seek victory I am statesmanship\". No change.",
+      "note": "Besant: \"of rulers I am the sceptre; of those that seek victory I am statesmanship\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V38 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.39": {
-      "note": "Besant: \"nor is there aught, moving or unmoving, that may exist bereft of Me\". No change.",
+      "note": "Besant: \"nor is there aught, moving or unmoving, that may exist bereft of Me\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V39 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.40": {
-      "note": "Besant: \"There is no end of My divine powers\". Row change: Hindi said \"मेरा विभूतियों\" — विभूति is feminine, मेरी.",
+      "note": "Besant: \"There is no end of My divine powers\". Row change: Hindi said \"मेरा विभूतियों\" — विभूति is feminine, मेरी. Re-read against Śaṅkara's bhāṣya (BG_C10_V40 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.41": {
-      "note": "Besant: \"Whatsoever is glorious, good, beautiful, and mighty ... a fragment of My splendour\". The Hindi row register (तुम/जानो) is consistent within the row chain; the literals address Arjuna as तू. Not changed here — a register decision, not a defect in one verse.",
+      "note": "Besant: \"Whatsoever is glorious, good, beautiful, and mighty ... a fragment of My splendour\". The Hindi row register (तुम/जानो) is consistent within the row chain; the literals address Arjuna as तू. Not changed here — a register decision, not a defect in one verse. Re-read against Śaṅkara's bhāṣya (BG_C10_V41 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "10.42": {
-      "note": "Besant: \"Having pervaded this whole universe with one fragment of Myself, I remain\". No change.",
+      "note": "Besant: \"Having pervaded this whole universe with one fragment of Myself, I remain\". No change. Re-read against Śaṅkara's bhāṣya (BG_C10_V42 bhashya_blocks) on 2026-12-31; no change.",
       "witnesses": [
-        "besant-1922"
+        "besant-1922",
+        "shankara-bhashya"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sanskrit_read": "2026-12-30"
     },
     "11.01": {
