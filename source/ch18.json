@@ -1528,9 +1528,9 @@
                     [
                       "अकुशलम्",
                       "akuśalam",
-                      "unpleasant",
-                      "अप्रिय",
-                      "अप्रिय"
+                      "unwholesome",
+                      "अकुशल",
+                      "अकुशल"
                     ],
                     [
                       "कर्म",
@@ -1550,9 +1550,9 @@
                     [
                       "कुशले",
                       "kuśale",
-                      "to pleasant",
-                      "प्रियमा",
-                      "प्रिय में"
+                      "to wholesome",
+                      "कुशलमा",
+                      "कुशल में"
                     ],
                     [
                       "न",
@@ -1616,14 +1616,14 @@
                 }
               ],
               "lits": {
-                "en": "The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unpleasant action nor clings to pleasant.",
-                "ne": "सत्त्वयुक्त, दृढ बुद्धि भएको, सन्देहरहित सात्त्विक त्यागीले न अप्रिय कर्मलाई घृणा गर्छ, न प्रिय कर्ममा टाँसिन्छ।",
-                "hi": "सत्त्व-युक्त, दृढ़ समझ वाला, सन्देह-रहित सात्त्विक त्यागी न अप्रिय कर्म से घृणा करता है, न प्रिय कर्म में आसक्त होता है।"
+                "en": "The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unwholesome action nor clings to wholesome.",
+                "ne": "सत्त्वयुक्त, दृढ बुद्धि भएको, सन्देहरहित सात्त्विक त्यागीले न अकुशल कर्मलाई घृणा गर्छ, न कुशलमा टाँसिन्छ।",
+                "hi": "सत्त्व-युक्त, दृढ़ समझ वाला, सन्देह-रहित सात्त्विक त्यागी न अकुशल कर्म से घृणा करता है, न कुशल में आसक्त होता है।"
               },
               "paras": {
                 "en": "“The sāttvic renouncer, wise and free from doubt, neither dislikes unpleasant work nor is attached to pleasant work.”",
-                "ne": "“ज्ञानी र सन्देहरहित सात्त्विक त्यागी न त अप्रिय कामलाई घृणा गर्छ, न प्रिय काममा आसक्त हुन्छ।”",
-                "hi": "“ज्ञानी और संदेह से मुक्त सात्त्विक त्यागी न तो अप्रिय काम से चिढ़ता है, न प्रिय काम में आसक्त होता है।”"
+                "ne": "“ज्ञानी र सन्देहरहित सात्त्विक त्यागी न त अकुशल कामलाई घृणा गर्छ, न कुशलमा आसक्त हुन्छ।”",
+                "hi": "“ज्ञानी और संदेह से मुक्त सात्त्विक त्यागी न तो अकुशल काम से चिढ़ता है, न कुशल में आसक्त होता है।”"
               },
               "anvaya": "सत्त्वसमाविष्टः मेधावी छिन्नसंशयः त्यागी अकुशलं कर्म न द्वेष्टि, कुशले न अनुषज्जते।",
               "anvaya_iast": "sattvasamāviṣṭaḥ medhāvī chinnasaṃśayaḥ tyāgī akuśalaṃ karma na dveṣṭi, kuśale na anuṣajjate."
@@ -4224,8 +4224,8 @@
                       "कर्मफलप्रेप्सुः",
                       "karmaphalaprepsuḥ",
                       "longing for the fruit of action",
-                      "कर्मफलको लोभी",
-                      "कर्म-फल का लोभी"
+                      "कर्मफल चाहने",
+                      "कर्म-फल चाहने वाला"
                     ]
                   ]
                 },
@@ -8960,8 +8960,8 @@
               ],
               "lits": {
                 "en": "Surrendering all actions to me in thought, making me supreme, resorting to the yoga of discernment, always fix your mind on me.",
-                "ne": "विचारले सबै कर्म ममा अर्पण गरेर, मलाई परम मानेर, विवेकयोगको सहारा लिएर, सधैँ मन ममा स्थिर गर।",
-                "hi": "विचार से सब कर्म मुझ में अर्पण करके, मुझे परम मानकर, विवेक-योग का सहारा लेकर, सदा मन मुझ में स्थिर कर।"
+                "ne": "विचारले सबै कर्म ममा अर्पण गरेर, मलाई परम मानेर, बुद्धियोगको सहारा लिएर, सधैँ मन ममा स्थिर गर।",
+                "hi": "विचार से सब कर्म मुझ में अर्पण करके, मुझे परम मानकर, बुद्धि-योग का सहारा लेकर, सदा मन मुझ में स्थिर कर।"
               },
               "paras": {
                 "en": "“Offer every action to me in mind, hold me supreme, and relying on wisdom-yoga, keep your heart always on me.”",
@@ -9581,7 +9581,7 @@
                     [
                       "मायया",
                       "māyayā",
-                      "by his power",
+                      "by māyā",
                       "मायाद्वारा",
                       "माया से"
                     ]

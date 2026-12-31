@@ -326,7 +326,7 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # grass, a deer-skin and cloth, one above the other", which now carries the
 # uttaram row's own gloss "layered"; that row stops being uncarried.
 # Measured census: 935 → 934.
-ROW_LITERAL_CENSUS = 934
+ROW_LITERAL_CENSUS = 933
 
 
 def _fold_diacritics(word):
