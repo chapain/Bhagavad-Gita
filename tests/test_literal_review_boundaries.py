@@ -214,8 +214,10 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_03_instrumental_agents_match_both_literals(self):
         rows = {r[1]: r for f in self.verses['1.03']['flow'] for r in f.get('words', [])}
-        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'छोरा', 'पुत्र'])
-        self.assertEqual(rows['śiṣyeṇa'][2:], ['disciple', 'शिष्यले', 'शिष्य ने'])
+        # Owner, 2026-12-31: the agent marker sits on द्रुपदपुत्र in both
+        # literals, so putreṇa carries it and śiṣyeṇa is bare.
+        self.assertEqual(rows['putreṇa'][2:], ['by the son', 'पुत्रले', 'पुत्र (ने)'])
+        self.assertEqual(rows['śiṣyeṇa'][2:], ['disciple', 'शिष्य', 'शिष्य'])
         self.assertIn('पुत्रले सजाएको', self.verses['1.03']['lits']['ne'])
         self.assertIn('शिष्य द्रुपदपुत्रले सजाएको', self.verses['1.03']['lits']['ne'])
         self.assertIn('पुत्र', self.verses['1.03']['lits']['hi'])
