@@ -26,8 +26,11 @@ Ch3 3.01–3.43 done 2026-12-31 (commit e5f3291): no literal/paraphrase change; 
 Nepali/Hindi gloss fix — 3.01 kim के/क्या→किन/क्यों (Śaṅkara: tat kiṃ kasmāt; English
 gloss/literals already why/किन/क्यों). ROW_LITERAL_CENSUS unchanged (English-only measure).
 Witness has blocks for 43/43 ch3 verses; verifications.json now carries shankara-bhashya
-for 3.01–3.43. Resume at ch4 (42). Then ch5 (27 of 29), ch6 (47), ch7 (30), ch8 (26 of 28),
-ch9 (34), ch10 (42).
+for 3.01–3.43. Ch4 4.01–4.42 done 2026-12-31 (commit 65be8a8): no change at all —
+every literal/paraphrase/gloss already agrees with Śaṅkara and the pinned Dec-27/Dec-29
+decisions; verifications.json now carries shankara-bhashya for 4.01–4.42 (42/42 blocks).
+Resume at ch5 (27 of 29; bare 5.08, 5.27 — record "no bhāṣya text in this witness" for those).
+Then ch6 (47), ch7 (30), ch8 (26 of 28), ch9 (34), ch10 (42).
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
 verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
