@@ -1,10 +1,10 @@
 {
-  "_about": "Verses whose three literals and paraphrases have been read against the Sanskrit and against an outside, public-domain translation. Owner's standard (2026-12-30): always check three languages; the literal is tested against the Sanskrit verse itself and against a non-copyright source; and the paraphrase must not drift from either. This file records WHICH verses were checked and against WHOM, so coverage is a number rather than a claim. `sanskrit_read` means the literal was read against the Sanskrit verse itself in all three languages; `witnesses` names the outside public-domain translations it was also compared with. The two are counted separately because they are different claims. Only public-domain witnesses may be named here - Besant (1922), Telang (1882), Arnold (1885) - never a copyrighted translation.",
+  "_about": "Verses whose three literals and paraphrases have been read against the Sanskrit and against an outside, public-domain translation. Owner's standard (2026-12-30): always check three languages; the literal is tested against the Sanskrit verse itself and against a non-copyright source; and the paraphrase must not drift from either. This file records WHICH verses were checked and against WHOM, so coverage is a number rather than a claim. Entries without a date are NOT yet read to this standard: chapters 10.12-18 stand at \"awaiting the depth re-read\" after the single-language skim was rejected (2026-12-30). `sanskrit_read` means the literal was read against the Sanskrit verse itself in all three languages; `witnesses` names the outside public-domain translations it was also compared with. The two are counted separately because they are different claims. Only public-domain witnesses may be named here - Besant (1922), Telang (1882), Arnold (1885) - never a copyrighted translation.",
   "_witnesses": {
     "besant-1922": "Annie Besant, The Bhagavad-Gita, 4th ed. 1922 (public domain)",
     "telang-1882": "K. T. Telang, The Bhagavadgita with the Sanatsujatiya and the Anugita, SBE 8, 1882 (public domain)",
     "arnold-1885": "Edwin Arnold, The Song Celestial, 1885 (public domain)",
-    "shankara-bhashya": "Sankara's Gita-bhashya, public-domain English translation (Mahadeva Sastry, 1897)",
+    "shankara-bhashya": "Adi Sankara, Gita-bhashya (Sanskrit), 8th c., public domain — e-text of the Advaita Sharada collection",
     "ramanuja-bhashya": "Ramanuja's Gita-bhashya, public-domain English translation (early 20th c.)",
     "jnaneshwari": "Jnaneshvari (Bhavartha-Dipika), 13th-c. Marathi commentary, public-domain English translation"
   },
@@ -1509,1319 +1509,2657 @@
     },
     "10.01": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant (1922): \"hear thou My supreme word ... to thee who art beloved\". Rows, literal and paraphrase agree in all three languages; the paraphrase's \"out of love\" is prīyamāṇāya / hita-kāmyayā, not drift.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.02": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"know not my forthcoming ... I am the beginning of all the Shining Ones\". Literal, paraphrase and rows agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.03": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"he among mortals without delusion, is liberated from all sin\". All three literals agree; paraphrase faithful; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.04": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness\". Row change: damaḥ/śamaḥ now संयम / शांति in Hindi too — \"दम\" alone reads as breath, not restraint.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.05": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy ... issuing from Me\". Literal and paraphrase agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.06": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"The seven great Rishis, the ancient Four, and also the Manus ... of them this race was generated\". Row change: yeṣām is \"of whom\" — the bracketed second gloss removed.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.07": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"He who knows in essence that sovereignty and yoga of Mine\". Literal and paraphrase agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.08": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I am the Generator of all; all evolves from Me ... the wise adore Me in rapt emotion\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.09": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"illumining each other, ever conversing about Me\". Row change: with a speech verb mām takes the genitive — \"मेरो चर्चा\" / \"मेरी चर्चा\", as the literals already read.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.10": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I give the yoga of discrimination by which they come unto Me\". Paraphrase \"सधैँ एक भएर\" renders satata-yukta; not drift. No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.11": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"dwelling within their Self, I destroy the ignorance-born darkness\". Row change: this tamas is the darkness of ignorance, not the guṇa the other rows name — अन्धकार.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"supreme Abode, the supreme Purity, eternal divine man, primeval Deity\". Literal, paraphrase and rows agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"All the Rishis have thus acclaimed Thee ... and now Thou Thyself tellest it me\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Thy manifestation ... neither Shining Ones nor Danavas comprehend\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Thyself indeed knowest Thyself by Thyself\". The paraphrase's \"only you\" is the sense 10.14 already established; not drift. No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Deign to tell without reserve of Thine own divine glories\". Row change: arhasi is \"you ought to\" — the bracketed instruction repeated vaktum's verb and was removed.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"In what, in what aspects art Thou to be thought of by me\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"for me there is never satiety in hearing\". yogam is glossed \"power\" as in 10.07; paraphrase consistent. No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"there is no end to details of Me\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I am the Self, seated in the heart of all beings\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"of radiances the glorious sun; I am Marichi of the Maruts\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"of living beings the intelligence\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Vittesha of the Yakshas and Rakshasas; ... of the Vasus I am Pavaka\". The bracketed \"कुबेर\" is a name aid and matches the paraphrase. No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"of household priests the chief, Brihaspati ... of lakes I am the ocean\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"of speech I am the one syllable\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Asvattha of all tree; and of divine Rishis Narada\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Uchchaishravas of horses know me, nectar-born\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I am Kandarpa of the progenitors\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Ananta of Nagas, Varuna of sea-dwellers\". The Nepali and Hindi paraphrases restate the list as \"these are my glories\" — same content, accepted. No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I am Prahlada of Daityas; of calculators Time am I\". Paraphrase change: the Hindi called Prahlada \"भक्त\", which the verse does not say.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant's text for this verse is missing from the Wikisource export (a known extraction gap), so this one is compared against the Sanskrit only. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Of sciences the science concerning the Self; the speech of orators\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Of letters the letter A I am, and the duality of a compound\". Row change: sāmāsikasya carried two meanings — \"समासहरूमा (समासको)\" — now one.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"of feminine qualities, fame, prosperity, speech, memory, intelligence, constancy, forgiveness\". No change; dhṛti was considered for स्थिरता and left as the tatsama its literal uses.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.35": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.36": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I am victory, I am determination, and the truth of the truthful I\". Row change: sattvavatām was \"असलहरूका\", which is not a Nepali form — सज्जनहरूका / सत्पुरुषों का, the words the sentences use.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.37": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Of the Vrishnis Vasudeva am I; of the Pandavas Dhananjaya\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.38": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"of rulers I am the sceptre; of those that seek victory I am statesmanship\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.39": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"nor is there aught, moving or unmoving, that may exist bereft of Me\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.40": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"There is no end of My divine powers\". Row change: Hindi said \"मेरा विभूतियों\" — विभूति is feminine, मेरी.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.41": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Whatsoever is glorious, good, beautiful, and mighty ... a fragment of My splendour\". The Hindi row register (तुम/जानो) is consistent within the row chain; the literals address Arjuna as तू. Not changed here — a register decision, not a defect in one verse.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "10.42": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Having pervaded this whole universe with one fragment of Myself, I remain\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30"
     },
     "11.01": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.35": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.36": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.37": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.38": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.39": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.40": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.41": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.42": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.43": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.44": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.45": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.46": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.47": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.48": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.49": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.50": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.51": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.52": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.53": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.54": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "11.55": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "12.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "13.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
-    },
-    "14.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "apravrttih: Sankara glosses it \"inactivity\"; Besant (1922) \"inertness\". The Hindi literal had \"आलस्य\" (sloth), which belongs to 14.08 (pramada-alasya-nidra) and is not this word; corrected 2026-12-30 to \"निष्क्रियता\", and the row gloss with it. English \"inertia\" and Nepali \"अप्रवृत्ति\" were already right and were left alone.",
       "witnesses": [
         "shankara-bhashya",
         "besant-1922"
       ]
     },
-    "14.14": {
+    "11.02": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.03": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.04": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.05": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.06": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.07": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.08": {
+      "note": "Compared with Śaṅkara's bhāṣya; Besant's export has no text for this verse. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.09": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.10": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.11": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.12": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.13": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.14": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. Hindi literal listed end, middle, beginning in reverse of the verse; put back in the verse's order.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. Row change: me carried \"मद्वारा (मेरो विचारमा)\" — two meanings in one cell.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.21": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.22": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.23": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.24": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. Row change: dhṛti is glossed dhairya by Śaṅkara himself, so धैर्य (the cognate) is right, not स्थिरता.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.25": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.26": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.27": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.28": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.29": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.30": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.31": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.32": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.33": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.34": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.35": {
+      "note": "Compared with Śaṅkara's bhāṣya. Besant's export is misaligned across this stretch of chapter 11, so she is not cited here. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "11.36": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.37": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.38": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.39": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.40": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). Hindi literal said \"वेग\" for vikrama (valour); the row already said पराक्रम — the sentence now agrees.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.41": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.42": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.43": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.44": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.45": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.46": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.47": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.48": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). Row change: tapas has no natural plural — तपहरूद्वारा / तपों से, as at 8.28.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.49": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.50": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.51": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). Row change: sacetāḥ is \"collected/composed\"; सचेत means alert — शान्त / शांत, as the literals read.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.52": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.53": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.54": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "11.55": {
+      "note": "Compared with Śaṅkara's bhāṣya and with Besant (1922). No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya",
+        "besant-1922"
+      ]
+    },
+    "12.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: ādhatsva and niveśaya were both glossed \"स्थिर गर\" — two words, one gloss; niveśaya is now स्थापित.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.13": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. Literal change: niścaya is निश्चय everywhere else in the book (2.37, 18.04); the sentence said संकल्प.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: anapekṣaḥ was आसक्तिरहित while its own literal said अपेक्षारहित.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: 9.28 renders śubhāśubha as शुभ-अशुभ; this verse alone said असल-नराम्रो.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "12.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. Literal change: brahmasūtrapadaiḥ is the words/padas of the Brahma-sūtras; the sentences had dropped pada.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. Paraphrase change: the verse says Brahman is called neither sat nor asat; \"beyond both\" was an interpretation, not a paraphrase.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.13": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. Paraphrase change: nirguṇam means without guṇas, matching the literal, not \"beyond guṇas\".",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.21": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.22": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.23": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.24": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change: sāṅkhya is an adjective here (sāṅkhyena yogena) and is glossed by meaning, ज्ञान, as the English row does; the name-gloss साङ्ख्य belongs where it is a noun.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.25": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.26": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.27": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.28": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.29": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.30": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.31": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.32": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.33": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "13.34": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: muni is मुनि in the four other verses that gloss it (2.56, 5.06, 5.28, 10.26); ऋषि is a different word.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: \"अविनाशी (अव्यय)\" was two glosses in one cell; the Nepali gloss for avyayam is अव्यय (13 of 14 verses).",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
+    },
+    "14.13": {
+      "sanskrit_read": "2026-12-30",
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "witnesses": [
+        "shankara-bhashya"
+      ],
+      "date": "2026-12-30"
+    },
+    "14.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. Literal change: the sentence said \"sunk in the lowest qualities\" where the verse and the row say guṇa-vṛtti, the working of the lowest guṇa.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: अमरत्व (अमृत) carried the meaning and its transliteration in one cell.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.21": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.22": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.23": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.24": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.25": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.26": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.27": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: three cells gave a gloss plus a transliteration — अमरत्व (अमृत), सनातन (शाश्वत), परम (ऐकान्तिक). Each now carries one gloss.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.13": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: Hindi glossed damaḥ as दम, which means breath, not restraint — 10.04 says संयम; and svādhyāya carried its transliteration in brackets.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: pravṛtti and ācāra each carried a gloss plus its Sanskrit in brackets.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change: mada is glossed अहंकार here by a pinned review decision (test_padachheda_reading_review), and that decision stands over my preference for मद.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.13": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: mayā carried two readings, \"like me\" and \"with me\", in one cell.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.21": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.22": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.23": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "16.24": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: āhāraḥ carried a gloss plus its Sanskrit in brackets.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: vidāhinaḥ held two renderings in one cell; literal now says दुःख for duḥkha as its row does.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.13": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. Literal now keeps प्रिय for priya, as its row does, and the Nepali paraphrase was reworded to stay distinct.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.21": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.22": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.23": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.24": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.25": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.26": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: sadbhāva is SK's asataḥ sadbhāva — the coming into being of what was not, as a son's birth — so अस्तित्व, not सत्य; the cell also held its Sanskrit.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.27": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "17.28": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: hutam carried a gloss plus its transliteration in brackets.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.01": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.02": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.03": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.04": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.05": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.06": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.07": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.08": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.09": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.10": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: akuśala is SK's aśobhana — not-good, unwholesome — not 'unpleasant'; unpleasant and pleasant are iṣṭa and aniṣṭa, which is 18.12's pair.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.11": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.12": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.13": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.14": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.15": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.16": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.17": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.18": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.19": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.20": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.21": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.22": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.23": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.24": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.25": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.26": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.27": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: prepsuḥ had been glossed with the same word as lubdhaḥ, flattening two words into one.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.28": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.29": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.30": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.31": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.32": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.33": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.34": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.35": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.36": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.37": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.38": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.39": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.40": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.41": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.42": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: Hindi glossed damaḥ as दम, which means breath; now संयम, as at 10.04.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.43": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.44": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.45": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.46": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.47": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.48": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.49": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.50": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.51": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.52": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.53": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.54": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.55": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.56": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.57": {
+      "note": "Compared with Śaṅkara's bhāṣya. Literal change: buddhiyoga had drifted into विवेकयोग in both languages while the row said बुद्धियोग.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.58": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.59": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.60": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.61": {
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: māyā glossed as \"his power\", though the literal and both Indic rows say माया.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.62": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.63": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.64": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.65": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.66": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.67": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.68": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.69": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.70": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.71": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.72": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.73": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.74": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.75": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.76": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change: the bracketed 'repeated' note on the second muhuḥ is a pinned review decision (test_padachheda_ch7_18) and stands.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.77": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "18.78": {
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     }
   }
 }

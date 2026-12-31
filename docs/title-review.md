@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-30, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-31, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -603,7 +603,7 @@ want them to survive a regeneration.
 |  | 12.12 | Fruit-renunciation beats meditation; peace follows | Better indeed is knowledge than practice; better than knowledge is meditation; better than meditation is renunciation of the fruit of action — for from renunciation comes peace, immediately. | ☐ | ☐ | ☐ |
 |  | 12.13 | The devotee is kind, compassionate and free of hate | He who hates no being, is friendly and compassionate, free from possessiveness and ego, equal in pleasure and pain, forgiving — | ☐ | ☐ | ☐ |
 |  | 12.14 | My content and steadfast devotee is dear to me | — ever content, a yogi, self-controlled, of firm resolve, mind and intellect offered to me — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
-|  | 12.15 | One untroubled by and not troubling the world is dear | He by whom the world is not disturbed, and who is not disturbed by the world — freed from joy, anger, fear and anxiety — he is dear to me. | ☐ | ☐ | ☐ |
+|  | 12.15 | One untroubled by and not troubling the world is dear | He by whom the world is not disturbed, and who is not disturbed by the world — freed from joy, intolerance, fear and anxiety — he is dear to me. | ☐ | ☐ | ☐ |
 |  | 12.16 | My pure devotee, free of expectation, is dear to me | He who is free from expectation, pure, capable, indifferent, free from anxiety, renouncing all undertakings — that devotee of mine is dear to me. | ☐ | ☐ | ☐ |
 |  | 12.17 | My devotee who neither rejoices nor hates is dear | He who neither rejoices nor hates, neither grieves nor desires, renouncing good and evil — that devoted one is dear to me. | ☐ | ☐ | ☐ |
 |  | 12.18 | A devotee sees friend, foe, honour and shame alike | Equal to friend and foe, to honour and dishonour, to cold and heat, pleasure and pain, free from attachment — | ☐ | ☐ | ☐ |
@@ -618,7 +618,7 @@ want them to survive a regeneration.
 |  | 13.01 | The Lord says: field and field-knower defined | The Blessed Lord said: This body, O son of Kuntī, is called the field; he who knows it, the wise call the knower of the field. | ☐ | ☐ | ☐ |
 |  | 13.02 | Know me as knower in all fields; this is knowledge | Know me also as the knower of the field in all fields, O Bhārata; the knowledge of the field and its knower is deemed by me true knowledge. | ☐ | ☐ | ☐ |
 |  | 13.03 | Hear from me briefly of the field and its knower | What the field is, what it is like, what its modifications, from what it arises, and who he is and what his powers — hear all this from me in brief. | ☐ | ☐ | ☐ |
-|  | 13.04 | Sages have sung this teaching in many ways | Sung by the seers in many ways, in diverse meters, and in the aphorisms of Brahman, with reasons, well-decided — | ☐ | ☐ | ☐ |
+|  | 13.04 | Sages have sung this teaching in many ways | Sung by the seers in many ways, in diverse meters, and in the words of the aphorisms on Brahman, with reasons, well-decided — | ☐ | ☐ | ☐ |
 |  | 13.05 | Elements, senses and mind belong to the field | — the great elements, ego, intellect, the unmanifest, the ten senses and the one, the five objects of the senses, | ☐ | ☐ | ☐ |
 |  | 13.06 | Desire, aversion and feeling are the field’s changes | — desire, aversion, pleasure, pain, the body, consciousness and constancy: this field, with its modifications, has been declared in brief. | ☐ | ☐ | ☐ |
 |  | 13.07 | Humility and service to the teacher are knowledge | Humility, modesty, non-violence, forbearance, uprightness, service to the teacher, purity, steadfastness, self-control, | ☐ | ☐ | ☐ |
@@ -672,7 +672,7 @@ want them to survive a regeneration.
 |  | 14.15 | Rajas: rebirth among action-bound; tamas among deluded | Dying in rajas, one is born among those attached to action; dying in tamas, one is born in the wombs of the deluded. | ☐ | ☐ | ☐ |
 |  | 14.16 | Good acts yield purity; rajas sorrow, tamas ignorance | They say the fruit of good action is pure and sāttvic; the fruit of rajas is sorrow; the fruit of tamas is ignorance. | ☐ | ☐ | ☐ |
 |  | 14.17 | Sattva gives knowledge, rajas greed, tamas delusion | From sattva arises knowledge; from rajas, greed; from tamas arise heedlessness and delusion, and also ignorance. | ☐ | ☐ | ☐ |
-|  | 14.18 | Sāttvic rise; rājasic stay midway; tāmasic descend | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, sunk in the lowest qualities, go downward. | ☐ | ☐ | ☐ |
+|  | 14.18 | Sāttvic rise; rājasic stay midway; tāmasic descend | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, established in the working of the lowest quality, go downward. | ☐ | ☐ | ☐ |
 |  | 14.19 | Seeing guṇas act, knowing beyond, one reaches me | When the seer perceives no agent other than the guṇas, and knows what is beyond them, he attains my being. | ☐ | ☐ | ☐ |
 |  | 14.20 | Beyond guṇas, free of birth and death, one is immortal | Transcending these three guṇas that give rise to the body, freed from birth, death, old age and sorrow, the embodied one tastes immortality. | ☐ | ☐ | ☐ |
 |  | 14.21 | Arjuna asks: marks and conduct beyond the guṇas? | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
@@ -787,7 +787,7 @@ want them to survive a regeneration.
 |  | 18.07 | Giving up prescribed duty out of delusion is tāmasic | The renunciation of prescribed action is not proper; abandoning it through delusion is declared tāmasic. | ☐ | ☐ | ☐ |
 |  | 18.08 | Dropping duty from fear of bodily pain is rājasic | He who gives up action because it brings pain, from fear of bodily suffering — performing the rājasic abandonment, he does not gain the fruit of renunciation. | ☐ | ☐ | ☐ |
 |  | 18.09 | Doing duty without attachment or fruit: sāttvic tyāga | But the prescribed action done because it ought to be done, O Arjuna, giving up attachment and fruit — that is deemed sāttvic abandonment. | ☐ | ☐ | ☐ |
-|  | 18.10 | Unpleasant acts not hated, pleasant ones not clung to | The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unpleasant action nor clings to pleasant. | ☐ | ☐ | ☐ |
+|  | 18.10 | Unpleasant acts not hated, pleasant ones not clung to | The sāttvic renouncer, endowed with sattva and firm understanding, with doubts cut away, neither hates unwholesome action nor clings to wholesome. | ☐ | ☐ | ☐ |
 |  | 18.11 | The embodied cannot abandon action; renounce its fruit | Indeed, the embodied one cannot give up all actions entirely; but he who gives up the fruit of action is called a true renouncer. | ☐ | ☐ | ☐ |
 |  | 18.12 | Threefold fruit follows non-renouncers, not renouncers | The threefold fruit of action — pleasant, unpleasant and mixed — comes after death to the non-renouncer; but never to the renouncer. | ☐ | ☐ | ☐ |
 |  | 18.13 | Learn from me the five causes of all action | Learn from me, O mighty-armed one, these five causes for the accomplishment of all actions, declared in the philosophy of the end of action: | ☐ | ☐ | ☐ |

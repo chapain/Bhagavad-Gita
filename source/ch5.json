@@ -110,7 +110,7 @@
                     [
                       "पुनः",
                       "punaḥ",
-                      "again, also",
+                      "also",
                       "फेरि",
                       "फिर"
                     ],
@@ -198,12 +198,12 @@
                       "brūhi",
                       "tell",
                       "भन्नुहोस्",
-                      "कहिए, बताइए"
+                      "बताइए"
                     ],
                     [
                       "सुनिश्चितम्",
                       "suniścitam",
-                      "decisively, for certain",
+                      "for certain",
                       "निश्चय गरेर",
                       "निश्चय करके"
                     ]
@@ -959,7 +959,7 @@
                     [
                       "दुःखम्",
                       "duḥkham",
-                      "hard, difficult",
+                      "hard",
                       "गाह्रो",
                       "कठिन"
                     ],
@@ -1317,7 +1317,7 @@
                     [
                       "गच्छन्",
                       "gacchan",
-                      "moving, going",
+                      "moving",
                       "जाँदै",
                       "जाता हुआ"
                     ],
@@ -1394,7 +1394,7 @@
                     [
                       "गृह्णन्",
                       "gṛhṇan",
-                      "holding, taking",
+                      "holding",
                       "लिँदै",
                       "लेता हुआ"
                     ]
@@ -1460,7 +1460,7 @@
                     [
                       "वर्तन्ते",
                       "vartante",
-                      "move, act",
+                      "move",
                       "विचरण गर्छन्",
                       "विचरती हैं"
                     ],
@@ -1530,7 +1530,7 @@
                     [
                       "आधाय",
                       "ādhāya",
-                      "having placed, offered",
+                      "having placed",
                       "अर्पण गरेर",
                       "अर्पण करके"
                     ],
@@ -1566,7 +1566,7 @@
                     [
                       "करोति",
                       "karoti",
-                      "acts, performs",
+                      "acts",
                       "गर्छ",
                       "करता है"
                     ],
@@ -1631,7 +1631,7 @@
                     [
                       "इव",
                       "iva",
-                      "as, like",
+                      "as",
                       "झैँ",
                       "के समान"
                     ],
@@ -1731,7 +1731,7 @@
                     [
                       "केवलैः",
                       "kevalaiḥ",
-                      "alone, merely",
+                      "alone",
                       "केवल",
                       "केवल"
                     ],
@@ -1895,7 +1895,7 @@
                     [
                       "नैष्ठिकीम्",
                       "naiṣṭhikīm",
-                      "abiding, lasting",
+                      "lasting",
                       "स्थायी",
                       "स्थायी"
                     ]
@@ -2181,7 +2181,7 @@
                     [
                       "कर्तृत्वम्",
                       "kartṛtvam",
-                      "agency, doership",
+                      "agency",
                       "कर्तृत्व",
                       "कर्तृत्व"
                     ],
@@ -2275,7 +2275,7 @@
                     [
                       "प्रवर्तते",
                       "pravartate",
-                      "acts, moves",
+                      "acts",
                       "अघि बढ्छ",
                       "कार्य करता है"
                     ]
@@ -2331,7 +2331,7 @@
                     [
                       "आदत्ते",
                       "ādatte",
-                      "accepts, takes",
+                      "accepts",
                       "ग्रहण गर्छ",
                       "ग्रहण करता है"
                     ],
@@ -2381,7 +2381,7 @@
                     [
                       "सुकृतम्",
                       "sukṛtam",
-                      "merit, good deed",
+                      "merit",
                       "पुण्य",
                       "पुण्य"
                     ],
@@ -2410,7 +2410,7 @@
                     [
                       "आवृतम्",
                       "āvṛtam",
-                      "veiled, enveloped",
+                      "enveloped",
                       "ढाकिएको",
                       "आवृत"
                     ],
@@ -2604,7 +2604,7 @@
                     [
                       "प्रकाशयति",
                       "prakāśayati",
-                      "illumines, reveals",
+                      "illumines",
                       "प्रकाशित गर्छ",
                       "प्रकाशित करता है"
                     ],
@@ -2718,7 +2718,7 @@
                     [
                       "अपुनरावृत्तिम्",
                       "apunarāvṛttim",
-                      "to non-return, no rebirth",
+                      "to non-return",
                       "नफर्कने",
                       "न लौटना"
                     ]
@@ -3025,7 +3025,7 @@
                     [
                       "स्थितम्",
                       "sthitam",
-                      "resting, established",
+                      "established",
                       "स्थित",
                       "स्थित"
                     ],
@@ -3047,7 +3047,7 @@
                     [
                       "निर्दोषम्",
                       "nirdoṣam",
-                      "spotless, flawless",
+                      "flawless",
                       "निर्दोष",
                       "निर्दोष"
                     ],
@@ -3167,7 +3167,7 @@
                     [
                       "प्रियम्",
                       "priyam",
-                      "the pleasant, dear",
+                      "dear",
                       "प्रिय",
                       "प्रिय"
                     ],
@@ -3268,7 +3268,7 @@
                     [
                       "स्थितः",
                       "sthitaḥ",
-                      "established, abiding",
+                      "established",
                       "स्थित",
                       "स्थित"
                     ]
@@ -3509,7 +3509,7 @@
                     [
                       "भोगाः",
                       "bhogāḥ",
-                      "enjoyments, pleasures",
+                      "pleasures",
                       "भोगहरू",
                       "भोग"
                     ]
@@ -3745,7 +3745,7 @@
                     [
                       "वेगम्",
                       "vegam",
-                      "the impulse, urge",
+                      "the impulse",
                       "वेग",
                       "वेग"
                     ]
@@ -3767,7 +3767,7 @@
                     [
                       "युक्तः",
                       "yuktaḥ",
-                      "yoked, disciplined",
+                      "yoked",
                       "युक्त",
                       "युक्त"
                     ],
@@ -4296,7 +4296,7 @@
                     [
                       "स्पर्शान्",
                       "sparśān",
-                      "the contacts, sense-objects",
+                      "the contacts",
                       "विषयहरू (लाई)",
                       "विषयों (को)"
                     ],
@@ -4332,7 +4332,7 @@
                     [
                       "चक्षुः",
                       "cakṣuḥ",
-                      "the vision, gaze",
+                      "the vision",
                       "दृष्टि",
                       "दृष्टि"
                     ],
@@ -4382,7 +4382,7 @@
                     [
                       "समौ",
                       "samau",
-                      "equal, balanced",
+                      "equal",
                       "समान",
                       "समान"
                     ],
@@ -4532,7 +4532,7 @@
                     [
                       "विगत",
                       "vigata",
-                      "gone, free from",
+                      "free from",
                       "गएको",
                       "गया हुआ"
                     ],
@@ -4582,7 +4582,7 @@
                     [
                       "मुक्तः",
                       "muktaḥ",
-                      "freed, liberated",
+                      "freed",
                       "मुक्त",
                       "मुक्त"
                     ],
