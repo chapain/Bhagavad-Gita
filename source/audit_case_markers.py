@@ -122,10 +122,14 @@ def rows():
                                 if tag not in MARKERS:
                                     continue
                                 v, found = verdict(stem, tag, lits.get(lang, ''))
+                                para = (s.get('paras') or {}).get(lang, '')
+                                pv, pfound = verdict(stem, tag, para) if para else ('absent', None)
                                 yield dict(verse=s.get('n'), lang=lang, deva=w[0],
                                            iast=w[1], gloss=w[idx], stem=stem,
                                            tag=tag, found=found, verdict=v,
                                            literal=lits.get(lang, ''),
+                                           para=para, para_found=pfound,
+                                           para_verdict=pv,
                                            file=os.path.basename(path))
 
 
@@ -183,6 +187,8 @@ def main():
         counts[r['verdict']] = counts.get(r['verdict'], 0) + 1
         if r['verdict'] not in ('exact', 'shared'):
             bad.append(r)
+    para_bad = [r for r in rows()
+                if r.get('para_verdict') == 'changed' and r['verdict'] == 'exact']
     ok = counts.get('exact', 0) + counts.get('shared', 0)
     print(f"{total} word rows carry a bracketed postposition")
     print(f"  {counts.get('exact', 0):>4}  exact   the literal puts that marker on that stem")
@@ -191,6 +197,12 @@ def main():
     print(f"  {counts.get('bare', 0):>4}  bare    literal has the stem, no marker        <- fix the bracket")
     print(f"  {counts.get('absent', 0):>4}  absent  stem not word-for-word in the literal <- read it")
     print(f"{ok}/{total} provable from the sentence")
+    if para_bad:
+        print(f"  {len(para_bad)} of them disagree with the PARAPHRASE of the same verse "
+              f"— the row follows the literal, the paraphrase drifted:")
+        for r in para_bad[:8]:
+            print(f"    {r['verse']:<6}{r['lang']} {r['gloss']:<22} paraphrase has "
+                  f"({r['para_found']}): {r['para'][:52]}")
     if '--list' in argv or '--write' in argv:
         bad.sort(key=lambda r: (r['verse'], r['lang']))
         for r in bad:

@@ -1,0 +1,15 @@
+{
+  "_about": "Verses whose three literals and paraphrases have been read against the Sanskrit and against an outside, public-domain translation. Owner's standard (2026-12-30): always check three languages; the literal is tested against the Sanskrit verse itself and against a non-copyright source; and the paraphrase must not drift from either. This file records WHICH verses were checked and against WHOM, so coverage is a number rather than a claim. Only public-domain witnesses may be named here - Besant (1922), Telang (1882), Arnold (1885) - never a copyrighted translation.",
+  "_witnesses": {
+    "besant-1922": "Annie Besant, The Bhagavad-Gita, 4th ed. 1922 (public domain)",
+    "telang-1882": "K. T. Telang, The Bhagavadgita with the Sanatsujatiya and the Anugita, SBE 8, 1882 (public domain)",
+    "arnold-1885": "Edwin Arnold, The Song Celestial, 1885 (public domain)"
+  },
+  "checked": {
+    "1.11": {
+      "witnesses": ["besant-1922", "telang-1882"],
+      "date": "2026-12-30",
+      "note": "Besant: 'let all, standing firmly in their respective divisions, guard Bhîshma'; Telang: 'protect Bhishma alone'. All three literals agree, including the genitive the Nepali and Hindi rows now carry (भीष्मकै रक्षा / भीष्म की ही रक्षा). Paraphrases agree in sense; their different constructions (भीष्मलाई नै जोगाउनुहोस्, भीष्म को ही बचाइए) are paraphrase, not drift."
+    }
+  }
+}

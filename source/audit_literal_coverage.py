@@ -52,6 +52,11 @@ FUNCTION = set("""
 करता करती करते करता हूँ कर रहा रही रहे सकता सकती सकते चाहिए चाहिये पड़ता पड़ती
 दिया दी दिए देता देती देते हुआ हुई लेता लेती लेते बन जाता बनता बनती बनते
 जिसने जिन्होंने जो जिसे जिन्हें जिसका जिसकी जिसके जहाँ वहाँ ऐसा ऐसी ऐसे वैसा वैसी
+भएर भई भनी भन्दै भने भन्ने भनिन्छ भनिन्छ। निम्ति लागि वाला वाली वाले केवल मात्र
+त्यसैले तसैले जसले जसलाई जसलाई जे जुन जस तेसैले यसैले यसरी त्यसरी जसरी तसरी
+आफ्नो आफ्ना आफ्नी आफैं आफै आफ्नै आफ्नै अपने अपनी अपना स्वयं खुद
+फिर पुनः पुन: अब अझै यही वही उही त्यही यहीँ त्यहीँ यहीं वहीं
+जान जाने जाना किए की किया किये करना करते हुए हुआ
 """.split())
 
 # Tail inflections that must not stop a match.
@@ -60,7 +65,31 @@ SUFFIX = ('हरूलाई', 'हरूले', 'हरूको', 'हरू
           'ने', 'से', 'में', 'पर', 'तक', 'ओर', 'ों', 'ें', 'ौं', 'नै', 'कै',
           'भित्र', 'लागि', 'निम्ति', 'विना', 'बिना', 'रहित', 'सहित')
 SUFFIX = tuple(sorted(SUFFIX, key=len, reverse=True))
-TOKEN = re.compile(r'[\u0900-\u097F\u0600-\u06FF]+')
+# Danda (।) and double danda (॥) live at U+0964-0965, *inside* the
+# Devanagari block, so a naive range swallowed them into the token and
+# 'है।' never matched the stopword 'है'. That alone read as 660 holes.
+TOKEN = re.compile(r'[\u0900-\u0963\u0966-\u097F\u0600-\u06FF]+')
+TOKEN_EN = re.compile(r"[A-Za-z][A-Za-z'-]+")
+
+# English function words. The Devanagari list above cannot serve here: without
+# this, every "the", "of" and "and" reads as a hole. Owner 2026-12-30: always
+# check three languages, not two.
+EN_FUNCTION = set("""
+a an the of to in on at by for from with without into onto upon as is are was
+were be been being am do does did doing done has have had having he she it they
+them his her its their this that these those there here who whom whose which what
+when where why how not no nor and or but if then than so such very too also just
+only even still yet both each every all any some more most much many few one two
+three four five six seven eight nine ten thus therefore because while though
+although whether either neither own same other another i you we us our your my me
+him shall will would can could may might must should let s t up down out off over
+under again further once about against between through during before after above
+below yourself himself herself itself ourselves themselves myself
+""".split())
+
+
+def tokens_en(text):
+    return [w.lower() for w in TOKEN_EN.findall(text or '') if w.lower() not in EN_FUNCTION]
 
 
 def stem(tok):
@@ -72,6 +101,11 @@ def stem(tok):
 
 def tokens(text):
     return [t for t in TOKEN.findall(text or '') if t not in FUNCTION]
+
+
+def content_tokens(lang, text):
+    """The right tokenizer for the language — one number, whichever script."""
+    return tokens_en(text) if lang == 'en' else tokens(text)
 
 
 def sutras():
@@ -88,12 +122,18 @@ def audit():
     for s in sutras():
         lits = s.get('lits', {})
         flows = s.get('flow', [])
-        for idx, lang in ((3, 'ne'), (4, 'hi')):
+        for idx, lang in ((2, 'en'), (3, 'ne'), (4, 'hi')):
             glosses = [w[idx] for f in flows for w in f.get('words', [])
                        if isinstance(w, list) and len(w) == 5 and w[idx].strip()]
             if not glosses:
                 continue
             hay = ' '.join(glosses)
+            if lang == 'en':
+                hay_stems = {w.lower() for w in TOKEN_EN.findall(hay)}
+                holes = [w for w in tokens_en(lits.get(lang, ''))
+                         if w.rstrip("'s") not in hay_stems]
+                yield s.get('n'), lang, lits.get(lang, ''), holes, glosses
+                continue
             hay_stems = {stem(t) for t in tokens(hay)}
             # a literal token is covered when its stem is the stem of some
             # gloss word, or appears inside the gloss text at all
@@ -108,12 +148,42 @@ def audit():
             yield s.get('n'), lang, lits.get(lang, ''), holes, glosses
 
 
+def ballast():
+    """Rows carrying content the literal never uses — the other half of the rule.
+
+    A row may add grammar (that is what the bracket is for) but it may not add
+    meaning: if the sentence does not say 'पहुँचते हैं', the row for that word
+    must not say it either."""
+    for s in sutras():
+        lits = s.get('lits', {})
+        flows = s.get('flow', [])
+        for idx, lang in ((2, 'en'), (3, 'ne'), (4, 'hi')):
+            literal = lits.get(lang, '')
+            if not literal:
+                continue
+            lit_stems = {stem(t) for t in tokens(literal)}
+            extra = []
+            for f in flows:
+                for w in f.get('words', []):
+                    if not (isinstance(w, list) and len(w) == 5):
+                        continue
+                    for tok in tokens(w[idx]):
+                        st = stem(tok)
+                        if len(st) < 3:
+                            continue
+                        if st in lit_stems or st in literal:
+                            continue
+                        extra.append(f"{tok}→{w[0]}")
+            if extra:
+                yield s.get('n'), lang, literal, extra
+
+
 def summary():
     """(covered, total, pairs, complete) over the whole book, one definition so
     the health report and this script can never quote different numbers."""
     total = covered = pairs = clean = 0
     for _verse, _lang, literal, holes, _glosses in audit():
-        n = len(tokens(literal))
+        n = len(content_tokens(_lang, literal))
         total += n
         covered += n - len(holes)
         pairs += 1
@@ -129,7 +199,7 @@ def main():
     rows = []
     for verse, lang, literal, holes, glosses in audit():
         verses += 1
-        n = len(tokens(literal))
+        n = len(content_tokens(lang, literal))
         total_tok += n
         covered += n - len(holes)
         if not holes:
@@ -146,6 +216,14 @@ def main():
         rows.sort(key=lambda r: -len(r[2]))
         for verse, lang, holes, literal, glosses in rows[:40]:
             print(f"  {verse:<6}{lang} {len(holes):>2} missing: {' '.join(holes[:12])}")
+    if '--ballast' in argv:
+        n_pairs = n_tok = 0
+        for verse, lang, literal, extra in ballast():
+            n_pairs += 1
+            n_tok += len(extra)
+            if n_pairs <= 15:
+                print(f"  {verse:<6}{lang} {len(extra):>2} unused: {' '.join(extra[:8])}")
+        print(f"ballast: {n_tok} row words in {n_pairs} pairs that the literal never uses")
     if '--write' in argv:
         out = os.path.join(ROOT, 'audit', 'literal-coverage.md')
         buf = io.StringIO()
@@ -160,6 +238,12 @@ def main():
         buf.write('| verse | lang | words no row accounts for |\n|---|---|---|\n')
         for verse, lang, holes, literal, glosses in sorted(rows, key=lambda r: r[0]):
             buf.write(f"| {verse} | {lang} | {' '.join(holes)} |\n")
+        buf.write('\n## The other direction: row words the sentence never uses\n\n')
+        buf.write('A row may add grammar — that is what the bracket is for — but not '
+                  'meaning. These are row words absent from their literal.\n\n')
+        buf.write('| verse | lang | row words not in the sentence |\n|---|---|---|\n')
+        for verse, lang, literal, extra in ballast():
+            buf.write(f"| {verse} | {lang} | {' '.join(extra)} |\n")
         io.open(out, 'w', encoding='utf-8').write(buf.getvalue())
         print(f"wrote {os.path.relpath(out, ROOT)}")
 
