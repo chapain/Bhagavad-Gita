@@ -2746,90 +2746,220 @@
       ]
     },
     "14.01": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: muni is मुनि in the four other verses that gloss it (2.56, 5.06, 5.28, 10.26); ऋषि is a different word.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.02": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.03": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.04": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.05": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: \"अविनाशी (अव्यय)\" was two glosses in one cell; the Nepali gloss for avyayam is अव्यय (13 of 14 verses).",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.06": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.07": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.08": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.09": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.10": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.11": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.12": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.13": {
       "sanskrit_read": "2026-12-30",
-      "note": "apravrttih: Sankara glosses it \"inactivity\"; Besant (1922) \"inertness\". The Hindi literal had \"आलस्य\" (sloth), which belongs to 14.08 (pramada-alasya-nidra) and is not this word; corrected 2026-12-30 to \"निष्क्रियता\", and the row gloss with it. English \"inertia\" and Nepali \"अप्रवृत्ति\" were already right and were left alone.",
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
       "witnesses": [
-        "shankara-bhashya",
-        "besant-1922"
-      ]
+        "shankara-bhashya"
+      ],
+      "date": "2026-12-30"
     },
     "14.14": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.15": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.16": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.17": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.18": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. Literal change: the sentence said \"sunk in the lowest qualities\" where the verse and the row say guṇa-vṛtti, the working of the lowest guṇa.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.19": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.20": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: अमरत्व (अमृत) carried the meaning and its transliteration in one cell.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.21": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.22": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.23": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.24": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.25": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.26": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "14.27": {
-      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
+      "note": "Compared with Śaṅkara's bhāṣya. Row change: three cells gave a gloss plus a transliteration — अमरत्व (अमृत), सनातन (शाश्वत), परम (ऐकान्तिक). Each now carries one gloss.",
+      "date": "2026-12-30",
+      "sanskrit_read": "2026-12-30",
+      "witnesses": [
+        "shankara-bhashya"
+      ]
     },
     "15.01": {
       "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."

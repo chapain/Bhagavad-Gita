@@ -672,7 +672,7 @@ want them to survive a regeneration.
 |  | 14.15 | Rajas: rebirth among action-bound; tamas among deluded | Dying in rajas, one is born among those attached to action; dying in tamas, one is born in the wombs of the deluded. | ☐ | ☐ | ☐ |
 |  | 14.16 | Good acts yield purity; rajas sorrow, tamas ignorance | They say the fruit of good action is pure and sāttvic; the fruit of rajas is sorrow; the fruit of tamas is ignorance. | ☐ | ☐ | ☐ |
 |  | 14.17 | Sattva gives knowledge, rajas greed, tamas delusion | From sattva arises knowledge; from rajas, greed; from tamas arise heedlessness and delusion, and also ignorance. | ☐ | ☐ | ☐ |
-|  | 14.18 | Sāttvic rise; rājasic stay midway; tāmasic descend | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, sunk in the lowest qualities, go downward. | ☐ | ☐ | ☐ |
+|  | 14.18 | Sāttvic rise; rājasic stay midway; tāmasic descend | Those established in sattva go upward; the rājasic stay in the middle; the tāmasic, established in the working of the lowest quality, go downward. | ☐ | ☐ | ☐ |
 |  | 14.19 | Seeing guṇas act, knowing beyond, one reaches me | When the seer perceives no agent other than the guṇas, and knows what is beyond them, he attains my being. | ☐ | ☐ | ☐ |
 |  | 14.20 | Beyond guṇas, free of birth and death, one is immortal | Transcending these three guṇas that give rise to the body, freed from birth, death, old age and sorrow, the embodied one tastes immortality. | ☐ | ☐ | ☐ |
 |  | 14.21 | Arjuna asks: marks and conduct beyond the guṇas? | Arjuna said: By what marks is he who has transcended these three guṇas known, O Lord? What is his conduct, and how does he transcend them? | ☐ | ☐ | ☐ |
