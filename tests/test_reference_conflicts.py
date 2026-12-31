@@ -47,6 +47,12 @@ Amended 2026-11-27 by the whole-book word-gloss case-marker pass: stripped
 redundant modifier/appositive case postpositions in 6.19 (यतचित्तस्य), 11.12
 (तस्य), and 11.44 (ईशम्) so only the head noun/pronoun carries the postposition.
 
+Amended 2026-12-30 by the case-marker pass (owner rule: a gloss must read
+natural in its own language, so the bracket follows the literal). 2.09 now
+carries हृषीकेश (से) / गोविन्द (से): the Hindi literal says "हृषीकेश से ऐसा
+कहकर ... गोविन्द से कहा", where से marks the addressee of कहना — the older
+(को) mirrored the Sanskrit accusative हृषीकेशम् instead.
+
 Amended 2026-12-09 by the full-book Nepali alignment sweep: fixed 1sg nasal
 छैनँ in 2.09 literal, ergative -ले in 2.71 literal, and opening/closing
 quotation marks in 18.53 paraphrase.

@@ -970,6 +970,28 @@ ok(len(_faq.get("mainEntity") or []) >= 2
 ok("__BASE__" not in read("index.html"),
    "no __BASE__ placeholder survives into the published shell")
 
+# ------------------------------- a gloss must follow the sentence it sits under
+# Owner 2026-12-30: whatever the marker — लाई, को, से — it has to read natural
+# in that language, so the bracket is filled from the literal the app prints for
+# that verse, not from the Sanskrit vibhakti. Before this rule the tree held
+# both answers: 4.12 had been pinned to the accusative "देवताहरू (लाई)" on the
+# argument that देवताः *is* an accusative, while 1.11 carried "भीष्म (लाई)"
+# under a sentence that says "भीष्मकै रक्षा". A `changed` row — the sentence
+# puts a different marker on that very stem — is a certain defect. `bare` and
+# `absent` need a human (the word may sit in a compound), so they are counted
+# and reported, not gated. See source/audit_case_markers.py.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from audit_case_markers import rows as _case_rows  # noqa: E402
+_case = {}
+for _r in _case_rows():
+    _case[_r["verdict"]] = _case.get(_r["verdict"], 0) + 1
+ok(_case.get("changed", 0) == 0,
+   f"every bracketed case marker must match its own sentence "
+   f"({_case.get('changed', 0)} disagree)")
+print(f"case markers: {_case.get('exact',0)} exact, {_case.get('shared',0)} shared, "
+      f"{_case.get('bare',0)} bare, {_case.get('absent',0)} absent "
+      f"(worklist: audit/case-markers.md)")
+
 print(f"site-health checks: {checks}")
 print(f"failures:           {len(errors)}")
 for e in errors:

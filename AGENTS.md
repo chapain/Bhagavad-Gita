@@ -136,6 +136,15 @@ restore 700 share pages or promise `file://` operation.
   (`--page`, `--card`, `--accent`, `--saffron-text`) — never the app's
   `--paper`/`--cream`, which swap meaning between the two. Do not
   hand-write a `:root` in a static page: the build overwrites it.
+- **A gloss follows its own sentence** (2026-12-30). The bracketed marker in a
+  word row — `(लाई)`, `(को)`, `(से)`, `(की)` — is filled from the literal the
+  app prints under that verse, because a gloss has to read natural in its own
+  language. It is *not* a copy of the Sanskrit vibhakti: `भीष्मम्` is an
+  accusative, but the app says "भीष्मकै रक्षा गर्नुहोस्", so the row is
+  `भीष्म (को)`; likewise "देवताओं की पूजा" takes `की` and "पुरुष का चिन्तन"
+  takes `का`. `source/audit_case_markers.py` classifies every row against its
+  sentence, the build fails on a `changed` row, and the remaining
+  `bare`/`absent` rows are worked down from `audit/case-markers.md`.
 - Every UI key and content map must be complete in en/ne/hi; never conceal a
   missing localization with English fallback.
 - Before changing a disputed reading, search both archives for its verse number
