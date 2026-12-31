@@ -18,10 +18,11 @@ PROGRESS: ch2 2.01–2.34 done (fixes: 2.14 mātrā=the senses per SK
 change in 2.35–2.72; three English gloss fixes, each a word the Dec parity review had
 already removed from the literal — 2.62 dhyāyataḥ "of one brooding"→"of one contemplating"
 (SK cintayataḥ), 2.63 smṛtibhraṁśāt "from broken memory"→"from loss of memory",
-2.66 kutaḥ "where"→"how". Census pin 933→932. verifications.json now carries
-shankara-bhashya for 2.35–2.72 only (38 verses; 2.11–2.34 entries were left generic by
-the earlier session and were NOT rechecked/reclaimed in this sitting — recheck them
-before claiming their witness rows). _shankara_witness_coverage records ch1 zero blocks.
+2.66 kutaḥ "where"→"how". Census pin 933→932. verifications.json carries shankara-bhashya for 2.35–2.72 (38 verses). 2.11–2.34 were
+rechecked against Śaṅkara on 2026-12-31 (commit ee8b845) and recorded — no change; the
+earlier-session fixes (2.14, 2.18, 2.19, 2.20, 2.22, 2.26, 2.33) verified against the bhāṣya,
+and 2.29's pinned "someone does not know" left alone (Verse229Reading). Only bare 2.01–2.10
+in ch2 lack blocks. _shankara_witness_coverage records ch1 zero blocks.
 Ch3 3.01–3.43 done 2026-12-31 (commit e5f3291): no literal/paraphrase change; one
 Nepali/Hindi gloss fix — 3.01 kim के/क्या→किन/क्यों (Śaṅkara: tat kiṃ kasmāt; English
 gloss/literals already why/किन/क्यों). ROW_LITERAL_CENSUS unchanged (English-only measure).
@@ -46,12 +47,11 @@ Ch9 9.01–9.34 done 2026-12-31 (commit 4d28c01): no change; shankara-bhashya re
 34 (BG_C09 34/34 blocks).
 Ch10 10.01–10.42 done 2026-12-31 (commit cae63f9): no change; shankara-bhashya recorded for all
 42 (BG_C10 42/42 blocks), appended alongside the preserved besant-1922 witnesses (10.31 gains
-its first witness). Direct shankara-bhashya attestations now 615.
+its first witness). Direct shankara-bhashya attestations then 615 (639 after the 2.11–2.34 reclaim, commit ee8b845).
 BACKFILL COMPLETE 2026-12-31: every ch2–ch10 verse with a witness block has been read against
-Śaṅkara and recorded (ch2 2.35–2.72 only; 2.11–2.34 generic entries still NOT reclaimed, and
-the bare verses — ch2's 10, 5.08, 5.27, 8.01, 8.02 — carry no-witness notes). PR #289 is open at
-2c6ab7b (through ch6); dbd15fb, a34a2d8, c1b0370, 4d28c01 and cae63f9 were deliberately NOT
-pushed (user: hold push until told) — push all when ordered, then update PR #289's body.
+Śaṅkara and recorded (ch2 2.11–2.72; the bare verses — ch2's 2.01–2.10, 5.08, 5.27, 8.01, 8.02 —
+carry no-witness notes). Direct shankara-bhashya attestations: 639 of 700 (ch1's 47 have no
+blocks in this witness at all). PR #289 carries the whole backfill.
 
 WITNESS FACTS (do not overstate): .cache/witness/shankara/BG_C0N.json is a LIST of dicts keyed
 verse_id (e.g. BG_C02_V01) with bhashya_blocks. ch1 has ZERO blocks — say so, never claim it.
