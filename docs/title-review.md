@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-30, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2026-12-31, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -618,7 +618,7 @@ want them to survive a regeneration.
 |  | 13.01 | The Lord says: field and field-knower defined | The Blessed Lord said: This body, O son of Kuntī, is called the field; he who knows it, the wise call the knower of the field. | ☐ | ☐ | ☐ |
 |  | 13.02 | Know me as knower in all fields; this is knowledge | Know me also as the knower of the field in all fields, O Bhārata; the knowledge of the field and its knower is deemed by me true knowledge. | ☐ | ☐ | ☐ |
 |  | 13.03 | Hear from me briefly of the field and its knower | What the field is, what it is like, what its modifications, from what it arises, and who he is and what his powers — hear all this from me in brief. | ☐ | ☐ | ☐ |
-|  | 13.04 | Sages have sung this teaching in many ways | Sung by the seers in many ways, in diverse meters, and in the aphorisms of Brahman, with reasons, well-decided — | ☐ | ☐ | ☐ |
+|  | 13.04 | Sages have sung this teaching in many ways | Sung by the seers in many ways, in diverse meters, and in the words of the aphorisms on Brahman, with reasons, well-decided — | ☐ | ☐ | ☐ |
 |  | 13.05 | Elements, senses and mind belong to the field | — the great elements, ego, intellect, the unmanifest, the ten senses and the one, the five objects of the senses, | ☐ | ☐ | ☐ |
 |  | 13.06 | Desire, aversion and feeling are the field’s changes | — desire, aversion, pleasure, pain, the body, consciousness and constancy: this field, with its modifications, has been declared in brief. | ☐ | ☐ | ☐ |
 |  | 13.07 | Humility and service to the teacher are knowledge | Humility, modesty, non-violence, forbearance, uprightness, service to the teacher, purity, steadfastness, self-control, | ☐ | ☐ | ☐ |
