@@ -6,14 +6,18 @@
 <meta name="robots" content="noindex, follow">
 <title>Page not found — Bhagavad Gita</title>
 <link rel="icon" href="https://chapain.github.io/Bhagavad-Gita/favicon.ico" sizes="any">
+<script>try{var t=localStorage.getItem('gitaTheme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <style>
   /* Palette written by source/build_gita.py from source/palette.py. This page
      used to paint itself #FFF8EC — the app's "text on a dark fill" cream — and
      to borrow a #B45A24 saffron that appears on no other page. */
-  :root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; }
+  :root{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; --on-saffron:#2A2118; }
   @media (prefers-color-scheme:dark){
-    :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; }
+    :root{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; --on-saffron:#1A1209; }
   }
+  /* the reader's own choice, as on every other static page */
+  html[data-theme="light"]{ --page:#E8EEE9; --card:#FAFAF6; --ink:#2A2118; --ink-soft:#5C5142; --line:#D9DED5; --accent:#1A5648; --saffron:#E8912C; --saffron-dark:#C97A20; --saffron-text:#875519; --on-accent:#FFF8EC; --on-saffron:#2A2118; }
+  html[data-theme="dark"]{ --page:#28241F; --card:#373229; --ink:#F2EBDD; --ink-soft:#D0CDC1; --line:#4A443A; --accent:#8FBEB0; --saffron:#E1953A; --saffron-dark:#C8862F; --saffron-text:#D0AA70; --on-accent:#1A1209; --on-saffron:#1A1209; }
   body{ margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
         background:var(--page); color:var(--ink); text-align:center;
         font:17px/1.65 Georgia,serif; padding:24px; }

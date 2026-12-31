@@ -47,6 +47,7 @@ PAGE_TOKENS = [
     ("saffron-dark", "--saffron-dark"),
     ("saffron-text", "--saffron-text"),
     ("on-accent", "--on-accent"),
+    ("on-saffron", "--on-saffron"),
 ]
 
 _TOKEN_RE = re.compile(r"(--[a-z0-9-]+)\s*:\s*(#[0-9a-fA-F]{3,8}|rgba?\([^)]*\))")
@@ -99,11 +100,16 @@ def page_values(theme="light"):
     return [(name, src[token]) for name, token in PAGE_TOKENS]
 
 
-def page_block(theme="light"):
-    """A ready-to-inject `:root{...}` for chapter.css / method / 404."""
+def page_block(theme="light", selector=":root"):
+    """A ready-to-inject palette block for chapter.css / method / 404.
+
+    `selector` lets a caller publish the same values twice: once as `:root`
+    (the system's preference, via the media query) and once on
+    `html[data-theme=...]` — the reader's own choice, stored by the app in
+    localStorage and outranking `:root` by specificity."""
     pairs = page_values(theme)
     body = " ".join(f"--{name}:{val};" for name, val in pairs)
-    return f":root{{ {body} }}"
+    return f"{selector}{{ {body} }}"
 
 
 def page_names():

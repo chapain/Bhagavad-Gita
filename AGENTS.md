@@ -136,6 +136,22 @@ restore 700 share pages or promise `file://` operation.
   (`--page`, `--card`, `--accent`, `--saffron-text`) — never the app's
   `--paper`/`--cream`, which swap meaning between the two. Do not
   hand-write a `:root` in a static page: the build overwrites it.
+- **A static page opens in the reader's theme** (2026-12-31). `chapter/N/` and
+  `404.html` are separate documents, so they cannot inherit the app's tokens live.
+  Each one carries `THEME_BOOT` in `<head>` — it reads `localStorage.gitaTheme` (the
+  key the sun/moon writes) and sets `html[data-theme]` **before** the stylesheet —
+  and `palette.page_block(theme, selector)` publishes the palette a second time on
+  that attribute, which outranks `:root`. A page that paints from
+  `prefers-color-scheme` alone drops a reader who chose light mode into a dark page.
+  `method/` is the exception: its contract is that it reads with JavaScript off.
+- **The static chapter pages are for crawlers, not for readers** (2026-12-31). `chapter/N/`
+  stays published (sitemap, `chapter.css`, per-chapter titles) because it is the only
+  per-chapter surface search engines rank. Nothing in the app may link to it, and a share
+  must open the app on `#v=N.NN` — a health check asserts both, plus one in
+  `run_gita_app.js` and one in `tests/test_theme_stage_navigation.js`.
+- **The provenance page is documentation, not furniture** (2026-12-31). `method/` has
+  a URL, a sitemap entry and a precache entry; no rendered page links to it. The
+  health checks assert that absence — do not add a footer or chapter link back.
 - **A gloss follows its own sentence** (2026-12-30). The bracketed marker in a
   word row — `(लाई)`, `(को)`, `(से)`, `(की)` — is filled from the literal the
   app prints under that verse, because a gloss has to read natural in its own

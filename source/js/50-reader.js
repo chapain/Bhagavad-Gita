@@ -14,7 +14,7 @@ function setAppInert(inert){
      Tab key or a screen reader — focus could land on furniture the reader cannot
      see. .atm is a decorative SVG (aria-hidden, pointer-events:none), so it stays. */
   document.querySelectorAll('body > .skip-link, body > header, body > .toolbar,'
-    + ' body > nav.tabbar, body > .wrap, body > .footer-links, body > footer')
+    + ' body > nav.tabbar, body > .wrap, body > footer')
     .forEach(el=>{ el.inert = inert; });
 }
 function updateModalAddress(){
@@ -83,15 +83,15 @@ function shareUrl(){
      tag carries it), so shares from ANY copy land on the public verse. */
   const og = document.querySelector('meta[property="og:url"]');
   const root = (og ? og.content : 'https://chapain.github.io/Bhagavad-Gita/').replace(/\/$/, '');
-  /* @build-omit Owner 2026-09-01: shares point at the verse's anchor on its CHAPTER page
-     (/chapter/N/#vN.NN). The 700 one-per-verse v/ pages are gone — GitHub's
-     web uploader caps at 100 files, so republishing them was seven manual
-     drags every time. The chapter page already carries the full verse in all
-     four scripts and is already indexed; its inline script opens the folded
-     <details> and highlights the verse, so the link still lands on the verse.
-     Trade-off: the link PREVIEW is the chapter's, not the verse's. */
+  /* @build-omit Owner 2026-12-31: a share opens the STUDY EDITION on the verse,
+     never a chapter page. #v=N.NN is the app's own deep link (60-runtime.js):
+     the receiver lands on the welcome page with that verse shown as an
+     invitation and taps through to its four-pāda sheet. The chapter pages still
+     exist for search engines and for the links already out in the world, but no
+     share, and no button in the app, sends a reader to one.
+     Trade-off, accepted: the link preview is the app's card, not a chapter's. */
   const n = App.library.entryAt(DATA[state.chapter].themes[state.theme], state.idx).s.n;
-  return root + '/chapter/' + n.split('.')[0] + '/#v' + n;
+  return root + '/#v=' + n;
 }
 function openSharePanel(){
   $('#spLink').textContent = shareUrl();
