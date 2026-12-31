@@ -1,5 +1,5 @@
 {
-  "_about": "Verses whose three literals and paraphrases have been read against the Sanskrit and against an outside, public-domain translation. Owner's standard (2026-12-30): always check three languages; the literal is tested against the Sanskrit verse itself and against a non-copyright source; and the paraphrase must not drift from either. This file records WHICH verses were checked and against WHOM, so coverage is a number rather than a claim. `sanskrit_read` means the literal was read against the Sanskrit verse itself in all three languages; `witnesses` names the outside public-domain translations it was also compared with. The two are counted separately because they are different claims. Only public-domain witnesses may be named here - Besant (1922), Telang (1882), Arnold (1885) - never a copyrighted translation.",
+  "_about": "Verses whose three literals and paraphrases have been read against the Sanskrit and against an outside, public-domain translation. Owner's standard (2026-12-30): always check three languages; the literal is tested against the Sanskrit verse itself and against a non-copyright source; and the paraphrase must not drift from either. This file records WHICH verses were checked and against WHOM, so coverage is a number rather than a claim. Entries without a date are NOT yet read to this standard: chapters 10.12-18 stand at \"awaiting the depth re-read\" after the single-language skim was rejected (2026-12-30). `sanskrit_read` means the literal was read against the Sanskrit verse itself in all three languages; `witnesses` names the outside public-domain translations it was also compared with. The two are counted separately because they are different claims. Only public-domain witnesses may be named here - Besant (1922), Telang (1882), Arnold (1885) - never a copyrighted translation.",
   "_witnesses": {
     "besant-1922": "Annie Besant, The Bhagavad-Gita, 4th ed. 1922 (public domain)",
     "telang-1882": "K. T. Telang, The Bhagavadgita with the Sanatsujatiya and the Anugita, SBE 8, 1882 (public domain)",
@@ -1509,655 +1509,547 @@
     },
     "10.01": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant (1922): \"hear thou My supreme word ... to thee who art beloved\". Rows, literal and paraphrase agree in all three languages; the paraphrase's \"out of love\" is prīyamāṇāya / hita-kāmyayā, not drift.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.02": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"know not my forthcoming ... I am the beginning of all the Shining Ones\". Literal, paraphrase and rows agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.03": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"he among mortals without delusion, is liberated from all sin\". All three literals agree; paraphrase faithful; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.04": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness\". Row change: damaḥ/śamaḥ now संयम / शांति in Hindi too — \"दम\" alone reads as breath, not restraint.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.05": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy ... issuing from Me\". Literal and paraphrase agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.06": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"The seven great Rishis, the ancient Four, and also the Manus ... of them this race was generated\". Row change: yeṣām is \"of whom\" — the bracketed second gloss removed.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.07": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"He who knows in essence that sovereignty and yoga of Mine\". Literal and paraphrase agree; no change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.08": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I am the Generator of all; all evolves from Me ... the wise adore Me in rapt emotion\". No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.09": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"illumining each other, ever conversing about Me\". Row change: with a speech verb mām takes the genitive — \"मेरो चर्चा\" / \"मेरी चर्चा\", as the literals already read.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.10": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"I give the yoga of discrimination by which they come unto Me\". Paraphrase \"सधैँ एक भएर\" renders satata-yukta; not drift. No change.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.11": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Besant: \"dwelling within their Self, I destroy the ignorance-born darkness\". Row change: this tamas is the darkness of ignorance, not the guṇa the other rows name — अन्धकार.",
+      "witnesses": [
+        "besant-1922"
+      ],
+      "date": "2026-12-30"
     },
     "10.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.35": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.36": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.37": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.38": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.39": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.40": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.41": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "10.42": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.35": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.36": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.37": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.38": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.39": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.40": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.41": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.42": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.43": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.44": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.45": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.46": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.47": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.48": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.49": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.50": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.51": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.52": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.53": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.54": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "11.55": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "12.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "13.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.13": {
       "sanskrit_read": "2026-12-30",
@@ -2168,660 +2060,496 @@
       ]
     },
     "14.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "14.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "15.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "16.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "17.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.01": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.02": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.03": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.04": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.05": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.06": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.07": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.08": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.09": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.10": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.11": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.12": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.13": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.14": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.15": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.16": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.17": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.18": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.19": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.20": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.21": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.22": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.23": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.24": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.25": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.26": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.27": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.28": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.29": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.30": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.31": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.32": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.33": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.34": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.35": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.36": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.37": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.38": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.39": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.40": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.41": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.42": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.43": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.44": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.45": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.46": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.47": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.48": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.49": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.50": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.51": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.52": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.53": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.54": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.55": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.56": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.57": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.58": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.59": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.60": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.61": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.62": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.63": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.64": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.65": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.66": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.67": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.68": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.69": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.70": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.71": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.72": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.73": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.74": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.75": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.76": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.77": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     },
     "18.78": {
-      "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found."
+      "note": "Awaiting the depth re-read: rows, literal and paraphrase in all three languages, against the Sanskrit and a public-domain witness."
     }
   }
 }
