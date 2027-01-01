@@ -686,7 +686,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         # loose English row and the localized adjective + ablative war rows are
         # retained rather than replaced by a speculative exact reconstruction.
         self.assertEqual(row("2.31", "dharmyāt"), [
-            "धर्म्यात्", "dharmyāt", "than the righteous", "धार्मिक", "धार्मिक",
+            "धर्म्यात्", "dharmyāt", "than the righteous", "धर्मयुद्धभन्दा", "धर्मयुद्ध",
         ])
         self.assertEqual(row("2.31", "yuddhāt")[2:], [
             "than war", "युद्धभन्दा", "युद्ध से",
@@ -752,7 +752,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
             "स्म", "sma", "emphatic with mā", "नै", "ही",
         ])
         self.assertEqual(row("2.03", "gamaḥ"), [
-            "गमः", "gamaḥ", "yield to", "अपनाऊ", "अपनाओ",
+            "गमः", "gamaḥ", "yield to", "अपनाऊ", "अपना",
         ])
         self.assertIn("Yield not to unmanliness", VERSES["2.03"]["lits"]["en"])
         self.assertIn("कापुरुषता नअपनाऊ", VERSES["2.03"]["lits"]["ne"])

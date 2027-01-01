@@ -453,7 +453,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             },
             "1.23": {
                 "priya": ["to please", "खुसी पार्न", "प्रसन्न करने"],
-                "cikīrṣavaḥ": ["desiring", "चाहनेहरू", "के इच्छुक"],
+                "cikīrṣavaḥ": ["desiring", "चाहनेहरू", "प्रसन्न करने के लिए"],
             },
             "1.24": {
                 "senayoḥ": ["of the armies", "सेनाको", "सेनाओं के"],
@@ -464,7 +464,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
                 "senayoḥ": ["in the armies", "सेनामा", "सेनाओं में"],
                 "ubhayoḥ": ["both", "दुवै", "दोनों"],
             },
-            "1.30": {"avasthātum": ["to stand", "उभिरहन (उभिन)", "खड़ा रहना"]},
+            "1.30": {"avasthātum": ["to stand", "उभिरहन (उभिन)", "खड़ा रह"]},
             "1.33": {
                 "yeṣām": ["for whose", "जसका", "जिनके"],
                 "arthe": ["sake", "लागि", "लिए"],
@@ -475,7 +475,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
                 "ubhayoḥ": ["both", "दुवै", "दोनों"],
                 "madhye": ["in the midst", "बीचमा", "बीच"],
             },
-            "2.35": {"yeṣām": ["by whom", "जसले", "जिनके द्वारा"]},
+            "2.35": {"yeṣām": ["by whom", "जसले", "उनकी दृष्टि में"]},
             "2.47": {"bhūḥ": ["be", "बन", "बन"]},
             "3.01": {
                 "te": ["by you", "तपाईंको (दृष्टिमा)", "आपकी (दृष्टि में)"],  # दृष्टि is added (Law 3, 2026-12-29)

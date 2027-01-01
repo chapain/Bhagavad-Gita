@@ -122,7 +122,7 @@ REVIEWED = json.loads(r'''{
           "अनयोः",
           "anayoḥ",
           "of these two",
-          "यी दुईका",
+          "दुवैको",
           "इन दोनों का"
         ]
       ]

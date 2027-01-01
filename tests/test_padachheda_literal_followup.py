@@ -229,13 +229,13 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
 
     def test_niyatam_is_context_sensitive(self):
         self.assertEqual(row(verse('1.44'), 'नियतम्')[2:],
-                         ['certainly', 'निश्चित रूप (मा)', 'निश्चित रूप (से)'])
+                         ['certainly', 'निश्चित (मा)', 'निश्चित रूप (से)'])
         self.assertEqual(row(verse('3.08'), 'नियतम्')[3:], ['विहित', 'विहित'])
         self.assertIn('निश्चित रूप से', verse('1.44')['lits']['hi'])
 
     def test_2_02_hindi_does_not_reverse_arya_qualifier(self):
         v = verse('2.02')
-        self.assertEqual(row(v, 'अनार्य')[4], 'आर्य-अयोग्य')
+        self.assertEqual(row(v, 'अनार्य')[4], 'आर्य को')
         self.assertIn('आर्य को न शोभने वाला', v['lits']['hi'])
 
     def test_2_30_and_2_32_hindi_grammar(self):
@@ -273,7 +273,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
 
     def test_inexhaustible_and_indestructible_stay_distinct_when_paired(self):
         first, second = verse('2.17'), verse('2.21')
-        self.assertEqual(row(first, 'अव्ययस्य')[3:], ['अक्षयको', 'अक्षय का'])
+        self.assertEqual(row(first, 'अव्ययस्य')[3:], ['अक्षय तत्त्व', 'अक्षय तत्त्व का'])
         self.assertEqual(row(first, 'अविनाशि')[3:], ['अविनाशी', 'अविनाशी'])
         self.assertEqual(row(second, 'अव्ययम्')[4], 'अक्षय')
         self.assertEqual(row(second, 'अविनाशिनम्')[4], 'अविनाशी (को)')

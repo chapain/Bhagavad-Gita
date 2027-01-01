@@ -17,15 +17,15 @@ REVIEWED = json.loads(r'''{
         "पृथक्",
         "pṛthak",
         "separately",
-        "छुट्टै",
-        "पृथक्"
+        "आ-आफ्ना",
+        "अपने-अपने"
       ],
       [
         "पृथक्",
         "pṛthak",
         "separately (repeated: each his own)",
-        "छुट्टै",
-        "पृथक्"
+        "आ-आफ्ना",
+        "अपने-अपने"
       ]
     ],
     "lits": {

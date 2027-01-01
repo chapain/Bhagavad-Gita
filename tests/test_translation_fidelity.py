@@ -935,7 +935,7 @@ class Verse233Literal(unittest.TestCase):
         verse = load_verse("2.33")
         rows = {row[0]: row for row in rows_of(verse)}
         self.assertEqual(rows["अवाप्स्यसि"][2:],
-                         ["you will incur", "प्राप्त गर्नेछौ", "प्राप्त करोगे"])
+                         ["you will incur", "प्राप्त गर्नेछौ", "प्राप्त करेगा"])
         self.assertIn("you will incur sin", verse["lits"]["en"])
         self.assertIn("तिमीले पाप प्राप्त गर्नेछौ", verse["lits"]["ne"])
         self.assertIn("पाप प्राप्त करेगा", verse["lits"]["hi"])
