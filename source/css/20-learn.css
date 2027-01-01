@@ -121,7 +121,8 @@
   .lr-vnum{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:1.3rem; font-weight:700;
             color:var(--saffron-text); margin:10px 0 12px; font-variant-numeric:tabular-nums;}
   .lr-quarters{ display:flex; flex-direction:column; gap:9px;}
-  .lr-q{ border-radius:12px; background:var(--paper); border:1px solid var(--line);
+  /* Closed quarters/word tiles on the fading meet sheet are regions, not surfaces (owner 2026-12-31): transparent + teal hairline; open takes the wash. */
+  .lr-q{ border-radius:12px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));
                   overflow:hidden; transition:.18s;}
   .lr-q.open{ border-left:2px solid var(--saffron-line); background:var(--teal-wash);}
   /* a closed quarter answers the mouse like a card (owner 2026-12-30);
@@ -159,8 +160,8 @@
   .lr-words[hidden]{ display:none; }
   .lr-words{ display:grid; gap:8px; padding:2px 16px 16px;
              grid-template-columns:repeat(auto-fill,minmax(148px,1fr));}
-  .lr-word{ padding:9px 11px; border-radius:10px; background:var(--paper);
-            border:1px solid var(--line); }
+  .lr-word{ padding:9px 11px; border-radius:10px; background:transparent;
+            border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); }
   .lr-word .d{ display:block; font-family:"Noto Serif Devanagari",Georgia,serif;
                font-size:1rem; color:var(--teal-mid); -webkit-text-fill-color:var(--teal-mid);}
   .lr-word .i{ display:block; font-size:.71rem; font-style:italic; color:var(--ink-soft); margin:1px 0 3px;}
@@ -218,14 +219,13 @@
   /* Options are whole ślokas now (66-134 characters), so they stack: the verse
      takes the full width and its number sits underneath, instead of the two
      competing for one line (owner 2026-09-01). */
-  /* --paper on --cream is only a 1.06:1 step, so the SHADOW does the lifting,
-     not the fill: without it the options dissolve into the question card. */
+  /* An option on the fading sheet is a region, not a surface (owner 2026-12-31): transparent like the order chips, teal hairline + shadow. */
   .lr-opt .onum{ font-family:Georgia,"Noto Serif Devanagari",serif; font-weight:700; color:var(--saffron-text);
                  font-size:.82rem; line-height:1; margin-bottom:2px; }
   .lr-opt{ display:flex; flex-direction:column; align-items:flex-start; gap:4px;
            text-align:left; width:100%;
-           padding:13px 15px; border-radius:12px; background:var(--paper);
-           border:1px solid var(--line);            cursor:pointer; font-family:inherit;
+           padding:13px 15px; border-radius:12px; background:transparent;
+           border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));            cursor:pointer; font-family:inherit;
            box-shadow:0 1px 3px rgba(var(--shadow),.10); transition:.15s;}
   /* hover speaks house (owner 2026-12-30): saffron edge, green fill,
      card shadow — the same answer every doorway card gives */
@@ -265,7 +265,7 @@
   .lr-match{ display:grid; grid-template-columns:minmax(92px,22%) 1fr; gap:10px; align-items:start; }
   .lr-mcol{ display:flex; flex-direction:column; gap:8px; }
   .lr-mbtn{ text-align:left; width:100%; padding:12px 12px; border-radius:12px;
-            background:var(--paper); border:1px solid var(--line); cursor:pointer;
+            background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); cursor:pointer;
             font-family:inherit; box-shadow:0 1px 3px rgba(var(--shadow),.10); }
   .lr-mbtn.num{ font-family:Georgia,"Noto Serif Devanagari",serif; font-weight:700; color:var(--saffron-text);
                 font-size:1.05rem; text-align:center; }
@@ -334,8 +334,8 @@
   .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px; background:var(--teal-wash); border:1px solid var(--line); }
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
-           background:var(--paper); border:1px solid var(--line); font-family:inherit; transition:border-color .15s, background .15s; }
-  /* paper at rest, teal-soft when chosen, saffron edge on hover (2026-12-30) */
+           background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); font-family:inherit; transition:border-color .15s, background .15s; }
+  /* transparent at rest, teal-soft chosen, saffron hover (rest corrected 2026-12-31) */
   @media (hover:hover){ .lr-lad:hover:not(.on){ border-color:var(--saffron); background:var(--teal-soft); } }
   .lr-lad b{ display:block; font-size:.82rem; color:var(--teal); }
   .lr-lad span{ display:block; font-size:.68rem; color:var(--ink-soft); margin-top:2px; }
