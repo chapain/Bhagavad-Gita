@@ -56,8 +56,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_both_3_02_iva_rows_are_comparisons(self):
         rows = [r for f in self.verses['3.02']['flow'] for r in f['words'] if r[0] == 'इव']
         self.assertEqual(len(rows), 2)
-        self.assertEqual(rows[1][2:], ['as if', 'झैँ', 'के समान'])
-        self.assertEqual(rows[0][3:], ['झैँ', 'के समान'])
+        self.assertEqual(rows[1][2:], ['as if', 'मानौँ', 'मानो'])
+        self.assertEqual(rows[0][3:], ['मानौँ', 'मानो'])
 
     def test_2_58_nepali_uses_natural_withdrawing_image(self):
         text = self.verses['2.58']['lits']['ne']

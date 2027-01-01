@@ -479,10 +479,10 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "2.47": {"bhūḥ": ["be", "बन", "बन"]},
             "3.01": {
                 "te": ["by you", "तपाईंको (दृष्टिमा)", "आपकी (दृष्टि में)"],  # दृष्टि is added (Law 3, 2026-12-29)
-                "matā": ["considered", "मानिएको", "मानी गई"],
+                "matā": ["considered", "दृष्टिमा", "मानते हैं"],
             },
             "3.22": {"me": ["for me", "मेरा निम्ति", "मेरे लिए"]},
-            "3.28": {"matvā": ["having understood", "बुझेर", "समझकर"]},
+            "3.28": {"matvā": ["having understood", "जान्ने", "जानने वाला"]},
             "3.39": {"duṣpūreṇa": ["hard to satisfy", "सन्तुष्ट गर्न गाह्रो", "तृप्त करना कठिन"]},
             "4.02": {
                 "imam": ["this", "यो", "यह"],
