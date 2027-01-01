@@ -1580,7 +1580,7 @@ class ChapterThreeToSixReviewRegressions(unittest.TestCase):
     def test_339_retains_the_insatiable_fire_qualifier(self):
         p = load_verse("3.39")["paras"]
         self.assertIn("insatiable fire", p["en"])
-        self.assertIn("तृप्त पार्न नसकिने आगो", p["ne"])
+        self.assertIn("तृप्त पार्नै नसकिने आगोजस्तै", p["ne"])
         self.assertIn("अतृप्त अग्नि", p["hi"])
 
     def test_342_hindi_keeps_all_four_levels_of_the_hierarchy(self):
