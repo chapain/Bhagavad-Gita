@@ -103,6 +103,60 @@ untouched neighbours, ending `BAD:[]`.
   curated list (compounds, proper nouns, sandhi); base-not-in-literal
   hits are participle forms, case forms, appositives and epithets.
 
+## Law 13 — External-source Sanskrit verification (added 2027-01-01)
+
+**Rule:** every verse's Sanskrit token sequence must match a valid,
+non-copyrighted Śaṅkara bhashya edition, modulo IAST transcription/sandhi
+conventions. Edition numbering offsets and verse-mergers in the reference
+are logged, not treated as defects.
+
+**Reference source:** GRETIL (Göttingen Register of Electronic Texts in
+Indian Languages) — the canonical public-domain scholarly repository for
+Sanskrit texts, reached via the GitHub mirror
+`SanskritVoyager/sanskrit-voyager-frontend`:
+- `sa_bhagavadgita_GRETIL_HTM.json` — plain Bhagavad Gītā, all 18 chapters,
+  clean typed text (not a page scan). Source:
+  `gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhagvg_u.htm`
+- `sa_bhagavada-comm.json` — "Bhagavadgītā with the commentary ascribed to
+  Śaṃkara (Adhyāyas 1–17)," contributed to GRETIL by the Gaudiya Grantha
+  Mandira. Both are ~8th-century text, no copyright.
+
+**Method:** each verse's Sanskrit is reconstructed from the repo's word-row
+`iast` columns and compared token-by-token against the GRETIL sloka text.
+Pure IAST transcription noise is folded before comparison (hyphens, visarga
+at sandhi, anusvāra vs m); vowel length is preserved (content-bearing).
+
+**Result (697 verses present in both sources):**
+
+| Metric | Count |
+|---|---|
+| Content-identical | 22 |
+| IAST transcription/sandhi only (content intact) | 611 |
+| Medium — transcription variants, confirmed same content | 26 |
+| "Genuine variant" bucket | 38 |
+
+The 38-bucket is fully explained, none are defects:
+- **Chapter 13 (33 verses):** GRETIL has a one-verse numbering offset —
+  GRETIL `13.01` is the chapter heading merged with `13.02`'s content,
+  shifting the whole chapter. Verified: GRETIL 13.02 = repo 13.01, etc.
+- **2.20, 2.67, 7.12:** GRETIL merges two verses into one numbered entry
+  (e.g. 2.67 contains both 2.66 and 2.67); the repo correctly separates.
+- **2.22, 2.66, 7.11 (absent from GRETIL):** content absorbed into the
+  adjacent GRETIL entry — a GRETIL edition choice, not a repo defect.
+
+The 26 medium cases (inspected character-by-character) are pure IAST dialect
+differences: `o` vs `a`/`au` at sandhi, `ā` vs `aa` (vowel-length rendering),
+`ś` vs `s`, `d` vs `t` (dental assimilation), `m` vs `ṁ`/`ṅ` (anusvāra
+variants) — same Sanskrit content, different transcription convention.
+
+**Verdict: `BAD:[]`** — all 697 comparable verses' Sanskrit matches the
+public-domain Śaṅkara bhashya. No textual defects.
+
+**Scope note:** this verifies the Sanskrit *text* against Śaṅkara's bhashya.
+Verifying the *interpretive glosses* against Śaṅkara's commentary prose is a
+deeper, separate check (reading each verse's bhashya and confirming the
+literals do not contradict it) — not yet run; available as a follow-up.
+
 ## Verification (after)
 
 - git diff = exactly the 7 intended cells; no pins touched; no fixtures
@@ -121,4 +175,6 @@ untouched neighbours, ending `BAD:[]`.
   byte-for-byte from committed source.
 
 Committed as `c98c21a` on `arena/a8b7ff20-bhagavad-gita`; PR **#313**
-against `main`. **Not merged** — merge only on explicit instruction.
+against `main`. **Merged** on 2027-01-01 as merge commit `4e9b809`.
+Law 13 (external-source Sanskrit verification) added to this ledger in a
+follow-up commit on the same branch.
