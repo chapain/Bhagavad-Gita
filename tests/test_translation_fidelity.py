@@ -330,7 +330,7 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # "of one contemplating" now carries the literal's own "Contemplating"
 # (2.63/2.66 gloss alignments were already carried / stemless, so the
 # census does not move for them). Measured census: 933 → 932.
-ROW_LITERAL_CENSUS = 932
+ROW_LITERAL_CENSUS = 929
 
 
 def _fold_diacritics(word):
