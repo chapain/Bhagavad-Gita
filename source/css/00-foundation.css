@@ -235,9 +235,11 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
      and clean. Painted in the pale register of the Verse-of-the-Day
      wash, it runs all along the fore-edge and foot, as a book's page
      block does — densest at the bottom-right corner a reader lifts to
-     open, melting through a tan-green middle to the card's green
+     open, melting through a saffron-green middle to the card's green
      at the far ends. (A corner-pooled elliptical wash was tried first; the
      owner asked to compare against the full-length block, 2026-12-30.)
+     Saffron in both themes; the peek is thinned 6px to 4px (owner
+     2026-12-31) — a fine fore-edge, not a band.
      Each card's container is the stacking anchor (isolation), keeping the
      layer behind every card face at no layout cost; taps stay off it.
      Micro-tiles (answer options, chips, word boxes) are excluded — the
@@ -251,17 +253,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .stage-frame::before, .lr-qbox::before, .lr-sheet::before, .lr-msheet::before,
   .m-verse-box-container.expanded-mode #verseContent.m-verse::before{
     content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
-    transform:translate(6px, 6px); border-radius:inherit;
-    background:linear-gradient(to top left,
-      var(--toolbar) 0%,
-      color-mix(in srgb, var(--toolbar) 55%, var(--teal-soft)) 55%,
-      var(--teal-soft) 100%); }
-  /* Dark mode keeps the saffron peek (owner 2026-12-31): the tan corner
-     (#302C25) would vanish into the dark page, where saffron still glows. */
-  html[data-theme="dark"] .card::before, html[data-theme="dark"] .theme::before, html[data-theme="dark"] .w-day::before, html[data-theme="dark"] .pl-mode::before,
-  html[data-theme="dark"] .m-whole-verse::before, html[data-theme="dark"] .res-card::before, html[data-theme="dark"] .res-passage::before, html[data-theme="dark"] .mini::before,
-  html[data-theme="dark"] .stage-frame::before, html[data-theme="dark"] .lr-qbox::before, html[data-theme="dark"] .lr-sheet::before, html[data-theme="dark"] .lr-msheet::before,
-  html[data-theme="dark"] .m-verse-box-container.expanded-mode #verseContent.m-verse::before{
+    transform:translate(4px, 4px); border-radius:inherit;
     background:linear-gradient(to top left,
       color-mix(in srgb, var(--saffron) 22%, var(--saffron-soft)) 0%,
       color-mix(in srgb, var(--saffron-soft) 55%, var(--teal-soft)) 55%,

@@ -1,4 +1,8 @@
-  .toolbar{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:12px 20px; background:var(--toolbar); border-bottom:1px solid var(--line);}
+  /* faint warm glow through the band (owner 2026-12-31): same tan,
+     lit a little from above-centre — not bright, just not dull */
+  .toolbar{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:12px 20px; background:radial-gradient(720px 140px at 50% 0%,
+      color-mix(in srgb, var(--saffron) 15%, transparent) 0%, transparent 70%),
+      var(--toolbar); border-bottom:1px solid var(--line);}
   .toolbar .searchwrap{ display:flex; align-items:center; gap:6px; flex:1; min-width:240px; max-width:640px;}
   .toolbar input[type=search]{ font-size:.92rem; color:var(--ink);}
   /* inline stroke icons: sized and coloured by the surrounding text, so they
