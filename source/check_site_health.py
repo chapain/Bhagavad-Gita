@@ -404,8 +404,9 @@ for _p in (".lr-ladder", ".lr-qsub", ".lr-split", ".lr-fb .nt"):
     _rules = re.findall(re.escape(_p) + r"\{([^}]*)\}", idx)
     ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
        f"{_p} is a panel inside a fading sheet, so it must not paint paper")
-# The tiles inside those sheets are regions, not surfaces: transparent, with
-# the hairline marking them. They painted --paper, which put nine white
+# The tiles inside those sheets are marked by their hairline and wear the
+# panels' wash tint — never paper, and never the sheet's green showing through.
+# They painted --paper, which put nine white
 # rectangles inside one green card — and the same fault survived in the answer
 # options, match buttons, ladder tiles, closed quarters and word tiles, plus
 # the touch-hover resets that repainted paper after a tap (owner screenshot
