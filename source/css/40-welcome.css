@@ -54,6 +54,10 @@
     display:grid; align-items:center; padding:24px; overflow:hidden;
     border:1px solid var(--line); border-radius:28px;
     background:radial-gradient(ellipse at 100% 0%, var(--teal-soft), transparent 58%),
+      radial-gradient(ellipse at 0% 100%, var(--toolbar), transparent 65%), var(--cream); }
+  /* dark keeps the saffron-soft pool — tan would vanish there (owner 2026-12-31) */
+  html[data-theme="dark"] .welcome-stage{
+    background:radial-gradient(ellipse at 100% 0%, var(--teal-soft), transparent 58%),
       radial-gradient(ellipse at 0% 100%, var(--saffron-soft), transparent 65%), var(--cream); }
   .welcome-wheel{ position:absolute; z-index:0; top:50%; right:-7%; width:min(92%,420px); height:auto;
     transform:translateY(-50%); color:var(--teal); opacity:.20; pointer-events:none; }

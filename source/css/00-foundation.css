@@ -256,6 +256,16 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
       var(--toolbar) 0%,
       color-mix(in srgb, var(--toolbar) 55%, var(--teal-soft)) 55%,
       var(--teal-soft) 100%); }
+  /* Dark mode keeps the saffron peek (owner 2026-12-31): the tan corner
+     (#302C25) would vanish into the dark page, where saffron still glows. */
+  html[data-theme="dark"] .card::before, html[data-theme="dark"] .theme::before, html[data-theme="dark"] .w-day::before, html[data-theme="dark"] .pl-mode::before,
+  html[data-theme="dark"] .m-whole-verse::before, html[data-theme="dark"] .res-card::before, html[data-theme="dark"] .res-passage::before, html[data-theme="dark"] .mini::before,
+  html[data-theme="dark"] .stage-frame::before, html[data-theme="dark"] .lr-qbox::before, html[data-theme="dark"] .lr-sheet::before, html[data-theme="dark"] .lr-msheet::before,
+  html[data-theme="dark"] .m-verse-box-container.expanded-mode #verseContent.m-verse::before{
+    background:linear-gradient(to top left,
+      color-mix(in srgb, var(--saffron) 22%, var(--saffron-soft)) 0%,
+      color-mix(in srgb, var(--saffron-soft) 55%, var(--teal-soft)) 55%,
+      var(--teal-soft) 100%); }
   /* A quiet two-way choice: a raised segment marks the current study mode. */
   .mode-box{ margin:0 0 18px; display:flex; align-items:center; }
   .mode-seg{ display:inline-flex; gap:3px; max-width:100%; padding:3px;
