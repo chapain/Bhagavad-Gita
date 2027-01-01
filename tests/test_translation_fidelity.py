@@ -334,7 +334,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # (3.39) and दुर् into दुरासदम् (3.43) removes two prefix rows the census
 # had counted as carried; the merged rows read 'hard to satisfy' /
 # 'hard to overcome' and sum to their literals. Measured census: 929 → 927.
-ROW_LITERAL_CENSUS = 897
+# Chapter 6 word-row/literal coherence pass (2026-12-31): 42 English rows
+# now carry their literal's own word (e.g. anāśritaḥ, saṅkalpa, uddharet,
+# samabuddhiḥ, rahasi, kiñcit); no row became uncarried. Measured census:
+# 897 \u2192 855.
+ROW_LITERAL_CENSUS = 855
 
 
 def _fold_diacritics(word):
