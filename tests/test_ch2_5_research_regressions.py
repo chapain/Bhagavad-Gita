@@ -232,8 +232,10 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
         ])
         # The compound names attachment, fear and anger; Nepali क्रोध is not
         # pluralized merely because the Sanskrit compound is nominative plural.
+        # Owner bracket pass 2026-12-31: the list's source marker stands
+        # on its last member, as in the literals (क्रोधबाट / क्रोध से मुक्त).
         self.assertEqual(row("4.10", "krodhāḥ")[2:], [
-            "anger", "क्रोध", "क्रोध",
+            "anger", "क्रोध (बाट)", "क्रोध (से)",
         ])
         self.assertIn("क्रोधबाट मुक्त", VERSES["4.10"]["lits"]["ne"])
         self.assertEqual(row("4.10", "pūtāḥ")[2:], [
@@ -279,7 +281,7 @@ class ChaptersTwoToFiveResearchRegressions(unittest.TestCase):
                 "taking refuge", "शरण (लिएका)", "शरण (लिए हुए)",
             ],
             "jñāna": ["of knowledge", "ज्ञान (को)", "ज्ञान (की)"],
-            "bahavaḥ": ["many", "धेरै (ले)", "अनेकों"],
+            "bahavaḥ": ["many", "धेरै (ले)", "अनेकों (ने)"],
             "āgatāḥ": ["have reached", "प्राप्त गरेका छन्", "प्राप्त किया है"],
         }
         for iast, expected in expected_rows.items():

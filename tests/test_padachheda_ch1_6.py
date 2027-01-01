@@ -424,7 +424,7 @@ REVIEWED = json.loads(r'''{
           "param",
           "the Supreme",
           "परम तत्त्व",
-          "परम तत्त्व"
+          "परम तत्त्व (को)"
         ]
       ]
     ],

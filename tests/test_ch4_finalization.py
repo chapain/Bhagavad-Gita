@@ -163,9 +163,12 @@ class ChapterFourFinalization(unittest.TestCase):
         cases = [
             ("4.29", "prāṇa", 0, ["of the breaths", "प्राण", "प्राणों"]),
             ("4.29", "gatī", 0, ["the courses", "गतिहरू", "गतियाँ"]),
-            ("4.31", "brahma", 0, ["Brahman", "ब्रह्म", "ब्रह्म"]),
+            # Owner bracket pass 2026-12-31 supersedes the retention for
+            # 4.31/4.37 below: the literals mark the row (ब्रह्ममा / ब्रह्म को;
+            # आगोले), so the bracketed forms are the retained ones now.
+            ("4.31", "brahma", 0, ["Brahman", "ब्रह्म (मा)", "ब्रह्म (को)"]),
             ("4.35", "drakṣyasi", 0, ["you will see", "देख्नेछौ", "देखोगे"]),
-            ("4.37", "agniḥ", 0, ["fire", "आगो", "अग्नि"]),
+            ("4.37", "agniḥ", 0, ["fire", "आगो (ले)", "अग्नि"]),
             ("4.37", "agniḥ", 1, ["the fire", "अग्नि", "अग्नि"]),
         ]
         for ref, iast, occurrence, expected in cases:

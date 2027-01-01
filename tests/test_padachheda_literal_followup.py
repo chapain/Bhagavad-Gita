@@ -86,7 +86,7 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
         self.assertIn('or enjoys, joined with the guṇas', verse('15.10')['lits']['en'])
         self.assertIn('वा भोग्दा, गुणहरूसँग जोडिएको', verse('15.10')['lits']['ne'])
         self.assertEqual(row(verse('15.16'), 'कूटस्थः')[3:],
-                         ['अपरिवर्तनीय', 'अपरिवर्तनीय'])
+                         ['अपरिवर्तनीय (लाई)', 'अपरिवर्तनीय'])
         self.assertNotIn('आत्मा', verse('15.16')['lits']['hi'])
         self.assertEqual(row(verse('17.03'), 'सत्त्वानुरूपा')[2:],
                          ["according to one's sattva", 'सत्त्वअनुसार', 'सत्त्व के अनुसार'])
