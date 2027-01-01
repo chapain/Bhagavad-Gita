@@ -450,6 +450,13 @@ for _ctl in (".tool-btn", ".lr-cta", ".lr-ghost", ".m-lang-btn",
            f"{_ctl} must not paint --paper — a paper pill on a green or cream "
            f"ground is a white sticker")
 
+# A toolbar button must read as a button at rest (owner 2026-12-31): bare ink
+# on transparent read as plain text beside the search pill.
+_tb = re.search(r"(?<![\w-])\.tool-btn\{([^}]*)\}", idx_nofont, re.S)
+ok(_tb is not None and "background:var(--teal-wash)" in _tb.group(1)
+   and "border:1px solid var(--line)" in _tb.group(1),
+   "toolbar buttons must wear the wash pill + hairline at rest, like .pl-sel")
+
 # The sheet's A-/A+ kept a saffron hover for months because its only hover rule
 # lived in 00-foundation while the row was themed in 50-reader-shell — and the
 # override written to fix it landed inside @media (hover:none), where no mouse
