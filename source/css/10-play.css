@@ -6,11 +6,10 @@
   .pl-scope .pl-lb{ font-family:system-ui,"Noto Serif Devanagari",sans-serif; font-size:.78rem; color:var(--ink-soft);}
   .pl-scope .lr-ghost.on{ background:var(--teal-soft); border-color:var(--teal-mid);
                           color:var(--teal);}
-  /* matches .tool-btn geometry so the select sits level with the pills; like
-     every control it owns no surface (owner 2026-12-31): transparent on the
-     page, marked by hairline and ink, saffron edge on hover */
+  /* matches .tool-btn geometry and surface so the select sits level with the
+     pills: the same wash pill (owner 2026-12-31), saffron edge on hover */
   .pl-sel{ padding:8px 16px; border-radius:999px; border:1px solid var(--line);
-           background:transparent; color:var(--teal); font-family:inherit;
+           background:var(--teal-wash); color:var(--teal); font-family:inherit;
            font-weight:700; font-size:.85rem; max-width:100%; cursor:pointer;
            transition:.15s;}
   .pl-sel:hover{ border-color:var(--saffron);}
