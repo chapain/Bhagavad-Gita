@@ -71,10 +71,10 @@
   .lr-body p{ margin:0 0 11px; color:var(--ink-soft); font-size:.88rem; line-height:1.55;}
 
   .lr-grid{ display:grid; gap:8px; grid-template-columns:repeat(auto-fill,minmax(196px,1fr));}
-  /* A tile on a green card is a region, not a surface: it takes the card's green
-     and the hairline marks it (it painted --paper, nine white rectangles). */
+  /* A tile on a green card wears the panels' wash (owner 2026-12-31): page-coloured
+     tint, hairline marks it (it painted --paper, then showed the card's green). */
   .lr-chip{ display:flex; align-items:center; gap:9px; text-align:left; padding:10px 12px;
-            border-radius:12px; background:transparent; cursor:pointer; font-family:inherit;
+            border-radius:12px; background:var(--teal-wash); cursor:pointer; font-family:inherit;
             border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); transition:.15s;}
   @media (hover:hover){ .lr-chip:hover{ border-color:var(--saffron); background:var(--teal-soft);} }
   .lr-chip:focus-visible{ outline:2px solid var(--focus); outline-offset:2px;}
@@ -121,8 +121,8 @@
   .lr-vnum{ font-family:Georgia,"Noto Serif Devanagari",serif; font-size:1.3rem; font-weight:700;
             color:var(--saffron-text); margin:10px 0 12px; font-variant-numeric:tabular-nums;}
   .lr-quarters{ display:flex; flex-direction:column; gap:9px;}
-  /* Closed quarters/word tiles on the fading meet sheet are regions, not surfaces (owner 2026-12-31): transparent + teal hairline; open takes the wash. */
-  .lr-q{ border-radius:12px; background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));
+  /* Quarters/word tiles on the fading meet sheet wear the wash (owner 2026-12-31); an open quarter adds the saffron edge, chevron and words. */
+  .lr-q{ border-radius:12px; background:var(--teal-wash); border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));
                   overflow:hidden; transition:.18s;}
   .lr-q.open{ border-left:2px solid var(--saffron-line); background:var(--teal-wash);}
   /* a closed quarter answers the mouse like a card (owner 2026-12-30);
@@ -160,7 +160,7 @@
   .lr-words[hidden]{ display:none; }
   .lr-words{ display:grid; gap:8px; padding:2px 16px 16px;
              grid-template-columns:repeat(auto-fill,minmax(148px,1fr));}
-  .lr-word{ padding:9px 11px; border-radius:10px; background:transparent;
+  .lr-word{ padding:9px 11px; border-radius:10px; background:var(--teal-wash);
             border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); }
   .lr-word .d{ display:block; font-family:"Noto Serif Devanagari",Georgia,serif;
                font-size:1rem; color:var(--teal-mid); -webkit-text-fill-color:var(--teal-mid);}
@@ -283,7 +283,7 @@
   .lr-mbtn:disabled{ cursor:default; }
   @media (max-width:640px){ .lr-match{ grid-template-columns:minmax(72px,26%) 1fr; } }
   .lr-chips{ display:flex; flex-wrap:wrap; gap:8px;}
-  .lr-chip2{ padding:11px 15px; border-radius:12px; background:transparent;
+  .lr-chip2{ padding:11px 15px; border-radius:12px; background:var(--teal-wash);
              border:1px solid var(--line);              cursor:pointer; font-family:inherit; color:var(--ink);
              font-size:.87rem; text-align:left; max-width:100%; transition:.15s;
              min-height:44px;}
@@ -334,8 +334,8 @@
   .lr-ladder{ margin:8px 0 16px; padding:12px 14px; border-radius:12px; background:var(--teal-wash); border:1px solid var(--line); }
   .lr-lads{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:8px 0; }
   .lr-lad{ text-align:left; padding:8px 10px; border-radius:12px; cursor:pointer;
-           background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); font-family:inherit; transition:border-color .15s, background .15s; }
-  /* transparent at rest, teal-soft chosen, saffron hover (rest corrected 2026-12-31) */
+           background:var(--teal-wash); border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); font-family:inherit; transition:border-color .15s, background .15s; }
+  /* wash at rest on the ladder panel, teal-soft chosen, saffron hover (owner 2026-12-31) */
   @media (hover:hover){ .lr-lad:hover:not(.on){ border-color:var(--saffron); background:var(--teal-soft); } }
   .lr-lad b{ display:block; font-size:.82rem; color:var(--teal); }
   .lr-lad span{ display:block; font-size:.68rem; color:var(--ink-soft); margin-top:2px; }
