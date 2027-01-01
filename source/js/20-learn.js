@@ -302,7 +302,7 @@ function lrStoryRead(ci, ch, th, k, n){
       <h2 class="view-title">${esc(fmt(L('learn_read_h'),{n:numL(ch.num)}))}</h2>
       <div class="view-sub">${esc(L('learn_read_d'))}</div>
       <div class="lr-nav" style="margin-top:8px">
-        <button class="lr-ghost${lrTest?' on':''}" onclick="lrTest=lrTest?0:1;lrOpen={};lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_test'))}</button>
+        <button class="lr-ghost fill${lrTest?' on':''}" onclick="lrTest=lrTest?0:1;lrOpen={};lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_test'))}</button>
       </div>
       <ol class="lr-thread">${th.map((t,i)=>{
         const hide = lrTest && !lrOpen[i];
@@ -310,7 +310,7 @@ function lrStoryRead(ci, ch, th, k, n){
           <div><b>${esc(T(t.titles))}</b>
             <span class="rg">${esc(fmtRangeL(t.range))}</span>
             ${hide
-              ? `<button class="lr-ghost sm" onclick="lrOpen[${i}]=1;lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_reveal'))}</button>`
+              ? `<button class="lr-ghost sm fill" onclick="lrOpen[${i}]=1;lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_reveal'))}</button>`
               : `<p>${esc(T(t.descs))}</p>`}</div></li>`;
       }).join('')}</ol>
       <div class="lr-nav">

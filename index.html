@@ -540,7 +540,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
   .lr-chip2.shake{ animation:lrshk .34s; border-color:var(--saffron-dark);}
   @keyframes lrshk{ 0%,100%{transform:none} 22%{transform:translateX(-6px)} 66%{transform:translateX(6px)} }
   .lr-slots{ display:flex; flex-direction:column; gap:6px; margin-bottom:13px;}
-  .lr-slot{ padding:10px 13px; border-radius:12px; background:var(--teal-soft);
+  .lr-slot{ padding:10px 13px; border-radius:12px; background:var(--teal-wash);
             border:1px solid var(--teal); border-left:2px solid var(--teal);
             font-size:.87rem;}
   .lr-slot.dv{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.02rem;
@@ -579,7 +579,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
             margin:0 4px; vertical-align:middle; }
   .lr-tokw .d{ font-family:"Noto Serif Devanagari",Georgia,serif; font-size:1.12rem; color:var(--teal); }
   .lr-tokw .i{ font-size:.7rem; font-style:italic; color:var(--ink-soft); }
-  .lr-ghost.on{ border-color:var(--teal); background:var(--teal-soft); }
+  .lr-ghost.on{ border-color:var(--teal); background:var(--teal-soft); } .lr-ghost.fill{ background:var(--teal-wash); border-color:var(--line); } .lr-ghost.fill:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--saffron); } .lr-ghost.on.fill{ background:var(--teal-soft); border-color:var(--teal); }
   @media (max-width:640px){
     .lr-lads{ grid-template-columns:1fr 1fr; }
     .lr-grid{ grid-template-columns:1fr;}
@@ -1223,6 +1223,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     .lr-ghost:hover:not(:disabled){ background:transparent; border-color:var(--line); }
     .lr-ghost:active:not(:disabled), .lr-ghost.is-press:not(:disabled){ background:var(--teal-soft); border-color:var(--saffron); }
     .lr-ghost.on:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--teal); }
+    .lr-ghost.fill:hover:not(:disabled){ background:var(--teal-wash); border-color:var(--line); } .lr-ghost.fill.on:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--teal); }
     .lr-chip:hover:not(.ok){ border-color:color-mix(in srgb, var(--teal-mid) 45%, var(--line)); background:var(--teal-wash); }
     .lr-chip:active{ border-color:var(--saffron); background:var(--teal-soft); }
     .lr-chip.ok:hover{ border-color:var(--teal); background:color-mix(in srgb, var(--teal-soft) 70%, var(--teal)); }
@@ -2956,7 +2957,7 @@ function lrStoryRead(ci, ch, th, k, n){
       <h2 class="view-title">${esc(fmt(L('learn_read_h'),{n:numL(ch.num)}))}</h2>
       <div class="view-sub">${esc(L('learn_read_d'))}</div>
       <div class="lr-nav" style="margin-top:8px">
-        <button class="lr-ghost${lrTest?' on':''}" onclick="lrTest=lrTest?0:1;lrOpen={};lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_test'))}</button>
+        <button class="lr-ghost fill${lrTest?' on':''}" onclick="lrTest=lrTest?0:1;lrOpen={};lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_test'))}</button>
       </div>
       <ol class="lr-thread">${th.map((t,i)=>{
         const hide = lrTest && !lrOpen[i];
@@ -2964,7 +2965,7 @@ function lrStoryRead(ci, ch, th, k, n){
           <div><b>${esc(T(t.titles))}</b>
             <span class="rg">${esc(fmtRangeL(t.range))}</span>
             ${hide
-              ? `<button class="lr-ghost sm" onclick="lrOpen[${i}]=1;lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_reveal'))}</button>`
+              ? `<button class="lr-ghost sm fill" onclick="lrOpen[${i}]=1;lrStoryRead(${ci},DATA[${ci}],DATA[${ci}].themes,${k},${n})">${esc(L('learn_reveal'))}</button>`
               : `<p>${esc(T(t.descs))}</p>`}</div></li>`;
       }).join('')}</ol>
       <div class="lr-nav">

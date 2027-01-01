@@ -369,6 +369,7 @@
     .lr-ghost:hover:not(:disabled){ background:transparent; border-color:var(--line); }
     .lr-ghost:active:not(:disabled), .lr-ghost.is-press:not(:disabled){ background:var(--teal-soft); border-color:var(--saffron); }
     .lr-ghost.on:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--teal); }
+    .lr-ghost.fill:hover:not(:disabled){ background:var(--teal-wash); border-color:var(--line); } .lr-ghost.fill.on:hover:not(:disabled){ background:var(--teal-soft); border-color:var(--teal); }
     /* Sheet tiles stay transparent on touch too (owner 2026-12-31): paper in
        this reset repainted exactly the white the resting rules removed. */
     .lr-chip:hover:not(.ok){ border-color:color-mix(in srgb, var(--teal-mid) 45%, var(--line)); background:var(--teal-wash); }
