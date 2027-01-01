@@ -48,3 +48,11 @@ Pin syncs: `test_title_audit_regressions` (3.01 te bracketed form),
 387 tests OK; full `python3 build.py` green. Committed onto the open
 multi-chapter PR branch; **not merged** — merges happen at once, after the
 remaining chapters, per the reader's instruction.
+
+## Addendum, 2026-12-31
+
+Reader review of the 3.01 word-meanings sheet reversed the `te` bracket:
+तपाईंको (दृष्टिमा) / आपकी (दृष्टि में) → **तपाईंको / आपकी**. The supplied
+दृष्टि duplicated the next row's gloss (`matā` → दृष्टिमा / मानते हैं), so
+the joined rows repeated "in your view" twice. Literals unchanged.
+Pin in `test_title_audit_regressions` updated to match.
