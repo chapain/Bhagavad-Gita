@@ -58,7 +58,7 @@ class ParaphraseReview(unittest.TestCase):
 
     def test_second_batch_meaning_and_context(self):
         self.assert_phrases('7.16', ('seeker of wealth', 'सम्पत्ति चाहने', 'धन चाहने'))
-        self.assert_phrases('7.17', ('The wise one', 'तीमध्ये ज्ञानी', 'उनमें ज्ञानी'))
+        self.assert_phrases('7.17', ('The wise one', 'तीमध्ये सधैँ मसँग एक, एकचित्त ज्ञानी उत्तम हो', 'उनमें सदा मुझसे एक, एकचित्त ज्ञानी उत्तम है'))
         self.assert_phrases('8.02', ('who is adhiyajña', 'को हुनुहुन्छ र कसरी', 'कौन है और कैसे'))
         self.assert_phrases('8.06', ('ever absorbed', 'सधैँ त्यही भावमा', 'सदा उसी भाव में'))
         self.assert_phrases('8.09', ('seer and ruler', 'द्रष्टा र शासक', 'द्रष्टा और शासक'))

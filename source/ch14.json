@@ -833,7 +833,7 @@
               "lits": {
                 "en": "Sattva, rajas and tamas — the qualities born of prakṛti — bind the imperishable embodied one in the body, O mighty-armed one.",
                 "ne": "हे महाबाहो, प्रकृतिबाट जन्मेका सत्त्व, रज र तम गुणहरूले शरीरमा अविनाशी देहधारीलाई बाँध्छन्।",
-                "hi": "हे महाबाहो, प्रकृति से उत्पन्न गुण — सत्त्व, रज और तम — शरीर में अविनाशी देहधारी को बाँधते हैं।"
+                "hi": "हे महाबाहो, प्रकृति से उत्पन्न सत्त्व, रज और तम गुण शरीर में अविनाशी देहधारी को बाँधते हैं।"
               },
               "paras": {
                 "en": "“Sattva, rajas, and tamas — the qualities of nature — bind the deathless Self in the body.”",
@@ -1395,8 +1395,8 @@
               },
               "paras": {
                 "en": "“Sattva ties you to joy, rajas to action, and tamas — veiling wisdom — to carelessness.”",
-                "ne": "“सत्त्वले तिमीलाई आनन्दसँग, रजले कर्मसँग, र तम — ज्ञान छोपेर — लापरवाहीसँग जोड्छ।”",
-                "hi": "“सत्त्व तुझे आनन्द से, रज कर्म से, और तम — ज्ञान छिपाकर — लापरवाही से जोड़ता है।”"
+                "ne": "“सत्त्वले तिमीलाई आनन्दसँग, रजले कर्मसँग, र तमले ज्ञान छोपेर लापरवाहीसँग जोड्छ।”",
+                "hi": "“सत्त्व तुझे आनन्द से, रज कर्म से, और तम ज्ञान छिपाकर लापरवाही से जोड़ता है।”"
               },
               "anvaya": "भारत! सत्त्वं सुखे सञ्जयति, रजः कर्मणि, तमः तु ज्ञानम् आवृत्य प्रमादे उत सञ्जयति।",
               "anvaya_iast": "bhārata! sattvaṃ sukhe sañjayati, rajaḥ karmaṇi, tamaḥ tu jñānam āvṛtya pramāde uta sañjayati."
@@ -3897,8 +3897,8 @@
               },
               "paras": {
                 "en": "“— the same in honour and disgrace, the same to the sides of friend and foe, one who has let every undertaking go — he is called beyond the qualities.”",
-                "ne": "“— मान र अपमान, मित्र र शत्रुका पक्ष — दुवैप्रति उस्तै; सबै आरम्भ त्याग्ने व्यक्ति गुणहरूभन्दा पर भनिन्छ।”",
-                "hi": "“— मान और अपमान में एक-सा, मित्र और शत्रु के पक्षों में एक-सा, जो सब आरम्भों को छोड़ चुका — वह गुणों से परे कहा जाता है।”"
+                "ne": "“मान र अपमानमा, मित्र र शत्रुका पक्षमा दुवैप्रति उस्तै, सबै आरम्भ त्याग्ने व्यक्ति गुणहरूभन्दा पर भनिन्छ।”",
+                "hi": "“मान और अपमान में एक-सा, मित्र और शत्रु के पक्षों में एक-सा, सब आरम्भों को छोड़ चुका वह गुणों से परे कहा जाता है।”"
               },
               "anvaya": "मानापमानयोः तुल्यः, मित्रारिपक्षयोः तुल्यः, सर्वारम्भपरित्यागी — सः गुणातीतः उच्यते।",
               "anvaya_iast": "mānāpamānayoḥ tulyaḥ, mitrāripakṣayoḥ tulyaḥ, sarvārambhaparityāgī — saḥ guṇātītaḥ ucyate."

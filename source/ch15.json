@@ -958,13 +958,13 @@
               ],
               "lits": {
                 "en": "Free from pride and delusion, having conquered the fault of attachment, ever established in the Self, desires turned away — freed from the pairs known as pleasure and pain, the undeluded reach that imperishable goal.",
-                "ne": "अभिमान र मोहबाट मुक्त, आसक्तिको दोष जितेर, सधैँ आत्मामै स्थित, कामनाहरू निवृत्त भएका — सुख-दुःख भनिने द्वन्द्वबाट मुक्त — अमोहितहरू त्यो अविनाशी लक्ष्यमा पुग्छन्।",
-                "hi": "अभिमान और मोह से मुक्त, आसक्ति के दोष को जीतकर, सदा आत्मा में ही स्थित, कामनाओं से निवृत्त होकर — सुख-दुःख कहे जाने वाले द्वन्द्वों से मुक्त — अमोहित लोग उस अविनाशी लक्ष्य को प्राप्त होते हैं।"
+                "ne": "अभिमान र मोहबाट मुक्त, आसक्तिको दोष जितेर, सधैँ आत्मामै स्थित, कामनाहरू निवृत्त भएका, सुख-दुःख भनिने द्वन्द्वबाट मुक्त अमोहितहरू त्यो अविनाशी लक्ष्यमा पुग्छन्।",
+                "hi": "अभिमान और मोह से मुक्त, आसक्ति के दोष को जीतकर, सदा आत्मा में ही स्थित, कामनाओं से निवृत्त होकर, सुख-दुःख कहे जाने वाले द्वन्द्वों से मुक्त अमोहित लोग उस अविनाशी लक्ष्य को प्राप्त होते हैं।"
               },
               "paras": {
                 "en": "“Freed from pride and confusion, conquering the taint of clinging, ever dwelling in the Self, desireless — beyond joy and sorrow — the wise reach that eternal abode.”",
-                "ne": "“अभिमान र भ्रमबाट मुक्त, आसक्तिको दाग जितेर, सधैँ आत्मामा बस्ने, इच्छारहित — सुख-शोकभन्दा पर — ज्ञानीहरू त्यो नित्य धाममा पुग्छन्।”",
-                "hi": "“अभिमान और भ्रम से मुक्त, आसक्ति के दाग को जीतकर, सदा आत्मा में रहने वाले, इच्छा-रहित — सुख-शोक से परे — ज्ञानी उस नित्य धाम तक पहुँचते हैं।”"
+                "ne": "“अभिमान र भ्रमबाट मुक्त, आसक्तिको दाग जितेर, सधैँ आत्मामा बस्ने, इच्छारहित र सुख-शोकभन्दा परका ज्ञानीहरू त्यो नित्य धाममा पुग्छन्।”",
+                "hi": "“अभिमान और भ्रम से मुक्त, आसक्ति के दाग को जीतकर, सदा आत्मा में रहने वाले, इच्छा-रहित और सुख-शोक से परे ज्ञानी उस नित्य धाम तक पहुँचते हैं।”"
               },
               "anvaya": "निर्मानमोहाः, जितसङ्गदोषाः, अध्यात्मनित्याः, विनिवृत्तकामाः, सुखदुःखसंज्ञैः द्वन्द्वैः विमुक्ताः अमूढाः तत् अव्ययं पदं गच्छन्ति।",
               "anvaya_iast": "nirmānamohāḥ, jitasaṅgadoṣāḥ, adhyātmanityāḥ, vinivṛttakāmāḥ, sukhaduḥkhasaṃjñaiḥ dvandvaiḥ vimuktāḥ amūḍhāḥ tat avyayaṃ padaṃ gacchanti."
@@ -1258,7 +1258,7 @@
                       "indriyāṇi",
                       "the senses",
                       "इन्द्रियहरू (लाई)",
-                      "इन्द्रियाँ"
+                      "उन इन्द्रियों"
                     ]
                   ]
                 },
@@ -1287,8 +1287,8 @@
               ],
               "lits": {
                 "en": "An eternal portion of myself, become a living soul in the world of life, draws around itself the senses, of which the mind is the sixth, which abide in prakṛti.",
-                "ne": "मेरै सनातन अंशले, जीवलोकमा जीवात्मा बनेर, प्रकृतिमा रहने इन्द्रियहरूलाई — जसको छैटौँ मन हो — आफूतिर तान्छ।",
-                "hi": "मेरा ही सनातन अंश, जीव-लोक में जीवात्मा बनकर, प्रकृति में रहने वाली इन्द्रियों को — जिनमें मन छठा है — अपनी ओर खींचता है।"
+                "ne": "मेरै सनातन अंशले, जीवलोकमा जीवात्मा बनेर, प्रकृतिमा रहने, जसको छैटौँ मन हो, ती इन्द्रियहरूलाई आफूतिर तान्छ।",
+                "hi": "मेरा ही सनातन अंश, जीव-लोक में जीवात्मा बनकर, प्रकृति में रहने वाली, जिनमें मन छठा है, उन इन्द्रियों को अपनी ओर खींचता है।"
               },
               "paras": {
                 "en": "“The living soul in this world is my own eternal portion; it draws to itself the five senses and the mind, which rest in nature.”",
@@ -1772,8 +1772,8 @@
               ],
               "lits": {
                 "en": "The deluded do not see him as he departs, dwells, or enjoys, joined with the guṇas; but those with the eye of knowledge see him.",
-                "ne": "मोहितहरूले उसलाई — जाँदा, बस्दा वा भोग्दा, गुणहरूसँग जोडिएको — देख्दैनन्; तर ज्ञानको आँखा भएकाहरूले देख्छन्।",
-                "hi": "मोहित लोग उसे — जाते, रहते या भोगते हुए, गुणों से युक्त हुए — नहीं देखते; किन्तु ज्ञान के नेत्र वाले उसे देखते हैं।"
+                "ne": "मोहितहरूले उसलाई जाँदा, बस्दा वा भोग्दा, गुणहरूसँग जोडिएको देख्दैनन्; तर ज्ञानको आँखा भएकाहरूले देख्छन्।",
+                "hi": "मोहित लोग उसे जाते, रहते या भोगते हुए, गुणों से युक्त हुए नहीं देखते; किन्तु ज्ञान के नेत्र वाले उसे देखते हैं।"
               },
               "paras": {
                 "en": "“Fools do not see him leaving, abiding, or enjoying, bound by the qualities; but those with the eye of wisdom see him.”",
@@ -2978,8 +2978,8 @@
               ],
               "lits": {
                 "en": "But there is another, the supreme Person, called the supreme Self — the eternal Lord who, entering the three worlds, sustains them.",
-                "ne": "तर अर्को परम पुरुष हुनुहुन्छ — परमात्मा भनिनुभएका — नित्य स्वामी, जसले तीनै लोकमा प्रवेश गरेर तिनलाई धान्नुहुन्छ।",
-                "hi": "किन्तु दूसरे उत्तम पुरुष हैं — परमात्मा कहे गए — नित्य स्वामी, जो तीनों लोकों में प्रवेश करके उन्हें धारण करते हैं।"
+                "ne": "तर परमात्मा भनिनुभएका नित्य स्वामी अर्को परम पुरुष हुनुहुन्छ, जसले तीनै लोकमा प्रवेश गरेर तिनलाई धान्नुहुन्छ।",
+                "hi": "किन्तु परमात्मा कहे गए नित्य स्वामी दूसरे उत्तम पुरुष हैं, जो तीनों लोकों में प्रवेश करके उन्हें धारण करते हैं।"
               },
               "paras": {
                 "en": "“Yet another is the highest Person, called the supreme Self — the imperishable Lord who enters the three worlds and supports them.”",
@@ -3150,7 +3150,7 @@
               "lits": {
                 "en": "Since I transcend the perishable and am higher than the imperishable, I am known in the world and in the Veda as the highest Person.",
                 "ne": "म क्षरभन्दा पर र अक्षरभन्दा माथि भएकोले, संसारमा र वेदमा म पुरुषोत्तम भनी विख्यात छु।",
-                "hi": "क्योंकि मैं क्षर से परे और अक्षर से ऊपर हूँ, इसलिए संसार में और वेद में मैं पुरुषोत्तम — सर्वोच्च पुरुष — के नाम से प्रसिद्ध हूँ।"
+                "hi": "क्योंकि मैं क्षर से परे और अक्षर से ऊपर हूँ, इसलिए संसार में और वेद में मैं सर्वोच्च पुरुष पुरुषोत्तम के नाम से प्रसिद्ध हूँ।"
               },
               "paras": {
                 "en": "“Because I am beyond the perishable and above the imperishable, I am celebrated in the world and in the Veda as Puruṣottama — the highest Person.”",
