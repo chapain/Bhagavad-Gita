@@ -223,7 +223,7 @@ want them to survive a regeneration.
 |  | 3.36 | Arjuna asks: what drives one to sin unwillingly? | Arjuna said: Then, impelled by what, O Vārṣṇeya, does a man commit evil, even against his will, as though forced by power? | ☐ | ☐ | ☐ |
 |  | 3.37 | The Lord says: desire, anger from rajas are the foe | The Blessed Lord said: It is desire, it is anger, born of the rajo-guṇa; all-devouring, greatly sinful — know this as the enemy here. | ☐ | ☐ | ☐ |
 |  | 3.38 | As smoke veils fire, desire veils knowledge | As fire is enveloped by smoke, and a mirror by dust, and an embryo by its membrane, so is this covered by that. | ☐ | ☐ | ☐ |
-|  | 3.39 | Desire, insatiable as fire, covers wisdom | Wisdom is covered by this constant enemy of the wise, having the form of desire, which is insatiable, O son of Kuntī, like fire. | ☐ | ☐ | ☐ |
+|  | 3.39 | Desire, insatiable as fire, covers wisdom | O son of Kuntī! By this constant enemy of the wise — hard to satisfy, and like fire, having the form of desire — knowledge is covered. | ☐ | ☐ | ☐ |
 |  | 3.40 | Desire dwells in senses, mind and intellect | The senses, the mind and the intellect are said to be its seat; covering wisdom by these, it deludes the embodied soul. | ☐ | ☐ | ☐ |
 |  | 3.41 | Control the senses first and destroy desire | Therefore, O bull of the Bhāratas, first controlling the senses, slay this evil one, the destroyer of knowledge and discrimination. | ☐ | ☐ | ☐ |
 |  | 3.42 | Beyond senses, mind and intellect is the Self | They say the senses are higher; higher than the senses is the mind; higher than the mind is the intellect; but higher than the intellect is He (the Self). | ☐ | ☐ | ☐ |
