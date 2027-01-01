@@ -18,7 +18,7 @@ __FONTS__
          --saffron-line:#B87F3A; --teal:#1A5648; --teal-mid:#246756;
          --teal-soft:#D2E2D7; --teal-hover:#CFE0D4; --teal-wash:color-mix(in srgb, var(--teal-soft) 38%, var(--paper)); --cream:#E8EEE9; --ink:#2A2118; --ink-soft:#5C5142; --paper:#FAFAF6; --line:#D9DED5;
          --on-accent:#FFF8EC; --on-saffron:#2A2118; --hdr-a:#123829; --hdr-b:#194532; --hdr-sub:#CDE2DA; --hdr-saffron-text:#F2B85F; --hdr-ink:#FFF8EC;
-         --toolbar:#E9ECE5; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFF8EC;
+         --toolbar:#DFD8C8; --field:#FAFAF6; --muted:#6B6258; --muted-fill:#EBE7E1; --focus:#875519; --danger:#C0392B; --danger-soft:#FBE6E3; --on-danger:#FFF8EC;
          --shadow:42,33,24; --scrim:rgba(18,56,41,.72);
          --lang-selected:#D2E2D7; --chip:rgba(255,248,236,.12); --chip-hover:rgba(255,248,236,.10); --chip-line:rgba(255,248,236,.35); }
 
