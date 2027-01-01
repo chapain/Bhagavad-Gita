@@ -1,9 +1,5 @@
 {
   "1.08": {
-    "printed": [
-      "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः । अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च",
-      "bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ । aśvatthāmā vikarṇaśca saumadattistathaiva ca"
-    ],
     "flow_text": [
       [
         "भवान्भीष्मश्च कर्णश्च",
@@ -21,6 +17,20 @@
         "सौमदत्तिस्तथैव च",
         "saumadattistathaiva ca"
       ]
+    ],
+    "lits": {
+      "en": "You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well.",
+      "hi": "आप स्वयं, भीष्म, कर्ण, युद्ध में विजयी कृप, अश्वत्थामा, विकर्ण, और सोमदत्त का पुत्र भी।",
+      "ne": "तपाईं आफैँ, भीष्म, कर्ण, युद्धमा विजयी कृप, अश्वत्थामा, विकर्ण, र सोमदत्तका छोरा पनि।"
+    },
+    "paras": {
+      "en": "“Among our leading warriors are you, the teacher, with Bhīṣma and Karṇa; Kṛpa, victorious in battle; Aśvatthāmā and Vikarṇa; and Somadatta’s son.”",
+      "hi": "“हमारे प्रमुख योद्धाओं में आप गुरु हैं; भीष्म और कर्ण, रणविजेता कृप, फिर अश्वत्थामा, विकर्ण और सोमदत्त-पुत्र भी हैं।”",
+      "ne": "“हाम्रा प्रमुख योद्धामा तपाईं गुरु हुनुहुन्छ; भीष्म र कर्ण, रणविजेता कृप, अनि अश्वत्थामा, विकर्ण र सोमदत्त-पुत्र पनि छन्।”"
+    },
+    "printed": [
+      "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः । अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च",
+      "bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ । aśvatthāmā vikarṇaśca saumadattistathaiva ca"
     ],
     "words": [
       [
@@ -136,23 +146,9 @@
           "और"
         ]
       ]
-    ],
-    "lits": {
-      "en": "You yourself, Bhīṣma, Karṇa, Kṛpa the conqueror in battle, Aśvatthāmā, Vikarṇa, and the son of Somadatta as well.",
-      "ne": "तपाईं आफैँ, भीष्म, कर्ण, युद्धमा विजयी कृप, अश्वत्थामा, विकर्ण, र सोमदत्तका छोरा पनि।",
-      "hi": "आप स्वयं, भीष्म, कर्ण, युद्ध में विजयी कृप, अश्वत्थामा, विकर्ण, और सोमदत्त का पुत्र भी।"
-    },
-    "paras": {
-      "en": "“Among our leading warriors are you, the teacher, with Bhīṣma and Karṇa; Kṛpa, victorious in battle; Aśvatthāmā and Vikarṇa; and Somadatta’s son.”",
-      "ne": "“हाम्रा प्रमुख योद्धामा तपाईं गुरु हुनुहुन्छ; भीष्म र कर्ण, रणविजेता कृप, अनि अश्वत्थामा, विकर्ण र सोमदत्त-पुत्र पनि छन्।”",
-      "hi": "“हमारे प्रमुख योद्धाओं में आप गुरु हैं; भीष्म और कर्ण, रणविजेता कृप, फिर अश्वत्थामा, विकर्ण और सोमदत्त-पुत्र भी हैं।”"
-    }
+    ]
   },
   "1.09": {
-    "printed": [
-      "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः । नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः",
-      "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ । nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ"
-    ],
     "flow_text": [
       [
         "अन्ये च बहवः शूरा",
@@ -170,6 +166,20 @@
         "सर्वे युद्धविशारदाः",
         "sarve yuddhaviśāradāḥ"
       ]
+    ],
+    "lits": {
+      "en": "And many other heroes, ready to give up their lives for my sake, equipped with various weapons, all skilled in war.",
+      "hi": "और अनेक अन्य वीर, मेरे लिए प्राण त्यागने को तैयार, विविध शस्त्र धारण किए, सब युद्ध में निपुण हैं।",
+      "ne": "र अरू धेरै वीरहरू, मेरा निम्ति जीवन दिन तयार, विभिन्न हतियार लिएर, सबै युद्धमा निपुण छन्।"
+    },
+    "paras": {
+      "en": "“Many more heroes stand with us, ready to die for me, wielding every kind of weapon — all of them seasoned in battle.”",
+      "hi": "“हमारे साथ और भी वीर हैं, मेरे लिए मरने को तैयार, हर प्रकार के शस्त्र चलाने वाले — सब युद्ध में पारंगत हैं।”",
+      "ne": "“हामीसँग अझ धेरै वीरहरू छन्, मेरा लागि मर्न तयार, हरेक प्रकारका हतियार चलाउने — सबै युद्धमा पोख्त छन्।”"
+    },
+    "printed": [
+      "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः । नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः",
+      "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ । nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ"
     ],
     "words": [
       [
@@ -264,23 +274,9 @@
           "निपुण (हैं)"
         ]
       ]
-    ],
-    "lits": {
-      "en": "And many other heroes, ready to give up their lives for my sake, equipped with various weapons, all skilled in war.",
-      "ne": "र अरू धेरै वीरहरू, मेरा निम्ति जीवन दिन तयार, विभिन्न हतियार लिएर, सबै युद्धमा निपुण छन्।",
-      "hi": "और अनेक अन्य वीर, मेरे लिए प्राण त्यागने को तैयार, विविध शस्त्र धारण किए, सब युद्ध में निपुण हैं।"
-    },
-    "paras": {
-      "en": "“Many more heroes stand with us, ready to die for me, wielding every kind of weapon — all of them seasoned in battle.”",
-      "ne": "“हामीसँग अझ धेरै वीरहरू छन्, मेरा लागि मर्न तयार, हरेक प्रकारका हतियार चलाउने — सबै युद्धमा पोख्त छन्।”",
-      "hi": "“हमारे साथ और भी वीर हैं, मेरे लिए मरने को तैयार, हर प्रकार के शस्त्र चलाने वाले — सब युद्ध में पारंगत हैं।”"
-    }
+    ]
   },
   "1.13": {
-    "printed": [
-      "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः । सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत्",
-      "tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ । sahasaivābhyahanyanta sa śabdastumulo’bhavat"
-    ],
     "flow_text": [
       [
         "ततः शङ्खाश्च भेर्यश्च",
@@ -298,6 +294,20 @@
         "स शब्दस्तुमुलोऽभवत्",
         "sa śabdastumulo’bhavat"
       ]
+    ],
+    "lits": {
+      "en": "Then conches, drums, kettledrums, tabors and horns were suddenly struck; that sound became tumultuous.",
+      "hi": "तब शंख, नगाड़े, ढोल, मृदंग और तुरहियाँ अचानक बज उठीं — वह ध्वनि कोलाहलमय हो गई।",
+      "ne": "त्यसपछि शङ्ख, नगरा, ढोल, मृदङ्ग र गोमुखहरू अचानक बजे — त्यो ध्वनि कोलाहलपूर्ण बन्यो।"
+    },
+    "paras": {
+      "en": "A sudden tumult rose as the conches and the drums — kettledrums, tabors, and horns — rang out.",
+      "hi": "अचानक शंख, नगाड़े, ढोल, मृदंग और गोमुख बजने लगे; उनकी गूँज चारों ओर कोलाहल बन गई।",
+      "ne": "युद्धका शङ्ख, विभिन्न नगरा-ढोल र गोमुखबाट एकाएक आवाज उठ्यो, र रणभूमि कोलाहलमय भयो।"
+    },
+    "printed": [
+      "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः । सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत्",
+      "tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ । sahasaivābhyahanyanta sa śabdastumulo’bhavat"
     ],
     "words": [
       [
@@ -413,23 +423,760 @@
           "हो गई"
         ]
       ]
+    ]
+  },
+  "11.12": {
+    "flow_text": [
+      [
+        "दिवि सूर्यसहस्रस्य",
+        "divi sūryasahasrasya"
+      ],
+      [
+        "भवेद्युगपदुत्थिता",
+        "bhavedyugapadutthitā"
+      ],
+      [
+        "यदि भाः सदृशी सा स्याद्",
+        "yadi bhāḥ sadṛśī sā syād"
+      ],
+      [
+        "भासस्तस्य महात्मनः",
+        "bhāsastasya mahātmanaḥ"
+      ]
     ],
     "lits": {
-      "en": "Then conches, drums, kettledrums, tabors and horns were suddenly struck; that sound became tumultuous.",
-      "ne": "त्यसपछि शङ्ख, नगरा, ढोल, मृदङ्ग र गोमुखहरू अचानक बजे — त्यो ध्वनि कोलाहलपूर्ण बन्यो।",
-      "hi": "तब शंख, नगाड़े, ढोल, मृदंग और तुरहियाँ अचानक बज उठीं — वह ध्वनि कोलाहलमय हो गई।"
+      "en": "If the splendour of a thousand suns were to rise at once in the sky, it might resemble the splendour of that great being.",
+      "hi": "यदि आकाश में एक साथ हज़ार सूर्यों का तेज उदित हो, तो वह उस महात्मा के तेज के समान हो सकता है।",
+      "ne": "यदि आकाशमा एकै पटक हजार सूर्यको तेज उदायो भने, त्यो त्यस महात्माको तेजसँग मिल्दोजुल्दो हुन सक्ला।"
     },
     "paras": {
-      "en": "A sudden tumult rose as the conches and the drums — kettledrums, tabors, and horns — rang out.",
-      "ne": "युद्धका शङ्ख, विभिन्न नगरा-ढोल र गोमुखबाट एकाएक आवाज उठ्यो, र रणभूमि कोलाहलमय भयो।",
-      "hi": "अचानक शंख, नगाड़े, ढोल, मृदंग और गोमुख बजने लगे; उनकी गूँज चारों ओर कोलाहल बन गई।"
-    }
+      "en": "“Imagine a thousand suns blazing together: their light might offer a likeness of the radiance of that mighty form.”",
+      "hi": "“कल्पना करो कि हज़ार सूर्य एकसाथ चमक उठें: उनकी रोशनी शायद उस विराट् रूप की आभा की एक झलक दे सके।”",
+      "ne": "“हजार सूर्य एकसाथ बलेको कल्पना गर: तिनको ज्योतिले त्यो विराट् रूपको कान्तिको झल्को दिन सक्ला।”"
+    },
+    "printed": [
+      "दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता । यदि भाः सदृशी सा स्याद्भासस्तस्य महात्मनः",
+      "divi sūryasahasrasya bhavedyugapadutthitā । yadi bhāḥ sadṛśī sā syādbhāsastasya mahātmanaḥ"
+    ],
+    "words": [
+      [
+        [
+          "दिवि",
+          "divi",
+          "in the sky",
+          "आकाशमा",
+          "आकाश में"
+        ],
+        [
+          "सूर्यसहस्रस्य",
+          "sūryasahasrasya",
+          "of a thousand suns",
+          "हजार सूर्यको",
+          "हज़ार सूर्यों का"
+        ]
+      ],
+      [
+        [
+          "भवेत्",
+          "bhavet",
+          "would be",
+          "हुन्थ्यो",
+          "हो"
+        ],
+        [
+          "युगपत्",
+          "yugapat",
+          "simultaneously",
+          "एकै पटक",
+          "एक साथ"
+        ],
+        [
+          "उत्थिता",
+          "utthitā",
+          "arisen",
+          "उदायो",
+          "उदित"
+        ]
+      ],
+      [
+        [
+          "यदि",
+          "yadi",
+          "if",
+          "यदि",
+          "यदि"
+        ],
+        [
+          "भाः",
+          "bhāḥ",
+          "the splendour",
+          "तेज",
+          "तेज"
+        ],
+        [
+          "सदृशी",
+          "sadṛśī",
+          "similar",
+          "मिल्दोजुल्दो",
+          "समान"
+        ],
+        [
+          "सा",
+          "sā",
+          "that",
+          "त्यो",
+          "वह"
+        ],
+        [
+          "स्यात्",
+          "syāt",
+          "would be",
+          "होला",
+          "हो"
+        ]
+      ],
+      [
+        [
+          "भासः",
+          "bhāsaḥ",
+          "the splendour",
+          "तेज (सँग)",
+          "तेज"
+        ],
+        [
+          "तस्य",
+          "tasya",
+          "of that",
+          "त्यस",
+          "उस"
+        ],
+        [
+          "महात्मनः",
+          "mahātmanaḥ",
+          "great being",
+          "महात्माको",
+          "महात्मा का"
+        ]
+      ]
+    ]
+  },
+  "11.44": {
+    "flow_text": [
+      [
+        "तस्मात्प्रणम्य प्रणिधाय कायं",
+        "tasmātpraṇamya praṇidhāya kāyaṃ"
+      ],
+      [
+        "प्रसादये त्वामहमीशमीड्यम्",
+        "prasādaye tvāmahamīśamīḍyam"
+      ],
+      [
+        "पितेव पुत्रस्य सखेव सख्युः",
+        "piteva putrasya sakheva sakhyuḥ"
+      ],
+      [
+        "प्रियः प्रियायार्हसि देव सोढुम्",
+        "priyaḥ priyāyārhasi deva soḍhum"
+      ]
+    ],
+    "lits": {
+      "en": "Therefore, bowing and prostrating my body, I implore you, the adorable Lord, to forgive me as a father forgives his son, a friend his friend, and a lover his beloved, O God.",
+      "hi": "इसलिए प्रणाम करके और शरीर पसारकर मैं आप पूजनीय प्रभु से कृपा की याचना करता हूँ; जैसे पिता पुत्र को, मित्र मित्र को, प्रेमी अपनी प्रियतमा को क्षमा करता है — वैसे ही मुझे क्षमा कीजिए, हे देव।",
+      "ne": "त्यसैले प्रणाम गरेर र शरीर पसारेर म तपाईं पूजनीय प्रभुको कृपा माग्छु; जसरी पिताले छोरालाई, मित्रले मित्रलाई, प्रेमीले आफ्नी प्रियतमालाई क्षमा गर्छ — त्यसरी नै मलाई क्षमा गर्नुहोस्, हे देवता।"
+    },
+    "paras": {
+      "en": "“So I bow low before you and implore your grace. As a father pardons a son, a friend a friend, a lover the beloved — forgive me, O Lord.”",
+      "hi": "इसीलिए मैं ज़मीन पर लेटकर आपसे विनती करता हूँ। जैसे पिता बेटे को, दोस्त दोस्त को, प्रेमी अपनी प्रियतमा को माफ़ कर देता है — वैसे ही मुझे माफ़ कीजिए।",
+      "ne": "“त्यसैले म तपाईंको अगाडि लम्पसार परेर प्रार्थना गर्छु र कृपा माग्छु। जसरी पिता छोरालाई, मित्र मित्रलाई, प्रेमी आफ्नी प्रियतमालाई क्षमा गर्छ — त्यसरी मलाई क्षमा गर्नुहोस्, हे प्रभु।”"
+    },
+    "printed": [
+      "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम् । पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम्",
+      "tasmātpraṇamya praṇidhāya kāyaṃ prasādaye tvāmahamīśamīḍyam । piteva putrasya sakheva sakhyuḥ priyaḥ priyāyārhasi deva soḍhum"
+    ],
+    "words": [
+      [
+        [
+          "तस्मात्",
+          "tasmāt",
+          "therefore",
+          "त्यसैले",
+          "इसलिए"
+        ],
+        [
+          "प्रणम्य",
+          "praṇamya",
+          "having bowed",
+          "प्रणाम गरेर",
+          "प्रणाम करके"
+        ],
+        [
+          "प्रणिधाय",
+          "praṇidhāya",
+          "having prostrated",
+          "पसारेर",
+          "पसारकर"
+        ],
+        [
+          "कायम्",
+          "kāyam",
+          "the body",
+          "शरीर",
+          "शरीर"
+        ]
+      ],
+      [
+        [
+          "प्रसादये",
+          "prasādaye",
+          "I beg the grace",
+          "कृपा माग्छु",
+          "कृपा की याचना करता हूँ"
+        ],
+        [
+          "त्वाम्",
+          "tvām",
+          "of you",
+          "तपाईंलाई",
+          "आपको"
+        ],
+        [
+          "अहम्",
+          "aham",
+          "I",
+          "म",
+          "मैं"
+        ],
+        [
+          "ईशम्",
+          "īśam",
+          "the Lord",
+          "प्रभु",
+          "प्रभु"
+        ],
+        [
+          "ईड्यम्",
+          "īḍyam",
+          "worthy of praise",
+          "पूजनीय",
+          "पूजनीय"
+        ]
+      ],
+      [
+        [
+          "पिता",
+          "pitā",
+          "a father",
+          "पिता (ले)",
+          "पिता"
+        ],
+        [
+          "इव",
+          "iva",
+          "like",
+          "जसरी",
+          "जैसे"
+        ],
+        [
+          "पुत्रस्य",
+          "putrasya",
+          "of a son",
+          "छोराको",
+          "पुत्र का"
+        ],
+        [
+          "सखा",
+          "sakhā",
+          "a friend",
+          "मित्र (ले)",
+          "मित्र"
+        ],
+        [
+          "इव",
+          "iva",
+          "like",
+          "जसरी",
+          "जैसे"
+        ],
+        [
+          "सख्युः",
+          "sakhyuḥ",
+          "of a friend",
+          "मित्रको",
+          "मित्र का"
+        ]
+      ],
+      [
+        [
+          "प्रियः",
+          "priyaḥ",
+          "a lover",
+          "प्रेमी (ले)",
+          "प्रेमी"
+        ],
+        [
+          "प्रियायाः",
+          "priyāyāḥ",
+          "of the beloved",
+          "प्रियतमाको",
+          "प्रियतमा का"
+        ],
+        [
+          "अर्हसि",
+          "arhasi",
+          "you should",
+          "योग्य हुनुहुन्छ",
+          "योग्य हैं"
+        ],
+        [
+          "देव",
+          "deva",
+          "O God",
+          "हे देवता",
+          "हे देव"
+        ],
+        [
+          "सोढुम्",
+          "soḍhum",
+          "to forgive",
+          "क्षमा गर्नुहोस्",
+          "क्षमा कीजिए"
+        ]
+      ]
+    ]
+  },
+  "11.47": {
+    "flow_text": [
+      [
+        "श्रीभगवानुवाच।",
+        "śrībhagavānuvāca"
+      ],
+      [
+        "मया प्रसन्नेन तवार्जुनेदं",
+        "mayā prasannena tavārjunedaṃ"
+      ],
+      [
+        "रूपं परं दर्शितमात्मयोगात्",
+        "rūpaṃ paraṃ darśitamātmayogāt"
+      ],
+      [
+        "तेजोमयं विश्वमनन्तमाद्यं",
+        "tejomayaṃ viśvamanantamādyaṃ"
+      ],
+      [
+        "यन्मे त्वदन्येन न दृष्टपूर्वम्",
+        "yanme tvadanyena na dṛṣṭapūrvam"
+      ]
+    ],
+    "lits": {
+      "en": "The Blessed Lord said: By my grace, Arjuna, I have shown you this supreme form by my own power — the luminous, universal, infinite, primeval form that none but you has ever seen.",
+      "hi": "श्री भगवान् ने कहा: हे अर्जुन, मैंने कृपा करके अपनी शक्ति से तुझे यह तेजोमय, विश्व-रूपी, अनन्त, आद्य परम रूप दिखाया, जिसे तेरे सिवा पहले किसी ने नहीं देखा।",
+      "ne": "श्रीभगवान्ले भन्नुभयो: हे अर्जुन, मैले कृपाले आफ्नै शक्तिले तिमीलाई यो तेजोमय, विश्वरूपी, अनन्त, आद्य परम रूप देखाएँ, जुन तिमीबाहेक अरू कसैले कहिल्यै देखेको छैन।"
+    },
+    "paras": {
+      "en": "Kṛṣṇa said: “Out of grace, Arjuna, I have revealed to you through my own power this supreme, radiant, universal, infinite, primal form — seen before by no one other than you.”",
+      "hi": "कृष्ण ने कहा: “कृपा से, अर्जुन, मैंने अपनी शक्ति से तुझे यह सर्वोच्च, दैदीप्यमान, विश्व-रूपी, असीम, आद्य रूप दिखाया — तेरे सिवा पहले किसी ने नहीं देखा।”",
+      "ne": "कृष्णले भन्नुभयो: “कृपाले, अर्जुन, मैले आफ्नै शक्तिले तिमीलाई यो सर्वोच्च, देदीप्यमान, विश्वरूपी, असीम, आद्य रूप देखाएँ — तिमीबाहेक अरू कसैले पहिले नदेखेको।”"
+    },
+    "printed": [
+      "श्रीभगवानुवाच । मया प्रसन्नेन तवार्जुनेदं रूपं परं दर्शितमात्मयोगात् । तेजोमयं विश्वमनन्तमाद्यं यन्मे त्वदन्येन न दृष्टपूर्वम्",
+      "śrībhagavānuvāca । mayā prasannena tavārjunedaṃ rūpaṃ paraṃ darśitamātmayogāt । tejomayaṃ viśvamanantamādyaṃ yanme tvadanyena na dṛṣṭapūrvam"
+    ],
+    "words": [
+      [
+        [
+          "श्रीभगवान्",
+          "śrībhagavān",
+          "the Blessed Lord",
+          "श्रीभगवान्ले",
+          "श्रीभगवान् ने"
+        ],
+        [
+          "उवाच",
+          "uvāca",
+          "said",
+          "भन्नुभयो",
+          "कहा"
+        ]
+      ],
+      [
+        [
+          "मया",
+          "mayā",
+          "by me",
+          "मैले",
+          "मैंने"
+        ],
+        [
+          "प्रसन्नेन",
+          "prasannena",
+          "by my grace (being gracious)",
+          "कृपाले",
+          "कृपा करके"
+        ],
+        [
+          "तव",
+          "tava",
+          "to you",
+          "तिमीलाई",
+          "तुझे"
+        ],
+        [
+          "अर्जुन",
+          "arjuna",
+          "O Arjuna",
+          "हे अर्जुन",
+          "हे अर्जुन"
+        ],
+        [
+          "इदम्",
+          "idam",
+          "this",
+          "यो",
+          "यह"
+        ]
+      ],
+      [
+        [
+          "रूपम्",
+          "rūpam",
+          "form",
+          "रूप",
+          "रूप"
+        ],
+        [
+          "परम्",
+          "param",
+          "supreme",
+          "परम",
+          "परम"
+        ],
+        [
+          "दर्शितम्",
+          "darśitam",
+          "shown",
+          "देखाएँ",
+          "दिखाया"
+        ],
+        [
+          "आत्मयोगात्",
+          "ātmayogāt",
+          "by my own power",
+          "आफ्नै शक्ति (ले)",
+          "अपनी शक्ति से"
+        ]
+      ],
+      [
+        [
+          "तेजोमयम्",
+          "tejomayam",
+          "luminous (full of light)",
+          "तेजोमय",
+          "तेजोमय"
+        ],
+        [
+          "विश्वम्",
+          "viśvam",
+          "universal",
+          "विश्वरूपी",
+          "विश्व-रूपी"
+        ],
+        [
+          "अनन्तम्",
+          "anantam",
+          "infinite",
+          "अनन्त",
+          "अनन्त"
+        ],
+        [
+          "आद्यम्",
+          "ādyam",
+          "primeval",
+          "आद्य",
+          "आद्य"
+        ]
+      ],
+      [
+        [
+          "यत्",
+          "yat",
+          "which",
+          "जुन",
+          "जो"
+        ],
+        [
+          "मे",
+          "me",
+          "my",
+          "मेरो",
+          "मेरा"
+        ],
+        [
+          "त्वत्",
+          "tvat",
+          "than you",
+          "तिमीभन्दा",
+          "तुझसे"
+        ],
+        [
+          "अन्येन",
+          "anyena",
+          "by another",
+          "अरूद्वारा",
+          "अन्य द्वारा"
+        ],
+        [
+          "न",
+          "na",
+          "not",
+          "न",
+          "नहीं"
+        ],
+        [
+          "दृष्टपूर्वम्",
+          "dṛṣṭapūrvam",
+          "seen before",
+          "कहिल्यै देखेको",
+          "पहले देखा हुआ"
+        ]
+      ]
+    ]
+  },
+  "12.13": {
+    "flow_text": [
+      [
+        "अद्वेष्टा सर्वभूतानां",
+        "adveṣṭā sarvabhūtānāṃ"
+      ],
+      [
+        "मैत्रः करुण एव च",
+        "maitraḥ karuṇa eva ca"
+      ],
+      [
+        "निर्ममो निरहङ्कारः",
+        "nirmamo nirahaṅkāraḥ"
+      ],
+      [
+        "समदुःखसुखः क्षमी",
+        "samaduḥkhasukhaḥ kṣamī"
+      ]
+    ],
+    "lits": {
+      "en": "He who hates no being, is friendly and compassionate, free from possessiveness and ego, equal in pleasure and pain, forgiving —",
+      "hi": "जो किसी प्राणी से द्वेष नहीं करता, मित्र-भाव और करुणा रखता है, ममता और अहंकार से मुक्त है, सुख-दुःख में समान है, क्षमाशील है —",
+      "ne": "जसले कुनै प्राणीलाई घृणा गर्दैन, मित्रवत् र दयालु छ, ममता र अहंकारबाट मुक्त छ, सुख-दुःखमा समान छ, क्षमाशील छ —"
+    },
+    "paras": {
+      "en": "“One who hates no one, is friendly and compassionate, free of 'mine' and 'I', even in joy and sorrow, forgiving —”",
+      "hi": "“जो किसी से बैर नहीं रखता, सबका मित्र और करुणामय है, जिसे न ममता है न अहंकार, जो सुख-दुःख में सम रहता है और क्षमा करता है —”",
+      "ne": "“जो कसैसँग घृणा गर्दैन, मित्रवत् र करुणामय छ, ‘मेरो’ र ‘म’ बाट मुक्त छ, सुख-दुःखमा एकनास छ, क्षमाशील छ —”"
+    },
+    "printed": [
+      "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च । निर्ममो निरहङ्कारः समदुःखसुखः क्षमी",
+      "adveṣṭā sarvabhūtānāṃ maitraḥ karuṇa eva ca । nirmamo nirahaṅkāraḥ samaduḥkhasukhaḥ kṣamī"
+    ],
+    "words": [
+      [
+        [
+          "अद्वेष्टा",
+          "adveṣṭā",
+          "not hating",
+          "घृणा गर्दैन",
+          "द्वेष नहीं करता"
+        ],
+        [
+          "सर्वभूतानाम्",
+          "sarvabhūtānām",
+          "of all beings",
+          "कुनै प्राणीलाई",
+          "किसी प्राणी से"
+        ]
+      ],
+      [
+        [
+          "मैत्रः",
+          "maitraḥ",
+          "friendly",
+          "मित्रवत्",
+          "मित्र-भाव वाला"
+        ],
+        [
+          "करुणः",
+          "karuṇaḥ",
+          "compassionate",
+          "दयालु",
+          "करुणा रखता है"
+        ],
+        [
+          "एव",
+          "eva",
+          "indeed",
+          "नै",
+          "ही"
+        ],
+        [
+          "च",
+          "ca",
+          "and",
+          "र",
+          "और"
+        ]
+      ],
+      [
+        [
+          "निर्ममः",
+          "nirmamaḥ",
+          "free from possessiveness",
+          "मेरोपनरहित",
+          "‘मेरा’ भाव से रहित"
+        ],
+        [
+          "निरहङ्कारः",
+          "nirahaṅkāraḥ",
+          "free from ego",
+          "अहंकारबाट मुक्त",
+          "अहंकार से मुक्त"
+        ]
+      ],
+      [
+        [
+          "समदुःखसुखः",
+          "samaduḥkhasukhaḥ",
+          "equal in pleasure and pain",
+          "सुख-दुःखमा समान",
+          "सुख-दुःख में समान"
+        ],
+        [
+          "क्षमी",
+          "kṣamī",
+          "forgiving",
+          "क्षमाशील",
+          "क्षमाशील"
+        ]
+      ]
+    ]
+  },
+  "18.53": {
+    "flow_text": [
+      [
+        "अहङ्कारं बलं दर्पं",
+        "ahaṅkāraṃ balaṃ darpaṃ"
+      ],
+      [
+        "कामं क्रोधं परिग्रहम्",
+        "kāmaṃ krodhaṃ parigraham"
+      ],
+      [
+        "विमुच्य निर्ममः शान्तो",
+        "vimucya nirmamaḥ śānto"
+      ],
+      [
+        "ब्रह्मभूयाय कल्पते",
+        "brahmabhūyāya kalpate"
+      ]
+    ],
+    "lits": {
+      "en": "— free from ego, power, pride, desire, anger and possessiveness, tranquil, no longer claiming 'mine' — such a one becomes fit to become Brahman.",
+      "hi": "— अहंकार, बल, दर्प, काम, क्रोध और संग्रह की आसक्ति को त्यागकर, शान्त, ‘मेरा’ कहना छोड़ने वाला — ऐसा व्यक्ति ब्रह्म होने योग्य हो जाता है।",
+      "ne": "— अहंकार, बल, घमण्ड, कामना, क्रोध र सङ्ग्रहप्रतिको आसक्ति त्यागेर, शान्त, ‘मेरो’ भन्न छोड्ने — यस्तो व्यक्ति ब्रह्म हुन योग्य बन्छ।"
+    },
+    "paras": {
+      "en": "“— freed from ego, force, pride, lust, anger, and grasping, calm and without possessiveness — such a one becomes fit to become Brahman.”",
+      "hi": "“— अहंकार, शक्ति, घमण्ड, चाहत, क्रोध और संग्रह की आसक्ति को तजकर, शान्त और ‘मेरा’ भाव से मुक्त — वह ब्रह्म होने योग्य बनता है।”",
+      "ne": "“अहङ्कार, बलको धाक, घमण्ड, कामना, रिस र लोभ — यी सबै फालेर, शान्त भई ‘मेरो’ भन्न छोडेपछि मान्छे ब्रह्म हुन लायक हुन्छ।”"
+    },
+    "printed": [
+      "अहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहम् । विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते",
+      "ahaṅkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ parigraham । vimucya nirmamaḥ śānto brahmabhūyāya kalpate"
+    ],
+    "words": [
+      [
+        [
+          "अहङ्कारम्",
+          "ahaṅkāram",
+          "ego",
+          "अहंकार",
+          "अहंकार"
+        ],
+        [
+          "बलम्",
+          "balam",
+          "power",
+          "बल",
+          "बल"
+        ],
+        [
+          "दर्पम्",
+          "darpam",
+          "pride",
+          "घमण्ड",
+          "दर्प"
+        ]
+      ],
+      [
+        [
+          "कामम्",
+          "kāmam",
+          "desire",
+          "कामना",
+          "काम"
+        ],
+        [
+          "क्रोधम्",
+          "krodham",
+          "anger",
+          "क्रोध",
+          "क्रोध"
+        ],
+        [
+          "परिग्रहम्",
+          "parigraham",
+          "grasping at possessions",
+          "सङ्ग्रहप्रतिको आसक्ति",
+          "संग्रह की आसक्ति (को)"
+        ]
+      ],
+      [
+        [
+          "विमुच्य",
+          "vimucya",
+          "having freed oneself from",
+          "त्यागेर",
+          "त्यागकर"
+        ],
+        [
+          "निर्ममः",
+          "nirmamaḥ",
+          "without possessiveness",
+          "मेरोपनरहित",
+          "‘मेरा’ भाव से रहित"
+        ],
+        [
+          "शान्तः",
+          "śāntaḥ",
+          "peaceful",
+          "शान्त यस्तो व्यक्ति",
+          "शान्त ऐसा व्यक्ति"
+        ]
+      ],
+      [
+        [
+          "ब्रह्मभूयाय",
+          "brahmabhūyāya",
+          "for becoming Brahman",
+          "ब्रह्म हुन",
+          "ब्रह्म होने के लिए"
+        ],
+        [
+          "कल्पते",
+          "kalpate",
+          "becomes fit",
+          "योग्य बन्छ",
+          "योग्य हो जाता है"
+        ]
+      ]
+    ]
   },
   "2.06": {
-    "printed": [
-      "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः । यानेव हत्वा न जिजीविषामस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
-      "na caitadvidmaḥ kataranno garīyo yadvā jayema yadi vā no jayeyuḥ । yāneva hatvā na jijīviṣāmaste’vasthitāḥ pramukhe dhārtarāṣṭrāḥ"
-    ],
     "flow_text": [
       [
         "न चैतद्विद्मः कतरन्नो गरीयो",
@@ -447,6 +1194,20 @@
         "तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
         "te’vasthitāḥ pramukhe dhārtarāṣṭrāḥ"
       ]
+    ],
+    "lits": {
+      "en": "Nor do we know which is better for us — to conquer them or be conquered. The very sons of Dhṛtarāṣṭra stand before us; killing them, we should not care to live.",
+      "hi": "और हम नहीं जानते कि हमारे लिए क्या अच्छा है — इन्हें जीतना या इनसे पराजित होना। धृतराष्ट्र के ये पुत्र ही हमारे सामने खड़े हैं; इन्हें मारकर हम जीना नहीं चाहेंगे।",
+      "ne": "र हामीलाई थाहा छैन कि हाम्रा निम्ति के राम्रो — तिनलाई जित्नु वा तिनीसँग पराजित हुनु। धृतराष्ट्रका छोराहरू नै हाम्रो अगाडि उभिएका छन्; तिनलाई मारेपछि हामी जिउन चाहँदैनौँ।"
+    },
+    "paras": {
+      "en": "“We cannot even tell which is preferable — victory or defeat. These sons of Dhṛtarāṣṭra stand before us, and after killing them we would not want to live.”",
+      "hi": "“हम यह भी नहीं बता सकते कि विजय अच्छी है या पराजय। धृतराष्ट्र के ये पुत्र हमारे सामने हैं, और इन्हें मारने के बाद हम जीना नहीं चाहेंगे।”",
+      "ne": "“हामीलाई के उत्तम हो भनी छुट्याउन सकिँदैन — विजय वा पराजय। धृतराष्ट्रका यी छोराहरू हाम्रो अगाडि छन्, र तिनलाई मारेपछि हामी बाँच्नै चाहँदैनौँ।”"
+    },
+    "printed": [
+      "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः । यानेव हत्वा न जिजीविषामस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
+      "na caitadvidmaḥ kataranno garīyo yadvā jayema yadi vā no jayeyuḥ । yāneva hatvā na jijīviṣāmaste’vasthitāḥ pramukhe dhārtarāṣṭrāḥ"
     ],
     "words": [
       [
@@ -618,23 +1379,9 @@
           "धृतराष्ट्र के ये पुत्र"
         ]
       ]
-    ],
-    "lits": {
-      "en": "Nor do we know which is better for us — to conquer them or be conquered. The very sons of Dhṛtarāṣṭra stand before us; killing them, we should not care to live.",
-      "ne": "र हामीलाई थाहा छैन कि हाम्रा निम्ति के राम्रो — तिनलाई जित्नु वा तिनीसँग पराजित हुनु। धृतराष्ट्रका छोराहरू नै हाम्रो अगाडि उभिएका छन्; तिनलाई मारेपछि हामी जिउन चाहँदैनौँ।",
-      "hi": "और हम नहीं जानते कि हमारे लिए क्या अच्छा है — इन्हें जीतना या इनसे पराजित होना। धृतराष्ट्र के ये पुत्र ही हमारे सामने खड़े हैं; इन्हें मारकर हम जीना नहीं चाहेंगे।"
-    },
-    "paras": {
-      "en": "“We cannot even tell which is preferable — victory or defeat. These sons of Dhṛtarāṣṭra stand before us, and after killing them we would not want to live.”",
-      "ne": "“हामीलाई के उत्तम हो भनी छुट्याउन सकिँदैन — विजय वा पराजय। धृतराष्ट्रका यी छोराहरू हाम्रो अगाडि छन्, र तिनलाई मारेपछि हामी बाँच्नै चाहँदैनौँ।”",
-      "hi": "“हम यह भी नहीं बता सकते कि विजय अच्छी है या पराजय। धृतराष्ट्र के ये पुत्र हमारे सामने हैं, और इन्हें मारने के बाद हम जीना नहीं चाहेंगे।”"
-    }
+    ]
   },
   "2.09": {
-    "printed": [
-      "सञ्जय उवाच  ।  एवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप  ।  न योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह",
-      "sañjaya uvāca । evamuktvā hṛṣīkeśaṃ guḍākeśaḥ parantapa । na yotsya iti govindamuktvā tūṣṇīṃ babhūva ha"
-    ],
     "flow_text": [
       [
         "सञ्जय उवाच।",
@@ -656,6 +1403,20 @@
         "उक्त्वा तूष्णीं बभूव ह",
         "uktvā tūṣṇīṃ babhūva ha"
       ]
+    ],
+    "lits": {
+      "en": "Sañjaya said: O scorcher of foes, having spoken thus to Hṛṣīkeśa, Arjuna said to Govinda, 'I will not fight' — and fell silent.",
+      "hi": "संजय ने कहा: हे परंतप, हृषीकेश से ऐसा कहकर, अर्जुन ने गोविन्द से कहा, ‘मैं युद्ध नहीं करूँगा’ — और चुप हो गया।",
+      "ne": "सञ्जयले भने: हे शत्रुतापक, हृषीकेशलाई यसरी भनेर, अर्जुनले गोविन्दलाई ‘म लड्नेछैनँ’ भने — र मौन भए।"
+    },
+    "paras": {
+      "en": "Sañjaya tells the king: “After telling Kṛṣṇa he would not fight, Arjuna, the enemy-subduer, fell silent.”",
+      "hi": "संजय राजा से कहते हैं: “कृष्ण से युद्ध न करने की बात कहकर, शत्रुतापक अर्जुन मौन हो गए।”",
+      "ne": "सञ्जय राजालाई भन्छन्: “कृष्णलाई युद्ध नगर्ने कुरा भनिसकेपछि, शत्रुतापक अर्जुन मौन भए।”"
+    },
+    "printed": [
+      "सञ्जय उवाच  ।  एवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप  ।  न योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह",
+      "sañjaya uvāca । evamuktvā hṛṣīkeśaṃ guḍākeśaḥ parantapa । na yotsya iti govindamuktvā tūṣṇīṃ babhūva ha"
     ],
     "words": [
       [
@@ -773,23 +1534,9 @@
           "ही"
         ]
       ]
-    ],
-    "lits": {
-      "en": "Sañjaya said: O scorcher of foes, having spoken thus to Hṛṣīkeśa, Arjuna said to Govinda, 'I will not fight' — and fell silent.",
-      "ne": "सञ्जयले भने: हे शत्रुतापक, हृषीकेशलाई यसरी भनेर, अर्जुनले गोविन्दलाई ‘म लड्नेछैनँ’ भने — र मौन भए।",
-      "hi": "संजय ने कहा: हे परंतप, हृषीकेश से ऐसा कहकर, अर्जुन ने गोविन्द से कहा, ‘मैं युद्ध नहीं करूँगा’ — और चुप हो गया।"
-    },
-    "paras": {
-      "en": "Sañjaya tells the king: “After telling Kṛṣṇa he would not fight, Arjuna, the enemy-subduer, fell silent.”",
-      "ne": "सञ्जय राजालाई भन्छन्: “कृष्णलाई युद्ध नगर्ने कुरा भनिसकेपछि, शत्रुतापक अर्जुन मौन भए।”",
-      "hi": "संजय राजा से कहते हैं: “कृष्ण से युद्ध न करने की बात कहकर, शत्रुतापक अर्जुन मौन हो गए।”"
-    }
+    ]
   },
   "2.71": {
-    "printed": [
-      "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः  ।  निर्ममो निरहङ्कारः स शान्तिमधिगच्छति",
-      "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ । nirmamo nirahaṅkāraḥ sa śāntimadhigacchati"
-    ],
     "flow_text": [
       [
         "विहाय कामान्यः सर्वान्",
@@ -807,6 +1554,20 @@
         "स शान्तिमधिगच्छति",
         "sa śāntimadhigacchati"
       ]
+    ],
+    "lits": {
+      "en": "The man who casts off all desires and moves without longing, without possessiveness, without ego — that one attains peace.",
+      "hi": "जो पुरुष सब कामनाओं को त्यागकर निःस्पृह, ‘मेरा’ भाव से रहित और निरहंकार होकर विचरता है — वह शान्ति को प्राप्त होता है।",
+      "ne": "जसले सबै कामनाहरू त्यागेर निःस्पृह, मेरोपनरहित र निरहंकार भएर विचरण गर्छ — त्यो मानिसले शान्ति प्राप्त गर्छ।"
+    },
+    "paras": {
+      "en": "“The person who lets go of every desire and lives free from longing, possessiveness, and ego — that one finds peace.”",
+      "hi": "“जो सभी कामनाएँ छोड़कर निःस्पृह, ‘मेरा’ भाव से रहित और अहंकार-रहित होकर जीवन बिताता है — वह शान्ति पाता है।”",
+      "ne": "“जसले सबै कामना त्यागेर निःस्पृह, मेरोपनरहित र अहंकाररहित भएर जीवन बिताउँछ — उसले शान्ति पाउँछ।”"
+    },
+    "printed": [
+      "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः  ।  निर्ममो निरहङ्कारः स शान्तिमधिगच्छति",
+      "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ । nirmamo nirahaṅkāraḥ sa śāntimadhigacchati"
     ],
     "words": [
       [
@@ -901,23 +1662,9 @@
           "प्राप्त करता है"
         ]
       ]
-    ],
-    "lits": {
-      "en": "The man who casts off all desires and moves without longing, without possessiveness, without ego — that one attains peace.",
-      "ne": "जसले सबै कामनाहरू त्यागेर निःस्पृह, मेरोपनरहित र निरहंकार भएर विचरण गर्छ — त्यो मानिसले शान्ति प्राप्त गर्छ।",
-      "hi": "जो पुरुष सब कामनाओं को त्यागकर निःस्पृह, ‘मेरा’ भाव से रहित और निरहंकार होकर विचरता है — वह शान्ति को प्राप्त होता है।"
-    },
-    "paras": {
-      "en": "“The person who lets go of every desire and lives free from longing, possessiveness, and ego — that one finds peace.”",
-      "ne": "“जसले सबै कामना त्यागेर निःस्पृह, मेरोपनरहित र अहंकाररहित भएर जीवन बिताउँछ — उसले शान्ति पाउँछ।”",
-      "hi": "“जो सभी कामनाएँ छोड़कर निःस्पृह, ‘मेरा’ भाव से रहित और अहंकार-रहित होकर जीवन बिताता है — वह शान्ति पाता है।”"
-    }
+    ]
   },
   "3.30": {
-    "printed": [
-      "मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः",
-      "mayi sarvāṇi karmāṇi sannyasyādhyātmacetasā । nirāśīrnirmamo bhūtvā yudhyasva vigatajvaraḥ"
-    ],
     "flow_text": [
       [
         "मयि सर्वाणि कर्माणि",
@@ -935,6 +1682,20 @@
         "युध्यस्व विगतज्वरः",
         "yudhyasva vigatajvaraḥ"
       ]
+    ],
+    "lits": {
+      "en": "Renouncing all actions in me, with the mind fixed on the Self, being free from desire and from possessiveness, fight — free from fever.",
+      "hi": "सब कर्मों को मुझमें अर्पण कर, मन को आत्मा में स्थिर कर, आशा और ‘मेरा’ भाव से रहित होकर, सन्ताप-रहित होकर युद्ध कर।",
+      "ne": "सबै कर्महरू ममा अर्पण गरेर, मनलाई आत्मामा स्थिर गरेर, आशा र मेरोपनरहित भएर, सन्तापरहित भई लड।"
+    },
+    "paras": {
+      "en": "“Offer every action to me, keep the mind on the Self, drop all craving and possessiveness — and fight without agitation.”",
+      "hi": "“हर कर्म मुझे अर्पण कर, मन को आत्मा पर रख, सब लालसा और ममता छोड़ — और सन्ताप-रहित होकर युद्ध कर।”",
+      "ne": "“हरेक कर्म मलाई अर्पण गर, मन आत्मामा राख, सबै लालसा र मेरोपन त्याग — र सन्तापरहित भई युद्ध गर।”"
+    },
+    "printed": [
+      "मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः",
+      "mayi sarvāṇi karmāṇi sannyasyādhyātmacetasā । nirāśīrnirmamo bhūtvā yudhyasva vigatajvaraḥ"
     ],
     "words": [
       [
@@ -1029,23 +1790,9 @@
           "सन्ताप"
         ]
       ]
-    ],
-    "lits": {
-      "en": "Renouncing all actions in me, with the mind fixed on the Self, being free from desire and from possessiveness, fight — free from fever.",
-      "ne": "सबै कर्महरू ममा अर्पण गरेर, मनलाई आत्मामा स्थिर गरेर, आशा र मेरोपनरहित भएर, सन्तापरहित भई लड।",
-      "hi": "सब कर्मों को मुझमें अर्पण कर, मन को आत्मा में स्थिर कर, आशा और ‘मेरा’ भाव से रहित होकर, सन्ताप-रहित होकर युद्ध कर।"
-    },
-    "paras": {
-      "en": "“Offer every action to me, keep the mind on the Self, drop all craving and possessiveness — and fight without agitation.”",
-      "ne": "“हरेक कर्म मलाई अर्पण गर, मन आत्मामा राख, सबै लालसा र मेरोपन त्याग — र सन्तापरहित भई युद्ध गर।”",
-      "hi": "“हर कर्म मुझे अर्पण कर, मन को आत्मा पर रख, सब लालसा और ममता छोड़ — और सन्ताप-रहित होकर युद्ध कर।”"
-    }
+    ]
   },
   "4.28": {
-    "printed": [
-      "द्रव्ययज्ञास्तपोयज्ञा योगयज्ञास्तथापरे । स्वाध्यायज्ञानयज्ञाश्च यतयः संशितव्रताः",
-      "dravyayajñāstapoyajñā yogayajñāstathāpare । svādhyāyajñānayajñāśca yatayaḥ saṃśitavratāḥ"
-    ],
     "flow_text": [
       [
         "द्रव्ययज्ञास्तपोयज्ञा",
@@ -1063,6 +1810,20 @@
         "यतयः संशितव्रताः",
         "yatayaḥ saṃśitavratāḥ"
       ]
+    ],
+    "lits": {
+      "en": "Others perform the sacrifices of wealth, austerity, yoga, and scriptural study and knowledge — ascetics of firm vows.",
+      "hi": "अन्य लोग द्रव्य-यज्ञ, तपस्या-यज्ञ, योग-यज्ञ और स्वाध्याय तथा ज्ञान-यज्ञ करते हैं — दृढ़ व्रत वाले तपस्वी।",
+      "ne": "अरूहरू द्रव्य-यज्ञ, तपस्या-यज्ञ, योग-यज्ञ र स्वाध्याय तथा ज्ञान-यज्ञ गर्छन् — दृढ व्रत भएका तपस्वीहरू।"
+    },
+    "paras": {
+      "en": "“Some sacrifice by giving wealth, by austerities, by yoga, and through scriptural learning and knowledge — all are seekers steadfast in their vows.”",
+      "hi": "“अन्य लोग धन-दान, तप, योग, शास्त्र-अध्ययन और ज्ञान से यज्ञ करते हैं — सब अपने व्रत में दृढ़ साधक हैं।”",
+      "ne": "“अरूले धन दान गरेर, तपस्या, योग, शास्त्र अध्ययन र ज्ञानद्वारा यज्ञ गर्छन् — यी सबै आफ्नो व्रतमा दृढ साधक हुन्।”"
+    },
+    "printed": [
+      "द्रव्ययज्ञास्तपोयज्ञा योगयज्ञास्तथापरे । स्वाध्यायज्ञानयज्ञाश्च यतयः संशितव्रताः",
+      "dravyayajñāstapoyajñā yogayajñāstathāpare । svādhyāyajñānayajñāśca yatayaḥ saṃśitavratāḥ"
     ],
     "words": [
       [
@@ -1178,23 +1939,9 @@
           "व्रत (के)"
         ]
       ]
-    ],
-    "lits": {
-      "en": "Others perform the sacrifices of wealth, austerity, yoga, and scriptural study and knowledge — ascetics of firm vows.",
-      "ne": "अरूहरू द्रव्य-यज्ञ, तपस्या-यज्ञ, योग-यज्ञ र स्वाध्याय तथा ज्ञान-यज्ञ गर्छन् — दृढ व्रत भएका तपस्वीहरू।",
-      "hi": "अन्य लोग द्रव्य-यज्ञ, तपस्या-यज्ञ, योग-यज्ञ और स्वाध्याय तथा ज्ञान-यज्ञ करते हैं — दृढ़ व्रत वाले तपस्वी।"
-    },
-    "paras": {
-      "en": "“Some sacrifice by giving wealth, by austerities, by yoga, and through scriptural learning and knowledge — all are seekers steadfast in their vows.”",
-      "ne": "“अरूले धन दान गरेर, तपस्या, योग, शास्त्र अध्ययन र ज्ञानद्वारा यज्ञ गर्छन् — यी सबै आफ्नो व्रतमा दृढ साधक हुन्।”",
-      "hi": "“अन्य लोग धन-दान, तप, योग, शास्त्र-अध्ययन और ज्ञान से यज्ञ करते हैं — सब अपने व्रत में दृढ़ साधक हैं।”"
-    }
+    ]
   },
   "6.09": {
-    "printed": [
-      "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु । साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते",
-      "suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu । sādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate"
-    ],
     "flow_text": [
       [
         "सुहृन्मित्रार्युदासीन",
@@ -1212,6 +1959,20 @@
         "समबुद्धिर्विशिष्यते",
         "samabuddhirviśiṣyate"
       ]
+    ],
+    "lits": {
+      "en": "He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels.",
+      "hi": "जो हितैषी, मित्र, शत्रु, उदासीन, मध्यस्थ, जिनसे घृणा की जाती है, बंधु-बांधव, सज्जन और पापी — सबके प्रति समान है, वही श्रेष्ठ है।",
+      "ne": "जो हितैषी, मित्र, शत्रु, उदासीन, मध्यस्थ, घृणा गरिएका व्यक्ति, नातेदार, सज्जन र पापी — सबैप्रति समान छ, ऊ नै श्रेष्ठ हुन्छ।"
+    },
+    "paras": {
+      "en": "“Equal toward well-wishers, friends and enemies, the indifferent, the neutral, those who are hated, kin, the righteous and the unrighteous — such a one stands highest.”",
+      "hi": "“हितैषी, मित्र और शत्रु, उदासीन और मध्यस्थ, जिनसे द्वेष किया जाता है, संबंधियों, सदाचारी और दुराचारी — सबको समान देखने वाला ऐसा व्यक्ति सबसे ऊँचा है।”",
+      "ne": "“हितैषी, मित्र र शत्रु, उदासीन र मध्यस्थ, घृणा गरिएका व्यक्ति, आफन्त, सदाचारी र दुराचारी — सबैलाई समान हेर्ने यस्तो व्यक्ति सबैभन्दा उच्च हुन्छ।”"
+    },
+    "printed": [
+      "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु । साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते",
+      "suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu । sādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate"
     ],
     "words": [
       [
@@ -1313,23 +2074,9 @@
           "श्रेष्ठ है"
         ]
       ]
-    ],
-    "lits": {
-      "en": "He who is the same toward well-wishers, friends, foes, the indifferent, neutrals, those hated, kinsmen, the righteous and even sinners — he excels.",
-      "ne": "जो हितैषी, मित्र, शत्रु, उदासीन, मध्यस्थ, घृणा गरिएका व्यक्ति, नातेदार, सज्जन र पापी — सबैप्रति समान छ, ऊ नै श्रेष्ठ हुन्छ।",
-      "hi": "जो हितैषी, मित्र, शत्रु, उदासीन, मध्यस्थ, जिनसे घृणा की जाती है, बंधु-बांधव, सज्जन और पापी — सबके प्रति समान है, वही श्रेष्ठ है।"
-    },
-    "paras": {
-      "en": "“Equal toward well-wishers, friends and enemies, the indifferent, the neutral, those who are hated, kin, the righteous and the unrighteous — such a one stands highest.”",
-      "ne": "“हितैषी, मित्र र शत्रु, उदासीन र मध्यस्थ, घृणा गरिएका व्यक्ति, आफन्त, सदाचारी र दुराचारी — सबैलाई समान हेर्ने यस्तो व्यक्ति सबैभन्दा उच्च हुन्छ।”",
-      "hi": "“हितैषी, मित्र और शत्रु, उदासीन और मध्यस्थ, जिनसे द्वेष किया जाता है, संबंधियों, सदाचारी और दुराचारी — सबको समान देखने वाला ऐसा व्यक्ति सबसे ऊँचा है।”"
-    }
+    ]
   },
   "6.19": {
-    "printed": [
-      "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । योगिनो यतचित्तस्य युञ्जतो योगमात्मनः",
-      "yathā dīpo nivātastho neṅgate sopamā smṛtā । yogino yatacittasya yuñjato yogamātmanaḥ"
-    ],
     "flow_text": [
       [
         "यथा दीपो निवातस्थो",
@@ -1347,6 +2094,20 @@
         "युञ्जतो योगमात्मनः",
         "yuñjato yogamātmanaḥ"
       ]
+    ],
+    "lits": {
+      "en": "As a lamp placed in a windless spot does not flicker — this simile is declared of a yogi of controlled mind, practising yoga of the Self.",
+      "hi": "जैसे हवा रहित स्थान में रखा दीपक नहीं डगमगाता — ऐसा ही संयत मन वाले, आत्म-योग का अभ्यास करने वाले योगी का दृष्टान्त कहा गया है।",
+      "ne": "जसरी हावा नभएको ठाउँमा राखिएको बत्ती चलमलाउँदैन — संयत मनको, आत्मयोगको अभ्यास गर्ने योगीको यही उपमा भनिएको छ।"
+    },
+    "paras": {
+      "en": "“Like a lamp in a windless place that never flickers — so is the yogi whose mind is stilled in the Self.”",
+      "hi": "“जैसे हवा न लगने वाले स्थान का दीपक कभी नहीं डगमगाता — वैसा ही होता है आत्मा में शान्त मन वाला योगी।”",
+      "ne": "“हावा नलाग्ने ठाउँको बत्ती कहिल्यै चलमलाउँदैन — त्यस्तै हुन्छ आत्मामा शान्त मन भएको योगी।”"
+    },
+    "printed": [
+      "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । योगिनो यतचित्तस्य युञ्जतो योगमात्मनः",
+      "yathā dīpo nivātastho neṅgate sopamā smṛtā । yogino yatacittasya yuñjato yogamātmanaḥ"
     ],
     "words": [
       [
@@ -1448,23 +2209,9 @@
           "आत्मा का"
         ]
       ]
-    ],
-    "lits": {
-      "en": "As a lamp placed in a windless spot does not flicker — this simile is declared of a yogi of controlled mind, practising yoga of the Self.",
-      "ne": "जसरी हावा नभएको ठाउँमा राखिएको बत्ती चलमलाउँदैन — संयत मनको, आत्मयोगको अभ्यास गर्ने योगीको यही उपमा भनिएको छ।",
-      "hi": "जैसे हवा रहित स्थान में रखा दीपक नहीं डगमगाता — ऐसा ही संयत मन वाले, आत्म-योग का अभ्यास करने वाले योगी का दृष्टान्त कहा गया है।"
-    },
-    "paras": {
-      "en": "“Like a lamp in a windless place that never flickers — so is the yogi whose mind is stilled in the Self.”",
-      "ne": "“हावा नलाग्ने ठाउँको बत्ती कहिल्यै चलमलाउँदैन — त्यस्तै हुन्छ आत्मामा शान्त मन भएको योगी।”",
-      "hi": "“जैसे हवा न लगने वाले स्थान का दीपक कभी नहीं डगमगाता — वैसा ही होता है आत्मा में शान्त मन वाला योगी।”"
-    }
+    ]
   },
   "6.29": {
-    "printed": [
-      "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः",
-      "sarvabhūtasthamātmānaṃ sarvabhūtāni cātmani । īkṣate yogayuktātmā sarvatra samadarśanaḥ"
-    ],
     "flow_text": [
       [
         "सर्वभूतस्थमात्मानं",
@@ -1482,6 +2229,20 @@
         "सर्वत्र समदर्शनः",
         "sarvatra samadarśanaḥ"
       ]
+    ],
+    "lits": {
+      "en": "The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self.",
+      "hi": "योग में मन लगाए हुए, सर्वत्र समान दृष्टि वाला व्यक्ति आत्मा को सब प्राणियों में और सब प्राणियों को आत्मा में देखता है।",
+      "ne": "योगमा मन जोडिएको, सर्वत्र समान दृष्टि राख्ने व्यक्तिले सबै प्राणीमा आत्मा र आत्मामा सबै प्राणी देख्छ।"
+    },
+    "paras": {
+      "en": "“For the yogi absorbed in practice, no creature stands outside the Self, nor is the Self absent from any creature: his vision makes no distinction.”",
+      "hi": "“योगाभ्यास में एकाग्र योगी के लिए कोई जीव आत्मा से बाहर नहीं, न किसी जीव में आत्मा का अभाव है; उसकी निगाह में भेद नहीं रहता।”",
+      "ne": "“योगाभ्यासमा एकाग्र योगीका लागि कुनै जीव आत्माबाहिर छैन, न कुनै जीवमा आत्माको अभाव छ; उसको नजरमा भेद रहँदैन।”"
+    },
+    "printed": [
+      "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः",
+      "sarvabhūtasthamātmānaṃ sarvabhūtāni cātmani । īkṣate yogayuktātmā sarvatra samadarśanaḥ"
     ],
     "words": [
       [
@@ -1555,23 +2316,9 @@
           "समान दृष्टि वाला व्यक्ति"
         ]
       ]
-    ],
-    "lits": {
-      "en": "The one whose mind is united in yoga, seeing equally everywhere, sees the Self dwelling in all beings and all beings in the Self.",
-      "ne": "योगमा मन जोडिएको, सर्वत्र समान दृष्टि राख्ने व्यक्तिले सबै प्राणीमा आत्मा र आत्मामा सबै प्राणी देख्छ।",
-      "hi": "योग में मन लगाए हुए, सर्वत्र समान दृष्टि वाला व्यक्ति आत्मा को सब प्राणियों में और सब प्राणियों को आत्मा में देखता है।"
-    },
-    "paras": {
-      "en": "“For the yogi absorbed in practice, no creature stands outside the Self, nor is the Self absent from any creature: his vision makes no distinction.”",
-      "ne": "“योगाभ्यासमा एकाग्र योगीका लागि कुनै जीव आत्माबाहिर छैन, न कुनै जीवमा आत्माको अभाव छ; उसको नजरमा भेद रहँदैन।”",
-      "hi": "“योगाभ्यास में एकाग्र योगी के लिए कोई जीव आत्मा से बाहर नहीं, न किसी जीव में आत्मा का अभाव है; उसकी निगाह में भेद नहीं रहता।”"
-    }
+    ]
   },
   "9.16": {
-    "printed": [
-      "अहं क्रतुरहं यज्ञः स्वधाहमहमौषधम् । मन्त्रोऽहमहमेवाज्यमहमग्निरहं हुतम्",
-      "ahaṃ kraturahaṃ yajñaḥ svadhāhamahamauṣadham । mantro’hamahamevājyamahamagnirahaṃ hutam"
-    ],
     "flow_text": [
       [
         "अहं क्रतुरहं यज्ञः",
@@ -1589,6 +2336,20 @@
         "अहमग्निरहं हुतम्",
         "ahamagnirahaṃ hutam"
       ]
+    ],
+    "lits": {
+      "en": "I am the rite, I am the sacrifice, I am the oblation to the ancestors, I am the herb; I am the mantra, I am the butter, I am the fire, I am the offering.",
+      "hi": "मैं श्रौत कर्म हूँ, मैं यज्ञ हूँ, मैं पितरों को दी जाने वाली स्वधा हूँ, मैं औषधि हूँ; मैं मन्त्र हूँ, मैं घी हूँ, मैं अग्नि हूँ, मैं आहुति हूँ।",
+      "ne": "म श्रौत कर्म हुँ, म यज्ञ हुँ, म पितृलाई दिइने स्वधा हुँ, म औषधि हुँ; म मन्त्र हुँ, म घिउ हुँ, म अग्नि हुँ, म आहुति हुँ।"
+    },
+    "paras": {
+      "en": "“I am the ritual, the sacrifice, the ancestral oblation, the herb, the mantra, the ghee, the fire, and what is offered into it.”",
+      "hi": "“मैं अनुष्ठान, यज्ञ, पितृ-तर्पण, औषधि, मन्त्र, घी, अग्नि और उसमें चढ़ाई आहुति — सब हूँ।”",
+      "ne": "“म अनुष्ठान, अर्पण, पितृ-तर्पण, औषधि, मन्त्र, घिउ, आगो र आहुति — सबै हुँ।”"
+    },
+    "printed": [
+      "अहं क्रतुरहं यज्ञः स्वधाहमहमौषधम् । मन्त्रोऽहमहमेवाज्यमहमग्निरहं हुतम्",
+      "ahaṃ kraturahaṃ yajñaḥ svadhāhamahamauṣadham । mantro’hamahamevājyamahamagnirahaṃ hutam"
     ],
     "words": [
       [
@@ -1718,23 +2479,9 @@
           "आहुति"
         ]
       ]
-    ],
-    "lits": {
-      "en": "I am the rite, I am the sacrifice, I am the oblation to the ancestors, I am the herb; I am the mantra, I am the butter, I am the fire, I am the offering.",
-      "ne": "म श्रौत कर्म हुँ, म यज्ञ हुँ, म पितृलाई दिइने स्वधा हुँ, म औषधि हुँ; म मन्त्र हुँ, म घिउ हुँ, म अग्नि हुँ, म आहुति हुँ।",
-      "hi": "मैं श्रौत कर्म हूँ, मैं यज्ञ हूँ, मैं पितरों को दी जाने वाली स्वधा हूँ, मैं औषधि हूँ; मैं मन्त्र हूँ, मैं घी हूँ, मैं अग्नि हूँ, मैं आहुति हूँ।"
-    },
-    "paras": {
-      "en": "“I am the ritual, the sacrifice, the ancestral oblation, the herb, the mantra, the ghee, the fire, and what is offered into it.”",
-      "ne": "“म अनुष्ठान, अर्पण, पितृ-तर्पण, औषधि, मन्त्र, घिउ, आगो र आहुति — सबै हुँ।”",
-      "hi": "“मैं अनुष्ठान, यज्ञ, पितृ-तर्पण, औषधि, मन्त्र, घी, अग्नि और उसमें चढ़ाई आहुति — सब हूँ।”"
-    }
+    ]
   },
   "9.34": {
-    "printed": [
-      "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु । मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः",
-      "manmanā bhava madbhakto madyājī māṃ namaskuru । māmevaiṣyasi yuktvaivamātmānaṃ matparāyaṇaḥ"
-    ],
     "flow_text": [
       [
         "मन्मना भव मद्भक्तो",
@@ -1752,6 +2499,20 @@
         "आत्मानं मत्परायणः",
         "ātmānaṃ matparāyaṇaḥ"
       ]
+    ],
+    "lits": {
+      "en": "Fix your mind on me, be my devotee, offer to me, bow to me — thus yoking the self to me, intent on me, you shall surely come to me.",
+      "hi": "मन मुझ में लगा, मेरा भक्त बन, मुझे अर्पण कर, मुझे प्रणाम कर — इस प्रकार आत्मा को मुझ में युक्त करके, मुझ में ही तत्पर होकर, तू निश्चय ही मुझे प्राप्त होगा।",
+      "ne": "मन ममा लगाऊ, मेरो भक्त बन, मलाई अर्पण गर, मलाई नमस्कार गर — यसरी आत्मालाई ममा युक्त गरेर, ममै तत्पर भएर, तिमी निश्चय मकहाँ आउनेछौ।"
+    },
+    "paras": {
+      "en": "“Fix your thought on me, be my devotee, worship me, bow to me — devoted wholly to me, you will surely reach me.”",
+      "hi": "“मन मुझ पर रख, मेरा भक्त बन, मेरी पूजा कर, मुझे प्रणाम कर — पूर्ण रूप से मुझ में समर्पित होकर, तू निश्चय मुझ तक पहुँचेगा।”",
+      "ne": "“मन ममा राख, मेरो भक्त बन, मेरो पूजा गर, मलाई नमस्कार गर — पूर्ण रूपमा ममै समर्पित भएर, तिमी निश्चय मकहाँ पुग्नेछौ।”"
+    },
+    "printed": [
+      "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु । मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः",
+      "manmanā bhava madbhakto madyājī māṃ namaskuru । māmevaiṣyasi yuktvaivamātmānaṃ matparāyaṇaḥ"
     ],
     "words": [
       [
@@ -1853,767 +2614,6 @@
           "मुझ में तत्पर"
         ]
       ]
-    ],
-    "lits": {
-      "en": "Fix your mind on me, be my devotee, offer to me, bow to me — thus yoking the self to me, intent on me, you shall surely come to me.",
-      "ne": "मन ममा लगाऊ, मेरो भक्त बन, मलाई अर्पण गर, मलाई नमस्कार गर — यसरी आत्मालाई ममा युक्त गरेर, ममै तत्पर भएर, तिमी निश्चय मकहाँ आउनेछौ।",
-      "hi": "मन मुझ में लगा, मेरा भक्त बन, मुझे अर्पण कर, मुझे प्रणाम कर — इस प्रकार आत्मा को मुझ में युक्त करके, मुझ में ही तत्पर होकर, तू निश्चय ही मुझे प्राप्त होगा।"
-    },
-    "paras": {
-      "en": "“Fix your thought on me, be my devotee, worship me, bow to me — devoted wholly to me, you will surely reach me.”",
-      "ne": "“मन ममा राख, मेरो भक्त बन, मेरो पूजा गर, मलाई नमस्कार गर — पूर्ण रूपमा ममै समर्पित भएर, तिमी निश्चय मकहाँ पुग्नेछौ।”",
-      "hi": "“मन मुझ पर रख, मेरा भक्त बन, मेरी पूजा कर, मुझे प्रणाम कर — पूर्ण रूप से मुझ में समर्पित होकर, तू निश्चय मुझ तक पहुँचेगा।”"
-    }
-  },
-  "11.12": {
-    "printed": [
-      "दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता । यदि भाः सदृशी सा स्याद्भासस्तस्य महात्मनः",
-      "divi sūryasahasrasya bhavedyugapadutthitā । yadi bhāḥ sadṛśī sā syādbhāsastasya mahātmanaḥ"
-    ],
-    "flow_text": [
-      [
-        "दिवि सूर्यसहस्रस्य",
-        "divi sūryasahasrasya"
-      ],
-      [
-        "भवेद्युगपदुत्थिता",
-        "bhavedyugapadutthitā"
-      ],
-      [
-        "यदि भाः सदृशी सा स्याद्",
-        "yadi bhāḥ sadṛśī sā syād"
-      ],
-      [
-        "भासस्तस्य महात्मनः",
-        "bhāsastasya mahātmanaḥ"
-      ]
-    ],
-    "words": [
-      [
-        [
-          "दिवि",
-          "divi",
-          "in the sky",
-          "आकाशमा",
-          "आकाश में"
-        ],
-        [
-          "सूर्यसहस्रस्य",
-          "sūryasahasrasya",
-          "of a thousand suns",
-          "हजार सूर्यको",
-          "हज़ार सूर्यों का"
-        ]
-      ],
-      [
-        [
-          "भवेत्",
-          "bhavet",
-          "would be",
-          "हुन्थ्यो",
-          "हो"
-        ],
-        [
-          "युगपत्",
-          "yugapat",
-          "simultaneously",
-          "एकै पटक",
-          "एक साथ"
-        ],
-        [
-          "उत्थिता",
-          "utthitā",
-          "arisen",
-          "उदायो",
-          "उदित"
-        ]
-      ],
-      [
-        [
-          "यदि",
-          "yadi",
-          "if",
-          "यदि",
-          "यदि"
-        ],
-        [
-          "भाः",
-          "bhāḥ",
-          "the splendour",
-          "तेज",
-          "तेज"
-        ],
-        [
-          "सदृशी",
-          "sadṛśī",
-          "similar",
-          "मिल्दोजुल्दो",
-          "समान"
-        ],
-        [
-          "सा",
-          "sā",
-          "that",
-          "त्यो",
-          "वह"
-        ],
-        [
-          "स्यात्",
-          "syāt",
-          "would be",
-          "होला",
-          "हो"
-        ]
-      ],
-      [
-        [
-          "भासः",
-          "bhāsaḥ",
-          "the splendour",
-          "तेज (सँग)",
-          "तेज"
-        ],
-        [
-          "तस्य",
-          "tasya",
-          "of that",
-          "त्यस",
-          "उस"
-        ],
-        [
-          "महात्मनः",
-          "mahātmanaḥ",
-          "great being",
-          "महात्माको",
-          "महात्मा का"
-        ]
-      ]
-    ],
-    "lits": {
-      "en": "If the splendour of a thousand suns were to rise at once in the sky, it might resemble the splendour of that great being.",
-      "ne": "यदि आकाशमा एकै पटक हजार सूर्यको तेज उदायो भने, त्यो त्यस महात्माको तेजसँग मिल्दोजुल्दो हुन सक्ला।",
-      "hi": "यदि आकाश में एक साथ हज़ार सूर्यों का तेज उदित हो, तो वह उस महात्मा के तेज के समान हो सकता है।"
-    },
-    "paras": {
-      "en": "“Imagine a thousand suns blazing together: their light might offer a likeness of the radiance of that mighty form.”",
-      "ne": "“हजार सूर्य एकसाथ बलेको कल्पना गर: तिनको ज्योतिले त्यो विराट् रूपको कान्तिको झल्को दिन सक्ला।”",
-      "hi": "“कल्पना करो कि हज़ार सूर्य एकसाथ चमक उठें: उनकी रोशनी शायद उस विराट् रूप की आभा की एक झलक दे सके।”"
-    }
-  },
-  "11.44": {
-    "printed": [
-      "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम् । पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम्",
-      "tasmātpraṇamya praṇidhāya kāyaṃ prasādaye tvāmahamīśamīḍyam । piteva putrasya sakheva sakhyuḥ priyaḥ priyāyārhasi deva soḍhum"
-    ],
-    "flow_text": [
-      [
-        "तस्मात्प्रणम्य प्रणिधाय कायं",
-        "tasmātpraṇamya praṇidhāya kāyaṃ"
-      ],
-      [
-        "प्रसादये त्वामहमीशमीड्यम्",
-        "prasādaye tvāmahamīśamīḍyam"
-      ],
-      [
-        "पितेव पुत्रस्य सखेव सख्युः",
-        "piteva putrasya sakheva sakhyuḥ"
-      ],
-      [
-        "प्रियः प्रियायार्हसि देव सोढुम्",
-        "priyaḥ priyāyārhasi deva soḍhum"
-      ]
-    ],
-    "words": [
-      [
-        [
-          "तस्मात्",
-          "tasmāt",
-          "therefore",
-          "त्यसैले",
-          "इसलिए"
-        ],
-        [
-          "प्रणम्य",
-          "praṇamya",
-          "having bowed",
-          "प्रणाम गरेर",
-          "प्रणाम करके"
-        ],
-        [
-          "प्रणिधाय",
-          "praṇidhāya",
-          "having prostrated",
-          "पसारेर",
-          "पसारकर"
-        ],
-        [
-          "कायम्",
-          "kāyam",
-          "the body",
-          "शरीर",
-          "शरीर"
-        ]
-      ],
-      [
-        [
-          "प्रसादये",
-          "prasādaye",
-          "I beg the grace",
-          "कृपा माग्छु",
-          "कृपा की याचना करता हूँ"
-        ],
-        [
-          "त्वाम्",
-          "tvām",
-          "of you",
-          "तपाईंलाई",
-          "आपको"
-        ],
-        [
-          "अहम्",
-          "aham",
-          "I",
-          "म",
-          "मैं"
-        ],
-        [
-          "ईशम्",
-          "īśam",
-          "the Lord",
-          "प्रभु",
-          "प्रभु"
-        ],
-        [
-          "ईड्यम्",
-          "īḍyam",
-          "worthy of praise",
-          "पूजनीय",
-          "पूजनीय"
-        ]
-      ],
-      [
-        [
-          "पिता",
-          "pitā",
-          "a father",
-          "पिता (ले)",
-          "पिता"
-        ],
-        [
-          "इव",
-          "iva",
-          "like",
-          "जसरी",
-          "जैसे"
-        ],
-        [
-          "पुत्रस्य",
-          "putrasya",
-          "of a son",
-          "छोराको",
-          "पुत्र का"
-        ],
-        [
-          "सखा",
-          "sakhā",
-          "a friend",
-          "मित्र (ले)",
-          "मित्र"
-        ],
-        [
-          "इव",
-          "iva",
-          "like",
-          "जसरी",
-          "जैसे"
-        ],
-        [
-          "सख्युः",
-          "sakhyuḥ",
-          "of a friend",
-          "मित्रको",
-          "मित्र का"
-        ]
-      ],
-      [
-        [
-          "प्रियः",
-          "priyaḥ",
-          "a lover",
-          "प्रेमी (ले)",
-          "प्रेमी"
-        ],
-        [
-          "प्रियायाः",
-          "priyāyāḥ",
-          "of the beloved",
-          "प्रियतमाको",
-          "प्रियतमा का"
-        ],
-        [
-          "अर्हसि",
-          "arhasi",
-          "you should",
-          "योग्य हुनुहुन्छ",
-          "योग्य हैं"
-        ],
-        [
-          "देव",
-          "deva",
-          "O God",
-          "हे देवता",
-          "हे देव"
-        ],
-        [
-          "सोढुम्",
-          "soḍhum",
-          "to forgive",
-          "क्षमा गर्नुहोस्",
-          "क्षमा कीजिए"
-        ]
-      ]
-    ],
-    "lits": {
-      "en": "Therefore, bowing and prostrating my body, I implore you, the adorable Lord, to forgive me as a father forgives his son, a friend his friend, and a lover his beloved, O God.",
-      "ne": "त्यसैले प्रणाम गरेर र शरीर पसारेर म तपाईं पूजनीय प्रभुको कृपा माग्छु; जसरी पिताले छोरालाई, मित्रले मित्रलाई, प्रेमीले आफ्नी प्रियतमालाई क्षमा गर्छ — त्यसरी नै मलाई क्षमा गर्नुहोस्, हे देवता।",
-      "hi": "इसलिए प्रणाम करके और शरीर पसारकर मैं आप पूजनीय प्रभु से कृपा की याचना करता हूँ; जैसे पिता पुत्र को, मित्र मित्र को, प्रेमी अपनी प्रियतमा को क्षमा करता है — वैसे ही मुझे क्षमा कीजिए, हे देव।"
-    },
-    "paras": {
-      "en": "“So I bow low before you and implore your grace. As a father pardons a son, a friend a friend, a lover the beloved — forgive me, O Lord.”",
-      "ne": "“त्यसैले म तपाईंको अगाडि लम्पसार परेर प्रार्थना गर्छु र कृपा माग्छु। जसरी पिता छोरालाई, मित्र मित्रलाई, प्रेमी आफ्नी प्रियतमालाई क्षमा गर्छ — त्यसरी मलाई क्षमा गर्नुहोस्, हे प्रभु।”",
-      "hi": "इसीलिए मैं ज़मीन पर लेटकर आपसे विनती करता हूँ। जैसे पिता बेटे को, दोस्त दोस्त को, प्रेमी अपनी प्रियतमा को माफ़ कर देता है — वैसे ही मुझे माफ़ कीजिए।"
-    }
-  },
-  "11.47": {
-    "printed": [
-      "श्रीभगवानुवाच । मया प्रसन्नेन तवार्जुनेदं रूपं परं दर्शितमात्मयोगात् । तेजोमयं विश्वमनन्तमाद्यं यन्मे त्वदन्येन न दृष्टपूर्वम्",
-      "śrībhagavānuvāca । mayā prasannena tavārjunedaṃ rūpaṃ paraṃ darśitamātmayogāt । tejomayaṃ viśvamanantamādyaṃ yanme tvadanyena na dṛṣṭapūrvam"
-    ],
-    "flow_text": [
-      [
-        "श्रीभगवानुवाच।",
-        "śrībhagavānuvāca"
-      ],
-      [
-        "मया प्रसन्नेन तवार्जुनेदं",
-        "mayā prasannena tavārjunedaṃ"
-      ],
-      [
-        "रूपं परं दर्शितमात्मयोगात्",
-        "rūpaṃ paraṃ darśitamātmayogāt"
-      ],
-      [
-        "तेजोमयं विश्वमनन्तमाद्यं",
-        "tejomayaṃ viśvamanantamādyaṃ"
-      ],
-      [
-        "यन्मे त्वदन्येन न दृष्टपूर्वम्",
-        "yanme tvadanyena na dṛṣṭapūrvam"
-      ]
-    ],
-    "words": [
-      [
-        [
-          "श्रीभगवान्",
-          "śrībhagavān",
-          "the Blessed Lord",
-          "श्रीभगवान्ले",
-          "श्रीभगवान् ने"
-        ],
-        [
-          "उवाच",
-          "uvāca",
-          "said",
-          "भन्नुभयो",
-          "कहा"
-        ]
-      ],
-      [
-        [
-          "मया",
-          "mayā",
-          "by me",
-          "मैले",
-          "मैंने"
-        ],
-        [
-          "प्रसन्नेन",
-          "prasannena",
-          "by my grace (being gracious)",
-          "कृपाले",
-          "कृपा करके"
-        ],
-        [
-          "तव",
-          "tava",
-          "to you",
-          "तिमीलाई",
-          "तुझे"
-        ],
-        [
-          "अर्जुन",
-          "arjuna",
-          "O Arjuna",
-          "हे अर्जुन",
-          "हे अर्जुन"
-        ],
-        [
-          "इदम्",
-          "idam",
-          "this",
-          "यो",
-          "यह"
-        ]
-      ],
-      [
-        [
-          "रूपम्",
-          "rūpam",
-          "form",
-          "रूप",
-          "रूप"
-        ],
-        [
-          "परम्",
-          "param",
-          "supreme",
-          "परम",
-          "परम"
-        ],
-        [
-          "दर्शितम्",
-          "darśitam",
-          "shown",
-          "देखाएँ",
-          "दिखाया"
-        ],
-        [
-          "आत्मयोगात्",
-          "ātmayogāt",
-          "by my own power",
-          "आफ्नै शक्ति (ले)",
-          "अपनी शक्ति से"
-        ]
-      ],
-      [
-        [
-          "तेजोमयम्",
-          "tejomayam",
-          "luminous (full of light)",
-          "तेजोमय",
-          "तेजोमय"
-        ],
-        [
-          "विश्वम्",
-          "viśvam",
-          "universal",
-          "विश्वरूपी",
-          "विश्व-रूपी"
-        ],
-        [
-          "अनन्तम्",
-          "anantam",
-          "infinite",
-          "अनन्त",
-          "अनन्त"
-        ],
-        [
-          "आद्यम्",
-          "ādyam",
-          "primeval",
-          "आद्य",
-          "आद्य"
-        ]
-      ],
-      [
-        [
-          "यत्",
-          "yat",
-          "which",
-          "जुन",
-          "जो"
-        ],
-        [
-          "मे",
-          "me",
-          "my",
-          "मेरो",
-          "मेरा"
-        ],
-        [
-          "त्वत्",
-          "tvat",
-          "than you",
-          "तिमीभन्दा",
-          "तुझसे"
-        ],
-        [
-          "अन्येन",
-          "anyena",
-          "by another",
-          "अरूद्वारा",
-          "अन्य द्वारा"
-        ],
-        [
-          "न",
-          "na",
-          "not",
-          "न",
-          "नहीं"
-        ],
-        [
-          "दृष्टपूर्वम्",
-          "dṛṣṭapūrvam",
-          "seen before",
-          "कहिल्यै देखेको",
-          "पहले देखा हुआ"
-        ]
-      ]
-    ],
-    "lits": {
-      "en": "The Blessed Lord said: By my grace, Arjuna, I have shown you this supreme form by my own power — the luminous, universal, infinite, primeval form that none but you has ever seen.",
-      "ne": "श्रीभगवान्ले भन्नुभयो: हे अर्जुन, मैले कृपाले आफ्नै शक्तिले तिमीलाई यो तेजोमय, विश्वरूपी, अनन्त, आद्य परम रूप देखाएँ, जुन तिमीबाहेक अरू कसैले कहिल्यै देखेको छैन।",
-      "hi": "श्री भगवान् ने कहा: हे अर्जुन, मैंने कृपा करके अपनी शक्ति से तुझे यह तेजोमय, विश्व-रूपी, अनन्त, आद्य परम रूप दिखाया, जिसे तेरे सिवा पहले किसी ने नहीं देखा।"
-    },
-    "paras": {
-      "en": "Kṛṣṇa said: “Out of grace, Arjuna, I have revealed to you through my own power this supreme, radiant, universal, infinite, primal form — seen before by no one other than you.”",
-      "ne": "कृष्णले भन्नुभयो: “कृपाले, अर्जुन, मैले आफ्नै शक्तिले तिमीलाई यो सर्वोच्च, देदीप्यमान, विश्वरूपी, असीम, आद्य रूप देखाएँ — तिमीबाहेक अरू कसैले पहिले नदेखेको।”",
-      "hi": "कृष्ण ने कहा: “कृपा से, अर्जुन, मैंने अपनी शक्ति से तुझे यह सर्वोच्च, दैदीप्यमान, विश्व-रूपी, असीम, आद्य रूप दिखाया — तेरे सिवा पहले किसी ने नहीं देखा।”"
-    }
-  },
-  "12.13": {
-    "printed": [
-      "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च । निर्ममो निरहङ्कारः समदुःखसुखः क्षमी",
-      "adveṣṭā sarvabhūtānāṃ maitraḥ karuṇa eva ca । nirmamo nirahaṅkāraḥ samaduḥkhasukhaḥ kṣamī"
-    ],
-    "flow_text": [
-      [
-        "अद्वेष्टा सर्वभूतानां",
-        "adveṣṭā sarvabhūtānāṃ"
-      ],
-      [
-        "मैत्रः करुण एव च",
-        "maitraḥ karuṇa eva ca"
-      ],
-      [
-        "निर्ममो निरहङ्कारः",
-        "nirmamo nirahaṅkāraḥ"
-      ],
-      [
-        "समदुःखसुखः क्षमी",
-        "samaduḥkhasukhaḥ kṣamī"
-      ]
-    ],
-    "words": [
-      [
-        [
-          "अद्वेष्टा",
-          "adveṣṭā",
-          "not hating",
-          "घृणा गर्दैन",
-          "द्वेष नहीं करता"
-        ],
-        [
-          "सर्वभूतानाम्",
-          "sarvabhūtānām",
-          "of all beings",
-          "कुनै प्राणीलाई",
-          "किसी प्राणी से"
-        ]
-      ],
-      [
-        [
-          "मैत्रः",
-          "maitraḥ",
-          "friendly",
-          "मित्रवत्",
-          "मित्र-भाव वाला"
-        ],
-        [
-          "करुणः",
-          "karuṇaḥ",
-          "compassionate",
-          "दयालु",
-          "करुणा रखता है"
-        ],
-        [
-          "एव",
-          "eva",
-          "indeed",
-          "नै",
-          "ही"
-        ],
-        [
-          "च",
-          "ca",
-          "and",
-          "र",
-          "और"
-        ]
-      ],
-      [
-        [
-          "निर्ममः",
-          "nirmamaḥ",
-          "free from possessiveness",
-          "मेरोपनरहित",
-          "‘मेरा’ भाव से रहित"
-        ],
-        [
-          "निरहङ्कारः",
-          "nirahaṅkāraḥ",
-          "free from ego",
-          "अहंकारबाट मुक्त",
-          "अहंकार से मुक्त"
-        ]
-      ],
-      [
-        [
-          "समदुःखसुखः",
-          "samaduḥkhasukhaḥ",
-          "equal in pleasure and pain",
-          "सुख-दुःखमा समान",
-          "सुख-दुःख में समान"
-        ],
-        [
-          "क्षमी",
-          "kṣamī",
-          "forgiving",
-          "क्षमाशील",
-          "क्षमाशील"
-        ]
-      ]
-    ],
-    "lits": {
-      "en": "He who hates no being, is friendly and compassionate, free from possessiveness and ego, equal in pleasure and pain, forgiving —",
-      "ne": "जसले कुनै प्राणीलाई घृणा गर्दैन, मित्रवत् र दयालु छ, ममता र अहंकारबाट मुक्त छ, सुख-दुःखमा समान छ, क्षमाशील छ —",
-      "hi": "जो किसी प्राणी से द्वेष नहीं करता, मित्र-भाव और करुणा रखता है, ममता और अहंकार से मुक्त है, सुख-दुःख में समान है, क्षमाशील है —"
-    },
-    "paras": {
-      "en": "“One who hates no one, is friendly and compassionate, free of 'mine' and 'I', even in joy and sorrow, forgiving —”",
-      "ne": "“जो कसैसँग घृणा गर्दैन, मित्रवत् र करुणामय छ, ‘मेरो’ र ‘म’ बाट मुक्त छ, सुख-दुःखमा एकनास छ, क्षमाशील छ —”",
-      "hi": "“जो किसी से बैर नहीं रखता, सबका मित्र और करुणामय है, जिसे न ममता है न अहंकार, जो सुख-दुःख में सम रहता है और क्षमा करता है —”"
-    }
-  },
-  "18.53": {
-    "printed": [
-      "अहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहम् । विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते",
-      "ahaṅkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ parigraham । vimucya nirmamaḥ śānto brahmabhūyāya kalpate"
-    ],
-    "flow_text": [
-      [
-        "अहङ्कारं बलं दर्पं",
-        "ahaṅkāraṃ balaṃ darpaṃ"
-      ],
-      [
-        "कामं क्रोधं परिग्रहम्",
-        "kāmaṃ krodhaṃ parigraham"
-      ],
-      [
-        "विमुच्य निर्ममः शान्तो",
-        "vimucya nirmamaḥ śānto"
-      ],
-      [
-        "ब्रह्मभूयाय कल्पते",
-        "brahmabhūyāya kalpate"
-      ]
-    ],
-    "words": [
-      [
-        [
-          "अहङ्कारम्",
-          "ahaṅkāram",
-          "ego",
-          "अहंकार",
-          "अहंकार"
-        ],
-        [
-          "बलम्",
-          "balam",
-          "power",
-          "बल",
-          "बल"
-        ],
-        [
-          "दर्पम्",
-          "darpam",
-          "pride",
-          "घमण्ड",
-          "दर्प"
-        ]
-      ],
-      [
-        [
-          "कामम्",
-          "kāmam",
-          "desire",
-          "कामना",
-          "कामना"
-        ],
-        [
-          "क्रोधम्",
-          "krodham",
-          "anger",
-          "क्रोध",
-          "क्रोध"
-        ],
-        [
-          "परिग्रहम्",
-          "parigraham",
-          "grasping at possessions",
-          "सम्पत्ति थुपार्ने आसक्ति",
-          "संपत्ति बटोरने की आसक्ति (को)"
-        ]
-      ],
-      [
-        [
-          "विमुच्य",
-          "vimucya",
-          "having freed oneself from",
-          "मुक्त भएर",
-          "मुक्त होकर"
-        ],
-        [
-          "निर्ममः",
-          "nirmamaḥ",
-          "without possessiveness",
-          "मेरोपनरहित",
-          "‘मेरा’ भाव से रहित"
-        ],
-        [
-          "शान्तः",
-          "śāntaḥ",
-          "peaceful",
-          "शान्त",
-          "शान्त"
-        ]
-      ],
-      [
-        [
-          "ब्रह्मभूयाय",
-          "brahmabhūyāya",
-          "for becoming Brahman",
-          "ब्रह्म हुनका निम्ति",
-          "ब्रह्म होने के लिए"
-        ],
-        [
-          "कल्पते",
-          "kalpate",
-          "becomes fit",
-          "योग्य हुन्छ",
-          "योग्य होता है"
-        ]
-      ]
-    ],
-    "lits": {
-      "en": "— free from ego, power, pride, desire, anger and possessiveness, tranquil, no longer claiming 'mine' — such a one becomes fit to become Brahman.",
-      "ne": "— अहंकार, बल, घमण्ड, कामना, क्रोध र सङ्ग्रहप्रतिको आसक्ति त्यागेर, शान्त, ‘मेरो’ भन्न छोड्ने — यस्तो व्यक्ति ब्रह्म हुन योग्य बन्छ।",
-      "hi": "— अहंकार, बल, दर्प, काम, क्रोध और संग्रह की आसक्ति को त्यागकर, शान्त, ‘मेरा’ कहना छोड़ने वाला — ऐसा व्यक्ति ब्रह्म होने योग्य हो जाता है।"
-    },
-    "paras": {
-      "en": "“— freed from ego, force, pride, lust, anger, and grasping, calm and without possessiveness — such a one becomes fit to become Brahman.”",
-      "ne": "“अहङ्कार, बलको धाक, घमण्ड, कामना, रिस र लोभ — यी सबै फालेर, शान्त भई ‘मेरो’ भन्न छोडेपछि मान्छे ब्रह्म हुन लायक हुन्छ।”",
-      "hi": "“— अहंकार, शक्ति, घमण्ड, चाहत, क्रोध और संग्रह की आसक्ति को तजकर, शान्त और ‘मेरा’ भाव से मुक्त — वह ब्रह्म होने योग्य बनता है।”"
-    }
+    ]
   }
 }
