@@ -350,7 +350,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # now carry their literal's own word (e.g. anasūyave "finds no fault",
 # mahān "vast", yānti "return", vedyam "object of knowledge"); no row
 # became uncarried. Measured census: 826 → 819.
-ROW_LITERAL_CENSUS = 819
+# Chapter 10 word-row/literal coherence pass (2026-12-31): 7 English rows
+# now carry their literal's own word (e.g. abhāvaḥ "death", tṛptiḥ
+# "satiated", udbhavaḥ "birth", nītiḥ "policy", bahunā "detailed
+# knowledge"); no row became uncarried. Measured census: 819 → 812.
+ROW_LITERAL_CENSUS = 812
 
 
 def _fold_diacritics(word):
