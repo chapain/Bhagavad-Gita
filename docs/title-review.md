@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2026-12-31, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2027-01-01, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -60,7 +60,7 @@ want them to survive a regeneration.
 |  | 1.09 | Many heroes are ready to give their lives for me | And many other heroes, ready to give up their lives for my sake, equipped with various weapons, all skilled in war. | ☐ | ☐ | ☐ |
 |  | 1.10 | Bhīṣma guards our army; Bhīma guards theirs | Insufficient is that strength of ours, guarded by Bhīṣma; sufficient is this strength of theirs, guarded by Bhīma. | ☐ | ☐ | ☐ |
 |  | 1.11 | All of you protect Bhīṣma | Stationed at all the approaches according to your divisions, all of you protect Bhīṣma alone. | ☐ | ☐ | ☐ |
-| ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly. | ☐ | ☐ | ☐ |
+| ⚑ | 1.12 | To cheer Duryodhana, Bhīṣma roars and blows his conch | Causing his joy, the aged grandsire of the Kurus, the glorious Bhīṣma, having roared a lion's roar loudly, blew his conch. | ☐ | ☐ | ☐ |
 |  | 1.13 | Conches, drums and horns sound together | Then conches, drums, kettledrums, tabors and horns were suddenly struck; that sound became tumultuous. | ☐ | ☐ | ☐ |
 |  | 1.14 | Kṛṣṇa and Arjuna sound their divine conches | Then, standing in a great chariot yoked with white horses, Mādhava and the son of Pāṇḍu blew their divine conches. | ☐ | ☐ | ☐ |
 |  | 1.15 | Pāñcajanya, Devadatta and Pauṇḍra sound | Hṛṣīkeśa blew Pāñcajanya; Dhanañjaya blew Devadatta; and Bhīma, doer of mighty deeds, blew the great conch Pauṇḍra. | ☐ | ☐ | ☐ |
@@ -895,7 +895,7 @@ evidence for each verdict.
 
 > To cheer Duryodhana, Bhīṣma roars and blows his conch
 
-*the verse says:* To gladden him, the grandsire of the Kurus, the glorious Bhīṣma, roared a lion's roar and blew his conch loudly.
+*the verse says:* Causing his joy, the aged grandsire of the Kurus, the glorious Bhīṣma, having roared a lion's roar loudly, blew his conch.
 
 ☐ keep   ☐ revise   ☐ fix
 
