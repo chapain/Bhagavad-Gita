@@ -199,9 +199,6 @@ TERM_PAIR_EXEMPT = {
     ("3.05", "प्रकृति"),   # "of nature (prakṛti)" — the literal says prakṛti
     ("3.10", "पतिः"),      # "the Lord (Prajāpati)" — the literal says Prajāpati
     ("15.01", "अश्वत्थम्"),  # "the sacred fig (world-tree)" — the literal says aśvattha
-    # a fragment row: the word is सुहृद् split across two rows and the literal
-    # says "well-wishers", the second half
-    ("1.27", "हृदः"),
     # "(repeated: each his own)" — the second पृथक् row carries a note on the
     # repetition; the literal says "each his own", the note's content
     ("1.18", "पृथक्"),
@@ -358,7 +355,7 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # now carry their literal's own word (asat "non-being", garīyān "most
 # venerable", abhyadhikaḥ "surpass", prasannena "by my grace",
 # tejomayam "luminous"); no row became uncarried. Measured: 812 → 807.
-ROW_LITERAL_CENSUS = 807
+ROW_LITERAL_CENSUS = 805
 
 
 def _fold_diacritics(word):
