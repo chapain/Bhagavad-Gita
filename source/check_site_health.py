@@ -218,8 +218,9 @@ def _fades(sel):
 
 # vanished and the screen went flat (owner 2026-09-01). It was a white sheet
 # for a while; it carries the book glow outside, so since 2026-12-30 (owner) it
-# fades into the page inside like every other glowing box. Options keep --paper
-# with border and shadow to lift off it.
+# fades into the page inside like every other glowing box. Options are tiles
+# like the chips (owner 2026-12-31): transparent on the sheet, lifted by their
+# hairline and shadow — the one-day --paper exemption is gone.
 # Aggregate every .lr-qbox block: the foundation book-pages registry carries
 # a bare ".lr-qbox{ position:relative; }" that a first-match search would hit.
 ok(_fades(".lr-qbox"), "the question card must fade into the page, not paint paper")
@@ -403,13 +404,18 @@ for _p in (".lr-ladder", ".lr-qsub", ".lr-split", ".lr-fb .nt"):
     _rules = re.findall(re.escape(_p) + r"\{([^}]*)\}", idx)
     ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
        f"{_p} is a panel inside a fading sheet, so it must not paint paper")
-# The tiles inside those sheets are regions, not surfaces: they take the card's
-# own green and the hairline marks them. They painted --paper, which put nine
-# white rectangles inside one green card.
-for _t in (".lr-chip", ".lr-chip2"):
-    _rules = re.findall(re.escape(_t) + r"\{([^}]*)\}", idx)
+# The tiles inside those sheets are regions, not surfaces: transparent, with
+# the hairline marking them. They painted --paper, which put nine white
+# rectangles inside one green card — and the same fault survived in the answer
+# options, match buttons, ladder tiles, closed quarters and word tiles, plus
+# the touch-hover resets that repainted paper after a tap (owner screenshot
+# 2026-12-31). Every rule of these selectors is checked, hovers included: a
+# resting-only pattern is exactly how the touch reset slipped through.
+for _t in (".lr-chip", ".lr-chip2", ".lr-opt", ".lr-mbtn", ".lr-lad",
+           ".lr-q", ".lr-word"):
+    _rules = re.findall(r"(?<![\w-])" + re.escape(_t) + r"[^{}]*\{([^}]*)\}", idx)
     ok(bool(_rules) and all("var(--paper)" not in r for r in _rules),
-       f"{_t} is a tile on a green card, so it must not paint paper")
+       f"{_t} is a tile/region on a fading sheet, so no rule for it may paint paper")
 # A word and its meaning are one entry and share a line. Stacked, a two-word
 # speaker list filled a wide empty panel while the pada list below it stayed a
 # compact one — the two never looked like the same thing.
@@ -437,7 +443,7 @@ ok(".m-verse-box-container.expanded-mode #verseContent.m-verse::before" in idx,
 for _ctl in (".tool-btn", ".lr-cta", ".lr-ghost", ".m-lang-btn",
              ".reader-theme-btn", ".stage-btn", ".m-verse-back", ".pada-box",
              ".verse-expand-hint", ".wb-btn", ".mode-seg", ".srch-chip",
-             ".bc-btn", ".size-ctl", ".stage-portrait"):
+             ".bc-btn", ".size-ctl", ".stage-portrait", ".pl-sel"):
     for _rule in re.finditer(r"(?<![\w-])" + re.escape(_ctl) + r"[^{}]*\{([^}]*)\}", idx):
         ok("background:var(--paper)" not in _rule.group(1),
            f"{_ctl} must not paint --paper — a paper pill on a green or cream "
