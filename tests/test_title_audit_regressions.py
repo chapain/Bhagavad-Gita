@@ -483,7 +483,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             },
             "3.22": {"me": ["for me", "मेरा निम्ति", "मेरे लिए"]},
             "3.28": {"matvā": ["having understood", "बुझेर", "समझकर"]},
-            "3.39": {"pūreṇa": ["to satisfy", "सन्तुष्ट गर्न", "तृप्त करना"]},
+            "3.39": {"pūreṇa": ["by satisfying", "सन्तुष्ट गरेर", "तृप्त करके"]},
             "4.02": {
                 "imam": ["this", "यो", "यह"],
                 "rājarṣayaḥ": ["the royal sages", "राजर्षिहरू (ले)", "राजर्षियों (ने)"],
