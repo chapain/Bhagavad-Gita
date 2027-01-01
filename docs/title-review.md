@@ -235,7 +235,7 @@ want them to survive a regeneration.
 | ☐ | Verse | Title | The verse says (literal) | keep | revise | fix |
 |---|---|---|---|:-:|:-:|:-:|
 |  | 4.01 | I taught Vivasvān; he taught Manu, who taught Ikṣvāku | The Blessed Lord said: I declared this imperishable yoga to Vivasvān; Vivasvān communicated it to Manu; Manu proclaimed it to Ikṣvāku. | ☐ | ☐ | ☐ |
-|  | 4.02 | Received by royal sages, in time this yoga was lost | O scorcher of foes! The royal sages knew this yoga, received in succession; but in the long course of time, that yoga was lost here. | ☐ | ☐ | ☐ |
+|  | 4.02 | Received by royal sages, in time this yoga was lost | O scorcher of foes! Thus the royal sages knew this yoga, received in succession; but in the long course of time, that yoga was lost here. | ☐ | ☐ | ☐ |
 |  | 4.03 | I teach this ancient yoga to you, devotee and friend | This same ancient yoga is declared to you by me today; because you are my devotee and friend, this indeed is the supreme secret. | ☐ | ☐ | ☐ |
 |  | 4.04 | Arjuna asks: how did you teach Vivasvān of old? | Arjuna said: Your birth is later, and the birth of Vivasvān is earlier; how am I to understand that you taught this in the beginning? | ☐ | ☐ | ☐ |
 |  | 4.05 | The Lord says: I know all our past births | The Blessed Lord said: O Arjuna! Many births of mine and yours have passed; O scorcher of foes! I know them all, but you do not know them. | ☐ | ☐ | ☐ |
@@ -255,19 +255,19 @@ want them to survive a regeneration.
 |  | 4.19 | Knowledge burns the actions of the desireless | Whose undertakings are all free from desire and resolve, and whose actions are burnt by the fire of knowledge — him the wise call a man of learning. | ☐ | ☐ | ☐ |
 |  | 4.20 | Unattached to fruit, though acting he does nothing | Having abandoned attachment to the fruit of action, ever content, without any support — though engaged in action, he verily does nothing. | ☐ | ☐ | ☐ |
 |  | 4.21 | The self-controlled, acting bodily, incur no sin | Free from desire, with the mind and self controlled, having given up all possessions, performing only bodily action, he does not incur sin. | ☐ | ☐ | ☐ |
-|  | 4.22 | Content with what comes unasked, he is not bound | Without desire, content with whatever gain comes, beyond the pairs of opposites, a person free from envy, equal in success and failure — even while performing action, he is not bound. | ☐ | ☐ | ☐ |
+|  | 4.22 | Content with what comes unasked, he is not bound | Content with whatever gain comes by chance, beyond the pairs of opposites, free from envy, equal in success and failure — even while performing action, he is not bound. | ☐ | ☐ | ☐ |
 |  | 4.23 | Actions of the freed one dissolve | The actions of one who is free from attachment, liberated, whose mind is established in knowledge, and who performs actions for sacrifice — they dissolve entirely. | ☐ | ☐ | ☐ |
 |  | 4.24 | The ladle, oblation, fire and offerer are all Brahman | The ladle is Brahman, the oblation is Brahman, offered in the fire of Brahman by Brahman; Brahman alone is reached by him who is absorbed in the action of Brahman. | ☐ | ☐ | ☐ |
 |  | 4.25 | Some sacrifice to gods, others into Brahman’s fire | Some yogis worship the gods through sacrifice; others offer the sacrifice itself, by sacrifice, into the fire of Brahman. | ☐ | ☐ | ☐ |
 |  | 4.26 | Some offer the senses into the fires of restraint | Some offer hearing and the other senses into the fires of restraint; others offer sound and the other sense-objects into the fires of the senses. | ☐ | ☐ | ☐ |
 |  | 4.27 | Some offer senses and breath into the fire of yoga | And others offer all the activities of the senses and of the vital breaths into the fire of the yoga of self-restraint, kindled by knowledge. | ☐ | ☐ | ☐ |
 |  | 4.28 | Some sacrifice through wealth, austerity, yoga, study | Others perform the sacrifices of wealth, austerity, yoga, and scriptural study and knowledge — ascetics of firm vows. | ☐ | ☐ | ☐ |
-|  | 4.29 | Some offer breath into breath in breath-control | Some offer the up-breath into the down-breath, and the down-breath into the up-breath, checking the courses of the breaths, devoted to breath-control. | ☐ | ☐ | ☐ |
+|  | 4.29 | Some offer breath into breath in breath-control | Some offer the up-breath into the down-breath, and the down-breath into the up-breath, having restrained the courses of the breaths, devoted to breath-control. | ☐ | ☐ | ☐ |
 |  | 4.30 | Regulating diet, some offer breath into breath | Others, with regulated diet, offer the vital breaths into the vital breaths; all these are knowers of sacrifice, whose sins are consumed by sacrifice. | ☐ | ☐ | ☐ |
 |  | 4.31 | Sacrifice’s remnants lead to eternal Brahman | Tasting the nectar of the remnant of sacrifice, they reach the eternal Brahman; this world is not for the non-sacrificer, how then the next, O best of the Kurus? | ☐ | ☐ | ☐ |
 |  | 4.32 | Know all sacrifices arise from action, and be freed | Thus manifold sacrifices are set forth in the mouth of Brahman; know them all as born of action — knowing this, you shall be released. | ☐ | ☐ | ☐ |
 |  | 4.33 | Knowledge-sacrifice surpasses material sacrifice | The sacrifice of knowledge is better than the sacrifice of material things, O scorcher of foes; all action, in its entirety, O Pārtha, culminates in knowledge. | ☐ | ☐ | ☐ |
-|  | 4.34 | Learn from the wise by bowing, inquiry and service | Know that wisdom through prostration, by questioning, and by service; the knowers of truth who have seen reality will instruct you. | ☐ | ☐ | ☐ |
+|  | 4.34 | Learn from the wise by bowing, inquiry and service | Know that through prostration, by questioning, and by service; the wise, seers of truth, will instruct you in knowledge. | ☐ | ☐ | ☐ |
 |  | 4.35 | Through knowledge, see all beings in yourself and me | Knowing that, O son of Pāṇḍu, you will not again fall under delusion; by it you will see all beings without exception in the Self, and also in me. | ☐ | ☐ | ☐ |
 |  | 4.36 | Even the worst sinner crosses evil on knowledge’s boat | Even if you are the most sinful of all sinners, you shall cross all evil by the boat of knowledge alone. | ☐ | ☐ | ☐ |
 |  | 4.37 | As fire burns fuel, knowledge burns all action | As the kindled fire reduces fuel to ashes, O Arjuna, so does the fire of knowledge reduce all actions to ashes. | ☐ | ☐ | ☐ |
