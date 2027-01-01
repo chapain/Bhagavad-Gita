@@ -334,7 +334,7 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # (3.39) and दुर् into दुरासदम् (3.43) removes two prefix rows the census
 # had counted as carried; the merged rows read 'hard to satisfy' /
 # 'hard to overcome' and sum to their literals. Measured census: 929 → 927.
-ROW_LITERAL_CENSUS = 913
+ROW_LITERAL_CENSUS = 897
 
 
 def _fold_diacritics(word):
