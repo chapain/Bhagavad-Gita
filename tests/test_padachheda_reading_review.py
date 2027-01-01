@@ -133,7 +133,7 @@ class ChaptersSixteenToEighteenReview(unittest.TestCase):
         self.assertEqual(row(18, '18.30', 'भयाभये')[2:],
                          ['fear and fearlessness', 'भय र अभय', 'भय और अभय'])
         self.assertEqual(row(18, '18.55', 'तत्')[2:],
-                         ['after that', 'त्यस (पछि)', 'उसके (बाद)'])
+                         ['after that', 'त्यस', 'उसके'])
         self.assertEqual(row(18, '18.66', 'मा')[2:], ['do not', 'न', 'मत'])
         self.assertEqual(row(18, '18.66', 'शुचः')[2:], ['grieve', 'शोक गर', 'शोक कर'])
 

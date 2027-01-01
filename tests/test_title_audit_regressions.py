@@ -478,7 +478,7 @@ class TitleAuditRegressionTests(unittest.TestCase):
             "2.35": {"yeṣām": ["by whom", "जसले", "उनकी दृष्टि में"]},
             "2.47": {"bhūḥ": ["be", "बन", "बन"]},
             "3.01": {
-                "te": ["by you", "तपाईंको (दृष्टिमा)", "आपकी (दृष्टि में)"],  # दृष्टि is added (Law 3, 2026-12-29)
+                "te": ["by you", "तपाईंको", "आपकी"],  # bracketed दृष्टि removed 2026-12-31: it duplicated matā's gloss
                 "matā": ["considered", "दृष्टिमा", "मानते हैं"],
             },
             "3.22": {"me": ["for me", "मेरा निम्ति", "मेरे लिए"]},

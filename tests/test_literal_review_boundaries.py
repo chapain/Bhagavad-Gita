@@ -249,7 +249,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
         kula = [r for r in verses if r[1] == 'kula']
         kṣaye = next(r for r in verses if r[1] == 'kṣaye')
         self.assertEqual([r[2:] for r in kula], [['family', 'कुल', 'कुल'], ['family', 'कुल', 'कुल']])
-        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाशसँगै', 'नाश से (नष्ट होने पर)'])
+        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाशसँगै', 'नाश से'])
 
     def test_1_42_people_led_to_hell_take_their_contextual_case(self):
         rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}

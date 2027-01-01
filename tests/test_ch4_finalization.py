@@ -142,7 +142,7 @@ class ChapterFourFinalization(unittest.TestCase):
             ("4.39", "adhigacchati", 0, ["attains", "पुग्छ", "प्राप्त होता है"]),
             ("4.40", "saṁśayātmanaḥ", 0, ["of the doubting soul", "सन्देही आत्माको (निम्ति)", "सन्देही आत्मा का (के लिए)"]),
             ("4.41", "sannyasta", 0, ["renounced", "त्यागेको", "त्याग करने वाला"]),
-            ("4.41", "saṁśayam", 0, ["whose doubt", "सन्देह (नष्ट भएको)", "सन्देह (नष्ट हुआ)"]),
+            ("4.41", "saṁśayam", 0, ["whose doubt", "सन्देह", "सन्देह"]),
             ("4.41", "ātmavantam", 0, ["self-possessed", "आत्मस्थ (व्यक्तिलाई)", "आत्मस्थ (पुरुष को)"]),
             ("4.41", "nibadhnanti", 0, ["bind", "बाँध्दैन", "बाँधते हैं"]),
             ("4.42", "hṛtstham", 0, ["dwelling in the heart", "हृदयमा रहेको", "हृदय में रहने वाला"]),
