@@ -2011,14 +2011,34 @@ def run(pw, url, offline_capable=False):
     # Language switches keep the exact Learn screen: the story quiz step,
     # the story-done seal and a live theme drill all rebuild in place
     # (their seeds ride in lrAt), instead of dropping to the landing.
+    # The rebuild waits get 30s (not a bare 15s) and, on timeout, report the
+    # screen the page actually holds — the main-push run of 2027-01-01 died
+    # on a bare 15s wait here (re-run green, 436/436), and a repeat must at
+    # least say which switch stranded it.
+    def wait_lr_opt(after):
+        try:
+            lp.wait_for_selector(".lr-opt", timeout=30000)
+        except Exception:
+            try:
+                diag = lp.evaluate("""() => ({view: (typeof state!=='undefined' ? state.view : null),
+                  lang: (typeof state!=='undefined' ? state.lang : null),
+                  lrAt: (typeof state!=='undefined' ? JSON.stringify(state.lrAt||null) : null),
+                  queue: (typeof LQ!=='undefined' && LQ ? LQ.length : null),
+                  opts: document.querySelectorAll('.lr-opt').length,
+                  qbox: !!document.querySelector('.lr-qbox'),
+                  text: (document.querySelector('#view, .lrn') || document.body).innerText.slice(0,140)})""")
+            except Exception as exc:
+                diag = f"page unresponsive: {exc}"
+            ok(False, f"the Learn screen rebuilds its options after {after} ({diag})")
+            raise
     lp.evaluate("setLang('en')")
     lp.wait_for_timeout(400)
     lp.evaluate("setLang('ne')")
-    lp.wait_for_selector(".lr-opt", timeout=15000)
+    wait_lr_opt("setLang('ne') mid-story-quiz")
     ok(lp.evaluate("state.view === 'learn' && state.lrAt.kind === 'story' && state.lrAt.step === 2"),
        "switching language mid-story-quiz rebuilds the same step in the new language")
     lp.evaluate("setLang('en')")
-    lp.wait_for_selector(".lr-opt", timeout=15000)
+    wait_lr_opt("setLang('en') mid-story-quiz")
     lp.evaluate("lrStoryDone(0)")
     lp.wait_for_selector(".lr-seal", timeout=15000)
     lp.evaluate("setLang('ne')")
@@ -2028,13 +2048,13 @@ def run(pw, url, offline_capable=False):
     lp.evaluate("setLang('en')")
     lp.wait_for_timeout(400)
     lp.evaluate("lrDrill(0, 0, thVerses(DATA[0].themes[0]))")
-    lp.wait_for_selector(".lr-opt", timeout=15000)
+    wait_lr_opt("lrDrill() rebuild")
     lp.evaluate("setLang('ne')")
-    lp.wait_for_selector(".lr-opt", timeout=15000)
+    wait_lr_opt("setLang('ne') mid-drill")
     ok(lp.evaluate("state.view === 'learn' && state.lrAt.kind === 'drill' && state.lrAt.ti === 0"),
        "switching language mid-drill rebuilds the same drill in the new language")
     lp.evaluate("setLang('en')")
-    lp.wait_for_selector(".lr-opt", timeout=15000)
+    wait_lr_opt("setLang('en') mid-drill")
 
     # Free pāda practice retired with 27-learn-free.js (2026-12-30): Learn's
     # landing carries no such entry any more, and rebuilding a śloka from its
