@@ -337,8 +337,12 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # Chapter 6 word-row/literal coherence pass (2026-12-31): 42 English rows
 # now carry their literal's own word (e.g. anāśritaḥ, saṅkalpa, uddharet,
 # samabuddhiḥ, rahasi, kiñcit); no row became uncarried. Measured census:
-# 897 \u2192 855.
-ROW_LITERAL_CENSUS = 855
+# 897 → 855.
+# Chapter 7 word-row/literal coherence pass (2026-12-31): 21 English rows
+# now carry their literal's own word (e.g. śṛṇu "listen", anyat "nothing
+# else", sāttvikāḥ/rājasāḥ/tāmasāḥ, iti "thinking", antavat); no row became
+# uncarried. Measured census: 855 → 834.
+ROW_LITERAL_CENSUS = 834
 
 
 def _fold_diacritics(word):

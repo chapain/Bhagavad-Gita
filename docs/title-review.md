@@ -375,7 +375,7 @@ want them to survive a regeneration.
 |  | 7.03 | Among thousands, few know me in truth | Among thousands of men, one perchance strives for perfection; even among the perfected who strive, one perchance knows me in truth. | ☐ | ☐ | ☐ |
 |  | 7.04 | Earth to ego: my nature divided eightfold | Earth, water, fire, air, ether, mind, intellect and egoism — thus is my nature divided eightfold. | ☐ | ☐ | ☐ |
 |  | 7.05 | My higher nature: the life-force sustaining the world | This is the lower nature; but know my other nature, higher than this, O mighty-armed one — the life-element, by which the world is upheld. | ☐ | ☐ | ☐ |
-|  | 7.06 | All beings arise from both; I am source and end | Know that these two natures are the womb of all beings; I am the origin and also the dissolution of the whole world. | ☐ | ☐ | ☐ |
+|  | 7.06 | All beings arise from both; I am source and end | Know that these two natures are the wombs of all beings; I am the origin and also the dissolution of the whole world. | ☐ | ☐ | ☐ |
 |  | 7.07 | Nothing higher than me; all is strung on me like gems | There is nothing whatever higher than me, O Dhanañjaya; all this is strung on me, like a row of gems on a thread. | ☐ | ☐ | ☐ |
 |  | 7.08 | I am taste in water and light in sun and moon | I am the taste in waters, O son of Kuntī; I am the radiance of the moon and the sun; the sacred syllable Om in all the Vedas; the sound in ether; the manliness in men. | ☐ | ☐ | ☐ |
 |  | 7.09 | I am earth’s pure fragrance and the heat of fire | I am the pure fragrance of the earth and the heat of fire; the life of all beings and the austerity of the ascetics. | ☐ | ☐ | ☐ |
