@@ -55,8 +55,8 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         self.assertEqual(row("1.01", "akurvata")[2:], [
             "did they do", "गरे", "किया",
         ])
-        self.assertIn("तिनीहरूले के गरे", VERSES["1.01"]["lits"]["ne"])
-        self.assertIn("उन्होंने क्या किया", VERSES["1.01"]["lits"]["hi"])
+        self.assertIn("छोराहरूले के गरे", VERSES["1.01"]["lits"]["ne"])
+        self.assertIn("पुत्रों ने क्या किया", VERSES["1.01"]["lits"]["hi"])
 
     def test_1_01_yuyutsava_uses_number_neutral_nepali_gloss(self):
         gloss = row("1.01", "yuyutsavaḥ")
