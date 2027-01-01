@@ -44,8 +44,12 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         self.assertEqual(row("1.01", "māmakāḥ")[2:], [
             "my people", "मेरा मानिसहरू", "मेरे लोग",
         ])
+        # Owner, 2026-12-31: the head row carries the agent bracket —
+        # छोराहरू (ले) / पुत्रों (ने) — even though the literals place the
+        # marker on the pronoun (तिनीहरूले/उन्होंने). The 2026-12-30
+        # case-marker pass dropped it as "bare"; restored as missed.
         self.assertEqual(row("1.01", "pāṇḍavāḥ")[2:], [
-            "the sons of Pāṇḍu", "पाण्डुका छोराहरू", "पांडु के पुत्र",
+            "the sons of Pāṇḍu", "पाण्डुका छोराहरू (ले)", "पांडु के पुत्रों (ने)",
         ])
         self.assertEqual(row("1.01", "kim")[2:], ["what", "के", "क्या"])
         self.assertEqual(row("1.01", "akurvata")[2:], [
