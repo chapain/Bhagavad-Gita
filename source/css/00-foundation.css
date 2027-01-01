@@ -26,18 +26,18 @@ __FONTS__
      --teal-soft (#D2E2D7) and the page's --cream (#E8EEE9) sit ten steps
      apart, so the fade that reads on a 1440px card read as one flat wash at
      arm's length in daylight — "the green is too light in mobile" (owner
-     2026-12-30). The fading surfaces get their own top, --fade-top, pulled a
-     quarter of the way to --teal below the 760px breakpoint on the light
-     theme: every card now starts unmistakably green and the ramp to the page
-     colour is legible (1.57:1 against the page, where it was 1.14:1).
-     The flat fills keep --teal-soft. Teal ink on the deeper green measures
-     4.59:1, and the next step down is 4.44:1 — under axe's floor — so the
-     deepening stays on the ramps, which no contrast tool can measure, and off
-     the buttons that carry text. Dark already spans #2A4438 to #28241F.   */
+     2026-12-30). The fading surfaces get their own top, --fade-top, mixed
+     from --teal-soft toward --teal-mid below the 760px breakpoint (light
+     theme): every card starts unmistakably green (1.72:1 against the page,
+     where flat --teal-soft was 1.14:1). The old cream+--teal mix read gray
+     and dirty on a phone (owner 2026-12-31); saturated --teal-mid keeps the
+     deepening fresh. Teal ink (the ramp's headings are large text) measures
+     4.20:1 there; flat fills and buttons keep --teal-soft. Dark already
+     spans #2A4438 to #28241F.   */
   :root{ --fade-top:var(--teal-soft); --fade-hover:var(--teal-hover); }
   @media (max-width:760px){
-    html:not([data-theme="dark"]){ --fade-top:color-mix(in srgb, var(--cream) 72%, var(--teal));
-                                   --fade-hover:color-mix(in srgb, var(--cream) 66%, var(--teal)); }
+    html:not([data-theme="dark"]){ --fade-top:color-mix(in srgb, var(--teal-soft) 70%, var(--teal-mid));
+                                   --fade-hover:color-mix(in srgb, var(--teal-soft) 64%, var(--teal-mid)); }
   }
 
   /* ---- dark theme ----------------------------------------------------
