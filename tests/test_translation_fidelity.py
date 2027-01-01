@@ -330,7 +330,11 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # "of one contemplating" now carries the literal's own "Contemplating"
 # (2.63/2.66 gloss alignments were already carried / stemless, so the
 # census does not move for them). Measured census: 933 → 932.
-ROW_LITERAL_CENSUS = 929
+# Full-book pass (PR #308): merging the bare दुः prefix row into दुष्पूरेण
+# (3.39) and दुर् into दुरासदम् (3.43) removes two prefix rows the census
+# had counted as carried; the merged rows read 'hard to satisfy' /
+# 'hard to overcome' and sum to their literals. Measured census: 929 → 927.
+ROW_LITERAL_CENSUS = 927
 
 
 def _fold_diacritics(word):
