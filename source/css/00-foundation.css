@@ -235,7 +235,7 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
      and clean. Painted in the pale register of the Verse-of-the-Day
      wash, it runs all along the fore-edge and foot, as a book's page
      block does — densest at the bottom-right corner a reader lifts to
-     open, melting through a saffron-green middle to the card's green
+     open, melting through a tan-green middle to the card's green
      at the far ends. (A corner-pooled elliptical wash was tried first; the
      owner asked to compare against the full-length block, 2026-12-30.)
      Each card's container is the stacking anchor (isolation), keeping the
@@ -253,8 +253,8 @@ html[data-theme="dark"] .theme-btn{ color:var(--hdr-saffron-text); }
     content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
     transform:translate(6px, 6px); border-radius:inherit;
     background:linear-gradient(to top left,
-      color-mix(in srgb, var(--saffron) 22%, var(--saffron-soft)) 0%,
-      color-mix(in srgb, var(--saffron-soft) 55%, var(--teal-soft)) 55%,
+      var(--toolbar) 0%,
+      color-mix(in srgb, var(--toolbar) 55%, var(--teal-soft)) 55%,
       var(--teal-soft) 100%); }
   /* A quiet two-way choice: a raised segment marks the current study mode. */
   .mode-box{ margin:0 0 18px; display:flex; align-items:center; }
