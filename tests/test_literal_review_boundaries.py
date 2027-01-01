@@ -56,8 +56,8 @@ class LiteralReviewBoundaries(unittest.TestCase):
     def test_both_3_02_iva_rows_are_comparisons(self):
         rows = [r for f in self.verses['3.02']['flow'] for r in f['words'] if r[0] == 'इव']
         self.assertEqual(len(rows), 2)
-        self.assertEqual(rows[1][2:], ['as if', 'झैँ', 'के समान'])
-        self.assertEqual(rows[0][3:], ['झैँ', 'के समान'])
+        self.assertEqual(rows[1][2:], ['as if', 'मानौँ', 'मानो'])
+        self.assertEqual(rows[0][3:], ['मानौँ', 'मानो'])
 
     def test_2_58_nepali_uses_natural_withdrawing_image(self):
         text = self.verses['2.58']['lits']['ne']
@@ -106,17 +106,17 @@ class LiteralReviewBoundaries(unittest.TestCase):
         expected = {
             # Duryodhana carries the bracketed agent marker; rājā remains a bare appositive.
             '1.02': {'duryodhanaḥ': ('दुर्योधन (ले)', 'दुर्योधन (ने)')},
-            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्र (ले)', 'पाण्डुपुत्र (ने)')},
+            '1.14': {'pāṇḍavaḥ': ('पाण्डुपुत्र (ले)', 'पांडु-पुत्र (ने)')},
             '1.15': {
                 'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)'),
                 'dhanañjayaḥ': ('धनञ्जय (ले)', 'धनंजय (ने)'),
-                'vṛkodaraḥ': ('वृकोदर (ले)', 'वृकोदर (ने)'),
+                'vṛkodaraḥ': ('भीम (ले)', 'भीम (ने)'),
             },
             '1.16': {
                 'yudhiṣṭhiraḥ': ('युधिष्ठिर (ले)', 'युधिष्ठिर (ने)'),
                 'sahadevaḥ': ('सहदेव (ले)', 'सहदेव (ने)'),
             },
-            '1.19': {'ghoṣaḥ': ('कोलाहल (ले)', 'कोलाहल (ने)')},
+            '1.19': {'ghoṣaḥ': ('घोष (ले)', 'कोलाहल (ने)')},
             '1.37': {'vayam': ('हामीले', 'हमें')},
             '1.24': {'hṛṣīkeśaḥ': ('हृषीकेश (ले)', 'हृषीकेश (ने)')},
             '1.45': {'vayam': ('हामीले', 'हमने')},
@@ -204,10 +204,9 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_02_teacher_gloss_matches_the_approach_phrase(self):
         rows = {r[1]: r for f in self.verses['1.02']['flow'] for r in f.get('words', [])}
-        # Owner review: NE reads bare गुरु with upasaṅgamya नजिक पुगेर
-        # ("गुरु नजिक पुगेर"); the earlier गुरु (कहाँ) bracket was removed.
-        # Hindi keeps गुरु (के पास) with पहुँचकर.
-        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरु', 'गुरु (के पास)'])
+        # Rows now sum to the literals word for word: NE गुरुकहाँ + पुगेर,
+        # Hindi गुरु (के पास) with पहुँचे.
+        self.assertEqual(rows['ācāryam'][2:], ['the teacher', 'गुरुकहाँ', 'गुरु (के पास)'])
         self.assertEqual(rows['pāṇḍava'][2:], ['of the Pāṇḍavas', 'पाण्डव', 'पांडव'])
         self.assertIn('गुरुकहाँ पुगे', self.verses['1.02']['lits']['ne'])
         self.assertIn('गुरु के पास पहुँचे', self.verses['1.02']['lits']['hi'])

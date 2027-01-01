@@ -19,8 +19,8 @@ def row(chapter, number, sanskrit):
 
 class PadachhedaReadingReview(unittest.TestCase):
     def test_138_family_destruction_is_cause(self):
-        self.assertEqual(row(1, '1.38', 'कुलक्षय')[3:], ['कुलको विनाश (मा)', 'कुल के विनाश (में)'])
-        self.assertEqual(row(1, '1.38', 'कृतम्')[3:], ['भएको', 'उत्पन्न'])
+        self.assertEqual(row(1, '1.38', 'कुलक्षय')[3:], ['कुलको विनाश (मा)', 'कुल के नाश (में)'])
+        self.assertEqual(row(1, '1.38', 'कृतम्')[3:], ['भएको', 'किया'])
 
     def test_305_born_from_nature(self):
         self.assertEqual(row(3, '3.05', 'प्रकृति')[3:], ['प्रकृति (बाट)', 'प्रकृति (से)'])

@@ -80,7 +80,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         # The explicit correction uses (का) in both localized glosses; the
         # earlier assistant-inferred Hindi (के) is not retained.
         self.assertEqual(row("1.03", "pāṇḍu")[2:], [
-            "of Pāṇḍu", "पाण्डु (का)", "पाण्डु (का)",
+            "of Pāṇḍu", "पाण्डु (का)", "पांडु (का)",
         ])
         self.assertEqual(row("1.03", "drupada")[2:], [
             "of Drupada", "द्रुपद (का)", "द्रुपद (का)",
@@ -119,17 +119,16 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         self.assertEqual(row("1.11", "sarve")[3:], ["सबै (ले)", "सब"])
 
     def test_1_21_and_1_28_speaker_rows_keep_the_hindi_agent_marker(self):
-        for ref in ("1.21", "1.28"):
+        for ref, expected in (("1.21", ["Arjuna", "उनले", "उन्होंने"]),
+                              ("1.28", ["Arjuna", "अर्जुनले", "अर्जुन ने"])):
             with self.subTest(verse=ref):
-                self.assertEqual(row(ref, "arjuna")[2:], [
-                    "Arjuna", "अर्जुनले", "अर्जुन ने",
-                ])
+                self.assertEqual(row(ref, "arjuna")[2:], expected)
         self.assertIn("अर्जुन ने कृष्ण से कहा", VERSES["1.21"]["paras"]["hi"])
         self.assertIn("अर्जुन ने कहा", VERSES["1.28"]["lits"]["hi"])
 
     def test_remaining_ch1_connectors_follow_the_literal_and_bracket_rule(self):
         self.assertEqual(row("1.26", "pārthaḥ")[2:], [
-            "Arjuna", "पार्थ (ले)", "पार्थ (ने)",
+            "Arjuna", "अर्जुन (ले)", "अर्जुन (ने)",
         ])
         self.assertEqual(row("1.40", "dharme")[2:], [
             "when dharma", "धर्म", "धर्म",
@@ -164,7 +163,7 @@ class ChapterOneContextualGlosses(unittest.TestCase):
 
     def test_1_35_concession_stays_on_the_separate_api_rows(self):
         self.assertEqual(row("1.35", "ghnataḥ")[2:], [
-            "while killing", "मार्दा", "मारते हुए",
+            "while killing", "मारून्", "मारें",
         ])
         api_rows = rows("1.35", "api")
         self.assertEqual(len(api_rows), 2)

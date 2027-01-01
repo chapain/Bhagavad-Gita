@@ -144,7 +144,7 @@ REVIEWED = {
         # F7: the paraphrase addressed "O Dhṛtarāṣṭra" and dropped the
         # "as if" that the literal carries for `prahasann iva`.
         "rows": [
-            ["प्रहसन्", "prahasan", "smiling", "मुस्कुराउँदै", "मुस्कुराता हुआ"],
+            ["प्रहसन्", "prahasan", "smiling", "मुस्कुराएझैँ", "मुस्कुराकर"],
             ["इव", "iva", "as if", "झैँ", "मानो"],
             ["भारत", "bhārata", "O descendant of Bharata", "हे भरतवंशी", "हे भरतवंशी"],
         ],

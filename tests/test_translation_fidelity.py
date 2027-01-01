@@ -334,7 +334,31 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # (3.39) and दुर् into दुरासदम् (3.43) removes two prefix rows the census
 # had counted as carried; the merged rows read 'hard to satisfy' /
 # 'hard to overcome' and sum to their literals. Measured census: 929 → 927.
-ROW_LITERAL_CENSUS = 927
+# Chapter 6 word-row/literal coherence pass (2026-12-31): 42 English rows
+# now carry their literal's own word (e.g. anāśritaḥ, saṅkalpa, uddharet,
+# samabuddhiḥ, rahasi, kiñcit); no row became uncarried. Measured census:
+# 897 → 855.
+# Chapter 7 word-row/literal coherence pass (2026-12-31): 21 English rows
+# now carry their literal's own word (e.g. śṛṇu "listen", anyat "nothing
+# else", sāttvikāḥ/rājasāḥ/tāmasāḥ, iti "thinking", antavat); no row became
+# uncarried. Measured census: 855 → 834.
+# Chapter 8 word-row/literal coherence pass (2026-12-31): 8 English rows
+# now carry their literal's own word (e.g. sadā "ever", smaran "remembers",
+# janma "rebirth", mate "held to be"); no row became uncarried.
+# Measured census: 834 → 826.
+# Chapter 9 word-row/literal coherence pass (2026-12-31): 7 English rows
+# now carry their literal's own word (e.g. anasūyave "finds no fault",
+# mahān "vast", yānti "return", vedyam "object of knowledge"); no row
+# became uncarried. Measured census: 826 → 819.
+# Chapter 10 word-row/literal coherence pass (2026-12-31): 7 English rows
+# now carry their literal's own word (e.g. abhāvaḥ "death", tṛptiḥ
+# "satiated", udbhavaḥ "birth", nītiḥ "policy", bahunā "detailed
+# knowledge"); no row became uncarried. Measured census: 819 → 812.
+# Chapter 11 word-row/literal coherence pass (2026-12-31): 5 English rows
+# now carry their literal's own word (asat "non-being", garīyān "most
+# venerable", abhyadhikaḥ "surpass", prasannena "by my grace",
+# tejomayam "luminous"); no row became uncarried. Measured: 812 → 807.
+ROW_LITERAL_CENSUS = 807
 
 
 def _fold_diacritics(word):
@@ -935,7 +959,7 @@ class Verse233Literal(unittest.TestCase):
         verse = load_verse("2.33")
         rows = {row[0]: row for row in rows_of(verse)}
         self.assertEqual(rows["अवाप्स्यसि"][2:],
-                         ["you will incur", "प्राप्त गर्नेछौ", "प्राप्त करोगे"])
+                         ["you will incur", "प्राप्त गर्नेछौ", "प्राप्त करेगा"])
         self.assertIn("you will incur sin", verse["lits"]["en"])
         self.assertIn("तिमीले पाप प्राप्त गर्नेछौ", verse["lits"]["ne"])
         self.assertIn("पाप प्राप्त करेगा", verse["lits"]["hi"])

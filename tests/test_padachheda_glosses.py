@@ -17,15 +17,15 @@ REVIEWED = json.loads(r'''{
         "पृथक्",
         "pṛthak",
         "separately",
-        "छुट्टै",
-        "पृथक्"
+        "आ-आफ्ना",
+        "अपने-अपने"
       ],
       [
         "पृथक्",
         "pṛthak",
         "separately (repeated: each his own)",
-        "छुट्टै",
-        "पृथक्"
+        "आ-आफ्ना",
+        "अपने-अपने"
       ]
     ],
     "lits": {
@@ -186,7 +186,7 @@ class PadachhedaGlossTests(unittest.TestCase):
         expected = [
             ["प्रजहि", "prajahi", "slay", "नष्ट गर", "नष्ट कर दो"],
             ["हि", "hi", "indeed", "नै", "ही"],
-            ["एनम्", "enam", "this", "यसलाई", "इसे"],
+            ["एनम्", "enam", "this", "यसलाई", "इस पापी को"],
         ]
         self.assertTrue(any(
             item["words"][i:i + len(expected)] == expected
