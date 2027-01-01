@@ -218,9 +218,9 @@ def _fades(sel):
 
 # vanished and the screen went flat (owner 2026-09-01). It was a white sheet
 # for a while; it carries the book glow outside, so since 2026-12-30 (owner) it
-# fades into the page inside like every other glowing box. Options are tiles
-# like the chips (owner 2026-12-31): transparent on the sheet, lifted by their
-# hairline and shadow — the one-day --paper exemption is gone.
+# fades into the page inside like every other glowing box. Options wear the
+# question panel's wash (owner 2026-12-31): a page-coloured tint between the
+# fade's stops, lifted by hairline and shadow — neither paper nor bare green.
 # Aggregate every .lr-qbox block: the foundation book-pages registry carries
 # a bare ".lr-qbox{ position:relative; }" that a first-match search would hit.
 ok(_fades(".lr-qbox"), "the question card must fade into the page, not paint paper")

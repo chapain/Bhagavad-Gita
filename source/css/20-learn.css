@@ -219,12 +219,12 @@
   /* Options are whole ślokas now (66-134 characters), so they stack: the verse
      takes the full width and its number sits underneath, instead of the two
      competing for one line (owner 2026-09-01). */
-  /* An option on the fading sheet is a region, not a surface (owner 2026-12-31): transparent like the order chips, teal hairline + shadow. */
+  /* An option wears the question panel's wash (owner 2026-12-31): page-coloured tint between the fade's stops, teal hairline + shadow. */
   .lr-opt .onum{ font-family:Georgia,"Noto Serif Devanagari",serif; font-weight:700; color:var(--saffron-text);
                  font-size:.82rem; line-height:1; margin-bottom:2px; }
   .lr-opt{ display:flex; flex-direction:column; align-items:flex-start; gap:4px;
            text-align:left; width:100%;
-           padding:13px 15px; border-radius:12px; background:transparent;
+           padding:13px 15px; border-radius:12px; background:var(--teal-wash);
            border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line));            cursor:pointer; font-family:inherit;
            box-shadow:0 1px 3px rgba(var(--shadow),.10); transition:.15s;}
   /* hover speaks house (owner 2026-12-30): saffron edge, green fill,
@@ -265,7 +265,7 @@
   .lr-match{ display:grid; grid-template-columns:minmax(92px,22%) 1fr; gap:10px; align-items:start; }
   .lr-mcol{ display:flex; flex-direction:column; gap:8px; }
   .lr-mbtn{ text-align:left; width:100%; padding:12px 12px; border-radius:12px;
-            background:transparent; border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); cursor:pointer;
+            background:var(--teal-wash); border:1px solid color-mix(in srgb, var(--teal-mid) 45%, var(--line)); cursor:pointer;
             font-family:inherit; box-shadow:0 1px 3px rgba(var(--shadow),.10); }
   .lr-mbtn.num{ font-family:Georgia,"Noto Serif Devanagari",serif; font-weight:700; color:var(--saffron-text);
                 font-size:1.05rem; text-align:center; }
