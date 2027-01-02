@@ -308,6 +308,16 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('कामधेनु होस्', self.verses['3.10']['lits']['ne'])
         self.assertIn('इच्छापूर्ति करने वाली कामधेनु', self.verses['3.10']['lits']['hi'])
 
+    def test_3_29_first_coordinated_member_is_bare(self):
+        # The shared Nepali object marker is on अल्पज्ञहरूलाई, not on the
+        # first member. Keep the established plural lexical form unchanged.
+        rows = {r[1]: r for f in self.verses['3.29']['flow']
+                for r in f.get('words', [])}
+        self.assertEqual(rows['mandān'][2:], [
+            'the dull-witted', 'मन्दबुद्धिहरू', 'मन्दबुद्धि'])
+        self.assertIn('मन्दबुद्धि, अल्पज्ञहरूलाई', self.verses['3.29']['lits']['ne'])
+        self.assertIn('मन्दबुद्धि अल्पज्ञों को', self.verses['3.29']['lits']['hi'])
+
     def test_2_52_coordinated_hearing_rows_match_the_literals(self):
         # Phase 2 (2027-01-02): Śaṅkara and Besant support indifference toward
         # both hearing classes; each row now reproduces its own literal phrase.

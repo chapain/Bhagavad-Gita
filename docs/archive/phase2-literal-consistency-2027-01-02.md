@@ -199,6 +199,22 @@ were preserved. The witness and before/after tuple are in
 `source/verifications.json`; a dedicated regression protects the row and its
 literal context.
 
+### 3.29, coordinated object marker
+
+Śaṅkara `BG_C03_V29` identifies `mandān` as `mandaprajñān`, and Besant
+Discourse 3 (29) says "should not unsettle the foolish whose knowledge is
+imperfect." The Nepali literal is `मन्दबुद्धि, अल्पज्ञहरूलाई`: the first member
+is bare and shared `लाई` belongs to the second member.
+
+Exactly one cell changed:
+
+- `mandān` NE: `मन्दबुद्धिहरू (लाई)` → `मन्दबुद्धिहरू`.
+
+The established plural lexical form, English, Hindi, Sanskrit, literals,
+paraphrases, and every other row were preserved. The witness and before/after
+tuple are in `source/verifications.json`; a regression protects the coordinated
+construction and its literal context.
+
 ### Additional adjudications without edits
 
 - **4.39 and 4.42:** the apparent bare-object leads were not reopened. The
@@ -234,8 +250,8 @@ literal context.
 
 ## Candidates deliberately not auto-corrected
 
-- The final case-marker screen has 1,045 bracketed rows: 926 `exact`, 44
-  `shared`, 0 `changed`, 38 `bare`, and 37 `absent`; 970/1,045 are provable
+- The final case-marker screen has 1,044 bracketed rows: 926 `exact`, 44
+  `shared`, 0 `changed`, 38 `bare`, and 36 `absent`; 970/1,044 are provable
   from the sentence. Every non-OK verdict remains a screening lead, not an
   automatic fix instruction.
 - Existing pins such as 1.22's `samudyame`, 1.44's `niyatam`, and the other
@@ -251,7 +267,7 @@ Focused boundary, auditor, pāda-row, literal-follow-up, translation-fidelity,
 anvaya, and Chapter 4 suites passed. Full `python3 build.py` exited 0 /
 ALL GREEN:
 
-- 399 Python tests;
+- 400 Python tests;
 - 979 JavaScript assertions;
 - 789 site-health checks;
 - 9,889 study-structure checks;

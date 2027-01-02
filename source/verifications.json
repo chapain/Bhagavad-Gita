@@ -1190,10 +1190,11 @@
     },
     "3.29": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C03_V29 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C03_V29 bhashya_blocks). No change. Phase 2 coordinated-object review (2027-01-02): Śaṅkara BG_C03_V29 identifies mandān as mandaprajñān, and Besant Discourse 3 (29) says 'should not unsettle the foolish whose knowledge is imperfect.' The Nepali literal has मन्दबुद्धि, अल्पज्ञहरूलाई: the first member is bare and shared लाई belongs to the second. Before mandān EN/NE/HI: the dull-witted / मन्दबुद्धिहरू (लाई) / मन्दबुद्धि. After: the dull-witted / मन्दबुद्धिहरू / मन्दबुद्धि. Removed only the unsupported first-member object helper; retained the plural lexical form. Sanskrit, literals, paraphrases, and English/Hindi rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "3.30": {
