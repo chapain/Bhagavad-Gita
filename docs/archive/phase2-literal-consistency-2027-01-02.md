@@ -182,7 +182,38 @@ cells changed, with no literal or paraphrase edit:
 Witnesses and before/after tuples are recorded in `source/verifications.json`;
 a combined regression protects all three verses and their literal contexts.
 
+### 2.52, Hindi delusion-mire genitive
+
+The remaining `mohakalilam` lead was reviewed separately from the already
+completed hearing-row corrections. Śaṅkara `BG_C02_V52` identifies the
+compound as delusion-born disorder, and Besant Discourse 2 (52) calls it
+"this tangle of delusion." The canonical Hindi literal and title both use
+`मोह के दलदल`; the row alone had `मोह की दलदल (को)`.
+
+Exactly one cell changed:
+
+- `mohakalilam` HI: `मोह की दलदल (को)` → `मोह के दलदल (को)`.
+
+English, Nepali, Sanskrit, all literals and paraphrases, and every other row
+were preserved. The witness and before/after tuple are in
+`source/verifications.json`; a dedicated regression protects the row and its
+literal context.
+
 ### Additional adjudications without edits
+
+- **4.39 and 4.42:** the apparent bare-object leads were not reopened. The
+  Chapter 4 sequential review explicitly retained these verses, and the
+  occurrence-specific rows are pinned in `tests/test_ch4_finalization.py`.
+- **11.15:** the Nepali object list was retained. Chapter 11's prior review
+  examined and left this verse, and `bhūtaviśeṣasaṅghān` has an exact
+  regression pin; no row was mechanically rewritten.
+- **16.12:** the Hindi `arthasañcayān` helper remains flagged for editorial
+  adjudication. The literal uses bare `धन` before `अर्जित`, while the row has
+  `धन के संचय (को)`; the older handoff also lists 16.12 among advisories
+  awaiting Dhruba. No canonical cell changed.
+- **18.21:** the Hindi `nānābhāvān` lead is a shared-object false positive:
+  the literal explicitly has `भावों को` after the coordinated modifiers. No
+  cell changed.
 
 - **6.09:** the exact-pin locative row forms were retained. Śaṅkara and
   Besant support the coordinated categories, but the Nepali/Hindi literals
@@ -203,8 +234,8 @@ a combined regression protects all three verses and their literal contexts.
 
 ## Candidates deliberately not auto-corrected
 
-- The final case-marker screen has 1,045 bracketed rows: 925 `exact`, 44
-  `shared`, 0 `changed`, 38 `bare`, and 38 `absent`; 969/1,045 are provable
+- The final case-marker screen has 1,045 bracketed rows: 926 `exact`, 44
+  `shared`, 0 `changed`, 38 `bare`, and 37 `absent`; 970/1,045 are provable
   from the sentence. Every non-OK verdict remains a screening lead, not an
   automatic fix instruction.
 - Existing pins such as 1.22's `samudyame`, 1.44's `niyatam`, and the other
@@ -220,7 +251,7 @@ Focused boundary, auditor, pāda-row, literal-follow-up, translation-fidelity,
 anvaya, and Chapter 4 suites passed. Full `python3 build.py` exited 0 /
 ALL GREEN:
 
-- 398 Python tests;
+- 399 Python tests;
 - 979 JavaScript assertions;
 - 789 site-health checks;
 - 9,889 study-structure checks;
@@ -232,5 +263,6 @@ mismatches. All 18 generated chapter files exactly match their canonical
 JSON serialization. `git diff --check` is clean.
 
 Browser tests were skipped because Playwright/Chromium is unavailable.
-Artifact-drift verification was skipped because source files have uncommitted
-edits. No commit or push was made.
+Artifact-drift verification is run against the committed state before the
+branch is opened for review. The preceding increment was committed and pushed
+as `e18370f`; this continuation is included in the pull request.

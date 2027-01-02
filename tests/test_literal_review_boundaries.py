@@ -324,6 +324,16 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('सुने हुए और सुनने योग्य विषयों के प्रति',
                       self.verses['2.52']['lits']['hi'])
 
+    def test_2_52_delusion_mire_matches_hindi_literal(self):
+        # The literal and title both use मोह के दलदल; the row must not
+        # introduce the disagreeing genitive form मोह की दलदल.
+        rows = {r[1]: r for f in self.verses['2.52']['flow']
+                for r in f.get('words', [])}
+        self.assertEqual(rows['mohakalilam'][2:], [
+            'mire of delusion', 'मोहको हिलो', 'मोह के दलदल (को)'])
+        self.assertIn('मोहको हिलोभन्दा', self.verses['2.52']['lits']['ne'])
+        self.assertIn('मोह के दलदल को', self.verses['2.52']['lits']['hi'])
+
     def test_13_30_nepali_compound_does_not_add_an_object_marker(self):
         # Phase 2 (2027-01-02): the Nepali literal is bare after अवस्थाहरू;
         # the Hindi literal retains its shared को marker.
