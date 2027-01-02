@@ -92,6 +92,10 @@ class PadachhedaLiteralFollowup(unittest.TestCase):
                          ["according to one's sattva", 'सत्त्वअनुसार', 'सत्त्व के अनुसार'])
         self.assertIn('प्रेतों और भूतों के समूहों', verse('17.04')['lits']['hi'])
         self.assertIn('प्रेतहरू र भूतहरूका समूह', verse('17.04')['lits']['ne'])
+        # Phase 2 (2027-01-02): the first coordinated member is bare; the
+        # shared genitive remains on भूतहरूका समूहको / भूतों के समूहों की.
+        self.assertEqual(row(verse('17.04'), 'प्रेतान्')[3:],
+                         ['प्रेतहरू', 'प्रेतों'])
         self.assertEqual(row(verse('17.10'), 'यातयामम्')[2], 'long-kept')
         self.assertEqual(row(verse('17.10'), 'पर्युषितम्')[2], 'stale')
         self.assertEqual(row(verse('17.10'), 'उच्छिष्टम्')[2], 'leavings')

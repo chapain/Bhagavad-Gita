@@ -49,3 +49,16 @@ analytical `anvaya`/`anvaya_iast` now follows the reference's split
 oblation distinction is unchanged.  See
 [`chapter-4-finalization-2026-12-27.md`](chapter-4-finalization-2026-12-27.md).
 - **Retained intentional variants:** `6.39` `एतं` (grammatical concord with masc. `संशयम्`, matching Śaṅkara's gloss; `d` prints `एतन्मे`); `7.22` `तस्य आराधनम्` (matches `flow`); `10.41` `तेजोंशसम्भवम्` & `13.13` `सर्वतोक्षिशिरोमुखं` (match printed `d`); `13.12` `अनादिमत् परं ब्रह्म` (matches `flow`); optional *parasavarṇa* nasals (`1.47`/`2.04` `संख्ये`, `संन्यास` vs `सन्न्यास`).
+
+**Phase 1 structural-alignment addendum (2027-01-02):** The whole-book
+Devanagari/IAST anvaya comparison found two fields left inconsistent by the
+later adjudication, not two new textual readings. In `7.11`, `anvaya_iast` now
+follows the existing Devanagari and canonical word rows: `balavatāṃ
+kāmarāgavivarjitaṃ balam asmi …` (the earlier IAST omitted `balam` and changed
+the order). In `18.68`, the Devanagari anvaya now uses `इदं` (`idaṃ`) rather than
+`इमं`; this matches the canonical word row `इदम्`/`idam`, GRETIL, and the
+prior adjudication, while Śaṅkara's `इमं` remains a documented edition variant. The
+canonical `d`/`t`, flow rows, literals, and paraphrases were not changed by
+this addendum. The automated flow-row audit covers all 700 verses, 2,800
+pādas, 59 speaker segments, and 9,470 word rows in both lanes; see the Phase 1
+report for exact mismatch counts.

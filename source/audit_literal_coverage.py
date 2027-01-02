@@ -69,7 +69,10 @@ SUFFIX = tuple(sorted(SUFFIX, key=len, reverse=True))
 # Devanagari block, so a naive range swallowed them into the token and
 # 'है।' never matched the stopword 'है'. That alone read as 660 holes.
 TOKEN = re.compile(r'[\u0900-\u0963\u0966-\u097F\u0600-\u06FF]+')
-TOKEN_EN = re.compile(r"[A-Za-z][A-Za-z'-]+")
+# Unicode letters keep IAST proper names intact (Bhīṣma, Pāṇḍava, …).  The
+# old ASCII-only expression split those names into meaningless fragments such
+# as "bh" and "rtar", which then looked like coverage holes.
+TOKEN_EN = re.compile(r"[^\W\d_]+(?:['’\-][^\W\d_]+)*", re.UNICODE)
 
 # English function words. The Devanagari list above cannot serve here: without
 # this, every "the", "of" and "and" reads as a hole. Owner 2026-12-30: always
@@ -90,6 +93,43 @@ below yourself himself herself itself ourselves themselves myself
 
 def tokens_en(text):
     return [w.lower() for w in TOKEN_EN.findall(text or '') if w.lower() not in EN_FUNCTION]
+
+
+def en_keys(token):
+    """Return the token and possible singular forms for screening only.
+
+    English orthography is not a single reversible stem: ``heroes`` needs
+    ``hero``, while ``houses`` and ``shoes`` need ``house`` and ``shoe``.
+    Keeping the original and a few conservative candidates lets the two
+    sides match without committing to a bad stem such as ``heroe``.  This is
+    deliberately a forgiving *screen*, not a semantic lemmatizer.
+    """
+    token = token.lower().replace('’', "'")
+    keys = {token}
+    if token.endswith("'s"):
+        token = token[:-2]
+        keys.add(token)
+    if len(token) <= 3 or token.endswith('ss'):
+        return keys
+    if len(token) > 4 and token.endswith('ies'):
+        keys.add(token[:-3] + 'y')
+    if token.endswith('s'):
+        # -oes usually takes -es (heroes -> hero), but -oe words take only
+        # -s (shoes -> shoe).  Keep the raw key in either case.
+        if token.endswith('oes') and token not in {'shoes', 'toes', 'foes', 'canoes'}:
+            keys.add(token[:-2])
+        else:
+            keys.add(token[:-1])
+    if len(token) > 4 and token.endswith('es'):
+        # Include the sibilant/plural -es candidate as well.  The ordinary
+        # final-s candidate above still covers houses, shoes, movies, etc.
+        if token.endswith(('ches', 'shes', 'xes', 'zes', 'ses')):
+            keys.add(token[:-2])
+    return keys
+
+
+def content_keys(lang, token):
+    return en_keys(token) if lang == 'en' else {stem(token)}
 
 
 def stem(tok):
@@ -129,9 +169,11 @@ def audit():
                 continue
             hay = ' '.join(glosses)
             if lang == 'en':
-                hay_stems = {w.lower() for w in TOKEN_EN.findall(hay)}
+                hay_keys = set()
+                for word in TOKEN_EN.findall(hay):
+                    hay_keys.update(en_keys(word))
                 holes = [w for w in tokens_en(lits.get(lang, ''))
-                         if w.rstrip("'s") not in hay_stems]
+                         if en_keys(w).isdisjoint(hay_keys)]
                 yield s.get('n'), lang, lits.get(lang, ''), holes, glosses
                 continue
             hay_stems = {stem(t) for t in tokens(hay)}
@@ -161,17 +203,22 @@ def ballast():
             literal = lits.get(lang, '')
             if not literal:
                 continue
-            lit_stems = {stem(t) for t in tokens(literal)}
+            # Use the same language-specific tokenizer on both sides.  In
+            # particular, English must use tokens_en()/en_keys(); the
+            # Devanagari tokenizer used to make the English ballast lane empty.
+            lit_keys = set()
+            for token in content_tokens(lang, literal):
+                lit_keys.update(content_keys(lang, token))
             extra = []
             for f in flows:
                 for w in f.get('words', []):
                     if not (isinstance(w, list) and len(w) == 5):
                         continue
-                    for tok in tokens(w[idx]):
-                        st = stem(tok)
-                        if len(st) < 3:
+                    for tok in content_tokens(lang, w[idx]):
+                        keys = content_keys(lang, tok)
+                        if not any(len(key) >= 3 for key in keys):
                             continue
-                        if st in lit_stems or st in literal:
+                        if keys & lit_keys or any(key in literal for key in keys):
                             continue
                         extra.append(f"{tok}→{w[0]}")
             if extra:
@@ -225,14 +272,17 @@ def main():
                 print(f"  {verse:<6}{lang} {len(extra):>2} unused: {' '.join(extra[:8])}")
         print(f"ballast: {n_tok} row words in {n_pairs} pairs that the literal never uses")
     if '--write' in argv:
+        ballast_rows = list(ballast())
         out = os.path.join(ROOT, 'audit', 'literal-coverage.md')
         buf = io.StringIO()
-        buf.write('# Does the word-by-word add up to the sentence?\n\n')
+        buf.write('# Literal coverage screening — not a semantic verdict\n\n')
         buf.write('Generated by `source/audit_literal_coverage.py --write`.\n\n')
         buf.write('A word row is *meaning + (helper)*: the meaning is what the Sanskrit '
                   'word says, the bracketed helper is only what the target language must '
                   'add. So the rows should sum to the literal. This lists the words a '
-                  'literal uses that no row accounts for — the holes.\n\n')
+                  'literal uses that no row accounts for — the holes. **These are screening '
+                  'leads for full-verse review, not automatic defects or authorization for '
+                  'blanket rewrites.**\n\n')
         buf.write(f'{covered}/{total_tok} content words covered ({pct:.1f}%); '
                   f'{clean}/{verses} verse/language pairs complete.\n\n')
         buf.write('| verse | lang | words no row accounts for |\n|---|---|---|\n')
@@ -240,9 +290,13 @@ def main():
             buf.write(f"| {verse} | {lang} | {' '.join(holes)} |\n")
         buf.write('\n## The other direction: row words the sentence never uses\n\n')
         buf.write('A row may add grammar — that is what the bracket is for — but not '
-                  'meaning. These are row words absent from their literal.\n\n')
+                  'meaning. These are row words absent from their literal. They remain '
+                  'screening leads: synonyms, citation forms, compounds and readable '
+                  'helpers require contextual adjudication before any edit.\n\n')
+        buf.write(f"Ballast screening: {sum(len(row[3]) for row in ballast_rows)} row words "
+                  f"in {len(ballast_rows)} verse/language pairs; not defect verdicts.\n\n")
         buf.write('| verse | lang | row words not in the sentence |\n|---|---|---|\n')
-        for verse, lang, literal, extra in ballast():
+        for verse, lang, literal, extra in ballast_rows:
             buf.write(f"| {verse} | {lang} | {' '.join(extra)} |\n")
         io.open(out, 'w', encoding='utf-8').write(buf.getvalue())
         print(f"wrote {os.path.relpath(out, ROOT)}")

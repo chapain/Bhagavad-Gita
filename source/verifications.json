@@ -181,11 +181,11 @@
     },
     "1.22": {
       "sanskrit_read": "2026-12-30",
-      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found. Compared with Besant (1922), Discourse 1 (.cache/witness/besant): all three literals agree in sense; no change. (Śaṅkara wrote no bhāṣya on this verse — his bhāṣya begins at 2.11.)",
+      "note": "Literal read against the Sanskrit verse in English, Nepali and Hindi; no meaning error found. Compared with Besant (1922), Discourse 1 (.cache/witness/besant): all three literals agree in sense; no change. (Śaṅkara wrote no bhāṣya on this verse — his bhāṣya begins at 2.11.) Phase 2 row/literal review (2027-01-02): reopened only the Hindi yoddhavyam helper. Besant reads 'with whom I must strive'; the gerundive yoddhavyam and Nepali लड्नुपर्छ support obligation. Before: लड़ना है (चाहिए). After: लड़ना है. Removed the unsupported weaker modal चाहिए; the Hindi literal, samudyama pin, Sanskrit, and all other rows remain unchanged.",
       "witnesses": [
         "besant-1922"
       ],
-      "date": "2026-12-31"
+      "date": "2027-01-02"
     },
     "1.23": {
       "sanskrit_read": "2026-12-30",
@@ -797,10 +797,11 @@
     },
     "2.52": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V52 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C02_V52: śrotavyaṃ śrutaṃ ca te niṣphalaṃ pratibhāti) and Besant (1922), Discourse 2 (52: 'indifference as to what has been heard and shall be heard'). Phase 2 coordinated-case review (2027-01-02): the row glosses now reproduce the shared construction in each language's own literal. Before śrotavyasya EN/NE/HI: of what is to be heard / सुनिन बाँकी / सुनने योग्य का. After: what is yet to be heard / सुनिन बाँकी / सुनने योग्य. Before śrutasya EN/NE/HI: of what is heard / सुनिएका / सुने हुए का. After: what has been heard / सुनिएका / सुने हुए. Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "2.53": {
@@ -1565,10 +1566,11 @@
     },
     "4.33": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C04_V33 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C04_V33 bhashya_blocks: jñāne = in knowledge, the means of liberation) and Besant (1922), Discourse 4 ('culminate in wisdom'). Phase 2 word-row/literal consistency review (2027-01-02): corrected only the Nepali helper on jñāne. Before: ज्ञानमा (मै). After: ज्ञानमा (नै), matching the literal 'ज्ञानमा नै'; canonical Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "4.34": {
@@ -1941,10 +1943,11 @@
     },
     "6.09": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C06_V09 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C06_V09 bhashya_blocks). No change. Phase 2 witness review (2027-01-02): Śaṅkara BG_C06_V09 defines the coordinated categories and samabuddhi; Besant Discourse 6 (9) uses an impartial coordinated list. The existing exact-pin locative row forms are retained even though the Nepali/Hindi literals use bare coordinated nouns under सबैप्रति समान / सबके प्रति समान. This literal/row case conflict is flagged for owner adjudication; no canonical cell or fixture changed.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "6.10": {
@@ -1975,10 +1978,11 @@
     },
     "6.13": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C06_V13 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Phase 2 witness-backed row/literal review (2027-01-02): Śaṅkara BG_C06_V13 and Besant Discourse 6 (13) support gaze fixed on the nose-tip. Before nāsikāgram EN/NE/HI: the tip of the nose / नासिकाको अग्रभाग (मा) / नासिका का अग्र भाग (पर). After: the tip of the nose / नासिकाको अग्रभाग (मा) / नासिका के अग्र भाग (पर). Aligned only the Hindi genitive helper to the literal's नासिका के; Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "6.14": {
@@ -2215,10 +2219,11 @@
     },
     "6.43": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C06_V43 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C06_V43 bhashya_blocks). No change. Phase 2 conflict flagged (2027-01-02), with no edit. Śaṅkara BG_C06_V43 defines buddhi-saṃyoga as buddhyā saṃyoga ('connection with the intellect') and paurvadehika as belonging to the former body; Besant Discourse 6 (43) calls kurunandana 'O joy of the Kurus'. The English literal instead says 'understanding' and 'son of the Kurus', while Nepali/Hindi use बुद्धि. The pinned row meanings are retained; the literal/row conflict requires explicit owner adjudication rather than a silent rewrite.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "6.44": {
@@ -2335,7 +2340,7 @@
     },
     "7.11": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C07_V11 bhashya_blocks). No change.",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C07_V11 bhashya_blocks). No change. Phase 1 structural anvaya parity review (2027-01-02): checked GRETIL and the prior adjudication; aligned anvaya_iast to the existing Devanagari/canonical words by restoring balam and matching order. Before: balavatām asmi kāmarāgavivarjitaṃ; bharatarṣabha! bhūteṣu dharmāviruddhaḥ kāmaḥ asmi. After: balavatāṃ kāmarāgavivarjitaṃ balam asmi; bharatarṣabha! bhūteṣu dharmāviruddhaḥ kāmaḥ asmi. Canonical d/t, literals, and paraphrases unchanged.",
       "date": "2026-12-31",
       "witnesses": [
         "shankara-bhashya"
@@ -2527,10 +2532,11 @@
     },
     "8.05": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V05 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Phase 2 witness-backed row/literal review (2027-01-02): Śaṅkara BG_C08_V05 says saḥ madbhāvaṃ vaiṣṇavaṃ tattvaṃ yāti; Besant Discourse 8 (5) says 'he entereth into My being'. Before madbhāvam EN/NE/HI: my being / मेरो भाव (लाई) / मेरी अवस्था (को). After: my being / मेरो भाव / मेरी अवस्था (को). Removed only the unsupported Nepali object helper; Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "8.06": {
@@ -2543,10 +2549,11 @@
     },
     "8.07": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V07 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Phase 2 witness-backed row/literal review (2027-01-02): Śaṅkara BG_C08_V07 and Besant Discourse 8 (7) support remembering at all times. Before kāleṣu EN/NE/HI: times / समयहरूमा / समय (में). After: times / समयमा / समय. Aligned the rows to the literals' सबै समयमा / सब समय; Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "8.08": {
@@ -2703,10 +2710,11 @@
     },
     "8.27": {
       "sanskrit_read": "2026-12-30",
-      "note": "Compared with Śaṅkara's bhāṣya (BG_C08_V27 bhashya_blocks). No change.",
-      "date": "2026-12-31",
+      "note": "Phase 2 witness-backed row/literal review (2027-01-02): Śaṅkara BG_C08_V27 and Besant Discourse 8 (27) support being firm in yoga in all times. Before kāleṣu EN/NE/HI: times / समयहरूमा / समय (में). After: times / समयमा / समय. Aligned the rows to the literals' सबै समयमा / सब समय; Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "8.28": {
@@ -4144,11 +4152,12 @@
       ]
     },
     "13.19": {
-      "note": "Compared with Śaṅkara's bhāṣya. No change.",
-      "date": "2026-12-30",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C13_V19: prakṛtiṃ puruṣaṃ ... ubhāv api ... viddhi; vikārāṃś ca guṇāṃś caiva ... viddhi) and Besant (1922), Discourse 13, verse 20 (edition 13.19: 'Matter and Spirit ... both ... modifications and qualities ... Matter-born'). Phase 2 coordinated-row review (2027-01-02): the literals share one marker on both/second member; removed duplicate or unsupported markers and put the first pair's marker on ubhau. Before/after: prakṛtim NE/HI प्रकृति (लाई)/प्रकृति (को) → प्रकृति/प्रकृति; puruṣam पुरुष (लाई)/पुरुष (को) → पुरुष/पुरुष; ubhau दुवै/दोनों → दुवै (लाई)/दोनों (को); vikārān विकारहरू (लाई)/विकारों (को) → विकारहरू/विकारों; guṇān NE गुणहरू (लाई) → गुणहरू (HI गुणों (को) retained). Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "sanskrit_read": "2026-12-30",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "13.20": {
@@ -4232,11 +4241,12 @@
       ]
     },
     "13.30": {
-      "note": "Compared with Śaṅkara's bhāṣya. No change.",
-      "date": "2026-12-30",
+      "note": "Compared with Śaṅkara's bhāṣya (BG_C13_V30) and Besant (1922), Discourse 13 (31; edition 13.30: diversified existence of beings rooted in One and spreading forth from it). Phase 2 coordinated-case review (2027-01-02): the Nepali literal has no object marker after अवस्थाहरू, while the Hindi literal retains को. Before bhūtapṛthagbhāvam EN/NE/HI: the manifold states of beings / प्राणीहरूका विविध अवस्थाहरू (लाई) / प्राणियों की विविध अवस्थाओं (को). After: the manifold states of beings / प्राणीहरूका विविध अवस्थाहरू / प्राणियों की विविध अवस्थाओं (को). Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "sanskrit_read": "2026-12-30",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "13.31": {
@@ -4864,11 +4874,12 @@
       ]
     },
     "17.04": {
-      "note": "Compared with Śaṅkara's bhāṣya. No change.",
-      "date": "2026-12-30",
+      "note": "Prior comparison with Śaṅkara's bhāṣya retained. Phase 2 witness: Besant (1922), Discourse 17, verse 4 ('worship ghosts and troops of nature-spirits'), plus the edition's Nepali/Hindi literals. Coordinated-genitive review (2027-01-02): the shared genitive is carried by भूतहरूका समूहको / भूतों के समूहों की on the second member, not by the first member. Before pretān NE/HI: प्रेतहरू (को)/प्रेतों (को). After: प्रेतहरू/प्रेतों. Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "sanskrit_read": "2026-12-30",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "17.05": {
@@ -4928,11 +4939,12 @@
       ]
     },
     "17.12": {
-      "note": "Compared with Śaṅkara's bhāṣya. No change.",
-      "date": "2026-12-30",
+      "note": "Compared with Śaṅkara's bhāṣya. No change. Phase 2 witness review (2027-01-02): Besant Discourse 17 (12) supports fruit, self-glorification/display, and rājasic sacrifice; Śaṅkara BG_C17_V12 only repeats the verse. Retained the yajñam helpers because the literals use the pronoun referents त्यसलाई / उसे. No canonical cell changed.",
+      "date": "2027-01-02",
       "sanskrit_read": "2026-12-30",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "17.13": {
@@ -5344,11 +5356,12 @@
       ]
     },
     "18.36": {
-      "note": "Compared with Śaṅkara's bhāṣya. No change.",
-      "date": "2026-12-30",
+      "note": "Phase 2 witness-backed row/literal review (2027-01-02): Śaṅkara BG_C18_V36 and Besant Discourse 18 (36) support reaching the end/cessation of pain. Before duḥkhāntam EN/NE/HI: the end of suffering / दुःखको अन्त्य (मा) / दुःख का अन्त (तक). After: the end of suffering / दुःखको अन्त्य (मा) / दुःख के अन्त (तक). Aligned only the Hindi genitive helper to the literal's दुःख के; Sanskrit, literals, paraphrases, and all other rows unchanged.",
+      "date": "2027-01-02",
       "sanskrit_read": "2026-12-30",
       "witnesses": [
-        "shankara-bhashya"
+        "shankara-bhashya",
+        "besant-1922"
       ]
     },
     "18.37": {
@@ -5600,7 +5613,7 @@
       ]
     },
     "18.68": {
-      "note": "Compared with Śaṅkara's bhāṣya. No change.",
+      "note": "Compared with Śaṅkara's bhāṣya. No change. Phase 1 structural anvaya parity review (2027-01-02): checked GRETIL (ya idaṃ) and the prior adjudication; aligned the anvaya Devanagari to the canonical idaṃ form. Before token: इमं After token: इदं Canonical d/t, literals, and paraphrases unchanged; the Śaṅkara imaṃ variant remains a documented edition variant.",
       "date": "2026-12-30",
       "sanskrit_read": "2026-12-30",
       "witnesses": [

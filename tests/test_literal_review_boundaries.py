@@ -235,6 +235,14 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertIn('मैले कससँग लड्नुपर्छ', self.verses['1.22']['lits']['ne'])
         self.assertIn('मुझे किससे लड़ना है', self.verses['1.22']['lits']['hi'])
 
+    def test_1_22_yoddhavyam_does_not_add_a_weaker_should(self):
+        rows = {r[1]: r for f in self.verses['1.22']['flow'] for r in f.get('words', [])}
+        # Phase 2 (2027-01-02): the gerundive and Besant's "must strive"
+        # support obligation.  The literal's लड़ना है already carries it;
+        # the removed (चाहिए) would introduce a weaker modal.
+        self.assertEqual(rows['yoddhavyam'][2:],
+                         ['to be fought', 'लड्नुपर्छ', 'लड़ना है'])
+
     def test_1_23_dhartarashtra_patronymic_in_nepali(self):
         row = next(r for f in self.verses['1.23']['flow'] for r in f.get('words', []) if r[1] == 'dhārtarāṣṭrasya')
         self.assertEqual(row[2:], ['of the son of Dhṛtarāṣṭra', 'धृतराष्ट्रका छोराको', 'धृतराष्ट्र के पुत्र का'])
@@ -299,6 +307,69 @@ class LiteralReviewBoundaries(unittest.TestCase):
         self.assertEqual(rows['kāmadhuk'][2:], ['fulfilling cow', 'पूरा गर्ने कामधेनु', 'पूरा करने वाली कामधेनु'])
         self.assertIn('कामधेनु होस्', self.verses['3.10']['lits']['ne'])
         self.assertIn('इच्छापूर्ति करने वाली कामधेनु', self.verses['3.10']['lits']['hi'])
+
+    def test_2_52_coordinated_hearing_rows_match_the_literals(self):
+        # Phase 2 (2027-01-02): Śaṅkara and Besant support indifference toward
+        # both hearing classes; each row now reproduces its own literal phrase.
+        rows = {r[1]: r for f in self.verses['2.52']['flow']
+                for r in f.get('words', [])}
+        self.assertEqual(rows['śrotavyasya'][2:], [
+            'what is yet to be heard', 'सुनिन बाँकी', 'सुनने योग्य'])
+        self.assertEqual(rows['śrutasya'][2:], [
+            'what has been heard', 'सुनिएका', 'सुने हुए'])
+        self.assertIn('what has been heard and what is yet to be heard',
+                      self.verses['2.52']['lits']['en'])
+        self.assertIn('सुनिएका र सुनिन बाँकी कुराहरूप्रति',
+                      self.verses['2.52']['lits']['ne'])
+        self.assertIn('सुने हुए और सुनने योग्य विषयों के प्रति',
+                      self.verses['2.52']['lits']['hi'])
+
+    def test_13_30_nepali_compound_does_not_add_an_object_marker(self):
+        # Phase 2 (2027-01-02): the Nepali literal is bare after अवस्थाहरू;
+        # the Hindi literal retains its shared को marker.
+        rows = {r[1]: r for f in self.verses['13.30']['flow']
+                for r in f.get('words', [])}
+        self.assertEqual(rows['bhūtapṛthagbhāvam'][2:], [
+            'the manifold states of beings', 'प्राणीहरूका विविध अवस्थाहरू',
+            'प्राणियों की विविध अवस्थाओं (को)'])
+        self.assertIn('प्राणीहरूका विविध अवस्थाहरू एकै',
+                      self.verses['13.30']['lits']['ne'])
+        self.assertIn('प्राणियों की विविध अवस्थाओं को',
+                      self.verses['13.30']['lits']['hi'])
+
+    def test_hindi_genitive_helpers_follow_their_literals(self):
+        # Phase 2 (2027-01-02): these are literal-alignment corrections, not
+        # a new grammar rule; the established 5.27 नासिका के pin is retained.
+        rows13 = {r[1]: r for f in self.verses['6.13']['flow']
+                  for r in f.get('words', [])}
+        self.assertEqual(rows13['nāsikāgram'][2:], [
+            'the tip of the nose', 'नासिकाको अग्रभाग (मा)',
+            'नासिका के अग्र भाग (पर)'])
+        self.assertIn('अपनी नासिका के अग्र भाग पर',
+                      self.verses['6.13']['lits']['hi'])
+        rows18 = {r[1]: r for f in self.verses['18.36']['flow']
+                  for r in f.get('words', [])}
+        self.assertEqual(rows18['duḥkhāntam'][2:], [
+            'the end of suffering', 'दुःखको अन्त्य (मा)', 'दुःख के अन्त (तक)'])
+        self.assertIn('दुःख के अन्त तक', self.verses['18.36']['lits']['hi'])
+
+    def test_ch8_being_and_time_rows_match_the_literals(self):
+        # Phase 2 (2027-01-02): remove helpers absent from each own literal;
+        # retain the Hindi madbhāvam marker, which is explicitly present.
+        rows05 = {r[1]: r for f in self.verses['8.05']['flow']
+                  for r in f.get('words', [])}
+        self.assertEqual(rows05['madbhāvam'][2:], [
+            'my being', 'मेरो भाव', 'मेरी अवस्था (को)'])
+        self.assertIn('मेरो भाव प्राप्त', self.verses['8.05']['lits']['ne'])
+        self.assertIn('मेरी अवस्था को', self.verses['8.05']['lits']['hi'])
+        for ref in ('8.07', '8.27'):
+            rows = {r[1]: r for f in self.verses[ref]['flow']
+                    for r in f.get('words', [])}
+            with self.subTest(verse=ref):
+                self.assertEqual(rows['kāleṣu'][2:], [
+                    'times', 'समयमा', 'समय'])
+                self.assertIn('सबै समयमा', self.verses[ref]['lits']['ne'])
+                self.assertIn('सब समय', self.verses[ref]['lits']['hi'])
 
     def test_case_relations_read_as_the_literals_do(self):
         expected = {
