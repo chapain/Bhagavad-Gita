@@ -127,12 +127,14 @@ REVIEWED = {
     },
     "1.46": {
         # F6: the first privative `अ` row read "not" where the shape is the
-        # same privative as the second one, which read "without".
+        # same privative as the second one, which read "without". The second
+        # privative is now merged into the compound aśastraṃ (unarmed), and
+        # śastrapāṇayaḥ (weapons in hand) is merged from śastra + pāṇayaḥ.
         "rows": [
             ["अ", "a", "without", "बिना", "बिना"],
             ["प्रतीकारम्", "pratīkāram", "resistance", "प्रतिरोध", "प्रतिरोध"],
-            ["अ", "a", "without", "बिना", "बिना"],
-            ["शस्त्रम्", "śastram", "weapons (unarmed)", "शस्त्र", "शस्त्र"],
+            ["अशस्त्रम्", "aśastraṃ", "unarmed", "निःशस्त्र", "निहत्था"],
+            ["शस्त्रपाणयः", "śastrapāṇayaḥ", "weapons in hand", "शस्त्र लिएका", "शस्त्र लिए"],
         ],
         "lits": {
             "en": "“If the sons of Dhṛtarāṣṭra, weapons in hand, should kill me in battle — me unarmed and unresisting — that would be better for me.”",

@@ -139,11 +139,9 @@ class ChapterOneContextualGlosses(unittest.TestCase):
         self.assertEqual(row("1.41", "kula")[2:], [
             "of the family", "कुल (का)", "कुल (की)",
         ])
-        self.assertEqual(row("1.45", "rājya")[2:], [
-            "kingdom", "राज्य (र)", "राज्य (और)",
-        ])
-        self.assertEqual(row("1.45", "sukha")[2:], [
-            "pleasure", "सुख (को)", "सुख (के)",
+        # rājya + sukha + lobhena merged into the compound rājyasukhalobhena.
+        self.assertEqual(row("1.45", "rājyasukhalobhena")[2:], [
+            "by greed for kingdom and pleasure", "राज्य-सुखको लोभले", "राज्य-सुख के लोभ से",
         ])
         self.assertIn("अधर्मले सम्पूर्ण कुललाई दबाउँछ", VERSES["1.40"]["lits"]["ne"])
         self.assertIn("अधर्म पूरे कुल को दबा लेता है", VERSES["1.40"]["lits"]["hi"])
