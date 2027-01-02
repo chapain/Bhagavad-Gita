@@ -2,6 +2,14 @@
 
 ## Scope and status
 
+> **Status reconciliation (2027-01-02):** the 700 dated entries in
+> `source/verifications.json` record literal readings against Sanskrit and the
+> witnesses actually named there. Translation-witness coverage is now 700/700,
+> but these records do not complete this separate lexical audit or certify
+> every comparison semantically. See [verification status](verification-status-2027-01-02.md)
+> and the [Besant comparison report](besant-1922-comparison-2027-01-02.md) for
+> the precise remaining queues.
+
 Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be mentally reordered into a natural reading of that verse. Review is contextual: Sanskrit form, phrase grouping, and the complete trilingual literal are evidence; matching strings across verses is not a correctness rule.
 
 Historical reviews cover Chapters 1–18 (700 verses), with Chapters 16–18 reviewed verse by verse; screening results were treated only as leads, not verdicts. The 2026-12-27 follow-up re-read Chapter 1 (1.01–1.47: 47 verses and 644 word rows) against the Sanskrit/IAST, anvaya and flow rows, literals, and paraphrases. It is a Chapter 1 follow-up, not a new whole-book certification. A first targeted research pass on the same date adjudicated five disputed rows in Chapters 2–5. A second targeted follow-up then adjudicated 2.31, 5.13, and 5.20, making two English-only corrections and retaining the other disputed forms. A further bounded batch re-read 2.03, 3.20, 4.22, 5.11, and 5.29: it corrected the 2.03 prohibitive `mā`/`gamaḥ`/`sma` glosses and retained the five participle rows. None of these Chapters 2–5 passes completed the broader 186-verse / 2,591-row audit. Other chapters retain their historical review state.
