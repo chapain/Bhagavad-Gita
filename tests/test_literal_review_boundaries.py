@@ -142,7 +142,7 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_context_reviewed_nepali_case_markers_are_pinned(self):
         reviewed = {
-            '1.11': {'sarve': 1}, '1.37': {'vayam': 1}, '1.38': {'lobha': 1},
+            '1.11': {'sarve': 1}, '1.37': {'vayam': 1}, '1.38': {'lobhopahatacetasaḥ': 1},
             '1.40': {'adharmaḥ': 1}, '1.42': {'saṅkaraḥ': 1}, '1.47': {'śoka': 1},
             '2.07': {'doṣa': 1}, '2.21': {'puruṣaḥ': 1}, '2.22': {'naraḥ': 1},
             '2.26': {'tvam': 1}, '2.27': {'tvam': 1}, '2.29': {'anyaḥ': 2},
@@ -246,10 +246,11 @@ class LiteralReviewBoundaries(unittest.TestCase):
 
     def test_1_40_locative_clause_is_read_as_the_literals_do(self):
         verses = [r for f in self.verses['1.40']['flow'] for r in f.get('words', [])]
-        kula = [r for r in verses if r[1] == 'kula']
-        kṣaye = next(r for r in verses if r[1] == 'kṣaye')
-        self.assertEqual([r[2:] for r in kula], [['family', 'कुल', 'कुल'], ['family', 'कुल', 'कुल']])
-        self.assertEqual(kṣaye[2:], ['when destroyed', 'विनाशसँगै', 'नाश से'])
+        # kulakṣaye (kula + kṣaye) is a single compound row, not split.
+        kulakṣaye = next(r for r in verses if r[1] == 'kulakṣaye')
+        self.assertEqual(kulakṣaye[2:], ['when the family is destroyed', 'कुलविनाशमा', 'कुल के नाश में'])
+        kulam = next(r for r in verses if r[1] == 'kulam')
+        self.assertEqual(kulam[2:], ['the family', 'कुल (लाई)', 'कुल (के)'])
 
     def test_1_42_people_led_to_hell_take_their_contextual_case(self):
         rows = {r[1]: r for f in self.verses['1.42']['flow'] for r in f.get('words', [])}

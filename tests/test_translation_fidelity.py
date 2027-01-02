@@ -355,7 +355,7 @@ TERM_IN_COMPOUND = {("2.02", "जुष्टम्")}
 # now carry their literal's own word (asat "non-being", garīyān "most
 # venerable", abhyadhikaḥ "surpass", prasannena "by my grace",
 # tejomayam "luminous"); no row became uncarried. Measured: 812 → 807.
-ROW_LITERAL_CENSUS = 805
+ROW_LITERAL_CENSUS = 797
 
 
 def _fold_diacritics(word):
