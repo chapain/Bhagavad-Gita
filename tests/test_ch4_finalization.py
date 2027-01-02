@@ -144,7 +144,7 @@ class ChapterFourFinalization(unittest.TestCase):
             ("4.41", "sannyasta", 0, ["renounced", "त्यागेको", "त्याग करने वाला"]),
             ("4.41", "saṁśayam", 0, ["whose doubt", "सन्देह", "सन्देह"]),
             ("4.41", "ātmavantam", 0, ["self-possessed", "आत्मस्थ (व्यक्तिलाई)", "आत्मस्थ (पुरुष को)"]),
-            ("4.41", "nibadhnanti", 0, ["bind", "बाँध्दैन", "बाँधते हैं"]),
+            ("4.41", "nibadhnanti", 0, ["bind", "बाँध्छन्", "बाँधते हैं"]),
             ("4.42", "hṛtstham", 0, ["dwelling in the heart", "हृदयमा रहेको", "हृदय में रहने वाला"]),
             ("4.42", "asinā", 0, ["with the sword", "तरबारले", "तलवार से"]),
             ("4.42", "yogam", 0, ["in yoga", "योग (मा)", "योग (में)"]),
