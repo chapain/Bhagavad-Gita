@@ -1,6 +1,6 @@
 # Title and description advisories — review worksheet
 
-Snapshot of 2027-01-01, from `python3 source/audit_titles.py --markdown`. Re-run it after
+Snapshot of 2027-01-02, from `python3 source/audit_titles.py --markdown`. Re-run it after
 any change to `source/ch*.json`; this file is a worklist, not site content.
 
 **An advisory is a candidate for review, not a finding of error.** Sanskrit
@@ -359,7 +359,7 @@ want them to survive a regeneration.
 |  | 6.40 | The Lord says: no doer of good comes to grief | The Blessed Lord said: O Pārtha, neither in this world nor in the next is there destruction for him; for none who does good, my dear, goes to evil. | ☐ | ☐ | ☐ |
 |  | 6.41 | Fallen yogi: righteous worlds, then a pure, rich home | Having attained the worlds of the righteous and dwelt there for many long years, he who fell from yoga is born again in the house of the pure and prosperous. | ☐ | ☐ | ☐ |
 |  | 6.42 | Birth among wise yogis is rare for the fallen yogi | Or he is born into a family of wise yogis; truly a birth like this is harder to obtain in this world. | ☐ | ☐ | ☐ |
-|  | 6.43 | He regains the insight of his former life | There he regains the understanding of his former body, O son of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
+|  | 6.43 | He regains the insight of his former life | There he regains the connection with the intellect belonging to his former body, O joy of the Kurus, and from there he strives again for perfection. | ☐ | ☐ | ☐ |
 |  | 6.44 | Past practice draws him; seekers pass word-Brahman | By that very former practice he is carried along, even in spite of himself; even the one who merely wishes to know yoga transcends the word-Brahman. | ☐ | ☐ | ☐ |
 |  | 6.45 | Through many births the yogi reaches the highest | But the yogi who strives with effort, purified of sin, perfected gradually through many births, then reaches the highest state. | ☐ | ☐ | ☐ |
 |  | 6.46 | The yogi excels ascetics and scholars; be a yogi | The yogi is greater than the ascetics, deemed greater than even the men of knowledge, and greater than the men of action; therefore be a yogi, O Arjuna. | ☐ | ☐ | ☐ |
