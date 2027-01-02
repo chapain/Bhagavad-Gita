@@ -1054,17 +1054,19 @@ print(f"case markers: {_case.get('exact',0)} exact, {_case.get('shared',0)} shar
 # together should account for the literal. This is a long editorial climb, not
 # a gate — the number only has to go up. Worklist: audit/literal-coverage.md.
 from audit_literal_coverage import summary as _coverage_summary  # noqa: E402
+from verification_summary import summarize as _verification_summary  # noqa: E402
 _hit, _tok, _pairs, _clean = _coverage_summary()
 _ver = _json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                         'verifications.json'), encoding='utf-8'))
-_entries = (_ver.get('checked') or {}).values()
-_checked = len(list(_entries))
-_sanskrit = sum(1 for v in (_ver.get('checked') or {}).values() if v.get('sanskrit_read'))
-_witness = sum(1 for v in (_ver.get('checked') or {}).values() if v.get('witnesses'))
+_verification = _verification_summary(_ver.get('checked') or {})
+_sanskrit = _verification['sanskrit_read']
+_any_witness = _verification['any_witness']
+_translation = _verification['translation_witness']
 print(f"read vs Sanskrit:  {_sanskrit}/700 verses — literals read in all three "
       f"languages against the verse (log: source/verifications.json)")
-print(f"outside witness:   {_witness}/700 verses also compared with a "
-      f"public-domain translation")
+print(f"public-domain source: {_any_witness}/700 verses have a recorded witness")
+print(f"outside translation: {_translation}/700 verses have a recorded translation "
+      f"witness; {_verification['translation_gap']} remain unrecorded")
 
 print(f"literal coverage: {_hit}/{_tok} content words answered by a row "
       f"({100.0*_hit/_tok:.1f}%), {_clean}/{_pairs} verse/language pairs complete "
