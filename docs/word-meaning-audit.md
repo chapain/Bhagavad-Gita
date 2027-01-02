@@ -4,10 +4,11 @@
 
 > **Status reconciliation (2027-01-02):** the 700 dated entries in
 > `source/verifications.json` record literal readings against Sanskrit and the
-> witnesses actually named there; they do not complete this separate lexical
-> audit or establish a 700/700 outside-translation count. See
-> [verification status](verification-status-2027-01-02.md) for the precise
-> remaining queues.
+> witnesses actually named there. Translation-witness coverage is now 700/700,
+> but these records do not complete this separate lexical audit or certify
+> every comparison semantically. See [verification status](verification-status-2027-01-02.md)
+> and the [Besant comparison report](besant-1922-comparison-2027-01-02.md) for
+> the precise remaining queues.
 
 Review whether each verse's English, Nepali, and Hindi word-meaning pairs can be mentally reordered into a natural reading of that verse. Review is contextual: Sanskrit form, phrase grouping, and the complete trilingual literal are evidence; matching strings across verses is not a correctness rule.
 

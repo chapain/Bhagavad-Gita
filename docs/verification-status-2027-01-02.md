@@ -12,44 +12,35 @@ The evidence classes are separate:
   with their own `bhashya_blocks`, plus the four explicitly documented
   adjacent-block attestations at 5.08, 5.27, 8.01 and 8.02. The other 57
   verses are Chapter 1 and 2.01–2.10; Śaṅkara's bhāṣya begins at 2.11.
-- **Translation witnesses:** 146/700 entries have a recorded translation
-  witness. Besant accounts for 145 entries, Telang for one, and Ramanuja and
-  Jnaneshwari for one each; there are overlaps, so the unique total is 146.
-  **554 entries have no recorded translation witness.**
+- **Translation witnesses:** 700/700 entries now have a recorded translation
+  witness. The 554 previously unrecorded comparisons were individually recorded
+  on 2027-01-02 with raw Besant file, printed-verse and date metadata. Besant
+  covers 699/700 entries; **6.11** retains its existing Ramanuja and Jnaneshwari
+  attestations instead. The unique total and translation-witness gap are **700
+  and 0**, respectively.
 - `shankara-bhashya` is Sanskrit commentary, not an outside translation. It
   must not be used to inflate the translation-witness count.
 
+The complete per-verse report is
+[`docs/besant-1922-comparison-2027-01-02.md`](besant-1922-comparison-2027-01-02.md).
+It records the app and Besant English literals, canonical IAST, raw witness,
+printed reference, and ledger assessment for each comparison. The assessments
+are review records, not 554 certified semantic verdicts; some remain generic
+or provisional. No canonical Sanskrit, literal, paraphrase or word row was
+changed by this comparison increment.
+
 The health report now prints the any-public-domain-source count and the
-actual translation-witness count separately. This is a reporting correction;
-no canonical chapter JSON or verse entry was changed.
+actual translation-witness count separately. This reporting correction does
+not change canonical chapter JSON; the comparison pass separately updated the
+ledger's evidence metadata and notes.
 
 ## Remaining editorial work
 
-1. **Recorded translation comparison:** 554 verses still lack a recorded
-   outside-translation witness. They must be read and recorded individually;
-   their Sanskrit-read entries do not fill that gap.
-
-   | Chapter | Verses without a recorded translation witness |
-   |---|---:|
-   | 1 | 0 |
-   | 2 | 61 |
-   | 3 | 42 |
-   | 4 | 41 |
-   | 5 | 29 |
-   | 6 | 43 |
-   | 7 | 30 |
-   | 8 | 25 |
-   | 9 | 34 |
-   | 10 | 1 (10.31) |
-   | 11 | 22 |
-   | 12 | 20 |
-   | 13 | 32 |
-   | 14 | 27 |
-   | 15 | 20 |
-   | 16 | 24 |
-   | 17 | 26 |
-   | 18 | 77 |
-   | **Total** | **554** |
+1. **Comparison review:** the new translation-witness coverage is complete, but
+   individual review remains open for the **15 explicitly flagged** records and
+   the other generic or provisional assessments in the full report. Existing
+   holds and advisories also stay preserved. Do not reinterpret the witness
+   total as certification of each comparison.
 
 2. **Broader lexical audit:** `docs/word-meaning-audit.md` explicitly leaves
    the Chapters 2–5 audit open: **186 verses / 2,591 word rows**. The dated
