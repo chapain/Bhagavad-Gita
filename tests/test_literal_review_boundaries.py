@@ -193,6 +193,31 @@ class LiteralReviewBoundaries(unittest.TestCase):
         row = next(r for f in self.verses['6.08']['flow'] for r in f.get('words', []) if r[1] == 'vijñāna')
         self.assertEqual(row[2:], ['and realization', 'साक्षात्कार (मा)', 'साक्षात्कार (में)'])
 
+    def test_6_09_and_6_43_witness_adjudication(self):
+        # 6.09: the locative rows and the coordinated list/predicate construction
+        # are compatible; do not turn the scanner's bare-stem lead into an edit.
+        rows09 = {r[1]: r for f in self.verses['6.09']['flow']
+                  for r in f.get('words', [])}
+        self.assertEqual(rows09['pāpeṣu'][2:], [
+            'among sinners', 'पापीहरूमा', 'पापी (में)'])
+        self.assertEqual(rows09['samabuddhiḥ'][2:], [
+            'the same toward (of equal mind)', 'सबैप्रति समान', 'सबके प्रति समान'])
+        self.assertIn('सबैप्रति समान', self.verses['6.09']['lits']['ne'])
+        self.assertIn('सबके प्रति समान', self.verses['6.09']['lits']['hi'])
+
+        # 6.43: follow Śaṅkara/Besant for buddhi-saṃyoga and the address,
+        # while retaining the established pinned word rows.
+        v43 = self.verses['6.43']
+        self.assertEqual(v43['lits']['en'],
+            'There he regains the connection with the intellect belonging to his former body, '
+            'O joy of the Kurus, and from there he strives again for perfection.')
+        self.assertIn('पूर्वशरीरको बुद्धिसँगको सम्बन्ध', v43['lits']['ne'])
+        self.assertIn('पूर्व-शरीर की बुद्धि से जुड़ाव को', v43['lits']['hi'])
+        rows43 = {r[1]: r for f in v43['flow'] for r in f.get('words', [])}
+        self.assertEqual(rows43['buddhisaṁyogam'][2:], [
+            'connection with the intellect', 'बुद्धिसँगको सम्बन्ध', 'बुद्धि से जुड़ाव'])
+        self.assertEqual(rows43['kurunandana'][2], 'O joy of the Kurus')
+
     def test_16_05_second_endowment_is_not_the_ergative_subject(self):
         row = next(r for f in self.verses['16.05']['flow'] for r in f.get('words', []) if r[1] == 'sampadam')
         self.assertEqual(row[2:], ['the endowment', 'सम्पत्ति', 'सम्पदा'])

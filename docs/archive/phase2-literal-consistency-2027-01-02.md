@@ -215,6 +215,23 @@ paraphrases, and every other row were preserved. The witness and before/after
 tuple are in `source/verifications.json`; a regression protects the coordinated
 construction and its literal context.
 
+### 6.09 and 6.43, owner-directed adjudication
+
+- **6.09:** retained after reviewing Śaṅkara `BG_C06_V09` and Besant
+  Discourse 6 (9). The Sanskrit category nouns are locative, and the current
+  target-language coordinated list followed by `सबैप्रति समान` /
+  `सबके प्रति समान` is a compatible predicate construction. The scanner's
+  bare-stem lead was a false positive; no canonical cell, literal, paraphrase,
+  or fixture changed.
+- **6.43:** followed the owner-directed witness reading. Śaṅkara
+  `BG_C06_V43` defines `buddhi-saṃyoga` as `buddhyā saṃyoga`, and Besant
+  Discourse 6 (43) calls `kurunandana` “O joy of the Kurus.” Exactly three
+  literal cells changed: English now says “connection with the intellect
+  belonging to his former body” and “O joy of the Kurus”; Nepali and Hindi
+  now include the corresponding `बुद्धिसँगको सम्बन्ध` / `बुद्धि से जुड़ाव`
+  relation. The pinned rows, Sanskrit, paraphrases, and all other cells were
+  preserved. Full before/after strings are in `source/verifications.json`.
+
 ### Additional adjudications without edits
 
 - **4.39 and 4.42:** the apparent bare-object leads were not reopened. The
@@ -231,16 +248,6 @@ construction and its literal context.
   the literal explicitly has `भावों को` after the coordinated modifiers. No
   cell changed.
 
-- **6.09:** the exact-pin locative row forms were retained. Śaṅkara and
-  Besant support the coordinated categories, but the Nepali/Hindi literals
-  use bare coordinated nouns under `सबैप्रति समान` / `सबके प्रति समान`.
-  This literal/row case conflict is flagged for owner adjudication; neither
-  canonical data nor the fixture changed.
-- **6.43:** Śaṅkara defines `buddhi-saṃyoga` as `buddhyā saṃyoga` (“connection
-  with the intellect”), and Besant calls `kurunandana` “O joy of the Kurus.”
-  The English literal instead says “understanding” and “son of the Kurus”;
-  Nepali/Hindi use `बुद्धि`. The pinned rows and conflicting literals were
-  retained and the conflict explicitly flagged, not silently rewritten.
 - **17.12:** Besant supports fruit, display/self-glorification, and rājasic
   sacrifice. The `yajñam` helpers were retained because the literals use the
   pronoun referents `त्यसलाई` / `उसे`; no cell changed.
@@ -267,7 +274,7 @@ Focused boundary, auditor, pāda-row, literal-follow-up, translation-fidelity,
 anvaya, and Chapter 4 suites passed. Full `python3 build.py` exited 0 /
 ALL GREEN:
 
-- 400 Python tests;
+- 401 Python tests, including the 6.09/6.43 adjudication regression;
 - 979 JavaScript assertions;
 - 789 site-health checks;
 - 9,889 study-structure checks;
