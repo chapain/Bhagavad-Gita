@@ -151,7 +151,7 @@ class AnvayaTests(unittest.TestCase):
         self.assertIn('न उ इह', by_id['17.28'])
         self.assertIn('कृषिगौरक्ष्यवाणिज्यं', by_id['18.44'])
         self.assertIn('त्वम्', by_id['18.58'])
-        self.assertIn('इमं परमं गुह्यम्', by_id['18.68'])
+        self.assertIn('इदं परमं गुह्यम्', by_id['18.68'])
 
     def test_paninian_anvaya_fidelity_and_grammar_invariants(self):
         all_verses = []

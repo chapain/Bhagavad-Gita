@@ -99,6 +99,20 @@ class ChaptersThirteenToFifteenReview(unittest.TestCase):
         self.assertEqual(row(13, '13.21', 'सत्')[3:], ['असल (र)', 'शुभ (और)'])
         self.assertEqual(row(13, '13.21', 'योनि')[3:], ['योनि (मा)', 'योनियों (में)'])
 
+    def test_1319_coordinated_pairs_share_one_marker(self):
+        # Phase 2 (2027-01-02): the first pair's shared marker belongs on
+        # ubhau; the second pair has no NE object marker and shares HI को.
+        expected = {
+            'प्रकृतिम्': ['प्रकृति', 'प्रकृति'],
+            'पुरुषम्': ['पुरुष', 'पुरुष'],
+            'उभौ': ['दुवै (लाई)', 'दोनों (को)'],
+            'विकारान्': ['विकारहरू', 'विकारों'],
+            'गुणान्': ['गुणहरू', 'गुणों (को)'],
+        }
+        for sanskrit, glosses in expected.items():
+            with self.subTest(sanskrit=sanskrit):
+                self.assertEqual(row(13, '13.19', sanskrit)[3:], glosses)
+
     def test_1417_and_1419_ablative_and_comparative(self):
         self.assertEqual(row(14, '14.17', 'तमसः')[2:],
                          ['from tamas', 'तमबाट', 'तम से'])

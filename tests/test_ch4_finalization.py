@@ -113,7 +113,10 @@ class ChapterFourFinalization(unittest.TestCase):
             ("4.32", "vimokṣyase", 0, ["released", "तिमी मुक्त हुनेछौ", "मुक्त हो जाएगा"]),
             ("4.33", "śreyān", 0, ["better", "श्रेष्ठ (छ)", "श्रेष्ठ (है)"]),
             ("4.33", "yajñāt", 0, ["sacrifice", "यज्ञ (भन्दा)", "यज्ञ (से)"]),
-            ("4.33", "jñāne", 0, ["in knowledge", "ज्ञानमा (मै)", "ज्ञान में (ही)"]),
+            # Phase 2 (2027-01-02): the literal has ज्ञानमा नै; मै would
+            # incorrectly supply a first-person helper. Witnesses are recorded
+            # in source/verifications.json for this verse.
+            ("4.33", "jñāne", 0, ["in knowledge", "ज्ञानमा (नै)", "ज्ञान में (ही)"]),
             ("4.34", "tat", 0, ["that", "त्यो तत्त्वज्ञान (लाई)", "वह"]),
             ("4.34", "praṇipātena", 0, ["by prostration", "प्रणिपात (द्वारा)", "प्रणिपात (से)"]),
             ("4.34", "jñānam", 0, ["knowledge", "ज्ञान (लाई)", "ज्ञान (को)"]),
